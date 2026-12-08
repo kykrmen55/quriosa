@@ -3,6 +3,7 @@
     python engine/fetch_videos.py [EP] [seg ids...]
 
 Sources, best first:
+  * Pixabay (only if env PIXABAY_API_KEY is set) – Pixabay Content License: free for commercial use
   * Pexels (only if env PEXELS_API_KEY is set) – Pexels licence: free for commercial use, no attribution needed
   * NASA Image and Video Library – NASA media is generally not copyrighted (items marked © are skipped)
   * Wikimedia Commons – Public domain / CC0 videos only
@@ -61,6 +62,24 @@ def pexels(q):
         f = min(files, key=lambda f: abs((f.get("height") or 0) - 1080))
         out.append(dict(title=f"pexels-{v['id']}", url=f["link"], page=v.get("url"), source="Pexels",
                         license="Pexels License", artist=(v.get("user") or {}).get("name", ""), start=0.0,
+                        duration=float(v.get("duration", 0))))
+    return out
+
+
+def pixabay(q):
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return []
+    r = get_json("https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
+        dict(key=key, q=q[:100], per_page=10, safesearch="true", video_type="film")))
+    out = []
+    for v in r.get("hits", []):
+        vs = v.get("videos", {})
+        f = next((vs[k] for k in ("large", "medium") if (vs.get(k) or {}).get("url") and vs[k].get("height", 0) >= 720), None)
+        if not f or v.get("duration", 0) < 4:
+            continue
+        out.append(dict(title=f"pixabay-{v['id']}", url=f["url"], page=v.get("pageURL"), source="Pixabay",
+                        license="Pixabay Content License", artist=v.get("user", ""), start=0.0,
                         duration=float(v.get("duration", 0))))
     return out
 
@@ -183,7 +202,7 @@ def main():
         seen, got = set(), []
         for q in (seg.get("vqueries") or seg["queries"])[:4]:
             n = 0
-            for src in (pexels, nasa, commons):
+            for src in (pixabay, pexels, nasa, commons):
                 for it in src(q):
                     if it["url"] in seen or len(got) >= MAX_PER_SEG or n >= PER_QUERY:
                         continue

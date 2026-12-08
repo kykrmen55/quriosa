@@ -106,13 +106,13 @@ Music: first segment `music`, change on 2–4 later segments. Available tracks i
 EP=NNN-slug
 python engine/tts.py $EP                 # voice + word timings
 python engine/fetch_images.py $EP        # PD/CC0 images per segment
-python engine/fetch_videos.py $EP s01 s02 s03   # footage per segment (Pexels if PEXELS_API_KEY, NASA, Commons), 3–4 segs per call
+python engine/fetch_videos.py $EP s01 s02 s03   # footage per segment (Pixabay/Pexels if their keys are set, NASA, Commons), 3–4 segs per call
 python engine/contact.py $EP             # contact sheets -> episodes/$EP/qa/*.jpg
 ```
 **Footage QA (mandatory):** Read every `qa/vid_<seg>.jpg`; put indices of off-topic/ugly clips (talking heads,
 text slates, logos, wrong subject, shaky phone video) into the segment's `bad_v`. If a segment has no good
 clip, try 2 other `vqueries` once (`python engine/fetch_videos.py $EP <seg>`), then accept photos only.
-If `PEXELS_API_KEY` is missing, mention once a week in Telegram: "Pro hezčí videa chybí Pexels klíč."
+If neither `PIXABAY_API_KEY` nor `PEXELS_API_KEY` is set, mention once a week in Telegram: "Pro hezčí videa chybí Pixabay klíč."
 **Image QA (mandatory):** look at every contact sheet (Read the jpg). Put indices of off-topic images
 (people at desks, maps of other places, logos, text-heavy scans, wrong animal, duplicates) into that
 segment's `bad` list. If a segment has < 3 good images, add better `queries` and re-run
@@ -150,7 +150,7 @@ Write `episodes/$EP/upload.json`:
   "As an Amazon Associate I earn from qualifying purchases." Never in Shorts, never fake claims ("I use this").
 - Description: add "▶ Watch next:" with the two `next_videos` links (https://youtu.be/ID) right after the hook.
 - Description: 2-sentence hook, chapters (`00:00 …` from the real timeline – `python engine/chapters.py $EP`),
-  "Subscribe to Quriosa…", sources, music credit block (exact CC BY text), "Images: public domain (…)", "Footage: Pexels / NASA / Wikimedia Commons (public domain)" for the sources used.
+  "Subscribe to Quriosa…", sources, music credit block (exact CC BY text), "Images: public domain (…)", "Footage: Pixabay / Pexels / NASA / Wikimedia Commons (public domain)" for the sources used.
 - Shorts description: 1 line + "Full video on the channel → @quriosafacts" + music credit + 3–5 hashtags.
 - `python engine/youtube.py upload $EP`
 - `python engine/youtube.py thumbs` (retries custom thumbnails for older videos; 403 = channel feature not enabled yet – if still 403 after 2026-12-12, add to `state/ALERT.md`: "Vlastní miniatury nejsou povolené – Studio → Nastavení → Kanál → Přístup k funkcím → Mírně pokročilé funkce").
