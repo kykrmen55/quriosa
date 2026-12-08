@@ -20,7 +20,7 @@ from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
-from common import ROOT, STATE, ep_dir, jload, jsave
+from common import ROOT, STATE, EPISODES, ep_dir, jload, jsave
 
 SEC = ROOT / "secrets"
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
@@ -117,6 +117,8 @@ def upload(ep):
             try:
                 retry(lambda: y.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(ep / m["thumbnail"]))).execute())
                 print("  thumbnail set")
+                thumbs_ok = jload(STATE / "thumbs_set.json", [])
+                jsave(STATE / "thumbs_set.json", thumbs_ok + [vid])
             except HttpError as e:
                 print("  thumbnail not allowed yet:", e.resp.status)
         done[key] = vid
@@ -128,6 +130,26 @@ def upload(ep):
                              publishAt=meta.get(key, {}).get("publishAt"),
                              uploaded=datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"))
     jsave(STATE / "uploads.json", hist)
+
+
+def thumbs():
+    """Retry custom thumbnails for every uploaded main video that does not have one yet."""
+    y = yt()
+    ok = jload(STATE / "thumbs_set.json", [])
+    for h in jload(STATE / "uploads.json", []):
+        if h["video_id"] in ok:
+            continue
+        ep = EPISODES / h["episode"]
+        m = jload(ep / "upload.json", {}).get(h["key"], {})
+        t = ep / (m.get("thumbnail") or "")
+        if not m.get("thumbnail") or not t.exists():
+            continue
+        try:
+            y.thumbnails().set(videoId=h["video_id"], media_body=MediaFileUpload(str(t))).execute()
+            ok.append(h["video_id"]); print("thumbnail set", h["video_id"])
+        except HttpError as e:
+            print("thumbnail not allowed yet:", h["video_id"], e.resp.status)
+    jsave(STATE / "thumbs_set.json", ok)
 
 
 def videos():
@@ -189,6 +211,8 @@ if __name__ == "__main__":
         whoami()
     elif cmd == "upload":
         upload(a[1] if len(a) > 1 else None)
+    elif cmd == "thumbs":
+        thumbs()
     elif cmd == "videos":
         print(json.dumps(videos(), indent=1))
     elif cmd == "stats":

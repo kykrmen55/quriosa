@@ -102,6 +102,7 @@ Write `episodes/$EP/upload.json`:
   "Subscribe to Quriosa…", sources, music credit block (exact CC BY text), "Images: public domain (…)".
 - Shorts description: 1 line + "Full video on the channel → @quriosafacts" + music credit + 3–5 hashtags.
 - `python engine/youtube.py upload $EP`
+- `python engine/youtube.py thumbs` (retries custom thumbnails for older videos; 403 = channel feature not enabled yet – if still 403 after 2026-12-12, add to `state/ALERT.md`: "Vlastní miniatury nejsou povolené – Studio → Nastavení → Kanál → Přístup k funkcím → Mírně pokročilé funkce").
 - Then `python engine/youtube.py videos` and verify each upload has the intended `publishAt`. If YouTube
   forced them to private without schedule (unverified API project), add to `state/ALERT.md`:
   "Videa jsou nahraná jako soukromá – je potřeba je zveřejnit v YouTube Studiu" with links.
