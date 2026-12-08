@@ -1,6 +1,7 @@
 secrets/
 episodes/*/tts/
 episodes/*/img/
+episodes/*/vid/
 episodes/*/out/
 episodes/*/tmp/
 episodes/*/qa/

@@ -84,6 +84,7 @@ class EP:
     tim = None
     cred = None       # filtered (bad images removed)
     cred_all = None   # unfiltered, index-stable (used by Short "picks")
+    vids = {}         # seg id -> [clip paths] (filtered by "bad_v")
 
 
 def load_ep(arg=None):
@@ -91,6 +92,10 @@ def load_ep(arg=None):
     EP.sc = load_script(EP.dir)
     EP.tim = jload(EP.dir / "tts" / "timing.json", {})
     EP.cred_all = jload(EP.dir / "credits_images.json", {})
+    badv = {s["id"]: set(s.get("bad_v", [])) for s in EP.sc["segments"]}
+    EP.vids = {k: [EP.dir / it["file"] for i, it in enumerate(v) if i not in badv.get(k, set())
+                   and (EP.dir / it["file"]).exists()]
+               for k, v in jload(EP.dir / "credits_videos.json", {}).items()}
     EP.cred = {}
     bad = {s["id"]: set(s.get("bad", [])) for s in EP.sc["segments"]}
     for k, v in EP.cred_all.items():
@@ -155,19 +160,73 @@ def seg_images(sid, fallback):
     return files
 
 
+def mix_media(vids, imgs, n):
+    """n shots alternating real footage and photos (footage first, never the same clip twice in a row)."""
+    out, vi, ii = [], 0, 0
+    for j in range(n):
+        use_v = vids and (not imgs or j % 2 == 0 or vi < len(vids) and ii >= len(imgs))
+        if use_v:
+            out.append(("v", vids[vi % len(vids)], vi // len(vids))); vi += 1
+        else:
+            out.append(("i", imgs[ii % len(imgs)] if imgs else None, ii // max(1, len(imgs)))); ii += 1
+    return out
+
+
 def make_shots(tl, total, shot_len=3.3):
     shots, ids, k = [], [x["seg"]["id"] for x in tl], 0
     for i, x in enumerate(tl):
         fb = [ids[j] for j in (i - 1, i + 1, i - 2, i + 2) if 0 <= j < len(ids)]
         imgs = seg_images(x["seg"]["id"], fb)
+        vids = list(EP.vids.get(x["seg"]["id"], []))
         a, b_ = x["start"], (x["end"] if i < len(tl) - 1 else total)
         n = max(1, round((b_ - a) / shot_len))
-        for j in range(n):
-            rep = j // max(1, len(imgs))
-            shots.append(dict(a=a + (b_ - a) * j / n, b=a + (b_ - a) * (j + 1) / n,
-                              img=imgs[j % len(imgs)] if imgs else None, mirror=(rep % 2 == 1), motion=k % 4, seg=i))
+        for j, (kind, f, rep) in enumerate(mix_media(vids, imgs, n)):
+            shots.append(dict(a=a + (b_ - a) * j / n, b=a + (b_ - a) * (j + 1) / n, kind=kind,
+                              img=f, off=rep * 3.0, mirror=(rep % 2 == 1), motion=k % 4, seg=i))
             k += 1
     return shots
+
+
+class ClipReader:
+    """Streams frames of one footage clip (cover-scaled to W x H) for the shot being rendered.
+    Holds the last frame if the clip is shorter than the shot."""
+    def __init__(self):
+        self.key, self.p, self.last, self.fi = None, None, None, 0
+
+    def close(self):
+        if self.p:
+            self.p.kill(); self.p.wait()
+        self.p = None
+
+    def frame(self, sh, t, W, H, punch=False):
+        key = (id(sh), W, H)
+        want = int(round((t - sh["a"]) * FPS))
+        if key != self.key or want < self.fi:
+            self.close()
+            self.key, self.fi, self.last = key, want, None
+            vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
+            if sh["mirror"]:
+                vf += ",hflip"
+            self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", f"{sh['off'] + want / FPS:.3f}",
+                                       "-stream_loop", "-1", "-i", str(sh["img"]), "-vf", vf, "-r", str(FPS),
+                                       "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        n = W * H * 3
+        while self.fi <= want:
+            buf = self.p.stdout.read(n) if self.p else b""
+            if len(buf) < n:
+                break
+            self.last = buf
+            self.fi += 1
+        if self.last is None:
+            return Image.new("RGB", (W, H), (8, 12, 22))
+        im = Image.frombuffer("RGB", (W, H), self.last)
+        if punch:   # quick zoom-punch on every cut (Shorts)
+            p = (t - sh["a"]) / 0.25
+            if p < 1:
+                z = 1.10 - 0.10 * p
+                cw, ch = W / z, H / z
+                im = im.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+        return im
 
 
 _icache = {}
@@ -395,8 +454,8 @@ def overlay_short(img, d, ctx, t):
         al = min(1, t / 0.2, (3.2 - t) / 0.4)
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         od = ImageDraw.Draw(ov)
-        f = font(70)
-        words, lines, cur = ctx["short"]["title"].upper().split(), [], ""
+        f = font(88)
+        words, lines, cur = re.sub(r"\s*#\w+", "", ctx["short"]["title"]).upper().split(), [], ""
         for w in words:
             if od.textlength(cur + " " + w, font=f) > W * 0.86 and cur:
                 lines.append(cur)
@@ -406,8 +465,8 @@ def overlay_short(img, d, ctx, t):
         lines.append(cur)
         y = H * 0.16
         for ln in lines:
-            text_center(od, ln, f, W / 2, y, (255, 255, 255, int(255 * al)), 6)
-            y += 84
+            text_center(od, ln, f, W / 2, y, (255, 255, 255, int(255 * al)), 7)
+            y += 104
         img.paste(Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB"))
     d.rectangle((0, H - 14, W * t / ctx["total"], H), fill=YEL)
     d.text((W - 190, H - 96), "QURIOSA", font=font(30, "SemiBold"), fill=(215, 215, 215), stroke_width=2, stroke_fill=(0, 0, 0))
@@ -435,9 +494,17 @@ def setup(mode, sid=None):
             for s in short.get("source_segs", []):
                 imgs += [efile(it["file"]) for it in EP.cred.get(s, []) if efile(it["file"]).exists()
                          and efile(it["file"]) not in imgs]
-        n = max(1, round(total / 2.4))
-        shots = [dict(a=total * j / n, b=total * (j + 1) / n, img=imgs[j % len(imgs)] if imgs else None,
-                      mirror=(j // max(1, len(imgs))) % 2 == 1, motion=[2, 3, 0, 1][j % 4], seg=0) for j in range(n)]
+        vids = []
+        for sg, ix in short.get("vpicks", []):
+            lst = jload(EP.dir / "credits_videos.json", {}).get(sg, [])
+            if ix < len(lst) and efile(lst[ix]["file"]).exists():
+                vids.append(efile(lst[ix]["file"]))
+        for s in short.get("source_segs", []):
+            vids += [v for v in EP.vids.get(s, []) if v not in vids]
+        n = max(1, round(total / 1.7))     # fast cuts keep people watching
+        shots = [dict(a=total * j / n, b=total * (j + 1) / n, kind=kind, img=f, off=rep * 2.5,
+                      mirror=rep % 2 == 1, motion=[2, 3, 0, 1][j % 4], seg=0)
+                 for j, (kind, f, rep) in enumerate(mix_media(vids, imgs, n))]
     caps = caption_chunks(tl, maxw=3 if mode == "main" else 2)
     return dict(W=W, H=H, tl=tl, total=total, shots=shots, caps=caps, name=name, short=short)
 
@@ -455,13 +522,17 @@ def render_range(args):
                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("X264_PRESET", "medium"),
                            "-crf", "18", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
     si, ci = 0, 0
+    reader = ClipReader()
     for fi in range(f0, f1):
         t = fi / FPS
         while si < len(shots) - 1 and t >= shots[si]["b"]:
             si += 1
         while si > 0 and t < shots[si]["a"]:
             si -= 1
-        fr = shot_frame(shots[si], t, W, H)
+        if shots[si].get("kind") == "v":
+            fr = reader.frame(shots[si], t, W, H, punch=(mode != "main"))
+        else:
+            fr = shot_frame(shots[si], t, W, H)
         hv = hud_at(tl, t) if mode == "main" else 0
         if gmode == "depth":
             mx = float((hud or {}).get("max", 11000))
@@ -488,9 +559,10 @@ def render_range(args):
             draw_caption(d, cap, t, W, 74, H * 0.80)
             overlay_main(img, d, ctx, t, hv)
         else:
-            draw_caption(d, cap, t, W, 96, H * 0.60)
+            draw_caption(d, cap, t, W, 112, H * 0.60)
             overlay_short(img, d, ctx, t)
         pr.stdin.write(img.tobytes())
+    reader.close()
     pr.stdin.close()
     pr.wait()
     return str(out)
@@ -614,6 +686,7 @@ def main():
         write_srt(ctx["caps"], EP.dir / "out" / "main.srt")
     wav = mix_audio(ctx, mode)
     workers = int(os.environ.get("WORKERS", str(os.cpu_count() or 4)))
+    workers = max(1, min(workers, nfr // 90))   # tiny parts break the concat on many-core machines
     step = math.ceil(nfr / workers)
     jobs = [(mode, sid, i, min(nfr, i + step), k, ep) for k, i in enumerate(range(0, nfr, step))]
     with Pool(len(jobs)) as p:

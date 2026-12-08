@@ -24,7 +24,17 @@ python engine/youtube.py whoami     # must print "Quriosa UC1Oen_...". If TOKEN_
 Read `state/history.json` (topics already done), `state/stats_latest.json`, the newest `state/reports/*.md`.
 Then refresh stats: `python engine/youtube.py stats 28`.
 
-Pick ONE topic that people in the US/UK genuinely care about **right now or forever**:
+Pick ONE topic that people in the US/UK genuinely care about **right now or forever**. The owner's rule:
+**really varied topics that people can't stop watching.** Test every idea: "Would a random 25-year-old
+American stop scrolling for this title?" If not obviously yes, pick another.
+- Rotate widely – never the same category twice in 3 days. Categories: space, ocean, planet Earth & extreme
+  places, animals, the human body & brain/psychology (facts only), ancient history & lost civilizations,
+  history mysteries, engineering & megaprojects, inventions & technology & AI, food & everyday things
+  ("why does X…"), money & the most expensive things (facts only), survival & "what if", weird science,
+  geography oddities, record-breakers (biggest/deepest/fastest/oldest).
+- Find what people are curious about now: web search for this week's science/space/history news, viral
+  questions ("people also ask", Reddit r/todayilearned, r/space, r/interestingasfuck headlines) and
+  anniversaries; combine with a proven evergreen format.
 - Use web search for what is moving the world this week (science news, space missions, discoveries,
   anniversaries, viral questions) and combine it with proven evergreen hooks.
 - Winning formats (pick one per video): "Let's go to the bottom/edge of X (it gets terrifying)",
@@ -35,7 +45,7 @@ Pick ONE topic that people in the US/UK genuinely care about **right now or fore
   money history (facts only, **no financial advice**).
 - Avoid: tragedies used for shock, politics, conspiracy theories presented as true, real living people as
   the main subject, anything needing copyrighted footage, kids content.
-- Never repeat a topic from `history.json`. Rotate categories (no same category 2 days in a row).
+- Never repeat a topic from `history.json`. Rotate categories (no same category within 3 days).
 - **Double down on winners (growth rule):** rank published long videos in `stats_latest.json` by views per
   day since release and average % viewed. At least **2 of every 7** new topics must be a close follow-up of a
   top-2 video (same category + same format, a sequel "Part 2", or the same angle on a neighbouring subject,
@@ -67,12 +77,23 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
   NASA, NOAA, Smithsonian, peer-reviewed papers, major newspapers). Use hedges ("about", "may") where
   science is uncertain. Put sources in `script.json` → `sources`. Never invent quotes or numbers.
 
-**Shorts (3 per episode):** 85–115 words each, the 3 strongest standalone facts of the episode.
-First line is the hook (no greeting), end with "Follow for more." Each has `source_segs` (segments whose
-images fit) and optionally `hits` (word → sfx).
+**Shorts (3 per episode) – built to be watched to the end and replayed:**
+- 55–80 words (≈ 25–35 s). Shorter = higher % viewed = more reach.
+- Line 1 (first 1.5 s) is the most shocking claim of the Short, stated flat ("This fish melts into its wife.").
+  The `title` is shown big on screen for the first 3 s – make it 4–8 punchy words, not a sentence.
+- Every sentence adds a new surprise; no setup, no "did you know", no greeting, no "in this video".
+- **Loop ending:** no "Follow for more". The last sentence must flow straight back into the first one so the
+  replay feels seamless (e.g. last line "…and that's exactly why" → first line "this fish melts into its wife").
+- Visuals change every ~1.7 s automatically, real footage first (`source_segs`, optional `vpicks`
+  [seg, index] from `credits_videos.json`), photos in between; optionally `hits` (word → sfx)
+  on 2–3 key words.
 
-**Visuals:** every segment gets 3–6 `queries` for Wikimedia Commons (concrete nouns: species names,
-mission names, object names; add "NASA", "NOAA" etc. to bias towards public-domain sources).
+**Visuals – real footage first, photos second.** Viewers want to *see* the thing, not listen over stills.
+Every segment gets 3–6 `queries` for Wikimedia Commons photos (concrete nouns: species names, mission
+names, object names; add "NASA", "NOAA" etc.) and 2–4 `vqueries` for video clips (short, concrete, filmable:
+"anglerfish", "rocket launch night", "storm waves ocean", "honey bee macro"). The renderer alternates
+footage and photos. Prefer topics and segments where real footage exists (launches, animals, nature,
+machines, cities, experiments).
 
 **Look:** `grade`: `depth` (going down/into dark), `space`, `warm` (history), `neutral` (default).
 `hud` optional counter when the video is a journey along a number (depth m, distance km, year, temperature).
@@ -85,8 +106,13 @@ Music: first segment `music`, change on 2–4 later segments. Available tracks i
 EP=NNN-slug
 python engine/tts.py $EP                 # voice + word timings
 python engine/fetch_images.py $EP        # PD/CC0 images per segment
+python engine/fetch_videos.py $EP s01 s02 s03   # footage per segment (Pexels if PEXELS_API_KEY, NASA, Commons), 3–4 segs per call
 python engine/contact.py $EP             # contact sheets -> episodes/$EP/qa/*.jpg
 ```
+**Footage QA (mandatory):** Read every `qa/vid_<seg>.jpg`; put indices of off-topic/ugly clips (talking heads,
+text slates, logos, wrong subject, shaky phone video) into the segment's `bad_v`. If a segment has no good
+clip, try 2 other `vqueries` once (`python engine/fetch_videos.py $EP <seg>`), then accept photos only.
+If `PEXELS_API_KEY` is missing, mention once a week in Telegram: "Pro hezčí videa chybí Pexels klíč."
 **Image QA (mandatory):** look at every contact sheet (Read the jpg). Put indices of off-topic images
 (people at desks, maps of other places, logos, text-heavy scans, wrong animal, duplicates) into that
 segment's `bad` list. If a segment has < 3 good images, add better `queries` and re-run
@@ -124,7 +150,7 @@ Write `episodes/$EP/upload.json`:
   "As an Amazon Associate I earn from qualifying purchases." Never in Shorts, never fake claims ("I use this").
 - Description: add "▶ Watch next:" with the two `next_videos` links (https://youtu.be/ID) right after the hook.
 - Description: 2-sentence hook, chapters (`00:00 …` from the real timeline – `python engine/chapters.py $EP`),
-  "Subscribe to Quriosa…", sources, music credit block (exact CC BY text), "Images: public domain (…)".
+  "Subscribe to Quriosa…", sources, music credit block (exact CC BY text), "Images: public domain (…)", "Footage: Pexels / NASA / Wikimedia Commons (public domain)" for the sources used.
 - Shorts description: 1 line + "Full video on the channel → @quriosafacts" + music credit + 3–5 hashtags.
 - `python engine/youtube.py upload $EP`
 - `python engine/youtube.py thumbs` (retries custom thumbnails for older videos; 403 = channel feature not enabled yet – if still 403 after 2026-12-12, add to `state/ALERT.md`: "Vlastní miniatury nejsou povolené – Studio → Nastavení → Kanál → Přístup k funkcím → Mírně pokročilé funkce").
@@ -171,7 +197,7 @@ that deserve one.
   Mention it in Telegram ("🔁 Nová miniatura+název: <starý> → <nový>"). The Monday report compares views/day
   before vs after for refreshed videos (`state/refreshed.json`).
 - Commit **only** `episodes/$EP/script.json`, `upload.json`, `uploaded.json`, `thumbnail.png`, `thumbnail_b.png`, `refresh.json`,
-  `credits_images.json`, `PLAN.md` and `state/*` (media is git-ignored). `git push`; if rejected,
+  `credits_images.json`, `credits_videos.json`, `PLAN.md` and `state/*` (media is git-ignored). `git push`; if rejected,
   `git pull --rebase` (for JSON conflicts in `state/` keep both sides' entries) and push again.
 - Your final message (the run summary) must be in Czech and start with the release schedule:
   "Vyjde: <den> <čas CET> – <název> (video) …" for each of today's uploads.
