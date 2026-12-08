@@ -5,6 +5,10 @@
   python engine/youtube.py upload EP                     uploads everything listed in episodes/EP/upload.json
   python engine/youtube.py stats [DAYS]                  per-video stats -> state/stats_latest.json
   python engine/youtube.py videos                        list channel uploads (id, title, status, publishAt)
+  python engine/youtube.py ctr                           long videos 48 h – 14 days old: views, CTR -> state/ctr_check.json
+  python engine/youtube.py refresh EP                    apply episodes/EP/refresh.json {"title", "thumbnail"} to the
+                                                         live main video (once per video, logged in state/refreshed.json)
+  python engine/youtube.py playlist "NAME" VIDEO_ID      add a video to a topic playlist (created public if missing)
 
 Credentials (first match wins):
   env YT_TOKEN_JSON  – the full token.json content (used in the cloud)
@@ -205,6 +209,120 @@ def stats(days=28):
     print(json.dumps(res, indent=1)[:4000])
 
 
+def _iso(t):
+    return datetime.datetime.fromisoformat(t.replace("Z", "+00:00"))
+
+
+def ctr():
+    """Main videos that went public 48 h – 14 days ago: views, impressions CTR (if the API gives it)
+    and views vs. the median of the other long videos. -> state/ctr_check.json"""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    done = {r["video_id"] for r in jload(STATE / "refreshed.json", [])}
+    mains = [h for h in jload(STATE / "uploads.json", []) if h["key"] == "main"]
+    live = {v["id"]: v for v in videos()}
+    c = creds()
+    ya = build("youtubeAnalytics", "v2", credentials=c, cache_discovery=False)
+    rows = []
+    for h in mains:
+        v = live.get(h["video_id"])
+        if not v or v["privacy"] != "public":
+            continue
+        pub = _iso(h.get("publishAt") or v["published"])
+        age_h = (now - pub).total_seconds() / 3600
+        row = dict(episode=h["episode"], video_id=h["video_id"], title=v["title"], age_h=round(age_h),
+                   views=v["views"], refreshed=h["video_id"] in done)
+        try:
+            r = ya.reports().query(ids="channel==MINE", startDate=str(pub.date()), endDate=str(now.date()),
+                                   metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate",
+                                   filters=f"video=={h['video_id']}").execute()
+            if r.get("rows"):
+                row["impressions"], row["ctr"] = r["rows"][0][0], r["rows"][0][1]
+        except HttpError:
+            pass   # CTR not exposed by the API for this channel -> use views vs. median
+        rows.append(row)
+    med = sorted(r["views"] for r in rows)
+    med = med[len(med) // 2] if med else 0
+    for r in rows:
+        r["median_views"] = med
+        weak = (r.get("ctr") is not None and r.get("impressions", 0) >= 300 and r["ctr"] < 4) or                (r.get("ctr") is None and len(rows) >= 4 and r["views"] < 0.5 * med)
+        r["refresh_candidate"] = bool(48 <= r["age_h"] <= 336 and not r["refreshed"] and weak)
+    jsave(STATE / "ctr_check.json", rows)
+    print(json.dumps(rows, indent=1))
+
+
+def refresh(ep):
+    ep = ep_dir(ep)
+    m = jload(ep / "refresh.json", {})
+    vid = jload(ep / "uploaded.json", {}).get("main")
+    log = jload(STATE / "refreshed.json", [])
+    if not vid or not m:
+        print("nothing to refresh (need uploaded.json main + refresh.json)"); return
+    if any(r["video_id"] == vid for r in log):
+        print("already refreshed once", vid); return
+    y = yt()
+    v = y.videos().list(part="snippet", id=vid).execute()["items"][0]
+    sn = v["snippet"]
+    old = sn["title"]
+    if m.get("title"):
+        body = {"id": vid, "snippet": {k: sn[k] for k in ("title", "description", "tags", "categoryId",
+                                                          "defaultLanguage", "defaultAudioLanguage") if k in sn}}
+        body["snippet"]["title"] = m["title"][:100]
+        retry(lambda: y.videos().update(part="snippet", body=body).execute())
+        print("title:", old, "->", m["title"])
+    t = ep / m.get("thumbnail", "thumbnail_b.png")
+    if t.exists():
+        try:
+            retry(lambda: y.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(t))).execute())
+            print("thumbnail set", t.name)
+        except HttpError as e:
+            print("thumbnail not allowed:", e.resp.status)
+    log.append(dict(video_id=vid, episode=ep.name, old_title=old, new_title=m.get("title") or old,
+                    date=datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"))
+    jsave(STATE / "refreshed.json", log)
+
+
+def playlist(name, vid):
+    y = yt()
+    pls = jload(STATE / "playlists.json", {})
+    pid = pls.get(name)
+    if not pid:
+        tok = None
+        while not pid:
+            r = y.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=tok).execute()
+            pid = next((p["id"] for p in r["items"] if p["snippet"]["title"] == name), None)
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+    created = False
+    if not pid:
+        created = True
+        r = retry(lambda: y.playlists().insert(part="snippet,status", body={
+            "snippet": {"title": name, "description": f"{name} – mind-blowing facts by Quriosa.",
+                        "defaultLanguage": "en"},
+            "status": {"privacyStatus": "public"}}).execute())
+        pid = r["id"]; print("created playlist", name, pid)
+    pls[name] = pid
+    jsave(STATE / "playlists.json", pls)
+    have, tok = set(), None
+    while not created:
+        r = y.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50, pageToken=tok).execute()
+        have |= {i["contentDetails"]["videoId"] for i in r["items"]}
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    if vid in have:
+        print("already in", name); return
+    body = {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}
+    for k in range(6):   # a brand-new playlist can take a few seconds to become writable
+        try:
+            retry(lambda: y.playlistItems().insert(part="snippet", body=body).execute()); break
+        except HttpError as e:
+            if e.resp.status == 404 and k < 5:
+                time.sleep(10); continue
+            raise
+    print("added", vid, "to", name, f"https://www.youtube.com/playlist?list={pid}")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     cmd = a[0] if a else "whoami"
@@ -220,3 +338,9 @@ if __name__ == "__main__":
         print(json.dumps(videos(), indent=1))
     elif cmd == "stats":
         stats(a[1] if len(a) > 1 else 28)
+    elif cmd == "ctr":
+        ctr()
+    elif cmd == "refresh":
+        refresh(a[1])
+    elif cmd == "playlist":
+        playlist(a[1], a[2])

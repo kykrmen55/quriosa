@@ -42,7 +42,7 @@ def main():
     res("main.mp4 exists", main_mp4.exists())
     if main_mp4.exists():
         d, w, h = probe(main_mp4)
-        res("main duration >= 8:05", d >= 485, f"{d / 60:.2f} min")
+        res("main duration >= 10:00", d >= 600, f"{d / 60:.2f} min")
         res("main is 1920x1080", (w, h) == (1920, 1080), f"{w}x{h}")
         L = loudness(main_mp4)
         res("main loudness -16..-12 LUFS", L is not None and -16 <= L <= -12, f"{L} LUFS")

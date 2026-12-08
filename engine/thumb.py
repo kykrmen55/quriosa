@@ -1,6 +1,8 @@
 """Thumbnail 1280x720 from script.json "thumbnail" block.
 
-    python engine/thumb.py [EP]   -> episodes/<EP>/thumbnail.png
+    python engine/thumb.py [EP]         -> episodes/<EP>/thumbnail.png
+    python engine/thumb.py EP --alt     -> episodes/<EP>/thumbnail_b.png from the "thumbnail_b" block
+                                           (new image/headline for a low-CTR refresh)
 
 "thumbnail": {
   "image": "img/s04/02.jpg",          # strongest, clearest image (one subject, high contrast)
@@ -45,9 +47,11 @@ def wrap(d, words, f, maxw):
 
 
 def main():
-    ep = ep_dir(sys.argv[1] if len(sys.argv) > 1 else None)
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    alt = "--alt" in sys.argv
+    ep = ep_dir(args[0] if args else None)
     sc = load_script(ep)
-    th = sc.get("thumbnail") or {}
+    th = sc.get("thumbnail_b" if alt else "thumbnail") or {}
     img = th.get("image")
     if not img:
         sid = sc["segments"][min(1, len(sc["segments"]) - 1)]["id"]
@@ -92,8 +96,9 @@ def main():
         d.rounded_rectangle((bx, by, bx + bw + 36, by + 66), 10, fill=(225, 30, 30))
         d.text((bx + 18, by + 6), bt, font=bf, fill=(255, 255, 255))
     d.text((W - 150, H - 46), "QURIOSA", font=F(26), fill=(230, 230, 230), stroke_width=2, stroke_fill=(0, 0, 0))
-    im.save(ep / "thumbnail.png")
-    print("thumbnail", ep / "thumbnail.png")
+    out = ep / ("thumbnail_b.png" if alt else "thumbnail.png")
+    im.save(out)
+    print("thumbnail", out)
 
 
 if __name__ == "__main__":
