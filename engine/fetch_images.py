@@ -6,7 +6,7 @@ Only Public domain / CC0 files are accepted (monetization-safe, no attribution n
 Writes episodes/<EP>/img/<seg>/NN.jpg and episodes/<EP>/credits_images.json.
 Already-fetched segments are skipped unless their ids are passed explicitly.
 """
-import json, re, sys, time, urllib.parse, urllib.request
+import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 from common import EPISODES, ep_dir, load_script, jload, jsave
 
@@ -18,13 +18,22 @@ PER_QUERY = 6
 MAX_PER_SEG = 22
 
 
+_LAST = [0.0]
+
+
 def api(params):
+    """Polite Wikimedia API client: >=6 s between calls (shared cloud IPs get 429s), honours Retry-After."""
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
-    for i in range(5):
+    for i in range(8):
+        time.sleep(max(0.0, 6.0 - (time.time() - _LAST[0])))
+        _LAST[0] = time.time()
         try:
             return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
-        except Exception as e:
-            time.sleep(3 + i * 5 if "429" not in str(e) else 15 * (i + 1))
+        except urllib.error.HTTPError as e:
+            ra = e.headers.get("Retry-After", "")
+            time.sleep(int(ra) + 3 if ra.isdigit() else 15 * (i + 1))
+        except Exception:
+            time.sleep(3 + i * 5)
     return {}
 
 
