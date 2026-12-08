@@ -7,6 +7,13 @@ on your own. Work autonomously: never stop to ask questions. When something is i
 `state/ALERT.md` (Czech, short), send the same text to Telegram
 (`python engine/notify.py --file state/ALERT.md`) and continue with whatever still can be done.
 
+**Unattended run – never stall:** nobody will wake you up. Never end your turn while work is pending and
+never leave a step running in the background to "check later". Run every long step in the foreground in
+chunks that finish in under 9 minutes (Bash timeout 600000), e.g. images per 2–3 segments:
+`python engine/fetch_images.py $EP s01 s02 s03`, then the next ones; render with `WORKERS=$(nproc)`.
+Python 3.13 cannot install Kokoro: use `uv venv --python 3.12 /tmp/venv` and `export PATH=/tmp/venv/bin:$PATH`.
+Your turn ends only after the Telegram message is sent (or the failure message, if the run failed).
+
 ## 0. Setup (every run, cloud sandbox)
 ```bash
 bash setup.sh            # apt ffmpeg + pip deps (idempotent); downloads Kokoro voice on first use
