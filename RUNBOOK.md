@@ -50,6 +50,12 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
 - A pattern interrupt every 30–60 s (number, comparison to something familiar, twist "but here's the thing").
 - Escalation: each segment more extreme than the previous; save the best fact for the last segment.
 - Around 3:00–3:40 put a short `subscribe: true` segment (1–2 sentences, contains the word "subscribe").
+  It renders the animated Subscribe button mid-video – mandatory in every long video.
+- **End screen (mandatory):** the renderer adds a 20 s "WATCH NEXT" end screen after the narration. Fill
+  `next_videos` in script.json with the 2 best related, already published Quriosa long videos
+  (`{"thumb": "../<episode>/thumbnail.png", "title": "...", "video_id": "..."}`; prefer the same category,
+  else the most viewed). If fewer than 2 exist, use what exists (0 → it shows "SUBSCRIBE FOR MORE").
+  The last narration line should point to it ("…and if you want to go even further, watch this one next.").
 - Ending: pay off the promise, one-line reflection, then tease another video ("this next video goes…").
 - Plain spoken English, short sentences, numbers written as words (TTS reads them better).
 - **Facts:** every non-trivial claim must be verified with web search (2 independent reputable sources:
@@ -106,6 +112,7 @@ Write `episodes/$EP/upload.json`:
   if the slot is taken (see `state/uploads.json`), use the next free day.
 - Title: ≤ 60 chars, curiosity + clarity, one emotional word, no clickbait lies. Write 3 options in
   `script.json` → `title_options`, use the best.
+- Description: add "▶ Watch next:" with the two `next_videos` links (https://youtu.be/ID) right after the hook.
 - Description: 2-sentence hook, chapters (`00:00 …` from the real timeline – `python engine/chapters.py $EP`),
   "Subscribe to Quriosa…", sources, music credit block (exact CC BY text), "Images: public domain (…)".
 - Shorts description: 1 line + "Full video on the channel → @quriosafacts" + music credit + 3–5 hashtags.
@@ -114,6 +121,23 @@ Write `episodes/$EP/upload.json`:
 - Then `python engine/youtube.py videos` and verify each upload has the intended `publishAt`. If YouTube
   forced them to private without schedule (unverified API project), add to `state/ALERT.md`:
   "Videa jsou nahraná jako soukromá – je potřeba je zveřejnit v YouTube Studiu" with links.
+
+## 4b. Comments (every run, after publishing)
+Goal: a living community, not a reply bot. Replies come hours later, never instantly, and only to comments
+that deserve one.
+- `python engine/comments.py fetch` → candidates in `state/comments_todo.json` (already filtered: not ours,
+  not answered, older than a random 2–20 h delay). If it fails with "insufficient authentication scopes",
+  add to ALERT/Telegram once: "Odpovídání na komentáře potřebuje nové povolení – spusť na PC
+  `python engine/youtube.py auth` a aktualizuj YT_TOKEN_JSON v cloudu", and continue the run.
+- Pick at most **10**: real questions, thoughtful additions, fun reactions, polite corrections (verify the fact;
+  if they're right, thank them and say so). **Skip – never reply to:** hate, insults, trolling, spam,
+  self-promotion, politics/religion fights, sexual content, anything about the channel being AI, one-word
+  comments. Mark skipped ones `{"thread_id": "...", "skip": true}` so they are never reconsidered.
+- Write each reply yourself: in the commenter's language, 1–2 sentences, warm and specific to what they said,
+  a bonus fact when it fits, sometimes a question back. No links, no emoji spam, no "Great question!" openers,
+  never the same reply twice. Never promise future videos you are not making.
+- Save to `/tmp/replies.json` and run `python engine/comments.py post /tmp/replies.json`.
+- Commit `state/comments_done.json`. Mention the reply count in the Telegram message ("💬 odpovědí: 4").
 
 ## 5. Record + report
 - Append to `state/history.json`: {episode, date, topic, category, format, title, video ids}.
@@ -160,6 +184,7 @@ Write `episodes/$EP/upload.json`:
  "format": "journey", "grade": "space",
  "hud": {"label": "DISTANCE", "unit": "km", "max": 384400, "marks": [100, 36000, 384400]},
  "outro_text": "SHORT CLOSING LINE",
+ "next_videos": [{"thumb": "../001-ocean/thumbnail.png", "title": "...", "video_id": "..."}],
  "thumbnail": {"image": "img/s02/01.jpg", "headline": "…", "highlight": "…", "badge": "…", "side": "left"},
  "sources": ["https://…"],
  "segments": [

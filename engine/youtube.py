@@ -23,6 +23,9 @@ from googleapiclient.http import MediaFileUpload
 from common import ROOT, STATE, EPISODES, ep_dir, jload, jsave
 
 SEC = ROOT / "secrets"
+CHANNEL_ID = "UC1Oen_Rlkf2AE0YHSH_YDYg"
+# force-ssl is needed for replying to comments; tokens are loaded with the scopes they were granted
+AUTH_SCOPES = ["https://www.googleapis.com/auth/youtube.force-ssl"]
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube",
           "https://www.googleapis.com/auth/yt-analytics.readonly"]
@@ -32,9 +35,9 @@ def creds():
     raw = os.environ.get("YT_TOKEN_JSON")
     tok = SEC / "token.json"
     if raw:
-        c = Credentials.from_authorized_user_info(json.loads(raw), SCOPES)
+        c = Credentials.from_authorized_user_info(json.loads(raw))
     elif tok.exists():
-        c = Credentials.from_authorized_user_file(str(tok), SCOPES)
+        c = Credentials.from_authorized_user_file(str(tok))
     else:
         c = None
     if c and not c.valid and c.refresh_token:
@@ -45,7 +48,7 @@ def creds():
                      "The owner must re-run `python engine/youtube.py auth` locally and update YT_TOKEN_JSON.")
     if (not c or not c.valid) and "auth" in sys.argv:
         from google_auth_oauthlib.flow import InstalledAppFlow
-        flow = InstalledAppFlow.from_client_secrets_file(str(SEC / "client_secret.json"), SCOPES)
+        flow = InstalledAppFlow.from_client_secrets_file(str(SEC / "client_secret.json"), SCOPES + AUTH_SCOPES)
         c = flow.run_local_server(port=8791, open_browser=True, prompt="consent",
                                   success_message="Hotovo – Quriosa je propojená. Okno můžeš zavřít.")
     if not c or not c.valid:

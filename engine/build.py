@@ -24,6 +24,50 @@ _fc = {}
 SFX_GAIN = dict(drone=.10, ping=.22, splash=.25, whoosh=.13, bubbles=.15, shimmer=.10, boom=.28, whale=.18,
                 creak=.16, vent=.12, heartbeat=.18, bloop=.7, rumble=.25, click=.3, riser=.15)
 DEFAULT_MUSIC = "Lightless_Dawn.mp3"
+END_SCREEN = 20.0          # seconds of end screen after the narration (YouTube end screens use the last 5-20 s)
+_THUMBS = {}
+
+
+def end_screen(img, ctx, t):
+    """Last END_SCREEN seconds: dark backdrop, 'WATCH NEXT' with two recommended videos + subscribe prompt.
+    script.json "next_videos": [{"thumb": "../001-ocean/thumbnail.png", "title": "..."}, ...] (max 2)."""
+    W, H, total = ctx["W"], ctx["H"], ctx["total"]
+    t0 = total - END_SCREEN
+    if t < t0:
+        return
+    al = min(1.0, (t - t0) / 0.8)
+    ov = Image.new("RGBA", (W, H), (6, 10, 24, int(205 * al)))
+    od = ImageDraw.Draw(ov)
+    nxt = [v for v in EP.sc.get("next_videos", []) if v.get("thumb")][:2]
+    text_center(od, "WATCH NEXT" if nxt else "SUBSCRIBE FOR MORE", font(64), W / 2, H * 0.12, (255, 255, 255, int(255 * al)), 5)
+    cw, ch = 720, 405
+    xs = [W / 2 - cw - 40, W / 2 + 40] if len(nxt) == 2 else [W / 2 - cw / 2]
+    for x, v in zip(xs, nxt):
+        p = efile(v["thumb"])
+        if p not in _THUMBS:
+            try:
+                _THUMBS[p] = Image.open(p).convert("RGB").resize((cw, ch), Image.LANCZOS)
+            except Exception:
+                _THUMBS[p] = None
+        th = _THUMBS[p]
+        y = int(H * 0.25)
+        od.rounded_rectangle((x - 6, y - 6, x + cw + 6, y + ch + 6), 14, outline=YEL + (int(255 * al),), width=6)
+        if th is not None:
+            th2 = th.convert("RGBA")
+            th2.putalpha(int(255 * al))
+            ov.paste(th2, (int(x), y))
+        if v.get("title"):
+            words, line, lines, f = v["title"].split(), "", [], font(34, "SemiBold")
+            for w in words:
+                if od.textlength(line + " " + w, font=f) > cw and line:
+                    lines.append(line); line = w
+                else:
+                    line = (line + " " + w).strip()
+            lines.append(line)
+            for i, ln in enumerate(lines[:2]):
+                text_center(od, ln, f, x + cw / 2, y + ch + 22 + i * 42, (235, 235, 235, int(255 * al)), 3)
+    text_center(od, "NEW VIDEO EVERY DAY  •  SUBSCRIBE", font(40, "SemiBold"), W / 2, H * 0.86, YEL + (int(255 * al),), 4)
+    img.paste(Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB"))
 
 
 def font(size, var="Bold"):
@@ -335,8 +379,9 @@ def overlay_main(img, d, ctx, t, hv):
                 d.line(pts, fill=(120, 230, 255), width=5)
                 if x["seg"].get("pause_caption"):
                     text_center(d, x["seg"]["pause_caption"], font(30, "SemiBold"), W / 2, H * 0.68, (200, 230, 255), 3)
-    if EP.sc["outro_text"] and t > ctx["total"] - 7.0:
-        al = min(1, (t - (ctx["total"] - 7.0)) / 0.8)
+    end_screen(img, ctx, t)
+    if EP.sc["outro_text"] and ctx["total"] - END_SCREEN - 7.0 < t < ctx["total"] - END_SCREEN:
+        al = min(1, (t - (ctx["total"] - END_SCREEN - 7.0)) / 0.8)
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         text_center(ImageDraw.Draw(ov), EP.sc["outro_text"].upper(), font(56), W / 2, H * 0.14,
                     (255, 255, 255, int(255 * al)), 5)
@@ -372,7 +417,7 @@ def overlay_short(img, d, ctx, t):
 def setup(mode, sid=None):
     if mode == "main":
         W, H = 1920, 1080
-        tl, total = build_timeline(EP.sc["segments"])
+        tl, total = build_timeline(EP.sc["segments"], outro=END_SCREEN)
         name, short = "main", None
         shots = make_shots(tl, total)
     else:
