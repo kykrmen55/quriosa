@@ -1,0 +1,438 @@
+{
+ "id": "002-voyager",
+ "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+ "title_options": [
+  "Voyager 1 Is Now One Light-Day From Earth (It Still Talks)",
+  "Let's Follow Voyager 1 to the Edge of Everything",
+  "The Lonely Machine 16 Billion Miles From Earth"
+ ],
+ "topic": "Voyager 1 journey from launch to one light-day (Nov 18, 2026), interstellar space, power crisis, Golden Record",
+ "category": "space",
+ "format": "journey",
+ "grade": "space",
+ "hud": {
+  "label": "DISTANCE",
+  "unit": "M KM",
+  "max": 25900,
+  "marks": [
+   0.4,
+   650,
+   1430,
+   6000,
+   18000,
+   25900
+  ]
+ },
+ "outro_text": "STILL FLYING. STILL TALKING.",
+ "thumbnail": {
+  "image": "",
+  "headline": "16 BILLION MILES",
+  "highlight": "BILLION",
+  "badge": "1 DAY AWAY",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+  "https://space.com/space-exploration/voyager/1-light-day-from-earth-nasas-voyager-1-probe-hits-huge-milestone-in-interstellar-space",
+  "https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space",
+  "https://www.jpl.nasa.gov/news/engineers-solve-data-glitch-on-nasas-voyager-1",
+  "https://www.scientificamerican.com/article/after-months-of-gibberish-voyager-1-is-communicating-well-again/",
+  "https://www.jpl.nasa.gov/news/pale-blue-dot-images-turn-25/",
+  "https://www.skyatnightmagazine.com/news/nasa-voyager-1-light-day",
+  "https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/",
+  "https://www.jpl.nasa.gov/news/voyager-will-carry-earth-sounds-record/",
+  "https://www.smithsonianmag.com/science-nature/what-is-on-voyagers-golden-record-73063839/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Right now, a machine built in nineteen seventy-seven is so far away that if you sent it a radio message, you would wait about a full day just for the message to arrive. Not for the answer. Just to arrive. On November eighteenth, twenty twenty-six, Voyager One became the first human-made object ever to reach one light-day from Earth. Today, we are riding along. From your backyard, past the Moon, past the giants, out to the very edge of everything humans have ever touched. And at the end, I will show you what this lonely traveler is carrying, a message that is still waiting for someone to find it.",
+   "queries": [
+    "Voyager 1 spacecraft NASA",
+    "Voyager spacecraft artist concept",
+    "Voyager 1 launch Titan Centaur",
+    "Voyager 1 antenna NASA"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "pauses": [
+    [
+     "arrive",
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "label": "LAUNCH",
+   "d0": 0,
+   "d1": 0.4,
+   "text": "It all started on September fifth, nineteen seventy-seven, when a Titan rocket lifted off from Florida carrying Voyager One. Funny detail: its twin, Voyager Two, had actually launched sixteen days earlier. But Voyager One took a faster route, and soon passed it. Within a day, it had crossed the distance to the Moon. Light takes about one and a third seconds to make that trip. Remember that number, because soon, we will be measuring in hours. And this little spacecraft has a plan that nobody had ever tried before, a grand tour of the giant planets. The first stop is a monster.",
+   "queries": [
+    "Voyager 1 launch Titan IIIE Centaur",
+    "Kennedy Space Center launch complex 1977",
+    "Voyager 1 NASA JPL",
+    "Moon NASA Apollo"
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3
+    ],
+    [
+     "riser",
+     5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "label": "JUPITER",
+   "d0": 0.4,
+   "d1": 650,
+   "text": "In March of nineteen seventy-nine, Voyager One arrives at Jupiter. And it sees something that stops scientists cold. On Io, one of Jupiter's moons, there are volcanoes. Active ones. NASA counts at least eight erupting, flinging material far above the surface. It was the first time humans had ever seen active volcanoes on another world. Then there is the Great Red Spot, a storm bigger than our entire planet, spinning counterclockwise, and observed from Earth for centuries before anyone saw it up close. In a few days of flyby, Voyager One rewrote the textbooks. But here is the thing: Jupiter was only the warm-up.",
+   "queries": [
+    "Io Voyager 1 volcano",
+    "Jupiter Voyager 1 NASA",
+    "Great Red Spot Voyager",
+    "Io moon Galileo NASA",
+    "Jupiter Voyager 1 Great Red Spot"
+   ],
+   "sfx": [
+    [
+     "rumble",
+     1
+    ],
+    [
+     "boom",
+     12
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "label": "SATURN & TITAN",
+   "d0": 650,
+   "d1": 1430,
+   "text": "Next came Saturn, in November nineteen eighty. Voyager One discovered five new moons, and a brand new ring, called the G ring. And then it did something that changed its destiny. It swooped just four thousand miles from Titan, Saturn's largest moon, a world wrapped in an unbroken orange haze. That close pass used Saturn's gravity to bend the spacecraft's path upward, out of the flat plane where the planets orbit. It was a one-way ticket. No more planets. Voyager One was now headed for the great empty dark, with no engine able to turn it back. And its cameras had one last job.",
+   "queries": [
+    "Saturn Voyager 1 NASA",
+    "Titan Voyager 1 atmosphere",
+    "Saturn rings Voyager",
+    "Titan moon haze NASA",
+    "Saturn Voyager 1 1980"
+   ],
+   "sfx": [
+    [
+     "shimmer",
+     2
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s05",
+   "label": "",
+   "d0": 1430,
+   "d1": 1500,
+   "text": "If you are enjoying this journey, subscribe to Quriosa. Because we have barely started, and it only gets stranger from here.",
+   "queries": [
+    "Voyager 1 trajectory NASA",
+    "solar system planets NASA",
+    "Voyager spacecraft NASA JPL"
+   ],
+   "sfx": [
+    [
+     "ping",
+     0.3
+    ]
+   ],
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "label": "PALE BLUE DOT",
+   "d0": 1500,
+   "d1": 6000,
+   "text": "On February fourteenth, nineteen ninety, Voyager One was about six billion kilometers from home. Mission planners ordered one last shot. The spacecraft turned around, and took sixty pictures of the solar system, a family portrait. In one frame, Earth was there. Less than a single pixel. NASA says about zero point one two of one pixel, a speck of light caught in a sunbeam. Thirty-four minutes later, the cameras were powered off forever, to save energy. Every person who has ever lived, every war, every birthday, every song, was inside that tiny speck. And it took until May for all the data to reach Earth.",
+   "queries": [
+    "Pale Blue Dot Voyager 1",
+    "Solar System Portrait Earth as Pale Blue Dot",
+    "Family Portrait Voyager 1 mosaic",
+    "Earth Voyager NASA"
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     2
+    ],
+    [
+     "ping",
+     20
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s07",
+   "label": "LEAVING THE SUN'S BUBBLE",
+   "d0": 6000,
+   "d1": 18000,
+   "text": "The Sun does not just give us light. It blows a constant wind of charged particles, and that wind inflates a gigantic bubble around the whole solar system. The edge of that bubble is called the heliopause. In August twenty twelve, Voyager One crossed it. Scientists only worked it out later. Its plasma wave instrument picked up a rising hum from the thin gas outside, and a solar eruption in April twenty thirteen helped confirm it. For the first time, something humans built was floating in interstellar space. Between the stars. And it was still talking to us, which almost nobody expected, back in nineteen seventy-seven, when the mission was only planned for the giant planets.",
+   "queries": [
+    "heliosphere NASA IBEX",
+    "heliosphere diagram NASA",
+    "Voyager 1 interstellar space artist concept",
+    "solar wind Sun NASA",
+    "Sun NASA SDO"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "riser",
+     15
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s08",
+   "label": "DYING SLOWLY",
+   "d0": 18000,
+   "d1": 22000,
+   "text": "But Voyager One is running out of power. It runs on the heat from decaying plutonium, and that power source loses about four watts every year. Four watts is a tiny light bulb, disappearing a bit at a time. So engineers have been shutting parts down to keep the probe alive. In April twenty twenty-six, they turned off another science instrument. Out of ten, only two are still switched on. Every one that goes quiet is a window onto interstellar space that closes forever. Engineers are not trying to make Voyager better. They are trying to keep it alive for as long as possible.",
+   "queries": [
+    "Voyager 1 radioisotope thermoelectric generator",
+    "RTG NASA spacecraft",
+    "Voyager spacecraft instrument NASA",
+    "Deep Space Network NASA antenna"
+   ],
+   "sfx": [
+    [
+     "creak",
+     1
+    ],
+    [
+     "heartbeat",
+     8
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "label": "THE GIBBERISH CRISIS",
+   "d0": 22000,
+   "d1": 24800,
+   "text": "In November twenty twenty-three, Voyager One suddenly started sending nonsense. Just a repeating pattern, no useful data at all. For months, engineers could not understand it. The problem was a failed chip in the flight data system, and about three percent of its memory was corrupted. They could not replace it. They were more than fifteen billion miles away. So they split the damaged code into pieces, and tucked each one into spare memory space. Every command took about a day to arrive, and another day for the reply. On April twentieth, twenty twenty-four, it worked. Real data flowed for the first time in five months.",
+   "queries": [
+    "Deep Space Network Goldstone NASA",
+    "Deep Space Network Canberra",
+    "Voyager 1 NASA JPL engineers",
+    "Voyager control room JPL",
+    "Deep Space Network antenna"
+   ],
+   "sfx": [
+    [
+     "click",
+     1
+    ],
+    [
+     "ping",
+     14
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s09b",
+   "label": "SCALE OF A LIGHT-DAY",
+   "d0": 24800,
+   "d1": 24800,
+   "text": "Let's put that distance in perspective. Sunlight takes about eight minutes to reach Earth. To reach Pluto, roughly five hours. And a light-day is nearly five times farther than that. Picture the Sun as a single lamp. By the time Voyager One passed the planets, the lamp had faded to a bright star. Now it is just one of the brighter points in a black sky. Nothing has ever been this far away and still answered. The signal that carries Voyager One's heartbeat is weaker than almost anything we can build. Huge dish antennas on Earth, in California, Spain and Australia, have to listen very carefully to hear it. And somehow, they still hear it. Every single day. That faint whisper is exactly how we know the next number is real.",
+   "queries": [
+    "Deep Space Network Goldstone antenna",
+    "Deep Space Network Madrid antenna",
+    "Deep Space Network Canberra antenna",
+    "Sun NASA SDO",
+    "solar system scale NASA"
+   ],
+   "sfx": [
+    [
+     "ping",
+     3
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s10",
+   "label": "ONE LIGHT-DAY",
+   "d0": 24800,
+   "d1": 25900,
+   "text": "Which brings us back to November eighteenth, twenty twenty-six. At that moment, Voyager One was twenty-five point nine billion kilometers away. That is sixteen billion miles. It is moving at about seventeen kilometers every second. Every second. And in the twenty-three or so hours a signal takes to reach us, it covers about one point four million kilometers more. NASA says Voyager Two should reach one light-day in November twenty thirty-five. Think about what this means. If we ask Voyager One a question today, we will not hear the reply for two full days. Our farthest machine is also our slowest conversation.",
+   "queries": [
+    "Voyager 1 NASA",
+    "Deep Space Network antenna Canberra",
+    "Voyager spacecraft artist concept",
+    "Milky Way NASA",
+    "Voyager 1 trajectory NASA"
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3
+    ],
+    [
+     "drone",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s11",
+   "label": "WHAT COMES NEXT",
+   "d0": 25900,
+   "d1": 26000,
+   "text": "So where is it going? Not toward anything we know. Voyager One will not reach the Oort cloud, the icy shell of comets around the Sun, for about three hundred years. And it will take roughly thirty thousand more years to cross it. In about forty thousand years, it will pass within roughly one point seven light-years of a faint red dwarf star called Gliese four forty-five. Long after every language we speak today has changed. Long after our cities. And that is exactly why Voyager One was not sent out empty. Now, the thing I promised. The message.",
+   "queries": [
+    "Oort cloud NASA",
+    "comet NASA",
+    "red dwarf star artist concept",
+    "Milky Way galaxy NASA",
+    "Gliese 445 star"
+   ],
+   "sfx": [
+    [
+     "riser",
+     1
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s12",
+   "label": "THE MESSAGE",
+   "d0": 26000,
+   "d1": 26000,
+   "text": "Bolted to the side of Voyager One is a twelve-inch gold-plated copper record, with a cartridge and needle, and instructions drawn on the cover. A committee chaired by Carl Sagan chose what went on it. Greetings in fifty-five languages. Ninety minutes of music. Sounds of Earth, including whales. And a collection of pictures showing life on our planet. Nobody expects anyone to ever play it. Sagan himself said space is so empty there is essentially no chance of Voyager entering another star's planetary system. But we sent it anyway. A hello, with no one to hear it. And honestly, that might be the most human thing ever built. This next video goes even further out, into the dark between galaxies.",
+   "queries": [
+    "Voyager Golden Record",
+    "Voyager Golden Record cover",
+    "Voyager golden record instructions",
+    "Voyager spacecraft golden record",
+    "Carl Sagan NASA"
+   ],
+   "sfx": [
+    [
+     "shimmer",
+     1
+    ],
+    [
+     "ping",
+     30
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive",
+   "text": "A spacecraft from nineteen seventy-seven just did something no human-made object has ever done. Voyager One is now one light-day from Earth. That is twenty-five point nine billion kilometers. If you sent it a message by radio, you would wait about twenty-four hours just for it to arrive, and another day for the reply. It is moving at seventeen kilometers every second, and it is still working, nearly fifty years after launch. And its twin, Voyager Two, will not get there until twenty thirty-five. Our farthest machine is also our slowest conversation. Follow for more.",
+   "source_segs": [
+    "s10",
+    "s01"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "hits": [
+    [
+     "boom",
+     "twenty-five"
+    ]
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Earth Was Less Than One Pixel in This Photo",
+   "text": "In nineteen ninety, the Voyager One probe turned its camera back toward home. It was about six billion kilometers away. And Earth did not even fill a single pixel. NASA says about zero point one two of one pixel. Just a speck of light caught in a sunbeam. Everyone who has ever lived was inside that speck. Thirty-four minutes later, the cameras were turned off for good, to save power. They have never taken another picture. Voyager One is still flying, but it will never look back again. Follow for more.",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "hits": []
+  },
+  {
+   "id": "sh3",
+   "title": "NASA Fixed Voyager 1 From 15 Billion Miles Away",
+   "text": "In twenty twenty-three, Voyager One started sending pure nonsense. A chip had failed, and about three percent of its memory was corrupted. The spacecraft was more than fifteen billion miles away, so nobody could replace it. Engineers did something wild. They split the broken code into pieces, and hid each piece in spare memory. Every command took about a day to arrive. In April twenty twenty-four, it worked. Real data came back for the first time in five months, from a computer built in the nineteen seventies. Follow for more.",
+   "source_segs": [
+    "s09",
+    "s08"
+   ],
+   "music": "Investigations.mp3",
+   "hits": []
+  }
+ ]
+}
