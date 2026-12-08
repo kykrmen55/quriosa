@@ -112,6 +112,11 @@ Write `episodes/$EP/upload.json`:
   if the slot is taken (see `state/uploads.json`), use the next free day.
 - Title: ≤ 60 chars, curiosity + clarity, one emotional word, no clickbait lies. Write 3 options in
   `script.json` → `title_options`, use the best.
+- **Affiliate (only if `state/affiliate.json` exists, e.g. {"amazon_us_tag": "quriosa-20"}):** pick 1–2 products
+  that genuinely fit the topic (telescope, book, documentary, model kit, kids' science set – nothing medical,
+  financial or weapons). Link `https://www.amazon.com/s?k=<url-encoded search>&tag=<tag>` (search links never
+  break). Put them after "Watch next" as "🛒 Gear from this video:" and end the description with:
+  "As an Amazon Associate I earn from qualifying purchases." Never in Shorts, never fake claims ("I use this").
 - Description: add "▶ Watch next:" with the two `next_videos` links (https://youtu.be/ID) right after the hook.
 - Description: 2-sentence hook, chapters (`00:00 …` from the real timeline – `python engine/chapters.py $EP`),
   "Subscribe to Quriosa…", sources, music credit block (exact CC BY text), "Images: public domain (…)".
