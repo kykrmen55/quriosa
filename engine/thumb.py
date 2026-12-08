@@ -1,0 +1,100 @@
+"""Thumbnail 1280x720 from script.json "thumbnail" block.
+
+    python engine/thumb.py [EP]   -> episodes/<EP>/thumbnail.png
+
+"thumbnail": {
+  "image": "img/s04/02.jpg",          # strongest, clearest image (one subject, high contrast)
+  "headline": "NOTHING SHOULD LIVE HERE",   # 2-5 words, never repeat the title
+  "highlight": "LIVE",                 # word(s) painted yellow
+  "badge": "11 KM DOWN",               # optional red tag
+  "side": "left"                       # where the text goes (subject on the other side)
+}
+"""
+import sys
+
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+
+from common import ASSETS, ep_dir, load_script
+
+W, H = 1280, 720
+YEL = (255, 210, 58)
+
+
+def F(size, cond=False):
+    return ImageFont.truetype(str(ASSETS / "fonts" / ("BarlowCondensed-Bold.ttf" if cond else "Barlow-Bold.ttf")), size)
+
+
+def cover(path):
+    im = Image.open(path).convert("RGB")
+    s = max(W / im.width, H / im.height)
+    im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
+    x, y = (im.width - W) // 2, (im.height - H) // 2
+    return im.crop((x, y, x + W, y + H))
+
+
+def wrap(d, words, f, maxw):
+    lines, cur = [], []
+    for w in words:
+        if cur and d.textlength(" ".join(cur + [w]), font=f) > maxw:
+            lines.append(cur); cur = [w]
+        else:
+            cur.append(w)
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def main():
+    ep = ep_dir(sys.argv[1] if len(sys.argv) > 1 else None)
+    sc = load_script(ep)
+    th = sc.get("thumbnail") or {}
+    img = th.get("image")
+    if not img:
+        sid = sc["segments"][min(1, len(sc["segments"]) - 1)]["id"]
+        img = f"img/{sid}/00.jpg"
+    im = cover(ep / img)
+    im = ImageEnhance.Contrast(im).enhance(1.25)
+    im = ImageEnhance.Color(im).enhance(1.25)
+    side = th.get("side", "left")
+    # dark gradient behind the text side
+    grad = Image.new("L", (W, H))
+    gd = ImageDraw.Draw(grad)
+    for x in range(W):
+        p = x / W if side == "left" else 1 - x / W
+        gd.line((x, 0, x, H), fill=int(235 * max(0, 1 - p * 1.6)))
+    im = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), im, grad)
+    d = ImageDraw.Draw(im)
+    words = th.get("headline", sc.get("title", "")).upper().split()
+    hl = set(th.get("highlight", "").upper().split())
+    size = 150
+    while size > 60:
+        f = F(size, cond=True)
+        lines = wrap(d, words, f, W * 0.56)
+        if len(lines) <= 3 and len(lines) * size * 0.98 < H * 0.78:
+            break
+        size -= 6
+    x0 = 48 if side == "left" else W - 48 - W * 0.56
+    y = (H - len(lines) * size * 0.98) / 2 - 10
+    for ln in lines:
+        x = x0
+        for w in ln:
+            col = YEL if w.strip(".,!?") in hl else (255, 255, 255)
+            d.text((x + 5, y + 7), w, font=f, fill=(0, 0, 0))
+            d.text((x, y), w, font=f, fill=col, stroke_width=7, stroke_fill=(0, 0, 0))
+            x += d.textlength(w + " ", font=f)
+        y += size * 0.98
+    if th.get("badge"):
+        bf = F(46)
+        bt = th["badge"].upper()
+        bw = d.textlength(bt, font=bf)
+        bx = x0
+        by = y + 10 if y + 80 < H else H - 90
+        d.rounded_rectangle((bx, by, bx + bw + 36, by + 66), 10, fill=(225, 30, 30))
+        d.text((bx + 18, by + 6), bt, font=bf, fill=(255, 255, 255))
+    d.text((W - 150, H - 46), "QURIOSA", font=F(26), fill=(230, 230, 230), stroke_width=2, stroke_fill=(0, 0, 0))
+    im.save(ep / "thumbnail.png")
+    print("thumbnail", ep / "thumbnail.png")
+
+
+if __name__ == "__main__":
+    main()

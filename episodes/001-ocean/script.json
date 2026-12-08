@@ -1,0 +1,651 @@
+{
+ "id": "001-ocean",
+ "topic": "deep ocean descent",
+ "grade": "depth",
+ "hud": {
+  "label": "DEPTH",
+  "unit": "m",
+  "max": 10935,
+  "marks": [
+   200,
+   1000,
+   4000,
+   6000,
+   10935
+  ]
+ },
+ "outro_text": "THE DEEPEST THINGS ARE STILL OUT THERE",
+ "segments": [
+  {
+   "id": "s01",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Right now, about eleven kilometers below the surface of the Pacific, it is completely dark, near freezing, and the water is pressing down with the weight of eight tons on every square inch. And something is living there. Today we're going to sink, all the way down, and see what's waiting at every depth. And when we reach the very bottom, I'll show you the one thing scientists found there that nobody expected. And it's not an animal.",
+   "queries": [
+    "anglerfish deep sea",
+    "bioluminescence deep sea NOAA",
+    "deep sea fish NOAA Okeanos"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "ping",
+     9.0
+    ],
+    [
+     "splash",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "there",
+     1.1
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "label": "SUNLIGHT ZONE",
+   "d0": 0,
+   "d1": 200,
+   "text": "This is the part of the ocean we all know. Sunlight, coral, turtles, sharks. It's where almost all of the ocean's plant life grows. And it's only the top two hundred meters. Here's the strange part. We have mapped the surface of Mars in more detail than the floor of our own ocean. Only about a quarter of the seafloor has been mapped in high resolution. The rest? We've basically never looked. So, let's keep going.",
+   "queries": [
+    "coral reef NOAA",
+    "green sea turtle underwater",
+    "sunlight underwater ocean surface",
+    "reef shark underwater NOAA"
+   ],
+   "sfx": [
+    [
+     "bubbles",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "label": "TWILIGHT ZONE",
+   "d0": 200,
+   "d1": 600,
+   "text": "At two hundred meters, the light starts to die. By a thousand, it's gone. But every single night, something incredible happens here. Billions of animals, fish, squid, tiny shrimp, swim up from the darkness to feed near the surface, and then sink back down before sunrise. It's the largest migration on the planet. It happens every night. And almost nobody has ever heard of it. Down here, animals have learned to make their own light. In one major study off California, about three out of every four animals that scientists filmed could glow.",
+   "queries": [
+    "siphonophore NOAA",
+    "comb jelly ctenophore",
+    "lanternfish",
+    "deep sea jellyfish NOAA",
+    "bioluminescent"
+   ],
+   "sfx": [
+    [
+     "shimmer",
+     2
+    ],
+    [
+     "shimmer",
+     14
+    ],
+    [
+     "shimmer",
+     28
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s03b",
+   "label": "BARRELEYE",
+   "d0": 600,
+   "d1": 800,
+   "text": "And then there's this. Meet the barreleye. Its head is completely transparent, like the cockpit of a fighter jet. Those two dark spots on the front that look like eyes? They're not eyes. They're its nostrils. The real eyes are the two green domes inside its head. And they can rotate, so the fish can look straight up, through its own see-through skull, hunting for the silhouettes of prey above.",
+   "queries": [
+    "Macropinna microstoma barreleye",
+    "Opisthoproctidae",
+    "deep sea fish transparent"
+   ],
+   "sfx": [
+    [
+     "shimmer",
+     1.0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "bad": [
+    2
+   ]
+  },
+  {
+   "id": "s03c",
+   "label": "VAMPIRE SQUID",
+   "d0": 800,
+   "d1": 1000,
+   "text": "A little deeper lives an animal with one of the most terrifying names in science. Vampyroteuthis infernalis. Literally, the vampire squid from hell. It has red eyes, a black cape of webbed arms, and when it feels threatened, it pulls that cape over its own body, turning itself inside out. But here's the twist. It's not actually a squid. And it doesn't drink blood. It survives by catching the dead, drifting particles falling from above, and wrapping them in mucus. The vampire from hell eats snow.",
+   "queries": [
+    "Vampyroteuthis infernalis",
+    "vampire squid"
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "hell",
+     0.7
+    ]
+   ],
+   "pause_fx": null
+  },
+  {
+   "id": "s04",
+   "label": "MIDNIGHT ZONE",
+   "d0": 1000,
+   "d1": 3000,
+   "text": "Welcome to the midnight zone. No sunlight has ever reached this water. The temperature is just a few degrees above freezing. This is where the anglerfish lives, the one with the glowing lure dangling in front of its face. Anything curious enough to swim toward the light becomes dinner. But it gets stranger. In some anglerfish species, the male is tiny. When he finds a female, he bites onto her, and never lets go. Over time, his body literally fuses with hers, until he is little more than a part of her. Somewhere around here, sperm whales come hunting. They dive more than two kilometers deep, holding their breath for over an hour. And some come back covered in circular scars, from the suckers of giant squid. For centuries, the giant squid was a legend. Nobody had ever filmed one alive in the deep, until two thousand twelve.",
+   "queries": [
+    "anglerfish",
+    "Melanocetus",
+    "fangtooth fish",
+    "sperm whale diving",
+    "sperm whale underwater",
+    "giant squid Architeuthis"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "whale",
+     34
+    ],
+    [
+     "boom",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s05",
+   "label": "",
+   "d0": 3000,
+   "d1": 3000,
+   "text": "If you're still with me this deep, you're my kind of person. Hit subscribe, because we're not even halfway down.",
+   "queries": [
+    "deep sea NOAA Okeanos remotely operated vehicle"
+   ],
+   "sfx": [
+    [
+     "click",
+     2.0
+    ]
+   ],
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "label": "TITANIC",
+   "d0": 3000,
+   "d1": 4000,
+   "text": "At three thousand eight hundred meters, we pass the wreck of the Titanic. The pressure here is around three hundred and eighty times what you feel right now. And not far from depths like this, in nineteen seventy seven, scientists found something that changed biology forever. Underwater chimneys, pumping out black, superheated water, over three hundred and fifty degrees Celsius. And all around them, life. Giant tube worms taller than a person. Blind crabs. Clams the size of dinner plates. None of it runs on sunlight. It runs on chemicals coming out of the Earth itself. Which means life might not need a sun at all. And that's exactly why scientists now think oceans hidden under the ice of moons like Europa could be hiding life too.",
+   "queries": [
+    "Titanic wreck bow",
+    "black smoker hydrothermal vent",
+    "Riftia tube worms",
+    "hydrothermal vent NOAA",
+    "Europa moon Galileo"
+   ],
+   "sfx": [
+    [
+     "creak",
+     1
+    ],
+    [
+     "vent",
+     14
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "label": "THE ABYSS",
+   "d0": 4000,
+   "d1": 6000,
+   "text": "Now we enter the abyss. It covers more of Earth's surface than all the continents combined. It's snowing here. Constantly. Not real snow. Marine snow. Dead plankton, waste, tiny bits of life drifting down from above. For most animals here, that's the only food they will ever get. So when something big dies, like a whale, and sinks, it's a feast that can feed an entire community for decades. And down here, some animals get strangely huge. Giant isopods, basically pill bugs, can grow to around half a meter long. And here's one more. The Greenland shark, which cruises cold, deep water, may live for around four hundred years. Some sharks alive today could have been swimming when Shakespeare was writing.",
+   "queries": [
+    "abyssal plain seafloor NOAA",
+    "whale fall",
+    "giant isopod Bathynomus",
+    "Greenland shark",
+    "sea cucumber deep sea NOAA"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "heartbeat",
+     "last12"
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "bad": [
+    1,
+    2,
+    3,
+    11
+   ]
+  },
+  {
+   "id": "s08",
+   "label": "1997 · THE BLOOP",
+   "d0": 6000,
+   "d1": 6000,
+   "text": "In nineteen ninety seven, underwater microphones picked up a sound so loud, it was detected by sensors more than five thousand kilometers apart. It was ultra low frequency, rising, and nothing anyone had recorded before. The scientists named it, the Bloop. For years, people wondered if it was some gigantic, unknown animal. The real answer turned out to be just as wild. It was most likely an icequake. A massive iceberg, cracking and breaking apart near Antarctica. But the fact that it took years to figure out tells you everything. Down here, even the sounds are a mystery.",
+   "queries": [
+    "iceberg Antarctica",
+    "Antarctic ice shelf calving",
+    "hydrophone NOAA",
+    "Antarctica ice NOAA"
+   ],
+   "sfx": [
+    [
+     "bloop",
+     12.5
+    ],
+    [
+     "rumble",
+     30
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "Bloop",
+     4.8
+    ]
+   ],
+   "bad": [
+    14
+   ],
+   "music": [
+    "Unseen_Horrors.mp3",
+    8.0
+   ],
+   "sub": "THE SOUND NOBODY COULD EXPLAIN",
+   "pause_visual": "wave",
+   "pause_fx": "bloop",
+   "pause_caption": "◉ REC  ·  PACIFIC HYDROPHONE ARRAY  ·  1997"
+  },
+  {
+   "id": "s09",
+   "label": "HADAL ZONE",
+   "d0": 6000,
+   "d1": 9000,
+   "text": "Below six thousand meters, we enter the hadal zone, named after Hades, the Greek underworld. These are the trenches. Deep cracks in the ocean floor. The deepest point on Earth is here. Challenger Deep, in the Mariana Trench. Nearly eleven kilometers down. If you dropped Mount Everest into it, its peak would still be about two kilometers underwater. And yet, life. The dumbo octopus, flapping its little ear-like fins, has been filmed nearly seven kilometers down. And the deepest fish ever recorded, a ghostly snailfish, was filmed at over eight thousand three hundred meters. Only a few dozen people in all of history have made it all the way to the bottom.",
+   "queries": [
+    "Mariana Trench map",
+    "Grimpoteuthis dumbo octopus",
+    "snailfish deep sea",
+    "Mount Everest",
+    "hadal zone NOAA"
+   ],
+   "sfx": [
+    [
+     "creak",
+     3
+    ],
+    [
+     "creak",
+     25
+    ],
+    [
+     "drone",
+     0
+    ]
+   ],
+   "bad": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s09b",
+   "label": "1960 · TRIESTE",
+   "d0": 9000,
+   "d1": 10935,
+   "text": "The first two people to make it were Jacques Piccard and Don Walsh, in nineteen sixty, inside a steel sphere hanging underneath a giant float filled with gasoline. At around nine thousand meters, there was a loud bang. One of the outer windows had cracked. They kept going anyway. Nearly five hours down. Twenty minutes at the bottom. Then they left. And no human went back down there for more than fifty years.",
+   "queries": [
+    "Bathyscaphe Trieste",
+    "Trieste bathyscaphe 1960 Piccard Walsh",
+    "Trieste sphere Navy museum"
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ],
+    [
+     "boom",
+     9.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "label": "CHALLENGER DEEP",
+   "d0": 10935,
+   "d1": 10935,
+   "text": "So what did we find here, at the deepest point on the planet? In twenty eighteen, scientists going through a database of deep sea dives confirmed it. At almost eleven kilometers down, a plastic bag. Even in the trenches, tiny crustaceans have been found with plastic fibers inside their bodies. The deepest, darkest place on Earth. A place almost no human has ever seen. And we got there first anyway. We've explored less of our ocean than the surface of the Moon. Which means the strangest things down there, probably haven't been found yet. If you want to see what's even further out, this next video goes the other way. To the edge of the universe.",
+   "queries": [
+    "plastic bag underwater ocean pollution",
+    "amphipod deep sea",
+    "marine debris NOAA",
+    "Moon surface Apollo"
+   ],
+   "sfx": [],
+   "pauses": [
+    [
+     "bag",
+     2.0
+    ]
+   ],
+   "bad": [
+    1
+   ],
+   "pause_music": 0.05
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Anglerfish Male Literally Melts Into the Female",
+   "text": "This fish has the most disturbing love life on Earth. Deep in the midnight zone, the female anglerfish hunts with a glowing lure on her head. But the male? He's tiny. Sometimes, ten times smaller. And when he finally finds a female in all that darkness, he bites onto her body, and never lets go. Over time, his skin fuses with hers. Their blood vessels join. His eyes and organs waste away, until he is basically just a part of her body. And one female can carry several males at the same time. Love, in the deep sea, is permanent. Follow for more of the ocean's strangest secrets.",
+   "source_segs": [
+    "s04",
+    "s01"
+   ],
+   "picks": [
+    [
+     "s04",
+     2
+    ],
+    [
+     "s04",
+     1
+    ],
+    [
+     "s04",
+     3
+    ],
+    [
+     "s01",
+     4
+    ],
+    [
+     "s04",
+     6
+    ],
+    [
+     "s04",
+     4
+    ],
+    [
+     "s04",
+     0
+    ],
+    [
+     "s04",
+     7
+    ],
+    [
+     "s01",
+     5
+    ],
+    [
+     "s04",
+     5
+    ],
+    [
+     "s04",
+     8
+    ],
+    [
+     "s01",
+     6
+    ],
+    [
+     "s04",
+     9
+    ],
+    [
+     "s01",
+     7
+    ],
+    [
+     "s01",
+     0
+    ],
+    [
+     "s01",
+     3
+    ]
+   ],
+   "music": "Dark_Fog.mp3",
+   "hits": []
+  },
+  {
+   "id": "sh2",
+   "title": "The Sound From the Ocean Nobody Could Explain",
+   "text": "In nineteen ninety seven, the ocean made a sound nobody could explain. Underwater microphones in the Pacific picked up something so loud, sensors more than five thousand kilometers apart heard it. Ultra low frequency. Rising. Nothing like anything recorded before. Scientists called it, the Bloop. And for years, people wondered if it came from some gigantic animal we had never seen. The real answer? Almost as wild. It was most likely an icequake. An iceberg so massive, that when it cracked apart near Antarctica, the whole ocean heard it. Follow for more.",
+   "source_segs": [
+    "s08",
+    "s07"
+   ],
+   "picks": [
+    [
+     "s08",
+     8
+    ],
+    [
+     "s08",
+     10
+    ],
+    [
+     "s01",
+     9
+    ],
+    [
+     "s01",
+     12
+    ],
+    [
+     "s01",
+     13
+    ],
+    [
+     "s07",
+     12
+    ],
+    [
+     "s07",
+     13
+    ],
+    [
+     "s08",
+     0
+    ],
+    [
+     "s08",
+     1
+    ],
+    [
+     "s08",
+     6
+    ],
+    [
+     "s08",
+     11
+    ],
+    [
+     "s08",
+     3
+    ],
+    [
+     "s08",
+     2
+    ],
+    [
+     "s08",
+     13
+    ],
+    [
+     "s08",
+     7
+    ],
+    [
+     "s08",
+     4
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "hits": [
+    [
+     "Bloop",
+     "bloop"
+    ]
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "What They Found at the Bottom of the Mariana Trench",
+   "text": "This is the deepest point on Earth. Challenger Deep. Almost eleven kilometers down. You could drop Mount Everest in here, and its peak would still be two kilometers underwater. Only a few dozen people in history have ever been to the bottom. It's pitch black. The pressure is like eight tons on every square inch. So what did scientists find down there? A plastic bag. Confirmed in twenty eighteen, at almost eleven kilometers deep. The most remote place on the planet, and we got there first anyway. Follow for more.",
+   "source_segs": [
+    "s10",
+    "s09"
+   ],
+   "picks": [
+    [
+     "s09",
+     0
+    ],
+    [
+     "s09",
+     3
+    ],
+    [
+     "s01",
+     12
+    ],
+    [
+     "s09",
+     5
+    ],
+    [
+     "s09",
+     8
+    ],
+    [
+     "s09",
+     10
+    ],
+    [
+     "s01",
+     13
+    ],
+    [
+     "s10",
+     0
+    ],
+    [
+     "s10",
+     4
+    ],
+    [
+     "s10",
+     5
+    ],
+    [
+     "s10",
+     6
+    ],
+    [
+     "s10",
+     3
+    ],
+    [
+     "s10",
+     2
+    ],
+    [
+     "s09",
+     13
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "hits": [
+    [
+     "bag",
+     "boom"
+    ]
+   ]
+  }
+ ],
+ "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+ "thumbnail": {
+  "image": "img/s04/02.jpg",
+  "headline": "NOTHING SHOULD LIVE HERE",
+  "highlight": "LIVE",
+  "badge": "11 KM DOWN",
+  "side": "left"
+ }
+}

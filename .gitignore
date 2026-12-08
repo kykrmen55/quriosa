@@ -1,0 +1,8 @@
+secrets/
+episodes/*/tts/
+episodes/*/img/
+episodes/*/out/
+episodes/*/tmp/
+episodes/*/qa/
+__pycache__/
+*.pyc

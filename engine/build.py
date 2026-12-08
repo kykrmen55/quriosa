@@ -1,0 +1,591 @@
+"""Render an episode's long video (1920x1080) or a Short (1080x1920) from episodes/<EP>/script.json.
+
+    python engine/build.py main [EP]              -> episodes/<EP>/out/main.mp4 (+ main.srt)
+    python engine/build.py short sh1 [EP]         -> episodes/<EP>/out/short_sh1.mp4
+    env: PREVIEW_S=40 (render only first N s, adds _preview), WORKERS (default = CPU count)
+
+script.json (see RUNBOOK.md for the full schema) drives everything: segments with narration,
+Commons image queries, sfx cues, dramatic pauses, title cards, music changes, optional HUD counter.
+"""
+import math, os, re, subprocess, sys, wave
+from multiprocessing import Pool
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+from common import ASSETS, ep_dir, load_script, jload
+
+FPS = 30
+SR = 48000
+YEL = (255, 210, 58)
+FONTS = {"Bold": "Barlow-Bold.ttf", "SemiBold": "Barlow-SemiBold.ttf", "Bold Condensed": "BarlowCondensed-Bold.ttf"}
+_fc = {}
+SFX_GAIN = dict(drone=.10, ping=.22, splash=.25, whoosh=.13, bubbles=.15, shimmer=.10, boom=.28, whale=.18,
+                creak=.16, vent=.12, heartbeat=.18, bloop=.7, rumble=.25, click=.3, riser=.15)
+DEFAULT_MUSIC = "Lightless_Dawn.mp3"
+
+
+def font(size, var="Bold"):
+    k = (size, var)
+    if k not in _fc:
+        _fc[k] = ImageFont.truetype(str(ASSETS / "fonts" / FONTS.get(var, FONTS["Bold"])), size)
+    return _fc[k]
+
+
+# ---------------------------------------------------------------- episode context (loaded per process)
+class EP:
+    dir = None
+    sc = None
+    tim = None
+    cred = None       # filtered (bad images removed)
+    cred_all = None   # unfiltered, index-stable (used by Short "picks")
+
+
+def load_ep(arg=None):
+    EP.dir = ep_dir(arg)
+    EP.sc = load_script(EP.dir)
+    EP.tim = jload(EP.dir / "tts" / "timing.json", {})
+    EP.cred_all = jload(EP.dir / "credits_images.json", {})
+    EP.cred = {}
+    bad = {s["id"]: set(s.get("bad", [])) for s in EP.sc["segments"]}
+    for k, v in EP.cred_all.items():
+        EP.cred[k] = [it for i, it in enumerate(v) if i not in bad.get(k, set())]
+    (EP.dir / "out").mkdir(exist_ok=True)
+    (EP.dir / "tmp").mkdir(exist_ok=True)
+
+
+def efile(rel):
+    return EP.dir / rel
+
+
+# ---------------------------------------------------------------- timeline
+def norm(w):
+    return re.sub(r"[^a-z0-9']", "", w.lower())
+
+
+def build_timeline(segs, lead_first=1.2, lead=0.25, gap=0.5, outro=8.0):
+    tl, t = [], 0.0
+    for i, s in enumerate(segs):
+        tm = EP.tim[s["id"]]
+        words = tm["words"]
+        toks = s["text"].split()
+        cuts = []
+        for pw, sec in s.get("pauses", []):
+            for w in words:
+                if norm(w["w"]) == norm(pw):
+                    cuts.append((w["e"] + 0.05, float(sec)))
+                    break
+        n0 = t + (lead_first if i == 0 else lead)
+        chunks, src, shift = [], 0.0, 0.0
+        for c, sec in sorted(cuts):
+            chunks.append((src, c, n0 + src + shift))
+            shift += sec
+            src = c
+        chunks.append((src, tm["dur"], n0 + src + shift))
+
+        def g(x, chunks=chunks):
+            for a, b_, d in chunks:
+                if x <= b_ + 1e-6:
+                    return d + (x - a)
+            return chunks[-1][2] + (x - chunks[-1][0])
+        gw = []
+        for wi, w in enumerate(words):
+            tok = toks[wi] if len(words) == len(toks) else w["w"]
+            gw.append(dict(w=w["w"], tok=tok, s=g(w["s"]), e=g(w["e"])))
+        nend = g(tm["dur"])
+        end = nend + gap
+        tl.append(dict(seg=s, start=t, nstart=n0, nend=nend, end=end, chunks=chunks, words=gw,
+                       pauses=[(g(c), sec) for c, sec in cuts]))
+        t = end
+    return tl, t + outro
+
+
+# ---------------------------------------------------------------- images / shots
+def seg_images(sid, fallback):
+    files = [efile(it["file"]) for it in EP.cred.get(sid, []) if efile(it["file"]).exists()]
+    for f in fallback:
+        if len(files) >= 3:
+            break
+        files += [efile(it["file"]) for it in EP.cred.get(f, []) if efile(it["file"]).exists()]
+    return files
+
+
+def make_shots(tl, total, shot_len=3.3):
+    shots, ids, k = [], [x["seg"]["id"] for x in tl], 0
+    for i, x in enumerate(tl):
+        fb = [ids[j] for j in (i - 1, i + 1, i - 2, i + 2) if 0 <= j < len(ids)]
+        imgs = seg_images(x["seg"]["id"], fb)
+        a, b_ = x["start"], (x["end"] if i < len(tl) - 1 else total)
+        n = max(1, round((b_ - a) / shot_len))
+        for j in range(n):
+            rep = j // max(1, len(imgs))
+            shots.append(dict(a=a + (b_ - a) * j / n, b=a + (b_ - a) * (j + 1) / n,
+                              img=imgs[j % len(imgs)] if imgs else None, mirror=(rep % 2 == 1), motion=k % 4, seg=i))
+            k += 1
+    return shots
+
+
+_icache = {}
+
+
+def load_cover(path, mirror, W, H, over=1.22):
+    key = (str(path), mirror, W, H)
+    if key in _icache:
+        return _icache[key]
+    if path is None:
+        im = Image.new("RGB", (int(W * over), int(H * over)), (8, 12, 22))
+    else:
+        try:
+            im = Image.open(path).convert("RGB")
+        except Exception:
+            im = Image.new("RGB", (int(W * over), int(H * over)), (8, 12, 22))
+        if mirror:
+            im = im.transpose(Image.FLIP_LEFT_RIGHT)
+        sc = max(W * over / im.width, H * over / im.height)
+        im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.LANCZOS)
+    if len(_icache) > 6:
+        _icache.pop(next(iter(_icache)))
+    _icache[key] = im
+    return im
+
+
+def shot_frame(sh, t, W, H):
+    im = load_cover(sh["img"], sh["mirror"], W, H)
+    p = (t - sh["a"]) / max(1e-6, sh["b"] - sh["a"])
+    p = 0.5 - 0.5 * math.cos(math.pi * min(1, max(0, p)))
+    m = sh["motion"]
+    z = (1.0 + 0.14 * p) if m in (0, 2) else (1.14 - 0.14 * p)
+    cw, ch = min(im.width / z / 1.22, im.width), min(im.height / z / 1.22, im.height)
+    if cw / ch > W / H:
+        cw = ch * W / H
+    else:
+        ch = cw * H / W
+    fx = 0.2 + 0.6 * p if m == 2 else (0.8 - 0.6 * p if m == 3 else 0.5)
+    x0, y0 = (im.width - cw) * fx, (im.height - ch) * 0.45
+    return im.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+
+
+# ---------------------------------------------------------------- look
+def hud_at(tl, t):
+    for x in tl:
+        s = x["seg"]
+        if t <= x["end"]:
+            p = max(0, min(1, (t - x["start"]) / max(1e-6, x["end"] - x["start"])))
+            p = p * p * (3 - 2 * p)
+            return s["d0"] + (s["d1"] - s["d0"]) * p
+    return tl[-1]["seg"]["d1"]
+
+
+def vignette(W, H, strength=0.55):
+    yy, xx = np.mgrid[0:H, 0:W]
+    r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+    return (1 - strength * np.clip((r - 0.55) / 0.9, 0, 1) ** 1.6)[..., None].astype(np.float32)
+
+
+def grade(arr, vig, mode, k=0.0):
+    a = arr.astype(np.float32)
+    if mode == "depth":            # darker, bluer, less saturated the deeper we go (k 0..1)
+        lum = a.mean(axis=2, keepdims=True)
+        a = a * (1 - 0.35 * k) + lum * (0.35 * k)
+        a *= np.array([1 - 0.25 * k, 1 - 0.05 * k, 1 + 0.12 * k], dtype=np.float32) * (1.0 - 0.38 * k)
+    elif mode == "space":
+        a *= np.array([0.95, 0.98, 1.06], dtype=np.float32)
+    elif mode == "warm":           # history / archive feel
+        lum = a.mean(axis=2, keepdims=True)
+        a = a * 0.8 + lum * 0.2
+        a *= np.array([1.06, 1.0, 0.9], dtype=np.float32)
+    a = (a - 128) * 1.08 + 128
+    a *= vig
+    return np.clip(a, 0, 255).astype(np.uint8)
+
+
+# ---------------------------------------------------------------- captions
+def caption_chunks(tl, maxw=3):
+    out = []
+    for x in tl:
+        cur = []
+        for w in x["words"]:
+            cur.append(w)
+            if len(cur) >= maxw or re.search(r"[.,?!;:]$", w["tok"]):
+                out.append(cur)
+                cur = []
+        if cur:
+            out.append(cur)
+    res = []
+    for i, c in enumerate(out):
+        nxt = out[i + 1][0]["s"] if i + 1 < len(out) else c[-1]["e"] + 0.6
+        res.append(dict(words=c, a=c[0]["s"], b=min(nxt, c[-1]["e"] + 0.6)))
+    return res
+
+
+def draw_caption(d, cap, t, W, base, ycenter):
+    if not cap:
+        return
+    age = t - cap["a"]
+    size = int(base * (1.0 + 0.18 * max(0.0, 1 - age / 0.14)))
+    f = font(size)
+    words = [re.sub(r"[^\w'’,.?!%$-]", "", w["tok"]).upper() for w in cap["words"]]
+    sp = int(size * 0.28)
+    widths = [d.textlength(w, font=f) for w in words]
+    total = sum(widths) + sp * (len(words) - 1)
+    if total > W * 0.88:
+        size = int(size * W * 0.88 / total)
+        f = font(size)
+        widths = [d.textlength(w, font=f) for w in words]
+        sp = int(size * 0.28)
+        total = sum(widths) + sp * (len(words) - 1)
+    x, y = (W - total) / 2, ycenter - size / 2
+    for w, wd, wo in zip(words, widths, cap["words"]):
+        col = YEL if wo["s"] - 0.02 <= t < wo["e"] + 0.08 else (255, 255, 255)
+        d.text((x + size * 0.04, y + size * 0.07), w, font=f, fill=(0, 0, 0))
+        d.text((x, y), w, font=f, fill=col, stroke_width=max(4, size // 11), stroke_fill=(0, 0, 0))
+        x += wd + sp
+
+
+def write_srt(caps, path):
+    def ts(x):
+        h, r = divmod(max(0, x), 3600)
+        m, s = divmod(r, 60)
+        return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int((s % 1) * 1000):03d}"
+    lines = []
+    for i, c in enumerate(caps, 1):
+        lines += [str(i), f"{ts(c['a'])} --> {ts(c['b'])}", " ".join(w["tok"] for w in c["words"]), ""]
+    Path(path).write_text("\n".join(lines), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- overlays
+def text_center(d, txt, f, cx, y, fill, stroke=6, spacing=0):
+    w = d.textlength(txt, font=f) + spacing * (len(txt) - 1)
+    x = cx - w / 2
+    if spacing:
+        for ch in txt:
+            d.text((x, y), ch, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
+            x += d.textlength(ch, font=f) + spacing
+    else:
+        d.text((x, y), txt, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
+
+
+def fmt_hud(v, hud):
+    return f"{int(round(v)):,} {hud.get('unit', '')}".strip()
+
+
+def overlay_main(img, d, ctx, t, hv):
+    W, H, tl, hud = ctx["W"], ctx["H"], ctx["tl"], EP.sc["hud"]
+    if hud and 1.0 < t < ctx["total"] - 7.5:
+        mx = float(hud.get("max", 1)) or 1
+        d.text((70, 52), hud.get("label", "").upper(), font=font(26, "SemiBold"), fill=(170, 205, 230),
+               stroke_width=3, stroke_fill=(0, 0, 0))
+        d.text((68, 80), fmt_hud(hv, hud), font=font(64), fill=(255, 255, 255), stroke_width=5, stroke_fill=(0, 0, 0))
+        gx, gy0, gy1 = 40, 58, 420
+        d.line((gx, gy0, gx, gy1), fill=(200, 220, 235), width=3)
+        for mk in hud.get("marks", []):
+            yy = gy0 + (gy1 - gy0) * min(1, mk / mx)
+            d.line((gx - 7, yy, gx + 7, yy), fill=(200, 220, 235), width=2)
+        yy = gy0 + (gy1 - gy0) * max(0, min(1, hv / mx))
+        d.ellipse((gx - 9, yy - 9, gx + 9, yy + 9), fill=YEL, outline=(0, 0, 0), width=2)
+    for x in tl:   # chapter title card
+        s = x["seg"]
+        if s["label"] and not s.get("subscribe") and x["start"] <= t < x["start"] + 2.6:
+            age = t - x["start"]
+            al = min(1, age / 0.25, (2.6 - age) / 0.4)
+            ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            od = ImageDraw.Draw(ov)
+            sc = 1 + 0.04 * age
+            text_center(od, s["label"].upper(), font(int(118 * sc), "Bold Condensed"), W / 2, H * 0.30,
+                        (255, 255, 255, int(255 * al)), 7, spacing=int(10 * sc))
+            sub = s["sub"] or ((fmt_hud(s["d0"], hud) if s["d0"] == s["d1"] else
+                                f"{s['d0']:,} – {fmt_hud(s['d1'], hud)}") if hud else "")
+            if sub:
+                text_center(od, sub.upper(), font(48, "SemiBold"), W / 2, H * 0.30 + 150 * sc, YEL + (int(255 * al),), 4)
+            img.paste(Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB"))
+    for x in tl:   # subscribe button animation
+        if x["seg"].get("subscribe") and x["start"] <= t < x["end"] + 1.5:
+            ts = next((w["s"] for w in x["words"] if norm(w["w"]) == "subscribe"), x["nstart"] + 2)
+            slide = min(1, (t - x["start"]) / 0.35)
+            cx, cy = W / 2, H * 0.60 + (1 - slide) * 60
+            clicked = t >= ts + 0.25
+            txt = "SUBSCRIBED" if clicked else "SUBSCRIBE"
+            f = font(58)
+            tw = d.textlength(txt, font=f)
+            d.rounded_rectangle((cx - tw / 2 - 40, cy - 48, cx + tw / 2 + 40, cy + 48), 48,
+                                fill=(90, 90, 90) if clicked else (230, 33, 23), outline=(255, 255, 255), width=3)
+            d.text((cx - tw / 2, cy - 34), txt, font=f, fill=(255, 255, 255))
+            bx, by = cx + tw / 2 + 110, cy
+            d.ellipse((bx - 44, by - 44, bx + 44, by + 44), fill=(255, 255, 255))
+            d.pieslice((bx - 22, by - 28, bx + 22, by + 20), 180, 360, fill=(30, 30, 30))
+            d.rectangle((bx - 22, by - 5, bx + 22, by + 14), fill=(30, 30, 30))
+            d.ellipse((bx - 6, by + 14, bx + 6, by + 26), fill=(30, 30, 30))
+            ca = max(0, min(1, (t - (ts - 0.7)) / 0.6))
+            px, py = cx + 260 - 230 * ca, cy + 160 - 140 * ca
+            pr = 6 if ts + 0.1 < t < ts + 0.35 else 0
+            d.polygon([(px, py + pr), (px, py + 52 + pr), (px + 14, py + 40 + pr), (px + 26, py + 64 + pr),
+                       (px + 36, py + 59 + pr), (px + 24, py + 36 + pr), (px + 40, py + 36 + pr)],
+                      fill=(255, 255, 255), outline=(0, 0, 0))
+    for x in tl:   # waveform visual during a dramatic pause (e.g. a mystery sound)
+        if x["seg"].get("pause_visual") != "wave":
+            continue
+        for (pt, sec) in x["pauses"]:
+            if pt <= t < pt + sec:
+                age = t - pt
+                amp = math.sin(math.pi * age / sec) * 160
+                fr = (30 + 140 * (age / sec) ** 2) / 900
+                pts = [(i, H * 0.5 + amp * math.sin(i * fr + age * 9) * math.exp(-((i - W / 2) / (W * 0.35)) ** 2))
+                       for i in range(0, W + 1, 8)]
+                d.line(pts, fill=(120, 230, 255), width=5)
+                if x["seg"].get("pause_caption"):
+                    text_center(d, x["seg"]["pause_caption"], font(30, "SemiBold"), W / 2, H * 0.68, (200, 230, 255), 3)
+    if EP.sc["outro_text"] and t > ctx["total"] - 7.0:
+        al = min(1, (t - (ctx["total"] - 7.0)) / 0.8)
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        text_center(ImageDraw.Draw(ov), EP.sc["outro_text"].upper(), font(56), W / 2, H * 0.14,
+                    (255, 255, 255, int(255 * al)), 5)
+        img.paste(Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB"))
+    d.text((W - 170, H - 58), "QURIOSA", font=font(28, "SemiBold"), fill=(215, 215, 215), stroke_width=2, stroke_fill=(0, 0, 0))
+
+
+def overlay_short(img, d, ctx, t):
+    W, H = ctx["W"], ctx["H"]
+    if t < 3.2:
+        al = min(1, t / 0.2, (3.2 - t) / 0.4)
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        f = font(70)
+        words, lines, cur = ctx["short"]["title"].upper().split(), [], ""
+        for w in words:
+            if od.textlength(cur + " " + w, font=f) > W * 0.86 and cur:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = (cur + " " + w).strip()
+        lines.append(cur)
+        y = H * 0.16
+        for ln in lines:
+            text_center(od, ln, f, W / 2, y, (255, 255, 255, int(255 * al)), 6)
+            y += 84
+        img.paste(Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB"))
+    d.rectangle((0, H - 14, W * t / ctx["total"], H), fill=YEL)
+    d.text((W - 190, H - 96), "QURIOSA", font=font(30, "SemiBold"), fill=(215, 215, 215), stroke_width=2, stroke_fill=(0, 0, 0))
+
+
+# ---------------------------------------------------------------- setup + render
+def setup(mode, sid=None):
+    if mode == "main":
+        W, H = 1920, 1080
+        tl, total = build_timeline(EP.sc["segments"])
+        name, short = "main", None
+        shots = make_shots(tl, total)
+    else:
+        W, H = 1080, 1920
+        short = next(s for s in EP.sc["shorts"] if s["id"] == sid)
+        tl, total = build_timeline([dict(short, d0=0, d1=0, label="", pauses=short.get("pauses", []))],
+                                   lead_first=0.15, gap=0.3, outro=0.0)
+        name = f"short_{sid}"
+        imgs = []
+        for sg, ix in short.get("picks", []):
+            lst = EP.cred_all.get(sg, [])
+            if ix < len(lst) and efile(lst[ix]["file"]).exists():
+                imgs.append(efile(lst[ix]["file"]))
+        if len(imgs) < 6:
+            for s in short.get("source_segs", []):
+                imgs += [efile(it["file"]) for it in EP.cred.get(s, []) if efile(it["file"]).exists()
+                         and efile(it["file"]) not in imgs]
+        n = max(1, round(total / 2.4))
+        shots = [dict(a=total * j / n, b=total * (j + 1) / n, img=imgs[j % len(imgs)] if imgs else None,
+                      mirror=(j // max(1, len(imgs))) % 2 == 1, motion=[2, 3, 0, 1][j % 4], seg=0) for j in range(n)]
+    caps = caption_chunks(tl, maxw=3 if mode == "main" else 2)
+    return dict(W=W, H=H, tl=tl, total=total, shots=shots, caps=caps, name=name, short=short)
+
+
+def render_range(args):
+    mode, sid, f0, f1, part, ep = args
+    load_ep(ep)
+    ctx = setup(mode, sid)
+    W, H, tl, shots, caps = ctx["W"], ctx["H"], ctx["tl"], ctx["shots"], ctx["caps"]
+    vig = vignette(W, H)
+    hud = EP.sc["hud"]
+    gmode = EP.sc["grade"]
+    out = EP.dir / "tmp" / f"{ctx['name']}_part{part:02d}.mp4"
+    pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("X264_PRESET", "medium"),
+                           "-crf", "18", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
+    si, ci = 0, 0
+    for fi in range(f0, f1):
+        t = fi / FPS
+        while si < len(shots) - 1 and t >= shots[si]["b"]:
+            si += 1
+        while si > 0 and t < shots[si]["a"]:
+            si -= 1
+        fr = shot_frame(shots[si], t, W, H)
+        hv = hud_at(tl, t) if mode == "main" else 0
+        if gmode == "depth":
+            mx = float((hud or {}).get("max", 11000))
+            k = min(1.0, math.log10((hv if mode == "main" else mx * 0.1) + 1) / math.log10(mx + 1))
+        else:
+            k = 0.0
+        arr = grade(np.asarray(fr), vig, gmode, k)
+        fade = min(1.0, t / 1.0)
+        if mode == "main":
+            for x in tl[1:]:
+                dt = abs(t - x["start"])
+                if dt < 0.12:
+                    fade = min(fade, 0.35 + 0.65 * dt / 0.12)
+            if t > ctx["total"] - 8.0:
+                fade = min(fade, max(0.35, 1 - (t - (ctx["total"] - 8.0)) / 2.5 * 0.65))
+        if fade < 1:
+            arr = (arr.astype(np.float32) * fade).astype(np.uint8)
+        img = Image.fromarray(arr)
+        d = ImageDraw.Draw(img)
+        while ci < len(caps) - 1 and t >= caps[ci + 1]["a"]:
+            ci += 1
+        cap = caps[ci] if caps and caps[ci]["a"] <= t < caps[ci]["b"] else None
+        if mode == "main":
+            draw_caption(d, cap, t, W, 74, H * 0.80)
+            overlay_main(img, d, ctx, t, hv)
+        else:
+            draw_caption(d, cap, t, W, 96, H * 0.60)
+            overlay_short(img, d, ctx, t)
+        pr.stdin.write(img.tobytes())
+    pr.stdin.close()
+    pr.wait()
+    return str(out)
+
+
+# ---------------------------------------------------------------- audio
+def read_audio(path):
+    raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "f32le", "-ac", "2",
+                                   "-ar", str(SR), "-"])
+    return np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).copy()
+
+
+def place(buf, clip, t, gain=1.0):
+    i = int(t * SR)
+    if i >= len(buf) or i + len(clip) <= 0:
+        return
+    if i < 0:
+        clip, i = clip[-i:], 0
+    m = min(len(clip), len(buf) - i)
+    buf[i:i + m] += clip[:m] * gain
+
+
+def music_file(name):
+    p = ASSETS / "music" / name
+    return p if p.exists() else ASSETS / "music" / DEFAULT_MUSIC
+
+
+def mix_audio(ctx, mode):
+    total = ctx["total"]
+    n = int((total + 0.5) * SR)
+    voice, mus, fx = (np.zeros((n, 2), np.float32) for _ in range(3))
+    for x in ctx["tl"]:
+        a = read_audio(EP.dir / "tts" / f"{x['seg']['id']}.mp3")
+        for (s0, s1, d) in x["chunks"]:
+            place(voice, a[int(s0 * SR):int(s1 * SR)], d, 1.0)
+    cache = {}
+
+    def sfx(name):
+        if name not in cache:
+            p = ASSETS / "sfx" / f"{name}.wav"
+            cache[name] = read_audio(p) if p.exists() else np.zeros((1, 2), np.float32)
+        return cache[name]
+
+    genv = np.ones(n, np.float32)
+    if mode == "main":
+        cues = []
+        for x in ctx["tl"]:
+            m = x["seg"].get("music")
+            if m:
+                fn, off = (m, 0.0) if isinstance(m, str) else (m[0], float(m[1]))
+                cues.append((x["start"], fn, off))
+        if not cues or cues[0][0] > 0:
+            cues.insert(0, (0.0, DEFAULT_MUSIC, 0.0))
+        for k, (a0, fn, off) in enumerate(cues):
+            a1 = cues[k + 1][0] if k + 1 < len(cues) else total
+            m = read_audio(music_file(fn))[int(off * SR):]
+            need = int((a1 - a0 + 2.5) * SR)
+            while len(m) < need:
+                m = np.concatenate([m, m])
+            m = m[:need].copy()
+            fi, fo = int(2.0 * SR), int(2.5 * SR)
+            m[:fi] *= np.linspace(0, 1, fi)[:, None]
+            m[-fo:] *= np.linspace(1, 0, fo)[:, None]
+            place(mus, m, a0 - 0.5, 1.0)
+        for x in ctx["tl"]:
+            s = x["seg"]
+            for name, when in s.get("sfx", []):
+                tt = x["end"] - 0.7 if when == "end" else (x["nend"] - 12 if when == "last12" else x["start"] + float(when))
+                place(fx, sfx(name), tt, SFX_GAIN.get(name, .2))
+            for (pt, sec) in x["pauses"]:   # dramatic beat: music drops, optional hit
+                i0, i1 = int(pt * SR), int((pt + sec) * SR)
+                genv[i0:i1] = float(s.get("pause_music", 0.08))
+                hit = s.get("pause_fx", "ping")
+                if hit:
+                    place(fx, sfx(hit), pt + 0.2, max(0.5, SFX_GAIN.get(hit, .3)))
+        oi = int((total - 8.0) * SR)
+        genv[oi:] = np.linspace(1.0, 1.9, n - oi)
+    else:
+        sh = ctx["short"]
+        m = read_audio(music_file(sh.get("music", DEFAULT_MUSIC)))
+        m = m[int(20 * SR):int(20 * SR) + n]
+        if len(m) < n:
+            m = np.concatenate([m, np.zeros((n - len(m), 2), np.float32)])
+        place(mus, m, 0, 1.0)
+        place(fx, sfx("whoosh"), 0.0, 0.5)
+        place(fx, sfx("ping"), 0.2, 0.35)
+        for word, name in sh.get("hits", []):
+            w = next((w for w in ctx["tl"][0]["words"] if norm(w["w"]) == norm(word)), None)
+            if w:
+                place(fx, sfx(name), w["s"] - 0.05, 0.55)
+    env = np.abs(voice).mean(axis=1)
+    k = int(0.25 * SR)
+    cs = np.concatenate([[0.0], np.cumsum(env, dtype=np.float64)])
+    idx = np.arange(len(env))
+    env = ((cs[np.clip(idx + k // 2, 0, len(env))] - cs[np.clip(idx - k // 2, 0, len(env))]) / k).astype(np.float32)
+    active = np.clip(env / 0.02, 0, 1)
+    mg = (0.16 if mode == "main" else 0.14) * (1 - 0.45 * active) * genv
+    mix = voice + mus * mg[:, None] + fx * (1 - 0.6 * active)[:, None]
+    mix = np.tanh(mix * 1.1) / 1.1
+    wav = EP.dir / "tmp" / f"{ctx['name']}.wav"
+    with wave.open(str(wav), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
+    return wav
+
+
+def main():
+    a = [x for x in sys.argv[1:] if not x.startswith("--")]
+    mode = a[0]
+    sid = a[1] if mode == "short" else None
+    epa = a[2] if mode == "short" and len(a) > 2 else (a[1] if mode == "main" and len(a) > 1 else None)
+    load_ep(epa)
+    ep = str(EP.dir)
+    ctx = setup(mode, sid)
+    nfr = int(ctx["total"] * FPS)
+    preview = "PREVIEW_S" in os.environ
+    if preview:
+        nfr = min(nfr, int(float(os.environ["PREVIEW_S"]) * FPS))
+    print(EP.dir.name, ctx["name"], "duration", round(ctx["total"], 1), "s,", len(ctx["shots"]), "shots", flush=True)
+    if mode == "main":
+        write_srt(ctx["caps"], EP.dir / "out" / "main.srt")
+    wav = mix_audio(ctx, mode)
+    workers = int(os.environ.get("WORKERS", str(os.cpu_count() or 4)))
+    step = math.ceil(nfr / workers)
+    jobs = [(mode, sid, i, min(nfr, i + step), k, ep) for k, i in enumerate(range(0, nfr, step))]
+    with Pool(len(jobs)) as p:
+        parts = p.map(render_range, jobs)
+    lst = EP.dir / "tmp" / f"{ctx['name']}_list.txt"
+    lst.write_text("".join(f"file '{Path(x).as_posix()}'\n" for x in parts))
+    video = EP.dir / "tmp" / f"{ctx['name']}_video.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
+                    str(video)], check=True)
+    final = EP.dir / "out" / f"{ctx['name']}{'_preview' if preview else ''}.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(wav), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "256k",
+                    "-shortest", "-movflags", "+faststart", str(final)], check=True)
+    for x in parts:
+        Path(x).unlink(missing_ok=True)
+    print("done", final, flush=True)
+
+
+if __name__ == "__main__":
+    main()
