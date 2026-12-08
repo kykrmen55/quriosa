@@ -174,6 +174,15 @@ that deserve one.
 - Benchmarks: CTR < 4 % = thumbnail/title problem; average % viewed < 35 % on long = hook/pacing problem;
   Shorts viewed < 70 % = weak first line.
 - Mondays also send the report to Telegram: `python engine/notify.py --file state/reports/YYYY-WW.md`.
+- **Monetization progress (every Monday report, at the top):** current subscriber count
+  (channels.list statistics) and long-form public watch hours over the last 365 days
+  (YouTube Analytics `estimatedMinutesWatched` / 60, `creatorContentType==VIDEO_ON_DEMAND` if the
+  filter works, otherwise all minutes minus Shorts) plus Shorts views over the last 90 days. Show it as:
+  `💰 Monetizace: odběratelé X / 1000 · hodiny Y / 4000 (nebo Shorts zhlédnutí Z / 10 000 000)` and a
+  rough Czech estimate of when it is reached at the current pace. When subscribers ≥ 1000 and
+  (hours ≥ 4000 or Shorts views ≥ 10M), send an immediate Telegram message (any day):
+  "🎉 Splněno! Ve YouTube Studiu → Výdělky klikni na Požádat o monetizaci a napiš Claudovi."
+  Record that it was sent in `state/ypp_alert.json` so it fires only once.
 
 ## Rules that protect the income (never break)
 - Only Public domain / CC0 images (the fetcher enforces it) and the bundled CC BY music with credit.
