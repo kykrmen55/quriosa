@@ -108,8 +108,15 @@ Write `episodes/$EP/upload.json`:
 
 ## 5. Record + report
 - Append to `state/history.json`: {episode, date, topic, category, format, title, video ids}.
+- Rewrite `PLAN.md` (repo root, **Czech**, for the owner): a table of every upload whose `publishAt` is
+  in the future plus the last 7 days of releases (from `state/uploads.json` + `python engine/youtube.py videos`),
+  columns: datum a čas (**Europe/Prague**), typ (Video / Short), název, odkaz `https://youtu.be/ID`.
+  Top line: "Další video vyjde: …". Keep it short and plain.
 - Commit **only** `episodes/$EP/script.json`, `upload.json`, `uploaded.json`, `thumbnail.png`,
-  `credits_images.json` and `state/*` (media is git-ignored). `git push`.
+  `credits_images.json`, `PLAN.md` and `state/*` (media is git-ignored). `git push`; if rejected,
+  `git pull --rebase` (for JSON conflicts in `state/` keep both sides' entries) and push again.
+- Your final message (the run summary) must be in Czech and start with the release schedule:
+  "Vyjde: <den> <čas CET> – <název> (video) …" for each of today's uploads.
 - **Mondays:** write `state/reports/YYYY-WW.md` in **Czech** for the owner, blunt and concrete:
   which videos worked and which were bad ("tohle video bylo slabé, protože…"), with numbers
   (views, CTR if available, average % viewed, subscribers gained), the pattern behind it, and exactly
