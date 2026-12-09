@@ -1,0 +1,28 @@
+name: Gumroad sales → Telegram
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gumroad
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check new sales
+        env:
+          GUMROAD_TOKEN: ${{ secrets.GUMROAD_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python engine/gumroad_sales.py
+      - name: Save seen sales
+        run: |
+          git config user.name quriosa-bot
+          git config user.email quriosa-bot@users.noreply.github.com
+          git add state/gumroad_seen.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Gumroad: new sales seen"
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
