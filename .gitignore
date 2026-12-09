@@ -7,3 +7,9 @@ episodes/*/tmp/
 episodes/*/qa/
 __pycache__/
 *.pyc
+channels/*/episodes/*/tts/
+channels/*/episodes/*/img/
+channels/*/episodes/*/vid/
+channels/*/episodes/*/out/
+channels/*/episodes/*/tmp/
+channels/*/episodes/*/qa/

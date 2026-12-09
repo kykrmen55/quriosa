@@ -15,11 +15,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import ROOT, STATE, EPISODES, ASSETS, jload, jsave
+from common import ROOT, STATE, EPISODES, ASSETS, CONFIG, CHANNEL, jload, jsave
 
 ET = ZoneInfo("America/New_York")
 PRG = ZoneInfo("Europe/Prague")
-SLOTS = {"main": 14, "sh1": 9, "sh2": 11, "sh3": 13, "sh4": 17, "sh5": 19}   # hour, US Eastern
+SLOTS = {"main": 14, "sh1": 8, "sh2": 10, "sh3": 12, "sh4": 16, "sh5": 18, "sh6": 20}   # hour, US Eastern
 PY = sys.executable
 DAYS_CZ = ["po", "út", "st", "čt", "pá", "so", "ne"]
 
@@ -59,7 +59,11 @@ def taken_days():
 
 
 def schedule():
-    day = datetime.datetime.now(ET).date() + datetime.timedelta(days=1)
+    now = datetime.datetime.now(ET)
+    day = now.date() + datetime.timedelta(days=1)
+    # news channels publish the same day while the topic is hot (first Short at least 2 h from now)
+    if CONFIG.get("same_day") and now.hour <= min(SLOTS.values()) - 2:
+        day = now.date()
     taken = taken_days()
     while day in taken:
         day += datetime.timedelta(days=1)
@@ -147,7 +151,7 @@ def main_description(ep, sc):
     except Exception:
         pass
     pl = playlist_link(pb.get("playlist", ""))
-    parts.append("Subscribe to Quriosa for a new mind-blowing fact video every day."
+    parts.append(f"Subscribe to {CONFIG['name']} for {CONFIG['tagline']}."
                  + (f"\nMore like this: {pl}" if pl else ""))
     if sc.get("sources"):
         parts.append("Sources:\n" + "\n".join(sc["sources"]))
@@ -167,8 +171,33 @@ def short_description(ep, sc, sh):
     tags = sh.get("hashtags") or ["#shorts", "#facts"]
     if "#shorts" not in tags:
         tags = ["#shorts"] + tags
-    return "\n".join([sh.get("desc_line", sh["title"]), "Full video on the channel → @quriosafacts", "",
+    return "\n".join([sh.get("desc_line", sh["title"]), f"Full video on the channel → {CONFIG['handle']}", "",
                       credit([sh.get("music", "Dark_Fog.mp3")]), footage_line(ep), "", " ".join(tags[:5])])
+
+
+LANGS = ["cs", "sk", "pl", "de", "fr", "es", "pt", "it", "nl", "sv", "tr", "ru", "uk", "ar", "hi", "id", "ja", "ko",
+         "vi", "th"]
+
+
+def localize(sc, up):
+    """script.json "loc": {"cs": {"title": "...", "hook": "...", "shorts": {"sh1": "...", ...}}, ...} ->
+    per-upload YouTube localizations. Localized description = translated hook + the English rest."""
+    loc = sc.get("loc") or {}
+    res = {}
+    for lang, L in loc.items():
+        if lang not in LANGS or not isinstance(L, dict):
+            continue
+        if L.get("title") and "main" in up:
+            rest = up["main"]["description"]
+            hook = sc.get("publish", {}).get("description_hook", "").strip()
+            if hook and rest.startswith(hook) and L.get("hook"):
+                rest = L["hook"].strip() + rest[len(hook):]
+            res.setdefault("main", {})[lang] = {"title": L["title"], "description": rest}
+        for sid, t in (L.get("shorts") or {}).items():
+            if sid in up and t:
+                t = t if "#shorts" in t.lower() else t + " #shorts"
+                res.setdefault(sid, {})[lang] = {"title": t, "description": up[sid]["description"]}
+    return res
 
 
 # ------------------------------------------------------------------ PLAN.md
@@ -201,7 +230,7 @@ def write_plan():
             rows.append((t, h))
     rows.sort(key=lambda r: r[0])
     nxt = next((h for t, h in rows if t > now and h["key"] == "main"), None)
-    lines = ["# Plán vydávání – Quriosa", ""]
+    lines = [f"# Plán vydávání – {CONFIG['name']}", ""]
     if nxt:
         lines.append(f"Další video vyjde: **{prg(nxt['publishAt'])}** – {nxt['title']}")
     q = len(queued())
@@ -211,7 +240,7 @@ def write_plan():
         typ = "Video" if h["key"] == "main" else "Short"
         title = re.sub(r"\s*#shorts\s*$", "", h.get("title") or "", flags=re.I)
         lines.append(f"| {prg(h['publishAt'])} | {typ} | {title} | https://youtu.be/{h['video_id']} |")
-    (ROOT / "PLAN.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / ("PLAN.md" if CHANNEL == "quriosa" else f"channels/{CHANNEL}/PLAN.md")).write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 # ------------------------------------------------------------------ main flow
@@ -238,7 +267,7 @@ def produce(ep):
         jsave(ep / "script.json", sc)
         step = "střih hlavního videa"
         run("engine/build.py", "main", name, timeout=14400)
-        for s in sc["shorts"][:5]:
+        for s in sc["shorts"][:6]:
             step = f"střih {s['id']}"
             run("engine/build.py", "short", s["id"], name)
         step = "miniatura"
@@ -257,26 +286,28 @@ def produce(ep):
         up = {"main": dict(file="main.mp4", thumbnail="thumbnail.png", title=sc["title"][:100],
                            description=main_description(ep, sc), tags=pb.get("tags", [])[:30],
                            publishAt=times["main"])}
-        for s in sc["shorts"][:5]:
+        for s in sc["shorts"][:6]:
             t = s["title"] if "#shorts" in s["title"].lower() else s["title"] + " #shorts"
             up[s["id"]] = dict(file=f"short_{s['id']}.mp4", title=t[:100], description=short_description(ep, sc, s),
                                tags=(s.get("tags") or pb.get("tags", [])[:8]) + ["shorts"], publishAt=times[s["id"]])
+        for key, lm in localize(sc, up).items():
+            up[key]["localizations"] = lm
         jsave(ep / "upload.json", up)
         step = "nahrání na YouTube"
         run("engine/youtube.py", "upload", name, timeout=7200)
         ids = jload(ep / "uploaded.json", {})
         if "main" not in ids:
             raise RuntimeError("hlavní video se nenahrálo")
-        missing = [s["id"] for s in sc["shorts"][:5] if s["id"] not in ids]
+        missing = [s["id"] for s in sc["shorts"][:6] if s["id"] not in ids]
         if missing:
             warnings.append("nenahrané Shorts " + ", ".join(missing) + " (denní limit YouTube?) – zkusí se znovu")
         step = "playlisty"
         try:
             if pb.get("playlist"):
                 run("engine/youtube.py", "playlist", pb["playlist"], ids["main"])
-            for s in sc["shorts"][:5]:
+            for s in sc["shorts"][:6]:
                 if s["id"] in ids:
-                    run("engine/youtube.py", "playlist", "Quriosa Shorts", ids[s["id"]])
+                    run("engine/youtube.py", "playlist", f"{CONFIG['name']} Shorts", ids[s["id"]])
         except Exception as e:
             warnings.append(f"playlist: {e}")
         step = "záznam"
@@ -288,10 +319,10 @@ def produce(ep):
                          video_ids=ids, why=sc.get("why", "")))
         jsave(STATE / "history.json", hist)
         write_plan()
-        msg = [f"✅ Quriosa – díl {name[:3]} hotový", f"Téma: {sc.get('topic', '')}",
+        msg = [f"✅ {CONFIG['name']} – díl {name[:3]} hotový", f"Téma: {sc.get('topic', '')}",
                f"📺 Video: {sc['title']} – vyjde {prg(times['main'])} – https://youtu.be/{ids['main']}"]
         sh = " · ".join(f"{prg(times[s['id']])[-5:]} {re.sub(r' #shorts', '', up[s['id']]['title'], flags=re.I)}"
-                        for s in sc["shorts"][:5] if s["id"] in ids)
+                        for s in sc["shorts"][:6] if s["id"] in ids)
         msg.append(f"📱 Shorts: {sh}")
         msg += stats_lines()
         q = len(queued())
@@ -302,7 +333,7 @@ def produce(ep):
     except Exception as e:
         traceback.print_exc()
         write_plan()
-        notify(f"❌ Quriosa – díl {name[:3]} se nepovedl při kroku „{step}“: {str(e)[:300]}\n"
+        notify(f"❌ {CONFIG['name']} – díl {name[:3]} se nepovedl při kroku „{step}“: {str(e)[:300]}\n"
                "Zkusí se to znovu při dalším běhu. Když se to opakuje, napiš Claudovi.")
         return False
 
@@ -326,7 +357,7 @@ def main():
         write_plan(); return
     q = queued()
     if not q:
-        notify("⚠️ Quriosa – došly připravené scénáře, dnes nic nevyšlo. Napiš Claudovi, ať dopíše další.")
+        notify(f"⚠️ {CONFIG['name']} – došly připravené scénáře, dnes nic nevyšlo. Napiš Claudovi, ať dopíše další.")
         write_plan()
         sys.exit(1)
     try:

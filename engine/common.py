@@ -11,8 +11,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ENGINE = ROOT / "engine"
 ASSETS = ROOT / "assets"
-EPISODES = ROOT / "episodes"
-STATE = ROOT / "state"
+# Several channels share this engine. env CHANNEL picks one: "quriosa" (default) lives in episodes/ + state/,
+# every other channel in channels/<name>/episodes + channels/<name>/state. Each state has channel.json.
+CHANNEL = os.environ.get("CHANNEL", "quriosa")
+_BASE = ROOT if CHANNEL == "quriosa" else ROOT / "channels" / CHANNEL
+EPISODES = _BASE / "episodes"
+STATE = _BASE / "state"
+_cfg = STATE / "channel.json"
+CONFIG = json.loads(_cfg.read_text(encoding="utf-8")) if _cfg.exists() else {}
+CONFIG.setdefault("name", "Quriosa")
+CONFIG.setdefault("handle", "@quriosafacts")
+CONFIG.setdefault("channel_id", "UC1Oen_Rlkf2AE0YHSH_YDYg")
+CONFIG.setdefault("watermark", CONFIG["name"].upper())
+CONFIG.setdefault("tagline", "a new mind-blowing fact video every day")
+CONFIG.setdefault("same_day", False)
 
 
 def ep_dir(arg=None):

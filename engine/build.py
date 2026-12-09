@@ -14,7 +14,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from common import ASSETS, ep_dir, load_script, jload
+from common import ASSETS, CONFIG, ep_dir, load_script, jload
 
 FPS = 30
 SR = 48000
@@ -447,7 +447,7 @@ def overlay_main(img, d, ctx, t, hv):
         text_center(ImageDraw.Draw(ov), EP.sc["outro_text"].upper(), font(56), W / 2, H * 0.14,
                     (255, 255, 255, int(255 * al)), 5)
         img.paste(Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB"))
-    d.text((W - 170, H - 58), "QURIOSA", font=font(28, "SemiBold"), fill=(215, 215, 215), stroke_width=2, stroke_fill=(0, 0, 0))
+    d.text((W - 40, H - 58), CONFIG["watermark"], anchor="ra", font=font(28, "SemiBold"), fill=(215, 215, 215), stroke_width=2, stroke_fill=(0, 0, 0))
 
 
 def overlay_short(img, d, ctx, t):
@@ -471,7 +471,7 @@ def overlay_short(img, d, ctx, t):
             y += 104
         img.paste(Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB"))
     d.rectangle((0, H - 14, W * t / ctx["total"], H), fill=YEL)
-    d.text((W - 190, H - 96), "QURIOSA", font=font(30, "SemiBold"), fill=(215, 215, 215), stroke_width=2, stroke_fill=(0, 0, 0))
+    d.text((W - 40, H - 96), CONFIG["watermark"], anchor="ra", font=font(30, "SemiBold"), fill=(215, 215, 215), stroke_width=2, stroke_fill=(0, 0, 0))
 
 
 # ---------------------------------------------------------------- setup + render

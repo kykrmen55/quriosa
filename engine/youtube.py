@@ -24,10 +24,10 @@ from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
-from common import ROOT, STATE, EPISODES, ep_dir, jload, jsave
+from common import ROOT, STATE, EPISODES, CONFIG, CHANNEL, ep_dir, jload, jsave
 
 SEC = ROOT / "secrets"
-CHANNEL_ID = "UC1Oen_Rlkf2AE0YHSH_YDYg"
+CHANNEL_ID = CONFIG["channel_id"]
 # force-ssl is needed for replying to comments; tokens are loaded with the scopes they were granted
 AUTH_SCOPES = ["https://www.googleapis.com/auth/youtube.force-ssl"]
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
@@ -37,7 +37,7 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
 
 def creds():
     raw = os.environ.get("YT_TOKEN_JSON")
-    tok = SEC / "token.json"
+    tok = SEC / ("token.json" if CHANNEL == "quriosa" else f"token_{CHANNEL}.json")
     if raw:
         c = Credentials.from_authorized_user_info(json.loads(raw))
     elif tok.exists():
@@ -54,7 +54,7 @@ def creds():
         from google_auth_oauthlib.flow import InstalledAppFlow
         flow = InstalledAppFlow.from_client_secrets_file(str(SEC / "client_secret.json"), SCOPES + AUTH_SCOPES)
         c = flow.run_local_server(port=8791, open_browser=True, prompt="consent",
-                                  success_message="Hotovo – Quriosa je propojená. Okno můžeš zavřít.")
+                                  success_message=f"Hotovo – {CONFIG['name']} je propojený. Okno můžeš zavřít.")
     if not c or not c.valid:
         sys.exit("NO_TOKEN: run `python engine/youtube.py auth` locally first.")
     if not raw:
@@ -93,7 +93,12 @@ def upload_one(y, path, m):
     }
     if pa:
         body["status"]["publishAt"] = pa
-    req = y.videos().insert(part="snippet,status", body=body,
+    parts = "snippet,status"
+    if m.get("localizations"):          # {"cs": {"title": "...", "description": "..."}, ...}
+        body["localizations"] = {k: {"title": v["title"][:100], "description": v.get("description", "")[:5000]}
+                                 for k, v in m["localizations"].items() if v.get("title")}
+        parts += ",localizations"
+    req = y.videos().insert(part=parts, body=body,
                             media_body=MediaFileUpload(str(path), chunksize=8 * 1024 * 1024, resumable=True))
     resp = None
     while resp is None:
@@ -303,7 +308,7 @@ def playlist(name, vid):
     if not pid:
         created = True
         r = retry(lambda: y.playlists().insert(part="snippet,status", body={
-            "snippet": {"title": name, "description": f"{name} – mind-blowing facts by Quriosa.",
+            "snippet": {"title": name, "description": f"{name} – by {CONFIG['name']}.",
                         "defaultLanguage": "en"},
             "status": {"privacyStatus": "public"}}).execute())
         pid = r["id"]; print("created playlist", name, pid)
@@ -329,6 +334,30 @@ def playlist(name, vid):
     print("added", vid, "to", name, f"https://www.youtube.com/playlist?list={pid}")
 
 
+def brand():
+    """Banner + description + keywords from <state>/channel.json "branding" and <channel>/branding/banner.png."""
+    y = yt()
+    b = CONFIG.get("branding", {})
+    me = y.channels().list(part="brandingSettings,snippet", mine=True).execute()["items"][0]
+    print("channel:", me["snippet"]["title"], me["id"])
+    bs = me.get("brandingSettings", {})
+    ch = bs.setdefault("channel", {})
+    if b.get("description"):
+        ch["description"] = b["description"]
+    if b.get("keywords"):
+        ch["keywords"] = b["keywords"]
+    ch["defaultLanguage"] = "en"
+    if b.get("country"):
+        ch["country"] = b["country"]
+    banner = STATE.parent / "branding" / "banner.png"
+    if banner.exists():
+        r = retry(lambda: y.channelBanners().insert(media_body=MediaFileUpload(str(banner), mimetype="image/png")).execute())
+        bs.setdefault("image", {})["bannerExternalUrl"] = r["url"]
+        print("banner uploaded")
+    retry(lambda: y.channels().update(part="brandingSettings", body={"id": me["id"], "brandingSettings": bs}).execute())
+    print("branding updated")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     cmd = a[0] if a else "whoami"
@@ -344,6 +373,8 @@ if __name__ == "__main__":
         print(json.dumps(videos(), indent=1))
     elif cmd == "stats":
         stats(a[1] if len(a) > 1 else 28)
+    elif cmd == "brand":
+        brand()
     elif cmd == "ctr":
         ctr()
     elif cmd == "refresh":

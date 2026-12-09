@@ -33,10 +33,14 @@ The owner (Czech speaker) wants income. When something is impossible, write it t
    - The rest: evergreen topics by the section 1 rules (wide rotation, double down on winners).
    - Each episode: a new folder `episodes/NNN-slug/` (next free number) with a complete `script.json`
      (schema at the end) including `"status": "ready"`, `"publish"`, `vqueries`, `chapter` per segment,
-     5 Shorts (sh1–sh5) with `desc_line` + `hashtags`, and verified `sources`. Validate with
+     6 Shorts (sh1–sh6) with `desc_line` + `hashtags`, the `loc` block (20 languages), and verified `sources`. Validate with
      `python -c "import json,sys;json.load(open(sys.argv[1]))" episodes/NNN-slug/script.json`.
    - Word count 1,600–1,850 per long video (it is rendered without you – it must be ≥ 10:00 by itself).
-   - Choose image `queries` and `vqueries` carefully: nobody reviews the pictures before upload.
+   - Choose image `queries` and `vqueries` carefully (an automatic CLIP check filters them, nobody else).
+   - **Translations (`loc`, mandatory):** natural, catchy translations (not word-for-word) of the long title, the
+     `description_hook` and all 6 Short titles into exactly these 20 languages: cs sk pl de fr es pt it nl sv tr ru uk ar
+     hi id ja ko vi th. YouTube shows each viewer the title in their language → reach outside the US/UK.
+     Shape: `"loc": {"cs": {"title": "…", "hook": "…", "shorts": {"sh1": "…", …, "sh6": "…"}}, …}`.
 7. Commit the new `episodes/*/script.json`, `state/*`, reports; `git push` (on rejection `git pull --rebase`).
 8. Telegram, one short Czech message: "✍️ Quriosa – napsáno N nových dílů: <titles> (aktuální: …).
    Ve frontě: X. 💬 odpovědí: Y." Your turn ends only after this message.
@@ -110,8 +114,8 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
   NASA, NOAA, Smithsonian, peer-reviewed papers, major newspapers). Use hedges ("about", "may") where
   science is uncertain. Put sources in `script.json` → `sources`. Never invent quotes or numbers.
 
-**Shorts (5 per episode: sh1–sh5) – built to be watched to the end and replayed:**
-- 5 different standalone facts (the 5 strongest of the episode); each must work without the long video.
+**Shorts (6 per episode: sh1–sh6) – built to be watched to the end and replayed:**
+- 6 different standalone facts (the 6 strongest of the episode); each must work without the long video.
 - **Goal of every Short: go viral.** One viral Short is the fastest path to 1,000 subscribers.
 - 45–70 words (≈ 20–30 s). Shorter = higher % viewed and more replays = more reach.
 - Pick the 5 most *shareable* angles, not just facts: "wait, WHAT?" facts people send to a friend, things that
@@ -224,7 +228,7 @@ that deserve one.
 - **Playlists:** add the new long video to its topic playlist:
   `python engine/youtube.py playlist "<Name>" <main video id>`. Fixed names (never invent near-duplicates):
   "Ocean & Deep Sea", "Space & Universe", "Planet Earth", "History Mysteries", "The Human Body",
-  "Animals & Nature", "Engineering & Megaprojects", "Technology & AI", "Money History". Also add the 3 Shorts
+  "Animals & Nature", "Engineering & Megaprojects", "Technology & AI", "Money History". Also add the Shorts
   to "Quriosa Shorts". Existing ids are cached in `state/playlists.json`. Mention the playlist in the description
   ("More like this: https://www.youtube.com/playlist?list=ID").
 - **Thumbnail/title refresh (every run):** `python engine/youtube.py ctr` → `state/ctr_check.json`. For each
@@ -282,6 +286,7 @@ that deserve one.
 {
  "id": "002-slug", "status": "ready", "news": false, "why": "one line: why this topic now",
  "title": "…", "title_options": ["…","…","…"], "topic": "…", "category": "space",
+ "loc": {"cs": {"title": "…", "hook": "…", "shorts": {"sh1": "…"}}},
  "publish": {"description_hook": "2 sentences for the description", "tags": ["…"],
              "playlist": "Space & Universe", "affiliate": [{"label": "Beginner telescope", "q": "beginner telescope"}]},
  "format": "journey", "grade": "space",

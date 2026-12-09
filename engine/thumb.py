@@ -16,7 +16,7 @@ import sys
 
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
-from common import ASSETS, ep_dir, load_script
+from common import ASSETS, CONFIG, ep_dir, load_script
 
 W, H = 1280, 720
 YEL = (255, 210, 58)
@@ -95,7 +95,7 @@ def main():
         by = y + 10 if y + 80 < H else H - 90
         d.rounded_rectangle((bx, by, bx + bw + 36, by + 66), 10, fill=(225, 30, 30))
         d.text((bx + 18, by + 6), bt, font=bf, fill=(255, 255, 255))
-    d.text((W - 150, H - 46), "QURIOSA", font=F(26), fill=(230, 230, 230), stroke_width=2, stroke_fill=(0, 0, 0))
+    d.text((W - 30, H - 46), CONFIG["watermark"], anchor="ra", font=F(26), fill=(230, 230, 230), stroke_width=2, stroke_fill=(0, 0, 0))
     out = ep / ("thumbnail_b.png" if alt else "thumbnail.png")
     im.save(out)
     print("thumbnail", out)
