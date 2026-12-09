@@ -172,6 +172,23 @@ def short_description(ep, sc, sh):
 
 
 # ------------------------------------------------------------------ PLAN.md
+def stats_lines():
+    """Channel numbers for the daily Telegram message (from state/stats_latest.json, refreshed at start)."""
+    st = jload(STATE / "stats_latest.json", {})
+    ch, vids = st.get("channel", {}), st.get("videos", [])
+    if not ch:
+        return []
+    lines = [f"📊 Kanál: odběratelé {ch.get('subscriberCount', '?')} · zhlédnutí celkem {ch.get('viewCount', '?')}"
+             f" · videí {ch.get('videoCount', '?')}"]
+    top = sorted([v for v in vids if v.get("title")], key=lambda v: -int(v.get("total_views") or 0))[:3]
+    if top:
+        lines.append("🏆 Nejlepší: " + " · ".join(
+            f"{re.sub(r' #shorts', '', v['title'], flags=re.I)[:40]} ({v.get('total_views', 0)})" for v in top))
+    hours = sum(float(v.get("estimatedMinutesWatched") or 0) for v in vids) / 60
+    lines.append(f"⏱ Sledováno za 28 dní: {hours:.0f} h (monetizace: 1000 odběratelů + 4000 h za rok)")
+    return lines
+
+
 def write_plan():
     ups = jload(STATE / "uploads.json", [])
     now = datetime.datetime.now(datetime.timezone.utc)
@@ -276,6 +293,7 @@ def produce(ep):
         sh = " · ".join(f"{prg(times[s['id']])[-5:]} {re.sub(r' #shorts', '', up[s['id']]['title'], flags=re.I)}"
                         for s in sc["shorts"][:5] if s["id"] in ids)
         msg.append(f"📱 Shorts: {sh}")
+        msg += stats_lines()
         q = len(queued())
         msg.append(f"🗂 Ve frontě zbývá scénářů: {q}" + (" ⚠️ docházejí!" if q < 2 else ""))
         msg.append("⚠️ Problémy: " + ("; ".join(warnings)[:600] if warnings else "žádné"))
