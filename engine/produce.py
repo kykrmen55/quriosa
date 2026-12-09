@@ -19,7 +19,16 @@ from common import ROOT, STATE, EPISODES, ASSETS, CONFIG, CHANNEL, jload, jsave
 
 ET = ZoneInfo("America/New_York")
 PRG = ZoneInfo("Europe/Prague")
-SLOTS = {"main": 14, "sh1": 8, "sh2": 10, "sh3": 12, "sh4": 16, "sh5": 18, "sh6": 20}   # hour, US Eastern
+PER_DAY = int(os.environ.get("LONG_PER_DAY", "2"))     # long videos per channel per day
+SHORTS_PER_EP = 3                                        # 2 episodes x 3 Shorts = 6 Shorts a day
+# Publishing hours (US Eastern) rotate by day so the weekly report can compare which times work best.
+SLOT_SETS = [
+    {"main": [11, 17], "shorts": [8, 10, 13, 15, 19, 21]},
+    {"main": [12, 18], "shorts": [7, 9, 14, 16, 20, 22]},
+    {"main": [10, 16], "shorts": [8, 11, 13, 17, 19, 21]},
+    {"main": [13, 19], "shorts": [7, 10, 12, 15, 18, 22]},
+]
+SLOTS = SLOT_SETS[0]
 PY = sys.executable
 DAYS_CZ = ["po", "út", "st", "čt", "pá", "so", "ne"]
 
@@ -49,28 +58,35 @@ def queued():
 
 
 # ------------------------------------------------------------------ schedule
-def taken_days():
-    days = set()
+def mains_per_day():
+    days = {}
     for h in jload(STATE / "uploads.json", []):
         if h["key"] == "main" and h.get("publishAt"):
             t = datetime.datetime.fromisoformat(h["publishAt"].replace("Z", "+00:00")).astimezone(ET)
-            days.add(t.date())
+            days[t.date()] = days.get(t.date(), 0) + 1
     return days
 
 
-def schedule():
+def schedule(short_ids):
+    """Next free long-video slot (PER_DAY per day) and its Shorts slots, rotating hour sets by day."""
     now = datetime.datetime.now(ET)
     day = now.date() + datetime.timedelta(days=1)
-    # news channels publish the same day while the topic is hot (first Short at least 2 h from now)
-    if CONFIG.get("same_day") and now.hour <= min(SLOTS.values()) - 2:
+    if CONFIG.get("same_day") and now.hour <= 5:      # news: publish today while the topic is hot
         day = now.date()
-    taken = taken_days()
-    while day in taken:
+    used = mains_per_day()
+    while used.get(day, 0) >= PER_DAY:
         day += datetime.timedelta(days=1)
-    res = {}
-    for k, hr in SLOTS.items():
+    k = used.get(day, 0)
+    sset = SLOT_SETS[day.toordinal() % len(SLOT_SETS)]
+
+    def iso(hr):
         t = datetime.datetime(day.year, day.month, day.day, hr, 0, tzinfo=ET)
-        res[k] = t.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        return t.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    res = {"main": iso(sset["main"][k % len(sset["main"])])}
+    hrs = sset["shorts"][k * SHORTS_PER_EP:(k + 1) * SHORTS_PER_EP]
+    for sid, hr in zip(short_ids, hrs):
+        res[sid] = iso(hr)
     return res
 
 
@@ -246,6 +262,7 @@ def write_plan():
 # ------------------------------------------------------------------ main flow
 def produce(ep):
     sc = json.loads((ep / "script.json").read_text(encoding="utf-8"))
+    shorts = sc["shorts"][:SHORTS_PER_EP]
     name = ep.name
     step = "start"
     warnings = []
@@ -267,7 +284,7 @@ def produce(ep):
         jsave(ep / "script.json", sc)
         step = "střih hlavního videa"
         run("engine/build.py", "main", name, timeout=14400)
-        for s in sc["shorts"][:6]:
+        for s in shorts:
             step = f"střih {s['id']}"
             run("engine/build.py", "short", s["id"], name)
         step = "miniatura"
@@ -276,17 +293,18 @@ def produce(ep):
         chk = subprocess.run([PY, "engine/check.py", name], cwd=ROOT, capture_output=True, text=True)
         print(chk.stdout)
         fails = [l for l in chk.stdout.splitlines() if l.startswith("FAIL")]
-        hard = [l for l in fails if "exists" in l or "black" in l]
+        hard = [l for l in fails if ("exists" in l and ("main" in l or "thumbnail" in l)) or "black" in l]
+        fails = [l for l in fails if not any(f"short_{x['id']}" in l for x in sc["shorts"][SHORTS_PER_EP:])]
         if hard:
             raise RuntimeError("; ".join(hard))
         warnings += fails
         step = "popis a plán"
-        times = schedule()
+        times = schedule([x["id"] for x in shorts])
         pb = sc.get("publish", {})
         up = {"main": dict(file="main.mp4", thumbnail="thumbnail.png", title=sc["title"][:100],
                            description=main_description(ep, sc), tags=pb.get("tags", [])[:30],
                            publishAt=times["main"])}
-        for s in sc["shorts"][:6]:
+        for s in shorts:
             t = s["title"] if "#shorts" in s["title"].lower() else s["title"] + " #shorts"
             up[s["id"]] = dict(file=f"short_{s['id']}.mp4", title=t[:100], description=short_description(ep, sc, s),
                                tags=(s.get("tags") or pb.get("tags", [])[:8]) + ["shorts"], publishAt=times[s["id"]])
@@ -298,14 +316,14 @@ def produce(ep):
         ids = jload(ep / "uploaded.json", {})
         if "main" not in ids:
             raise RuntimeError("hlavní video se nenahrálo")
-        missing = [s["id"] for s in sc["shorts"][:6] if s["id"] not in ids]
+        missing = [s["id"] for s in shorts if s["id"] not in ids]
         if missing:
             warnings.append("nenahrané Shorts " + ", ".join(missing) + " (denní limit YouTube?) – zkusí se znovu")
         step = "playlisty"
         try:
             if pb.get("playlist"):
                 run("engine/youtube.py", "playlist", pb["playlist"], ids["main"])
-            for s in sc["shorts"][:6]:
+            for s in shorts:
                 if s["id"] in ids:
                     run("engine/youtube.py", "playlist", f"{CONFIG['name']} Shorts", ids[s["id"]])
         except Exception as e:
@@ -322,7 +340,7 @@ def produce(ep):
         msg = [f"✅ {CONFIG['name']} – díl {name[:3]} hotový", f"Téma: {sc.get('topic', '')}",
                f"📺 Video: {sc['title']} – vyjde {prg(times['main'])} – https://youtu.be/{ids['main']}"]
         sh = " · ".join(f"{prg(times[s['id']])[-5:]} {re.sub(r' #shorts', '', up[s['id']]['title'], flags=re.I)}"
-                        for s in sc["shorts"][:6] if s["id"] in ids)
+                        for s in shorts if s["id"] in ids)
         msg.append(f"📱 Shorts: {sh}")
         msg += stats_lines()
         q = len(queued())
@@ -366,7 +384,9 @@ def main():
         run("engine/youtube.py", "stats", "28", timeout=600)
     except Exception:
         pass
-    ok = produce(q[0])
+    ok = True
+    for ep in q[:PER_DAY]:            # 2 long videos (each with 3 Shorts) per run
+        ok = produce(ep) and ok
     retry_missing()
     sys.exit(0 if ok else 1)
 
