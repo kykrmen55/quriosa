@@ -13,6 +13,8 @@ A contact sheet of all clips per segment goes to episodes/<EP>/qa/vid_<seg>.jpg 
 off-topic clips into the segment's "bad_v" list (same idea as "bad" for images).
 Queries: segment "vqueries" (short concrete English nouns, 2-3 words) or else its "queries".
 """
+import os
+BUDGET_END = __import__("time").time() + int(os.environ.get("FETCH_BUDGET", "1800"))  # seconds for the whole run
 import json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
@@ -33,6 +35,8 @@ _LAST = {}
 def get_json(url, headers=None, gap=1.0):
     host = urllib.parse.urlparse(url).netloc
     for i in range(6):
+        if time.time() > BUDGET_END:
+            return {}
         time.sleep(max(0.0, gap - (time.time() - _LAST.get(host, 0))))
         _LAST[host] = time.time()
         try:
@@ -42,7 +46,7 @@ def get_json(url, headers=None, gap=1.0):
             if e.code in (401, 403, 404):
                 return {}
             ra = e.headers.get("Retry-After", "")
-            time.sleep(int(ra) + 3 if ra.isdigit() else 10 * (i + 1))
+            time.sleep(min(90, int(ra) + 3) if ra.isdigit() else 10 * (i + 1))   # never wait hours on a Retry-After
         except Exception:
             time.sleep(3 + i * 5)
     return {}

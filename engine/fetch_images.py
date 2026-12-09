@@ -6,6 +6,8 @@ Only Public domain / CC0 files are accepted (monetization-safe, no attribution n
 Writes episodes/<EP>/img/<seg>/NN.jpg and episodes/<EP>/credits_images.json.
 Already-fetched segments are skipped unless their ids are passed explicitly.
 """
+import os
+BUDGET_END = __import__("time").time() + int(os.environ.get("FETCH_BUDGET", "1500"))  # seconds for the whole run
 import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 from common import EPISODES, ep_dir, load_script, jload, jsave
@@ -25,13 +27,15 @@ def api(params):
     """Polite Wikimedia API client: >=6 s between calls (shared cloud IPs get 429s), honours Retry-After."""
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
     for i in range(8):
+        if time.time() > BUDGET_END:      # out of time: the renderer fills gaps from neighbouring segments + footage
+            return {}
         time.sleep(max(0.0, 6.0 - (time.time() - _LAST[0])))
         _LAST[0] = time.time()
         try:
             return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
         except urllib.error.HTTPError as e:
             ra = e.headers.get("Retry-After", "")
-            time.sleep(int(ra) + 3 if ra.isdigit() else 15 * (i + 1))
+            time.sleep(min(90, int(ra) + 3) if ra.isdigit() else 15 * (i + 1))   # never wait hours on a Retry-After
         except Exception:
             time.sleep(3 + i * 5)
     return {}
@@ -87,6 +91,9 @@ def main():
         if only and sid not in only:
             continue
         if not only and len(credits.get(sid, [])) >= 4:
+            continue
+        if time.time() > BUDGET_END:
+            print(sid, "skipped – image time budget used up (neighbouring images will be reused)", flush=True)
             continue
         d = ep / "img" / sid
         d.mkdir(parents=True, exist_ok=True)

@@ -176,6 +176,11 @@ def seg_images(sid, fallback):
         if len(files) >= 3:
             break
         files += [efile(it["file"]) for it in EP.cred.get(f, []) if efile(it["file"]).exists()]
+    if not files:      # nothing near (e.g. the image fetch ran out of time): borrow from anywhere in the episode
+        allf = [efile(it["file"]) for k in sorted(EP.cred) for it in EP.cred[k] if efile(it["file"]).exists()]
+        if allf:
+            st = sum(map(ord, sid)) % len(allf)
+            files = (allf[st:] + allf[:st])[:6]
     return files
 
 
