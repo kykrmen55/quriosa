@@ -36,7 +36,7 @@ The owner (Czech speaker) wants income. When something is impossible, write it t
      (schema at the end) including `"status": "ready"`, `"publish"`, `vqueries`, `chapter` per segment,
      3 Shorts (sh1–sh3) with `desc_line` + `hashtags`, the `loc` block (20 languages), and verified `sources`. Validate with
      `python -c "import json,sys;json.load(open(sys.argv[1]))" episodes/NNN-slug/script.json`.
-   - Word count 1,600–1,850 per long video (it is rendered without you – it must be ≥ 10:00 by itself).
+   - Word count 1,300–1,850 per long video = 8–12 min (rendered without you – it must be ≥ 8:00 by itself; 8+ min allows mid-roll ads).
    - Choose image `queries` and `vqueries` carefully (an automatic CLIP check filters them, nobody else).
    - **Translations (`loc`, mandatory):** natural, catchy translations (not word-for-word) of the long title, the
      `description_hook` and all 3 Short titles into exactly these 20 languages: cs sk pl de fr es pt it nl sv tr ru uk ar
@@ -95,7 +95,7 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
 
 **Script rules (retention is everything):**
 - Total narration **1,600–1,850 words** (Kokoro at speed 0.86 ≈ 150 wpm → ~10:30–12:00). Hard minimum: the
-  rendered `main.mp4` must be ≥ 10:00 (`check.py` enforces it). If shorter, add a segment and re-render.
+  rendered `main.mp4` must be ≥ 8:00 (`check.py` enforces it). If shorter, add a segment and re-render.
   Length must come from more great facts, never from padding or repetition – retention matters more.
 - 0–30 s hook: start in the middle of the most extreme fact, promise a payoff at the end ("…and what we
   found at the bottom isn't an animal"). No intro, no "welcome back", no channel name.
@@ -114,6 +114,15 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
 - **Facts:** every non-trivial claim must be verified with web search (2 independent reputable sources:
   NASA, NOAA, Smithsonian, peer-reviewed papers, major newspapers). Use hedges ("about", "may") where
   science is uncertain. Put sources in `script.json` → `sources`. Never invent quotes or numbers.
+
+
+**Retention playbook (every long video and Short – honest, never misleading):**
+- Second 0: start mid-action with the most surprising fact or a question the viewer needs answered. No intro, no "hey guys".
+- Open loops: tease a later payoff ("…and the strangest part comes at the end") 2–3 times per long video, then deliver it.
+- Something changes every few seconds: new visual, number, contrast, twist. Short sentences. Rising stakes toward the end.
+- Long video: one natural subscribe line right after the biggest payoff ("If this blew your mind, subscribe – there's a new one every day."), never at the start.
+- Shorts: first 1.5 s = the hook on screen and in voice; the last line loops into the first; end on a cliffhanger fact that makes them open the channel.
+- Titles/thumbnails must be curiosity-driven but TRUE to the video (misleading clickbait gets punished by YouTube and kills monetization).
 
 **Shorts (3 per episode: sh1–sh3; 2 episodes a day = 6 Shorts a day) – built to be watched to the end and replayed:**
 - 3 different standalone facts (the 3 most shareable of the episode); each must work without the long video.

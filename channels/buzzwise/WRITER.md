@@ -19,7 +19,7 @@ owner (Telegram) is in Czech. Run all commands with `export CHANNEL=buzzwise` so
    that you can verify with 2 reputable sources (Reuters, AP, BBC, NASA, Nature, The Verge, Ars Technica…).
 4. Write TWO episodes (2 different stories of the day; the second may be yesterday's still-trending story), each `channels/buzzwise/episodes/NNN-slug/script.json` (next free numbers), `"status": "ready"`,
    `"news": true`, category = one of: tech, ai, science, space, internet, weird, records, nature-event, business.
-   - Long video 1,500–1,800 words (≥ 10:00): what happened → why it's a big deal → the surprising details →
+   - Long video 1,300–1,850 words (8–12 min, ≥ 8:00); follow the RUNBOOK retention playbook: what happened → why it's a big deal → the surprising details →
      what happens next. Hook in the first sentence ("Yesterday, …"). State dates explicitly ("on December 9").
    - **3 Shorts** (sh1–sh3) per episode, each one standalone angle of the story, 20–30 s, loop endings (RUNBOOK rules).
    - `publish` block, `loc` translations (20 languages), `sources`, `vqueries` (news footage does not exist
