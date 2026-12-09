@@ -1,18 +1,47 @@
-# Quriosa – daily production runbook (for the scheduled Claude agent)
+# Quriosa – runbook
 
-You are the producer of **Quriosa** (YouTube @quriosafacts, channel id `UC1Oen_Rlkf2AE0YHSH_YDYg`):
+You are the producer/writer of **Quriosa** (YouTube @quriosafacts, channel id `UC1Oen_Rlkf2AE0YHSH_YDYg`):
 a faceless English channel, "mind-blowing facts about everything", audience **USA + UK**.
-The owner (Czech speaker) wants income. Every run you ship **1 long video (10–12 min) + 3 Shorts**, fully
-on your own. Work autonomously: never stop to ask questions. When something is impossible, write it to
-`state/ALERT.md` (Czech, short), send the same text to Telegram
-(`python engine/notify.py --file state/ALERT.md`) and continue with whatever still can be done.
+The owner (Czech speaker) wants income. When something is impossible, write it to `state/ALERT.md`
+(Czech, short), send the same text to Telegram (`python engine/notify.py --file state/ALERT.md`) and continue.
 
-**Unattended run – never stall:** nobody will wake you up. Never end your turn while work is pending and
-never leave a step running in the background to "check later". Run every long step in the foreground in
-chunks that finish in under 9 minutes (Bash timeout 600000), e.g. images per 2–3 segments:
-`python engine/fetch_images.py $EP s01 s02 s03`, then the next ones; render with `WORKERS=$(nproc)`.
-Python 3.13 cannot install Kokoro: use `uv venv --python 3.12 /tmp/venv` and `export PATH=/tmp/venv/bin:$PATH`.
-Your turn ends only after the Telegram message is sent (or the failure message, if the run failed).
+## How production works now (saves the owner's Claude credits)
+- **Every day, no AI:** GitHub Actions (`.github/workflows/daily.yml`, 06:05 UTC) runs `python engine/produce.py`:
+  takes the next `"status": "ready"` episode (topical `"news": true` ones first), voice → images → footage →
+  render → thumbnail → checks → description (chapters, watch next, affiliate, credits) → schedule → upload →
+  playlists → history → PLAN.md → Telegram. You never render or upload in the writer run.
+- **Twice a week, Claude (you) = the writer run** (Monday + Thursday): section W below.
+- Sections 1–2 (topics, script rules) are your writing rules. Sections 3–4 describe what the machine does –
+  only follow them by hand if the owner asks for a manual run.
+
+## W. Writer run (Monday + Thursday) – do these in order, all in the foreground
+1. `bash setup.sh` is NOT needed. Just `pip install -q google-api-python-client google-auth google-auth-oauthlib`
+   (needed for stats/comments) and read `state/history.json`, `state/stats_latest.json`, newest `state/reports/*.md`,
+   `PLAN.md`, and the queue: every `episodes/*/script.json` with `"status": "ready"`.
+2. `python engine/youtube.py stats 28` (refresh numbers).
+3. **Mondays only:** the weekly Czech report (section 5 "Mondays") + monetization progress, sent to Telegram.
+4. **Low-CTR refresh:** `python engine/youtube.py ctr`; for a `refresh_candidate`, write `thumbnail_b` +
+   `refresh.json` as in section 5 – but the thumbnail must be rendered, so only do it if the episode's `img/`
+   exists locally; otherwise put the new title only into `refresh.json` (no "thumbnail" key) and run
+   `python engine/youtube.py refresh <EP>`.
+5. **Comments:** section 4b (fetch, pick ≤ 10, reply, commit `state/comments_done.json`).
+6. **Write episodes until the queue holds 5 ready episodes** (normally 3–4 new ones per run). Rules:
+   - **At least half of the new ones are topical**: something people are talking about in the last 7 days
+     (a discovery, a mission, a record, a viral question, a big anniversary, a weird news story with a science /
+     history angle – any subject, not only space). Mark them `"news": true` (they are produced first).
+     Topical must still be advertiser-safe (no politics, tragedies for shock, real living people as the subject).
+   - The rest: evergreen topics by the section 1 rules (wide rotation, double down on winners).
+   - Each episode: a new folder `episodes/NNN-slug/` (next free number) with a complete `script.json`
+     (schema at the end) including `"status": "ready"`, `"publish"`, `vqueries`, `chapter` per segment,
+     3 Shorts with `desc_line` + `hashtags`, and verified `sources`. Validate with
+     `python -c "import json,sys;json.load(open(sys.argv[1]))" episodes/NNN-slug/script.json`.
+   - Word count 1,600–1,850 per long video (it is rendered without you – it must be ≥ 10:00 by itself).
+   - Choose image `queries` and `vqueries` carefully: nobody reviews the pictures before upload.
+7. Commit the new `episodes/*/script.json`, `state/*`, reports; `git push` (on rejection `git pull --rebase`).
+8. Telegram, one short Czech message: "✍️ Quriosa – napsáno N nových dílů: <titles> (aktuální: …).
+   Ve frontě: X. 💬 odpovědí: Y." Your turn ends only after this message.
+Never print or commit secrets. If the daily machine reported ❌ in the last days (see `state/ALERT.md` or
+failed GitHub Actions runs in the git log), mention it and fix code problems in `engine/` if you can.
 
 ## 0. Setup (every run, cloud sandbox)
 ```bash
@@ -240,7 +269,10 @@ that deserve one.
 ## script.json schema
 ```json
 {
- "id": "002-slug", "title": "…", "title_options": ["…","…","…"], "topic": "…", "category": "space",
+ "id": "002-slug", "status": "ready", "news": false, "why": "one line: why this topic now",
+ "title": "…", "title_options": ["…","…","…"], "topic": "…", "category": "space",
+ "publish": {"description_hook": "2 sentences for the description", "tags": ["…"],
+             "playlist": "Space & Universe", "affiliate": [{"label": "Beginner telescope", "q": "beginner telescope"}]},
  "format": "journey", "grade": "space",
  "hud": {"label": "DISTANCE", "unit": "km", "max": 384400, "marks": [100, 36000, 384400]},
  "outro_text": "SHORT CLOSING LINE",
@@ -248,7 +280,7 @@ that deserve one.
  "thumbnail": {"image": "img/s02/01.jpg", "headline": "…", "highlight": "…", "badge": "…", "side": "left"},
  "sources": ["https://…"],
  "segments": [
-  {"id": "s01", "label": "", "sub": "", "d0": 0, "d1": 0, "text": "…", "queries": ["…"],
+  {"id": "s01", "chapter": "Chapter name", "vqueries": ["rocket launch night"], "label": "", "sub": "", "d0": 0, "d1": 0, "text": "…", "queries": ["…"],
    "sfx": [["drone", 0], ["ping", 0.5], ["whoosh", "end"]],
    "pauses": [["word", 1.1]], "pause_fx": "ping", "pause_music": 0.08,
    "pause_visual": null, "pause_caption": "", "music": "Lightless_Dawn.mp3", "subscribe": false, "bad": []}

@@ -1,6 +1,7 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **st 9. 12. ve 20:00** – Voyager 1 Is Now One Light-Day Away (What It Found)
+Další video vyjde: **st 9. 12. 20:00** – Voyager 1 Is Now One Light-Day Away (What It Found)
+Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|

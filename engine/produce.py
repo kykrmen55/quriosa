@@ -1,0 +1,301 @@
+"""Daily production without an AI agent (runs on GitHub Actions, free).
+
+    python engine/produce.py            -> produce + upload the next queued episode, then notify on Telegram
+    python engine/produce.py plan       -> only rewrite PLAN.md from state/uploads.json
+
+The weekly Claude run writes finished episodes/<NNN-slug>/script.json files with "status": "ready"
+(script, facts, queries, titles, thumbnail text, "publish" block – see RUNBOOK.md). This script takes the
+lowest-numbered ready episode that is not uploaded yet and does everything else:
+voice -> images -> footage -> render main + 3 Shorts -> thumbnail -> checks -> description/schedule ->
+upload -> playlists -> history -> PLAN.md -> Telegram. Every step is logged; on failure the owner gets a
+Telegram message and the script exits 1 (the workflow still commits what was done).
+"""
+import datetime, json, os, re, subprocess, sys, traceback, urllib.parse
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+sys.path.insert(0, os.path.dirname(__file__))
+from common import ROOT, STATE, EPISODES, ASSETS, jload, jsave
+
+ET = ZoneInfo("America/New_York")
+PRG = ZoneInfo("Europe/Prague")
+SLOTS = {"main": 14, "sh1": 9, "sh2": 12, "sh3": 19}      # hour, US Eastern
+PY = sys.executable
+DAYS_CZ = ["po", "út", "st", "čt", "pá", "so", "ne"]
+
+
+def run(*args, timeout=5400):
+    print("$", " ".join(args), flush=True)
+    subprocess.run([PY, *args], cwd=ROOT, check=True, timeout=timeout)
+
+
+def out(*args):
+    return subprocess.run([PY, *args], cwd=ROOT, check=True, capture_output=True, text=True).stdout
+
+
+def notify(text):
+    subprocess.run([PY, "engine/notify.py", text], cwd=ROOT)
+
+
+# ------------------------------------------------------------------ queue
+def queued():
+    eps = []
+    for d in sorted(EPISODES.iterdir()):
+        sc = jload(d / "script.json", None)
+        if sc and sc.get("status") == "ready" and "main" not in jload(d / "uploaded.json", {}):
+            eps.append((0 if sc.get("news") else 1, d.name, d))
+    # topical (news) episodes go out first, while they are still fresh
+    return [d for _, _, d in sorted(eps)]
+
+
+# ------------------------------------------------------------------ schedule
+def taken_days():
+    days = set()
+    for h in jload(STATE / "uploads.json", []):
+        if h["key"] == "main" and h.get("publishAt"):
+            t = datetime.datetime.fromisoformat(h["publishAt"].replace("Z", "+00:00")).astimezone(ET)
+            days.add(t.date())
+    return days
+
+
+def schedule():
+    day = datetime.datetime.now(ET).date() + datetime.timedelta(days=1)
+    taken = taken_days()
+    while day in taken:
+        day += datetime.timedelta(days=1)
+    res = {}
+    for k, hr in SLOTS.items():
+        t = datetime.datetime(day.year, day.month, day.day, hr, 0, tzinfo=ET)
+        res[k] = t.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return res
+
+
+def prg(iso):
+    t = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(PRG)
+    return f"{DAYS_CZ[t.weekday()]} {t.day}. {t.month}. {t:%H:%M}"
+
+
+# ------------------------------------------------------------------ description parts
+def music_names():
+    names = {}
+    for line in (ASSETS / "music" / "CATALOG.md").read_text(encoding="utf-8").splitlines():
+        m = re.match(r"\|\s*([\w.-]+\.mp3)\s*\|\s*([^|]+?)\s*\|", line)
+        if m:
+            names[m.group(1)] = m.group(2)
+    return names
+
+
+def credit(tracks):
+    names = music_names()
+    blocks = []
+    for f in tracks:
+        n = names.get(f, Path(f).stem.replace("_", " "))
+        blocks.append(f'"{n}" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\n'
+                      "http://creativecommons.org/licenses/by/4.0/")
+    return "Music:\n" + "\n".join(blocks)
+
+
+def footage_line(ep):
+    srcs = sorted({it["source"] for v in jload(ep / "credits_videos.json", {}).values() for it in v})
+    line = "Images: public domain (Wikimedia Commons / NASA / NOAA)."
+    if srcs:
+        line += " Footage: " + ", ".join(srcs) + "."
+    return line + " Narration is AI-generated."
+
+
+def pick_next_videos(ep, sc):
+    """2 already published long videos: same category first, then most viewed."""
+    stats = {v.get("video"): v for v in jload(STATE / "stats_latest.json", {}).get("videos", [])}
+    hist = [h for h in jload(STATE / "history.json", []) if h["episode"] != ep.name and h.get("video_ids", {}).get("main")]
+    now = datetime.datetime.now(datetime.timezone.utc)
+    pub = {h["video_id"]: h.get("publishAt") for h in jload(STATE / "uploads.json", [])}
+
+    def live(h):
+        pa = pub.get(h["video_ids"]["main"])
+        return not pa or datetime.datetime.fromisoformat(pa.replace("Z", "+00:00")) < now + datetime.timedelta(days=1)
+
+    def views(h):
+        return float(stats.get(h["video_ids"]["main"], {}).get("total_views") or 0)
+
+    hist = [h for h in hist if live(h)]
+    hist.sort(key=lambda h: (h.get("category") != sc.get("category"), -views(h)))
+    res = []
+    for h in hist[:2]:
+        res.append(dict(thumb=f"../{h['episode']}/thumbnail.png", title=h["title"], video_id=h["video_ids"]["main"]))
+    return res
+
+
+def playlist_link(name):
+    pid = jload(STATE / "playlists.json", {}).get(name)
+    return f"https://www.youtube.com/playlist?list={pid}" if pid else None
+
+
+def main_description(ep, sc):
+    pb = sc.get("publish", {})
+    parts = [pb.get("description_hook", "").strip()]
+    if sc.get("next_videos"):
+        parts.append("▶ Watch next:\n" + "\n".join(f"{v['title']} – https://youtu.be/{v['video_id']}"
+                                                  for v in sc["next_videos"]))
+    aff = jload(STATE / "affiliate.json", {})
+    if aff.get("amazon_us_tag") and pb.get("affiliate"):
+        tag = aff["amazon_us_tag"]
+        parts.append("🛒 Gear from this video:\n" + "\n".join(
+            f"{a['label']}: https://www.amazon.com/s?k={urllib.parse.quote_plus(a['q'])}&tag={tag}"
+            for a in pb["affiliate"][:2]))
+    try:
+        parts.append(out("engine/chapters.py", ep.name).strip())
+    except Exception:
+        pass
+    pl = playlist_link(pb.get("playlist", ""))
+    parts.append("Subscribe to Quriosa for a new mind-blowing fact video every day."
+                 + (f"\nMore like this: {pl}" if pl else ""))
+    if sc.get("sources"):
+        parts.append("Sources:\n" + "\n".join(sc["sources"]))
+    tracks = []
+    for s in sc["segments"]:
+        if s.get("music") and s["music"] not in tracks:
+            tracks.append(s["music"])
+    tracks = tracks or ["Lightless_Dawn.mp3"]
+    parts.append(credit(tracks))
+    parts.append(footage_line(ep))
+    if aff.get("amazon_us_tag") and pb.get("affiliate"):
+        parts.append("As an Amazon Associate I earn from qualifying purchases.")
+    return "\n\n".join(p for p in parts if p)[:4900]
+
+
+def short_description(ep, sc, sh):
+    tags = sh.get("hashtags") or ["#shorts", "#facts"]
+    if "#shorts" not in tags:
+        tags = ["#shorts"] + tags
+    return "\n".join([sh.get("desc_line", sh["title"]), "Full video on the channel → @quriosafacts", "",
+                      credit([sh.get("music", "Dark_Fog.mp3")]), footage_line(ep), "", " ".join(tags[:5])])
+
+
+# ------------------------------------------------------------------ PLAN.md
+def write_plan():
+    ups = jload(STATE / "uploads.json", [])
+    now = datetime.datetime.now(datetime.timezone.utc)
+    rows = []
+    for h in ups:
+        if not h.get("publishAt"):
+            continue
+        t = datetime.datetime.fromisoformat(h["publishAt"].replace("Z", "+00:00"))
+        if t > now - datetime.timedelta(days=7):
+            rows.append((t, h))
+    rows.sort(key=lambda r: r[0])
+    nxt = next((h for t, h in rows if t > now and h["key"] == "main"), None)
+    lines = ["# Plán vydávání – Quriosa", ""]
+    if nxt:
+        lines.append(f"Další video vyjde: **{prg(nxt['publishAt'])}** – {nxt['title']}")
+    q = len(queued())
+    lines += [f"Připravených scénářů ve frontě: **{q}**", "",
+              "| Datum a čas (Praha) | Typ | Název | Odkaz |", "|---|---|---|---|"]
+    for t, h in rows:
+        typ = "Video" if h["key"] == "main" else "Short"
+        title = re.sub(r"\s*#shorts\s*$", "", h.get("title") or "", flags=re.I)
+        lines.append(f"| {prg(h['publishAt'])} | {typ} | {title} | https://youtu.be/{h['video_id']} |")
+    (ROOT / "PLAN.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+# ------------------------------------------------------------------ main flow
+def produce(ep):
+    sc = json.loads((ep / "script.json").read_text(encoding="utf-8"))
+    name = ep.name
+    step = "start"
+    warnings = []
+    try:
+        step = "hlas (TTS)"
+        run("engine/tts.py", name)
+        step = "obrázky"
+        run("engine/fetch_images.py", name)
+        step = "videozáběry"
+        run("engine/fetch_videos.py", name)
+        step = "doporučená videa"
+        sc = json.loads((ep / "script.json").read_text(encoding="utf-8"))
+        sc["next_videos"] = pick_next_videos(ep, sc)
+        jsave(ep / "script.json", sc)
+        step = "střih hlavního videa"
+        run("engine/build.py", "main", name, timeout=14400)
+        for s in sc["shorts"][:3]:
+            step = f"střih {s['id']}"
+            run("engine/build.py", "short", s["id"], name)
+        step = "miniatura"
+        run("engine/thumb.py", name)
+        step = "kontrola kvality"
+        chk = subprocess.run([PY, "engine/check.py", name], cwd=ROOT, capture_output=True, text=True)
+        print(chk.stdout)
+        fails = [l for l in chk.stdout.splitlines() if l.startswith("FAIL")]
+        hard = [l for l in fails if "exists" in l or "black" in l]
+        if hard:
+            raise RuntimeError("; ".join(hard))
+        warnings += fails
+        step = "popis a plán"
+        times = schedule()
+        pb = sc.get("publish", {})
+        up = {"main": dict(file="main.mp4", thumbnail="thumbnail.png", title=sc["title"][:100],
+                           description=main_description(ep, sc), tags=pb.get("tags", [])[:30],
+                           publishAt=times["main"])}
+        for s in sc["shorts"][:3]:
+            t = s["title"] if "#shorts" in s["title"].lower() else s["title"] + " #shorts"
+            up[s["id"]] = dict(file=f"short_{s['id']}.mp4", title=t[:100], description=short_description(ep, sc, s),
+                               tags=(s.get("tags") or pb.get("tags", [])[:8]) + ["shorts"], publishAt=times[s["id"]])
+        jsave(ep / "upload.json", up)
+        step = "nahrání na YouTube"
+        run("engine/youtube.py", "upload", name, timeout=7200)
+        ids = jload(ep / "uploaded.json", {})
+        if "main" not in ids:
+            raise RuntimeError("hlavní video se nenahrálo")
+        step = "playlisty"
+        try:
+            if pb.get("playlist"):
+                run("engine/youtube.py", "playlist", pb["playlist"], ids["main"])
+            for s in sc["shorts"][:3]:
+                if s["id"] in ids:
+                    run("engine/youtube.py", "playlist", "Quriosa Shorts", ids[s["id"]])
+        except Exception as e:
+            warnings.append(f"playlist: {e}")
+        step = "záznam"
+        sc["status"] = "uploaded"
+        jsave(ep / "script.json", sc)
+        hist = jload(STATE / "history.json", [])
+        hist.append(dict(episode=name, date=str(datetime.date.today()), topic=sc.get("topic"),
+                         category=sc.get("category"), format=sc.get("format"), title=sc["title"],
+                         video_ids=ids, why=sc.get("why", "")))
+        jsave(STATE / "history.json", hist)
+        write_plan()
+        msg = [f"✅ Quriosa – díl {name[:3]} hotový", f"Téma: {sc.get('topic', '')}",
+               f"📺 Video: {sc['title']} – vyjde {prg(times['main'])} – https://youtu.be/{ids['main']}"]
+        sh = " · ".join(f"{prg(times[s['id']])[-5:]} {re.sub(r' #shorts', '', up[s['id']]['title'], flags=re.I)}"
+                        for s in sc["shorts"][:3] if s["id"] in ids)
+        msg.append(f"📱 Shorts: {sh}")
+        q = len(queued())
+        msg.append(f"🗂 Ve frontě zbývá scénářů: {q}" + (" ⚠️ docházejí!" if q < 2 else ""))
+        msg.append("⚠️ Problémy: " + ("; ".join(warnings)[:600] if warnings else "žádné"))
+        notify("\n".join(msg))
+        return True
+    except Exception as e:
+        traceback.print_exc()
+        write_plan()
+        notify(f"❌ Quriosa – díl {name[:3]} se nepovedl při kroku „{step}“: {str(e)[:300]}\n"
+               "Zkusí se to znovu při dalším běhu. Když se to opakuje, napiš Claudovi.")
+        return False
+
+
+def main():
+    if sys.argv[1:2] == ["plan"]:
+        write_plan(); return
+    q = queued()
+    if not q:
+        notify("⚠️ Quriosa – došly připravené scénáře, dnes nic nevyšlo. Napiš Claudovi, ať dopíše další.")
+        write_plan()
+        sys.exit(1)
+    try:
+        run("engine/youtube.py", "stats", "28", timeout=600)
+    except Exception:
+        pass
+    ok = produce(q[0])
+    sys.exit(0 if ok else 1)
+
+
+if __name__ == "__main__":
+    main()
