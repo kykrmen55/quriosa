@@ -9,7 +9,7 @@ owner (Telegram) is in Czech. Run all commands with `export CHANNEL=buzzwise` so
 ## Every day (05:00 UTC), in order, all in the foreground
 1. `pip install -q google-api-python-client google-auth google-auth-oauthlib`; read
    `channels/buzzwise/state/history.json` (never repeat a story) and `stats_latest.json`.
-2. `CHANNEL=buzzwise python engine/youtube.py stats 28` (skip if it fails on day one).
+2. (No YouTube commands in this run – GitHub Actions uploads and collects stats.)
 3. **Find today's story.** Web search what people are talking about in the last 24–48 h. Allowed fields:
    new technology & AI, scientific discoveries, space missions, viral internet things, weird news, records,
    big natural events (storms, volcanoes, earthquakes – facts, safety, science; never exploit victims),
@@ -26,7 +26,7 @@ owner (Telegram) is in Czech. Run all commands with `export CHANNEL=buzzwise` so
      for free – use concrete b-roll: "server room", "rocket launch", "storm clouds timelapse", "stock market screen").
    - Playlists: tech/ai → "Tech & AI", science/space → "Science & Space", internet/weird/records → "Viral & Weird",
      nature-event → "Planet Earth Events", business → "Money & Companies".
-5. Weekly (Mondays) also: comments (RUNBOOK 4b with `CHANNEL=buzzwise`) and a 5-line Czech report to Telegram.
+5. Mondays also: a 5-line Czech report to Telegram based on `channels/buzzwise/state/stats_latest.json`.
 6. Commit `channels/buzzwise/`, `git push` (on rejection `git pull --rebase`).
 7. Telegram: `python engine/notify.py "📰 Buzzwise – dnešní témata: <title 1> · <title 2>. Výroba začne v 9:05, videa vyjdou dnes odpoledne a večer, Shorts během dne."`
    Your turn ends only after this message. Never print or commit secrets.

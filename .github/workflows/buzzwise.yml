@@ -51,7 +51,7 @@ jobs:
         id: produce
         continue-on-error: true
         env:
-          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON_BUZZWISE }}
+          YT_TOKEN_JSON_BUZZWISE: ${{ secrets.YT_TOKEN_JSON_BUZZWISE }}
           CHANNEL: buzzwise
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}

@@ -36,7 +36,8 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
 
 
 def creds():
-    raw = os.environ.get("YT_TOKEN_JSON")
+    # each channel has its own token: YT_TOKEN_JSON (Quriosa), YT_TOKEN_JSON_<CHANNEL> (others)
+    raw = os.environ.get("YT_TOKEN_JSON" if CHANNEL == "quriosa" else f"YT_TOKEN_JSON_{CHANNEL.upper()}")
     tok = SEC / ("token.json" if CHANNEL == "quriosa" else f"token_{CHANNEL}.json")
     if raw:
         c = Credentials.from_authorized_user_info(json.loads(raw))
