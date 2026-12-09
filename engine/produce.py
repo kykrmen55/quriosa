@@ -167,9 +167,7 @@ def main_description(ep, sc):
     aff = jload(STATE / "affiliate.json", {})
     tools = tool_links(sc, aff)
     if tools:
-        parts.append("🔧 Tools we use & recommend:
-" + "
-".join(f"{t['label']}: {t['url']}" for t in tools))
+        parts.append("🔧 Tools we use & recommend:\n" + "\n".join(f"{t['label']}: {t['url']}" for t in tools))
     if aff.get("amazon_us_tag") and pb.get("affiliate"):
         tag = aff["amazon_us_tag"]
         parts.append("🛒 Gear from this video:\n" + "\n".join(
