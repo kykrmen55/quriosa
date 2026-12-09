@@ -355,6 +355,8 @@ def retry_missing():
 def main():
     if sys.argv[1:2] == ["plan"]:
         write_plan(); return
+    if CONFIG.get("channel_id") == "PENDING":
+        print("channel not connected yet – nothing to do"); return
     q = queued()
     if not q:
         notify(f"⚠️ {CONFIG['name']} – došly připravené scénáře, dnes nic nevyšlo. Napiš Claudovi, ať dopíše další.")
