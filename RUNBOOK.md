@@ -75,6 +75,10 @@ American stop scrolling for this title?" If not obviously yes, pick another.
 - Avoid: tragedies used for shock, politics, conspiracy theories presented as true, real living people as
   the main subject, anything needing copyrighted footage, kids content.
 - Never repeat a topic from `history.json`. Rotate categories (no same category within 3 days).
+- **Viral Shorts rule (every writer run):** in `stats_latest.json` find Shorts with ≥ 3× the median Shorts views.
+  For each (max 2 per run) write a follow-up episode on the same subject/angle and give it 2–3 Shorts that
+  repeat the winning hook pattern with new facts ("Part 2" style). Speed matters – a viral topic cools in days,
+  so mark these `"news": true` so they are produced first.
 - **Double down on winners (growth rule):** rank published long videos in `stats_latest.json` by views per
   day since release and average % viewed. At least **2 of every 7** new topics must be a close follow-up of a
   top-2 video (same category + same format, a sequel "Part 2", or the same angle on a neighbouring subject,
@@ -108,7 +112,12 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
 
 **Shorts (5 per episode: sh1–sh5) – built to be watched to the end and replayed:**
 - 5 different standalone facts (the 5 strongest of the episode); each must work without the long video.
-- 55–80 words (≈ 25–35 s). Shorter = higher % viewed = more reach.
+- **Goal of every Short: go viral.** One viral Short is the fastest path to 1,000 subscribers.
+- 45–70 words (≈ 20–30 s). Shorter = higher % viewed and more replays = more reach.
+- Pick the 5 most *shareable* angles, not just facts: "wait, WHAT?" facts people send to a friend, things that
+  sound impossible but are true, scale shocks ("this is how small Earth is…"), creepy-but-real, everyday things
+  with a hidden twist, "you've been doing X wrong". Each Short must make sense with zero context.
+- Titles for Shorts: a curiosity statement, 4–8 words, no clickbait lies (they also appear on screen).
 - Line 1 (first 1.5 s) is the most shocking claim of the Short, stated flat ("This fish melts into its wife.").
   The `title` is shown big on screen for the first 3 s – make it 4–8 punchy words, not a sentence.
 - Every sentence adds a new surprise; no setup, no "did you know", no greeting, no "in this video".
