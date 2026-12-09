@@ -14,7 +14,16 @@ The owner (Czech speaker) wants income. When something is impossible, write it t
 - Sections 1–2 (topics, script rules) are your writing rules. Sections 3–4 describe what the machine does –
   only follow them by hand if the owner asks for a manual run.
 
-## W. Writer run (Monday + Thursday) – do these in order, all in the foreground
+## W. Writer run (every day; full weekly tasks on Mondays) – do these in order, all in the foreground
+
+**Usage limit – survive it automatically (applies to every writer run):**
+- First, if any episode has `"status": "draft"`, finish it before anything else (a previous run was cut off by the limit).
+- Create each new episode with `"status": "draft"`, switch to `"ready"` only when it is complete and validated,
+  then **commit + push right away (one commit per episode)**. If the limit cuts the run, nothing finished is lost
+  and the next run continues where this one stopped.
+- If the queue already holds the target number of ready episodes, do only the cheap parts and finish quickly.
+- GitHub Actions keeps publishing from the queue while the limit is exhausted – a full queue is the safety buffer.
+
 1. `bash setup.sh` is NOT needed. Just `pip install -q google-api-python-client google-auth google-auth-oauthlib`
    (needed for stats/comments) and read `state/history.json`, `state/stats_latest.json`, newest `state/reports/*.md`,
    `PLAN.md`, and the queue: every `episodes/*/script.json` with `"status": "ready"`.

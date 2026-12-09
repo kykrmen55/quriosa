@@ -6,6 +6,13 @@ Shorts rules, translations `loc`, schema) – they all apply – plus the differ
 owner (Telegram) is in Czech. Run all commands with `export CHANNEL=buzzwise` so they use
 `channels/buzzwise/episodes` and `channels/buzzwise/state`.
 
+## Usage limit
+Follow "Usage limit" in RUNBOOK section W: finish any `draft` episode first, one commit+push per finished episode.
+**Backup buffer:** besides the 2 fresh stories, keep 2 backup episodes queued – big stories of the last weeks that
+stay interesting for a month (`"news": false`, `"backup": true`). Production always takes fresh news first and uses a
+backup only when no fresh episode is ready (e.g. the usage limit stopped today's run). Write a backup only after
+today's 2 fresh episodes are done.
+
 ## Every day (05:00 UTC), in order, all in the foreground
 1. `pip install -q google-api-python-client google-auth google-auth-oauthlib`; read
    `channels/buzzwise/state/history.json` (never repeat a story) and `stats_latest.json`.
