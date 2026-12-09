@@ -1,0 +1,11 @@
+# Plán vydávání – Buzzwise
+
+Další video vyjde: **čt 10. 12. 17:00** – Amazon's Stair-Climbing Delivery Robots, Explained
+Připravených scénářů ve frontě: **1**
+
+| Datum a čas (Praha) | Typ | Název | Odkaz |
+|---|---|---|---|
+| čt 10. 12. 14:00 | Short | Robot With Legs and Wheels Delivers Packages | https://youtu.be/emc2s9_ZZso |
+| čt 10. 12. 16:00 | Short | Why Delivery Robots Hate Stairs | https://youtu.be/ef4cbRb04hk |
+| čt 10. 12. 17:00 | Video | Amazon's Stair-Climbing Delivery Robots, Explained | https://youtu.be/PoRJVX4EYMk |
+| čt 10. 12. 19:00 | Short | Amazon Won't Say How Well It Works | https://youtu.be/0r0gsJ2nXZM |

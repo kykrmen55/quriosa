@@ -1,0 +1,400 @@
+{
+ "main": {
+  "file": "main.mp4",
+  "thumbnail": "thumbnail.png",
+  "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+  "description": "On December 7, 2026, Amazon confirmed it is testing delivery robots with four legs and wheels in Austin, Texas. Here is how they work, how you can opt out, and what Amazon has not told us yet.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.",
+  "tags": [
+   "Amazon",
+   "delivery robot",
+   "Rivr",
+   "Austin",
+   "stair climbing robot",
+   "robotics",
+   "tech news",
+   "last mile delivery",
+   "Amazon robots",
+   "technology"
+  ],
+  "publishAt": "2026-12-10T16:00:00Z",
+  "localizations": {
+   "cs": {
+    "title": "Amazonovi roboti, kteří lezou po schodech: vysvětlení",
+    "description": "Amazon potvrdil test doručovacích robotů s nohama a koly v Austinu. Jak fungují a co stále nevíme.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "sk": {
+    "title": "Amazonovi roboti, ktorí liezú po schodoch: vysvetlenie",
+    "description": "Amazon potvrdil test doručovacích robotov s nohami a kolesami v Austine. Ako fungujú a čo stále nevieme.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "pl": {
+    "title": "Roboty Amazona wchodzące po schodach: wyjaśniamy",
+    "description": "Amazon potwierdził test robotów dostawczych z nogami i kołami w Austin. Jak działają i czego jeszcze nie wiemy.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "de": {
+    "title": "Amazons treppensteigende Lieferroboter erklärt",
+    "description": "Amazon bestätigte einen Test von Lieferrobotern mit Beinen und Rädern in Austin. So funktionieren sie und das wissen wir noch nicht.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "fr": {
+    "title": "Les robots livreurs d'Amazon qui montent les escaliers",
+    "description": "Amazon a confirmé un test de robots livreurs à pattes et à roues à Austin. Comment ils fonctionnent et ce qu'on ignore encore.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "es": {
+    "title": "Los robots de Amazon que suben escaleras, explicados",
+    "description": "Amazon confirmó una prueba de robots de reparto con patas y ruedas en Austin. Cómo funcionan y qué aún no sabemos.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "pt": {
+    "title": "Os robôs da Amazon que sobem escadas, explicados",
+    "description": "A Amazon confirmou um teste de robôs de entrega com pernas e rodas em Austin. Como funcionam e o que ainda não sabemos.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "it": {
+    "title": "I robot di Amazon che salgono le scale, spiegati",
+    "description": "Amazon ha confermato un test di robot per le consegne con zampe e ruote ad Austin. Come funzionano e cosa non sappiamo ancora.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "nl": {
+    "title": "Amazons trappenklimmende bezorgrobots uitgelegd",
+    "description": "Amazon bevestigde een test met bezorgrobots met poten en wielen in Austin. Hoe ze werken en wat we nog niet weten.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "sv": {
+    "title": "Amazons trappklättrande leveransrobotar förklarade",
+    "description": "Amazon bekräftade ett test av leveransrobotar med ben och hjul i Austin. Så fungerar de och vad vi ännu inte vet.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "tr": {
+    "title": "Amazon'un merdiven çıkan kargo robotları açıklandı",
+    "description": "Amazon, Austin'de bacaklı ve tekerlekli teslimat robotlarının testini doğruladı. Nasıl çalışıyorlar ve neyi hâlâ bilmiyoruz.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "ru": {
+    "title": "Роботы Amazon, которые поднимаются по лестницам",
+    "description": "Amazon подтвердил тест доставочных роботов с ногами и колёсами в Остине. Как они работают и чего мы пока не знаем.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "uk": {
+    "title": "Роботи Amazon, що піднімаються сходами: пояснення",
+    "description": "Amazon підтвердив тест доставкових роботів з ногами та колесами в Остіні. Як вони працюють і чого ми ще не знаємо.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "ar": {
+    "title": "روبوتات أمازون التي تصعد السلالم: شرح",
+    "description": "أكدت أمازون اختبار روبوتات توصيل بأرجل وعجلات في أوستن. كيف تعمل وما الذي لا نعرفه بعد.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "hi": {
+    "title": "Amazon के सीढ़ियाँ चढ़ने वाले डिलीवरी रोबोट",
+    "description": "Amazon ने ऑस्टिन में पैरों और पहियों वाले डिलीवरी रोबोट के परीक्षण की पुष्टि की। वे कैसे काम करते हैं और क्या अभी पता नहीं।\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "id": {
+    "title": "Robot kurir Amazon yang memanjat tangga, dijelaskan",
+    "description": "Amazon mengonfirmasi uji coba robot pengantar berkaki dan beroda di Austin. Cara kerjanya dan apa yang belum kita ketahui.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "ja": {
+    "title": "階段を登るAmazon配達ロボットを解説",
+    "description": "Amazonがテキサス州オースティンで脚と車輪を持つ配達ロボットの試験を認めました。仕組みと、まだ分からないこと。\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "ko": {
+    "title": "계단을 오르는 아마존 배달 로봇 해설",
+    "description": "아마존이 오스틴에서 다리와 바퀴를 가진 배달 로봇 시험을 인정했습니다. 작동 방식과 아직 모르는 점.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "vi": {
+    "title": "Robot giao hàng leo cầu thang của Amazon",
+    "description": "Amazon xác nhận thử nghiệm robot giao hàng có chân và bánh xe ở Austin. Cách chúng hoạt động và điều ta chưa biết.\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   },
+   "th": {
+    "title": "หุ่นยนต์ส่งของปีนบันไดของ Amazon อธิบายให้เข้าใจ",
+    "description": "Amazon ยืนยันการทดสอบหุ่นยนต์ส่งของที่มีขาและล้อในเมืองออสติน ทำงานอย่างไรและอะไรที่ยังไม่รู้\n\n00:00 The hook\n00:38 What Amazon confirmed\n01:26 The design\n02:05 The stairs problem\n02:47 How it works\n03:43 Safety\n04:25 Opt out\n05:05 The company\n05:48 Scout\n06:30 What we do not know\n07:15 Why it matters\n08:02 What next\n\nSubscribe to Buzzwise for today's most talked-about story, explained in minutes.\n\nSources:\nhttps://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\nhttps://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\nhttps://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Clean Soul\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Crossing the Chasm\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated."
+   }
+  }
+ },
+ "sh1": {
+  "file": "short_sh1.mp4",
+  "title": "Robot With Legs and Wheels Delivers Packages #shorts",
+  "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon",
+  "tags": [
+   "Amazon",
+   "delivery robot",
+   "Rivr",
+   "Austin",
+   "stair climbing robot",
+   "robotics",
+   "tech news",
+   "last mile delivery",
+   "shorts"
+  ],
+  "publishAt": "2026-12-10T13:00:00Z",
+  "localizations": {
+   "cs": {
+    "title": "Robot s nohama a koly doručuje balíky #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "sk": {
+    "title": "Robot s nohami a kolesami doručuje balíky #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "pl": {
+    "title": "Robot z nogami i kołami dostarcza paczki #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "de": {
+    "title": "Roboter mit Beinen und Rädern liefert Pakete #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "fr": {
+    "title": "Un robot à pattes et roues livre des colis #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "es": {
+    "title": "Un robot con patas y ruedas reparte paquetes #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "pt": {
+    "title": "Robô com pernas e rodas entrega encomendas #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "it": {
+    "title": "Un robot con zampe e ruote consegna pacchi #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "nl": {
+    "title": "Robot met poten en wielen bezorgt pakketten #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "sv": {
+    "title": "Robot med ben och hjul levererar paket #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "tr": {
+    "title": "Bacaklı ve tekerlekli robot paket dağıtıyor #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "ru": {
+    "title": "Робот с ногами и колёсами доставляет посылки #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "uk": {
+    "title": "Робот з ногами й колесами доставляє посилки #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "ar": {
+    "title": "روبوت بأرجل وعجلات يوصل الطرود #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "hi": {
+    "title": "पैरों और पहियों वाला रोबोट पार्सल पहुँचाता है #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "id": {
+    "title": "Robot berkaki dan beroda antar paket #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "ja": {
+    "title": "脚と車輪のロボットが荷物を届ける #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "ko": {
+    "title": "다리와 바퀴 로봇이 택배를 배달한다 #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "vi": {
+    "title": "Robot có chân và bánh xe giao hàng #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   },
+   "th": {
+    "title": "หุ่นยนต์ขาและล้อส่งพัสดุ #shorts",
+    "description": "Amazon is testing a legged, wheeled delivery robot in Austin.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Dark Walk\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robots #amazon"
+   }
+  }
+ },
+ "sh2": {
+  "file": "short_sh2.mp4",
+  "title": "Why Delivery Robots Hate Stairs #shorts",
+  "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery",
+  "tags": [
+   "Amazon",
+   "delivery robot",
+   "Rivr",
+   "Austin",
+   "stair climbing robot",
+   "robotics",
+   "tech news",
+   "last mile delivery",
+   "shorts"
+  ],
+  "publishAt": "2026-12-10T15:00:00Z",
+  "localizations": {
+   "cs": {
+    "title": "Proč roboti nesnášejí schody #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "sk": {
+    "title": "Prečo roboty neznášajú schody #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "pl": {
+    "title": "Dlaczego roboty nienawidzą schodów #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "de": {
+    "title": "Warum Lieferroboter Treppen hassen #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "fr": {
+    "title": "Pourquoi les robots détestent les escaliers #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "es": {
+    "title": "Por qué los robots odian las escaleras #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "pt": {
+    "title": "Por que robôs odeiam escadas #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "it": {
+    "title": "Perché i robot odiano le scale #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "nl": {
+    "title": "Waarom robots een hekel hebben aan trappen #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "sv": {
+    "title": "Därför hatar robotar trappor #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "tr": {
+    "title": "Robotlar merdivenlerden neden nefret eder #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "ru": {
+    "title": "Почему роботы ненавидят лестницы #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "uk": {
+    "title": "Чому роботи ненавидять сходи #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "ar": {
+    "title": "لماذا تكره الروبوتات السلالم #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "hi": {
+    "title": "रोबोट सीढ़ियों से क्यों हारते हैं #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "id": {
+    "title": "Mengapa robot benci tangga #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "ja": {
+    "title": "配達ロボットが階段を苦手な理由 #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "ko": {
+    "title": "배달 로봇이 계단을 싫어하는 이유 #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "vi": {
+    "title": "Vì sao robot ghét cầu thang #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   },
+   "th": {
+    "title": "ทำไมหุ่นยนต์เกลียดบันได #shorts",
+    "description": "Why stairs are the hardest part of robot delivery.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Mesmerize\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #robotics #delivery"
+   }
+  }
+ },
+ "sh3": {
+  "file": "short_sh3.mp4",
+  "title": "Amazon Won't Say How Well It Works #shorts",
+  "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots",
+  "tags": [
+   "Amazon",
+   "delivery robot",
+   "Rivr",
+   "Austin",
+   "stair climbing robot",
+   "robotics",
+   "tech news",
+   "last mile delivery",
+   "shorts"
+  ],
+  "publishAt": "2026-12-10T18:00:00Z",
+  "localizations": {
+   "cs": {
+    "title": "Amazon neřekl, jak dobře to funguje #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "sk": {
+    "title": "Amazon nepovedal, ako dobre to funguje #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "pl": {
+    "title": "Amazon nie mówi, jak to działa #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "de": {
+    "title": "Amazon verrät nicht, wie gut es klappt #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "fr": {
+    "title": "Amazon ne dit pas si ça marche bien #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "es": {
+    "title": "Amazon no dice qué tal funciona #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "pt": {
+    "title": "A Amazon não diz se funciona bem #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "it": {
+    "title": "Amazon non dice se funziona bene #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "nl": {
+    "title": "Amazon zegt niet hoe goed het werkt #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "sv": {
+    "title": "Amazon säger inte hur bra det funkar #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "tr": {
+    "title": "Amazon ne kadar iyi çalıştığını söylemiyor #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "ru": {
+    "title": "Amazon не говорит, насколько это работает #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "uk": {
+    "title": "Amazon не каже, наскільки це працює #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "ar": {
+    "title": "أمازون لا تقول مدى نجاحه #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "hi": {
+    "title": "Amazon नहीं बताता यह कितना काम करता है #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "id": {
+    "title": "Amazon tak bilang seberapa bagus hasilnya #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "ja": {
+    "title": "Amazonは性能を明かしていない #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "ko": {
+    "title": "아마존은 성능을 밝히지 않았다 #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "vi": {
+    "title": "Amazon không nói nó chạy tốt ra sao #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   },
+   "th": {
+    "title": "Amazon ไม่บอกว่าทำงานได้ดีแค่ไหน #shorts",
+    "description": "Amazon has shared no numbers from its Austin robot test.\nFull video on the channel → @buzzwisenews\n\nMusic:\n\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nImages: public domain (Wikimedia Commons / NASA / NOAA). Footage: Pixabay. Narration is AI-generated.\n\n#shorts #tech #amazon #robots"
+   }
+  }
+ }
+}

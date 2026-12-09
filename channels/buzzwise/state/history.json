@@ -12,5 +12,20 @@
   "topic": "Amazon Rivr stair-climbing delivery robots in Austin",
   "category": "tech",
   "title": "Amazon's Stair-Climbing Delivery Robots, Explained"
+ },
+ {
+  "episode": "002-amazon-rivr-robots",
+  "date": "2026-12-09",
+  "topic": "Amazon confirms Rivr stair-climbing delivery robot test in Austin, Texas",
+  "category": "tech",
+  "format": "news-explainer",
+  "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+  "video_ids": {
+   "main": "PoRJVX4EYMk",
+   "sh1": "emc2s9_ZZso",
+   "sh2": "ef4cbRb04hk",
+   "sh3": "0r0gsJ2nXZM"
+  },
+  "why": "Top tech/viral story of December 7-9, 2026; Amazon blog confirmation reported by CNBC and GeekWire"
  }
 ]

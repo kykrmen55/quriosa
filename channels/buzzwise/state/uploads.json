@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "episode": "002-amazon-rivr-robots",
+  "key": "main",
+  "video_id": "PoRJVX4EYMk",
+  "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+  "publishAt": "2026-12-10T16:00:00Z",
+  "uploaded": "2026-12-09T23:06:59Z"
+ },
+ {
+  "episode": "002-amazon-rivr-robots",
+  "key": "sh1",
+  "video_id": "emc2s9_ZZso",
+  "title": "Robot With Legs and Wheels Delivers Packages #shorts",
+  "publishAt": "2026-12-10T13:00:00Z",
+  "uploaded": "2026-12-09T23:06:59Z"
+ },
+ {
+  "episode": "002-amazon-rivr-robots",
+  "key": "sh2",
+  "video_id": "ef4cbRb04hk",
+  "title": "Why Delivery Robots Hate Stairs #shorts",
+  "publishAt": "2026-12-10T15:00:00Z",
+  "uploaded": "2026-12-09T23:06:59Z"
+ },
+ {
+  "episode": "002-amazon-rivr-robots",
+  "key": "sh3",
+  "video_id": "0r0gsJ2nXZM",
+  "title": "Amazon Won't Say How Well It Works #shorts",
+  "publishAt": "2026-12-10T18:00:00Z",
+  "uploaded": "2026-12-09T23:06:59Z"
+ }
+]
