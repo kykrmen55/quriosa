@@ -1,0 +1,565 @@
+{
+ "id": "002-amazon-rivr-robots",
+ "status": "ready",
+ "news": true,
+ "why": "Top tech/viral story of December 7-9, 2026; Amazon blog confirmation reported by CNBC and GeekWire",
+ "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+ "title_options": [
+  "Amazon's Stair-Climbing Delivery Robots, Explained",
+  "Amazon's Robots With Legs Are Delivering in Austin",
+  "Amazon's New Delivery Robot Climbs Your Stairs"
+ ],
+ "topic": "Amazon confirms Rivr stair-climbing delivery robot test in Austin, Texas",
+ "category": "tech",
+ "loc": {
+  "cs": {
+   "title": "Amazonovi roboti, kteří lezou po schodech: vysvětlení",
+   "hook": "Amazon potvrdil test doručovacích robotů s nohama a koly v Austinu. Jak fungují a co stále nevíme.",
+   "shorts": {
+    "sh1": "Robot s nohama a koly doručuje balíky",
+    "sh2": "Proč roboti nesnášejí schody",
+    "sh3": "Amazon neřekl, jak dobře to funguje"
+   }
+  },
+  "sk": {
+   "title": "Amazonovi roboti, ktorí liezú po schodoch: vysvetlenie",
+   "hook": "Amazon potvrdil test doručovacích robotov s nohami a kolesami v Austine. Ako fungujú a čo stále nevieme.",
+   "shorts": {
+    "sh1": "Robot s nohami a kolesami doručuje balíky",
+    "sh2": "Prečo roboty neznášajú schody",
+    "sh3": "Amazon nepovedal, ako dobre to funguje"
+   }
+  },
+  "pl": {
+   "title": "Roboty Amazona wchodzące po schodach: wyjaśniamy",
+   "hook": "Amazon potwierdził test robotów dostawczych z nogami i kołami w Austin. Jak działają i czego jeszcze nie wiemy.",
+   "shorts": {
+    "sh1": "Robot z nogami i kołami dostarcza paczki",
+    "sh2": "Dlaczego roboty nienawidzą schodów",
+    "sh3": "Amazon nie mówi, jak to działa"
+   }
+  },
+  "de": {
+   "title": "Amazons treppensteigende Lieferroboter erklärt",
+   "hook": "Amazon bestätigte einen Test von Lieferrobotern mit Beinen und Rädern in Austin. So funktionieren sie und das wissen wir noch nicht.",
+   "shorts": {
+    "sh1": "Roboter mit Beinen und Rädern liefert Pakete",
+    "sh2": "Warum Lieferroboter Treppen hassen",
+    "sh3": "Amazon verrät nicht, wie gut es klappt"
+   }
+  },
+  "fr": {
+   "title": "Les robots livreurs d'Amazon qui montent les escaliers",
+   "hook": "Amazon a confirmé un test de robots livreurs à pattes et à roues à Austin. Comment ils fonctionnent et ce qu'on ignore encore.",
+   "shorts": {
+    "sh1": "Un robot à pattes et roues livre des colis",
+    "sh2": "Pourquoi les robots détestent les escaliers",
+    "sh3": "Amazon ne dit pas si ça marche bien"
+   }
+  },
+  "es": {
+   "title": "Los robots de Amazon que suben escaleras, explicados",
+   "hook": "Amazon confirmó una prueba de robots de reparto con patas y ruedas en Austin. Cómo funcionan y qué aún no sabemos.",
+   "shorts": {
+    "sh1": "Un robot con patas y ruedas reparte paquetes",
+    "sh2": "Por qué los robots odian las escaleras",
+    "sh3": "Amazon no dice qué tal funciona"
+   }
+  },
+  "pt": {
+   "title": "Os robôs da Amazon que sobem escadas, explicados",
+   "hook": "A Amazon confirmou um teste de robôs de entrega com pernas e rodas em Austin. Como funcionam e o que ainda não sabemos.",
+   "shorts": {
+    "sh1": "Robô com pernas e rodas entrega encomendas",
+    "sh2": "Por que robôs odeiam escadas",
+    "sh3": "A Amazon não diz se funciona bem"
+   }
+  },
+  "it": {
+   "title": "I robot di Amazon che salgono le scale, spiegati",
+   "hook": "Amazon ha confermato un test di robot per le consegne con zampe e ruote ad Austin. Come funzionano e cosa non sappiamo ancora.",
+   "shorts": {
+    "sh1": "Un robot con zampe e ruote consegna pacchi",
+    "sh2": "Perché i robot odiano le scale",
+    "sh3": "Amazon non dice se funziona bene"
+   }
+  },
+  "nl": {
+   "title": "Amazons trappenklimmende bezorgrobots uitgelegd",
+   "hook": "Amazon bevestigde een test met bezorgrobots met poten en wielen in Austin. Hoe ze werken en wat we nog niet weten.",
+   "shorts": {
+    "sh1": "Robot met poten en wielen bezorgt pakketten",
+    "sh2": "Waarom robots een hekel hebben aan trappen",
+    "sh3": "Amazon zegt niet hoe goed het werkt"
+   }
+  },
+  "sv": {
+   "title": "Amazons trappklättrande leveransrobotar förklarade",
+   "hook": "Amazon bekräftade ett test av leveransrobotar med ben och hjul i Austin. Så fungerar de och vad vi ännu inte vet.",
+   "shorts": {
+    "sh1": "Robot med ben och hjul levererar paket",
+    "sh2": "Därför hatar robotar trappor",
+    "sh3": "Amazon säger inte hur bra det funkar"
+   }
+  },
+  "tr": {
+   "title": "Amazon'un merdiven çıkan kargo robotları açıklandı",
+   "hook": "Amazon, Austin'de bacaklı ve tekerlekli teslimat robotlarının testini doğruladı. Nasıl çalışıyorlar ve neyi hâlâ bilmiyoruz.",
+   "shorts": {
+    "sh1": "Bacaklı ve tekerlekli robot paket dağıtıyor",
+    "sh2": "Robotlar merdivenlerden neden nefret eder",
+    "sh3": "Amazon ne kadar iyi çalıştığını söylemiyor"
+   }
+  },
+  "ru": {
+   "title": "Роботы Amazon, которые поднимаются по лестницам",
+   "hook": "Amazon подтвердил тест доставочных роботов с ногами и колёсами в Остине. Как они работают и чего мы пока не знаем.",
+   "shorts": {
+    "sh1": "Робот с ногами и колёсами доставляет посылки",
+    "sh2": "Почему роботы ненавидят лестницы",
+    "sh3": "Amazon не говорит, насколько это работает"
+   }
+  },
+  "uk": {
+   "title": "Роботи Amazon, що піднімаються сходами: пояснення",
+   "hook": "Amazon підтвердив тест доставкових роботів з ногами та колесами в Остіні. Як вони працюють і чого ми ще не знаємо.",
+   "shorts": {
+    "sh1": "Робот з ногами й колесами доставляє посилки",
+    "sh2": "Чому роботи ненавидять сходи",
+    "sh3": "Amazon не каже, наскільки це працює"
+   }
+  },
+  "ar": {
+   "title": "روبوتات أمازون التي تصعد السلالم: شرح",
+   "hook": "أكدت أمازون اختبار روبوتات توصيل بأرجل وعجلات في أوستن. كيف تعمل وما الذي لا نعرفه بعد.",
+   "shorts": {
+    "sh1": "روبوت بأرجل وعجلات يوصل الطرود",
+    "sh2": "لماذا تكره الروبوتات السلالم",
+    "sh3": "أمازون لا تقول مدى نجاحه"
+   }
+  },
+  "hi": {
+   "title": "Amazon के सीढ़ियाँ चढ़ने वाले डिलीवरी रोबोट",
+   "hook": "Amazon ने ऑस्टिन में पैरों और पहियों वाले डिलीवरी रोबोट के परीक्षण की पुष्टि की। वे कैसे काम करते हैं और क्या अभी पता नहीं।",
+   "shorts": {
+    "sh1": "पैरों और पहियों वाला रोबोट पार्सल पहुँचाता है",
+    "sh2": "रोबोट सीढ़ियों से क्यों हारते हैं",
+    "sh3": "Amazon नहीं बताता यह कितना काम करता है"
+   }
+  },
+  "id": {
+   "title": "Robot kurir Amazon yang memanjat tangga, dijelaskan",
+   "hook": "Amazon mengonfirmasi uji coba robot pengantar berkaki dan beroda di Austin. Cara kerjanya dan apa yang belum kita ketahui.",
+   "shorts": {
+    "sh1": "Robot berkaki dan beroda antar paket",
+    "sh2": "Mengapa robot benci tangga",
+    "sh3": "Amazon tak bilang seberapa bagus hasilnya"
+   }
+  },
+  "ja": {
+   "title": "階段を登るAmazon配達ロボットを解説",
+   "hook": "Amazonがテキサス州オースティンで脚と車輪を持つ配達ロボットの試験を認めました。仕組みと、まだ分からないこと。",
+   "shorts": {
+    "sh1": "脚と車輪のロボットが荷物を届ける",
+    "sh2": "配達ロボットが階段を苦手な理由",
+    "sh3": "Amazonは性能を明かしていない"
+   }
+  },
+  "ko": {
+   "title": "계단을 오르는 아마존 배달 로봇 해설",
+   "hook": "아마존이 오스틴에서 다리와 바퀴를 가진 배달 로봇 시험을 인정했습니다. 작동 방식과 아직 모르는 점.",
+   "shorts": {
+    "sh1": "다리와 바퀴 로봇이 택배를 배달한다",
+    "sh2": "배달 로봇이 계단을 싫어하는 이유",
+    "sh3": "아마존은 성능을 밝히지 않았다"
+   }
+  },
+  "vi": {
+   "title": "Robot giao hàng leo cầu thang của Amazon",
+   "hook": "Amazon xác nhận thử nghiệm robot giao hàng có chân và bánh xe ở Austin. Cách chúng hoạt động và điều ta chưa biết.",
+   "shorts": {
+    "sh1": "Robot có chân và bánh xe giao hàng",
+    "sh2": "Vì sao robot ghét cầu thang",
+    "sh3": "Amazon không nói nó chạy tốt ra sao"
+   }
+  },
+  "th": {
+   "title": "หุ่นยนต์ส่งของปีนบันไดของ Amazon อธิบายให้เข้าใจ",
+   "hook": "Amazon ยืนยันการทดสอบหุ่นยนต์ส่งของที่มีขาและล้อในเมืองออสติน ทำงานอย่างไรและอะไรที่ยังไม่รู้",
+   "shorts": {
+    "sh1": "หุ่นยนต์ขาและล้อส่งพัสดุ",
+    "sh2": "ทำไมหุ่นยนต์เกลียดบันได",
+    "sh3": "Amazon ไม่บอกว่าทำงานได้ดีแค่ไหน"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 7, 2026, Amazon confirmed it is testing delivery robots with four legs and wheels in Austin, Texas. Here is how they work, how you can opt out, and what Amazon has not told us yet.",
+  "tags": [
+   "Amazon",
+   "delivery robot",
+   "Rivr",
+   "Austin",
+   "stair climbing robot",
+   "robotics",
+   "tech news",
+   "last mile delivery",
+   "Amazon robots",
+   "technology"
+  ],
+  "playlist": "Tech & AI",
+  "affiliate": []
+ },
+ "format": "news-explainer",
+ "grade": "neutral",
+ "outro_text": "EARLY DAYS, REAL STREETS",
+ "next_videos": [],
+ "thumbnail": {
+  "image": "img/s03/01.jpg",
+  "headline": "ROBOT WITH LEGS",
+  "highlight": "LEGS",
+  "badge": "AMAZON",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+  "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/",
+  "https://thenextweb.com/news/amazon-delivery-robots-rivr-austin-test"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Recently, people in Austin, Texas, started filming something odd outside their homes. A small blue robot with legs climbed out of an Amazon delivery van, rolled along the street, and then stepped up the stairs to a front door with a package. On December seventh, Amazon confirmed that the videos were real. It is testing stair-climbing delivery robots, and the people filming were not seeing a prototype in a lab. They were seeing it on a real street. Here is what Amazon actually said, how the robot works, and the big questions that are still unanswered.",
+   "queries": [
+    "Amazon delivery van",
+    "Austin Texas street",
+    "delivery robot"
+   ],
+   "vqueries": [
+    "delivery van street",
+    "robot walking",
+    "Austin Texas city"
+   ],
+   "music": "Inspired.mp3",
+   "subscribe": false,
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "chapter": "What Amazon confirmed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what is confirmed. In a blog post on December seventh, Amazon said it is running a small, closely supervised test in Austin, Texas. The robots are made by Rivr, a Swiss robotics startup that Amazon acquired in March twenty twenty-six. The test runs through Amazon's Delivery Service Partners, the contractor companies that employ many of its delivery drivers. Amazon described the work as still in the early stages. News outlets including CNBC and GeekWire reported on the confirmation after videos of the robots climbing in and out of vans spread online. So this is not a rumor. It is a real pilot, even if it is a small one.",
+   "queries": [
+    "Amazon logo",
+    "Amazon warehouse",
+    "Amazon delivery"
+   ],
+   "vqueries": [
+    "Amazon warehouse",
+    "delivery truck",
+    "package delivery doorstep"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The design",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the robot itself. It has a boxy cargo body, the part that holds the package. Under it are four jointed legs, and each leg ends in a wheel. That is the clever bit. On flat ground, the robot can simply roll, which is fast and efficient. When it reaches a curb or a staircase, it can use its legs to step up, instead of getting stuck. The units in Austin are blue and carry Amazon's logo. Think of it as a hybrid between a rolling cart and a walking animal. It is built for exactly the moment where most delivery machines fail: the short stretch between the street and the front door.",
+   "queries": [
+    "quadruped robot",
+    "wheeled legged robot",
+    "robot stairs"
+   ],
+   "vqueries": [
+    "robot walking",
+    "robot climbing stairs",
+    "robotics laboratory"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The stairs problem",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why is this such a big deal? Because stairs are a nightmare for wheeled machines. A wheel is excellent on a smooth sidewalk and useless on a step taller than itself. That is why most sidewalk delivery robots stop at the curb and leave the last stretch to the customer. Legs solve the stairs but are usually slower and use more energy than wheels. Combining both is an attempt to get the best of each. Delivery companies have wanted this for years, because the last few meters, from the street to the door, are often described as the most expensive and awkward part of a delivery. That is the problem this robot is aimed at.",
+   "queries": [
+    "staircase house",
+    "front porch steps",
+    "curb sidewalk"
+   ],
+   "vqueries": [
+    "stairs climbing",
+    "front porch house",
+    "sidewalk city"
+   ],
+   "music": "Clean_Soul.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "How it works",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The design is different from earlier sidewalk robots that drive a whole route by themselves. Reports say Rivr's robots ride in the delivery van with the driver. At a stop, the robot hops out and handles the last stretch from the van to the door. Amazon describes two scenarios. In the first, the robot makes one drop-off while the driver delivers another package nearby. In the second, the robot carries a package to the door while the driver stays in the van and sorts the next stop. In both cases, the idea is to save the driver's time and effort, rather than replace the driver completely.",
+   "queries": [
+    "delivery driver van",
+    "package sorting",
+    "delivery truck"
+   ],
+   "vqueries": [
+    "delivery driver",
+    "package delivery",
+    "van driving street"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like stories like this, explained fast and checked against real sources, subscribe to Buzzwise. There is a new one every day. Now let's look at who is watching these robots, and what happens if you do not want one at your door.",
+   "queries": [
+    "subscribe button"
+   ],
+   "vqueries": [
+    "robot walking",
+    "city street"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Safety",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a detail that matters. Amazon says every test runs under close watch by staff it calls Safety Ambassadors. One of the videos that went around online appears to show a person steering a robot with a handheld controller. That fits Amazon's description of an early-stage pilot, where humans stay close to the machine. It is also a reminder of where this technology is today. The robot in these videos is not yet roaming around on its own with nobody looking. It is a test, and a test is exactly where companies learn what goes wrong, such as blocked doors, bad weather, pets, and awkward stairs.",
+   "queries": [
+    "safety vest worker",
+    "remote control robot",
+    "delivery robot supervisor"
+   ],
+   "vqueries": [
+    "robot remote control",
+    "worker safety vest",
+    "robotics testing"
+   ],
+   "music": "Crossing_the_Chasm.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Opt out",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a practical question. What if you live in the test area, and you do not want a robot walking up to your door? Amazon says customers in the area can opt out by contacting customer service. Reports differ on whether there is also an option inside the Amazon app. Some outlets say there is no app setting, so contacting Amazon directly is the way to do it. That is a small detail, but it shows how seriously companies now treat consent when machines enter people's front yards. If this ever expands, expect rules about privacy, access, and opting out to become a bigger conversation.",
+   "queries": [
+    "customer service phone",
+    "smartphone app",
+    "front door package"
+   ],
+   "vqueries": [
+    "customer service",
+    "smartphone app scrolling",
+    "package at door"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "The company",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Who is Rivr? It is a Swiss robotics startup. Amazon acquired it in March twenty twenty-six, so the company is now part of Amazon's family. This is not Rivr's first appearance in Austin. In twenty twenty-five, Rivr ran its own pilot in the city with the parcel company Veho. So the Austin test is a continuation, now with a much bigger partner. It also shows how robotics companies often work: a small startup proves the concept on a few streets, a giant company buys it, and the giant has the vans, the drivers, and the delivery routes needed to test the idea at larger scale.",
+   "queries": [
+    "Switzerland Zurich",
+    "robotics startup",
+    "Austin skyline"
+   ],
+   "vqueries": [
+    "Zurich city",
+    "robotics startup office",
+    "Austin skyline"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Scout",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Amazon has tried delivery robots before. Its earlier sidewalk robot, called Scout, was wound down. That history helps explain why this new design looks so different. Scout was a small rolling machine that traveled on sidewalks by itself. The Rivr robot instead rides in the van and uses legs for the toughest part of the trip. Whether this approach works better remains to be seen. Delivery is a messy real-world job, full of gates, dogs, uneven steps, and weather. A design that looks great in a promo video can struggle on a real street. That is exactly what pilots like the one in Austin are meant to reveal.",
+   "queries": [
+    "sidewalk delivery robot",
+    "Amazon Scout",
+    "autonomous robot sidewalk"
+   ],
+   "vqueries": [
+    "sidewalk robot",
+    "delivery robot",
+    "city street robot"
+   ],
+   "music": "Investigations.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "What we do not know",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, honesty time. Here is what we do not know. Amazon has not publicly released any performance numbers from the Austin trial. We do not know how many robots are operating, how many packages they have delivered, or how often they fail. Amazon has also not announced any plans to expand beyond this test. And we do not know whether the robots will actually save time and money compared with a human carrying the package. So when you see dramatic headlines about robots taking over delivery, remember that, so far, the confirmed facts describe a small supervised experiment in one city. That is interesting, but it is not a revolution yet.",
+   "queries": [
+    "data chart",
+    "question mark",
+    "Amazon warehouse"
+   ],
+   "vqueries": [
+    "data analytics screen",
+    "warehouse logistics",
+    "city street"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why is everyone talking about it? Partly because the videos are strange and fun to watch. A blue machine hopping out of a van is instantly shareable. But there is a bigger reason. Deliveries are a huge part of modern life, and the last few meters are where costs and effort pile up. Any machine that can reliably handle stairs could change how packages reach homes, especially in neighborhoods with steps, porches, and apartment buildings. At the same time, the technology raises fair questions about jobs, safety, privacy, and who is responsible if something goes wrong. Those questions will not be answered by one pilot. But the pilot is how the conversation begins.",
+   "queries": [
+    "apartment building steps",
+    "package delivery",
+    "city neighborhood"
+   ],
+   "vqueries": [
+    "apartment building",
+    "package delivery",
+    "city neighborhood"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "What next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what should you watch for next? First, whether Amazon shares real numbers from the test, such as delivery times, success rates, and safety results. Second, whether the pilot expands to more neighborhoods or more cities. Third, how customers react, especially when robots appear without warning. And fourth, whether other delivery companies follow with their own legged or wheeled machines. For now, the honest summary is simple. A robot with legs and wheels is delivering real packages in Austin, under human supervision, and Amazon says it is early days. The next step is the one that decides everything: whether it is truly better than a person with a box. That is the story to follow.",
+   "queries": [
+    "Amazon delivery van",
+    "robot delivery",
+    "Austin Texas"
+   ],
+   "vqueries": [
+    "delivery van",
+    "robot walking",
+    "city street"
+   ],
+   "music": "Dreamer.mp3",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Robot With Legs and Wheels Delivers Packages",
+   "text": "Amazon is testing a delivery robot with four legs that end in wheels. It rolls on flat ground, then steps up curbs and stairs to reach a front door. It is made by Rivr, a Swiss startup Amazon bought in March, and Amazon confirmed the Austin test on December seventh. It is still early. But here is why a robot with legs matters, and Amazon is testing",
+   "source_segs": [
+    "s03",
+    "s05"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Amazon is testing a legged, wheeled delivery robot in Austin.",
+   "hashtags": [
+    "#shorts",
+    "#tech",
+    "#robots",
+    "#amazon"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Why Delivery Robots Hate Stairs",
+   "text": "Most delivery robots stop at the curb. Wheels are great on sidewalks, but useless on a step taller than the wheel. Legs can climb, but they are usually slower. So Amazon's new robot uses both, rolling on flat ground and stepping up stairs. The last few meters to your door are the hardest part, and that is why most delivery robots stop at the curb",
+   "source_segs": [
+    "s04",
+    "s03"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Why stairs are the hardest part of robot delivery.",
+   "hashtags": [
+    "#shorts",
+    "#tech",
+    "#robotics",
+    "#delivery"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Amazon Won't Say How Well It Works",
+   "text": "Amazon confirmed its stair-climbing robot test in Austin. But it has released no performance numbers. No delivery counts, no failure rates, no expansion plans. Amazon says it is still early, and a safety ambassador is always watching. So the real question is whether it beats a person with a box. And that is why Amazon's stair-climbing robot has no public numbers yet",
+   "source_segs": [
+    "s07",
+    "s11"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "Amazon has shared no numbers from its Austin robot test.",
+   "hashtags": [
+    "#shorts",
+    "#tech",
+    "#amazon",
+    "#robots"
+   ]
+  }
+ ]
+}

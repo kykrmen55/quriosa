@@ -1,0 +1,611 @@
+{
+ "id": "001-ai-dwarf-planet",
+ "status": "ready",
+ "news": true,
+ "why": "Biggest science/AI story of December 8-9, 2026 (TESS TNO-2); verified via Scientific American and multiple outlets",
+ "title": "AI Found a Hidden Dwarf Planet in Five Hours",
+ "title_options": [
+  "AI Found a Hidden Dwarf Planet in Five Hours",
+  "A Student Asked AI for Planet Nine. It Found This.",
+  "The Dwarf Planet Hiding in NASA's Public Data"
+ ],
+ "topic": "TESS TNO-2: dwarf planet candidate found with Claude in public TESS data, also found by an MIT team",
+ "category": "science",
+ "loc": {
+  "cs": {
+   "title": "AI našla skrytou trpasličí planetu za pět hodin",
+   "hook": "Umělá inteligence pomohla označit možnou novou trpasličí planetu za Neptunem za zhruba pět hodin. Celý příběh a co je stále nepotvrzené.",
+   "shorts": {
+    "sh1": "AI našla trpasličí planetu za pět hodin",
+    "sh2": "Trik, který odhalí neviditelné světy",
+    "sh3": "Dvě hledání našla stejný objekt"
+   }
+  },
+  "sk": {
+   "title": "AI našla skrytú trpasličiu planétu za päť hodín",
+   "hook": "Umelá inteligencia pomohla označiť možnú novú trpasličiu planétu za Neptúnom asi za päť hodín. Celý príbeh a čo ešte nie je potvrdené.",
+   "shorts": {
+    "sh1": "AI našla trpasličiu planétu za päť hodín",
+    "sh2": "Trik, ktorý odhalí neviditeľné svety",
+    "sh3": "Dve hľadania našli ten istý objekt"
+   }
+  },
+  "pl": {
+   "title": "AI znalazła ukrytą planetę karłowatą w pięć godzin",
+   "hook": "Sztuczna inteligencja pomogła wskazać możliwą nową planetę karłowatą za Neptunem w około pięć godzin. Cała historia i to, co wciąż niepotwierdzone.",
+   "shorts": {
+    "sh1": "AI znalazła planetę karłowatą w pięć godzin",
+    "sh2": "Sztuczka, która ujawnia niewidzialne światy",
+    "sh3": "Dwa poszukiwania znalazły ten sam obiekt"
+   }
+  },
+  "de": {
+   "title": "KI findet versteckten Zwergplaneten in fünf Stunden",
+   "hook": "Eine KI half dabei, in etwa fünf Stunden einen möglichen neuen Zwergplaneten jenseits von Neptun zu entdecken. Die ganze Geschichte und was noch unbewiesen ist.",
+   "shorts": {
+    "sh1": "KI fand einen Zwergplaneten in fünf Stunden",
+    "sh2": "Der Trick, der unsichtbare Welten enthüllt",
+    "sh3": "Zwei Suchen fanden dasselbe Objekt"
+   }
+  },
+  "fr": {
+   "title": "Une IA trouve une planète naine cachée en cinq heures",
+   "hook": "Une IA a aidé à repérer une possible nouvelle planète naine au-delà de Neptune en environ cinq heures. Toute l'histoire et ce qui reste à prouver.",
+   "shorts": {
+    "sh1": "Une IA trouve une planète naine en cinq heures",
+    "sh2": "L'astuce qui révèle des mondes invisibles",
+    "sh3": "Deux recherches ont trouvé le même objet"
+   }
+  },
+  "es": {
+   "title": "Una IA halló un planeta enano oculto en cinco horas",
+   "hook": "Una IA ayudó a señalar un posible nuevo planeta enano más allá de Neptuno en unas cinco horas. La historia completa y lo que aún no está probado.",
+   "shorts": {
+    "sh1": "Una IA halló un planeta enano en cinco horas",
+    "sh2": "El truco que revela mundos invisibles",
+    "sh3": "Dos búsquedas hallaron el mismo objeto"
+   }
+  },
+  "pt": {
+   "title": "IA encontra planeta anão escondido em cinco horas",
+   "hook": "Uma IA ajudou a apontar um possível novo planeta anão além de Netuno em cerca de cinco horas. A história completa e o que ainda não foi provado.",
+   "shorts": {
+    "sh1": "IA encontra planeta anão em cinco horas",
+    "sh2": "O truque que revela mundos invisíveis",
+    "sh3": "Duas buscas acharam o mesmo objeto"
+   }
+  },
+  "it": {
+   "title": "Un'IA trova un pianeta nano nascosto in cinque ore",
+   "hook": "Un'IA ha aiutato a individuare un possibile nuovo pianeta nano oltre Nettuno in circa cinque ore. La storia completa e ciò che non è ancora provato.",
+   "shorts": {
+    "sh1": "Un'IA trova un pianeta nano in cinque ore",
+    "sh2": "Il trucco che rivela mondi invisibili",
+    "sh3": "Due ricerche hanno trovato lo stesso oggetto"
+   }
+  },
+  "nl": {
+   "title": "AI vindt verborgen dwergplaneet in vijf uur",
+   "hook": "Een AI hielp om in ongeveer vijf uur een mogelijke nieuwe dwergplaneet voorbij Neptunus aan te wijzen. Het hele verhaal en wat nog niet bewezen is.",
+   "shorts": {
+    "sh1": "AI vond een dwergplaneet in vijf uur",
+    "sh2": "De truc die onzichtbare werelden onthult",
+    "sh3": "Twee zoektochten vonden hetzelfde object"
+   }
+  },
+  "sv": {
+   "title": "AI hittade en dold dvärgplanet på fem timmar",
+   "hook": "En AI hjälpte till att peka ut en möjlig ny dvärgplanet bortom Neptunus på cirka fem timmar. Hela historien och vad som ännu inte är bevisat.",
+   "shorts": {
+    "sh1": "AI hittade en dvärgplanet på fem timmar",
+    "sh2": "Tricket som avslöjar osynliga världar",
+    "sh3": "Två sökningar hittade samma objekt"
+   }
+  },
+  "tr": {
+   "title": "Yapay zekâ gizli cüce gezegeni beş saatte buldu",
+   "hook": "Bir yapay zekâ, Neptün'ün ötesinde olası yeni bir cüce gezegeni yaklaşık beş saatte işaretlemeye yardım etti. Tüm hikâye ve henüz kanıtlanmayanlar.",
+   "shorts": {
+    "sh1": "Yapay zekâ cüce gezegeni beş saatte buldu",
+    "sh2": "Görünmez dünyaları ortaya çıkaran hile",
+    "sh3": "İki ayrı arama aynı cismi buldu"
+   }
+  },
+  "ru": {
+   "title": "ИИ нашёл скрытую карликовую планету за пять часов",
+   "hook": "ИИ помог за пять часов обнаружить возможную новую карликовую планету за Нептуном. Вся история и то, что ещё не доказано.",
+   "shorts": {
+    "sh1": "ИИ нашёл карликовую планету за пять часов",
+    "sh2": "Приём, который открывает невидимые миры",
+    "sh3": "Два поиска нашли один и тот же объект"
+   }
+  },
+  "uk": {
+   "title": "ШІ знайшов приховану карликову планету за п'ять годин",
+   "hook": "ШІ допоміг за п'ять годин виявити можливу нову карликову планету за Нептуном. Уся історія і те, що ще не доведено.",
+   "shorts": {
+    "sh1": "ШІ знайшов карликову планету за п'ять годин",
+    "sh2": "Прийом, що відкриває невидимі світи",
+    "sh3": "Два пошуки знайшли один об'єкт"
+   }
+  },
+  "ar": {
+   "title": "ذكاء اصطناعي يجد كوكبًا قزمًا خفيًا في خمس ساعات",
+   "hook": "ساعد ذكاء اصطناعي في رصد كوكب قزم محتمل خلف نبتون في نحو خمس ساعات. القصة كاملة وما لم يثبت بعد.",
+   "shorts": {
+    "sh1": "ذكاء اصطناعي يجد كوكبًا قزمًا في خمس ساعات",
+    "sh2": "الحيلة التي تكشف عوالم غير مرئية",
+    "sh3": "بحثان مختلفان وجدا الجسم نفسه"
+   }
+  },
+  "hi": {
+   "title": "AI ने पाँच घंटे में छिपा बौना ग्रह खोजा",
+   "hook": "एक AI ने नेप्च्यून के पार संभावित नए बौने ग्रह को लगभग पाँच घंटे में पहचानने में मदद की। पूरी कहानी और जो अभी साबित नहीं हुआ।",
+   "shorts": {
+    "sh1": "AI ने पाँच घंटे में बौना ग्रह खोजा",
+    "sh2": "अदृश्य दुनिया दिखाने वाली तरकीब",
+    "sh3": "दो खोजों ने एक ही वस्तु पाई"
+   }
+  },
+  "id": {
+   "title": "AI temukan planet kerdil tersembunyi dalam lima jam",
+   "hook": "Sebuah AI membantu menandai kemungkinan planet kerdil baru di luar Neptunus dalam sekitar lima jam. Kisah lengkap dan apa yang belum terbukti.",
+   "shorts": {
+    "sh1": "AI temukan planet kerdil dalam lima jam",
+    "sh2": "Trik yang membuka dunia tak terlihat",
+    "sh3": "Dua pencarian menemukan objek yang sama"
+   }
+  },
+  "ja": {
+   "title": "AIが5時間で隠れた準惑星を発見",
+   "hook": "AIが約5時間で、海王星の外側にある新たな準惑星の候補を見つける手助けをしました。全容と、まだ確定していないこと。",
+   "shorts": {
+    "sh1": "AIが5時間で準惑星を発見",
+    "sh2": "見えない世界を暴く技",
+    "sh3": "2つの探索が同じ天体を発見"
+   }
+  },
+  "ko": {
+   "title": "AI가 5시간 만에 숨은 왜행성을 찾았다",
+   "hook": "AI가 약 5시간 만에 해왕성 너머의 새로운 왜행성 후보를 찾는 데 도움을 줬습니다. 전체 이야기와 아직 입증되지 않은 점.",
+   "shorts": {
+    "sh1": "AI가 5시간 만에 왜행성을 찾다",
+    "sh2": "보이지 않는 세계를 드러내는 기술",
+    "sh3": "두 번의 탐색이 같은 천체를 찾았다"
+   }
+  },
+  "vi": {
+   "title": "AI tìm ra hành tinh lùn ẩn mình trong năm giờ",
+   "hook": "Một AI đã giúp phát hiện ứng viên hành tinh lùn mới ngoài sao Hải Vương trong khoảng năm giờ. Toàn bộ câu chuyện và điều chưa được chứng minh.",
+   "shorts": {
+    "sh1": "AI tìm ra hành tinh lùn trong năm giờ",
+    "sh2": "Mẹo giúp thấy những thế giới vô hình",
+    "sh3": "Hai cuộc tìm kiếm cùng thấy một vật thể"
+   }
+  },
+  "th": {
+   "title": "AI พบดาวเคราะห์แคระที่ซ่อนอยู่ในห้าชั่วโมง",
+   "hook": "AI ช่วยชี้เป้าดาวเคราะห์แคระดวงใหม่ที่เป็นไปได้เลยดาวเนปจูนในเวลาราวห้าชั่วโมง เรื่องราวทั้งหมดและสิ่งที่ยังพิสูจน์ไม่ได้",
+   "shorts": {
+    "sh1": "AI พบดาวเคราะห์แคระในห้าชั่วโมง",
+    "sh2": "เทคนิคที่เผยโลกที่มองไม่เห็น",
+    "sh3": "การค้นหาสองครั้งพบวัตถุเดียวกัน"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 8, 2026, an AI company said its model helped flag a possible new dwarf planet beyond Neptune in about five hours, using public NASA TESS data. Here is the full story, the second team that found it too, and what is still unproven.",
+  "tags": [
+   "dwarf planet",
+   "TESS TNO-2",
+   "AI discovery",
+   "Planet Nine",
+   "NASA TESS",
+   "Neptune",
+   "space news",
+   "Claude",
+   "astronomy",
+   "science news"
+  ],
+  "playlist": "Science & Space",
+  "affiliate": []
+ },
+ "format": "news-explainer",
+ "grade": "space",
+ "outro_text": "CANDIDATE, NOT CONFIRMED",
+ "next_videos": [],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "AI FOUND IT",
+  "highlight": "AI",
+  "badge": "5 HOURS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
+  "https://tech.yahoo.com/ai/claude/articles/astronomer-discovers-dwarf-planet-anthropic-190000445.html",
+  "https://stratnewsglobal.com/technology/anthropic-claude-dwarf-planet-discovery-nasa-tess/",
+  "https://www.neoteo.com/en/claude-dwarf-planet-discovery-koblischke-says-it-helped-him-identify-candidate-tess-tno-2"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December eighth, an AI company announced that its model helped find a possible new dwarf planet beyond Neptune. It took about five hours. The data was public, free, and had been sitting online for years. And here is the strangest part. The student who started the search was not even looking for a dwarf planet. He was hunting for something far bigger, a world that astronomers have argued about for a decade. Stay until the end, because the story has a twist about who else found this object first, and why that matters more than you think.",
+   "queries": [
+    "Neptune planet",
+    "solar system illustration",
+    "NASA TESS spacecraft",
+    "night sky stars"
+   ],
+   "vqueries": [
+    "solar system animation",
+    "telescope observatory night",
+    "stars timelapse"
+   ],
+   "music": "Mesmerize.mp3",
+   "subscribe": false,
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "chapter": "Who and what",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "His name is Nolan Koblischke, and he is a doctoral student at the University of Toronto. He had a simple but bold request. He asked Anthropic's AI model, Claude, to search public astronomy datasets for Planet Nine. And if it could not find that, he asked it to look for a new dwarf planet candidate instead. That second line turned out to be the important one. Claude did not give up, which Koblischke said earlier AI models often did. After about five hours, it flagged one unusually bright dot. The candidate now has a working name that sounds like a license plate: TESS T N O two. Let's unpack every part of that name, because each part tells a piece of the story.",
+   "queries": [
+    "University of Toronto",
+    "astronomer telescope",
+    "computer code screen"
+   ],
+   "vqueries": [
+    "university campus",
+    "computer code screen",
+    "programmer typing"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "What is a dwarf planet",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, what is a dwarf planet? In two thousand six, the International Astronomical Union set the rules. A dwarf planet must orbit the Sun, it must be massive enough that its own gravity pulls it into a roughly round shape, and it must not be a moon. Unlike a full planet, it has not cleared other objects out of its path. Today, the best known dwarf planets are Pluto, Eris, Haumea, Makemake, and Ceres. The word candidate matters here. TESS T N O two is not on that list. No official body has recognized it. It is a candidate, a strong suspect that still needs more evidence. Keep that word in mind, because it comes back at the end.",
+   "queries": [
+    "Pluto New Horizons",
+    "Ceres dwarf planet",
+    "Eris dwarf planet",
+    "Makemake"
+   ],
+   "vqueries": [
+    "Pluto animation",
+    "asteroid belt space",
+    "dwarf planet"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Planet Nine",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what was he really hunting? Planet Nine. In twenty sixteen, two Caltech astronomers, Konstantin Batygin and Mike Brown, argued that a large, unseen planet might be lurking far beyond Neptune. Their evidence was indirect. Some distant icy objects seem to travel on orbits that line up in a strange way, as if something massive were tugging on them. Nobody has ever actually seen this planet. Many astronomers doubt it exists at all, and others keep searching. It is one of the biggest open puzzles in our solar system. So when Koblischke aimed an AI at the hunt, he was joining a famously difficult search. And here is the thing. This object is too small to be Planet Nine. But it was hiding in the same dark region of space.",
+   "queries": [
+    "Planet Nine artist concept",
+    "Caltech",
+    "Kuiper belt illustration"
+   ],
+   "vqueries": [
+    "planet space dark animation",
+    "solar system outer planets",
+    "stars deep space"
+   ],
+   "music": "Floating_Cities.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The telescope",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The data came from a NASA spacecraft called TESS, the Transiting Exoplanet Survey Satellite. It launched in twenty eighteen with one main job: watch bright stars for tiny dips in light, which can reveal planets passing in front of them. TESS was built to find worlds around other stars. But to do that job, it takes enormous numbers of images of large patches of the sky, over and over, and NASA makes that data public. Nobody designed it to hunt for icy bodies at the edge of our own solar system. Yet those same pictures quietly recorded faint things drifting through the background. The images were there for anyone to download. What was missing was a way to dig through them.",
+   "queries": [
+    "TESS spacecraft NASA",
+    "NASA Goddard",
+    "exoplanet transit illustration"
+   ],
+   "vqueries": [
+    "spacecraft launch rocket",
+    "satellite in orbit",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "The trick",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the trick Claude used. It is called shift and stack. A single TESS image of a distant, faint object shows almost nothing, because the object is far too dim. But distant objects move slowly across the sky. So you guess how fast and in which direction the object is drifting. Then you shift each image by that amount, and stack them on top of each other. If your guess is right, the faint dot lines up in every frame and adds up, until it becomes bright enough to see. Stars stay put and smear into streaks. The catch is that you must try an enormous number of guesses. According to reports, Claude wrote its own code to run this kind of search. That is exactly the kind of tedious, repetitive work computers are good at.",
+   "queries": [
+    "image stacking astronomy",
+    "star trails",
+    "astronomy data"
+   ],
+   "vqueries": [
+    "star trails timelapse",
+    "night sky timelapse",
+    "computer data processing"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like stories like this, explained fast and checked against real sources, subscribe to Buzzwise. There is a new one every day. Now back to the dwarf planet, because we have only just reached the part where it gets strange.",
+   "queries": [
+    "subscribe button"
+   ],
+   "vqueries": [
+    "night sky stars",
+    "telescope night"
+   ],
+   "music": "Inspired.mp3",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Where it hid",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what makes this object special. It was hiding in plain sight. Reports say it sits in a part of the sky packed with stars from the Milky Way. Think of trying to spot one slow firefly in front of a stadium full of flashing cameras. In a crowded star field, a faint moving dot is easy to confuse with background stars, and the usual automated searches struggle. That is one reason dwarf planets in these regions are especially hard to find. It is also why a method that stacks images and checks every possible motion can succeed where a quick glance does not. The object was not unreachable. It was buried.",
+   "queries": [
+    "Milky Way star field",
+    "galactic center sky",
+    "Milky Way night"
+   ],
+   "vqueries": [
+    "milky way timelapse",
+    "star field",
+    "night sky stars"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "The detection",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what did the search actually find? An unusually bright object in TESS images from twenty nineteen. Then astronomers looked at later images. The same object showed up again in twenty twenty-two and twenty twenty-three, but in new positions. That detail is critical. Background stars do not move like that. An object that shifts position over the years is orbiting the Sun, which is exactly what you would expect from something beyond Neptune. Neptune itself circles the Sun at roughly thirty times the distance between the Earth and the Sun. Anything out there is cold, dark, and very slow. Yet this one reflected enough sunlight to stand out in a space telescope built to look at stars.",
+   "queries": [
+    "Neptune",
+    "outer solar system diagram",
+    "orbit diagram solar system"
+   ],
+   "vqueries": [
+    "Neptune animation",
+    "solar system orbits animation",
+    "space dark"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "How big",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, how big is it? Early estimates put TESS T N O two at about seven hundred to nine hundred kilometers across. That is roughly four hundred thirty-five to five hundred sixty miles. For comparison, Pluto is about twenty-three hundred kilometers wide, so this object is roughly a third as wide. Scientific American reported that it may be about the twentieth largest dwarf planet candidate in the solar system, if the numbers hold. But there is a catch. Brightness does not equal size. A small object with a very shiny surface can look as bright as a large dark one, and astronomers do not yet know how reflective this one is. So treat those figures as a first guess, not a final answer.",
+   "queries": [
+    "Pluto size comparison",
+    "Earth Pluto comparison",
+    "Moon Earth size"
+   ],
+   "vqueries": [
+    "planet size comparison",
+    "Pluto animation",
+    "space dark"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "The AI problem",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Whenever AI claims a discovery, there is a fair worry. Language models are known to make things up, which researchers call hallucination. So how do you know the object is real? You check it somewhere else. According to the reporting, astronomers advised comparing the result with other telescopes' archives. The object was cross-checked against data from other surveys, including Pan-STARRS and the Subaru telescope, which helped rule out the possibility that it was just a background star. In other words, the AI proposed a candidate, and traditional astronomy tested it. That is a healthy way to use these tools: the machine does the huge search, humans and independent data decide what is true.",
+   "queries": [
+    "Subaru telescope Mauna Kea",
+    "Pan-STARRS telescope",
+    "observatory dome"
+   ],
+   "vqueries": [
+    "observatory telescope dome",
+    "telescope night sky",
+    "Mauna Kea observatory"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "The twist",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now for the twist I promised. Koblischke was not the first to claim this object. A team at the Massachusetts Institute of Technology had already found it. In mid-November, they posted a paper online that searched about eight years of TESS images and catalogued eleven objects beyond Neptune. Their largest one was TESS T N O two. It was the very same object Claude had flagged. Koblischke had found it independently, and the MIT team invited him to join their paper. This is actually good news for the science. Two separate searches, using different approaches, landed on the same dot in the sky. That is far more convincing than a single result.",
+   "queries": [
+    "MIT campus",
+    "MIT Cambridge",
+    "astronomy research"
+   ],
+   "vqueries": [
+    "university campus",
+    "scientists working computer",
+    "research laboratory"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "The caveats",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So is it officially a new dwarf planet? No. And honesty matters here. The International Astronomical Union has not recognized it. The MIT paper is a preprint, which means it has not yet been through peer review. The size is only an estimate. Astronomers still need follow-up observations to measure how big it is and whether it is round, which is one of the physical tests for a dwarf planet. Researchers have proposed using radio telescopes to learn more about its size and makeup. Interestingly, reports note that two astronomers, Greg Laughlin and Malena Rice, came close to finding this object in a twenty twenty study, but ended their search too soon.",
+   "queries": [
+    "radio telescope array",
+    "ALMA telescope",
+    "astronomers meeting"
+   ],
+   "vqueries": [
+    "radio telescope",
+    "telescope observatory",
+    "scientist laboratory"
+   ],
+   "music": "Clean_Soul.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why is this a big deal? Not because we found one more icy rock. The solar system is full of them. It matters because of how it was found. Huge public archives of space images already exist, and most of them have only been searched in the obvious ways. If an AI can write the code, run the search, and surface a real candidate in five hours, there may be many more objects hiding in data we already own. It also shows the right way to use AI in science. The model made a suggestion. Independent telescopes and a second research team checked it. Nobody just trusted the machine, and that is why the claim is credible.",
+   "queries": [
+    "data center server",
+    "astronomy data archive",
+    "supercomputer"
+   ],
+   "vqueries": [
+    "server room",
+    "data center",
+    "computer code screen"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "What next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what happens now? First, astronomers will watch the object again to pin down its orbit, which should show where it travels and how it behaves. Then come measurements of its size and surface, possibly with radio telescopes. If the numbers hold, it could join the list of dwarf planets that scientists seriously discuss, and the International Astronomical Union would have the final word. And the search will go on. Planet Nine remains unseen. Maybe the next surprise is already sitting in a public archive. So the real question is not whether AI can find a dwarf planet. It is what else we have already photographed, and never noticed. And if that question has you curious, this next story is just as strange, and it is about robots that climb stairs.",
+   "queries": [
+    "night sky stars",
+    "telescope night",
+    "Neptune planet"
+   ],
+   "vqueries": [
+    "night sky stars",
+    "telescope night",
+    "galaxy space"
+   ],
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "AI Found a Dwarf Planet in Five Hours",
+   "text": "An AI found a possible dwarf planet in about five hours. A PhD student asked it to hunt for Planet Nine in public NASA data. It did not find Planet Nine. Instead, it flagged a bright object beyond Neptune, about seven hundred to nine hundred kilometers wide. The data had been public for years. Nobody searched it this way, until an AI wrote the code. And that is exactly how",
+   "source_segs": [
+    "s01",
+    "s02",
+    "s10"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "An AI found a possible dwarf planet in public NASA data.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#ai",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Trick That Reveals Invisible Worlds",
+   "text": "Objects too dim to show up in any single photo can still be found. The trick is called shift and stack. You guess how fast a faint object moves. Then you shift every image by that amount and stack them. Stars smear into streaks, but the hidden object adds up into a bright dot. The hard part is trying an enormous number of guesses, which is how an AI found",
+   "source_segs": [
+    "s06",
+    "s08"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Shift and stack: how astronomers find objects too faint to see.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#astronomy",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Two Searches Found the Same Object",
+   "text": "Two teams found the same hidden object, separately. A team at MIT searched about eight years of NASA TESS images and listed eleven objects beyond Neptune. Their largest matched what a Toronto student and an AI had found on their own. Two different searches landing on one dot is far more convincing. But it is still only a candidate. And that is why two teams found the same hidden object",
+   "source_segs": [
+    "s12",
+    "s13"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "Two independent searches found the same object beyond Neptune.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#discovery",
+    "#science"
+   ]
+  }
+ ]
+}

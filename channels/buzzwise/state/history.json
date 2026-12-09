@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "episode": "001-ai-dwarf-planet",
+  "date": "2026-12-09",
+  "topic": "TESS TNO-2 dwarf planet candidate found with AI",
+  "category": "science",
+  "title": "AI Found a Hidden Dwarf Planet in Five Hours"
+ },
+ {
+  "episode": "002-amazon-rivr-robots",
+  "date": "2026-12-09",
+  "topic": "Amazon Rivr stair-climbing delivery robots in Austin",
+  "category": "tech",
+  "title": "Amazon's Stair-Climbing Delivery Robots, Explained"
+ }
+]
