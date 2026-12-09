@@ -6,7 +6,7 @@ The owner (Czech speaker) wants income. When something is impossible, write it t
 (Czech, short), send the same text to Telegram (`python engine/notify.py --file state/ALERT.md`) and continue.
 
 ## How production works now (saves the owner's Claude credits)
-- **Every day, no AI:** GitHub Actions (`.github/workflows/daily.yml`, 06:05 UTC) runs `python engine/produce.py`:
+- **Every day, no AI:** GitHub Actions (`.github/workflows/daily.yml`, 09:15 UTC) runs `python engine/produce.py`:
   takes the next `"status": "ready"` episode (topical `"news": true` ones first), voice → images → footage →
   render → thumbnail → checks → description (chapters, watch next, affiliate, credits) → schedule → upload →
   playlists → history → PLAN.md → Telegram. You never render or upload in the writer run.

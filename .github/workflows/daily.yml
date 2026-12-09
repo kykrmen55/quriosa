@@ -2,7 +2,7 @@ name: Daily episode
 
 on:
   schedule:
-    - cron: "5 6 * * *"        # 07:05 Prague (winter) – produces tomorrow's video + 3 Shorts
+    - cron: "15 9 * * *"       # 10:15 Prague (winter) – after the writer run; produces tomorrow's video + 3 Shorts
   workflow_dispatch: {}
 
 permissions:
