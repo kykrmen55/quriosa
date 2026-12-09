@@ -1,20 +1,36 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "days": 28,
  "channel": {
   "viewCount": "0",
-  "subscriberCount": "0",
+  "subscriberCount": "2",
   "hiddenSubscriberCount": false,
-  "videoCount": "1"
+  "videoCount": "3"
  },
  "videos": [
+  {
+   "video": "_srqfGJs84I",
+   "title": "The Ocean Made a Sound Nobody Could Explain #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T11:00:36Z",
+   "duration": "PT39S",
+   "total_views": 3
+  },
+  {
+   "video": "lozmCEPc1Fc",
+   "title": "The Anglerfish Male Literally Melts Into the Female 😳 #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T00:00:20Z",
+   "duration": "PT40S",
+   "total_views": 308
+  },
   {
    "video": "O9qx0-cp_cE",
    "title": "NASA Fixed Voyager 1 From 15 Billion Miles Away #shorts",
    "privacy": "private",
    "published": "2026-12-08T23:35:23Z",
    "duration": "PT37S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "GD6QCzvM_dI",
@@ -22,7 +38,7 @@
    "privacy": "private",
    "published": "2026-12-08T23:35:20Z",
    "duration": "PT34S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "qUuQ9qKCOtE",
@@ -30,7 +46,7 @@
    "privacy": "private",
    "published": "2026-12-08T23:35:16Z",
    "duration": "PT40S",
-   "total_views": 0
+   "total_views": 3
   },
   {
    "video": "_2L8AOcb788",
@@ -38,7 +54,7 @@
    "privacy": "private",
    "published": "2026-12-08T23:34:59Z",
    "duration": "PT9M4S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "JYzb9cdZnIk",
@@ -46,7 +62,7 @@
    "privacy": "public",
    "published": "2026-12-08T22:10:38Z",
    "duration": "PT8M2S",
-   "total_views": 3
+   "total_views": 4
   },
   {
    "video": "Ut7dVQDi16I",
@@ -54,23 +70,7 @@
    "privacy": "private",
    "published": "2026-12-08T20:37:54Z",
    "duration": "PT33S",
-   "total_views": 0
-  },
-  {
-   "video": "_srqfGJs84I",
-   "title": "The Ocean Made a Sound Nobody Could Explain #shorts",
-   "privacy": "private",
-   "published": "2026-12-08T20:37:47Z",
-   "duration": "PT39S",
-   "total_views": 0
-  },
-  {
-   "video": "lozmCEPc1Fc",
-   "title": "The Anglerfish Male Literally Melts Into the Female 😳 #shorts",
-   "privacy": "private",
-   "published": "2026-12-08T20:37:41Z",
-   "duration": "PT40S",
-   "total_views": 0
+   "total_views": 3
   }
  ]
 }

@@ -1,0 +1,558 @@
+{
+ "id": "005-gorilla-ladder",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: Dec 2026 coverage of two zoo gorillas forming a living ladder to beat an electric barrier (Primates study); animal-intelligence angle with tool-use rundown; different category from fish/space.",
+ "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+ "title_options": [
+  "Two Gorillas Built a Living Ladder to Beat a Fence",
+  "Animals That Use Tools (Gorillas Just Went Further)",
+  "The Gorilla Trick Scientists Didn't Expect"
+ ],
+ "topic": "Two western lowland gorillas cooperate to climb past an electric barrier, plus the most surprising animal tool users",
+ "category": "animals",
+ "publish": {
+  "description_hook": "Two female gorillas at a safari park in Israel solved a puzzle that scientists did not expect: one became a ladder for the other. Then we look at the animals that use tools in ways that keep surprising biologists.",
+  "tags": [
+   "gorilla",
+   "animal intelligence",
+   "tool use",
+   "animal facts",
+   "crows",
+   "octopus",
+   "dolphins",
+   "science news"
+  ],
+  "playlist": "Animals & Nature",
+  "affiliate": [
+   {
+    "label": "Book about animal intelligence",
+    "q": "book animal intelligence"
+   }
+  ]
+ },
+ "format": "the real story behind",
+ "grade": "neutral",
+ "outro_text": "SMARTER THAN WE THOUGHT",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "A LIVING LADDER",
+  "highlight": "LADDER",
+  "badge": "2 GORILLAS",
+  "side": "left"
+ },
+ "sources": [
+  "https://sciencedaily.com/releases/2026/11/261130075010.htm",
+  "https://phys.org/news/2013-11-wild-gorilla-pole-ladder.html",
+  "https://en.wikipedia.org/wiki/Tool_use_by_animals",
+  "https://en.wikipedia.org/wiki/Western_gorilla",
+  "https://gorillafund.org/uncategorized/mountain-gorilla-tool-use-reported/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In a safari park in Israel, two gorillas were looking at a branch they could not reach. The trunk of the tree was wrapped with an electric barrier, which stopped them from simply climbing up. A gorilla is strong enough to break a lot of things, but these two were not interested in force. One of them walked to the tree, stood still, and held her position. The other climbed onto her back, and used her as a ladder. Scientists wrote it up in a new study, and they say it was not an accident, because the gorillas did it again. And that is only the beginning of a story about animals that use their minds.",
+   "queries": [
+    "Western lowland gorilla",
+    "Gorilla zoo",
+    "Gorilla climbing tree",
+    "Gorilla family"
+   ],
+   "vqueries": [
+    "gorilla",
+    "gorilla zoo",
+    "gorilla family"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Meet Amelia and Lisha",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The gorillas are two females named Amelia and Lisha. They are half-sisters, western lowland gorillas, living in the Ramat Gan Safari near Tel Aviv, in Israel. Western lowland gorillas are the most common gorilla subspecies, and they live in the forests of central Africa. Researchers led by Michael Levitzky documented what the two did, and the study appeared in the journal Primates. In science, a single story about animal behavior is easy to dismiss. So the researchers did what good scientists do. They counted, and they wrote down every detail, so that other scientists could check them. That is what turns a cute video into evidence.",
+   "queries": [
+    "Western lowland gorilla female",
+    "Gorilla portrait",
+    "Gorilla mother",
+    "Ramat Gan Safari"
+   ],
+   "vqueries": [
+    "gorilla portrait",
+    "gorilla female",
+    "gorilla eating"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The puzzle",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what happened. In the enclosure, there was a tree with a branch that held food. The tree trunk was protected with an electric barrier, so a gorilla could not climb it without getting a shock. It was a fairly simple block, with an obvious solution if you were a human with a stool. For a gorilla, it was a real puzzle. Instead of giving up, or trying to jump, the gorillas worked it out. One stood by the tree, near the branch, and became a platform. The other used her as a step to reach the food. Each time, they solved it together. Notice what that needs. The gorilla who becomes the ladder must stay still, and must trust her sister not to hurt her. The one who climbs must read the situation, and wait. It is a small scene, but it contains a plan with two roles.",
+   "queries": [
+    "Zoo enclosure tree branch",
+    "Electric fence",
+    "Gorilla enclosure",
+    "Tree trunk fence"
+   ],
+   "vqueries": [
+    "zoo enclosure",
+    "gorilla climbing",
+    "tree branch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Three times, not once",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The most important detail is the repeat. The study records three events, with the same two gorillas. That matters, because a single lucky moment is a story. Three times is a pattern. It suggests that the gorillas understood the problem, and understood that the other one could help. The authors are careful. This is a small study. It has two animals. And it happened in a zoo. A zoo is not the wild, and a puzzle in an enclosure is not the same as survival. Animals in zoos also have time, safety and attention that wild animals do not, and that can change how they behave. But in animal intelligence, small observations have often changed the big picture. Let us look at some of the others.",
+   "queries": [
+    "Gorilla tree climbing",
+    "Primate research",
+    "Scientist notebook observation",
+    "Gorilla zoo keeper"
+   ],
+   "vqueries": [
+    "primate research",
+    "gorilla climbing",
+    "scientist watching animals"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you want more stories about what animals can really do, subscribe to Quriosa. Because the next one involves a crow, a piece of wire, and a problem it was never taught.",
+   "queries": [
+    "Gorilla family",
+    "Gorilla eating"
+   ],
+   "vqueries": [
+    "gorilla family",
+    "gorilla"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "The wire and the crow",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "New Caledonian crows live on islands in the Pacific, and they make tools in the wild. They cut twigs and leaves into probes to pull insect larvae out of holes. They go further, because they can make a hooked tool, by choosing a forked twig, stripping the parts they do not need, and sharpening the end. Then there is a lab crow named Betty. Researchers gave her a piece of straight wire, and a food bucket she needed to hook. Betty bent the wire into a hook by herself. Nobody had taught her. It became one of the most famous animal tool experiments ever done.",
+   "queries": [
+    "New Caledonian crow tool",
+    "Crow with stick",
+    "Corvid",
+    "Crow problem solving"
+   ],
+   "vqueries": [
+    "crow tool",
+    "crow bird",
+    "crow intelligence"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The octopus with the coconut",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now go underwater. Divers watched octopuses of a species called the veined octopus collecting discarded coconut shells on the seafloor. The octopus would carry them, tucked under its body, for up to twenty meters. Then it would assemble the halves into a shelter, like a mobile home. At least four were seen doing it. Some biologists argue that this is not strictly tool use, because the shell mainly offers protection, and the octopus is just using an object. But it is planning. The octopus carries a tool it does not need yet, because it knows it will need it later. And that is a mental trick that very few animals do.",
+   "queries": [
+    "Veined octopus coconut shell",
+    "Octopus Amphioctopus marginatus",
+    "Octopus underwater",
+    "Coconut shell sea floor"
+   ],
+   "vqueries": [
+    "octopus coconut",
+    "octopus underwater",
+    "octopus seafloor"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Dolphins with sponges",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In Shark Bay, in Western Australia, some bottlenose dolphins use sponges. They tear off a cone-shaped sponge from the seafloor, and wear it over their snout, like a glove. Then they use it to protect themselves while they poke along the bottom looking for fish. About forty-one to fifty-four of them have been recorded doing it. And the strangest part is who does it. Sponging is heavily biased toward females. And genetic studies suggest that all the spongers descend from a single mother line. That points to something rare in the animal kingdom. A skill passed from mother to daughter, a bit like a family recipe.",
+   "queries": [
+    "Bottlenose dolphin Shark Bay",
+    "Dolphin sponge",
+    "Dolphins Western Australia",
+    "Marine sponge seafloor"
+   ],
+   "vqueries": [
+    "dolphin underwater",
+    "dolphin ocean",
+    "sea sponge"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The sea otter and the stone",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One of the most familiar tool users is the sea otter. It floats on its back, balances a stone on its chest, and hits a shellfish against it. It can swing at about one hundred eighty blows per minute. Some otters also use rocks to pry abalone off the seafloor. And a sea otter has a special skin pouch under its foreleg where it keeps a favorite stone. It carries the same one around. Now think about what that means. The otter has a tool, it values the tool, and it stores it in a pocket. If you saw a human do it, you would not be surprised. But you would be, if you knew how rare it is.",
+   "queries": [
+    "Sea otter stone",
+    "Sea otter eating clam",
+    "Sea otter floating",
+    "Sea otter California"
+   ],
+   "vqueries": [
+    "sea otter",
+    "sea otter eating",
+    "otter water"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Elephants and the fence",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Elephants do it too. In one study of thirteen captive Asian elephants, eight of them modified branches, and used them to swat flies. They have also been seen digging a waterhole, then plugging it with a ball of bark to slow evaporation, so that they have water for later. And some elephants have been seen dropping large rocks onto electric fences, to break the wires. Now, notice something. That is exactly the kind of obstacle the gorillas faced. Animals that live around human barriers are learning from them. In many places, the electric fence is now a daily test, and some animals are passing it.",
+   "queries": [
+    "Asian elephant branch fly swat",
+    "Elephant tool use",
+    "African elephant waterhole",
+    "Elephant electric fence"
+   ],
+   "vqueries": [
+    "elephant",
+    "elephant water",
+    "elephants walking"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Chimpanzees and the termite stick",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "But the story that started it all is the chimpanzee. In nineteen sixty, a young researcher named Jane Goodall watched chimpanzees in Tanzania strip leaves from twigs and push the stems into insect nests to fish for them. Until then, scientists believed that only humans made tools. Goodall's observation forced scientists to rethink what makes humans special, and to ask whether any line between us and other animals is as sharp as it looks. Today, tool use has been recorded in many animals. And each time, the old line between humans and animals gets a little blurrier.",
+   "queries": [
+    "Chimpanzee termite fishing",
+    "Jane Goodall chimpanzees",
+    "Chimpanzee tool use",
+    "Gombe chimpanzee"
+   ],
+   "vqueries": [
+    "chimpanzee",
+    "chimpanzee tool",
+    "gombe"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Another gorilla ladder",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a surprise for the gorilla story. In twenty thirteen, researchers at the Karisoke Research Center in Rwanda reported something similar, in the wild. A mountain gorilla was seen using a bamboo pole as a ladder, to help its young climb up to a hard-to-reach spot. The observation had been made in twenty ten. That is not the same event, and there was no electric fence. But it is the same idea. A gorilla that sees a pole, and sees a problem, and joins them together. It suggests the new zoo study is not an isolated case, and these great apes may be more creative than we have assumed.",
+   "queries": [
+    "Mountain gorilla Volcanoes National Park",
+    "Karisoke Research Center",
+    "Mountain gorilla bamboo",
+    "Bamboo forest Rwanda"
+   ],
+   "vqueries": [
+    "mountain gorilla",
+    "bamboo forest",
+    "gorilla forest"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Why it matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why do scientists care about a ladder made of a gorilla? Because cooperation is hard. To work with another animal, you must understand the problem, understand the other animal's body, and guess what it will do. It is a kind of planning, and it is one of the things we once thought only humans could do. It needs patience, too, because the one who becomes the ladder gets nothing at first. When two gorillas do it, without a human teaching them, they are telling us something about how the mind evolved. It may also mean that we have been testing animals the wrong way, with tasks that do not fit how they live. If you ask a gorilla the right question, it may surprise you.",
+   "queries": [
+    "Primate brain",
+    "Gorilla eyes",
+    "Gorilla portrait close",
+    "Scientist observing animal"
+   ],
+   "vqueries": [
+    "gorilla portrait",
+    "scientist observation",
+    "gorilla face"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "How to read a study like this",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is one more honest point. A study of two gorillas, three events, in one zoo, cannot say what all gorillas do. Scientists call this a case report. It is a snapshot. They want more observations, in other zoos, and in the wild, to see whether other gorillas do the same. And they want to ask a harder question. Did the gorillas understand what they were doing, or did they find it by trial and error and then repeat it? That is a hard question for any animal. But a good scientist is happy to say, we do not know yet. That is how the next study begins.",
+   "queries": [
+    "Scientist writing notes",
+    "Laboratory notebook",
+    "Primatologist",
+    "Research paper journal"
+   ],
+   "vqueries": [
+    "scientist notebook",
+    "laboratory",
+    "gorilla zoo"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hiding_Your_Reality.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the payoff. Two gorillas faced a fence, and they did not use force. They used each other. One stood still, and the other climbed, and they did it again. In a world where we think of intelligence as something that happens in a human head, that is a quiet, striking reminder. The animals around us are solving problems every day, in zoos, in forests, in rivers and in the sea. Some bend wire, some carry coconuts, some wear sponges. Some become a ladder. And if you want to keep going into the strange side of nature, watch this one next.",
+   "queries": [
+    "Gorilla family sunset",
+    "Gorilla mother and baby",
+    "Gorilla forest Africa",
+    "Gorilla hands"
+   ],
+   "vqueries": [
+    "gorilla family",
+    "gorilla baby",
+    "gorilla forest"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Two Gorillas Beat an Electric Barrier Together",
+   "text": "Two gorillas wanted food in a tree. The trunk was wrapped with an electric barrier. So one gorilla stood still. The other climbed on her and used her as a ladder. Scientists saw it happen three times. The two are half-sisters, in a safari park in Israel. Two gorillas, one fence, and a ladder made of a sister. And that is how two gorillas",
+   "source_segs": [
+    "s01",
+    "s03"
+   ],
+   "music": "Heartwarming.mp3",
+   "desc_line": "Two gorillas worked together to beat an electric barrier.",
+   "hashtags": [
+    "#shorts",
+    "#gorilla",
+    "#animals",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "This Crow Bent a Wire Into a Hook",
+   "text": "A crow named Betty was given a piece of straight wire. Food sat in a bucket she could not reach. She bent the wire into a hook. Nobody had shown her how. In the wild, New Caledonian crows make hooked tools from twigs. They cut, strip, and sharpen them. A bird can solve a problem like this. And that is how a crow",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "A crow in a lab bent a wire into a hook.",
+   "hashtags": [
+    "#shorts",
+    "#crow",
+    "#animals",
+    "#intelligence"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "This Octopus Carries Its Home Everywhere",
+   "text": "This octopus picks up a coconut shell from the seafloor. It carries it up to twenty meters. Then it puts two halves together and hides inside. It is not using the shell yet. It is saving it for later. That is planning, and very few animals do it. Some scientists argue it is not true tool use, but nobody argues it is smart. And that is why this octopus",
+   "source_segs": [
+    "s07"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "This octopus carries its home across the seafloor.",
+   "hashtags": [
+    "#shorts",
+    "#octopus",
+    "#ocean",
+    "#animals"
+   ]
+  },
+  {
+   "id": "sh4",
+   "title": "Dolphins Wear Sponges on Their Noses",
+   "text": "In Shark Bay, Australia, some dolphins tear a sponge off the seafloor and wear it on their snout. It works like a glove, protecting them while they search the sand for fish. Dozens do it, mostly females. Scientists think the skill passes from mothers to daughters. It is a family tradition, deep in the ocean. And that is how a dolphin",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Dolphins wear sponges on their noses to hunt.",
+   "hashtags": [
+    "#shorts",
+    "#dolphin",
+    "#animals",
+    "#nature"
+   ]
+  },
+  {
+   "id": "sh5",
+   "title": "Elephants Plug Waterholes With a Ball of Bark",
+   "text": "Elephants dig a hole to find water. Then they chew bark into a ball and plug it in the hole, to slow the evaporation. Some have even dropped rocks onto electric fences to break the wires. They are not just big. They plan. An animal that saves water for tomorrow is thinking about tomorrow. And that is how an elephant",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "desc_line": "Elephants plug waterholes with a ball of bark.",
+   "hashtags": [
+    "#shorts",
+    "#elephant",
+    "#animals",
+    "#facts"
+   ]
+  }
+ ]
+}

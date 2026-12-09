@@ -1,0 +1,575 @@
+{
+ "id": "004-blue-sucker",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: new study (Dec 2026 coverage) found Montana blue suckers live ~130 years; animals category, 'impossible lifespan' format fits curiosity; follow-up to ocean/deep-time hooks.",
+ "title": "Fish Alive Since the 1890s Found in a Montana River",
+ "title_options": [
+  "Fish Alive Since the 1890s Found in a Montana River",
+  "The 130-Year-Old Fish Hiding in Plain Sight",
+  "Scientists Found a Fish Older Than the Titanic"
+ ],
+ "topic": "Blue suckers in Montana's Missouri River can live about 130 years (bomb radiocarbon dating of otoliths), plus the longest-lived animals on Earth",
+ "category": "animals",
+ "publish": {
+  "description_hook": "Scientists have found fish in a Montana river that were born in the 1890s, and are still swimming. Here is how they proved it, why almost nobody noticed, and what it says about the oldest animals on Earth.",
+  "tags": [
+   "blue sucker",
+   "oldest fish",
+   "longest living animals",
+   "missouri river",
+   "animal facts",
+   "science news",
+   "nature",
+   "fish"
+  ],
+  "playlist": "Animals & Nature",
+  "affiliate": [
+   {
+    "label": "Book about animal lifespans and nature",
+    "q": "book amazing animal facts nature"
+   }
+  ]
+ },
+ "format": "things that shouldn't exist but do",
+ "grade": "neutral",
+ "outro_text": "OLDER THAN THE TITANIC",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "130 YEARS OLD",
+  "highlight": "130",
+  "badge": "STILL ALIVE",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Blue_sucker",
+  "https://www.eurekalert.org/news-releases/1152855",
+  "https://sciencedaily.com/releases/2026/12/261201200715.htm",
+  "https://www.wired2fish.com/news/scientists-catch-fish-that-has-been-alive-since-before-the-diesel-engine",
+  "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+  "https://en.wikipedia.org/wiki/Tool_use_by_animals"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is a fish in a Montana river that was alive before the Titanic was built. Before the Wright brothers flew. Before the diesel engine had even been invented. It was swimming in the Missouri River when Montana had been a state for only about three years. And it is still there, quietly feeding along the riverbed, right now. A new study found that some blue suckers in the upper Missouri River are about one hundred thirty years old, three times older than scientists thought possible. This is the story of how they proved it, why it took so long, and what it may be telling us about something going wrong in the river.",
+   "queries": [
+    "Blue sucker Cycleptus elongatus",
+    "Missouri River Montana",
+    "Upper Missouri River Breaks",
+    "Montana river landscape"
+   ],
+   "vqueries": [
+    "river fish underwater",
+    "river aerial",
+    "fishing river"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Meet the blue sucker",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, meet the fish. The blue sucker is not famous. It is not a giant, and it is not pretty in a postcard way. An average one is about seventy-six centimeters long, around thirty inches, and weighs two to three kilograms. The record is about eighty-four centimeters. It has a long, streamlined body, a fleshy snout, and a mouth on its underside for feeding along the bottom. In spring its color runs from steel gray to almost black. It lives in the deep, fast channels of big rivers, eating insect larvae, small crustaceans and algae. It was officially described by a scientist in eighteen seventeen. Which is odd, because nobody guessed how old they got.",
+   "queries": [
+    "Blue sucker fish",
+    "Cycleptus elongatus",
+    "Sucker fish Catostomidae",
+    "River fish underwater"
+   ],
+   "vqueries": [
+    "river fish",
+    "fish swimming river",
+    "underwater river"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "What scientists believed",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "For a long time, the common belief was that blue suckers lived maybe forty years. That was the number in a lot of fish guides. It is easy to see why. To tell how old a fish is, scientists usually count growth rings, a bit like tree rings, on small hard parts of the body. The most common places to look are scales and fin rays. But those can be misleading in old fish, because the rings at the edge get squeezed together. Imagine counting the rings of a tree that had stopped getting wider. You would miss many years. And that, it turns out, is what happened here.",
+   "queries": [
+    "Fishing river",
+    "Fish scale",
+    "Fisheries biologist",
+    "Fish research river"
+   ],
+   "vqueries": [
+    "fisheries biologist",
+    "river fishing",
+    "fish net river"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The secret in the ear",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Fish have a secret archive in their heads. Inside the inner ear sits a tiny stone called an otolith, often called an ear stone. It helps the fish sense balance and sound. And every year, it adds a new layer of calcium carbonate, so it records the fish's life, ring by ring. Unlike scales, it is protected inside the skull and keeps its layers for the entire life. The catch is that you have to remove it, cut it into a thin slice, and look at it under a microscope. That means the fish must be dead. For the new study, the team looked at forty-two blue suckers collected in twenty twenty-three and twenty twenty-four, between Fort Benton and Fort Peck Dam, in Montana.",
+   "queries": [
+    "Fish otolith ear stone",
+    "Otolith",
+    "Fish anatomy skull",
+    "Microscope slide"
+   ],
+   "vqueries": [
+    "fish anatomy",
+    "microscope lab",
+    "fish swimming"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you love finding the strange truths hiding in plain sight, subscribe to Quriosa. Because the way these scientists proved the age is even more surprising.",
+   "queries": [
+    "Fish underwater",
+    "River aerial"
+   ],
+   "vqueries": [
+    "river fish underwater",
+    "river aerial"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "The clock from the atomic age",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Counting rings can be wrong. So the researchers used another trick, one that sounds like science fiction. In the nineteen fifties and early nineteen sixties, nuclear weapons were tested in the open air. These tests released a huge pulse of a special kind of carbon, called carbon fourteen, into the atmosphere. It spread around the whole planet and entered every living food chain, including the water, the plankton, and the fish. And it left a unique, dated marker. Scientists call it the bomb pulse. If a fish has that marker in its ear stone, in a layer that matches the nineteen sixties, the fish must be older than that. You can use it as a calendar.",
+   "queries": [
+    "Nuclear test mushroom cloud",
+    "Operation Castle Bravo",
+    "Atmospheric nuclear test 1950s",
+    "Radiocarbon dating lab"
+   ],
+   "vqueries": [
+    "nuclear explosion archive",
+    "laboratory carbon dating",
+    "clouds sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "How the bomb pulse works",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is how that works in practice. The ear stone's layers are grown in the first years of life, and the middle holds the carbon from when the fish was a baby. Scientists measure the amount of carbon fourteen in specific layers. If a layer has a very high level, it formed during the nineteen sixties. If a layer has a lower, older level, it formed before the bomb tests. So by matching the chemical signal to a known curve, you can say with confidence: this part of the ear stone was made in this year. Then you count the rings from there. It is a dating method with two independent checks, and it has been used on other long-lived fish.",
+   "queries": [
+    "Carbon 14 diagram",
+    "Radiocarbon dating",
+    "Mass spectrometer",
+    "Tree rings cross section"
+   ],
+   "vqueries": [
+    "laboratory science",
+    "tree rings",
+    "microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The result",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The answer came back, and it was not subtle. The oldest blue suckers were about one hundred thirty years old. Some reports give the single oldest at one hundred thirty-one, which would put its hatching around the year eighteen ninety-two. More than half of the fish studied were at least ninety-nine. Think about that. A fish caught in twenty twenty-four may have hatched only a few years after Montana became a state, in eighteen eighty-nine. It was already a few years old when the first modern Olympic Games were held in eighteen ninety-six. And it was a middle-aged fish when the Titanic sank.",
+   "queries": [
+    "Old fish underwater",
+    "Fish fossil",
+    "Museum fish specimen",
+    "Old river dam Montana"
+   ],
+   "vqueries": [
+    "river fish underwater",
+    "montana river",
+    "old photograph river"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Older than the Titanic",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us line up the dates, because they make the number real. Eighteen eighty-nine, Montana becomes a state, and the Eiffel Tower opens in Paris. Around eighteen ninety-two, the first of these fish hatch. Eighteen ninety-six, the first modern Olympic Games. Nineteen oh three, the Wright brothers fly. Nineteen twelve, the Titanic sinks. Then two world wars, the Moon landing, and the internet. Through all of that, in one stretch of one river, a fish kept swimming. It outlived every person who was alive when it hatched, and most of their children. It saw the river before and after a lot of the dams. It is hard to look at an ordinary gray fish the same way after that.",
+   "queries": [
+    "Titanic ship 1912",
+    "Wright Flyer 1903",
+    "Eiffel Tower 1889",
+    "Olympic Games 1896 Athens"
+   ],
+   "vqueries": [
+    "old photograph ship",
+    "vintage steam train",
+    "historic film"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Why nobody noticed",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why did it take until now? Because it was an old mistake, built on an old method. If the earlier estimates were too low, then management plans, protections, and fishing rules were designed around a fish that was assumed to live forty years. That is a very different animal than one that lives past a hundred. A slow-growing, long-lived fish takes longer to mature, and reproduces more slowly. If you remove adults at the wrong rate, a population can take generations to recover. This is not just trivia. Getting a fish's age wrong can change how a species is protected, or whether it is protected at all.",
+   "queries": [
+    "River fisherman",
+    "Fish catch river",
+    "Fishing boat river",
+    "Fisheries sampling electrofishing"
+   ],
+   "vqueries": [
+    "fishing river",
+    "fisherman boat",
+    "river water"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hiding_Your_Reality.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Where are the young ones?",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the part that scientists are worried about. The study also found very few young fish entering the population since the big dams were built on the river. The oldest fish are survivors of an earlier, different river. Researchers link this to changes in spring river flows, the pulses of water that fish like blue suckers depend on to spawn successfully. When the river is controlled, those pulses can shrink. So the fish are not dying young. They simply are not being replaced. That makes this discovery both wonderful and uneasy. We may be looking at an aging population, with few new ones coming behind it.",
+   "queries": [
+    "Fort Peck Dam Montana",
+    "Dam spillway river",
+    "Missouri River dam",
+    "Dry riverbed"
+   ],
+   "vqueries": [
+    "dam water spillway",
+    "river dam",
+    "empty riverbed"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "A fish of big rivers",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Blue suckers once ranged widely. They are native to the United States and Mexico, living in the Mississippi River basin from Minnesota and Wisconsin southward, in the Missouri River drainage, and in Gulf drainages from the Sabine River to the Rio Grande. Historically they made large migrations, and early settlers harvested them in spring as a food staple. Today they are rare in many places. The International Union for Conservation of Nature lists the species as least concern overall, but the conservation group NatureServe lists it as vulnerable, and it is considered imperiled in many U.S. states. Thousands of dams have cut up its rivers.",
+   "queries": [
+    "Mississippi River aerial",
+    "Missouri River",
+    "Gulf Coast river delta",
+    "Rio Grande river"
+   ],
+   "vqueries": [
+    "mississippi river aerial",
+    "river delta",
+    "river sunset"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "How long can an animal live?",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How does a hundred and thirty years compare? Among fish, it is impressive. The Greenland shark, a slow, cold-water giant, is estimated to live about four hundred years, using a similar chemical dating of its eye lens. The bowhead whale can live more than two hundred years. A deep-sea clam known as an ocean quahog was dated at about five hundred years, the oldest animal known. On land, a giant tortoise named Jonathan on the island of Saint Helena is believed to have hatched around eighteen thirty-two. So the blue sucker is not the record. But it is a quiet reminder that long lives may be hiding in places we have not checked.",
+   "queries": [
+    "Greenland shark",
+    "Bowhead whale",
+    "Ocean quahog clam",
+    "Giant tortoise Jonathan"
+   ],
+   "vqueries": [
+    "greenland shark",
+    "whale underwater",
+    "giant tortoise"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What this teaches us",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is a lesson inside this story. A lot of what we know about nature comes from simple tools used for a hundred years, and sometimes the tool was the problem. A new way of measuring, like reading a bomb pulse in a ear stone, can overturn a number that was in textbooks. That should make us both humble, and curious. How many other animals have we underestimated? How many other rivers have a quiet old resident in them? And what would it take for the next generation of fish to join them? That is the question the scientists want us to ask. Because knowing the real age of an animal is the first step to protecting it well, and a fish this old has been waiting a long time for us to check.",
+   "queries": [
+    "Fish otolith",
+    "Scientist microscope fish",
+    "River fish wildlife",
+    "Sunset river canyon"
+   ],
+   "vqueries": [
+    "scientist microscope",
+    "river canyon sunset",
+    "fish underwater"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the payoff. Right now, in Montana, a gray fish with a mouth on its underside is moving along the riverbed. It was hatched before cars, before airplanes, before the Titanic. It does not know. It does not need a monument. It just keeps going. And scientists only learned its real age by reading the layers of a tiny stone inside its ear. The most surprising animals are not always in the deep ocean or the jungle. Sometimes they are in an ordinary river, living a very long life. And if you want to go even further into the strange, watch this one next.",
+   "queries": [
+    "Missouri River sunset",
+    "River fish underwater",
+    "Montana landscape river",
+    "Blue sucker"
+   ],
+   "vqueries": [
+    "river sunset",
+    "river fish underwater",
+    "montana river"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Some Fish in Montana Were Born in the 1890s",
+   "text": "There is a fish in a Montana river that was born in the eighteen nineties. It was alive before the Wright brothers flew, and before the Titanic sank. It is a blue sucker, and a new study says some are about one hundred thirty years old. That is three times longer than scientists thought. They just keep swimming. And that is why a fish",
+   "source_segs": [
+    "s01",
+    "s09"
+   ],
+   "music": "Dreamer.mp3",
+   "desc_line": "Some fish in Montana were born in the 1890s.",
+   "hashtags": [
+    "#shorts",
+    "#fish",
+    "#animals",
+    "#science"
+   ],
+   "hits": [
+    [
+     "boom",
+     "eighteen"
+    ]
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Scientists Read This Fish's Ear Stone",
+   "text": "Fish have a stone in their ear that records their whole life. It is called an otolith, and every year it adds a layer, like a tree ring. To learn a blue sucker's age, scientists sliced one thin. The answer shocked them. Some fish were about one hundred thirty years old. All of that was stored in a stone smaller than a grain of rice. A fish that",
+   "source_segs": [
+    "s04",
+    "s05"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Scientists read a fish's ear stones to learn its age.",
+   "hashtags": [
+    "#shorts",
+    "#science",
+    "#nature",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Fish That Lives Three Times Longer Than Expected",
+   "text": "For years, guides said blue suckers lived about forty years. Then scientists checked again. They found fish about one hundred thirty years old. Over half of the forty-two fish they studied were at least ninety-nine. And it matters. If you protect a fish that you think lives forty years, but it really lives one hundred thirty, you may be protecting it wrong. And that is exactly how a fish",
+   "source_segs": [
+    "s03",
+    "s08"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "A fish that lives about three times longer than anyone thought.",
+   "hashtags": [
+    "#shorts",
+    "#animalfacts",
+    "#fish",
+    "#wildlife"
+   ]
+  },
+  {
+   "id": "sh4",
+   "title": "Atomic Bomb Tests Became a Fish Clock",
+   "text": "In the nineteen fifties, nuclear bombs were tested in the open air. They filled the atmosphere with a special carbon. That carbon spread through the whole planet and entered the fish. It left a date stamp in the layers of their ear stones. Scientists now use it as a calendar, the clock that proves how old a fish is. A clock that began with a nuclear",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "How atomic bomb tests became a clock for fish age.",
+   "hashtags": [
+    "#shorts",
+    "#science",
+    "#history",
+    "#facts"
+   ],
+   "hits": [
+    [
+     "boom",
+     "nuclear"
+    ]
+   ]
+  },
+  {
+   "id": "sh5",
+   "title": "The Dams May Be Stopping Young Fish",
+   "text": "The oldest fish in this Montana river are doing fine. It is the young ones who are missing. Researchers found very few young blue suckers since the big dams were built, and the spring flows these fish need can shrink. So the old fish keep swimming, but nobody is replacing them. It is wonderful, and it is a warning. Because a river with only old fish is a river that",
+   "source_segs": [
+    "s10",
+    "s11"
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "desc_line": "The dams that may be stopping young fish from arriving.",
+   "hashtags": [
+    "#shorts",
+    "#rivers",
+    "#nature",
+    "#wildlife"
+   ]
+  }
+ ]
+}

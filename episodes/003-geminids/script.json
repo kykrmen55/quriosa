@@ -1,0 +1,602 @@
+{
+ "id": "003-geminids",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: Geminid meteor shower peaks night of Dec 13-14 2026; strong 'weird origin' hook, space category after ocean/space already done, evergreen angle on Phaethon.",
+ "title": "The Geminids Peak Soon (And They Come From a Rock)",
+ "title_options": [
+  "The Geminids Peak Soon (And They Come From a Rock)",
+  "This Meteor Shower Comes From an Asteroid That Acts Like a Comet",
+  "The Strange Rock Behind December's Shooting Stars"
+ ],
+ "topic": "Geminid meteor shower and its parent 3200 Phaethon, peak Dec 13-14 2026",
+ "category": "space",
+ "publish": {
+  "description_hook": "Every December, Earth runs into a river of rock left behind by a strange object that is neither a normal asteroid nor a normal comet. This is the real story of the Geminids, and how to watch them this week.",
+  "tags": [
+   "geminids",
+   "meteor shower",
+   "3200 phaethon",
+   "shooting stars",
+   "space facts",
+   "asteroid",
+   "december 2026",
+   "astronomy"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner binoculars for stargazing",
+    "q": "beginner astronomy binoculars"
+   },
+   {
+    "label": "Star chart book",
+    "q": "night sky star guide book"
+   }
+  ]
+ },
+ "format": "the real story behind",
+ "grade": "space",
+ "outro_text": "LOOK UP TONIGHT",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "A ROCK THAT BURNS",
+  "highlight": "BURNS",
+  "badge": "PEAKS SOON",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Geminids",
+  "https://en.wikipedia.org/wiki/3200_Phaethon",
+  "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower",
+  "https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see",
+  "https://space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Every December, Earth drives straight through a river of rock. Most of it is smaller than a grain of rice. And it hits our atmosphere at about thirty-five kilometers every second. That is the Geminid meteor shower, and this year it peaks on the night of December thirteenth into the fourteenth. But here is the strange part. Almost every other meteor shower comes from a comet, a ball of ice that sheds dust. The Geminids do not. They come from something that looks like an asteroid, burns like a star's backyard, and still throws off its debris like a comet. By the end of this video, you will know exactly what that object is, and exactly how to watch.",
+   "queries": [
+    "Geminid meteor shower",
+    "Geminid meteor long exposure",
+    "Meteor shower night sky",
+    "Shooting star Milky Way"
+   ],
+   "vqueries": [
+    "meteor shower night sky",
+    "shooting star",
+    "starry sky timelapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What a meteor really is",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, what are you actually seeing? A shooting star is not a star. It is a tiny piece of rock, called a meteoroid, hitting the upper atmosphere. Most of them are the size of a grain of sand or a small pebble. They move so fast that the air in front of them is crushed and heated, and the streak of light you see is that glowing air and vaporized rock, high above the ground. The Geminids travel at about thirty-five kilometers per second. That is about one hundred twenty-six thousand kilometers an hour. A bullet is slow by comparison. And yet the whole show is made by dust. Now where does it come from?",
+   "queries": [
+    "Meteoroid entering atmosphere",
+    "Meteor Earth atmosphere",
+    "Perseid meteor",
+    "Night sky meteor trail"
+   ],
+   "vqueries": [
+    "meteor trail night",
+    "shooting star sky",
+    "stars night timelapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "A shower that appeared from nowhere",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is something that surprises people. The Geminids are young. The great old showers, like the Perseids, have been written about for centuries. The Geminids were first observed in eighteen sixty-two. Before that, nobody noticed them. Today they are one of the strongest showers of the year, with a rate of about one hundred twenty meteors per hour under perfect skies, and some sources say up to one hundred sixty. In twenty fifteen the peak rate was measured at around two hundred three. So a shower nobody wrote about before eighteen sixty-two is now a headliner. Why? The answer is a rock with a name from Greek myth.",
+   "queries": [
+    "Gemini constellation",
+    "Orion Gemini constellation night sky",
+    "Castor and Pollux",
+    "Star chart constellations"
+   ],
+   "vqueries": [
+    "constellation stars night",
+    "night sky stars rotating"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Meet Phaethon",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On October eleventh, nineteen eighty-three, astronomers Simon Green and John Davies spotted a fast-moving dot in data from IRAS, an infrared space telescope. It was a new object, and it was the first asteroid ever discovered using images from a spacecraft. It was named three thousand two hundred Phaethon, after the son of the sun god Helios, the boy who drove his father's chariot too close to the sky and burned. The name is perfect, as you are about to see. Phaethon is about five point eight kilometers across, roughly the size of a large city district. Within days of the discovery, astronomer Fred Whipple noticed something. Its orbit matched the Geminid meteor stream almost exactly.",
+   "queries": [
+    "3200 Phaethon asteroid",
+    "Asteroid artist concept NASA",
+    "Asteroid radar image",
+    "IRAS satellite infrared"
+   ],
+   "vqueries": [
+    "asteroid space",
+    "asteroid rotating",
+    "space rock"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like finding out what is really behind the things you see in the sky, subscribe to Quriosa. Because the story of this rock gets stranger from here.",
+   "queries": [
+    "Space stars nebula",
+    "Milky Way galaxy"
+   ],
+   "vqueries": [
+    "milky way night",
+    "stars timelapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "The closest dance with the sun",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Phaethon does something almost no named asteroid does. It dives toward the Sun. Its closest approach is about zero point one four astronomical units, which is about twenty-one million kilometers. For comparison, Mercury never gets closer than about forty-six million kilometers. So this rock passes the Sun at less than half of Mercury's closest distance. And it does it fast. One full lap takes only about one point four years, or five hundred twenty-four days. Every lap, it plunges into a furnace and swings back out into the cold. Then it does it again. And again. For a very long time. What does that do to a rock?",
+   "queries": [
+    "Sun solar corona NASA",
+    "Solar prominence",
+    "Mercury planet NASA",
+    "Solar Dynamics Observatory sun"
+   ],
+   "vqueries": [
+    "sun solar flare",
+    "sun surface",
+    "solar eruption"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "A surface hot enough to melt lead",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "At its closest approach, the surface of Phaethon may reach about seven hundred fifty degrees Celsius. That is hot enough to melt lead, which melts at about three hundred twenty-seven degrees, and hot enough to make rock glow dull red. Scientists think that cycle of baking and cooling can crack and break the surface, a bit like a glass dish that is heated and cooled too many times. Imagine a rock rotating once every three point six hours, so each side takes a turn facing the furnace. Each year, the heat works at it. And little by little, something comes off. The question is what.",
+   "queries": [
+    "Lava glow",
+    "Molten metal pour",
+    "Volcano lava",
+    "Hot rock thermal"
+   ],
+   "vqueries": [
+    "lava flowing",
+    "molten metal",
+    "fire glowing"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The rock comet",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the puzzle that astronomers have argued about for decades. A comet is a mix of ice and dust. When it gets near the Sun, the ice turns to gas and drags dust off into a long tail. That is how comets make meteor showers. But Phaethon looks like a rocky asteroid. Its light spectrum is rocky. And the Geminid meteoroids are dense, about two to three grams per cubic centimeter, much denser than typical comet dust, which is only about zero point three. So the Geminid pieces are solid, rocky grit. Scientists call Phaethon a rock comet, an object in the strange middle ground between the two. A comet that forgot to bring its ice. Or did it?",
+   "queries": [
+    "Comet 67P Rosetta",
+    "Comet tail NASA",
+    "Asteroid Bennu",
+    "Asteroid Ryugu"
+   ],
+   "vqueries": [
+    "comet tail space",
+    "asteroid space rock",
+    "meteor"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The tail nobody expected",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In two thousand nine, and again in two thousand twelve, NASA's STEREO spacecraft watched Phaethon near the Sun and saw it brighten. In some images it even seemed to have a tail. That is not what a normal asteroid does. At first, people thought it was dust being released, which would explain the meteors. But dust has a problem. There was not nearly enough of it. Then, in twenty twenty-three, a NASA study using images from the SOHO spacecraft found something different. The tail was not dust. It was sodium gas. The same element that is in table salt. Phaethon, at its hottest, may be boiling sodium out of its own rock.",
+   "queries": [
+    "STEREO spacecraft",
+    "SOHO spacecraft",
+    "Comet tail",
+    "Sun corona SOHO"
+   ],
+   "vqueries": [
+    "comet space",
+    "sun corona",
+    "space telescope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "So where do the Geminids come from?",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If sodium gas does not make the meteor stream, then what does? Nobody is completely sure. And this is what makes the Geminids a live mystery. One twenty twenty-three study, using data from the Parker Solar Probe, suggested that the whole system may have started with a comet breaking apart a long time ago. That breakup could have made Phaethon, and two other asteroids with the names two thousand five UD and nineteen ninety-nine YC. Meteoroids flaked off over thousands of years and spread along the orbit. So the stream is old debris from an old disaster, and Phaethon is only the largest surviving piece. Scientists are still testing that idea.",
+   "queries": [
+    "Meteor shower sky",
+    "Asteroid belt artist",
+    "Asteroid collision impact artist",
+    "Parker Solar Probe"
+   ],
+   "vqueries": [
+    "asteroid space",
+    "meteor night sky",
+    "space dust"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Earth crosses the stream",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now zoom out. Phaethon's orbit is a long loop around the Sun. Along that loop, there is a trail of debris. Once a year, in mid December, Earth crosses the trail. We do not hit a wall. We pass through a thin, spread-out river of grit, and our atmosphere sweeps it up. The meteors all seem to fly out from one patch of sky, called the radiant, near the bright star Castor in the constellation Gemini. That is why they are called the Geminids. But you do not have to look at Gemini. The meteors can appear anywhere in the sky. They just all point back to that spot, like train tracks meeting at the horizon.",
+   "queries": [
+    "Earth from space orbit",
+    "Earth atmosphere limb",
+    "Solar system orbits diagram",
+    "Meteor shower diagram"
+   ],
+   "vqueries": [
+    "earth from space",
+    "earth orbit space",
+    "night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "When and how to watch",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the practical part. The Geminids are active from about December fourth to the seventeenth, and in twenty twenty-six the peak is the night of December thirteenth into the fourteenth, with the best prediction around five forty-four in the morning Universal Time on the fourteenth. The moon is only a thin crescent, about sixteen percent lit, and it sets soon after sunset. That means dark skies. Go somewhere away from city lights. Give your eyes twenty to thirty minutes to adjust. Do not stare at your phone. Lie back and look at the whole sky. You need no telescope, and no binoculars. Just patience, and a warm coat.",
+   "queries": [
+    "Person watching meteor shower",
+    "Stargazing night sky",
+    "Starry night camping",
+    "Night sky Milky Way landscape"
+   ],
+   "vqueries": [
+    "stargazing night",
+    "starry sky camping",
+    "night sky timelapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What the colors mean",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Geminids tend to look a little yellowish, and they are often bright. Some sparkle with different tints, because different elements glow different colors as they burn. Sodium glows yellow. Now think about that. The same element that Phaethon is boiling off in space shows up in the color of its meteors. It does not prove anything by itself, but it is a beautiful connection. And you will see a few that leave a glowing trail, called a persistent train, that can hang in the sky for a second or two after the meteor is gone. Count how many you see. Then compare with a friend.",
+   "queries": [
+    "Meteor green colors",
+    "Fireball meteor",
+    "Bolide meteor night",
+    "Aurora and meteor"
+   ],
+   "vqueries": [
+    "fireball meteor",
+    "meteor night sky",
+    "aurora night"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "A visitor in twenty seventeen",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Phaethon is not only a fountain of meteors. It is also an object that passes by us. On December sixteenth, twenty seventeen, it flew past Earth at about ten point three million kilometers. That is about twenty-seven times the distance to the Moon. Close enough for radar and telescopes to study in detail, and far too far to be a danger. Astronomers used that visit to measure its shape and its spin. And it will not be the last time. Because a rock that makes a famous meteor shower is a scientific gift, space agencies want to see it up close, with their own cameras.",
+   "queries": [
+    "Asteroid near Earth artist",
+    "Earth and Moon from space",
+    "Moon NASA",
+    "Asteroid radar Arecibo"
+   ],
+   "vqueries": [
+    "moon night",
+    "earth moon space",
+    "space asteroid"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "The mission to go there",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Japan's space agency, JAXA, is planning a mission called DESTINY Plus. It is designed to fly past Phaethon and study the dust around it. The launch is currently planned for no earlier than twenty twenty-eight, so it is still a few years away. If it works, it could finally answer the biggest question. Is Phaethon a dead comet, a broken asteroid, or something in between? Is it still active? And is it the source of the Geminids, or just a surviving piece of the real parent? It is a mission to a rock that humans have known about for only about forty years. Imagine what we might learn.",
+   "queries": [
+    "JAXA spacecraft",
+    "Ion engine spacecraft",
+    "Rocket launch Japan",
+    "Spacecraft Earth flyby"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "spacecraft space",
+    "ion thruster"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "Why it matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the answer to the promise. The Geminids come from a rock that does not fit neatly in our boxes. It is not a normal asteroid, and it is not a normal comet. It is a baked, cracked, burning lump that has fallen toward the Sun and back for thousands of years, and the dust it left behind is what we see in December. One tiny streak of light, and behind it, a mystery that is still open. So if the sky is clear, go outside this week. When you see one, think of Phaethon, the boy who flew too close to the sun. And if you want to go even further, watch this one next.",
+   "queries": [
+    "Milky Way night sky",
+    "Galaxy stars",
+    "Night sky meteor",
+    "Earth atmosphere aurora"
+   ],
+   "vqueries": [
+    "milky way night",
+    "stars night timelapse",
+    "meteor shower"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Strangest Shooting Stars of the Year",
+   "text": "The Geminids come from a rock that burns. They hit the air at thirty-five kilometers a second, and they peak this week. Most big showers come from comets. This one comes from an asteroid called Phaethon, which passes close enough to the Sun to melt lead. Nobody is fully sure how it makes meteors. And that is exactly why",
+   "source_segs": [
+    "s01",
+    "s03"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "The strangest shooting stars of the year come from a rock that burns.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#geminids",
+    "#meteorshower"
+   ],
+   "hits": [
+    [
+     "boom",
+     "thirty-five"
+    ]
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "This Space Rock Gets Hotter Than Molten Lead",
+   "text": "This space rock gets hot enough to melt lead. Phaethon passes the Sun at less than half of Mercury's closest distance. Its surface may hit seven hundred fifty degrees Celsius. It spins once every three point six hours, so every side takes a turn in the furnace. And the trail it leaves behind is why this space rock",
+   "source_segs": [
+    "s05",
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "A space rock that gets hotter than molten lead, every single year.",
+   "hashtags": [
+    "#shorts",
+    "#asteroid",
+    "#space",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "This Meteor Shower Did Not Exist Until 1862",
+   "text": "Nobody recorded this meteor shower before eighteen sixty-two. Today it is one of the best of the year, about one hundred twenty meteors an hour under perfect skies. One year it was measured above two hundred. All because Earth crosses the trail of one strange rock every December. So the next shooting star you see in December comes from something humans only noticed recently. And that is why nobody",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "desc_line": "This meteor shower didn't exist in the history books until 1862.",
+   "hashtags": [
+    "#shorts",
+    "#astronomy",
+    "#history",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh4",
+   "title": "Shooting Stars Move 126,000 km an Hour",
+   "text": "Shooting stars move at one hundred twenty-six thousand kilometers an hour. That is thirty-five kilometers every second. Faster than any bullet. And yet most are the size of a grain of sand. The glow is mostly the air in front of it, crushed so hard it lights up. A speck of dust makes a streak across the sky. And that speed is why a grain",
+   "source_segs": [
+    "s02"
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "desc_line": "The Geminids hit the air at about 35 kilometers every second.",
+   "hashtags": [
+    "#shorts",
+    "#meteor",
+    "#space",
+    "#science"
+   ],
+   "hits": [
+    [
+     "boom",
+     "one hundred"
+    ]
+   ]
+  },
+  {
+   "id": "sh5",
+   "title": "How to Watch the Geminids This Week",
+   "text": "Here is how to see the best meteor shower of December. The peak is the night of December thirteenth into the fourteenth. The moon is a thin crescent and sets early. Go away from city lights. Wait twenty minutes for your eyes to adjust. No telescope needed. Under perfect skies, over a hundred meteors an hour. Look up, and you might see a streak from a rock that",
+   "source_segs": [
+    "s10",
+    "s11"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "You only need your eyes, a dark sky and twenty minutes.",
+   "hashtags": [
+    "#shorts",
+    "#stargazing",
+    "#geminids",
+    "#space"
+   ]
+  }
+ ]
+}

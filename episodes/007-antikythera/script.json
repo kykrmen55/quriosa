@@ -1,0 +1,575 @@
+{
+ "id": "007-antikythera",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen history mystery (category not yet used); classic high-curiosity 'impossible object' hook; 'why nobody can explain' format.",
+ "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+ "title_options": [
+  "The 2,000-Year-Old Computer Found in a Shipwreck",
+  "The Ancient Machine Nobody Could Explain",
+  "The Greek Gear Machine That Shouldn't Exist"
+ ],
+ "topic": "Antikythera mechanism: ancient Greek analogue astronomical calculator found in a Roman-era shipwreck",
+ "category": "ancient history & lost civilizations",
+ "publish": {
+  "description_hook": "In 1901, sponge divers pulled a lump of corroded bronze from a shipwreck. Inside were gears more than two thousand years old. This is the story of the Antikythera mechanism and the mystery it still holds.",
+  "tags": [
+   "antikythera mechanism",
+   "ancient greece",
+   "oldest computer",
+   "archaeology",
+   "shipwreck",
+   "history mysteries",
+   "ancient technology",
+   "astronomy"
+  ],
+  "playlist": "History Mysteries",
+  "affiliate": [
+   {
+    "label": "Book about ancient Greek science",
+    "q": "book ancient greek science and technology"
+   },
+   {
+    "label": "Mechanical gear model kit",
+    "q": "wooden gear model kit"
+   }
+  ]
+ },
+ "format": "why nobody can explain",
+ "grade": "warm",
+ "outro_text": "LOST FOR 2,000 YEARS",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "GEARS IN A WRECK",
+  "highlight": "GEARS",
+  "badge": "2,000 YEARS",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+  "https://www.smithsonianmag.com/history/decoding-the-antikythera-mechanism-the-first-computer-1-180953643/",
+  "https://www.nature.com/articles/s41598-021-93258-6",
+  "https://www.nationalgeographic.com/history/article/antikythera-mechanism-ancient-computer",
+  "https://www.ucl.ac.uk/news/2021/mar/new-research-unlocks-secrets-antikythera-mechanism"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In the spring of nineteen hundred, a group of Greek sponge divers were sailing home when a storm pushed them to a tiny island called Antikythera. They dived to look for sponges. According to the story, one of them came back up in terror. He said he had seen a pile of dead bodies and horses on the seabed. What he had actually seen were statues, from a Roman-era shipwreck. And hidden in the cargo was something far stranger. A corroded lump of bronze, with gears inside. Gears, in a ship that sank more than two thousand years ago. It would take over a century to understand it. And even today, we are still finding out what it could do.",
+   "queries": [
+    "Antikythera mechanism",
+    "Antikythera mechanism fragment",
+    "Antikythera shipwreck",
+    "National Archaeological Museum Athens"
+   ],
+   "vqueries": [
+    "shipwreck diver",
+    "ancient bronze",
+    "mediterranean sea"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The wreck",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The wreck lay about forty-five meters down, off the coast of the island of Antikythera, between Crete and mainland Greece. Divers in that time wore heavy suits and breathed air pumped from the surface, so every minute was dangerous. Over the next year, sponge divers from the island of Symi, working with the Greek Royal Navy, brought up statues of marble and bronze, pottery, jewelry, and coins. It was one of the richest ancient wrecks ever found. The ship is dated to about seventy to sixty years before the common era, a Roman cargo ship carrying Greek treasures. And among it was a lump nobody paid attention to. The whole find was brought up in dangerous dives, and one diver died, while others were left paralyzed by what we now call the bends. Treasure hunters had no idea they were also lifting the most important piece of the cargo.",
+   "queries": [
+    "Antikythera island",
+    "Antikythera wreck bronze statue",
+    "Antikythera Ephebe",
+    "Ancient Greek ship cargo"
+   ],
+   "vqueries": [
+    "mediterranean island",
+    "underwater wreck",
+    "ancient statue"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The lump",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "After the wreck was raised, the pieces were taken to the National Archaeological Museum in Athens. Most of the attention went to the statues. The lump of corroded bronze and wood sat in a box, until it dried out and cracked. Then, in nineteen oh two, an archaeologist noticed something. Inside the broken lump, there was a gear wheel, with tiny teeth, set in a rock-hard crust. Nothing like it was supposed to exist in the ancient world. Another scholar, Albert Rehm, was the first to suggest that it was an astronomical calculator. Many people refused to believe it. It must have been a later object, they said. It could not be ancient.",
+   "queries": [
+    "Antikythera mechanism fragment A",
+    "Corroded bronze fragment",
+    "Museum Athens artifact",
+    "Ancient bronze corrosion"
+   ],
+   "vqueries": [
+    "bronze corrosion",
+    "museum artifact",
+    "ancient treasure"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you want to know about the strange truths of history, subscribe to Quriosa. Because what these gears did is even harder to believe.",
+   "queries": [
+    "Ancient Greek ruins",
+    "Mediterranean sea"
+   ],
+   "vqueries": [
+    "ancient greece ruins",
+    "mediterranean sea"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Eighty-two pieces",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Over the years, the mechanism was found to be in eighty-two fragments. Some are the size of a coin. Others are the size of a hand. The gears are crushed, bent, and fused together by two thousand years under the sea. In nineteen fifty-one, a British physicist named Derek de Solla Price began to study it. In nineteen seventy-one, he and a Greek scientist, Charalampos Karakalos, took X-ray and gamma ray images of every fragment. For the first time, they could see inside. And what they saw was a complex arrangement of gears, far beyond anything we thought ancient people could make.",
+   "queries": [
+    "Antikythera mechanism fragments",
+    "Antikythera mechanism X-ray",
+    "Derek de Solla Price",
+    "Gears from the Greeks"
+   ],
+   "vqueries": [
+    "ancient bronze",
+    "x-ray scan",
+    "museum"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Counting the gears",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Scans suggest that the machine had about thirty-five bronze gears, and about thirty are still visible today. The largest is about thirteen centimeters across, and was originally cut with two hundred twenty-three teeth. Each tooth is a tiny triangle, cut by hand, with astonishing precision. The machine sat in a wooden case, about the size of a shoebox. On the front there was a large dial, and on the back, two more. A hand crank on the side turned all the gears together. It is the oldest known analogue computer, a machine that models the sky, using gears instead of electronics. There was no screen, no battery, no code. Only teeth meshing with teeth, each turn of the crank moving the whole sky a little.",
+   "queries": [
+    "Antikythera mechanism gears reconstruction",
+    "Antikythera mechanism model",
+    "Gear train",
+    "Bronze gears"
+   ],
+   "vqueries": [
+    "bronze gears",
+    "gear mechanism",
+    "clockwork"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "What it did",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what was it for? It was a model of the sky. Turn the crank, and the machine showed the position of the Sun and Moon in the zodiac. It showed the phase of the Moon. It could predict eclipses. It tracked calendar cycles, including the nineteen-year Metonic cycle, the Saros cycle for eclipses, and a four-year dial for the dates of the Greek Games, which included the Olympic Games. In an age with no telescopes, no computers, and no printed books, a machine that could tell you when the next eclipse would happen was not just a toy. It was a map of time.",
+   "queries": [
+    "Solar eclipse total",
+    "Lunar eclipse",
+    "Moon phases",
+    "Planets night sky"
+   ],
+   "vqueries": [
+    "solar eclipse",
+    "moon phases",
+    "night sky planets"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The Saros cycle",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Saros is one of the most beautiful ideas in ancient astronomy. Babylonian astronomers noticed that eclipses repeat in a pattern, about every eighteen years, eleven days, and eight hours. If you know that, you can predict the next eclipse from an old one. The Antikythera mechanism put that cycle in gears. A spiral dial on the back showed it. As the pointer moved along the spiral, it passed little marks that told you when an eclipse was likely. It did not guarantee that you would see it. But it told you when to look. It turned a rule from clay tablets into a machine.",
+   "queries": [
+    "Saros cycle diagram",
+    "Eclipse prediction",
+    "Total solar eclipse corona",
+    "Babylonian astronomy tablet"
+   ],
+   "vqueries": [
+    "solar eclipse",
+    "eclipse corona",
+    "astronomy"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The moon puzzle",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the detail that amazes engineers. The Moon does not move across the sky at a constant speed. It speeds up when it is close to Earth, and slows down when it is far. The designer of the machine knew this. And to copy it, they built two gears with a pin on one, and a slot on the other. As the gears turned, the pin slid back and forth in the slot, so the Moon pointer sped up and slowed down, just as the real Moon does. This pin-and-slot device was the same idea used in much later machines, and it has been studied closely. Someone who understood both astronomy and gearing built this.",
+   "queries": [
+    "Moon phases",
+    "Moon orbit elliptical",
+    "Full Moon",
+    "Pin and slot gear mechanism"
+   ],
+   "vqueries": [
+    "moon full",
+    "moon phases",
+    "gears turning"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The date problem",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "When was it built? Even that is a puzzle. Estimates for the machine itself range from about two hundred five before the common era to about the first century before the common era. A popular range is one hundred fifty to one hundred. The shipwreck is later, about seventy to sixty. So the machine was already old when it sank. A twenty twenty-two proposal even suggested that its calendar was first set in December of the year one hundred seventy-eight before the common era. Where was it made? Some scholars suggest Rhodes, which had a famous school of astronomy. Others point to Syracuse, the home of Archimedes. Nobody is sure.",
+   "queries": [
+    "Ancient Greek astronomer",
+    "Hipparchus",
+    "Archimedes",
+    "Rhodes ancient harbor"
+   ],
+   "vqueries": [
+    "ancient greece",
+    "harbor ancient",
+    "astronomy ancient"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Archimedes and Cicero",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is a clue in ancient writing. The Roman writer Cicero described two devices made by Archimedes. One showed the movements of the Sun, Moon and five planets on a sphere. According to Cicero, the Roman general Marcellus took one from Syracuse after its capture, and kept it as a family treasure. Modern writers compare these devices to a planetarium. We do not know whether the Antikythera mechanism is one of them, or built by a student of that tradition. But Cicero's words show something important. Machines like this were not a once-only miracle. They were part of a known craft.",
+   "queries": [
+    "Archimedes Syracuse",
+    "Cicero De re publica",
+    "Ancient Rome writer",
+    "Archimedes sphere"
+   ],
+   "vqueries": [
+    "ancient rome",
+    "ancient greece",
+    "old manuscript"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The hidden writing",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The machine is also covered in text. Tiny Greek letters, a few millimeters tall, were scratched into the bronze plates, like an instruction manual. They were buried inside the corroded fragments. In two thousand five, a team from Cardiff University used a huge X-ray tomography machine, a kind of three-dimensional scanner, to look inside the pieces. And the writing appeared. In twenty sixteen, new scans revealed numbers on the plates, four hundred sixty-two and four hundred forty-two, linked to the cycles of Venus and Saturn. It showed that the machine did not only track the Sun and Moon. It looked at the planets. For ancient people, planets were the wandering stars, the lights that moved against the fixed background, and they were a puzzle that astronomers struggled with for centuries. Here, the puzzle was in bronze.",
+   "queries": [
+    "Antikythera mechanism inscription",
+    "Greek inscription bronze",
+    "CT scanner",
+    "Antikythera X-ray tomography"
+   ],
+   "vqueries": [
+    "ct scan",
+    "ancient writing",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The twenty twenty-one model",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "For decades, scientists could not figure out how the planets worked on the machine, because the pieces were missing. In twenty twenty-one, a team at University College London, led by Tony Freeth, proposed a full model. They designed a system of nested gears and tubes that could display the movements of the five known planets, and the Sun and Moon, on the front. It was a theory. But it worked on paper, and it matched the inscriptions, and the pieces that remained. Not everyone agrees. A twenty twenty-five study suggested that errors in the hand-made gears might have been too large to work well in practice. The debate is alive.",
+   "queries": [
+    "UCL Antikythera model",
+    "Antikythera reconstruction gears",
+    "Planetary gearing",
+    "Computer model gears"
+   ],
+   "vqueries": [
+    "gear model",
+    "gears turning",
+    "science lab"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The thousand-year gap",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The strangest part is not what it could do. It is what came after. We know of nothing as complex until the medieval astronomical clocks, over a thousand years later. There is a fragment of a Byzantine geared calendar from around the fifth or sixth century, and later Islamic writings, including the Book of Ingenious Devices, describe geared mechanisms. These may have helped the idea survive, and may have contributed to the first mechanical clocks of Europe. But the Antikythera machine is a gap in the story. Either many similar machines existed and were lost, or a genius built one of a kind, and the knowledge faded.",
+   "queries": [
+    "Medieval astronomical clock",
+    "Astronomical clock Prague",
+    "Byzantine sundial calendar",
+    "Mechanical clock gears"
+   ],
+   "vqueries": [
+    "astronomical clock",
+    "clock gears",
+    "medieval cathedral"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the answer. A machine made by human hands, more than two thousand years ago, modeled the sky with gears. It was found by accident, by men looking for sponges. It was ignored. It was then X-rayed, scanned, and rebuilt in a computer. Its makers are unknown. Its city is unknown. Its date is still argued. And parts of it are still missing, probably still on the seabed. If a lump of bronze can change the history of technology, imagine what else is down there. Archaeologists have gone back to the wreck, and the search for more pieces continues. And if you want to go even further, watch this one next.",
+   "queries": [
+    "Antikythera mechanism fragment",
+    "Mediterranean sunset",
+    "Ancient Greek temple",
+    "Night sky stars"
+   ],
+   "vqueries": [
+    "mediterranean sunset",
+    "night sky stars",
+    "ancient greece ruins"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Sponge Divers Found a 2,000-Year-Old Machine",
+   "text": "In nineteen hundred, sponge divers found a shipwreck off a tiny Greek island. In the cargo was a lump of corroded bronze, and inside it was a gear from a machine more than two thousand years old. Nothing like it was supposed to exist. It took more than a century to understand it. And that is why a lump",
+   "source_segs": [
+    "s01",
+    "s03"
+   ],
+   "music": "Lost_Frontier.mp3",
+   "desc_line": "Sponge divers found a 2,000-year-old machine in a wreck.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#archaeology",
+    "#ancient"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "This Ancient Machine Predicted Eclipses",
+   "text": "Two thousand years ago, someone built a machine that predicted eclipses. It had gears. You turned a crank, and it showed the Sun, the Moon, and the phase of the Moon. It tracked an eighteen-year eclipse cycle, taken from Babylonian astronomy. It even had a dial for the date of the Games. It is the oldest known analogue computer, and it was found in a shipwreck. And that is how a machine",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "The Antikythera mechanism could predict eclipses.",
+   "hashtags": [
+    "#shorts",
+    "#astronomy",
+    "#ancientgreece",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Nothing This Complex Appeared for 1,000 Years",
+   "text": "The Antikythera mechanism is more than two thousand years old. And we know of nothing this complex until the astronomical clocks of medieval Europe, over a thousand years later. Either many machines like it existed and were lost, or one genius built it and the knowledge faded. A thousand years is a long time to forget how to cut a gear. And that is a gap",
+   "source_segs": [
+    "s14"
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "desc_line": "The gap between this machine and the next gear clocks is over a thousand years.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#technology",
+    "#facts"
+   ],
+   "hits": [
+    [
+     "boom",
+     "thousand"
+    ]
+   ]
+  },
+  {
+   "id": "sh4",
+   "title": "One Gear Had 223 Teeth",
+   "text": "One gear in this ancient machine had two hundred twenty-three teeth. It is only thirteen centimeters wide. Each tooth is a tiny triangle, cut by hand, more than two thousand years ago. There are about thirty-five gears, in a wooden case the size of a shoebox. Nobody knows who made it. And that is why a name",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "A tiny gear had 223 teeth.",
+   "hashtags": [
+    "#shorts",
+    "#engineering",
+    "#history",
+    "#ancient"
+   ],
+   "hits": [
+    [
+     "boom",
+     "two"
+    ]
+   ]
+  },
+  {
+   "id": "sh5",
+   "title": "CT Scans Revealed the Hidden Writing",
+   "text": "The Antikythera mechanism is covered in tiny Greek writing, only a few millimeters tall. It was hidden inside corroded lumps of bronze. In two thousand five, scientists used a giant X-ray scanner to see inside the pieces. The text appeared. Later scans found numbers linked to the cycles of Venus and Saturn. An ancient instruction manual, read without opening the box. And that is how a manual",
+   "source_segs": [
+    "s12"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Scientists needed CT scans to read its hidden writing.",
+   "hashtags": [
+    "#shorts",
+    "#archaeology",
+    "#science",
+    "#mystery"
+   ]
+  }
+ ]
+}

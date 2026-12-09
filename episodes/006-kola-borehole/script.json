@@ -1,0 +1,598 @@
+{
+ "id": "006-kola-borehole",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen 'bottom of X' journey (double down on the ocean-descent format that opened the channel); category engineering/Earth; hell-sounds myth gives a hook plus debunk.",
+ "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
+ "title_options": [
+  "Let's Go Down the Deepest Hole Humans Ever Dug",
+  "The Soviet Hole That Went 12 Kilometers Down",
+  "What Was Really at the Bottom of the Kola Borehole"
+ ],
+ "topic": "Kola Superdeep Borehole, the deepest hole ever drilled (12,262 m), what it found, why it stopped, the hell-sounds myth",
+ "category": "planet Earth & engineering",
+ "publish": {
+  "description_hook": "Soviet scientists spent twenty years drilling a hole nine inches wide and more than twelve kilometers deep. This is what they found, what surprised them, and the scary story that is not true.",
+  "tags": [
+   "kola superdeep borehole",
+   "deepest hole",
+   "earth's crust",
+   "soviet union",
+   "geology",
+   "engineering",
+   "mysteries",
+   "earth facts"
+  ],
+  "playlist": "Engineering & Megaprojects",
+  "affiliate": [
+   {
+    "label": "Book about the inside of the Earth",
+    "q": "book geology earth science"
+   }
+  ]
+ },
+ "format": "journey",
+ "grade": "depth",
+ "outro_text": "WE BARELY SCRATCHED IT",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "12 KM DOWN",
+  "highlight": "12",
+  "badge": "DEEPEST EVER",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "https://www.atlasobscura.com/places/kola-superdeep-borehole",
+  "https://www.zmescience.com/science/geology/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole",
+  "https://www.earthdate.org/episodes/kola-superdeep",
+  "https://nautil.us/the-soviets-drilled-the-deepest-hole-ever-1283561",
+  "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In the far north of Russia, close to the border with Norway, there is a rusty metal cap on the ground. It is about the size of a manhole cover. Under it is the deepest hole humans have ever dug. It goes down more than twelve kilometers, deeper than the deepest place in the ocean, and it is only twenty-three centimeters wide, about nine inches. It took twenty years to drill. The scientists who dug it expected to find one thing, and found something else. And there is a famous story that says the drillers heard screams from hell down there. We will look at that too. Let us go down.",
+   "queries": [
+    "Kola Superdeep Borehole",
+    "Kola Peninsula Russia",
+    "Kola borehole abandoned",
+    "Murmansk Oblast landscape"
+   ],
+   "vqueries": [
+    "drill rig",
+    "arctic landscape",
+    "drilling rig"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Why dig a hole",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why would anyone do this? Because we know less about what is under our feet than we know about the surface of the Moon. We have sent probes to Mars, but we have never reached the bottom of the Earth's crust. Almost everything we know about the deep rock comes from indirect clues, like earthquake waves. In the nineteen sixties, scientists in the Soviet Union decided they wanted a real sample, a core of rock, from deep inside the Earth. They chose the Kola Peninsula, because it holds very old rock. Drilling began on May twenty-fourth, nineteen seventy, with a rig called Uralmash-4E.",
+   "queries": [
+    "Soviet Union drilling 1970",
+    "Kola Peninsula drilling rig",
+    "Earth structure layers",
+    "Cold War science"
+   ],
+   "vqueries": [
+    "drill rig",
+    "soviet archive",
+    "earth layers"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Zero to three kilometers",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us start our descent. At the surface, it looks like any drilling site, a tower, pipes, and a lot of cold. The first kilometers go through hard, old rock, mostly granite and its relatives. The drill is not a bit like the one you have at home. It is a string of steel pipe, and it turns a bit at the bottom, while mud is pumped down to cool the bit and carry rock chips up. By nineteen seventy-four, the team had a bigger machine, the Uralmash-15000, built just for this hole. Each new kilometer was harder than the last, and much slower.",
+   "queries": [
+    "Drill bit",
+    "Rock core sample",
+    "Drill pipe",
+    "Granite rock"
+   ],
+   "vqueries": [
+    "drilling pipe",
+    "rock core",
+    "drill bit"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The first surprise",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the first big surprise. Geologists had a model of what they would meet. Using earthquake waves, they believed that at about seven kilometers they would hit a change, from granite to a layer of basalt. A different rock, denser and darker. They drilled past seven kilometers. And they did not find basalt. What they found was more granite. The rock was not in neat layers as the maps said. The seismic signal had been misread. It was probably a change in the rock's structure, not a change in the type of rock. It was a lesson that would repeat itself on the way down. Reality did not match the model.",
+   "queries": [
+    "Granite rock",
+    "Basalt rock",
+    "Geologist sample",
+    "Rock layers diagram"
+   ],
+   "vqueries": [
+    "granite rock",
+    "geologist",
+    "rock layers"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like finding out what is really under our feet, subscribe to Quriosa. Because it is about to get a lot hotter down here.",
+   "queries": [
+    "Rock layers",
+    "Drill rig"
+   ],
+   "vqueries": [
+    "drilling rig",
+    "rock layers"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Water where it should not be",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Between about three and six kilometers, the team found water. That was not supposed to happen. Scientists thought that rock at those depths was dry, squeezed too hard to hold any water. But the water was there, trapped in tiny spaces in the rock. And it did not turn to steam, no matter how deep they went. It stays liquid, because the pressure is so high. Then came another strange thing. The drilling mud coming up looked like it was boiling. The mud was bubbling with gas, and the gas was hydrogen. Nobody expected that much hydrogen so deep in the rock. The planet was not a plain stack of dry stones. It was a living system.",
+   "queries": [
+    "Underground water groundwater",
+    "Water droplets rock",
+    "Borehole water",
+    "Geology water cycle"
+   ],
+   "vqueries": [
+    "water underground",
+    "rock water",
+    "dripping water"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Fossils six kilometers down",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And then came a discovery that shocked the team. About six kilometers down, in very old rock, they found fossils. They were tiny, microscopic plankton, the remains of ancient sea life, preserved in the rock. That does not mean there were creatures swimming at the bottom of the hole. It means that those tiny organisms lived near the surface billions of years ago. Over time, the rock around them was moved, buried, and cooked, and the fossils went down with it. They had survived the heat and the pressure. It was one of the finest finds of the whole project, a biological trace from a time before animals.",
+   "queries": [
+    "Microfossil plankton",
+    "Foraminifera",
+    "Plankton fossil microscope",
+    "Fossil sea creature"
+   ],
+   "vqueries": [
+    "microscope plankton",
+    "fossil",
+    "plankton"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Nine kilometers, ten kilometers",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "By the early eighties the hole was passing eleven kilometers. In October nineteen eighty-two, the first hole reached eleven thousand six hundred sixty-two meters. At this depth, the German deepest hole, the KTB, was still years away, and it would later stop at about nine thousand one hundred meters. The Soviets were far ahead. But the drill itself was becoming a problem. A string of steel pipe that long is thousands of tons of weight. It twists, it stretches, and it can snap. Every extra meter took longer, and cost more. And the heat was starting to rise much faster than the scientists had planned.",
+   "queries": [
+    "Deep Earth cutaway",
+    "Earth crust mantle",
+    "Seismograph",
+    "Drilling rig night"
+   ],
+   "vqueries": [
+    "drilling night",
+    "earth interior",
+    "rig machinery"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The accident",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In January nineteen eighty-three, the team started a second hole, a branch off the first. On September twenty-seventh, nineteen eighty-four, at twelve thousand sixty-six meters, disaster struck. A section of drill string about five kilometers long broke off, and fell, and stayed in the hole. Five kilometers of steel pipe, stuck at the bottom. It could not be pulled out. So the engineers did something that most people would not. They did not give up. They went back up the hole, and started drilling a new branch to bypass it. The hole was less a single tunnel than a tree with several branches.",
+   "queries": [
+    "Broken drill pipe",
+    "Drilling accident",
+    "Drill rig winter",
+    "Steel pipe corrosion"
+   ],
+   "vqueries": [
+    "drill pipe",
+    "snow rig",
+    "machinery"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The record",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In nineteen eighty-nine, from the third hole, the drill reached twelve thousand two hundred sixty-two meters. That is forty thousand two hundred thirty feet. It is the deepest point humans have ever reached beneath the surface, and it has held the depth record since nineteen seventy-nine. To feel how deep that is, remember that Mount Everest is about eight point eight kilometers high. Flip Everest upside down, and the hole still goes more than three kilometers past it. The Challenger Deep, the deepest part of the ocean, is about eleven kilometers. This hole beats it. And the deepest mines on Earth, in South Africa, are only about four kilometers.",
+   "queries": [
+    "Kola Superdeep Borehole 12262",
+    "Kola borehole record",
+    "Soviet scientists celebration",
+    "Rig tower Kola"
+   ],
+   "vqueries": [
+    "drill rig",
+    "scientists celebrating",
+    "arctic snow"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The heat wall",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Then came the thing that stopped them. The temperature. Scientists had predicted that at the bottom of this hole, the rock would be about one hundred degrees Celsius. The real number was far higher. When the fourth hole reached eleven thousand eight hundred eighty-two meters in nineteen ninety-two, the temperature was one hundred eighty degrees Celsius, three hundred fifty-six Fahrenheit. At that heat, and with that pressure, the rock behaves strangely. Some descriptions say it begins to act almost like a thick plastic, creeping into the hole. The drill bits could not cope. And a hole you cannot keep open is not a hole at all.",
+   "queries": [
+    "Hot rock thermal",
+    "Lava glow",
+    "Molten rock",
+    "Thermometer heat"
+   ],
+   "vqueries": [
+    "lava glow",
+    "hot rock",
+    "heat shimmer"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The end",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In nineteen ninety-four, the team started a fifth hole, but it stopped in August at eight thousand five hundred seventy-eight meters, because the money was gone. The Soviet Union had collapsed, and a deep science project was not a priority. Drilling officially ended in nineteen ninety-five. The site fell into disrepair. The company that held the equipment was liquidated in two thousand eight, and the buildings were left to rot. Today, it is a rusty cap on the ground, in the snow, and a ruin of a research complex. The deepest hole in the world is not a monument. It is a quiet grave of a very bold idea.",
+   "queries": [
+    "Abandoned research station",
+    "Abandoned building Russia",
+    "Rusty metal cap",
+    "Kola Peninsula winter"
+   ],
+   "vqueries": [
+    "abandoned building",
+    "snow arctic",
+    "rusty metal"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The hell story",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now to the story you may have heard. The one that says the drillers lowered a microphone into the hole, heard the screams of the damned, and shut the project down. It is called the Well to Hell. It is an urban legend. It started around nineteen eighty-nine in Finnish Christian newsletters, and then spread through tabloids and a television network that aired it without checking. The legend even puts the well in Siberia, not on the Kola Peninsula. The creepy screaming audio was later found to be looped sound effects, sometimes linked to the soundtrack of a nineteen seventy-two horror film. The project itself reported geological surprises, but nothing supernatural. The real danger was heat, pressure, and money.",
+   "queries": [
+    "Hell sounds urban legend",
+    "Screaming myth",
+    "Newspaper hoax",
+    "Old tape recorder"
+   ],
+   "vqueries": [
+    "old tape recorder",
+    "dark cave",
+    "scary fog"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hiding_Your_Reality.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Why it still matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So was it worth it? The hole answered a lot of questions, and raised a lot more. It showed that the crust is not a neat stack of layers. It showed that the deep rock holds water, gas, and traces of ancient life. And it showed that models are not enough, because in real rock, things get stranger. The hole reached rock of the Archean age, among the oldest on Earth. Yet it only reached about a third of the way through the crust here, which is about thirty-five kilometers thick. We have never touched the mantle. So the deepest hole in history is still only a scratch.",
+   "queries": [
+    "Earth core cutaway",
+    "Rock sample laboratory",
+    "Geologist laboratory",
+    "Earth crust layers"
+   ],
+   "vqueries": [
+    "geologist laboratory",
+    "earth interior",
+    "rock sample"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "Others who tried",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Others have tried. Germany's KTB project drilled to about nine thousand one hundred meters between nineteen eighty-seven and nineteen ninety-five. In Qatar, an oil well called Al Shaheen reached twelve thousand two hundred eighty-nine meters in two thousand eight, and that is actually longer than Kola, but it runs sideways, and goes only about fourteen hundred meters down. And in China, a deep hole called Shendi Take One reached ten thousand meters in March twenty twenty-four. So the race is still on. But nobody has gone deeper straight down, than the Soviet team on the Kola Peninsula in nineteen eighty-nine.",
+   "queries": [
+    "KTB borehole Germany",
+    "Deepest borehole China",
+    "Oil well drilling rig",
+    "Offshore drilling rig"
+   ],
+   "vqueries": [
+    "oil rig drilling",
+    "drilling rig",
+    "offshore platform"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the payoff. At the bottom of the deepest hole ever made, the surprise was not a monster, and not hell. It was water, hydrogen, old fossils, and a heat that stopped the machine. The Earth has a lot of secrets, and we have only scratched about one fifth of one percent of the way to the center. The radius of the planet is more than six thousand kilometers. Humans have gone twelve. So the next time someone says we have explored everything, point at the ground. And if you want to go even further, watch this one next.",
+   "queries": [
+    "Earth from space",
+    "Planet Earth core illustration",
+    "Earth layers diagram",
+    "Arctic sunrise"
+   ],
+   "vqueries": [
+    "earth from space",
+    "arctic sunrise",
+    "rock layers"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Deepest Hole Ever Dug Is Nine Inches Wide",
+   "text": "The deepest hole humans have ever dug is only nine inches wide. It goes more than twelve kilometers straight down, in northern Russia. It is deeper than the deepest place in the ocean. It took twenty years to drill. And today, all that is left on the surface is a rusty metal cap. And that is how a hole",
+   "source_segs": [
+    "s01",
+    "s09"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The deepest hole ever dug is only nine inches wide.",
+   "hashtags": [
+    "#shorts",
+    "#earth",
+    "#engineering",
+    "#facts"
+   ],
+   "hits": [
+    [
+     "boom",
+     "twelve"
+    ]
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Rock at the Bottom Was Far Hotter Than Expected",
+   "text": "Scientists drilling the deepest hole on Earth expected the bottom to be about one hundred degrees Celsius. It was one hundred eighty. At that heat, the rock may behave almost like plastic, and creep back into the hole. A hole is only deep if you can keep it open. That heat is why the deepest hole in history stopped where it did. And that is why a hole",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "desc_line": "The rock at the bottom was hotter than expected.",
+   "hashtags": [
+    "#shorts",
+    "#geology",
+    "#science",
+    "#earth"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "They Found Tiny Fossils Six Kilometers Underground",
+   "text": "Six kilometers underground, scientists drilling in Russia found fossils. They were tiny plankton fossils, from ancient seas. They were not living there. They lived near the surface long ago, and the rock carried them down. The fossils survived the heat, and the pressure, and the squeeze. A speck of ancient sea life, found by a drill. And that is how a speck",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Dreamer.mp3",
+   "desc_line": "Scientists found tiny fossils six kilometers underground.",
+   "hashtags": [
+    "#shorts",
+    "#fossils",
+    "#earth",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh4",
+   "title": "The Sounds From Hell Story Is Not True",
+   "text": "You may have heard that drillers dug a hole so deep they heard people screaming in hell. It is called the Well to Hell. It is an urban legend. The screaming audio was later found to be looped sound effects. The real surprise at the bottom was water, hydrogen gas, and old fossils. The truth was more interesting than the myth. And that is the myth",
+   "source_segs": [
+    "s12"
+   ],
+   "music": "Hiding_Your_Reality.mp3",
+   "desc_line": "The scary 'sounds from hell' story is not true.",
+   "hashtags": [
+    "#shorts",
+    "#mystery",
+    "#myth",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh5",
+   "title": "A Hole Deeper Than the Ocean's Deepest Point",
+   "text": "The deepest part of the ocean is about eleven kilometers down. The Kola hole in Russia goes more than twelve. Turn Mount Everest upside down, and the hole still goes three kilometers beyond it. The deepest mines are only about four. And still, it is just one fifth of one percent of the way to the center of the Earth. And a scratch",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "desc_line": "A hole deeper than the ocean's deepest point.",
+   "hashtags": [
+    "#shorts",
+    "#ocean",
+    "#earth",
+    "#facts"
+   ],
+   "hits": [
+    [
+     "boom",
+     "eleven"
+    ]
+   ]
+  }
+ ]
+}
