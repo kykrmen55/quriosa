@@ -166,6 +166,9 @@ def main_description(ep, sc):
                                                   for v in sc["next_videos"]))
     aff = jload(STATE / "affiliate.json", {})
     tools = tool_links(sc, aff)
+    shop = own_product(aff)
+    if shop:
+        parts.append(shop)
     if tools:
         parts.append("🔧 Tools we use & recommend:\n" + "\n".join(f"{t['label']}: {t['url']}" for t in tools))
     if aff.get("amazon_us_tag") and pb.get("affiliate"):
@@ -196,11 +199,23 @@ def main_description(ep, sc):
     return "\n\n".join(p for p in parts if p)[:4900]
 
 
+def own_product(aff):
+    """The owner's own digital products (state/affiliate.json "own": [{"label", "url"}]), rotated daily so every
+    product gets seen. One line under the hook – creators watching Shorts are the buyers."""
+    own = [o for o in aff.get("own", []) if o.get("url")]
+    if not own:
+        return ""
+    o = own[datetime.date.today().toordinal() % len(own)]
+    return f"{o['label']} → {o['url']}"
+
+
 def short_description(ep, sc, sh):
     tags = sh.get("hashtags") or ["#shorts", "#facts"]
     if "#shorts" not in tags:
         tags = ["#shorts"] + tags
-    return "\n".join([sh.get("desc_line", sh["title"]), f"Full video on the channel → {CONFIG['handle']}", "",
+    shop = own_product(jload(STATE / "affiliate.json", {}))
+    return "\n".join([sh.get("desc_line", sh["title"]), f"Full video on the channel → {CONFIG['handle']}",
+                      *([shop] if shop else []), "",
                       credit([sh.get("music", "Dark_Fog.mp3")]), footage_line(ep), "", " ".join(tags[:5])])
 
 
