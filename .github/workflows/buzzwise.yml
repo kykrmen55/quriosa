@@ -3,6 +3,8 @@ name: Daily episode – Buzzwise
 on:
   schedule:
     - cron: "5 8 * * *"        # 09:05 Prague – 3 h after the 05:00 UTC writer; publishes today 14:00 ET + 6 Shorts
+    - cron: "5 14 * * *"        # catch-up: only runs production if the morning run missed videos
+    - cron: "5 20 * * *"        # catch-up: only runs production if the morning run missed videos
   workflow_dispatch: {}
 
 permissions:
@@ -57,6 +59,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           WORKERS: "4"
           PYTHONUNBUFFERED: "1"
+          CATCHUP: ${{ github.event_name == 'schedule' && github.event.schedule != '5 8 * * *' && '1' || '0' }}
         run: python engine/produce.py
 
       - name: Keep today's rendered Shorts for a possible retry tomorrow

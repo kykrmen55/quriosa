@@ -10,7 +10,7 @@ voice -> images -> footage -> render main + up to 5 Shorts -> thumbnail -> check
 upload -> playlists -> history -> PLAN.md -> Telegram. Every step is logged; on failure the owner gets a
 Telegram message and the script exits 1 (the workflow still commits what was done).
 """
-import datetime, json, os, re, subprocess, sys, traceback, urllib.parse
+import datetime, json, os, re, subprocess, sys, time, traceback, urllib.parse
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -379,8 +379,10 @@ def produce(ep):
     except Exception as e:
         traceback.print_exc()
         write_plan()
-        notify(f"❌ {CONFIG['name']} – díl {name[:3]} se nepovedl při kroku „{step}“: {str(e)[:300]}\n"
-               "Zkusí se to znovu při dalším běhu. Když se to opakuje, napiš Claudovi.")
+        again = ("Nic nedělej – záložní běh to během dne zkusí znovu sám."
+                 if os.environ.get("CATCHUP") != "1" or datetime.datetime.utcnow().hour < 20 else
+                 "Zkusí se to znovu zítra ráno. Když to přijde víckrát za sebou, napiš Claudovi.")
+        notify(f"⚠️ {CONFIG['name']} – díl {name[:3]} se nepovedl (krok „{step}“). {again}")
         return False
 
 
@@ -398,12 +400,26 @@ def retry_missing():
                 print("retry upload failed", d.name, e)
 
 
+def mains_uploaded_today():
+    today = datetime.datetime.utcnow().date().isoformat()
+    return sum(1 for h in jload(STATE / "uploads.json", []) if h["key"] == "main" and h.get("uploaded", "")[:10] == today)
+
+
 def main():
     if sys.argv[1:2] == ["plan"]:
         write_plan(); return
     if CONFIG.get("channel_id") == "PENDING":
         print("channel not connected yet – nothing to do"); return
+    started = time.time()
+    # Catch-up runs (afternoon/evening) only make up for what the morning run missed – never more than PER_DAY a day,
+    # so the YouTube upload quota and the script queue are never overused.
+    catchup = os.environ.get("CATCHUP") == "1"
+    want = PER_DAY - mains_uploaded_today() if catchup else PER_DAY
+    if want <= 0:
+        print("catch-up: today's videos are already out – nothing to do"); return
     q = queued()
+    if not q and catchup:
+        print("catch-up: queue empty, the morning run already reported it"); return
     if not q:
         notify(f"⚠️ {CONFIG['name']} – došly připravené scénáře, dnes nic nevyšlo. Napiš Claudovi, ať dopíše další.")
         write_plan()
@@ -414,8 +430,10 @@ def main():
         pass
     ok, done = True, 0
     for ep in q:                      # 2 long videos (each with 3 Shorts) per run
-        if done >= PER_DAY:
+        if done >= want:
             break
+        if done and time.time() - started > 160 * 60:   # leave room before the 6 h job limit; catch-up run does the rest
+            print("time limit near – next episode left for the catch-up run"); break
         r = subprocess.run([PY, "engine/variety.py", ep.name], cwd=ROOT, capture_output=True, text=True,
                            encoding="utf-8")
         if r.returncode == 1:         # too similar to recent videos -> the writer rewrites it, take the next one

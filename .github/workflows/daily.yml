@@ -3,6 +3,8 @@ name: Daily episode
 on:
   schedule:
     - cron: "15 9 * * *"       # 10:15 Prague (winter) – after the writer run; produces tomorrow's video + 5 Shorts
+    - cron: "15 15 * * *"        # catch-up: only runs production if the morning run missed videos
+    - cron: "15 21 * * *"        # catch-up: only runs production if the morning run missed videos
   workflow_dispatch: {}
 
 permissions:
@@ -56,6 +58,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           WORKERS: "4"
           PYTHONUNBUFFERED: "1"
+          CATCHUP: ${{ github.event_name == 'schedule' && github.event.schedule != '15 9 * * *' && '1' || '0' }}
         run: python engine/produce.py
 
       - name: Keep today's rendered Shorts for a possible retry tomorrow
