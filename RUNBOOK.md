@@ -33,7 +33,7 @@ The owner (Czech speaker) wants income. When something is impossible, write it t
    - The rest: evergreen topics by the section 1 rules (wide rotation, double down on winners).
    - Each episode: a new folder `episodes/NNN-slug/` (next free number) with a complete `script.json`
      (schema at the end) including `"status": "ready"`, `"publish"`, `vqueries`, `chapter` per segment,
-     3 Shorts with `desc_line` + `hashtags`, and verified `sources`. Validate with
+     5 Shorts (sh1–sh5) with `desc_line` + `hashtags`, and verified `sources`. Validate with
      `python -c "import json,sys;json.load(open(sys.argv[1]))" episodes/NNN-slug/script.json`.
    - Word count 1,600–1,850 per long video (it is rendered without you – it must be ≥ 10:00 by itself).
    - Choose image `queries` and `vqueries` carefully: nobody reviews the pictures before upload.
@@ -106,7 +106,8 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
   NASA, NOAA, Smithsonian, peer-reviewed papers, major newspapers). Use hedges ("about", "may") where
   science is uncertain. Put sources in `script.json` → `sources`. Never invent quotes or numbers.
 
-**Shorts (3 per episode) – built to be watched to the end and replayed:**
+**Shorts (5 per episode: sh1–sh5) – built to be watched to the end and replayed:**
+- 5 different standalone facts (the 5 strongest of the episode); each must work without the long video.
 - 55–80 words (≈ 25–35 s). Shorter = higher % viewed = more reach.
 - Line 1 (first 1.5 s) is the most shocking claim of the Short, stated flat ("This fish melts into its wife.").
   The `title` is shown big on screen for the first 3 s – make it 4–8 punchy words, not a sentence.

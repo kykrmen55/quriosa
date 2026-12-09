@@ -2,7 +2,7 @@ name: Daily episode
 
 on:
   schedule:
-    - cron: "15 9 * * *"       # 10:15 Prague (winter) – after the writer run; produces tomorrow's video + 3 Shorts
+    - cron: "15 9 * * *"       # 10:15 Prague (winter) – after the writer run; produces tomorrow's video + 5 Shorts
   workflow_dispatch: {}
 
 permissions:
@@ -40,6 +40,13 @@ jobs:
           path: ~/.cache/huggingface
           key: models-v1
 
+      - name: Restore yesterday's rendered Shorts (for uploads the YouTube quota postponed)
+        uses: actions/cache/restore@v4
+        with:
+          path: episodes/*/out/short_*.mp4
+          key: shorts-${{ github.run_id }}
+          restore-keys: shorts-
+
       - name: Produce, upload, notify
         id: produce
         continue-on-error: true
@@ -50,6 +57,13 @@ jobs:
           WORKERS: "4"
           PYTHONUNBUFFERED: "1"
         run: python engine/produce.py
+
+      - name: Keep today's rendered Shorts for a possible retry tomorrow
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: episodes/*/out/short_*.mp4
+          key: shorts-${{ github.run_id }}
 
       - name: Save results to the repo
         if: always()

@@ -118,7 +118,13 @@ def upload(ep):
         f = ep / "out" / m["file"]
         if not f.exists():
             print("MISSING", f); continue
-        vid = upload_one(y, f, m)
+        try:
+            vid = upload_one(y, f, m)
+        except HttpError as e:
+            print("UPLOAD_FAILED", key, e.resp.status, str(e)[:200], flush=True)
+            if "quota" in str(e).lower():
+                break          # daily quota used up: the rest is retried by the next run
+            continue
         print("uploaded", key, f"https://youtu.be/{vid}", "publishAt", m.get("publishAt"), flush=True)
         if m.get("thumbnail") and (ep / m["thumbnail"]).exists():
             try:

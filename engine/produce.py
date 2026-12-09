@@ -6,7 +6,7 @@
 The weekly Claude run writes finished episodes/<NNN-slug>/script.json files with "status": "ready"
 (script, facts, queries, titles, thumbnail text, "publish" block – see RUNBOOK.md). This script takes the
 lowest-numbered ready episode that is not uploaded yet and does everything else:
-voice -> images -> footage -> render main + 3 Shorts -> thumbnail -> checks -> description/schedule ->
+voice -> images -> footage -> render main + up to 5 Shorts -> thumbnail -> checks -> description/schedule ->
 upload -> playlists -> history -> PLAN.md -> Telegram. Every step is logged; on failure the owner gets a
 Telegram message and the script exits 1 (the workflow still commits what was done).
 """
@@ -19,7 +19,7 @@ from common import ROOT, STATE, EPISODES, ASSETS, jload, jsave
 
 ET = ZoneInfo("America/New_York")
 PRG = ZoneInfo("Europe/Prague")
-SLOTS = {"main": 14, "sh1": 9, "sh2": 12, "sh3": 19}      # hour, US Eastern
+SLOTS = {"main": 14, "sh1": 9, "sh2": 11, "sh3": 13, "sh4": 17, "sh5": 19}   # hour, US Eastern
 PY = sys.executable
 DAYS_CZ = ["po", "út", "st", "čt", "pá", "so", "ne"]
 
@@ -221,7 +221,7 @@ def produce(ep):
         jsave(ep / "script.json", sc)
         step = "střih hlavního videa"
         run("engine/build.py", "main", name, timeout=14400)
-        for s in sc["shorts"][:3]:
+        for s in sc["shorts"][:5]:
             step = f"střih {s['id']}"
             run("engine/build.py", "short", s["id"], name)
         step = "miniatura"
@@ -240,7 +240,7 @@ def produce(ep):
         up = {"main": dict(file="main.mp4", thumbnail="thumbnail.png", title=sc["title"][:100],
                            description=main_description(ep, sc), tags=pb.get("tags", [])[:30],
                            publishAt=times["main"])}
-        for s in sc["shorts"][:3]:
+        for s in sc["shorts"][:5]:
             t = s["title"] if "#shorts" in s["title"].lower() else s["title"] + " #shorts"
             up[s["id"]] = dict(file=f"short_{s['id']}.mp4", title=t[:100], description=short_description(ep, sc, s),
                                tags=(s.get("tags") or pb.get("tags", [])[:8]) + ["shorts"], publishAt=times[s["id"]])
@@ -250,11 +250,14 @@ def produce(ep):
         ids = jload(ep / "uploaded.json", {})
         if "main" not in ids:
             raise RuntimeError("hlavní video se nenahrálo")
+        missing = [s["id"] for s in sc["shorts"][:5] if s["id"] not in ids]
+        if missing:
+            warnings.append("nenahrané Shorts " + ", ".join(missing) + " (denní limit YouTube?) – zkusí se znovu")
         step = "playlisty"
         try:
             if pb.get("playlist"):
                 run("engine/youtube.py", "playlist", pb["playlist"], ids["main"])
-            for s in sc["shorts"][:3]:
+            for s in sc["shorts"][:5]:
                 if s["id"] in ids:
                     run("engine/youtube.py", "playlist", "Quriosa Shorts", ids[s["id"]])
         except Exception as e:
@@ -271,7 +274,7 @@ def produce(ep):
         msg = [f"✅ Quriosa – díl {name[:3]} hotový", f"Téma: {sc.get('topic', '')}",
                f"📺 Video: {sc['title']} – vyjde {prg(times['main'])} – https://youtu.be/{ids['main']}"]
         sh = " · ".join(f"{prg(times[s['id']])[-5:]} {re.sub(r' #shorts', '', up[s['id']]['title'], flags=re.I)}"
-                        for s in sc["shorts"][:3] if s["id"] in ids)
+                        for s in sc["shorts"][:5] if s["id"] in ids)
         msg.append(f"📱 Shorts: {sh}")
         q = len(queued())
         msg.append(f"🗂 Ve frontě zbývá scénářů: {q}" + (" ⚠️ docházejí!" if q < 2 else ""))
@@ -284,6 +287,20 @@ def produce(ep):
         notify(f"❌ Quriosa – díl {name[:3]} se nepovedl při kroku „{step}“: {str(e)[:300]}\n"
                "Zkusí se to znovu při dalším běhu. Když se to opakuje, napiš Claudovi.")
         return False
+
+
+def retry_missing():
+    """Upload leftovers from earlier days (e.g. daily API quota hit after the main video) if still in the future."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    for d in sorted(EPISODES.iterdir()):
+        up, done = jload(d / "upload.json", {}), jload(d / "uploaded.json", {})
+        left = [k for k, m in up.items() if k not in done and m.get("publishAt") and
+                datetime.datetime.fromisoformat(m["publishAt"].replace("Z", "+00:00")) > now + datetime.timedelta(hours=2)]
+        if left and (d / "out").exists():
+            try:
+                run("engine/youtube.py", "upload", d.name, timeout=3600)
+            except Exception as e:
+                print("retry upload failed", d.name, e)
 
 
 def main():
@@ -299,6 +316,7 @@ def main():
     except Exception:
         pass
     ok = produce(q[0])
+    retry_missing()
     sys.exit(0 if ok else 1)
 
 
