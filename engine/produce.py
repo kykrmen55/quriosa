@@ -150,6 +150,14 @@ def playlist_link(name):
     return f"https://www.youtube.com/playlist?list={pid}" if pid else None
 
 
+def tool_links(sc, aff):
+    """state/affiliate.json "tools": [{"label", "url", "categories": ["ai", "tech", ...] or ["*"]}] – max 3, filled in
+    only after the owner joins the program (empty url = not active yet)."""
+    cat = sc.get("category", "")
+    res = [t for t in aff.get("tools", []) if t.get("url") and (cat in t.get("categories", []) or "*" in t.get("categories", []))]
+    return res[:3]
+
+
 def main_description(ep, sc):
     pb = sc.get("publish", {})
     parts = [pb.get("description_hook", "").strip()]
@@ -157,6 +165,11 @@ def main_description(ep, sc):
         parts.append("▶ Watch next:\n" + "\n".join(f"{v['title']} – https://youtu.be/{v['video_id']}"
                                                   for v in sc["next_videos"]))
     aff = jload(STATE / "affiliate.json", {})
+    tools = tool_links(sc, aff)
+    if tools:
+        parts.append("🔧 Tools we use & recommend:
+" + "
+".join(f"{t['label']}: {t['url']}" for t in tools))
     if aff.get("amazon_us_tag") and pb.get("affiliate"):
         tag = aff["amazon_us_tag"]
         parts.append("🛒 Gear from this video:\n" + "\n".join(
@@ -180,6 +193,8 @@ def main_description(ep, sc):
     parts.append(footage_line(ep))
     if aff.get("amazon_us_tag") and pb.get("affiliate"):
         parts.append("As an Amazon Associate I earn from qualifying purchases.")
+    if tools:
+        parts.append("Some links above are affiliate links – if you sign up, the channel may earn a commission at no extra cost to you.")
     return "\n\n".join(p for p in parts if p)[:4900]
 
 

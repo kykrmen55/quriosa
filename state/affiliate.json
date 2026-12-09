@@ -1,5 +1,31 @@
 {
  "amazon_us_tag": "quriosa-20",
  "since": "2026-12-08",
- "deadline_3_sales": "2027-06-06"
+ "deadline_3_sales": "2027-06-06",
+ "tools": [
+  {
+   "label": "ElevenLabs – realistic AI voices",
+   "url": "",
+   "categories": [
+    "*"
+   ]
+  },
+  {
+   "label": "Synthesia – AI video generator",
+   "url": "",
+   "categories": [
+    "ai",
+    "tech"
+   ]
+  },
+  {
+   "label": "NordVPN – stay private online",
+   "url": "",
+   "categories": [
+    "tech",
+    "internet",
+    "ai"
+   ]
+  }
+ ]
 }
