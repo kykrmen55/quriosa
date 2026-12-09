@@ -18,6 +18,9 @@ The owner (Czech speaker) wants income. When something is impossible, write it t
 
 **Usage limit – survive it automatically (applies to every writer run):**
 - First, if any episode has `"status": "draft"`, finish it before anything else (a previous run was cut off by the limit).
+- Then every episode with `"status": "rewrite"` (the variety gate stopped it; reasons in `rewrite_reasons`): fix exactly
+  those problems (new angle/title/opening/format, or replace the topic), delete `rewrite_reasons`, run
+  `python engine/variety.py NNN-slug` until it prints "variety OK", set `"ready"`, commit + push.
 - Create each new episode with `"status": "draft"`, switch to `"ready"` only when it is complete and validated,
   then **commit + push right away (one commit per episode)**. If the limit cuts the run, nothing finished is lost
   and the next run continues where this one stopped.
@@ -46,6 +49,8 @@ The owner (Czech speaker) wants income. When something is impossible, write it t
      3 Shorts (sh1–sh3) with `desc_line` + `hashtags`, the `loc` block (20 languages), and verified `sources`. Validate with
      `python -c "import json,sys;json.load(open(sys.argv[1]))" episodes/NNN-slug/script.json`.
    - Word count 1,300–1,850 per long video = 8–12 min (rendered without you – it must be ≥ 8:00 by itself; 8+ min allows mid-roll ads).
+   - **Variety (mandatory, protects monetization):** follow section "V. Variety & own value" below and run
+     `python engine/variety.py NNN-slug` before setting `"ready"` – it must print "variety OK".
    - Choose image `queries` and `vqueries` carefully (an automatic CLIP check filters them, nobody else).
    - **Translations (`loc`, mandatory):** natural, catchy translations (not word-for-word) of the long title, the
      `description_hook` and all 3 Short titles into exactly these 20 languages: cs sk pl de fr es pt it nl sv tr ru uk ar
@@ -56,6 +61,29 @@ The owner (Czech speaker) wants income. When something is impossible, write it t
    Ve frontě: X. 💬 odpovědí: Y." Your turn ends only after this message.
 Never print or commit secrets. If the daily machine reported ❌ in the last days (see `state/ALERT.md` or
 failed GitHub Actions runs in the git log), mention it and fix code problems in `engine/` if you can.
+
+## V. Variety & own value (every long video and Short, both channels)
+YouTube does not pay "mass-produced / repetitive" channels: videos that look like one template, retell other
+sources without adding anything, or repeat the same structure. The goal is NOT to hide automation from YouTube
+(never try to trick its checks) – it is to make every video genuinely different and genuinely worth watching.
+- **Rotate formats** (`"format"` in script.json, never the same 3× in a row; `variety.py` enforces it):
+  `journey` (going deeper/further, with the HUD counter), `countdown` (ranked list, best last), `versus`
+  (X vs Y, decided at the end), `myth-vs-fact` (popular belief → what's true), `story` (one person/event told as a
+  story with a twist), `how-it-works` (step by step, explained simply), `what-if` (thought experiment based on real
+  science), `mystery` (open question → the best current explanations), `scale` ("how big X really is", comparisons),
+  `news-explainer` (Buzzwise: what happened → why it matters → what's next).
+- **Own value in every video** – at least 3 of these, written by you, not copied: a comparison to something
+  familiar ("that's like stacking 40 Eiffel Towers"), your own calculation from verified numbers, a connection
+  between two facts sources don't connect, a clear "what this means for you / why it matters" part, a common
+  misconception corrected, the honest open question ("scientists still disagree on…"). Never retell one article.
+- **Different openings:** never start the same way as the last 14 videos (`variety.py` checks the first sentence and
+  the first 3 title words). Mix: a scene, a number, a question, a contradiction, a quote from a source, a "what if".
+- **Visual style:** set `"style"` to one of `classic`, `box`, `clean`, `punch`, `violet` (captions, accent colour,
+  font, cut pace, thumbnail accent). Never the same style as the previous episode; match the mood (punch = fast
+  & shocking, clean = calm explainers, violet = mysteries/space, box = lists/versus, classic = journeys).
+- **Vary length and rhythm:** 8–12 min, not always the same; segment count 10–16; Shorts 20–40 s.
+- **Shorts:** 3 different angles per episode (a number shock, a question, a mini-story…), never the same first
+  line pattern as recent Shorts.
 
 ## 0. Setup (every run, cloud sandbox)
 ```bash
@@ -295,7 +323,8 @@ that deserve one.
 
 ## Rules that protect the income (never break)
 - Only Public domain / CC0 images (the fetcher enforces it) and the bundled CC BY music with credit.
-- `containsSyntheticMedia: true` stays on (AI voice).
+- `containsSyntheticMedia: true` stays on (AI voice) – honest disclosure, it does not reduce reach.
+- Every script passes `engine/variety.py` (section V) – genuine variety and own value, never tricks to hide automation.
 - Never upload anything with real people's likeness as the subject, copyrighted clips, or medical/financial advice.
 - No more than 1 long video per day. Quality > quantity.
 - Never print or commit secrets (`secrets/`, `YT_TOKEN_JSON`).
@@ -308,7 +337,7 @@ that deserve one.
  "loc": {"cs": {"title": "…", "hook": "…", "shorts": {"sh1": "…"}}},
  "publish": {"description_hook": "2 sentences for the description", "tags": ["…"],
              "playlist": "Space & Universe", "affiliate": [{"label": "Beginner telescope", "q": "beginner telescope"}]},
- "format": "journey", "grade": "space",
+ "format": "journey", "style": "classic", "grade": "space",
  "hud": {"label": "DISTANCE", "unit": "km", "max": 384400, "marks": [100, 36000, 384400]},
  "outro_text": "SHORT CLOSING LINE",
  "next_videos": [{"thumb": "../001-ocean/thumbnail.png", "title": "...", "video_id": "..."}],

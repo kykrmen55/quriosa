@@ -13,6 +13,7 @@
 }
 """
 import sys
+from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
@@ -51,6 +52,11 @@ def main():
     alt = "--alt" in sys.argv
     ep = ep_dir(args[0] if args else None)
     sc = load_script(ep)
+    global YEL
+    sys.path.insert(0, str(Path(__file__).parent))
+    import build
+    build.EP.sc, build.EP.dir = sc, ep
+    YEL = build.style()["acc"]          # thumbnail accent follows the episode's visual style
     th = sc.get("thumbnail_b" if alt else "thumbnail") or {}
     img = th.get("image")
     if not img:

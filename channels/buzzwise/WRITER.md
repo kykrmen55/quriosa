@@ -28,6 +28,11 @@ today's 2 fresh episodes are done.
    `"news": true`, category = one of: tech, ai, science, space, internet, weird, records, nature-event, business.
    - Long video 1,300–1,850 words (8–12 min, ≥ 8:00); follow the RUNBOOK retention playbook: what happened → why it's a big deal → the surprising details →
      what happens next. Hook in the first sentence ("Yesterday, …"). State dates explicitly ("on December 9").
+   - **Variety & own value (RUNBOOK section V, mandatory):** don't just retell the news – add the context people
+     can't get from the headline (how it compares, why it matters to an ordinary person, what experts disagree on,
+     what to watch next). Vary `format` (news-explainer, versus, how-it-works, myth-vs-fact, what-if, scale) and
+     `style`; run `CHANNEL=buzzwise python engine/variety.py NNN-slug` → must print "variety OK" before `"ready"`.
+     Episodes with `"status": "rewrite"` are fixed first (see RUNBOOK section W).
    - **3 Shorts** (sh1–sh3) per episode, each one standalone angle of the story, 20–30 s, loop endings (RUNBOOK rules).
    - `publish` block, `loc` translations (20 languages), `sources`, `vqueries` (news footage does not exist
      for free – use concrete b-roll: "server room", "rocket launch", "storm clouds timelapse", "stock market screen").

@@ -412,9 +412,21 @@ def main():
         run("engine/youtube.py", "stats", "28", timeout=600)
     except Exception:
         pass
-    ok = True
-    for ep in q[:PER_DAY]:            # 2 long videos (each with 3 Shorts) per run
+    ok, done = True, 0
+    for ep in q:                      # 2 long videos (each with 3 Shorts) per run
+        if done >= PER_DAY:
+            break
+        r = subprocess.run([PY, "engine/variety.py", ep.name], cwd=ROOT, capture_output=True, text=True,
+                           encoding="utf-8")
+        if r.returncode == 1:         # too similar to recent videos -> the writer rewrites it, take the next one
+            sc = jload(ep / "script.json", {})
+            sc["status"], sc["rewrite_reasons"] = "rewrite", r.stdout.strip().splitlines()
+            jsave(ep / "script.json", sc)
+            notify(f"♻️ {CONFIG['name']} – scénář {ep.name} je moc podobný starším videím, Claude ho přepíše: "
+                   + "; ".join(sc["rewrite_reasons"])[:300])
+            continue
         ok = produce(ep) and ok
+        done += 1
     retry_missing()
     sys.exit(0 if ok else 1)
 

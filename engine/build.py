@@ -70,6 +70,25 @@ def end_screen(img, ctx, t):
     img.paste(Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB"))
 
 
+# Visual styles – each episode gets one (script.json "style", else picked from the episode id), so videos on the
+# channel don't all look like one template. Each: accent colour, caption look, font, case, position, cut pace.
+STYLES = {
+    "classic": dict(acc=(255, 210, 58), cap="word", var="Bold", upper=True, y=(0.80, 0.60), pace=(3.3, 1.7), maxw=(3, 2)),
+    "box":     dict(acc=(255, 70, 90), cap="box", var="Bold Condensed", upper=True, y=(0.78, 0.62), pace=(2.8, 1.5), maxw=(3, 2)),
+    "clean":   dict(acc=(90, 200, 255), cap="under", var="SemiBold", upper=False, y=(0.84, 0.66), pace=(3.8, 1.9), maxw=(4, 3)),
+    "punch":   dict(acc=(255, 150, 40), cap="pop", var="Bold Condensed", upper=True, y=(0.80, 0.55), pace=(2.5, 1.4), maxw=(2, 1)),
+    "violet":  dict(acc=(185, 140, 255), cap="word", var="Bold", upper=False, y=(0.82, 0.64), pace=(3.1, 1.6), maxw=(3, 2)),
+}
+
+
+def style():
+    name = (EP.sc or {}).get("style")
+    if name not in STYLES:
+        key = (EP.sc or {}).get("id", "") or str(EP.dir)
+        name = sorted(STYLES)[sum(map(ord, key)) % len(STYLES)]
+    return STYLES[name]
+
+
 def font(size, var="Bold"):
     k = (size, var)
     if k not in _fc:
@@ -327,22 +346,31 @@ def caption_chunks(tl, maxw=3):
 def draw_caption(d, cap, t, W, base, ycenter):
     if not cap:
         return
+    st = style()
     age = t - cap["a"]
-    size = int(base * (1.0 + 0.18 * max(0.0, 1 - age / 0.14)))
-    f = font(size)
-    words = [re.sub(r"[^\w'’,.?!%$-]", "", w["tok"]).upper() for w in cap["words"]]
+    pop = 0.30 if st["cap"] == "pop" else 0.18
+    size = int(base * (1.0 + pop * max(0.0, 1 - age / 0.14)))
+    f = font(size, st["var"])
+    words = [re.sub(r"[^\w'’,.?!%$-]", "", w["tok"]) for w in cap["words"]]
+    words = [w.upper() for w in words] if st["upper"] else words
     sp = int(size * 0.28)
     widths = [d.textlength(w, font=f) for w in words]
     total = sum(widths) + sp * (len(words) - 1)
     if total > W * 0.88:
         size = int(size * W * 0.88 / total)
-        f = font(size)
+        f = font(size, st["var"])
         widths = [d.textlength(w, font=f) for w in words]
         sp = int(size * 0.28)
         total = sum(widths) + sp * (len(words) - 1)
     x, y = (W - total) / 2, ycenter - size / 2
     for w, wd, wo in zip(words, widths, cap["words"]):
-        col = YEL if wo["s"] - 0.02 <= t < wo["e"] + 0.08 else (255, 255, 255)
+        on = wo["s"] - 0.02 <= t < wo["e"] + 0.08
+        col = st["acc"] if on and st["cap"] in ("word", "pop") else (255, 255, 255)
+        if on and st["cap"] == "box":
+            d.rounded_rectangle((x - size * 0.12, y - size * 0.02, x + wd + size * 0.12, y + size * 1.12), size // 6,
+                                fill=st["acc"])
+        if on and st["cap"] == "under":
+            d.rounded_rectangle((x, y + size * 1.08, x + wd, y + size * 1.2), size // 12, fill=st["acc"])
         d.text((x + size * 0.04, y + size * 0.07), w, font=f, fill=(0, 0, 0))
         d.text((x, y), w, font=f, fill=col, stroke_width=max(4, size // 11), stroke_fill=(0, 0, 0))
         x += wd + sp
@@ -470,7 +498,7 @@ def overlay_short(img, d, ctx, t):
             text_center(od, ln, f, W / 2, y, (255, 255, 255, int(255 * al)), 7)
             y += 104
         img.paste(Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB"))
-    d.rectangle((0, H - 14, W * t / ctx["total"], H), fill=YEL)
+    d.rectangle((0, H - 14, W * t / ctx["total"], H), fill=style()["acc"])
     d.text((W - 40, H - 96), CONFIG["watermark"], anchor="ra", font=font(30, "SemiBold"), fill=(215, 215, 215), stroke_width=2, stroke_fill=(0, 0, 0))
 
 
@@ -480,7 +508,7 @@ def setup(mode, sid=None):
         W, H = 1920, 1080
         tl, total = build_timeline(EP.sc["segments"], outro=END_SCREEN)
         name, short = "main", None
-        shots = make_shots(tl, total)
+        shots = make_shots(tl, total, style()["pace"][0])
     else:
         W, H = 1080, 1920
         short = next(s for s in EP.sc["shorts"] if s["id"] == sid)
@@ -503,11 +531,11 @@ def setup(mode, sid=None):
                 vids.append(efile(lst[ix]["file"]))
         for s in short.get("source_segs", []):
             vids += [v for v in EP.vids.get(s, []) if v not in vids]
-        n = max(1, round(total / 1.7))     # fast cuts keep people watching
+        n = max(1, round(total / style()["pace"][1]))     # fast cuts keep people watching
         shots = [dict(a=total * j / n, b=total * (j + 1) / n, kind=kind, img=f, off=rep * 2.5,
                       mirror=rep % 2 == 1, motion=[2, 3, 0, 1][j % 4], seg=0)
                  for j, (kind, f, rep) in enumerate(mix_media(vids, imgs, n))]
-    caps = caption_chunks(tl, maxw=3 if mode == "main" else 2)
+    caps = caption_chunks(tl, maxw=style()["maxw"][0 if mode == "main" else 1])
     return dict(W=W, H=H, tl=tl, total=total, shots=shots, caps=caps, name=name, short=short)
 
 
@@ -558,10 +586,10 @@ def render_range(args):
             ci += 1
         cap = caps[ci] if caps and caps[ci]["a"] <= t < caps[ci]["b"] else None
         if mode == "main":
-            draw_caption(d, cap, t, W, 74, H * 0.80)
+            draw_caption(d, cap, t, W, 74, H * style()["y"][0])
             overlay_main(img, d, ctx, t, hv)
         else:
-            draw_caption(d, cap, t, W, 112, H * 0.60)
+            draw_caption(d, cap, t, W, 112, H * style()["y"][1])
             overlay_short(img, d, ctx, t)
         pr.stdin.write(img.tobytes())
     reader.close()
