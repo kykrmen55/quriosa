@@ -34,11 +34,11 @@ jobs:
           pip install -q -r requirements.txt tzdata
           python -m spacy download en_core_web_sm -q || true
 
-      - name: Cache voice model
+      - name: Cache voice + picture-check models
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: kokoro-v1
+          key: models-v1
 
       - name: Produce, upload, notify
         id: produce

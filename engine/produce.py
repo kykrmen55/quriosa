@@ -210,6 +210,11 @@ def produce(ep):
         run("engine/fetch_images.py", name)
         step = "videozáběry"
         run("engine/fetch_videos.py", name)
+        step = "kontrola obrázků"
+        try:
+            run("engine/qa_media.py", name)
+        except Exception as e:
+            warnings.append(f"kontrola obrázků neproběhla: {e}")
         step = "doporučená videa"
         sc = json.loads((ep / "script.json").read_text(encoding="utf-8"))
         sc["next_videos"] = pick_next_videos(ep, sc)

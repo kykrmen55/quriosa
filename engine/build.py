@@ -161,11 +161,13 @@ def seg_images(sid, fallback):
 
 
 def mix_media(vids, imgs, n):
-    """n shots alternating real footage and photos (footage first, never the same clip twice in a row)."""
+    """n shots, real footage preferred: pattern video, video, video, photo. Each clip may be used twice (a different
+    part of it the second time); when clips run out, photos fill in; when photos run out, clips repeat."""
     out, vi, ii = [], 0, 0
     for j in range(n):
-        use_v = vids and (not imgs or j % 2 == 0 or vi < len(vids) and ii >= len(imgs))
-        if use_v:
+        clips_left = vids and vi < 2 * len(vids)
+        want_photo = imgs and (j % 4 == 3 or not clips_left)
+        if vids and (not want_photo or not imgs):
             out.append(("v", vids[vi % len(vids)], vi // len(vids))); vi += 1
         else:
             out.append(("i", imgs[ii % len(imgs)] if imgs else None, ii // max(1, len(imgs)))); ii += 1

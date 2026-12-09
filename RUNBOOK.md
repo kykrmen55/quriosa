@@ -138,7 +138,8 @@ python engine/fetch_images.py $EP        # PD/CC0 images per segment
 python engine/fetch_videos.py $EP s01 s02 s03   # footage per segment (Pixabay/Pexels if their keys are set, NASA, Commons), 3–4 segs per call
 python engine/contact.py $EP             # contact sheets -> episodes/$EP/qa/*.jpg
 ```
-**Footage QA (mandatory):** Read every `qa/vid_<seg>.jpg`; put indices of off-topic/ugly clips (talking heads,
+**Automatic picture QA:** `python engine/qa_media.py $EP` (CLIP, free) fills `bad`/`bad_v`; the daily machine runs it.
+**Footage QA (manual runs only):** Read every `qa/vid_<seg>.jpg`; put indices of off-topic/ugly clips (talking heads,
 text slates, logos, wrong subject, shaky phone video) into the segment's `bad_v`. If a segment has no good
 clip, try 2 other `vqueries` once (`python engine/fetch_videos.py $EP <seg>`), then accept photos only.
 If neither `PIXABAY_API_KEY` nor `PEXELS_API_KEY` is set, mention once a week in Telegram: "Pro hezčí videa chybí Pixabay klíč."

@@ -24,8 +24,8 @@ UA = {"User-Agent": "QuriosaDocBuilder/1.0 (educational video research)"}
 OK_LIC = re.compile(r"(public domain|^pd|cc0|cc-zero)", re.I)
 SKIP = re.compile(r"(interview|press conference|briefing|logo|animation test|countdown clock|webinar|lecture"
                   r"|panel|talk|podcast|trailer|news conference|livestream|live stream|q&a)", re.I)
-PER_QUERY = 3
-MAX_PER_SEG = 6
+PER_QUERY = 4
+MAX_PER_SEG = 10
 CLIP_S = 8.0
 _LAST = {}
 
