@@ -331,6 +331,8 @@ def playlist(name, vid):
         except HttpError as e:
             if e.resp.status == 404 and k < 5:
                 time.sleep(10); continue
+            if e.resp.status == 409:      # already in the playlist (an earlier retry succeeded) – that's fine
+                break
             raise
     print("added", vid, "to", name, f"https://www.youtube.com/playlist?list={pid}")
 

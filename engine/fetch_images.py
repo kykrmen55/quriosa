@@ -7,7 +7,7 @@ Writes episodes/<EP>/img/<seg>/NN.jpg and episodes/<EP>/credits_images.json.
 Already-fetched segments are skipped unless their ids are passed explicitly.
 """
 import os
-BUDGET_END = __import__("time").time() + int(os.environ.get("FETCH_BUDGET", "1500"))  # seconds for the whole run
+BUDGET_END = __import__("time").time() + int(os.environ.get("FETCH_BUDGET", "2700"))  # seconds for the whole run
 import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 from common import EPISODES, ep_dir, load_script, jload, jsave
