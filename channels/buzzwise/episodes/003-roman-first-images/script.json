@@ -1,0 +1,619 @@
+{
+ "id": "003-roman-first-images",
+ "status": "ready",
+ "news": true,
+ "why": "Top science/space story of December 7-9, 2026: first images from NASA's Roman Space Telescope; verified via NASA release and National Geographic",
+ "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+ "title_options": [
+  "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+  "NASA's New Telescope Sees 100 Times More Than Hubble",
+  "The First Photos From NASA's Roman Telescope, Explained"
+ ],
+ "topic": "First seven images from NASA's Nancy Grace Roman Space Telescope released December 7, 2026",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Nový teleskop NASA pořídil snímek o 10 miliardách pixelů",
+   "hook": "NASA 7. prosince ukázala první snímky teleskopu Roman. Jeden má přes deset miliard pixelů. Co vidí a proč je to důležité.",
+   "shorts": {
+    "sh1": "Snímek z vesmíru o deseti miliardách pixelů",
+    "sh2": "Zrcadlo špionážní družice teď hledí do vesmíru",
+    "sh3": "Teleskop schválně smazal celou hvězdu"
+   }
+  },
+  "sk": {
+   "title": "Nový teleskop NASA urobil snímku s 10 miliardami pixelov",
+   "hook": "NASA 7. decembra ukázala prvé snímky teleskopu Roman. Jeden má vyše desať miliárd pixelov. Čo vidí a prečo na tom záleží.",
+   "shorts": {
+    "sh1": "Snímka z vesmíru s desiatimi miliardami pixelov",
+    "sh2": "Zrkadlo špionážnej družice teraz hľadí do vesmíru",
+    "sh3": "Teleskop schválne vymazal celú hviezdu"
+   }
+  },
+  "pl": {
+   "title": "Nowy teleskop NASA zrobił zdjęcie z 10 miliardami pikseli",
+   "hook": "7 grudnia NASA pokazała pierwsze zdjęcia teleskopu Roman. Jedno ma ponad dziesięć miliardów pikseli. Co widzi i dlaczego to ważne.",
+   "shorts": {
+    "sh1": "Zdjęcie z kosmosu z dziesięcioma miliardami pikseli",
+    "sh2": "Lustro satelity szpiegowskiego patrzy teraz w kosmos",
+    "sh3": "Teleskop celowo wymazał całą gwiazdę"
+   }
+  },
+  "de": {
+   "title": "NASAs neues Teleskop machte ein 10-Milliarden-Pixel-Foto",
+   "hook": "Am 7. Dezember zeigte die NASA die ersten Bilder des Roman-Teleskops. Eines hat über zehn Milliarden Pixel. Was es sieht und warum es wichtig ist.",
+   "shorts": {
+    "sh1": "Weltraumfoto mit zehn Milliarden Pixeln",
+    "sh2": "Ein Spionagesatelliten-Spiegel blickt jetzt ins All",
+    "sh3": "Das Teleskop löschte absichtlich einen ganzen Stern"
+   }
+  },
+  "fr": {
+   "title": "Le nouveau télescope de la NASA a pris une photo de 10 milliards de pixels",
+   "hook": "Le 7 décembre, la NASA a dévoilé les premières images du télescope Roman. L'une dépasse dix milliards de pixels. Ce qu'il voit et pourquoi c'est important.",
+   "shorts": {
+    "sh1": "Une photo spatiale de dix milliards de pixels",
+    "sh2": "Un miroir de satellite espion regarde l'espace",
+    "sh3": "Le télescope a effacé une étoile entière"
+   }
+  },
+  "es": {
+   "title": "El nuevo telescopio de la NASA tomó una foto de 10 000 millones de píxeles",
+   "hook": "El 7 de diciembre, la NASA mostró las primeras imágenes del telescopio Roman. Una supera los diez mil millones de píxeles. Qué ve y por qué importa.",
+   "shorts": {
+    "sh1": "Una foto espacial de diez mil millones de píxeles",
+    "sh2": "Un espejo de satélite espía mira ahora al espacio",
+    "sh3": "El telescopio borró una estrella entera a propósito"
+   }
+  },
+  "pt": {
+   "title": "O novo telescópio da NASA tirou uma foto de 10 bilhões de pixels",
+   "hook": "Em 7 de dezembro, a NASA mostrou as primeiras imagens do telescópio Roman. Uma tem mais de dez bilhões de pixels. O que ele vê e por que importa.",
+   "shorts": {
+    "sh1": "Uma foto espacial de dez bilhões de pixels",
+    "sh2": "Espelho de satélite espião agora olha o espaço",
+    "sh3": "O telescópio apagou uma estrela inteira de propósito"
+   }
+  },
+  "it": {
+   "title": "Il nuovo telescopio NASA ha scattato una foto da 10 miliardi di pixel",
+   "hook": "Il 7 dicembre la NASA ha mostrato le prime immagini del telescopio Roman. Una supera i dieci miliardi di pixel. Cosa vede e perché conta.",
+   "shorts": {
+    "sh1": "Una foto spaziale da dieci miliardi di pixel",
+    "sh2": "Lo specchio di un satellite spia guarda lo spazio",
+    "sh3": "Il telescopio ha cancellato un'intera stella"
+   }
+  },
+  "nl": {
+   "title": "NASA's nieuwe telescoop maakte een foto van 10 miljard pixels",
+   "hook": "Op 7 december toonde NASA de eerste beelden van de Roman-telescoop. Eén heeft meer dan tien miljard pixels. Wat hij ziet en waarom het ertoe doet.",
+   "shorts": {
+    "sh1": "Een ruimtefoto van tien miljard pixels",
+    "sh2": "Spiegel van spionagesatelliet kijkt nu het heelal in",
+    "sh3": "De telescoop wiste opzettelijk een hele ster uit"
+   }
+  },
+  "sv": {
+   "title": "NASA:s nya teleskop tog en bild på 10 miljarder pixlar",
+   "hook": "Den 7 december visade NASA de första bilderna från Roman-teleskopet. En har över tio miljarder pixlar. Vad det ser och varför det spelar roll.",
+   "shorts": {
+    "sh1": "Ett rymdfoto på tio miljarder pixlar",
+    "sh2": "En spionsatellits spegel blickar nu ut i rymden",
+    "sh3": "Teleskopet raderade en hel stjärna med flit"
+   }
+  },
+  "tr": {
+   "title": "NASA'nın yeni teleskobu 10 milyar piksellik bir fotoğraf çekti",
+   "hook": "NASA, 7 Aralık'ta Roman teleskobunun ilk görüntülerini gösterdi. Biri on milyar pikselden büyük. Ne görüyor ve neden önemli.",
+   "shorts": {
+    "sh1": "On milyar piksellik uzay fotoğrafı",
+    "sh2": "Casus uydu aynası şimdi uzaya bakıyor",
+    "sh3": "Teleskop bir yıldızı bilerek sildi"
+   }
+  },
+  "ru": {
+   "title": "Новый телескоп NASA сделал снимок на 10 миллиардов пикселей",
+   "hook": "7 декабря NASA показало первые снимки телескопа «Роман». На одном больше десяти миллиардов пикселей. Что он видит и почему это важно.",
+   "shorts": {
+    "sh1": "Космический снимок на десять миллиардов пикселей",
+    "sh2": "Зеркало шпионского спутника смотрит в космос",
+    "sh3": "Телескоп намеренно стёр целую звезду"
+   }
+  },
+  "uk": {
+   "title": "Новий телескоп NASA зробив знімок на 10 мільярдів пікселів",
+   "hook": "7 грудня NASA показало перші знімки телескопа «Роман». На одному понад десять мільярдів пікселів. Що він бачить і чому це важливо.",
+   "shorts": {
+    "sh1": "Космічний знімок на десять мільярдів пікселів",
+    "sh2": "Дзеркало шпигунського супутника дивиться в космос",
+    "sh3": "Телескоп навмисно стер цілу зорю"
+   }
+  },
+  "ar": {
+   "title": "تلسكوب ناسا الجديد التقط صورة من 10 مليارات بكسل",
+   "hook": "في 7 ديسمبر عرضت ناسا أولى صور تلسكوب رومان. إحداها تتجاوز عشرة مليارات بكسل. ماذا يرى ولماذا يهم ذلك.",
+   "shorts": {
+    "sh1": "صورة فضائية من عشرة مليارات بكسل",
+    "sh2": "مرآة قمر تجسس تنظر الآن إلى الفضاء",
+    "sh3": "التلسكوب محا نجمة كاملة عمدًا"
+   }
+  },
+  "hi": {
+   "title": "नासा के नए टेलीस्कोप ने 10 अरब पिक्सल की तस्वीर ली",
+   "hook": "7 दिसंबर को नासा ने रोमन टेलीस्कोप की पहली तस्वीरें दिखाईं। एक में दस अरब से ज़्यादा पिक्सल हैं। वह क्या देखता है और क्यों अहम है।",
+   "shorts": {
+    "sh1": "अंतरिक्ष की दस अरब पिक्सल की तस्वीर",
+    "sh2": "जासूसी उपग्रह का शीशा अब अंतरिक्ष देख रहा है",
+    "sh3": "टेलीस्कोप ने जानबूझकर पूरा तारा मिटा दिया"
+   }
+  },
+  "id": {
+   "title": "Teleskop Baru NASA Memotret Foto 10 Miliar Piksel",
+   "hook": "Pada 7 Desember, NASA menunjukkan gambar pertama teleskop Roman. Satu di antaranya lebih dari sepuluh miliar piksel. Apa yang dilihatnya dan mengapa penting.",
+   "shorts": {
+    "sh1": "Foto luar angkasa sepuluh miliar piksel",
+    "sh2": "Cermin satelit mata-mata kini menatap luar angkasa",
+    "sh3": "Teleskop sengaja menghapus satu bintang utuh"
+   }
+  },
+  "ja": {
+   "title": "NASAの新型望遠鏡が100億画素の写真を撮影",
+   "hook": "NASAは12月7日、ローマン望遠鏡の最初の画像を公開。1枚は100億画素超。何が見えて、なぜ重要なのか。",
+   "shorts": {
+    "sh1": "100億画素の宇宙写真",
+    "sh2": "スパイ衛星の鏡が今、宇宙を見ている",
+    "sh3": "望遠鏡が恒星を丸ごと消した"
+   }
+  },
+  "ko": {
+   "title": "NASA 새 망원경이 100억 화소 사진을 찍었다",
+   "hook": "NASA는 12월 7일 로만 망원경의 첫 이미지를 공개했습니다. 하나는 100억 화소가 넘습니다. 무엇이 보이고 왜 중요한지.",
+   "shorts": {
+    "sh1": "100억 화소 우주 사진",
+    "sh2": "첩보 위성 거울이 이제 우주를 본다",
+    "sh3": "망원경이 별 하나를 통째로 지웠다"
+   }
+  },
+  "vi": {
+   "title": "Kính viễn vọng mới của NASA chụp ảnh 10 tỷ điểm ảnh",
+   "hook": "Ngày 7 tháng 12, NASA công bố những ảnh đầu tiên của kính Roman. Một ảnh có hơn mười tỷ điểm ảnh. Nó thấy gì và vì sao quan trọng.",
+   "shorts": {
+    "sh1": "Ảnh vũ trụ mười tỷ điểm ảnh",
+    "sh2": "Gương vệ tinh gián điệp nay nhìn vũ trụ",
+    "sh3": "Kính viễn vọng cố ý xóa cả một ngôi sao"
+   }
+  },
+  "th": {
+   "title": "กล้องโทรทรรศน์ใหม่ของ NASA ถ่ายภาพ 10,000 ล้านพิกเซล",
+   "hook": "วันที่ 7 ธันวาคม NASA เปิดภาพแรกจากกล้องโรมัน หนึ่งภาพมีมากกว่าหนึ่งหมื่นล้านพิกเซล มันเห็นอะไรและทำไมสำคัญ",
+   "shorts": {
+    "sh1": "ภาพอวกาศหนึ่งหมื่นล้านพิกเซล",
+    "sh2": "กระจกดาวเทียมสอดแนมกำลังมองอวกาศ",
+    "sh3": "กล้องจงใจลบดาวทั้งดวงออกไป"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 7, 2026, NASA unveiled the first seven images from its new Nancy Grace Roman Space Telescope, one of them with more than ten billion pixels. Here is what they show, why the view is about 100 times wider than Hubble's, and what comes next.",
+  "tags": [
+   "Roman Space Telescope",
+   "NASA",
+   "space news",
+   "Hubble",
+   "telescope",
+   "Carina Nebula",
+   "astronomy",
+   "first images",
+   "Milky Way",
+   "science news"
+  ],
+  "playlist": "Science & Space",
+  "affiliate": []
+ },
+ "format": "scale",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "THE REAL SURVEY STARTS IN 2027",
+ "next_videos": [],
+ "thumbnail": {
+  "image": "img/s04/01.jpg",
+  "headline": "10 BILLION PIXELS",
+  "highlight": "BILLION",
+  "badge": "NASA",
+  "side": "left"
+ },
+ "sources": [
+  "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+  "https://www.nationalgeographic.com/science/article/nasa-nancy-grace-roman-space-telescope-first-images",
+  "https://planetary.org/articles/the-first-images-from-the-roman-space-telescope"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On Monday, December seventh, NASA showed the first real photos from its newest space telescope. One of them holds more than ten billion pixels. By my math, you would need about twelve hundred ultra high definition screens to show it at full detail. And one section of a famous nebula, a picture with over a billion pixels, took the telescope just nine hours. Older telescopes would need more than a month for the same sharpness. Stay until the end, because the last image does something that has nothing to do with galaxies. It cancels out a star.",
+   "queries": [
+    "Nancy Grace Roman Space Telescope",
+    "Carina Nebula",
+    "Hubble Space Telescope",
+    "nebula stars"
+   ],
+   "vqueries": [
+    "nebula timelapse",
+    "telescope observatory night",
+    "stars galaxy space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What happened",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what happened. On December seventh, at the American Geophysical Union meeting in San Francisco, NASA Administrator Jared Isaacman and science chief Nicky Fox unveiled seven first images from the Nancy Grace Roman Space Telescope. The telescope launched on August thirtieth, after more than twenty years of development. It now sits about one million miles from Earth, orbiting the Sun alongside us. That is roughly four times the distance to the Moon. These are first-look images, made to show what the machine can do. The real science starts soon.",
+   "queries": [
+    "Roman Space Telescope",
+    "rocket launch Falcon Heavy",
+    "Earth Moon distance",
+    "NASA Goddard"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "space telescope",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The wide view",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why is this a big deal? Because of one number: one hundred. NASA and National Geographic both say Roman's field of view is about one hundred times wider than Hubble's. Think of Hubble as a camera looking through a drinking straw, and Roman as one looking through a window. Hubble has circled Earth for thirty six years. To build a very wide picture, it takes tens of thousands of separate exposures stitched together. Roman captures a comparable view in a single exposure, which would take Hubble hundreds of hours. That is the whole idea of this telescope.",
+   "queries": [
+    "Hubble Space Telescope",
+    "telescope mirror",
+    "wide field astronomy",
+    "galaxy cluster"
+   ],
+   "vqueries": [
+    "telescope mirror",
+    "galaxy zoom",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Carina Nebula",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the first picture. The Carina Nebula sits about eighty five hundred light years away. Roman imaged a star-packed section of it in nine hours. The image has about one point three billion pixels and shows around two and a half million stars. It includes Gum thirty one, a giant bubble carved out by massive stars blasting the gas around them. Earlier telescopes would need more than a month to get this kind of detail. Here is a comparison. A modern four K screen has about eight million pixels. This one picture would need roughly one hundred and fifty screens.",
+   "queries": [
+    "Carina Nebula",
+    "Gum 31 nebula",
+    "star forming region",
+    "nebula Hubble"
+   ],
+   "vqueries": [
+    "nebula",
+    "stars timelapse",
+    "space dust cloud"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like stories like this, explained fast and checked against real sources, subscribe. There is a new one every day, and the next part of this story is the one that surprised me most.",
+   "queries": [
+    "subscribe button"
+   ],
+   "vqueries": [
+    "telescope observatory night",
+    "stars galaxy space"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "How to read these photos",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Before the next part, a quick guide to reading a space photo, because it changes how you see them. A telescope does not take a color picture like your phone does. It takes images through filters, each letting in one slice of light. Roman used eight filters on the Large Magellanic Cloud. Scientists then combine the slices and assign colors people can see. Those colors help show what is hot, what is dust, and what is gas. So these images are both beautiful and measurements. Every pixel is a number someone can study, and with ten billion of them, that is a lot of numbers.",
+   "queries": [
+    "telescope filter wheel",
+    "space photo colors",
+    "nebula gas dust",
+    "astronomer computer"
+   ],
+   "vqueries": [
+    "astronomer computer",
+    "nebula",
+    "prism light spectrum"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Heart of the Milky Way",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Milky Way core is the busiest place in our galaxy. Roman built a mosaic from twenty eight fields of view, and NASA says the picture holds about three hundred million stars. Three hundred million. Imagine trying to count them one per second. It would take almost ten years, day and night. This is also where Roman will run a major survey, the Galactic Bulge Time-Domain Survey. It will watch hundreds of millions of stars, looking for tiny brightness changes that can point to hidden worlds.",
+   "queries": [
+    "Milky Way center",
+    "galactic center",
+    "Milky Way core",
+    "Sagittarius stars"
+   ],
+   "vqueries": [
+    "milky way timelapse",
+    "galaxy center",
+    "night sky stars"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "A neighbor galaxy",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Next, our neighbor galaxy, the Large Magellanic Cloud. NASA says Roman spent about twenty eight hours imaging its core with all eight filters, which produced two and a half terabytes of data. National Geographic reports the image covers about forty six hundred light years of a galaxy that spans about one hundred sixty three thousand. That is under three percent of it, by my math. In other words, even this giant picture is a keyhole. The galaxy is far bigger than the frame, and Roman will keep going.",
+   "queries": [
+    "Large Magellanic Cloud",
+    "Magellanic Cloud galaxy",
+    "dwarf galaxy",
+    "star cluster"
+   ],
+   "vqueries": [
+    "galaxy",
+    "stars timelapse",
+    "night sky southern"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Deep space",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now two much farther targets. Fornax A is a galaxy about sixty five million light years away, and Roman caught it in a single frame. NASA says other telescopes would need more than one hundred images and over a month. Its merger with another galaxy began roughly three billion years ago. Then Abell thirty one twenty eight, a cluster about eight hundred million light years away. It is the only first image that includes spectra, which means light split into colors. Spectra can reveal how far away things are and what they are made of.",
+   "queries": [
+    "Fornax A galaxy",
+    "NGC 1316",
+    "galaxy cluster",
+    "galaxy merger"
+   ],
+   "vqueries": [
+    "galaxy zoom",
+    "stars galaxy space",
+    "prism light spectrum"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Orion and the coronagraph",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The last two images are the strange ones. The Orion Nebula, about fifteen hundred light years away, took eight fields of view in ten hours, where older telescopes needed up to a few weeks. Then Beta Carinae, about one hundred thirteen light years away. This used the Coronagraph Instrument, the only first image not taken with the main wide camera. It cancelled the star's glare so faint things nearby could show. Beta Carinae has no known planets. It was a test, a step toward imaging planets around other stars.",
+   "queries": [
+    "Orion Nebula",
+    "Beta Carinae",
+    "coronagraph",
+    "exoplanet star glare"
+   ],
+   "vqueries": [
+    "orion nebula",
+    "star eclipse",
+    "telescope instrument lab"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The name",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One more thing, about the name. Nancy Grace Roman was NASA's first chief astronomer, and she is often called the mother of the Hubble Space Telescope. She pushed for space telescopes at a time when many scientists thought the idea was wild. Now the telescope carrying her name is built to go wide where Hubble went deep. There is a nice symmetry in that. Hubble spent thirty six years showing us tiny patches of sky in stunning detail. Roman is the sequel designed to show how those patches fit together, all in one frame, in a fraction of the time.",
+   "queries": [
+    "Nancy Grace Roman astronomer",
+    "Hubble Space Telescope launch",
+    "NASA history 1960s",
+    "telescope space"
+   ],
+   "vqueries": [
+    "telescope space",
+    "nasa archive",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "A spy mirror and a data flood",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Two facts that sound made up, but are not. First, National Geographic reports Roman's main mirror came from a spy satellite that the National Reconnaissance Office gave NASA for free. Second, the data. Ground stations receive about one point four terabytes of science data from Roman every single day. Over a year, my math says that is roughly five hundred terabytes. NASA says the data will be made public as soon as it is processed, so anyone, including students, can dig in.",
+   "queries": [
+    "telescope mirror",
+    "spy satellite",
+    "data center",
+    "NASA ground station antenna"
+   ],
+   "vqueries": [
+    "server room",
+    "satellite dish",
+    "telescope mirror"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "The honest caveats",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, honesty time. These seven pictures are a showcase. NASA chose them to show what Roman can do, so they are not a random sample of the sky. The big promises, billions of stars, hundreds of millions of galaxies, up to one hundred thousand new planets, are expectations, not results. The coronagraph test looked at a star with no known planets, so it has not found a single planet yet. And the full survey has not started. NASA says science operations should begin by January first, so everything you saw today is the warm up, not the main event.",
+   "queries": [
+    "scientist presentation",
+    "telescope clean room",
+    "astronomy conference",
+    "data graph"
+   ],
+   "vqueries": [
+    "telescope clean room",
+    "scientist laboratory",
+    "conference presentation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean for you? Dark matter and dark energy together make up about ninety five percent of the universe, according to National Geographic, and we still do not know what either one is. Roman is built to map huge amounts of cosmic structure to test both. Over the coming years it is expected to observe billions of stars, hundreds of millions of galaxies, and possibly as many as one hundred thousand new planets in our galaxy. Those are expectations, not results. Nobody knows yet what it will really find, and that is the exciting part.",
+   "queries": [
+    "dark matter map",
+    "cosmic web",
+    "exoplanet illustration",
+    "galaxy cluster lensing"
+   ],
+   "vqueries": [
+    "galaxy zoom",
+    "exoplanet animation",
+    "stars galaxy space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "What comes next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what happens next? The telescope is nearly done warming up. NASA says full science operations should begin by January first, twenty twenty seven. Watch for the first survey results, and for how fast the public data turns into discoveries. The coronagraph test also feeds into NASA's Habitable Worlds Observatory idea, which National Geographic says could launch in the twenty forties to look for Earth sized planets around sun like stars. Today's seven pictures are a preview. The real show begins in the new year, and it begins with a view a hundred times wider than Hubble's.",
+   "queries": [
+    "Habitable Worlds Observatory",
+    "Earth-like planet",
+    "telescope launch",
+    "sunrise Earth orbit"
+   ],
+   "vqueries": [
+    "earth from space",
+    "stars timelapse",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Ten Billion Pixels From Space",
+   "text": "One NASA photo from space has more than ten billion pixels. Showing it sharp would need about twelve hundred screens, by my math. It comes from the new Roman telescope, which sees a view one hundred times wider than Hubble's. One part of a nebula took just nine hours. Older telescopes needed over a month. And these are only the test shots, because one",
+   "source_segs": [
+    "s01",
+    "s03",
+    "s04"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "NASA's new telescope made a ten billion pixel photo.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Spy Mirror Now Watches Space",
+   "text": "The mirror in NASA's new telescope was once meant for a spy satellite. The National Reconnaissance Office gave it to NASA for free. Now it sits a million miles from Earth, about four times farther than the Moon. It sends back one point four terabytes of data every day. And its first pictures show millions of stars, built to look down, now pointed up, and now the",
+   "source_segs": [
+    "s02",
+    "s10"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "A spy satellite mirror now looks at the stars.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#telescope"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "It Cancelled Out a Whole Star",
+   "text": "NASA's new telescope just erased a star's glare on purpose. The star is Beta Carinae, about one hundred thirteen light years away. A special instrument cancelled its light so faint things nearby could show. It has no known planets, so this was only a test. The goal is photographing planets around other stars. That starts with hiding the brightest thing, and that is exactly why NASA's new telescope",
+   "source_segs": [
+    "s09",
+    "s12"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "A telescope hid a star to find planets.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#exoplanets",
+    "#science"
+   ]
+  }
+ ]
+}
