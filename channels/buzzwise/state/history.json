@@ -42,5 +42,18 @@
    "sh3": "Ej806rWva4w"
   },
   "why": "Top science/space story of December 7-9, 2026: first images from NASA's Roman Space Telescope; verified via NASA release and National Geographic"
+ },
+ {
+  "episode": "001-ai-dwarf-planet",
+  "date": "2026-12-10",
+  "topic": "TESS TNO-2: dwarf planet candidate found with Claude in public TESS data, also found by an MIT team",
+  "category": "science",
+  "format": "news-explainer",
+  "title": "AI Found a Hidden Dwarf Planet in Five Hours",
+  "video_ids": {
+   "main": "X8VRATv8qFQ",
+   "sh1": "TOoeSgSJvYI"
+  },
+  "why": "Biggest science/AI story of December 8-9, 2026 (TESS TNO-2); verified via Scientific American and multiple outlets"
  }
 ]

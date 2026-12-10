@@ -1,7 +1,7 @@
 # Plán vydávání – Buzzwise
 
 Další video vyjde: **pá 11. 12. 18:00** – NASA's New Telescope Just Took a 10-Billion-Pixel Photo
-Připravených scénářů ve frontě: **2**
+Připravených scénářů ve frontě: **1**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -13,3 +13,5 @@ Připravených scénářů ve frontě: **2**
 | pá 11. 12. 15:00 | Short | A Spy Mirror Now Watches Space | https://youtu.be/UIcqJVk1Xgc |
 | pá 11. 12. 18:00 | Video | NASA's New Telescope Just Took a 10-Billion-Pixel Photo | https://youtu.be/rY-BVYSkw14 |
 | pá 11. 12. 20:00 | Short | It Cancelled Out a Whole Star | https://youtu.be/Ej806rWva4w |
+| pá 11. 12. 22:00 | Short | AI Found a Dwarf Planet in Five Hours | https://youtu.be/TOoeSgSJvYI |
+| so 12. 12. 00:00 | Video | AI Found a Hidden Dwarf Planet in Five Hours | https://youtu.be/X8VRATv8qFQ |

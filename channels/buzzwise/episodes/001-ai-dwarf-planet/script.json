@@ -1,6 +1,6 @@
 {
  "id": "001-ai-dwarf-planet",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Biggest science/AI story of December 8-9, 2026 (TESS TNO-2); verified via Scientific American and multiple outlets",
  "title": "AI Found a Hidden Dwarf Planet in Five Hours",
@@ -218,6 +218,11 @@
    "thumb": "../002-amazon-rivr-robots/thumbnail.png",
    "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
    "video_id": "PoRJVX4EYMk"
+  },
+  {
+   "thumb": "../003-roman-first-images/thumbnail.png",
+   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+   "video_id": "rY-BVYSkw14"
   }
  ],
  "thumbnail": {

@@ -5,16 +5,32 @@
   "viewCount": "0",
   "subscriberCount": "0",
   "hiddenSubscriberCount": false,
-  "videoCount": "2"
+  "videoCount": "4"
  },
  "videos": [
+  {
+   "video": "0r0gsJ2nXZM",
+   "title": "Amazon Won't Say How Well It Works #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T18:00:16Z",
+   "duration": "PT28S",
+   "total_views": 1
+  },
+  {
+   "video": "PoRJVX4EYMk",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "privacy": "public",
+   "published": "2026-12-10T16:00:28Z",
+   "duration": "PT9M10S",
+   "total_views": 3
+  },
   {
    "video": "ef4cbRb04hk",
    "title": "Why Delivery Robots Hate Stairs #shorts",
    "privacy": "public",
    "published": "2026-12-10T15:00:34Z",
    "duration": "PT25S",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "emc2s9_ZZso",
@@ -30,7 +46,7 @@
    "privacy": "private",
    "published": "2026-12-10T12:51:35Z",
    "duration": "PT29S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "UIcqJVk1Xgc",
@@ -38,7 +54,7 @@
    "privacy": "private",
    "published": "2026-12-10T12:51:33Z",
    "duration": "PT26S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "H9m2XaxJU4M",
@@ -46,7 +62,7 @@
    "privacy": "private",
    "published": "2026-12-10T12:51:30Z",
    "duration": "PT25S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "rY-BVYSkw14",
@@ -55,22 +71,6 @@
    "published": "2026-12-10T12:51:15Z",
    "duration": "PT9M7S",
    "total_views": 0
-  },
-  {
-   "video": "0r0gsJ2nXZM",
-   "title": "Amazon Won't Say How Well It Works #shorts",
-   "privacy": "private",
-   "published": "2026-12-09T23:06:55Z",
-   "duration": "PT28S",
-   "total_views": 2
-  },
-  {
-   "video": "PoRJVX4EYMk",
-   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
-   "privacy": "private",
-   "published": "2026-12-09T23:06:27Z",
-   "duration": "PT9M10S",
-   "total_views": 1
   }
  ]
 }
