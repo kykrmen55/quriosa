@@ -50,7 +50,7 @@ def main():
     probs = []
     for name, (state, eps) in CHANNELS.items():
         probs += problems(name, state, eps)
-    msg = "✅ Oba kanály jsou v pořádku a běží." if not probs else "⚠️ Něco není v pořádku:\n" + "\n".join(probs)
+    msg = "✅ Oba kanály jsou v pořádku a běží." if not probs else "⚠️ Něco není v pořádku:\n" + "\n".join(probs) + "\nUž to opravuju, nemusíš nic dělat."
     print(msg)
     if "--dry" not in sys.argv:
         subprocess.run([sys.executable, str(ROOT / "engine/notify.py"), msg], cwd=ROOT)

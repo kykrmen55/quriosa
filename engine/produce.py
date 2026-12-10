@@ -33,9 +33,38 @@ PY = sys.executable
 DAYS_CZ = ["po", "út", "st", "čt", "pá", "so", "ne"]
 
 
+_TAIL = []      # last output lines of the most recent step – saved to state/errors.json when a step fails
+
+
 def run(*args, timeout=5400):
+    """Run an engine step, stream its output live and keep the last 80 lines for the error log."""
     print("$", " ".join(args), flush=True)
-    subprocess.run([PY, *args], cwd=ROOT, check=True, timeout=timeout)
+    _TAIL.clear()
+    p = subprocess.Popen([PY, *args], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                         encoding="utf-8", errors="replace")
+    import threading
+    killed = []
+    timer = threading.Timer(timeout, lambda: (killed.append(1), p.kill()))
+    timer.start()
+    try:
+        for line in p.stdout:
+            print(line, end="", flush=True)
+            _TAIL.append(line.rstrip())
+            del _TAIL[:-80]
+        p.wait()
+    finally:
+        timer.cancel()
+    if p.returncode:
+        raise RuntimeError(f"{args[0]} {'timed out after %d s' % timeout if killed else 'exit %d' % p.returncode}")
+
+
+def log_error(ep_name, step, err):
+    """Append a failure to state/errors.json (committed by the workflow) so the automatic repair run can fix it."""
+    errs = jload(STATE / "errors.json", [])
+    errs.append(dict(time=datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z", channel=CHANNEL,
+                     episode=ep_name, step=step, error=str(err)[:500], output_tail=_TAIL[-80:],
+                     traceback=traceback.format_exc()[-3000:], fixed=False))
+    jsave(STATE / "errors.json", errs[-30:])
 
 
 def out(*args):
@@ -378,9 +407,10 @@ def produce(ep):
         return True
     except Exception as e:
         traceback.print_exc()
+        log_error(name, step, e)
         write_plan()
         if os.environ.get("CATCHUP") == "1":     # the automatic retry failed too -> tell the owner, one sentence
-            notify(f"⚠️ {CONFIG['name']}: dnešní video se nepodařilo vyrobit ani na druhý pokus. Claude to opraví.")
+            notify(f"⚠️ {CONFIG['name']}: dnešní video se nepovedlo vyrobit. Už to opravuju, nemusíš nic dělat.")
         return False
 
 
@@ -417,7 +447,8 @@ def main():
         print("catch-up: today's videos are already out – nothing to do"); return
     q = queued()
     if not q and catchup:
-        notify(f"⚠️ {CONFIG['name']}: došly scénáře, dnes nevyšla všechna videa. Claude to opraví.")
+        log_error("-", "fronta scénářů", "queue empty in catch-up run")
+        notify(f"⚠️ {CONFIG['name']}: došly scénáře, dnes nevyšla všechna videa. Už to opravuju, nemusíš nic dělat.")
         sys.exit(1)
     if not q:
         print("queue empty – the catch-up run retries after the writer has finished")
