@@ -1,0 +1,619 @@
+{
+ "id": "004-terra-satellite-ends",
+ "status": "ready",
+ "news": true,
+ "why": "Science/Earth story of Dec 1-9, 2026: NASA's Terra satellite ended science data collection on December 1 after ~27 years; verified via NASA Science (Nov 17) and NASA Earthdata alert",
+ "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+ "title_options": [
+  "NASA's Earth Watcher Just Went Silent After 27 Years",
+  "Why NASA Switched Off a Satellite That Lasted 27 Years",
+  "The Satellite That Outlived Its Plan Four Times"
+ ],
+ "topic": "NASA's Terra Earth-observing satellite stopped collecting science data on December 1, 2026 after almost 27 years",
+ "category": "science",
+ "loc": {
+  "cs": {
+   "title": "Pozorovatel Země od NASA po 27 letech utichl",
+   "hook": "Satelit Terra, postavený na šest let, 1. prosince přestal sbírat vědecká data. Proč to končí a co zůstane.",
+   "shorts": {
+    "sh1": "Šestiletý satelit vydržel sedmadvacet let",
+    "sh2": "Přežil tím, že vypínal své přístroje",
+    "sh3": "Dvacet sedm let dat o Zemi zdarma"
+   }
+  },
+  "sk": {
+   "title": "Pozorovateľ Zeme od NASA po 27 rokoch stíchol",
+   "hook": "Satelit Terra, postavený na šesť rokov, 1. decembra prestal zbierať vedecké dáta. Prečo to končí a čo zostane.",
+   "shorts": {
+    "sh1": "Šesťročný satelit vydržal dvadsaťsedem rokov",
+    "sh2": "Prežil tým, že vypínal svoje prístroje",
+    "sh3": "Dvadsaťsedem rokov dát o Zemi zadarmo"
+   }
+  },
+  "pl": {
+   "title": "Obserwator Ziemi NASA zamilkł po 27 latach",
+   "hook": "Satelita Terra, zbudowany na sześć lat, 1 grudnia przestał zbierać dane naukowe. Dlaczego to koniec i co zostaje.",
+   "shorts": {
+    "sh1": "Satelita na sześć lat działał dwadzieścia siedem",
+    "sh2": "Przetrwał, wyłączając własne instrumenty",
+    "sh3": "Dwadzieścia siedem lat danych o Ziemi za darmo"
+   }
+  },
+  "de": {
+   "title": "NASAs Erdbeobachter verstummt nach 27 Jahren",
+   "hook": "Der Satellit Terra, für sechs Jahre gebaut, sammelt seit dem 1. Dezember keine Forschungsdaten mehr. Warum und was bleibt.",
+   "shorts": {
+    "sh1": "Sechs Jahre geplant, siebenundzwanzig geschafft",
+    "sh2": "Er überlebte, indem er Instrumente abschaltete",
+    "sh3": "Siebenundzwanzig Jahre Erddaten, kostenlos"
+   }
+  },
+  "fr": {
+   "title": "L'observateur de la Terre de la NASA se tait après 27 ans",
+   "hook": "Le satellite Terra, conçu pour six ans, a cessé de collecter des données scientifiques le 1er décembre. Pourquoi et ce qui reste.",
+   "shorts": {
+    "sh1": "Prévu pour six ans, il a tenu vingt-sept ans",
+    "sh2": "Il a survécu en éteignant ses instruments",
+    "sh3": "Vingt-sept ans de données sur la Terre, gratuites"
+   }
+  },
+  "es": {
+   "title": "El vigilante de la Tierra de la NASA calla tras 27 años",
+   "hook": "El satélite Terra, diseñado para seis años, dejó de recopilar datos científicos el 1 de diciembre. Por qué termina y qué queda.",
+   "shorts": {
+    "sh1": "Un satélite de seis años duró veintisiete",
+    "sh2": "Sobrevivió apagando sus propios instrumentos",
+    "sh3": "Veintisiete años de datos de la Tierra, gratis"
+   }
+  },
+  "pt": {
+   "title": "O vigia da Terra da NASA se cala após 27 anos",
+   "hook": "O satélite Terra, feito para seis anos, parou de coletar dados científicos em 1º de dezembro. Por que acaba e o que fica.",
+   "shorts": {
+    "sh1": "Satélite de seis anos durou vinte e sete",
+    "sh2": "Sobreviveu desligando os próprios instrumentos",
+    "sh3": "Vinte e sete anos de dados da Terra, grátis"
+   }
+  },
+  "it": {
+   "title": "L'osservatore della Terra della NASA tace dopo 27 anni",
+   "hook": "Il satellite Terra, progettato per sei anni, ha smesso di raccogliere dati scientifici il 1° dicembre. Perché finisce e cosa resta.",
+   "shorts": {
+    "sh1": "Pensato per sei anni, ne ha fatti ventisette",
+    "sh2": "È sopravvissuto spegnendo i suoi strumenti",
+    "sh3": "Ventisette anni di dati sulla Terra, gratis"
+   }
+  },
+  "nl": {
+   "title": "NASA's aardobservator valt stil na 27 jaar",
+   "hook": "De satelliet Terra, gebouwd voor zes jaar, stopte op 1 december met wetenschappelijke data. Waarom het eindigt en wat blijft.",
+   "shorts": {
+    "sh1": "Zes jaar gepland, zevenentwintig gehaald",
+    "sh2": "Hij overleefde door instrumenten uit te zetten",
+    "sh3": "Zevenentwintig jaar aarddata, gratis"
+   }
+  },
+  "sv": {
+   "title": "NASA:s jordobservatör tystnar efter 27 år",
+   "hook": "Satelliten Terra, byggd för sex år, slutade samla vetenskapliga data den 1 december. Varför det tar slut och vad som finns kvar.",
+   "shorts": {
+    "sh1": "Byggd för sex år, höll i tjugosju",
+    "sh2": "Den överlevde genom att stänga av instrument",
+    "sh3": "Tjugosju år av jorddata, gratis"
+   }
+  },
+  "tr": {
+   "title": "NASA'nın Dünya gözlemcisi 27 yıl sonra sustu",
+   "hook": "Altı yıl için yapılan Terra uydusu, 1 Aralık'ta bilimsel veri toplamayı bıraktı. Neden bitiyor ve ne kalıyor.",
+   "shorts": {
+    "sh1": "Altı yıllık uydu yirmi yedi yıl dayandı",
+    "sh2": "Cihazlarını kapatarak hayatta kaldı",
+    "sh3": "Yirmi yedi yıllık Dünya verisi ücretsiz"
+   }
+  },
+  "ru": {
+   "title": "Наблюдатель за Землёй от NASA замолчал через 27 лет",
+   "hook": "Спутник Terra, рассчитанный на шесть лет, 1 декабря перестал собирать научные данные. Почему это конец и что останется.",
+   "shorts": {
+    "sh1": "Спутник на шесть лет проработал двадцать семь",
+    "sh2": "Он выжил, отключая собственные приборы",
+    "sh3": "Двадцать семь лет данных о Земле бесплатно"
+   }
+  },
+  "uk": {
+   "title": "Спостерігач Землі від NASA замовк через 27 років",
+   "hook": "Супутник Terra, розрахований на шість років, 1 грудня перестав збирати наукові дані. Чому це кінець і що залишиться.",
+   "shorts": {
+    "sh1": "Супутник на шість років працював двадцять сім",
+    "sh2": "Він вижив, вимикаючи власні прилади",
+    "sh3": "Двадцять сім років даних про Землю безкоштовно"
+   }
+  },
+  "ar": {
+   "title": "مراقب الأرض التابع لناسا يصمت بعد 27 عامًا",
+   "hook": "القمر الصناعي تيرا، المصمم لست سنوات، توقف عن جمع البيانات العلمية في 1 ديسمبر. لماذا ينتهي وماذا يبقى.",
+   "shorts": {
+    "sh1": "قمر صُمم لست سنوات عمل سبعًا وعشرين",
+    "sh2": "نجا بإطفاء أجهزته بنفسه",
+    "sh3": "سبع وعشرون سنة من بيانات الأرض مجانًا"
+   }
+  },
+  "hi": {
+   "title": "नासा का पृथ्वी-निगरानी उपग्रह 27 साल बाद शांत हुआ",
+   "hook": "छह साल के लिए बना उपग्रह टेरा 1 दिसंबर को वैज्ञानिक डेटा जमा करना बंद कर गया। यह क्यों खत्म हो रहा है और क्या बचेगा।",
+   "shorts": {
+    "sh1": "छह साल का उपग्रह सत्ताईस साल चला",
+    "sh2": "उसने अपने उपकरण बंद करके खुद को बचाया",
+    "sh3": "पृथ्वी का सत्ताईस साल का डेटा मुफ़्त"
+   }
+  },
+  "id": {
+   "title": "Pengamat Bumi NASA Terdiam Setelah 27 Tahun",
+   "hook": "Satelit Terra, dibuat untuk enam tahun, berhenti mengumpulkan data ilmiah pada 1 Desember. Mengapa berakhir dan apa yang tersisa.",
+   "shorts": {
+    "sh1": "Satelit enam tahun bertahan dua puluh tujuh",
+    "sh2": "Ia bertahan dengan mematikan instrumennya",
+    "sh3": "Dua puluh tujuh tahun data Bumi, gratis"
+   }
+  },
+  "ja": {
+   "title": "NASAの地球観測衛星が27年の役目を終えた",
+   "hook": "6年設計の衛星テラが12月1日、科学データの収集を停止。なぜ終わるのか、何が残るのか。",
+   "shorts": {
+    "sh1": "6年設計の衛星が27年働いた",
+    "sh2": "計器を止めて生き延びた衛星",
+    "sh3": "27年分の地球データは無料のまま"
+   }
+  },
+  "ko": {
+   "title": "NASA 지구 관측 위성, 27년 만에 침묵하다",
+   "hook": "6년용으로 만든 테라 위성이 12월 1일 과학 데이터 수집을 멈췄습니다. 왜 끝나고 무엇이 남는지.",
+   "shorts": {
+    "sh1": "6년짜리 위성이 27년을 버텼다",
+    "sh2": "장비를 꺼서 살아남은 위성",
+    "sh3": "27년치 지구 데이터는 무료로 남는다"
+   }
+  },
+  "vi": {
+   "title": "Vệ tinh quan sát Trái Đất của NASA lặng im sau 27 năm",
+   "hook": "Vệ tinh Terra, chế tạo cho sáu năm, đã ngừng thu thập dữ liệu khoa học vào ngày 1 tháng 12. Vì sao kết thúc và điều gì còn lại.",
+   "shorts": {
+    "sh1": "Vệ tinh sáu năm hoạt động hai mươi bảy năm",
+    "sh2": "Nó sống sót bằng cách tắt bớt thiết bị",
+    "sh3": "Hai mươi bảy năm dữ liệu Trái Đất, miễn phí"
+   }
+  },
+  "th": {
+   "title": "ดาวเทียมเฝ้าโลกของ NASA เงียบลงหลัง 27 ปี",
+   "hook": "ดาวเทียมเทอร์รา ที่สร้างไว้ใช้หกปี หยุดเก็บข้อมูลวิทยาศาสตร์เมื่อ 1 ธันวาคม ทำไมจึงจบและอะไรยังเหลืออยู่",
+   "shorts": {
+    "sh1": "ดาวเทียมหกปีทำงานยี่สิบเจ็ดปี",
+    "sh2": "รอดได้เพราะปิดเครื่องมือของตัวเอง",
+    "sh3": "ข้อมูลโลกยี่สิบเจ็ดปี ใช้ฟรี"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 1, 2026, NASA's Terra satellite stopped collecting science data after almost 27 years, more than four times its six-year design life. Here is what it watched, why it ended, and what happens to its data.",
+  "tags": [
+   "Terra satellite",
+   "NASA",
+   "Earth observation",
+   "MODIS",
+   "space news",
+   "climate data",
+   "satellite",
+   "science news",
+   "wildfire",
+   "Earth Observing System"
+  ],
+  "playlist": "Science & Space",
+  "affiliate": []
+ },
+ "format": "story",
+ "style": "clean",
+ "grade": "neutral",
+ "outro_text": "THE DATA STAYS",
+ "next_videos": [],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "27 YEARS. DONE.",
+  "highlight": "DONE",
+  "badge": "NASA",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/",
+  "https://earthdata.nasa.gov/data/alerts-outages/new-terra-observations-cease-december-1-2026"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December first, a NASA satellite that was built to last six years quietly stopped collecting science data. It had been watching Earth for almost twenty seven years. That is more than four times its planned life. NASA announced the end on November seventeenth, and most people scrolled right past it. But this machine helped track wildfires, smoke, dust, ice and pollution for a whole generation. Stay until the end, because the way this mission ends is stranger than just switching it off, and what stays behind matters more than the satellite itself.",
+   "queries": [
+    "Terra satellite",
+    "Earth from space",
+    "NASA Earth Observing System",
+    "satellite orbit Earth"
+   ],
+   "vqueries": [
+    "earth from space",
+    "satellite orbit",
+    "earth rotating night"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Meet Terra",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Meet Terra. It launched in December nineteen ninety nine, and it is a key spacecraft in NASA's Earth Observing System, the fleet that watches our planet from orbit. Its design life was six years. NASA says it has now operated for more than four times that. Think about what that means. In nineteen ninety nine, the web was young and phones had antennas. Terra kept working through every year since, collecting data the whole time, long after the engineers who built it expected to say goodbye.",
+   "queries": [
+    "Terra spacecraft",
+    "Earth Observing System",
+    "satellite launch 1999",
+    "Vandenberg launch"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "satellite",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The numbers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a calculation of my own. Twenty seven years is almost ten thousand days, about nine thousand eight hundred and fifty. A satellite in this kind of low orbit circles the planet roughly fourteen times a day. So Terra has made something like one hundred and forty thousand laps around Earth. That is an estimate, but the scale is real. Every lap meant new measurements of land, clouds, air and ice. No human could ever fly that many trips. A single machine did it, quietly, over and over.",
+   "queries": [
+    "Earth orbit diagram",
+    "satellite orbit",
+    "low Earth orbit",
+    "Earth from space"
+   ],
+   "vqueries": [
+    "satellite orbit",
+    "earth rotating",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Five instruments",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Terra carried five instruments, each with a name only a scientist could love. ASTER, which studies heat and reflected light from the surface. CERES, which measures energy flowing in and out of Earth's climate. MISR, which looks at the same place from several angles. MOPITT, which measured pollution in the lower atmosphere. And MODIS, the best known, which scanned the whole planet for changes in land, ocean and air. Five different ways of seeing, on one spacecraft, all pointed at the same world.",
+   "queries": [
+    "MODIS satellite image",
+    "ASTER satellite image",
+    "CERES instrument",
+    "satellite instruments"
+   ],
+   "vqueries": [
+    "satellite imagery",
+    "earth from space",
+    "scientist laboratory"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like stories like this, explained fast and checked against real sources, subscribe. There is a new one every day, and the next part shows why a long record is so valuable.",
+   "queries": [
+    "subscribe button"
+   ],
+   "vqueries": [
+    "earth from space",
+    "satellite orbit"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "One day in orbit",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's zoom in on a single day. If Terra makes about fourteen laps a day, as a satellite in this kind of orbit generally does, each lap takes roughly one hundred minutes. That is shorter than a movie. In one afternoon of your life, Terra circled the whole planet about three times, looking at forests, oceans, deserts and cities as they went by. Now repeat that for nearly ten thousand days. No weekends, no holidays, no sleep. When you picture a satellite, picture that rhythm. It is less like a camera and more like a lighthouse that never stops turning.",
+   "queries": [
+    "lighthouse beam night",
+    "Earth orbit satellite",
+    "Earth from space night",
+    "sunrise orbit"
+   ],
+   "vqueries": [
+    "lighthouse",
+    "earth rotating",
+    "sunrise earth"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "What it watched",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what did Terra actually watch? NASA lists land use change, wildfire behavior, dust and smoke traveling across oceans, the makeup of the atmosphere, and ice cover. Notice something. These are all things that change slowly, then suddenly. A forest shrinks over years. A wildfire changes in hours. Smoke crosses a continent in days. To tell the difference between a normal year and a strange one, you need the same kind of measurement, again and again. That is exactly what a long record gives you, and it is hard to buy later.",
+   "queries": [
+    "wildfire smoke satellite",
+    "dust storm satellite",
+    "sea ice satellite",
+    "deforestation satellite"
+   ],
+   "vqueries": [
+    "wildfire smoke",
+    "dust storm",
+    "sea ice arctic"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Why it mattered at home",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This was not only science for science's sake. NASA says Terra's data has informed public safety, agriculture and water resources, and supports commercial, societal and humanitarian uses. Think of a farmer deciding about irrigation, a water agency tracking a snowpack, or a fire team trying to understand smoke. They may never have heard the name Terra, yet data from a satellite like this can sit behind the maps they use. That is the quiet kind of infrastructure that only gets noticed when it stops.",
+   "queries": [
+    "farm irrigation aerial",
+    "water reservoir aerial",
+    "firefighters helicopter",
+    "weather map"
+   ],
+   "vqueries": [
+    "farm field aerial",
+    "reservoir water",
+    "wildfire"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Heartwarming.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Why it ended",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why end it? NASA gives two reasons: aging systems and a drifting orbit. No numbers for the drift were given. Here is why drift matters, in general. A satellite like this is designed to pass over a place at about the same local time each day. As the orbit drifts, that timing shifts, and measurements stop lining up with the old record. Add the power problem. MOPITT, and parts of CERES and ASTER, were switched off earlier to conserve power. The satellite was being kept alive by turning things off.",
+   "queries": [
+    "satellite power solar panels",
+    "orbit drift diagram",
+    "satellite solar array",
+    "spacecraft engineers"
+   ],
+   "vqueries": [
+    "solar panels",
+    "spacecraft engineers",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "How it ends",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the strange part. Turning off the science does not mean the mission is over. NASA says the team will use the remaining fuel to lower Terra's orbit, then power off all systems in January twenty twenty seven. So Terra spends its last fuel on a final, careful maneuver, and then it goes dark for good. NASA has not said how much fuel is left or exactly how low the orbit will go, so I will not guess. What matters is that a spacecraft that lasted four times its plan gets a planned ending.",
+   "queries": [
+    "spacecraft thruster",
+    "satellite re-entry",
+    "Earth atmosphere orbit",
+    "mission control"
+   ],
+   "vqueries": [
+    "mission control",
+    "spacecraft",
+    "earth atmosphere"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "What stays",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the good news. NASA says Terra's data records will remain free and publicly available. Processing of observations already collected can also continue after December first, so some products may still be delivered. Almost twenty seven years of measurements are not going anywhere. Researchers can keep digging into them for decades, asking questions nobody thought to ask in nineteen ninety nine. NASA's data site also has a page about moving users from MODIS to VIIRS, a newer instrument, so the work is not simply stopping.",
+   "queries": [
+    "data archive",
+    "scientist computer map",
+    "NASA Earthdata",
+    "satellite image archive"
+   ],
+   "vqueries": [
+    "server room",
+    "scientist computer",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Why old beats new",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why do scientists care so much about keeping an old instrument running? Imagine weighing yourself on one bathroom scale for years. The numbers can be trusted, because any change is you. Now swap scales every few months. Was that change you, or the scale? In general, long environmental records work the same way. The more consistent the instrument and the timing, the easier it is to spot real change. When a new instrument takes over, scientists usually need careful comparisons so the old and new numbers line up. That work is slow, and mostly invisible.",
+   "queries": [
+    "bathroom scale",
+    "scientist instrument calibration",
+    "climate graph",
+    "laboratory measurement"
+   ],
+   "vqueries": [
+    "scientist laboratory",
+    "data chart",
+    "weighing scale"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What we do not know",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, honesty time. NASA's announcement does not tell us everything. It does not give the amount of fuel left, the size of the orbit drift, or exactly how the long record will be stitched to newer instruments. That is not a scandal. It simply means we should wait for details. The risk with any long record is a gap or a mismatch between old and new instruments, which scientists have to work out carefully. Experts will likely keep discussing how clean that handoff can be. Nobody outside NASA can say yet.",
+   "queries": [
+    "scientist graph climate",
+    "data comparison chart",
+    "satellite comparison",
+    "researcher office"
+   ],
+   "vqueries": [
+    "scientist laboratory",
+    "data chart",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Longer than planned",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step back and look at the big picture. A six year mission lasted twenty seven. That is a little like a car bought for a six year loan still running after almost three decades, while measuring the planet the whole way. It does not happen by luck. It takes careful operation, clever workarounds like turning off instruments to save power, and teams that cared long after launch day. The lesson is not sad. It is a success story that simply reached its natural end, on a day most people never noticed. Behind every map, every smoke forecast and every long chart, there was a machine quietly doing its job.",
+   "queries": [
+    "engineers control room",
+    "old car vintage road",
+    "satellite assembly",
+    "Earth from orbit"
+   ],
+   "vqueries": [
+    "engineers working",
+    "old car",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "What to watch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what should you watch for? First, January twenty twenty seven, when NASA says all of Terra's systems will be powered off. Second, how scientists connect Terra's record to newer instruments. Third, whether new Earth-watching missions keep that long view going. Terra never made headlines for a single dramatic picture. It made headlines for staying on the job. And if this story made you look at the sky differently, there is another one on this channel today that goes in the opposite direction, far out into deep space.",
+   "queries": [
+    "Earth night lights",
+    "satellite constellation",
+    "sunrise Earth orbit",
+    "stars space"
+   ],
+   "vqueries": [
+    "earth from space",
+    "stars timelapse",
+    "sunrise earth"
+   ],
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Six-Year Satellite Lasted Twenty-Seven",
+   "text": "NASA built a satellite to last six years. It worked for almost twenty seven. That is more than four times longer than planned. By my math, it made roughly one hundred and forty thousand laps around Earth. On December first, it stopped collecting science data. Its record stays public and free, because the satellite, named Terra, was built to last six years, and",
+   "source_segs": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "desc_line": "A NASA satellite outlived its plan four times over.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#earth"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "It Switched Itself Down to Survive",
+   "text": "To keep working, NASA's Terra satellite had to switch things off. One instrument, MOPITT, and parts of two others were shut down early to save power. Its orbit was also drifting. So NASA decided to use the last fuel to lower the orbit, then power everything off in January twenty twenty seven. A planned ending for a machine that kept going by turning things off, and a machine like that",
+   "source_segs": [
+    "s08",
+    "s09"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Terra stayed alive by turning things off.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#satellite"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Twenty-Seven Years of Earth, Free",
+   "text": "Almost twenty seven years of data about Earth. Wildfires, smoke, dust, ice cover. NASA says all of Terra's data records stay free and public. Anyone can use them, and researchers can keep asking new questions for decades. The satellite is going dark in January twenty twenty seven. The data is not. And that is why a satellite that stopped working still",
+   "source_segs": [
+    "s06",
+    "s10"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "Terra's data stays free for everyone.",
+   "hashtags": [
+    "#shorts",
+    "#earth",
+    "#nasa",
+    "#science"
+   ]
+  }
+ ]
+}
