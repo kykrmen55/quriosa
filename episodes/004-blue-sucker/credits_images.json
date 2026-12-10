@@ -1,0 +1,874 @@
+{
+ "s01": [
+  {
+   "title": "File:Blue Sucker.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Blue_Sucker.jpg/1920px-Blue_Sucker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Sucker.jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain-Prairie, Spencer Neuharth / USFWS",
+   "file": "img/s01/00.jpg",
+   "query": "Blue sucker Cycleptus elongatus",
+   "clip_score": 0.274
+  },
+  {
+   "title": "File:Cycleptus elongatus 57445416.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cycleptus_elongatus_57445416.jpg/1920px-Cycleptus_elongatus_57445416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Cycleptus_elongatus_57445416.jpg",
+   "license": "CC0",
+   "artist": "Nick Loveland",
+   "file": "img/s01/01.jpg",
+   "query": "Blue sucker Cycleptus elongatus",
+   "clip_score": 0.254
+  },
+  {
+   "title": "File:Blue sucker.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Blue_sucker.jpg/1920px-Blue_sucker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_sucker.jpg",
+   "license": "Public domain",
+   "artist": "United States Fish and Wildlife Services",
+   "file": "img/s01/02.jpg",
+   "query": "Blue sucker Cycleptus elongatus",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:Cycleptus elongatus.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Cycleptus_elongatus.jpg/1920px-Cycleptus_elongatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Cycleptus_elongatus.jpg",
+   "license": "Public domain",
+   "artist": "Spencer Neuharth / USFWS, USFWS Mountain-Prairie",
+   "file": "img/s01/03.jpg",
+   "query": "Blue sucker Cycleptus elongatus",
+   "clip_score": 0.276
+  },
+  {
+   "title": "File:Blue Sucker Capture on the Missouri River (51301102646).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Blue_Sucker_Capture_on_the_Missouri_River_%2851301102646%29.jpg/1920px-Blue_Sucker_Capture_on_the_Missouri_River_%2851301102646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Sucker_Capture_on_the_Missouri_River_(51301102646).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s01/04.jpg",
+   "query": "Blue sucker Cycleptus elongatus",
+   "clip_score": 0.264
+  },
+  {
+   "title": "File:Blue Sucker Capture on the Missouri River (51279089931).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Blue_Sucker_Capture_on_the_Missouri_River_%2851279089931%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Sucker_Capture_on_the_Missouri_River_(51279089931).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s01/05.jpg",
+   "query": "Blue sucker Cycleptus elongatus",
+   "clip_score": 0.257
+  },
+  {
+   "title": "File:Upper Missouri Wild and Scenic River, Montana (35817466714).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2835817466714%29.jpg/1920px-Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2835817466714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Wild_and_Scenic_River,_Montana_(35817466714).jpg",
+   "license": "Public domain",
+   "artist": "mypubliclands",
+   "file": "img/s01/06.jpg",
+   "query": "Missouri River Montana",
+   "clip_score": 0.26
+  },
+  {
+   "title": "File:Upper Missouri Wild and Scenic River, Montana (35842961603).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2835842961603%29.jpg/1920px-Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2835842961603%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Wild_and_Scenic_River,_Montana_(35842961603).jpg",
+   "license": "Public domain",
+   "artist": "mypubliclands",
+   "file": "img/s01/07.jpg",
+   "query": "Missouri River Montana",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:Upper Missouri Wild and Scenic River, Montana (36513998461).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2836513998461%29.jpg/1920px-Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2836513998461%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Wild_and_Scenic_River,_Montana_(36513998461).jpg",
+   "license": "Public domain",
+   "artist": "mypubliclands",
+   "file": "img/s01/08.jpg",
+   "query": "Missouri River Montana",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:Upper Missouri Wild and Scenic River, Montana (36606047206).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2836606047206%29.jpg/1920px-Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2836606047206%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Wild_and_Scenic_River,_Montana_(36606047206).jpg",
+   "license": "Public domain",
+   "artist": "mypubliclands",
+   "file": "img/s01/09.jpg",
+   "query": "Missouri River Montana",
+   "clip_score": 0.235
+  },
+  {
+   "title": "File:Upper Missouri Wild and Scenic River, Montana (36513996371).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2836513996371%29.jpg/1920px-Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2836513996371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Wild_and_Scenic_River,_Montana_(36513996371).jpg",
+   "license": "Public domain",
+   "artist": "mypubliclands",
+   "file": "img/s01/10.jpg",
+   "query": "Missouri River Montana",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:Upper Missouri Wild and Scenic River, Montana (36652269435).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2836652269435%29.jpg/1920px-Upper_Missouri_Wild_and_Scenic_River%2C_Montana_%2836652269435%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Wild_and_Scenic_River,_Montana_(36652269435).jpg",
+   "license": "Public domain",
+   "artist": "mypubliclands",
+   "file": "img/s01/11.jpg",
+   "query": "Missouri River Montana",
+   "clip_score": 0.266
+  },
+  {
+   "title": "File:Upper Missouri Breaks NM (8914214495).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Upper_Missouri_Breaks_NM_%288914214495%29.jpg/1920px-Upper_Missouri_Breaks_NM_%288914214495%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Breaks_NM_(8914214495).jpg",
+   "license": "Public domain",
+   "artist": "Bureau  of Land Management",
+   "file": "img/s01/12.jpg",
+   "query": "Upper Missouri River Breaks",
+   "clip_score": 0.324
+  },
+  {
+   "title": "File:Upper Missouri River Breaks (27681263016).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Upper_Missouri_River_Breaks_%2827681263016%29.jpg/1920px-Upper_Missouri_River_Breaks_%2827681263016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_River_Breaks_(27681263016).jpg",
+   "license": "Public domain",
+   "artist": "blm_mtdks",
+   "file": "img/s01/13.jpg",
+   "query": "Upper Missouri River Breaks",
+   "clip_score": 0.315
+  },
+  {
+   "title": "File:My Public Lands Roadtrip- Upper Missouri River Breaks National Monument (20161874554).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/My_Public_Lands_Roadtrip-_Upper_Missouri_River_Breaks_National_Monument_%2820161874554%29.jpg/1920px-My_Public_Lands_Roadtrip-_Upper_Missouri_River_Breaks_National_Monument_%2820161874554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:My_Public_Lands_Roadtrip-_Upper_Missouri_River_Breaks_National_Monument_(20161874554).jpg",
+   "license": "Public domain",
+   "artist": "mypubliclands",
+   "file": "img/s01/14.jpg",
+   "query": "Upper Missouri River Breaks",
+   "clip_score": 0.324
+  },
+  {
+   "title": "File:Upper Missouri Breaks NM (8914824820).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Upper_Missouri_Breaks_NM_%288914824820%29.jpg/1920px-Upper_Missouri_Breaks_NM_%288914824820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Breaks_NM_(8914824820).jpg",
+   "license": "Public domain",
+   "artist": "Bureau  of Land Management",
+   "file": "img/s01/15.jpg",
+   "query": "Upper Missouri River Breaks",
+   "clip_score": 0.342
+  },
+  {
+   "title": "File:Upper Missouri Breaks NM (8915002992).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Upper_Missouri_Breaks_NM_%288915002992%29.jpg/1920px-Upper_Missouri_Breaks_NM_%288915002992%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Breaks_NM_(8915002992).jpg",
+   "license": "Public domain",
+   "artist": "Bureau  of Land Management",
+   "file": "img/s01/16.jpg",
+   "query": "Upper Missouri River Breaks",
+   "clip_score": 0.334
+  },
+  {
+   "title": "File:Upper Missouri Breaks NM (8914227663).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Upper_Missouri_Breaks_NM_%288914227663%29.jpg/1920px-Upper_Missouri_Breaks_NM_%288914227663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Upper_Missouri_Breaks_NM_(8914227663).jpg",
+   "license": "Public domain",
+   "artist": "Bureau  of Land Management",
+   "file": "img/s01/17.jpg",
+   "query": "Upper Missouri River Breaks",
+   "clip_score": 0.331
+  },
+  {
+   "title": "File:Adams The Tetons and the Snake River.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Adams_The_Tetons_and_the_Snake_River.jpg/1920px-Adams_The_Tetons_and_the_Snake_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg",
+   "license": "Public domain",
+   "artist": "Ansel Adams",
+   "file": "img/s01/18.jpg",
+   "query": "Montana river landscape",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:My Public Lands Roadtrip- Blackfoot River in Montana (20631403676).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/My_Public_Lands_Roadtrip-_Blackfoot_River_in_Montana_%2820631403676%29.jpg/1920px-My_Public_Lands_Roadtrip-_Blackfoot_River_in_Montana_%2820631403676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:My_Public_Lands_Roadtrip-_Blackfoot_River_in_Montana_(20631403676).jpg",
+   "license": "Public domain",
+   "artist": "mypubliclands",
+   "file": "img/s01/19.jpg",
+   "query": "Montana river landscape",
+   "clip_score": 0.282
+  },
+  {
+   "title": "File:My Public Lands Roadtrip- Blackfoot River in Montana (20469615340).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/My_Public_Lands_Roadtrip-_Blackfoot_River_in_Montana_%2820469615340%29.jpg/1920px-My_Public_Lands_Roadtrip-_Blackfoot_River_in_Montana_%2820469615340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:My_Public_Lands_Roadtrip-_Blackfoot_River_in_Montana_(20469615340).jpg",
+   "license": "Public domain",
+   "artist": "mypubliclands",
+   "file": "img/s01/20.jpg",
+   "query": "Montana river landscape",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:Bridger Canyon, Gallatin County, Montana - NARA - 516817.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bridger_Canyon%2C_Gallatin_County%2C_Montana_-_NARA_-_516817.jpg/1920px-Bridger_Canyon%2C_Gallatin_County%2C_Montana_-_NARA_-_516817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bridger_Canyon,_Gallatin_County,_Montana_-_NARA_-_516817.jpg",
+   "license": "Public domain",
+   "artist": "William Henry Jackson",
+   "file": "img/s01/21.jpg",
+   "query": "Montana river landscape",
+   "clip_score": 0.33
+  }
+ ],
+ "s02": [
+  {
+   "title": "File:Blue Sucker.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Blue_Sucker.jpg/1920px-Blue_Sucker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Sucker.jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain-Prairie, Spencer Neuharth / USFWS",
+   "file": "img/s02/00.jpg",
+   "query": "Blue sucker fish",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Cycleptus elongatus 57445416.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cycleptus_elongatus_57445416.jpg/1920px-Cycleptus_elongatus_57445416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Cycleptus_elongatus_57445416.jpg",
+   "license": "CC0",
+   "artist": "Nick Loveland",
+   "file": "img/s02/01.jpg",
+   "query": "Blue sucker fish",
+   "clip_score": 0.28
+  },
+  {
+   "title": "File:Cycleptus elongatus.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Cycleptus_elongatus.jpg/1920px-Cycleptus_elongatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Cycleptus_elongatus.jpg",
+   "license": "Public domain",
+   "artist": "Spencer Neuharth / USFWS, USFWS Mountain-Prairie",
+   "file": "img/s02/02.jpg",
+   "query": "Blue sucker fish",
+   "clip_score": 0.294
+  },
+  {
+   "title": "File:Blue sucker.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Blue_sucker.jpg/1920px-Blue_sucker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_sucker.jpg",
+   "license": "Public domain",
+   "artist": "United States Fish and Wildlife Services",
+   "file": "img/s02/03.jpg",
+   "query": "Blue sucker fish",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:Blue Sucker Capture on the Missouri River (51301102646).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Blue_Sucker_Capture_on_the_Missouri_River_%2851301102646%29.jpg/1920px-Blue_Sucker_Capture_on_the_Missouri_River_%2851301102646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Sucker_Capture_on_the_Missouri_River_(51301102646).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s02/04.jpg",
+   "query": "Blue sucker fish",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:Blue Sucker Capture on the Missouri River (51301128071).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Blue_Sucker_Capture_on_the_Missouri_River_%2851301128071%29.jpg/1920px-Blue_Sucker_Capture_on_the_Missouri_River_%2851301128071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Sucker_Capture_on_the_Missouri_River_(51301128071).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s02/05.jpg",
+   "query": "Blue sucker fish",
+   "clip_score": 0.284
+  },
+  {
+   "title": "File:FMIB 51122 Black Horse.jpeg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/FMIB_51122_Black_Horse.jpeg/1920px-FMIB_51122_Black_Horse.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_51122_Black_Horse.jpeg",
+   "license": "Public domain",
+   "artist": "H. L. Todd",
+   "file": "img/s02/06.jpg",
+   "query": "Cycleptus elongatus",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Blue Sucker Capture on the Missouri River (51279089931).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Blue_Sucker_Capture_on_the_Missouri_River_%2851279089931%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Sucker_Capture_on_the_Missouri_River_(51279089931).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s02/07.jpg",
+   "query": "Cycleptus elongatus",
+   "clip_score": 0.238
+  },
+  {
+   "title": "File:Blue Sucker Capture on the Missouri River (51283679331).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Blue_Sucker_Capture_on_the_Missouri_River_%2851283679331%29.jpg/1920px-Blue_Sucker_Capture_on_the_Missouri_River_%2851283679331%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Sucker_Capture_on_the_Missouri_River_(51283679331).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s02/08.jpg",
+   "query": "Cycleptus elongatus",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:Blue Sucker Capture on the Missouri River (51302105040).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Blue_Sucker_Capture_on_the_Missouri_River_%2851302105040%29.jpg/1920px-Blue_Sucker_Capture_on_the_Missouri_River_%2851302105040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Sucker_Capture_on_the_Missouri_River_(51302105040).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s02/09.jpg",
+   "query": "Cycleptus elongatus",
+   "clip_score": 0.282
+  },
+  {
+   "title": "File:Sucker (PSF).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sucker_%28PSF%29.png/1920px-Sucker_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sucker_(PSF).png",
+   "license": "Public domain",
+   "artist": "Pearson Scott Foresman",
+   "file": "img/s02/10.jpg",
+   "query": "Sucker fish Catostomidae",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:FMIB 37940 Catostomus Teres Mitchell Common Sucker; Brook Sucker Mullet.jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/FMIB_37940_Catostomus_Teres_Mitchell_Common_Sucker%3B_Brook_Sucker_Mullet.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_37940_Catostomus_Teres_Mitchell_Common_Sucker;_Brook_Sucker_Mullet.jpeg",
+   "license": "Public domain",
+   "artist": "Hugh McCormick Smith",
+   "file": "img/s02/11.jpg",
+   "query": "Sucker fish Catostomidae",
+   "clip_score": 0.314
+  },
+  {
+   "title": "File:FMIB 51121 Brook Sucker or Common Sucker.jpeg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/FMIB_51121_Brook_Sucker_or_Common_Sucker.jpeg/1920px-FMIB_51121_Brook_Sucker_or_Common_Sucker.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_51121_Brook_Sucker_or_Common_Sucker.jpeg",
+   "license": "Public domain",
+   "artist": "H. L. Todd",
+   "file": "img/s02/12.jpg",
+   "query": "Sucker fish Catostomidae",
+   "clip_score": 0.304
+  },
+  {
+   "title": "File:FMIB 43245 Brook Sucker (Catostomus commersonii).jpeg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/FMIB_43245_Brook_Sucker_%28Catostomus_commersonii%29.jpeg/1920px-FMIB_43245_Brook_Sucker_%28Catostomus_commersonii%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_43245_Brook_Sucker_(Catostomus_commersonii).jpeg",
+   "license": "Public domain",
+   "artist": "State of New York Forest, Fish, and Game Commission",
+   "file": "img/s02/13.jpg",
+   "query": "Sucker fish Catostomidae",
+   "clip_score": 0.337
+  },
+  {
+   "title": "File:FMIB 42025 Chub Sucker (Erimyzon sucetta Lac).jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/FMIB_42025_Chub_Sucker_%28Erimyzon_sucetta_Lac%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_42025_Chub_Sucker_(Erimyzon_sucetta_Lac).jpeg",
+   "license": "Public domain",
+   "artist": "State of New York Forest, Fish, and Game Commission",
+   "file": "img/s02/14.jpg",
+   "query": "Sucker fish Catostomidae",
+   "clip_score": 0.322
+  },
+  {
+   "title": "File:Fish Passage on the Menominee River (15762739203).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fish_Passage_on_the_Menominee_River_%2815762739203%29.jpg/1920px-Fish_Passage_on_the_Menominee_River_%2815762739203%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Fish_Passage_on_the_Menominee_River_(15762739203).jpg",
+   "license": "Public domain",
+   "artist": "U.S. Fish and Wildlife Service - Midwest Region",
+   "file": "img/s02/15.jpg",
+   "query": "River fish underwater",
+   "clip_score": 0.169
+  },
+  {
+   "title": "File:Florida Manatee FWS 23.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Florida_Manatee_FWS_23.jpg/1920px-Florida_Manatee_FWS_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Manatee_FWS_23.jpg",
+   "license": "Public domain",
+   "artist": "Keith Ramos / USFWS",
+   "file": "img/s02/16.jpg",
+   "query": "River fish underwater",
+   "clip_score": 0.269
+  },
+  {
+   "title": "File:Counting Fish on the Salmon River (15015032728).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Counting_Fish_on_the_Salmon_River_%2815015032728%29.jpg/1920px-Counting_Fish_on_the_Salmon_River_%2815015032728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Counting_Fish_on_the_Salmon_River_(15015032728).jpg",
+   "license": "Public domain",
+   "artist": "BLM Oregon &amp; Washington",
+   "file": "img/s02/17.jpg",
+   "query": "River fish underwater",
+   "clip_score": 0.306
+  },
+  {
+   "title": "File:Counting Fish on the Salmon River (15015040417).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Counting_Fish_on_the_Salmon_River_%2815015040417%29.jpg/1920px-Counting_Fish_on_the_Salmon_River_%2815015040417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Counting_Fish_on_the_Salmon_River_(15015040417).jpg",
+   "license": "Public domain",
+   "artist": "BLM Oregon &amp; Washington",
+   "file": "img/s02/18.jpg",
+   "query": "River fish underwater",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:Counting Fish on the Salmon River (15198559711).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Counting_Fish_on_the_Salmon_River_%2815198559711%29.jpg/1920px-Counting_Fish_on_the_Salmon_River_%2815198559711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Counting_Fish_on_the_Salmon_River_(15198559711).jpg",
+   "license": "Public domain",
+   "artist": "BLM Oregon &amp; Washington",
+   "file": "img/s02/19.jpg",
+   "query": "River fish underwater",
+   "clip_score": 0.223
+  },
+  {
+   "title": "File:Crayfish underwater on bottom of river.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Crayfish_underwater_on_bottom_of_river.jpg/1920px-Crayfish_underwater_on_bottom_of_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Crayfish_underwater_on_bottom_of_river.jpg",
+   "license": "Public domain",
+   "artist": "Eric Engbretson, U.S. Fish and Wildlife Service",
+   "file": "img/s02/20.jpg",
+   "query": "River fish underwater",
+   "clip_score": 0.295
+  }
+ ],
+ "s03": [
+  {
+   "title": "File:Drano Lake fishing Columbia River background.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Drano_Lake_fishing_Columbia_River_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Drano_Lake_fishing_Columbia_River_background.png",
+   "license": "Public domain",
+   "artist": "Uncredited; U.S. Fish and Wildlife Service source page states: \"Media Usage Rights/License: Public Domain\"",
+   "file": "img/s03/00.jpg",
+   "query": "Fishing river",
+   "clip_score": 0.254
+  },
+  {
+   "title": "File:USFWS Steelhead skin detail (16722223967).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/USFWS_Steelhead_skin_detail_%2816722223967%29.jpg/1920px-USFWS_Steelhead_skin_detail_%2816722223967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:USFWS_Steelhead_skin_detail_(16722223967).jpg",
+   "license": "Public domain",
+   "artist": "USFWS - Pacific Region",
+   "file": "img/s03/01.jpg",
+   "query": "Fish scale",
+   "clip_score": 0.28
+  },
+  {
+   "title": "File:Types of scale in fishes.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Types_of_scale_in_fishes.jpg/1920px-Types_of_scale_in_fishes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Types_of_scale_in_fishes.jpg",
+   "license": "CC0",
+   "artist": "Dev Jadiya",
+   "file": "img/s03/02.jpg",
+   "query": "Fish scale",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:Bowl decorated with a fish-scale pattern MET 172915.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Bowl_decorated_with_a_fish-scale_pattern_MET_172915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Bowl_decorated_with_a_fish-scale_pattern_MET_172915.jpg",
+   "license": "CC0",
+   "artist": "",
+   "file": "img/s03/03.jpg",
+   "query": "Fish scale",
+   "clip_score": 0.258
+  },
+  {
+   "title": "File:Bowl decorated with a fish-scale pattern MET sf53-225-101s2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bowl_decorated_with_a_fish-scale_pattern_MET_sf53-225-101s2.jpg/1920px-Bowl_decorated_with_a_fish-scale_pattern_MET_sf53-225-101s2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bowl_decorated_with_a_fish-scale_pattern_MET_sf53-225-101s2.jpg",
+   "license": "CC0",
+   "artist": "",
+   "file": "img/s03/04.jpg",
+   "query": "Fish scale",
+   "clip_score": 0.216
+  },
+  {
+   "title": "File:Cold-Blooded Vertebrates Part I Fig. 17.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cold-Blooded_Vertebrates_Part_I_Fig._17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Cold-Blooded_Vertebrates_Part_I_Fig._17.jpg",
+   "license": "Public domain",
+   "artist": "Samuel F. Hildebrand",
+   "file": "img/s03/05.jpg",
+   "query": "Fish scale",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:Traditional fish scalers used by First Nations.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Traditional_fish_scalers_used_by_First_Nations.jpg/1920px-Traditional_fish_scalers_used_by_First_Nations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_fish_scalers_used_by_First_Nations.jpg",
+   "license": "CC0",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
+   "file": "img/s03/06.jpg",
+   "query": "Fish scale",
+   "clip_score": 0.206
+  },
+  {
+   "title": "File:BLM fisheries biologist with carp (28130628714).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/BLM_fisheries_biologist_with_carp_%2828130628714%29.jpg/1920px-BLM_fisheries_biologist_with_carp_%2828130628714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BLM_fisheries_biologist_with_carp_(28130628714).jpg",
+   "license": "Public domain",
+   "artist": "BLMIdaho",
+   "file": "img/s03/07.jpg",
+   "query": "Fisheries biologist",
+   "clip_score": 0.284
+  },
+  {
+   "title": "File:BLM fisheries biologist with Brown Trout (28130631824).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/BLM_fisheries_biologist_with_Brown_Trout_%2828130631824%29.jpg/1920px-BLM_fisheries_biologist_with_Brown_Trout_%2828130631824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BLM_fisheries_biologist_with_Brown_Trout_(28130631824).jpg",
+   "license": "Public domain",
+   "artist": "BLMIdaho",
+   "file": "img/s03/08.jpg",
+   "query": "Fisheries biologist",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:Nicole Rankin, Fisheries Biologist, Warm Springs Regional Fisheries Center (5912392227).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nicole_Rankin%2C_Fisheries_Biologist%2C_Warm_Springs_Regional_Fisheries_Center_%285912392227%29.jpg/1920px-Nicole_Rankin%2C_Fisheries_Biologist%2C_Warm_Springs_Regional_Fisheries_Center_%285912392227%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicole_Rankin,_Fisheries_Biologist,_Warm_Springs_Regional_Fisheries_Center_(5912392227).jpg",
+   "license": "Public domain",
+   "artist": "U.S. Fish and Wildlife Service Southeast Region",
+   "file": "img/s03/09.jpg",
+   "query": "Fisheries biologist",
+   "clip_score": 0.23
+  },
+  {
+   "title": "File:Fisheries biologist at Craig Brook National Fish Hatchery (23133898692).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Fisheries_biologist_at_Craig_Brook_National_Fish_Hatchery_%2823133898692%29.jpg/1920px-Fisheries_biologist_at_Craig_Brook_National_Fish_Hatchery_%2823133898692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Fisheries_biologist_at_Craig_Brook_National_Fish_Hatchery_(23133898692).jpg",
+   "license": "Public domain",
+   "artist": "U. S. Fish and Wildlife Service - Northeast Region",
+   "file": "img/s03/10.jpg",
+   "query": "Fisheries biologist",
+   "clip_score": 0.275
+  },
+  {
+   "title": "File:Fisheries Biologist (12824258695).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Fisheries_Biologist_%2812824258695%29.jpg/1920px-Fisheries_Biologist_%2812824258695%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Fisheries_Biologist_(12824258695).jpg",
+   "license": "Public domain",
+   "artist": "Forest Service Alaska Region, USDA",
+   "file": "img/s03/11.jpg",
+   "query": "Fisheries biologist",
+   "clip_score": 0.244
+  },
+  {
+   "title": "File:A fisheries biologist conducts monitoring along the Colorado River (53428831841).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/A_fisheries_biologist_conducts_monitoring_along_the_Colorado_River_%2853428831841%29.jpg/1920px-A_fisheries_biologist_conducts_monitoring_along_the_Colorado_River_%2853428831841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:A_fisheries_biologist_conducts_monitoring_along_the_Colorado_River_(53428831841).jpg",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "file": "img/s03/12.jpg",
+   "query": "Fisheries biologist",
+   "clip_score": 0.299
+  },
+  {
+   "title": "File:Fish Research R Piette FHC Wolf River (6166367558).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Fish_Research_R_Piette_FHC_Wolf_River_%286166367558%29.jpg/1920px-Fish_Research_R_Piette_FHC_Wolf_River_%286166367558%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Fish_Research_R_Piette_FHC_Wolf_River_(6166367558).jpg",
+   "license": "Public domain",
+   "artist": "USFWSmidwest",
+   "file": "img/s03/13.jpg",
+   "query": "Fish research river",
+   "clip_score": 0.279
+  },
+  {
+   "title": "File:Grad Student Doing Water Research on the Big Hole River (45179840765).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Grad_Student_Doing_Water_Research_on_the_Big_Hole_River_%2845179840765%29.jpg/1920px-Grad_Student_Doing_Water_Research_on_the_Big_Hole_River_%2845179840765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Grad_Student_Doing_Water_Research_on_the_Big_Hole_River_(45179840765).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s03/14.jpg",
+   "query": "Fish research river",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:Measuring Stream Flow Rates in a Fish Ladder on the Big Hole River (46041561792).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Measuring_Stream_Flow_Rates_in_a_Fish_Ladder_on_the_Big_Hole_River_%2846041561792%29.jpg/1920px-Measuring_Stream_Flow_Rates_in_a_Fish_Ladder_on_the_Big_Hole_River_%2846041561792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Measuring_Stream_Flow_Rates_in_a_Fish_Ladder_on_the_Big_Hole_River_(46041561792).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s03/15.jpg",
+   "query": "Fish research river",
+   "clip_score": 0.28
+  },
+  {
+   "title": "File:Lauren Chappell records data from Jason Mays who is checking fish on the Oconaluftee River (27261449107).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lauren_Chappell_records_data_from_Jason_Mays_who_is_checking_fish_on_the_Oconaluftee_River_%2827261449107%29.jpg/1920px-Lauren_Chappell_records_data_from_Jason_Mays_who_is_checking_fish_on_the_Oconaluftee_River_%2827261449107%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lauren_Chappell_records_data_from_Jason_Mays_who_is_checking_fish_on_the_Oconaluftee_River_(27261449107).jpg",
+   "license": "Public domain",
+   "artist": "USFWS/Southeast",
+   "file": "img/s03/16.jpg",
+   "query": "Fish research river",
+   "clip_score": 0.256
+  },
+  {
+   "title": "File:Invasive Carp Research on the James River in South Dakota Photo- Sam Stukel (USFWS) (51443400108).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Invasive_Carp_Research_on_the_James_River_in_South_Dakota_Photo-_Sam_Stukel_%28USFWS%29_%2851443400108%29.jpg/1920px-Invasive_Carp_Research_on_the_James_River_in_South_Dakota_Photo-_Sam_Stukel_%28USFWS%29_%2851443400108%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Invasive_Carp_Research_on_the_James_River_in_South_Dakota_Photo-_Sam_Stukel_(USFWS)_(51443400108).jpg",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "file": "img/s03/17.jpg",
+   "query": "Fish research river",
+   "clip_score": 0.264
+  },
+  {
+   "title": "File:Red-throated loons and Canning River Research Camp (30063841608).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Red-throated_loons_and_Canning_River_Research_Camp_%2830063841608%29.jpg/1920px-Red-throated_loons_and_Canning_River_Research_Camp_%2830063841608%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Red-throated_loons_and_Canning_River_Research_Camp_(30063841608).jpg",
+   "license": "Public domain",
+   "artist": "USFWSAlaska",
+   "file": "img/s03/18.jpg",
+   "query": "Fish research river",
+   "clip_score": 0.227
+  }
+ ],
+ "s04": [
+  {
+   "title": "File:FMIB 41984 Skull of Young Beaver (C Canadensis)--Side View.jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/FMIB_41984_Skull_of_Young_Beaver_%28C_Canadensis%29--Side_View.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_41984_Skull_of_Young_Beaver_(C_Canadensis)--Side_View.jpeg",
+   "license": "Public domain",
+   "artist": "William Temple Hornaday",
+   "file": "img/s04/00.jpg",
+   "query": "Fish anatomy skull",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:FMIB 41983 Skull of Young Beaver (C Canadensis)--Top View.jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/FMIB_41983_Skull_of_Young_Beaver_%28C_Canadensis%29--Top_View.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_41983_Skull_of_Young_Beaver_(C_Canadensis)--Top_View.jpeg",
+   "license": "Public domain",
+   "artist": "William Temple Hornaday",
+   "file": "img/s04/01.jpg",
+   "query": "Fish anatomy skull",
+   "clip_score": 0.326
+  },
+  {
+   "title": "File:Microscope Specimen Slide Set.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Microscope_Specimen_Slide_Set.jpg/1920px-Microscope_Specimen_Slide_Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Microscope_Specimen_Slide_Set.jpg",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "file": "img/s04/02.jpg",
+   "query": "Microscope slide",
+   "clip_score": 0.261
+  },
+  {
+   "title": "File:Standard and large microscope slide.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Standard_and_large_microscope_slide.jpg/1920px-Standard_and_large_microscope_slide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Standard_and_large_microscope_slide.jpg",
+   "license": "CC0",
+   "artist": "Mikael Häggström",
+   "file": "img/s04/03.jpg",
+   "query": "Microscope slide",
+   "clip_score": 0.27
+  },
+  {
+   "title": "File:Microscopy slide.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Microscopy_slide.jpg/1920px-Microscopy_slide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Microscopy_slide.jpg",
+   "license": "CC0",
+   "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.",
+   "file": "img/s04/04.jpg",
+   "query": "Microscope slide",
+   "clip_score": 0.28
+  }
+ ],
+ "s05": [
+  {
+   "title": "File:Micropterus dolomieu2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Micropterus_dolomieu2.jpg/1920px-Micropterus_dolomieu2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Micropterus_dolomieu2.jpg",
+   "license": "Public domain",
+   "artist": "Timothy Knepp, U.S. Fish and Wildlife Service",
+   "file": "img/s05/00.jpg",
+   "query": "Fish underwater",
+   "clip_score": 0.286
+  },
+  {
+   "title": "File:Fish underwater.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Fish_underwater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Fish_underwater.jpg",
+   "license": "CC0",
+   "artist": "Petr Kratochvil",
+   "file": "img/s05/01.jpg",
+   "query": "Fish underwater",
+   "clip_score": 0.291
+  },
+  {
+   "title": "File:Placidochromis electra Under the sea fish underwater life.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Placidochromis_electra_Under_the_sea_fish_underwater_life.jpg/1920px-Placidochromis_electra_Under_the_sea_fish_underwater_life.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Placidochromis_electra_Under_the_sea_fish_underwater_life.jpg",
+   "license": "Public domain",
+   "artist": "Paolo Neo",
+   "file": "img/s05/02.jpg",
+   "query": "Fish underwater",
+   "clip_score": 0.3
+  },
+  {
+   "title": "File:Perch fish underwater perca fluviatilis.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Perch_fish_underwater_perca_fluviatilis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Perch_fish_underwater_perca_fluviatilis.jpg",
+   "license": "Public domain",
+   "artist": "Tetzner Tom, U.S. Fish and Wildlife Service",
+   "file": "img/s05/03.jpg",
+   "query": "Fish underwater",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:Pacific salmon fish underwater oncorhynchus.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Pacific_salmon_fish_underwater_oncorhynchus.jpg/1920px-Pacific_salmon_fish_underwater_oncorhynchus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pacific_salmon_fish_underwater_oncorhynchus.jpg",
+   "license": "Public domain",
+   "artist": "Knepp Timothy, U.S. Fish and Wildlife Service",
+   "file": "img/s05/04.jpg",
+   "query": "Fish underwater",
+   "clip_score": 0.283
+  },
+  {
+   "title": "File:Aerial View of the Chicago Loop and River - Front.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Aerial_View_of_the_Chicago_Loop_and_River_-_Front.png/1920px-Aerial_View_of_the_Chicago_Loop_and_River_-_Front.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_the_Chicago_Loop_and_River_-_Front.png",
+   "license": "Public domain",
+   "artist": "US postcard publisher",
+   "file": "img/s05/05.jpg",
+   "query": "River aerial",
+   "clip_score": 0.228
+  },
+  {
+   "title": "File:San Joaquin River Viaduct aerial 2019.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/San_Joaquin_River_Viaduct_aerial_2019.jpg/1920px-San_Joaquin_River_Viaduct_aerial_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Joaquin_River_Viaduct_aerial_2019.jpg",
+   "license": "Public domain",
+   "artist": "California High-Speed Rail Authority",
+   "file": "img/s05/06.jpg",
+   "query": "River aerial",
+   "clip_score": 0.281
+  }
+ ],
+ "s06": [
+  {
+   "title": "File:Able nuclear test at Bikini atoll 1946.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Able_nuclear_test_at_Bikini_atoll_1946.jpg/1920px-Able_nuclear_test_at_Bikini_atoll_1946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Able_nuclear_test_at_Bikini_atoll_1946.jpg",
+   "license": "Public domain",
+   "artist": "U.S. Navy (photo 80-G-396226)",
+   "file": "img/s06/00.jpg",
+   "query": "Nuclear test mushroom cloud",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:Nuclear artillery test Grable Event - Part of Operation Upshot-Knothole.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Nuclear_artillery_test_Grable_Event_-_Part_of_Operation_Upshot-Knothole.jpg/1920px-Nuclear_artillery_test_Grable_Event_-_Part_of_Operation_Upshot-Knothole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nuclear_artillery_test_Grable_Event_-_Part_of_Operation_Upshot-Knothole.jpg",
+   "license": "Public domain",
+   "artist": "Federal government of the United States",
+   "file": "img/s06/01.jpg",
+   "query": "Nuclear test mushroom cloud",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Baker nuclear test blast at Bikini atoll 1946.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Baker_nuclear_test_blast_at_Bikini_atoll_1946.jpg/1920px-Baker_nuclear_test_blast_at_Bikini_atoll_1946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Baker_nuclear_test_blast_at_Bikini_atoll_1946.jpg",
+   "license": "Public domain",
+   "artist": "U.S. Navy (photo 80-G-396231)",
+   "file": "img/s06/02.jpg",
+   "query": "Nuclear test mushroom cloud",
+   "clip_score": 0.299
+  },
+  {
+   "title": "File:Operation Crossroads Baker Edit.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Operation_Crossroads_Baker_Edit.jpg/1920px-Operation_Crossroads_Baker_Edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Operation_Crossroads_Baker_Edit.jpg",
+   "license": "Public domain",
+   "artist": "Original:  United States Department of Defense (either the U.S. Army or the U.S. Navy)\nDerivative work:  Victorrocha (ta",
+   "file": "img/s06/03.jpg",
+   "query": "Nuclear test mushroom cloud",
+   "clip_score": 0.3
+  },
+  {
+   "title": "File:Operation Upshot-Knothole - Badger 001.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Operation_Upshot-Knothole_-_Badger_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Operation_Upshot-Knothole_-_Badger_001.jpg",
+   "license": "Public domain",
+   "artist": "Photo courtesy of National Nuclear Security Administration / Nevada Site Office",
+   "file": "img/s06/04.jpg",
+   "query": "Nuclear test mushroom cloud",
+   "clip_score": 0.286
+  },
+  {
+   "title": "File:Trinity explosion (color).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Trinity_explosion_%28color%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Trinity_explosion_(color).jpg",
+   "license": "Public domain",
+   "artist": "Photo courtesy of National Nuclear Security Administration / Nevada Site Office",
+   "file": "img/s06/05.jpg",
+   "query": "Nuclear test mushroom cloud",
+   "clip_score": 0.316
+  },
+  {
+   "title": "File:Castle Bravo Blast.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Castle_Bravo_Blast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Castle_Bravo_Blast.jpg",
+   "license": "Public domain",
+   "artist": "United States Department of Energy",
+   "file": "img/s06/06.jpg",
+   "query": "Operation Castle Bravo",
+   "clip_score": 0.316
+  },
+  {
+   "title": "File:Castle Bravo Shrimp Device 002.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Castle_Bravo_Shrimp_Device_002.jpg/1920px-Castle_Bravo_Shrimp_Device_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Castle_Bravo_Shrimp_Device_002.jpg",
+   "license": "Public domain",
+   "artist": "Federal government of the United States",
+   "file": "img/s06/07.jpg",
+   "query": "Operation Castle Bravo",
+   "clip_score": 0.282
+  },
+  {
+   "title": "File:Operation Castle AW 1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Operation_Castle_AW_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Operation_Castle_AW_1.jpg",
+   "license": "Public domain",
+   "artist": "United States Atomic Energy Agency",
+   "file": "img/s06/08.jpg",
+   "query": "Operation Castle Bravo",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:Castle Bravo Declassified Film 49th second.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Castle_Bravo_Declassified_Film_49th_second.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Castle_Bravo_Declassified_Film_49th_second.png",
+   "license": "Public domain",
+   "artist": "DoE's Film Declassification Program circa 1999",
+   "file": "img/s06/09.jpg",
+   "query": "Operation Castle Bravo",
+   "clip_score": 0.287
+  },
+  {
+   "title": "File:LST-1108 arrives at Rongerik Atoll on 8 March 1946 (146763092).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/LST-1108_arrives_at_Rongerik_Atoll_on_8_March_1946_%28146763092%29.jpg/1920px-LST-1108_arrives_at_Rongerik_Atoll_on_8_March_1946_%28146763092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:LST-1108_arrives_at_Rongerik_Atoll_on_8_March_1946_(146763092).jpg",
+   "license": "Public domain",
+   "artist": "U.S. Department of Defense. Defense Atomic Support Agency photo 374-ANT-18-CR-401-10",
+   "file": "img/s06/10.jpg",
+   "query": "Operation Castle Bravo",
+   "clip_score": 0.239
+  },
+  {
+   "title": "File:Native outriggers ar loaded aboard LST-1108 at Bikini Atoll, in March 1946 (146763094).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Native_outriggers_ar_loaded_aboard_LST-1108_at_Bikini_Atoll%2C_in_March_1946_%28146763094%29.jpg/1920px-Native_outriggers_ar_loaded_aboard_LST-1108_at_Bikini_Atoll%2C_in_March_1946_%28146763094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Native_outriggers_ar_loaded_aboard_LST-1108_at_Bikini_Atoll,_in_March_1946_(146763094).jpg",
+   "license": "Public domain",
+   "artist": "U.S. Department of Defense. Defense Atomic Support Agency photo 374-ANT-18-CR-402-7",
+   "file": "img/s06/11.jpg",
+   "query": "Operation Castle Bravo",
+   "clip_score": 0.263
+  }
+ ]
+}

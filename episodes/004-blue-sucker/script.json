@@ -1,6 +1,6 @@
 {
  "id": "004-blue-sucker",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical: new study (Dec 2026 coverage) found Montana blue suckers live ~130 years; animals category, 'impossible lifespan' format fits curiosity; follow-up to ocean/deep-time hooks.",
  "title": "Fish Alive Since the 1890s Found in a Montana River",
@@ -80,7 +80,10 @@
     "river aerial",
     "fishing river"
    ],
-   "bad": [],
+   "bad": [
+    5,
+    9
+   ],
    "sfx": [
     [
      "drone",
@@ -95,7 +98,10 @@
      "end"
     ]
    ],
-   "music": "Dreamer.mp3"
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    9
+   ]
   },
   {
    "id": "s02",
@@ -115,14 +121,21 @@
     "fish swimming river",
     "underwater river"
    ],
-   "bad": [],
+   "bad": [
+    7,
+    15,
+    19
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    2
+   ]
   },
   {
    "id": "s03",
@@ -142,14 +155,33 @@
     "river fishing",
     "fish net river"
    ],
-   "bad": [],
+   "bad": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    3,
+    5,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -176,7 +208,13 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -193,14 +231,20 @@
     "river fish underwater",
     "river aerial"
    ],
-   "bad": [],
+   "bad": [
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dreamer.mp3"
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    5,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -220,14 +264,29 @@
     "laboratory carbon dating",
     "clouds sky"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    4,
+    5,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s07",
@@ -254,7 +313,18 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s08",
@@ -308,7 +378,16 @@
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ]
   },
   {
    "id": "s10",
@@ -389,7 +468,11 @@
      "end"
     ]
    ],
-   "music": "Heartwarming.mp3"
+   "music": "Heartwarming.mp3",
+   "bad_v": [
+    3,
+    5
+   ]
   },
   {
    "id": "s13",
@@ -416,7 +499,12 @@
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "s14",

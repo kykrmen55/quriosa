@@ -1,6 +1,6 @@
 {
  "id": "003-geminids",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical: Geminid meteor shower peaks night of Dec 13-14 2026; strong 'weird origin' hook, space category after ocean/space already done, evergreen angle on Phaethon.",
  "title": "The Geminids Peak Soon (And They Come From a Rock)",
@@ -40,14 +40,14 @@
  "outro_text": "LOOK UP TONIGHT",
  "next_videos": [
   {
-   "thumb": "../001-ocean/thumbnail.png",
-   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
-   "video_id": "JYzb9cdZnIk"
-  },
-  {
    "thumb": "../002-voyager/thumbnail.png",
    "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
    "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
   }
  ],
  "thumbnail": {
@@ -98,7 +98,13 @@
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    0,
+    1,
+    5,
+    6
+   ]
   },
   {
    "id": "s02",
@@ -118,14 +124,22 @@
     "shooting star sky",
     "stars night timelapse"
    ],
-   "bad": [],
+   "bad": [
+    1
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dreams_Become_Real.mp3"
+   "music": "Dreams_Become_Real.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "s03",
@@ -144,14 +158,27 @@
     "constellation stars night",
     "night sky stars rotating"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s04",
@@ -171,14 +198,31 @@
     "asteroid rotating",
     "space rock"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    3,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -195,7 +239,9 @@
     "milky way night",
     "stars timelapse"
    ],
-   "bad": [],
+   "bad": [
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -222,14 +268,23 @@
     "sun surface",
     "solar eruption"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    1,
+    5
+   ]
   },
   {
    "id": "s07",
@@ -256,7 +311,13 @@
      "end"
     ]
    ],
-   "music": "Unseen_Horrors.mp3"
+   "music": "Unseen_Horrors.mp3",
+   "bad_v": [
+    0,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s08",
@@ -283,7 +344,11 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    7,
+    9
+   ]
   },
   {
    "id": "s09",
@@ -310,7 +375,10 @@
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s10",
@@ -337,7 +405,10 @@
      "end"
     ]
    ],
-   "music": "Despair_and_Triumph.mp3"
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s11",
@@ -364,7 +435,10 @@
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s12",

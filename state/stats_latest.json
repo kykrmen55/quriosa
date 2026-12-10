@@ -2,19 +2,51 @@
  "date": "2026-12-09",
  "days": 28,
  "channel": {
-  "viewCount": "0",
-  "subscriberCount": "2",
+  "viewCount": "316",
+  "subscriberCount": "6",
   "hiddenSubscriberCount": false,
-  "videoCount": "3"
+  "videoCount": "7"
  },
  "videos": [
+  {
+   "video": "Ut7dVQDi16I",
+   "title": "What They Found at the Bottom of the Mariana Trench #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T21:00:15Z",
+   "duration": "PT33S",
+   "total_views": 3
+  },
+  {
+   "video": "_2L8AOcb788",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "privacy": "public",
+   "published": "2026-12-09T19:00:09Z",
+   "duration": "PT9M4S",
+   "total_views": 4
+  },
+  {
+   "video": "GD6QCzvM_dI",
+   "title": "Earth Was Less Than One Pixel in This Photo #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T17:00:12Z",
+   "duration": "PT34S",
+   "total_views": 4
+  },
+  {
+   "video": "qUuQ9qKCOtE",
+   "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T14:00:00Z",
+   "duration": "PT40S",
+   "total_views": 551
+  },
   {
    "video": "_srqfGJs84I",
    "title": "The Ocean Made a Sound Nobody Could Explain #shorts",
    "privacy": "public",
    "published": "2026-12-09T11:00:36Z",
    "duration": "PT39S",
-   "total_views": 4
+   "total_views": 1119
   },
   {
    "video": "lozmCEPc1Fc",
@@ -22,7 +54,7 @@
    "privacy": "public",
    "published": "2026-12-09T00:00:20Z",
    "duration": "PT40S",
-   "total_views": 308
+   "total_views": 551
   },
   {
    "video": "O9qx0-cp_cE",
@@ -33,44 +65,12 @@
    "total_views": 2
   },
   {
-   "video": "GD6QCzvM_dI",
-   "title": "Earth Was Less Than One Pixel in This Photo #shorts",
-   "privacy": "private",
-   "published": "2026-12-08T23:35:20Z",
-   "duration": "PT34S",
-   "total_views": 2
-  },
-  {
-   "video": "qUuQ9qKCOtE",
-   "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive #shorts",
-   "privacy": "private",
-   "published": "2026-12-08T23:35:16Z",
-   "duration": "PT40S",
-   "total_views": 3
-  },
-  {
-   "video": "_2L8AOcb788",
-   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
-   "privacy": "private",
-   "published": "2026-12-08T23:34:59Z",
-   "duration": "PT9M4S",
-   "total_views": 2
-  },
-  {
    "video": "JYzb9cdZnIk",
    "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
    "privacy": "public",
    "published": "2026-12-08T22:10:38Z",
    "duration": "PT8M2S",
-   "total_views": 4
-  },
-  {
-   "video": "Ut7dVQDi16I",
-   "title": "What They Found at the Bottom of the Mariana Trench #shorts",
-   "privacy": "private",
-   "published": "2026-12-08T20:37:54Z",
-   "duration": "PT33S",
-   "total_views": 3
+   "total_views": 5
   }
  ]
 }
