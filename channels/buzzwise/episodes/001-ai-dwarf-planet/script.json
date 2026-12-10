@@ -213,7 +213,13 @@
  "format": "news-explainer",
  "grade": "space",
  "outro_text": "CANDIDATE, NOT CONFIRMED",
- "next_videos": [],
+ "next_videos": [
+  {
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
+  }
+ ],
  "thumbnail": {
   "image": "img/s02/01.jpg",
   "headline": "AI FOUND IT",
@@ -255,6 +261,10 @@
      "whoosh",
      0
     ]
+   ],
+   "bad_v": [
+    6,
+    7
    ]
   },
   {
@@ -276,7 +286,17 @@
     "programmer typing"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -298,7 +318,16 @@
     "dwarf planet"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -320,7 +349,11 @@
    ],
    "music": "Floating_Cities.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    1,
+    2
+   ]
   },
   {
    "id": "s05",
@@ -341,7 +374,11 @@
     "earth from space"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    1,
+    3
+   ]
   },
   {
    "id": "s06",
@@ -402,7 +439,10 @@
     "night sky stars"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s09",
@@ -423,7 +463,10 @@
     "space dark"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    2
+   ]
   },
   {
    "id": "s10",
@@ -445,7 +488,17 @@
    ],
    "music": "Dreams_Become_Real.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s11",
@@ -530,7 +583,16 @@
     "computer code screen"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s15",
@@ -551,7 +613,11 @@
     "galaxy space"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    6,
+    7,
+    9
+   ]
   }
  ],
  "shorts": [

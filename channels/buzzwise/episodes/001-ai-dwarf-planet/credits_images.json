@@ -758,7 +758,18 @@
    "query": "astronomy data"
   }
  ],
- "s07": [],
+ "s07": [
+  {
+   "title": "File:Follow button.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Follow_button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Follow_button.png",
+   "license": "CC0",
+   "artist": "Lycopene579",
+   "file": "img/s07/00.jpg",
+   "query": "subscribe button",
+   "clip_score": 0.236
+  }
+ ],
  "s08": [
   {
    "title": "File:Iceberg in North Star Bay, Greenland.jpg",
@@ -1273,5 +1284,209 @@
    "query": "astronomy research"
   }
  ],
- "s13": []
+ "s13": [],
+ "s14": [
+  {
+   "title": "File:EFTA00002518 - Server rack with multiple hard drives and network cables connected in a data center environment.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/EFTA00002518_-_Server_rack_with_multiple_hard_drives_and_network_cables_connected_in_a_data_center_environment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:EFTA00002518_-_Server_rack_with_multiple_hard_drives_and_network_cables_connected_in_a_data_center_environment.jpg",
+   "license": "Public domain",
+   "artist": "Federal Bureau of Investigation",
+   "file": "img/s14/00.jpg",
+   "query": "data center server",
+   "clip_score": 0.304
+  },
+  {
+   "title": "File:EFTA00002629 - Server rack with multiple networking devices and cables connected showing a typical data center setup.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/EFTA00002629_-_Server_rack_with_multiple_networking_devices_and_cables_connected_showing_a_typical_data_center_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:EFTA00002629_-_Server_rack_with_multiple_networking_devices_and_cables_connected_showing_a_typical_data_center_setup.jpg",
+   "license": "Public domain",
+   "artist": "Federal Bureau of Investigation",
+   "file": "img/s14/01.jpg",
+   "query": "data center server",
+   "clip_score": 0.304
+  },
+  {
+   "title": "File:EFTA00002520 - Server rack filled with colorful cables and hard drives in a cluttered data center.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/EFTA00002520_-_Server_rack_filled_with_colorful_cables_and_hard_drives_in_a_cluttered_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:EFTA00002520_-_Server_rack_filled_with_colorful_cables_and_hard_drives_in_a_cluttered_data_center.jpg",
+   "license": "Public domain",
+   "artist": "Federal Bureau of Investigation",
+   "file": "img/s14/02.jpg",
+   "query": "data center server",
+   "clip_score": 0.293
+  },
+  {
+   "title": "File:Technician with laptop working on server rack at NERSC.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Technician_with_laptop_working_on_server_rack_at_NERSC.jpg/1920px-Technician_with_laptop_working_on_server_rack_at_NERSC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg",
+   "license": "CC0",
+   "artist": "Derrick Coetzee from Berkeley, CA, USA",
+   "file": "img/s14/03.jpg",
+   "query": "data center server",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:FInal Cut Server - Installed, back (2659763831).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/FInal_Cut_Server_-_Installed%2C_back_%282659763831%29.jpg/1920px-FInal_Cut_Server_-_Installed%2C_back_%282659763831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:FInal_Cut_Server_-_Installed,_back_(2659763831).jpg",
+   "license": "Public domain",
+   "artist": "NASA Goddard Photo and Video",
+   "file": "img/s14/04.jpg",
+   "query": "data center server",
+   "clip_score": 0.318
+  },
+  {
+   "title": "File:The Earth seen from Apollo 17.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1920px-The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+   "license": "Public domain",
+   "artist": "\nNASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+   "file": "img/s14/05.jpg",
+   "query": "astronomy data archive",
+   "clip_score": 0.27
+  },
+  {
+   "title": "File:Oak Ridge - Kraken (Cray XT5).JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Oak_Ridge_-_Kraken_%28Cray_XT5%29.JPG/1920px-Oak_Ridge_-_Kraken_%28Cray_XT5%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG",
+   "license": "Public domain",
+   "artist": "Daderot",
+   "file": "img/s14/06.jpg",
+   "query": "supercomputer",
+   "clip_score": 0.332
+  },
+  {
+   "title": "File:Columbia Supercomputer - NASA Advanced Supercomputing Facility.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg/1920px-Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg",
+   "license": "Public domain",
+   "artist": "Trower, NASA",
+   "file": "img/s14/07.jpg",
+   "query": "supercomputer",
+   "clip_score": 0.336
+  },
+  {
+   "title": "File:Aurora environment 1600x900.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Aurora_environment_1600x900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aurora_environment_1600x900.jpg",
+   "license": "Public domain",
+   "artist": "Argonne National Laboratory",
+   "file": "img/s14/08.jpg",
+   "query": "supercomputer",
+   "clip_score": 0.279
+  }
+ ],
+ "s15": [
+  {
+   "title": "File:Cévennes France night sky with stars 02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/C%C3%A9vennes_France_night_sky_with_stars_02.jpg/1920px-C%C3%A9vennes_France_night_sky_with_stars_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9vennes_France_night_sky_with_stars_02.jpg",
+   "license": "CC0",
+   "artist": "Arnaud Vergnet",
+   "file": "img/s15/00.jpg",
+   "query": "night sky stars",
+   "clip_score": 0.299
+  },
+  {
+   "title": "File:Cévennes France night sky with stars 01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/C%C3%A9vennes_France_night_sky_with_stars_01.jpg/1920px-C%C3%A9vennes_France_night_sky_with_stars_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9vennes_France_night_sky_with_stars_01.jpg",
+   "license": "CC0",
+   "artist": "Arnaud Vergnet",
+   "file": "img/s15/01.jpg",
+   "query": "night sky stars",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:Cévennes France night sky with stars 03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/C%C3%A9vennes_France_night_sky_with_stars_03.jpg/1920px-C%C3%A9vennes_France_night_sky_with_stars_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9vennes_France_night_sky_with_stars_03.jpg",
+   "license": "CC0",
+   "artist": "Arnaud Vergnet",
+   "file": "img/s15/02.jpg",
+   "query": "night sky stars",
+   "clip_score": 0.289
+  },
+  {
+   "title": "File:Night sky with moon and stars over cotton field in Batesville, Texas.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Night_sky_with_moon_and_stars_over_cotton_field_in_Batesville%2C_Texas.jpg/1920px-Night_sky_with_moon_and_stars_over_cotton_field_in_Batesville%2C_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Night_sky_with_moon_and_stars_over_cotton_field_in_Batesville,_Texas.jpg",
+   "license": "Public domain",
+   "artist": "U.S. Department of Agriculture",
+   "file": "img/s15/03.jpg",
+   "query": "night sky stars",
+   "clip_score": 0.263
+  },
+  {
+   "title": "File:Stars in the night sky (Unsplash).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Stars_in_the_night_sky_%28Unsplash%29.jpg/1920px-Stars_in_the_night_sky_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Stars_in_the_night_sky_(Unsplash).jpg",
+   "license": "CC0",
+   "artist": "Shazia Mirza shazia23",
+   "file": "img/s15/04.jpg",
+   "query": "night sky stars",
+   "clip_score": 0.261
+  },
+  {
+   "title": "File:Night Sky Stars Silverthorne (Unsplash).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Night_Sky_Stars_Silverthorne_%28Unsplash%29.jpg/1920px-Night_Sky_Stars_Silverthorne_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Silverthorne_(Unsplash).jpg",
+   "license": "CC0",
+   "artist": "Nathan Anderson nathananderson",
+   "file": "img/s15/05.jpg",
+   "query": "night sky stars",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:Neptune Full.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Neptune_Full.jpg/1920px-Neptune_Full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s15/06.jpg",
+   "query": "Neptune planet",
+   "clip_score": 0.348
+  },
+  {
+   "title": "File:Neptune Wide Field (NIRCam).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Neptune_Wide_Field_%28NIRCam%29.jpg/1920px-Neptune_Wide_Field_%28NIRCam%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neptune_Wide_Field_(NIRCam).jpg",
+   "license": "Public domain",
+   "artist": "IMAGE: NASA, ESA, CSA, STScI\n\nIMAGE PROCESSING: Joseph DePasquale (STScI), Naomi Rowe-Gurney (NASA-GSFC)",
+   "file": "img/s15/07.jpg",
+   "query": "Neptune planet",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:Neptune Voyager2 color calibrated.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Neptune_Voyager2_color_calibrated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+   "license": "CC0",
+   "artist": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+   "file": "img/s15/08.jpg",
+   "query": "Neptune planet",
+   "clip_score": 0.347
+  },
+  {
+   "title": "File:Gustav Holst – The Planets, Neptune (Opening Theme).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gustav_Holst_%E2%80%93_The_Planets%2C_Neptune_%28Opening_Theme%29.png/1920px-Gustav_Holst_%E2%80%93_The_Planets%2C_Neptune_%28Opening_Theme%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gustav_Holst_%E2%80%93_The_Planets,_Neptune_(Opening_Theme).png",
+   "license": "Public domain",
+   "artist": "Gustav Holst",
+   "file": "img/s15/09.jpg",
+   "query": "Neptune planet",
+   "clip_score": 0.204
+  },
+  {
+   "title": "File:Neptunepolar jwst.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Neptunepolar_jwst.png/1920px-Neptunepolar_jwst.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neptunepolar_jwst.png",
+   "license": "CC0",
+   "artist": "Jamescarolinewiki",
+   "file": "img/s15/10.jpg",
+   "query": "Neptune planet",
+   "clip_score": 0.3
+  }
+ ]
 }

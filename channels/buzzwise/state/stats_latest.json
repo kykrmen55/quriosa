@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "days": 28,
  "channel": {
   "viewCount": "0",
@@ -7,5 +7,38 @@
   "hiddenSubscriberCount": false,
   "videoCount": "0"
  },
- "videos": []
+ "videos": [
+  {
+   "video": "0r0gsJ2nXZM",
+   "title": "Amazon Won't Say How Well It Works #shorts",
+   "privacy": "private",
+   "published": "2026-12-09T23:06:55Z",
+   "duration": "PT28S",
+   "total_views": 2
+  },
+  {
+   "video": "ef4cbRb04hk",
+   "title": "Why Delivery Robots Hate Stairs #shorts",
+   "privacy": "private",
+   "published": "2026-12-09T23:06:52Z",
+   "duration": "PT25S",
+   "total_views": 1
+  },
+  {
+   "video": "emc2s9_ZZso",
+   "title": "Robot With Legs and Wheels Delivers Packages #shorts",
+   "privacy": "private",
+   "published": "2026-12-09T23:06:49Z",
+   "duration": "PT27S",
+   "total_views": 3
+  },
+  {
+   "video": "PoRJVX4EYMk",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "privacy": "private",
+   "published": "2026-12-09T23:06:27Z",
+   "duration": "PT9M10S",
+   "total_views": 1
+  }
+ ]
 }

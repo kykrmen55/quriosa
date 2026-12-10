@@ -1,6 +1,6 @@
 {
  "id": "003-roman-first-images",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Top science/space story of December 7-9, 2026: first images from NASA's Roman Space Telescope; verified via NASA release and National Geographic",
  "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
@@ -214,7 +214,13 @@
  "style": "violet",
  "grade": "space",
  "outro_text": "THE REAL SURVEY STARTS IN 2027",
- "next_videos": [],
+ "next_videos": [
+  {
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
+  }
+ ],
  "thumbnail": {
   "image": "img/s04/01.jpg",
   "headline": "10 BILLION PIXELS",
@@ -248,8 +254,17 @@
     "stars galaxy space"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Inspired.mp3"
+   "bad": [
+    3
+   ],
+   "music": "Inspired.mp3",
+   "bad_v": [
+    0,
+    2,
+    3,
+    7,
+    8
+   ]
   },
   {
    "id": "s02",
@@ -271,7 +286,14 @@
     "earth from space"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    6,
+    10,
+    14,
+    16,
+    18,
+    20
+   ]
   },
   {
    "id": "s03",
@@ -293,7 +315,18 @@
     "stars timelapse"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    6,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14
+   ],
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s04",
@@ -315,8 +348,14 @@
     "space dust cloud"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    8,
+    10
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    9
+   ]
   },
   {
    "id": "s05",
@@ -334,7 +373,12 @@
     "stars galaxy space"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "s06",
@@ -356,7 +400,25 @@
     "prism light spectrum"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    14,
+    16,
+    17
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -378,7 +440,14 @@
     "night sky stars"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    4,
+    5,
+    6
+   ],
+   "bad_v": [
+    5
+   ]
   },
   {
    "id": "s08",
@@ -400,7 +469,19 @@
     "night sky southern"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16
+   ],
    "music": "Mesmerize.mp3"
   },
   {
@@ -423,7 +504,18 @@
     "prism light spectrum"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    4,
+    13
+   ],
+   "bad_v": [
+    1,
+    2,
+    4,
+    8,
+    9
+   ]
   },
   {
    "id": "s10",
@@ -445,8 +537,29 @@
     "telescope instrument lab"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    7
+   ]
   },
   {
    "id": "s11",
@@ -469,7 +582,13 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s12",
@@ -491,7 +610,14 @@
     "telescope mirror"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "s13",
