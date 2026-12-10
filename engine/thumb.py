@@ -65,7 +65,13 @@ def main():
     if not (ep / img).exists():      # e.g. that segment's images were skipped – use any picture of the episode
         pics = sorted((ep / "img").glob("*/*.jpg"))
         img = pics[min(len(pics) - 1, 3)].relative_to(ep).as_posix() if pics else img
-    im = cover(ep / img)
+    if (ep / img).exists():
+        im = cover(ep / img)
+    else:                            # no picture at all – plain dark gradient background, thumbnail still made
+        im = Image.new("RGB", (W, H), (20, 24, 40))
+        bg = ImageDraw.Draw(im)
+        for yy in range(H):
+            bg.line((0, yy, W, yy), fill=(20 + yy // 12, 24 + yy // 14, 40 + yy // 8))
     im = ImageEnhance.Contrast(im).enhance(1.25)
     im = ImageEnhance.Color(im).enhance(1.25)
     side = th.get("side", "left")
