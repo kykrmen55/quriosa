@@ -1,0 +1,688 @@
+{
+ "id": "008-apollo17",
+ "status": "ready",
+ "news": true,
+ "why": "Topical anniversary: Apollo 17 landed Dec 11 1972 and left the Moon Dec 14 - this week; story format with a twist (orange soil), no politics, space category after animals/history.",
+ "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+ "title_options": [
+  "The Last Humans on the Moon Left 54 Years Ago This Week",
+  "Why Nobody Has Walked on the Moon Since 1972",
+  "Apollo 17: The Last Night on the Moon"
+ ],
+ "topic": "Apollo 17, the last crewed Moon landing (Dec 1972): night launch, orange soil, 22 hours of moonwalks, why nobody has landed since",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Poslední lidé na Měsíci odešli před 54 lety, právě tento týden",
+   "hook": "V prosinci 1972 přistáli dva muži v měsíčním údolí. Dodnes jsou posledními lidmi, kteří tam stáli. Příběh Apolla 17 a oranžové půdy.",
+   "shorts": {
+    "sh1": "Jediný noční start k Měsíci",
+    "sh2": "Oranžová půda na Měsíci všechny šokovala",
+    "sh3": "Od roku 1972 nikdo na Měsíci nestál"
+   }
+  },
+  "sk": {
+   "title": "Poslední ľudia na Mesiaci odišli pred 54 rokmi, práve tento týždeň",
+   "hook": "V decembri 1972 pristáli dvaja muži v mesačnom údolí. Dodnes sú poslednými ľuďmi, ktorí tam stáli. Príbeh Apolla 17 a oranžovej pôdy.",
+   "shorts": {
+    "sh1": "Jediný nočný štart k Mesiacu",
+    "sh2": "Oranžová pôda na Mesiaci všetkých šokovala",
+    "sh3": "Od roku 1972 nikto na Mesiaci nestál"
+   }
+  },
+  "pl": {
+   "title": "Ostatni ludzie na Księżycu odlecieli 54 lata temu, właśnie w tym tygodniu",
+   "hook": "W grudniu 1972 dwaj mężczyźni wylądowali w dolinie na Księżycu. Do dziś są ostatnimi, którzy tam stali. Historia Apollo 17 i pomarańczowego gruntu.",
+   "shorts": {
+    "sh1": "Jedyny nocny start na Księżyc",
+    "sh2": "Pomarańczowa gleba na Księżycu zszokowała wszystkich",
+    "sh3": "Od 1972 nikt nie stanął na Księżycu"
+   }
+  },
+  "de": {
+   "title": "Die letzten Menschen auf dem Mond gingen vor 54 Jahren – in dieser Woche",
+   "hook": "Im Dezember 1972 landeten zwei Männer in einem Mondtal. Bis heute sind sie die Letzten dort. Die Geschichte von Apollo 17 und dem orangefarbenen Boden.",
+   "shorts": {
+    "sh1": "Der einzige Nachtstart zum Mond",
+    "sh2": "Orangefarbener Boden auf dem Mond schockte alle",
+    "sh3": "Seit 1972 stand niemand mehr auf dem Mond"
+   }
+  },
+  "fr": {
+   "title": "Les derniers humains sur la Lune sont partis il y a 54 ans, cette semaine",
+   "hook": "En décembre 1972, deux hommes se sont posés dans une vallée lunaire. Ils sont toujours les derniers à y avoir marché. L'histoire d'Apollo 17 et du sol orange.",
+   "shorts": {
+    "sh1": "Le seul lancement de nuit vers la Lune",
+    "sh2": "Un sol orange sur la Lune a tout le monde surpris",
+    "sh3": "Personne n'a marché sur la Lune depuis 1972"
+   }
+  },
+  "es": {
+   "title": "Los últimos humanos en la Luna se fueron hace 54 años, esta misma semana",
+   "hook": "En diciembre de 1972, dos hombres aterrizaron en un valle lunar. Siguen siendo los últimos en pisarla. La historia del Apolo 17 y su suelo naranja.",
+   "shorts": {
+    "sh1": "El único lanzamiento nocturno a la Luna",
+    "sh2": "El suelo naranja de la Luna sorprendió a todos",
+    "sh3": "Nadie pisa la Luna desde 1972"
+   }
+  },
+  "pt": {
+   "title": "Os últimos humanos na Lua partiram há 54 anos, nesta mesma semana",
+   "hook": "Em dezembro de 1972, dois homens pousaram num vale lunar. Até hoje são os últimos a pisar lá. A história da Apollo 17 e do solo laranja.",
+   "shorts": {
+    "sh1": "O único lançamento noturno rumo à Lua",
+    "sh2": "O solo laranja da Lua chocou a todos",
+    "sh3": "Ninguém pisa na Lua desde 1972"
+   }
+  },
+  "it": {
+   "title": "Gli ultimi esseri umani sulla Luna se ne andarono 54 anni fa, proprio questa settimana",
+   "hook": "Nel dicembre 1972 due uomini atterrarono in una valle lunare. Sono ancora gli ultimi. La storia dell'Apollo 17 e del suolo arancione.",
+   "shorts": {
+    "sh1": "L'unico lancio notturno verso la Luna",
+    "sh2": "Il suolo arancione sulla Luna sorprese tutti",
+    "sh3": "Nessuno cammina sulla Luna dal 1972"
+   }
+  },
+  "nl": {
+   "title": "De laatste mensen op de Maan vertrokken 54 jaar geleden, juist deze week",
+   "hook": "In december 1972 landden twee mannen in een maandal. Ze zijn nog steeds de laatsten. Het verhaal van Apollo 17 en de oranje grond.",
+   "shorts": {
+    "sh1": "De enige nachtlancering naar de Maan",
+    "sh2": "Oranje grond op de Maan schokte iedereen",
+    "sh3": "Sinds 1972 stond niemand meer op de Maan"
+   }
+  },
+  "sv": {
+   "title": "De sista människorna på månen lämnade den för 54 år sedan, just den här veckan",
+   "hook": "I december 1972 landade två män i en månadal. De är fortfarande de sista. Historien om Apollo 17 och den orangea jorden.",
+   "shorts": {
+    "sh1": "Den enda nattuppskjutningen mot månen",
+    "sh2": "Orange jord på månen chockade alla",
+    "sh3": "Ingen har stått på månen sedan 1972"
+   }
+  },
+  "tr": {
+   "title": "Ay'daki son insanlar 54 yıl önce, tam bu hafta ayrıldı",
+   "hook": "Aralık 1972'de iki adam Ay'da bir vadiye indi. Orada duran son insanlar hâlâ onlar. Apollo 17 ve turuncu toprağın hikâyesi.",
+   "shorts": {
+    "sh1": "Ay'a yapılan tek gece fırlatması",
+    "sh2": "Ay'daki turuncu toprak herkesi şaşırttı",
+    "sh3": "1972'den beri kimse Ay'a ayak basmadı"
+   }
+  },
+  "ru": {
+   "title": "Последние люди на Луне улетели 54 года назад – именно на этой неделе",
+   "hook": "В декабре 1972 года двое мужчин сели в лунной долине. Они до сих пор последние. История «Аполлона-17» и оранжевого грунта.",
+   "shorts": {
+    "sh1": "Единственный ночной старт к Луне",
+    "sh2": "Оранжевый грунт на Луне всех потряс",
+    "sh3": "С 1972 года никто не ступал на Луну"
+   }
+  },
+  "uk": {
+   "title": "Останні люди на Місяці полетіли 54 роки тому – саме цього тижня",
+   "hook": "У грудні 1972 року двоє чоловіків сіли в місячній долині. Вони досі останні. Історія «Аполлона-17» та помаранчевого ґрунту.",
+   "shorts": {
+    "sh1": "Єдиний нічний старт до Місяця",
+    "sh2": "Помаранчевий ґрунт на Місяці всіх вразив",
+    "sh3": "З 1972 року ніхто не ступав на Місяць"
+   }
+  },
+  "ar": {
+   "title": "آخر البشر على القمر غادروه قبل 54 عامًا، في هذا الأسبوع بالذات",
+   "hook": "في ديسمبر 1972 هبط رجلان في وادٍ على القمر، وما زالا آخر من وطئه. قصة أبولو 17 والتربة البرتقالية.",
+   "shorts": {
+    "sh1": "الإطلاق الليلي الوحيد نحو القمر",
+    "sh2": "التربة البرتقالية على القمر صدمت الجميع",
+    "sh3": "لم يقف إنسان على القمر منذ 1972"
+   }
+  },
+  "hi": {
+   "title": "चाँद पर आख़िरी इंसान 54 साल पहले लौटे थे, इसी हफ़्ते",
+   "hook": "दिसंबर 1972 में दो आदमी चाँद की एक घाटी में उतरे। आज भी वही वहाँ खड़े होने वाले आख़िरी लोग हैं। अपोलो 17 और नारंगी मिट्टी की कहानी।",
+   "shorts": {
+    "sh1": "चाँद की ओर अकेला रात का प्रक्षेपण",
+    "sh2": "चाँद की नारंगी मिट्टी ने सबको चौंकाया",
+    "sh3": "1972 के बाद चाँद पर कोई नहीं गया"
+   }
+  },
+  "id": {
+   "title": "Manusia Terakhir di Bulan Pergi 54 Tahun Lalu, Pekan Ini",
+   "hook": "Desember 1972, dua pria mendarat di lembah Bulan. Hingga kini mereka manusia terakhir di sana. Kisah Apollo 17 dan tanah oranye.",
+   "shorts": {
+    "sh1": "Satu-satunya peluncuran malam ke Bulan",
+    "sh2": "Tanah oranye di Bulan mengejutkan semua orang",
+    "sh3": "Tak ada yang menginjak Bulan sejak 1972"
+   }
+  },
+  "ja": {
+   "title": "月に立った最後の人類が去って54年——まさに今週",
+   "hook": "1972年12月、2人の男が月の谷に着陸しました。今も彼らが最後です。アポロ17号とオレンジ色の土の物語。",
+   "shorts": {
+    "sh1": "月へ向かった唯一の夜間打ち上げ",
+    "sh2": "月のオレンジ色の土が全員を驚かせた",
+    "sh3": "1972年以来、誰も月に立っていない"
+   }
+  },
+  "ko": {
+   "title": "달 위의 마지막 인류가 떠난 지 54년, 바로 이번 주",
+   "hook": "1972년 12월 두 사람이 달의 계곡에 착륙했습니다. 지금도 그들이 마지막입니다. 아폴로 17호와 주황색 흙 이야기.",
+   "shorts": {
+    "sh1": "달로 향한 유일한 밤 발사",
+    "sh2": "달의 주황색 흙이 모두를 놀라게 했다",
+    "sh3": "1972년 이후 아무도 달에 서지 못했다"
+   }
+  },
+  "vi": {
+   "title": "Những người cuối cùng trên Mặt Trăng rời đi cách đây 54 năm, đúng tuần này",
+   "hook": "Tháng 12/1972, hai người đàn ông hạ cánh xuống một thung lũng trên Mặt Trăng. Họ vẫn là những người cuối cùng. Câu chuyện Apollo 17 và lớp đất màu cam.",
+   "shorts": {
+    "sh1": "Lần phóng ban đêm duy nhất lên Mặt Trăng",
+    "sh2": "Đất màu cam trên Mặt Trăng làm ai cũng sốc",
+    "sh3": "Từ 1972 chưa ai đặt chân lên Mặt Trăng"
+   }
+  },
+  "th": {
+   "title": "มนุษย์กลุ่มสุดท้ายบนดวงจันทร์จากไปเมื่อ 54 ปีก่อน ในสัปดาห์นี้",
+   "hook": "เดือนธันวาคม 1972 ชายสองคนลงจอดในหุบเขาบนดวงจันทร์ และยังเป็นคนสุดท้ายจนถึงทุกวันนี้ เรื่องราวของอพอลโล 17 และดินสีส้ม",
+   "shorts": {
+    "sh1": "การปล่อยจรวดตอนกลางคืนเพียงครั้งเดียวสู่ดวงจันทร์",
+    "sh2": "ดินสีส้มบนดวงจันทร์ทำทุกคนตะลึง",
+    "sh3": "ไม่มีใครเหยียบดวงจันทร์อีกเลยตั้งแต่ปี 1972"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December eleventh, 1972, two men landed in a valley on the Moon. Fifty-four years later, they are still the last people to have done it. This is the story of Apollo 17, and the orange surprise they found.",
+  "tags": [
+   "apollo 17",
+   "moon landing",
+   "nasa",
+   "space history",
+   "last man on the moon",
+   "apollo program",
+   "artemis",
+   "moon facts"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Book about the Apollo missions",
+    "q": "apollo moon missions book"
+   },
+   {
+    "label": "Moon globe",
+    "q": "moon globe lunar"
+   }
+  ]
+ },
+ "format": "story",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "THE LAST FOOTPRINTS",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "THE LAST FOOTPRINTS",
+  "highlight": "LAST",
+  "badge": "1972",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Apollo_17",
+  "https://www.nasa.gov/apollo-17/",
+  "https://www.nasa.gov/humans-in-space/artemis/",
+  "https://en.wikipedia.org/wiki/Artemis_II"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The last person to walk on the Moon died in twenty seventeen. And since the day he climbed back into his lander, in December of nineteen seventy two, no human being has stood on the Moon again. Not one. Think about that for a second. Your grandparents may remember the final landing live. This week marks fifty-four years since it happened. Apollo seventeen was the last time we went, and it did not end quietly. The crew found something orange in the soil that nobody expected. And the very last words spoken on the Moon were not what most people think.",
+   "queries": [
+    "Apollo 17 Moon",
+    "Apollo 17 Eugene Cernan",
+    "Taurus-Littrow valley",
+    "Apollo 17 lunar module"
+   ],
+   "vqueries": [
+    "moon surface",
+    "full moon night",
+    "astronaut space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "A rocket at midnight",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Apollo seventeen began in the dark. At twelve thirty three in the morning, on December seventh, a Saturn Five rocket lit up the Florida night. It remains the only Saturn Five ever launched at night. A hardware problem had already delayed the countdown by almost three hours, and then the rocket went. Witnesses described the sky turning to day, with a glow so bright that, according to reports, people saw it from hundreds of miles away. Three men were aboard. Eugene Cernan, the commander. Ronald Evans, who would orbit alone. And Harrison Schmitt, who was about to make history in a very different way.",
+   "queries": [
+    "Saturn V launch",
+    "Apollo 17 launch",
+    "Kennedy Space Center launch pad",
+    "Saturn V rocket"
+   ],
+   "vqueries": [
+    "rocket launch night",
+    "rocket launch",
+    "launch fire"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The first scientist",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the part people forget. Harrison Schmitt was not a test pilot. He was a geologist. NASA calls him the first scientist to step onto the Moon. Earlier crews were mostly pilots who had been trained to be amateur geologists. This time, a real geologist was going. Apollo seventeen was designed around that. The landing site, a deep valley called Taurus-Littrow, was chosen because it sat between ancient mountains and possibly younger material. It was a place where the Moon might finally answer questions. And the last mission was the one with the sharpest scientific mind aboard.",
+   "queries": [
+    "Harrison Schmitt",
+    "Geologist hammer",
+    "Taurus-Littrow valley",
+    "Lunar rock sample"
+   ],
+   "vqueries": [
+    "geologist",
+    "rock sample",
+    "mountain valley"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The landing",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "After about four days of flight, the lunar module, named Challenger, separated from Evans in the command ship and dropped toward the surface. On December eleventh, in the afternoon in Florida, it touched down in the valley, only a couple of hundred meters from its target. Think about how hard that is. They had flown a quarter of a million miles and landed within the length of a few football fields of the plan. Evans stayed in orbit. For the next three days, he was the loneliest human being in the universe, orbiting the far side of the Moon by himself.",
+   "queries": [
+    "Lunar module Challenger",
+    "Apollo 17 landing",
+    "Moon orbit command module",
+    "Apollo 17 Ronald Evans"
+   ],
+   "vqueries": [
+    "moon orbit",
+    "space capsule",
+    "moon crater"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you love space stories like this one, subscribe to Quriosa. Because what the crew discovered next completely changed what we thought about the Moon.",
+   "queries": [
+    "Moon surface Apollo",
+    "Apollo 17 astronaut"
+   ],
+   "vqueries": [
+    "moon surface",
+    "astronaut"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "Twenty-two hours outside",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Cernan and Schmitt did not just visit. They worked. Across three moonwalks, they spent a little over twenty-two hours outside the lander. That is almost a full day, on a surface with no air, in a bulky pressurised suit, at temperatures that swing hundreds of degrees between sun and shade. They drove the lunar rover about thirty-six kilometers across the valley. That is a little less than a marathon. The rover was slow, with a top speed under twenty kilometers an hour, so the crew was effectively commuting across the Moon like tourists in a golf cart. Except every stop was a stop on another world.",
+   "queries": [
+    "Lunar Roving Vehicle",
+    "Apollo 17 rover",
+    "Apollo 17 moonwalk",
+    "Moon rover astronaut"
+   ],
+   "vqueries": [
+    "moon rover",
+    "desert drive",
+    "astronaut walking"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The orange surprise",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On the second moonwalk, near a small crater called Shorty, Schmitt suddenly said that he was looking at orange soil. At first it sounded unbelievable. It was real. A thin layer of bright orange dirt was lying right under the gray dust. It looked so strange that for a moment, people wondered whether it was rust. It was not. When the samples came back to Earth, they turned out to be tiny glass beads of volcanic origin, about three and a half billion years old. They are the leftovers of ancient fire fountains, spraying molten rock from deep inside the Moon.",
+   "queries": [
+    "Orange soil Moon",
+    "Apollo 17 orange soil",
+    "Shorty crater",
+    "Volcanic glass beads"
+   ],
+   "vqueries": [
+    "volcano lava fountain",
+    "lava",
+    "orange sand"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "A volcano on a dead world",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Think about what that means. The Moon looks dead today. No air, no water flowing, no wind. But three and a half billion years ago, it had fountains of lava, shooting upward in a vacuum like fireworks. Each droplet cooled instantly into a glass bead and rained down onto the surface. They stayed there for billions of years, until two men in white suits walked past in a rover and one of them noticed the color. A geologist saw the clue that a pilot might have missed. That alone justified sending a scientist.",
+   "queries": [
+    "Lunar volcanic glass",
+    "Moon lava",
+    "Lava fountain",
+    "Moon crater"
+   ],
+   "vqueries": [
+    "lava fountain",
+    "volcano eruption",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "A hundred kilograms of Moon",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "By the end, the crew had collected more than one hundred kilograms of lunar rock and soil. That is roughly the weight of a large adult. Scientists have been studying the Apollo samples for more than five decades, and they are still doing it. Some boxes were deliberately kept sealed, so that future researchers with better instruments could open them. That is one of the most patient decisions in the history of science. Samples collected in nineteen seventy two are still being used to answer questions that people in nineteen seventy two did not even know how to ask.",
+   "queries": [
+    "Apollo lunar samples",
+    "Lunar sample laboratory",
+    "Moon rock",
+    "Apollo 17 samples"
+   ],
+   "vqueries": [
+    "laboratory",
+    "rock sample",
+    "scientist microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The photo you know",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On the way to the Moon, the crew took a picture that became one of the most reproduced photographs in history. A fully lit Earth, a sphere of blue and white swirls, hanging in black space. It is called the Blue Marble. It was taken on the way out, with the Sun behind the crew, which is why the whole Earth looks lit. And here's the strange part. Antarctica is clearly visible at the top, because nobody in space has a rule about which way is up. Even the biggest photo of our home depends on where you stand.",
+   "queries": [
+    "Blue Marble photograph",
+    "Earth from space NASA",
+    "Antarctica from space",
+    "Apollo 17 Earth"
+   ],
+   "vqueries": [
+    "earth from space",
+    "earth rotating",
+    "planet earth"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The last words",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Before climbing the ladder for the last time, Cernan said a few words that were meant to be remembered. He talked about leaving as they came, and hoping to return, with peace and hope for all mankind. And then, as the final line, he said, Godspeed the crew of Apollo seventeen. That was it. He was the last of twelve people to ever walk on the Moon. On December fourteenth, nineteen seventy two, the ascent stage lifted off and left the descent stage and the footprints behind. They are still there, because there is no wind to wipe them away.",
+   "queries": [
+    "Eugene Cernan",
+    "Apollo 17 Cernan lunar module",
+    "Moon footprints",
+    "Apollo footprint"
+   ],
+   "vqueries": [
+    "astronaut moon",
+    "moon surface",
+    "footprints sand"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Why did we stop",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why did nobody go back? There is no single villain. Apollo was extremely expensive, at its peak taking a large share of the US budget. The race that drove it had been won. Three planned missions were cancelled. NASA shifted attention to the space shuttle and a space station. Here is a calculation. From nineteen sixty nine to nineteen seventy two, humans landed on the Moon six times in forty-one months. Since then, fifty-four years have passed, so we have now spent more than fifteen times longer not going than we spent going.",
+   "queries": [
+    "Space Shuttle Columbia launch",
+    "Apollo program cancelled",
+    "Apollo 17 crew",
+    "NASA Mission Control"
+   ],
+   "vqueries": [
+    "space shuttle launch",
+    "mission control",
+    "rocket"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The comeback",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "But the Moon is on again. In April twenty twenty-six, Artemis two sent four astronauts around the Moon and back, and according to NASA reporting they traveled farther from Earth than anyone ever had. That mission did not land. It was a flyby that tested the capsule and its heat shield on the way home. The next steps are landers, spacesuits, and a plan to stay longer than Apollo ever did. So the story of the last footprints may not stay the last. It is more like a long pause, with a very distinct ending in sight.",
+   "queries": [
+    "Artemis II Orion",
+    "Orion spacecraft",
+    "Artemis II crew",
+    "SLS rocket"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "orion capsule",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What it means",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean for you? It means that the people watching the next landing will probably be alive today, maybe even kids who are in school right now. And those footprints, preserved in the dust for fifty-four years, are a reminder of how much we can do when thousands of people aim at one goal. The rover is still there, parked in the dust. And that orange soil, which a geologist spotted by accident, is still teaching us about the early Moon. Watch this next, if you want to keep going deeper into space.",
+   "queries": [
+    "Moon landing site",
+    "Apollo 17 landing site LRO",
+    "Lunar Reconnaissance Orbiter",
+    "Moon dust"
+   ],
+   "vqueries": [
+    "moon surface",
+    "earth moon",
+    "stars night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Only Night Launch to the Moon",
+   "text": "The only Saturn Five ever launched at night went to the Moon in nineteen seventy two. A computer problem delayed it almost three hours, and then the sky over Florida turned to day. People reportedly saw the glow from hundreds of miles away. Three men were aboard, and one was a real geologist, the first scientist to walk on the Moon. This was the last crewed mission to land. And that is why the sky",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Apollo 17 was the only night launch of a Saturn V.",
+   "hashtags": [
+    "#shorts",
+    "#apollo",
+    "#space",
+    "#moon"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Orange Soil on the Moon Shocked Everyone",
+   "text": "Orange soil. On the Moon. A geologist spotted it under the gray dust, and it sounded unbelievable. It was not rust. It was tiny glass beads, about three and a half billion years old, from ancient fountains of lava. The Moon looks dead, but once it sprayed fire into the vacuum. A pilot might have walked right past it. And that is how orange soil",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "desc_line": "Apollo 17 found orange volcanic glass on the Moon.",
+   "hashtags": [
+    "#shorts",
+    "#moon",
+    "#geology",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Nobody Has Stood on the Moon Since 1972",
+   "text": "No human being has stood on the Moon since nineteen seventy two. Between nineteen sixty nine and nineteen seventy two, we landed six times in forty-one months. Then we stopped for fifty-four years. That is more than fifteen times longer than we spent going. The last footprints are still there, because there is no wind to erase them. And the reason nobody",
+   "source_segs": [
+    "s12",
+    "s11"
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "desc_line": "No one has walked on the Moon since December 1972.",
+   "hashtags": [
+    "#shorts",
+    "#apollo",
+    "#space",
+    "#history"
+   ]
+  }
+ ]
+}
