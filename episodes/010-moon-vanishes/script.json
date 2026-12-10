@@ -1,0 +1,688 @@
+{
+ "id": "010-moon-vanishes",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen what-if (format not used yet), high search interest, space/Earth category with real science; fills the queue after two topical episodes.",
+ "title": "What Happens to Earth If the Moon Disappears Tonight?",
+ "title_options": [
+  "What Happens to Earth If the Moon Disappears Tonight?",
+  "If the Moon Vanished, This Is What Would Happen",
+  "Earth Without the Moon: The First 24 Hours"
+ ],
+ "topic": "What-if: the Moon vanishes - tides, nights, ocean life, climate stability, and how the Moon already shaped Earth",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Co se stane se Zemí, když Měsíc dnes v noci zmizí?",
+   "hook": "Měsíc je tak běžný, že zapomínáme, kolik toho dělá. Co by se změnilo, kdyby dnes v noci zmizel? První změna je tma, ty další jsou mnohem podivnější.",
+   "shorts": {
+    "sh1": "Měsíc nám uniká",
+    "sh2": "Bez Měsíce by přílivy ztratily dvě třetiny",
+    "sh3": "Korály třou podle měsíčního svitu"
+   }
+  },
+  "sk": {
+   "title": "Čo sa stane so Zemou, ak Mesiac dnes v noci zmizne?",
+   "hook": "Mesiac je taký bežný, že zabúdame, koľko toho robí. Čo by sa zmenilo, keby dnes v noci zmizol? Prvá zmena je tma, tie ďalšie sú oveľa čudnejšie.",
+   "shorts": {
+    "sh1": "Mesiac nám uniká",
+    "sh2": "Bez Mesiaca by prílivy stratili dve tretiny",
+    "sh3": "Koraly sa trú podľa mesačného svitu"
+   }
+  },
+  "pl": {
+   "title": "Co się stanie z Ziemią, jeśli Księżyc zniknie dziś w nocy?",
+   "hook": "Księżyc jest tak oswojony, że zapominamy, ile robi. Co by się zmieniło, gdyby zniknął dziś w nocy? Pierwsza zmiana to ciemność, kolejne są znacznie dziwniejsze.",
+   "shorts": {
+    "sh1": "Księżyc nam ucieka",
+    "sh2": "Bez Księżyca pływy skurczyłyby się o dwie trzecie",
+    "sh3": "Koralowce trą się w świetle Księżyca"
+   }
+  },
+  "de": {
+   "title": "Was passiert mit der Erde, wenn der Mond heute Nacht verschwindet?",
+   "hook": "Der Mond ist so vertraut, dass wir vergessen, wie viel er tut. Was würde sich ändern, wenn er heute Nacht verschwände? Zuerst wird es dunkel, der Rest ist viel seltsamer.",
+   "shorts": {
+    "sh1": "Der Mond entkommt uns langsam",
+    "sh2": "Ohne Mond würden die Gezeiten auf ein Drittel schrumpfen",
+    "sh3": "Korallen laichen bei Mondlicht"
+   }
+  },
+  "fr": {
+   "title": "Que se passerait-il si la Lune disparaissait cette nuit ?",
+   "hook": "La Lune est si familière qu'on oublie tout ce qu'elle fait. Que changerait sa disparition ? D'abord le noir, puis des effets bien plus étranges.",
+   "shorts": {
+    "sh1": "La Lune s'éloigne de nous",
+    "sh2": "Sans la Lune, les marées seraient divisées par trois",
+    "sh3": "Les coraux se reproduisent au clair de lune"
+   }
+  },
+  "es": {
+   "title": "¿Qué le pasaría a la Tierra si la Luna desapareciera esta noche?",
+   "hook": "La Luna es tan familiar que olvidamos cuánto hace. ¿Qué cambiaría si desapareciera hoy? Primero la oscuridad, después efectos mucho más extraños.",
+   "shorts": {
+    "sh1": "La Luna se nos escapa",
+    "sh2": "Sin la Luna, las mareas se reducirían a un tercio",
+    "sh3": "Los corales desovan con la luz de la Luna"
+   }
+  },
+  "pt": {
+   "title": "O que acontece com a Terra se a Lua desaparecer esta noite?",
+   "hook": "A Lua é tão familiar que esquecemos o quanto ela faz. O que mudaria se sumisse hoje? Primeiro a escuridão, depois efeitos bem mais estranhos.",
+   "shorts": {
+    "sh1": "A Lua está fugindo da Terra",
+    "sh2": "Sem a Lua, as marés encolheriam para um terço",
+    "sh3": "Corais desovam sob o luar"
+   }
+  },
+  "it": {
+   "title": "Cosa succederebbe alla Terra se la Luna sparisse stanotte?",
+   "hook": "La Luna ci è così familiare che dimentichiamo quanto fa. Cosa cambierebbe se sparisse? Prima il buio, poi effetti molto più strani.",
+   "shorts": {
+    "sh1": "La Luna sta scappando dalla Terra",
+    "sh2": "Senza la Luna le maree si ridurrebbero a un terzo",
+    "sh3": "I coralli si riproducono col chiaro di luna"
+   }
+  },
+  "nl": {
+   "title": "Wat gebeurt er met de Aarde als de Maan vannacht verdwijnt?",
+   "hook": "De Maan is zo vertrouwd dat we vergeten hoeveel ze doet. Wat verandert er als ze verdwijnt? Eerst de duisternis, daarna veel vreemdere effecten.",
+   "shorts": {
+    "sh1": "De Maan ontsnapt langzaam aan de Aarde",
+    "sh2": "Zonder Maan zou het getij tot een derde krimpen",
+    "sh3": "Koralen planten zich voort bij maanlicht"
+   }
+  },
+  "sv": {
+   "title": "Vad händer med jorden om månen försvinner i natt?",
+   "hook": "Månen är så välbekant att vi glömmer hur mycket den gör. Vad skulle förändras om den försvann? Först mörkret, sedan mycket konstigare effekter.",
+   "shorts": {
+    "sh1": "Månen smiter från jorden",
+    "sh2": "Utan månen skulle tidvattnet krympa till en tredjedel",
+    "sh3": "Koraller leker i månljus"
+   }
+  },
+  "tr": {
+   "title": "Ay bu gece kaybolursa Dünya'ya ne olur?",
+   "hook": "Ay o kadar tanıdık ki, ne kadar şey yaptığını unutuyoruz. Bu gece kaybolsa neler değişirdi? Önce karanlık, sonra çok daha tuhaf etkiler.",
+   "shorts": {
+    "sh1": "Ay Dünya'dan kaçıyor",
+    "sh2": "Ay olmasa gelgit üçte birine inerdi",
+    "sh3": "Mercanlar ay ışığında üreyor"
+   }
+  },
+  "ru": {
+   "title": "Что будет с Землёй, если Луна исчезнет этой ночью?",
+   "hook": "Луна так привычна, что мы забываем, сколько она делает. Что изменится, если она исчезнет? Сначала темнота, потом гораздо более странные эффекты.",
+   "shorts": {
+    "sh1": "Луна медленно убегает от Земли",
+    "sh2": "Без Луны приливы уменьшились бы втрое",
+    "sh3": "Кораллы нерестятся при лунном свете"
+   }
+  },
+  "uk": {
+   "title": "Що буде із Землею, якщо Місяць зникне цієї ночі?",
+   "hook": "Місяць такий звичний, що ми забуваємо, скільки він робить. Що зміниться, якщо він зникне? Спершу темрява, потім набагато дивніші ефекти.",
+   "shorts": {
+    "sh1": "Місяць повільно тікає від Землі",
+    "sh2": "Без Місяця припливи зменшилися б утричі",
+    "sh3": "Корали нерестяться при місячному світлі"
+   }
+  },
+  "ar": {
+   "title": "ماذا يحدث للأرض لو اختفى القمر الليلة؟",
+   "hook": "القمر مألوف لدرجة أننا ننسى كم يفعل. ماذا سيتغير لو اختفى الليلة؟ أولًا الظلام، ثم تأثيرات أغرب بكثير.",
+   "shorts": {
+    "sh1": "القمر يبتعد عن الأرض",
+    "sh2": "من دون القمر سينكمش المدّ إلى الثلث",
+    "sh3": "المرجان يتكاثر على ضوء القمر"
+   }
+  },
+  "hi": {
+   "title": "अगर आज रात चाँद ग़ायब हो जाए तो पृथ्वी का क्या होगा?",
+   "hook": "चाँद इतना जाना-पहचाना है कि हम भूल जाते हैं वह कितना कुछ करता है। अगर आज रात ग़ायब हो जाए तो? पहले अँधेरा, फिर कहीं अजीब असर।",
+   "shorts": {
+    "sh1": "चाँद पृथ्वी से दूर भाग रहा है",
+    "sh2": "चाँद के बिना ज्वार एक-तिहाई रह जाएँगे",
+    "sh3": "मूँगे चाँदनी में अंडे छोड़ते हैं"
+   }
+  },
+  "id": {
+   "title": "Apa yang Terjadi pada Bumi Jika Bulan Lenyap Malam Ini?",
+   "hook": "Bulan begitu akrab sehingga kita lupa betapa banyak yang ia lakukan. Apa yang berubah jika ia lenyap? Pertama gelap, lalu efek yang jauh lebih aneh.",
+   "shorts": {
+    "sh1": "Bulan perlahan menjauh dari Bumi",
+    "sh2": "Tanpa Bulan, pasang surut menyusut jadi sepertiga",
+    "sh3": "Karang bertelur di bawah cahaya bulan"
+   }
+  },
+  "ja": {
+   "title": "今夜、月が消えたら地球はどうなる？",
+   "hook": "月はあまりに身近で、その働きを忘れがちです。もし今夜消えたら？まず暗闇、そしてもっと奇妙な変化が起こります。",
+   "shorts": {
+    "sh1": "月は地球から逃げている",
+    "sh2": "月がなければ潮の満ち引きは3分の1に",
+    "sh3": "サンゴは月明かりで産卵する"
+   }
+  },
+  "ko": {
+   "title": "오늘 밤 달이 사라지면 지구는 어떻게 될까?",
+   "hook": "달은 너무 익숙해서 얼마나 많은 일을 하는지 잊곤 합니다. 오늘 밤 사라진다면? 먼저 어둠, 그 뒤엔 훨씬 이상한 변화가 옵니다.",
+   "shorts": {
+    "sh1": "달은 지구에서 멀어지고 있다",
+    "sh2": "달이 없으면 조수는 3분의 1로 줄어든다",
+    "sh3": "산호는 달빛 아래 산란한다"
+   }
+  },
+  "vi": {
+   "title": "Điều gì xảy ra với Trái Đất nếu Mặt Trăng biến mất đêm nay?",
+   "hook": "Mặt Trăng quen thuộc đến mức ta quên mất nó làm được bao nhiêu điều. Nếu nó biến mất thì sao? Trước hết là bóng tối, sau đó là những hiệu ứng kỳ lạ hơn nhiều.",
+   "shorts": {
+    "sh1": "Mặt Trăng đang trốn khỏi Trái Đất",
+    "sh2": "Không có Mặt Trăng, thủy triều chỉ còn một phần ba",
+    "sh3": "San hô sinh sản dưới ánh trăng"
+   }
+  },
+  "th": {
+   "title": "จะเกิดอะไรกับโลก ถ้าดวงจันทร์หายไปคืนนี้?",
+   "hook": "ดวงจันทร์คุ้นเคยจนเรามักลืมว่ามันทำอะไรไว้มากมาย ถ้ามันหายไปคืนนี้ล่ะ? เริ่มจากความมืด แล้วตามด้วยผลที่แปลกกว่านั้นมาก",
+   "shorts": {
+    "sh1": "ดวงจันทร์กำลังหนีจากโลก",
+    "sh2": "ถ้าไม่มีดวงจันทร์ น้ำขึ้นน้ำลงจะเหลือหนึ่งในสาม",
+    "sh3": "ปะการังวางไข่ใต้แสงจันทร์"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "The Moon is so familiar that we forget how much it does. If it vanished tonight, the first thing you would notice is the dark. The slower consequences are much stranger.",
+  "tags": [
+   "what if the moon disappeared",
+   "moon",
+   "tides",
+   "earth without moon",
+   "space facts",
+   "what if",
+   "astronomy",
+   "moon facts"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope moon"
+   },
+   {
+    "label": "Moon lamp",
+    "q": "moon globe lamp"
+   }
+  ]
+ },
+ "format": "what-if",
+ "style": "punch",
+ "grade": "space",
+ "outro_text": "THE MOON MATTERS",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "NO MOON",
+  "highlight": "NO",
+  "badge": "TONIGHT",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/moon/facts/",
+  "https://en.wikipedia.org/wiki/Tide",
+  "https://en.wikipedia.org/wiki/Moon",
+  "https://en.wikipedia.org/wiki/Giant-impact_hypothesis",
+  "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Tonight, the Moon disappears. No explosion, no warning. You walk outside, and the sky is simply darker than it has ever been. That is the least of your problems. In the next few hours, the oceans start to behave differently. In the next few years, nature starts to run out of its calendar. And over millions of years, something even stranger could happen to the climate. This is what really changes if our closest neighbor vanishes. And one of these effects scientists still argue about.",
+   "queries": [
+    "Full moon night",
+    "Moon over ocean",
+    "Earth and Moon",
+    "Moonlit landscape"
+   ],
+   "vqueries": [
+    "full moon",
+    "moon night sky",
+    "ocean night"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The first night",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The first change is the easy one. On a night with a full moon, the Moon gives about a quarter of a lux of light. That sounds tiny, but it is enough to see shapes, walk across a field, and read the outline of a road. Without it, the night would be lit only by stars and the faint glow of the sky. Imagine a camping trip with no moon. You would not see your own hand clearly after your eyes adjust. For humans, that is an inconvenience. For some animals, it is the whole map of their world.",
+   "queries": [
+    "Starry night",
+    "Milky Way night",
+    "Moonlight forest",
+    "Night sky stars"
+   ],
+   "vqueries": [
+    "milky way",
+    "night forest",
+    "stars timelapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The tides shrink",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the oceans. Tides come mostly from the Moon's gravity pulling on the water. The Sun also pulls, but its tidal force is only about forty-six percent of the Moon's. So if the Moon vanished, tides would not stop. They would shrink to roughly a third of their usual size, driven by the Sun alone. Instead of the highest tides on Earth, like the one in Canada's Bay of Fundy, where the water can rise more than sixteen meters, you would see tides of a few meters at most. A coastline would look very different. And so would the life that lives there.",
+   "queries": [
+    "Bay of Fundy tide",
+    "Low tide",
+    "High tide",
+    "Tidal flats"
+   ],
+   "vqueries": [
+    "ocean tide",
+    "low tide",
+    "high tide coast"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Life that lives by the tide",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Think about how many creatures rely on the tides. Barnacles, crabs, mussels, sea stars, and whole shorebird flocks time their meals to the water's rise and fall. The rhythmic flooding of coastal wetlands moves nutrients around. When the tide range collapses, those zones would shift and shrink. Many species could adapt, but some would not be fast enough. Tides are woven into the daily life of the shore, and the Moon sets the beat.",
+   "queries": [
+    "Tide pool",
+    "Barnacles",
+    "Intertidal zone",
+    "Shorebirds"
+   ],
+   "vqueries": [
+    "tide pool",
+    "crab",
+    "shorebirds"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like thought experiments built on real science, subscribe to Quriosa. Because the next effect is not about the sea. It is about the calendar of life.",
+   "queries": [
+    "Moon over sea",
+    "Full moon"
+   ],
+   "vqueries": [
+    "full moon",
+    "moon rise"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "A calendar made of light",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On the Great Barrier Reef, corals release their eggs and sperm in a mass spawning that happens a few nights after a full moon in late spring. Researchers believe moonlight is one of the cues that help coordinate it. The whole reef acts as one organism, and it works because everyone follows the same signal. Many other animals, from owls to insects, change their hunting with the lunar cycle. Remove the Moon, and a signal that has worked for hundreds of millions of years goes quiet. Some species would find other cues. Others might struggle to time their reproduction at all.",
+   "queries": [
+    "Coral spawning",
+    "Great Barrier Reef",
+    "Coral reef",
+    "Brain coral"
+   ],
+   "vqueries": [
+    "coral reef",
+    "coral spawning",
+    "underwater reef"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The slow drift",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's something people do not expect. The Moon is already leaving us. It moves away from Earth by about three point eight centimeters a year, roughly the speed at which your fingernails grow. That is tidal friction in action. Earth's spin pushes the tidal bulge ahead of the Moon, and the Moon's gravity pulls back on it, and in the process, our planet's rotation slows down while the Moon gains energy and climbs outward. This is why days are getting longer. About six hundred million years ago, a day lasted only about twenty-two hours.",
+   "queries": [
+    "Lunar laser ranging",
+    "Moon orbit diagram",
+    "Apollo retroreflector",
+    "Earth Moon distance"
+   ],
+   "vqueries": [
+    "moon orbit",
+    "earth rotation",
+    "clock"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "How we know",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How can anybody measure a few centimeters at that distance? Apollo astronauts left mirrors on the Moon, and observatories on Earth fire lasers at them. They time how long the light takes to come back, and that gives the distance to within a few millimeters. This has been done for more than fifty years. The result, again and again, is that the Moon is receding, steadily and quietly. If it keeps going for billions of years, the Moon will look smaller in our sky, and total solar eclipses, as we know them, will eventually end.",
+   "queries": [
+    "Apollo 11 retroreflector",
+    "Lunar laser ranging",
+    "Total solar eclipse",
+    "Apache Point Observatory"
+   ],
+   "vqueries": [
+    "laser telescope",
+    "solar eclipse",
+    "observatory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Where it came from",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Moon is not a normal moon. It is huge compared to its planet, more than a quarter of Earth's diameter. The leading explanation is that a Mars-sized body hit the young Earth, and the debris from both worlds gathered into the Moon. If that is true, then the Moon is not an accident. It is the scar of a collision, the most important event in Earth's early life. And if Earth had never been hit, we would not just be missing a light in the night sky. The planet itself would probably look different.",
+   "queries": [
+    "Giant impact hypothesis",
+    "Theia impact",
+    "Early Earth",
+    "Moon formation"
+   ],
+   "vqueries": [
+    "asteroid impact",
+    "early earth",
+    "space collision"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The night shift",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Out in the open ocean, billions of tiny animals called zooplankton rise toward the surface at night to feed, and sink into the dark by day to hide from predators. It is the largest daily migration of animals on Earth. Studies have found that bright moonlight can change how deep these animals go, because they sense the glow even far below the surface. In the Arctic winter, researchers have even recorded a migration that follows the Moon instead of the Sun. Take away the Moon, and that rhythm would lose one of its cues. The effect would travel up the food chain, from plankton to fish, to the seabirds that eat them.",
+   "queries": [
+    "Zooplankton",
+    "Copepod",
+    "Plankton",
+    "Ocean night"
+   ],
+   "vqueries": [
+    "plankton",
+    "ocean night",
+    "deep sea"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "A cosmic coincidence",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is one more thing we would lose, and it is a coincidence. The Sun is about four hundred times wider than the Moon. It is also about four hundred times farther away. That is why, from Earth, they look almost exactly the same size in the sky. During a total solar eclipse, the Moon fits over the Sun like a lid, and the Sun's glowing outer layer, the corona, appears. No other planet in our solar system has an eclipse quite like it. Without the Moon, that show would never exist. And since the Moon is drifting away, it will end on its own, in the far future.",
+   "queries": [
+    "Total solar eclipse",
+    "Solar corona",
+    "Eclipse totality",
+    "Diamond ring eclipse"
+   ],
+   "vqueries": [
+    "solar eclipse",
+    "corona sun",
+    "eclipse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The tilt question",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the big debate. Earth's axis is tilted about twenty-three and a half degrees, and that tilt gives us seasons. For decades, many scientists argued that the Moon acts like a stabilizer, keeping the tilt from swinging wildly. Without it, the tilt could wander over millions of years, perhaps by tens of degrees, leading to extreme climates. More recent work suggests the picture is more complicated, and that Earth might stay surprisingly stable even without a Moon. So the honest answer is that nobody is completely sure. The Moon might be a stabilizer. It might just be a very useful neighbor.",
+   "queries": [
+    "Earth axial tilt",
+    "Earth seasons",
+    "Planet tilt",
+    "Earth from space"
+   ],
+   "vqueries": [
+    "earth rotating",
+    "earth from space",
+    "seasons"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The day length",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One effect is certain. Without the Moon's tidal friction, Earth's rotation would stop slowing so quickly. The Sun's tides would still brake the planet, but much less. Days would still be getting longer, only far more slowly. On the other hand, the Moon has already been braking us for four billion years. So even if it vanished tonight, your day would stay close to twenty-four hours, and nobody would notice the difference. The consequences would build over geological time, not over a single morning.",
+   "queries": [
+    "Earth rotation",
+    "Sundial",
+    "Clock face",
+    "Earth spinning"
+   ],
+   "vqueries": [
+    "earth rotating",
+    "clock",
+    "spinning globe"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What it means",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what happens if the Moon disappears tonight? The first night is darker. The oceans lose most of their tidal power. A calendar written in light fades from the animal world. And over millions of years, the climate might become less steady, though scientists still debate how much. The bigger message is that our planet is not alone in its story. The Moon is part of it, born from a collision, still drifting away, and shaping life in ways that we are only starting to measure. Next time you look up, remember that it is doing real work. Watch this next if you want to go even further out.",
+   "queries": [
+    "Moonrise",
+    "Full moon",
+    "Moon craters",
+    "Earth moon space"
+   ],
+   "vqueries": [
+    "moonrise",
+    "full moon",
+    "moon close up"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Moon Is Escaping Earth",
+   "text": "The Moon is slowly escaping Earth. It drifts away by about three point eight centimeters every year, about as fast as a fingernail grows. Astronauts left mirrors there, and scientists still bounce lasers off them to measure it. As it leaves, Earth's days get longer. Six hundred million years ago a day was only about twenty-two hours. And that is why the Moon",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "The Moon moves away from Earth about 3.8 cm every year.",
+   "hashtags": [
+    "#shorts",
+    "#moon",
+    "#space",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "If the Moon Vanished, Tides Would Shrink",
+   "text": "If the Moon vanished tonight, tides would not stop. The Sun pulls on the oceans too, but only about forty-six percent as strongly. So tides would shrink to roughly a third of their size. The Bay of Fundy, where the water rises more than sixteen meters, would look completely different. Barnacles, crabs and shorebirds live by that rhythm. And that is why the tide",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Without the Moon, tides would shrink to about a third.",
+   "hashtags": [
+    "#shorts",
+    "#tides",
+    "#moon",
+    "#ocean"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Corals Spawn by Moonlight",
+   "text": "On the Great Barrier Reef, corals release their eggs a few nights after a full moon. Researchers think moonlight is one of the signals that help the whole reef do it together. Owls, insects and many other animals change their hunting with the lunar cycle. Take the Moon away, and a calendar that worked for hundreds of millions of years goes silent. And that is why the reef",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Dreamer.mp3",
+   "desc_line": "Corals use the Moon as a calendar.",
+   "hashtags": [
+    "#shorts",
+    "#coral",
+    "#moon",
+    "#nature"
+   ]
+  }
+ ]
+}
