@@ -1,0 +1,688 @@
+{
+ "id": "009-winter-solstice",
+ "status": "ready",
+ "news": true,
+ "why": "Topical/seasonal: the December solstice is Dec 21 2026 (20:50 UT), everyone searches 'shortest day'; myth-vs-fact format after a story episode; space/Earth category.",
+ "title": "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
+ "title_options": [
+  "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
+  "The Shortest Day of the Year: What Nobody Tells You",
+  "Why Winter Isn't Caused by the Sun Being Far Away"
+ ],
+ "topic": "Winter solstice and the real cause of seasons: axial tilt, not distance; Stonehenge, Newgrange; polar night; earliest sunset vs shortest day",
+ "category": "planet Earth",
+ "loc": {
+  "cs": {
+   "title": "Země je v zimě nejblíž ke Slunci (proč je tedy zima?)",
+   "hook": "V lednu je Země nejblíž ke Slunci, a přesto je zima. Co ji tedy způsobuje? Odpověď se skrývá v naklonění zemské osy.",
+   "shorts": {
+    "sh1": "Země je v zimě nejblíž ke Slunci",
+    "sh2": "Nejkratší den není nejdřívější západ",
+    "sh3": "Hrobka osvětlená jen jednou ročně"
+   }
+  },
+  "sk": {
+   "title": "Zem je v zime najbližšie k Slnku (prečo je teda zima?)",
+   "hook": "V januári je Zem najbližšie k Slnku, a predsa je zima. Čo ju teda spôsobuje? Odpoveď sa skrýva v naklonení zemskej osi.",
+   "shorts": {
+    "sh1": "Zem je v zime najbližšie k Slnku",
+    "sh2": "Najkratší deň nie je najskorší západ",
+    "sh3": "Hrobka osvetlená len raz ročne"
+   }
+  },
+  "pl": {
+   "title": "Ziemia jest zimą najbliżej Słońca (dlaczego więc jest zimno?)",
+   "hook": "W styczniu Ziemia jest najbliżej Słońca, a mimo to jest zimno. Co więc powoduje zimę? Odpowiedź kryje się w nachyleniu osi.",
+   "shorts": {
+    "sh1": "Ziemia zimą jest najbliżej Słońca",
+    "sh2": "Najkrótszy dzień to nie najwcześniejszy zachód",
+    "sh3": "Grobowiec oświetlany raz w roku"
+   }
+  },
+  "de": {
+   "title": "Im Winter ist die Erde der Sonne am nächsten (warum ist es dann kalt?)",
+   "hook": "Im Januar ist die Erde der Sonne am nächsten – und trotzdem ist es kalt. Was verursacht also den Winter? Die Antwort steckt in einer Neigung.",
+   "shorts": {
+    "sh1": "Im Winter steht die Erde der Sonne am nächsten",
+    "sh2": "Der kürzeste Tag hat nicht den frühesten Sonnenuntergang",
+    "sh3": "Dieses Grab wird nur einmal im Jahr beleuchtet"
+   }
+  },
+  "fr": {
+   "title": "La Terre est au plus près du Soleil en hiver (alors pourquoi a-t-on froid ?)",
+   "hook": "En janvier, la Terre est au plus près du Soleil, et pourtant il fait froid. Qu'est-ce qui cause l'hiver ? La réponse se cache dans une inclinaison.",
+   "shorts": {
+    "sh1": "La Terre est au plus près du Soleil en hiver",
+    "sh2": "Le jour le plus court n'a pas le coucher de soleil le plus tôt",
+    "sh3": "Cette tombe n'est éclairée qu'une fois par an"
+   }
+  },
+  "es": {
+   "title": "La Tierra está más cerca del Sol en invierno (¿por qué hace frío?)",
+   "hook": "En enero la Tierra está lo más cerca del Sol, y aun así hace frío. ¿Qué causa el invierno? La respuesta está en una inclinación.",
+   "shorts": {
+    "sh1": "La Tierra está más cerca del Sol en invierno",
+    "sh2": "El día más corto no tiene el atardecer más temprano",
+    "sh3": "Esta tumba solo se ilumina una vez al año"
+   }
+  },
+  "pt": {
+   "title": "A Terra está mais perto do Sol no inverno (então por que faz frio?)",
+   "hook": "Em janeiro a Terra está o mais perto possível do Sol, e mesmo assim faz frio. O que causa o inverno? A resposta está numa inclinação.",
+   "shorts": {
+    "sh1": "A Terra está mais perto do Sol no inverno",
+    "sh2": "O dia mais curto não tem o pôr do sol mais cedo",
+    "sh3": "Este túmulo só é iluminado uma vez por ano"
+   }
+  },
+  "it": {
+   "title": "In inverno la Terra è più vicina al Sole (e allora perché fa freddo?)",
+   "hook": "A gennaio la Terra è al punto più vicino al Sole, eppure fa freddo. Cosa causa l'inverno? La risposta sta in un'inclinazione.",
+   "shorts": {
+    "sh1": "In inverno la Terra è più vicina al Sole",
+    "sh2": "Il giorno più corto non ha il tramonto più presto",
+    "sh3": "Questa tomba si illumina una sola volta l'anno"
+   }
+  },
+  "nl": {
+   "title": "De Aarde staat 's winters het dichtst bij de Zon (waarom is het dan koud?)",
+   "hook": "In januari staat de Aarde het dichtst bij de Zon, en toch is het koud. Wat veroorzaakt de winter? Het antwoord zit in een helling.",
+   "shorts": {
+    "sh1": "In de winter staat de Aarde het dichtst bij de Zon",
+    "sh2": "De kortste dag heeft niet de vroegste zonsondergang",
+    "sh3": "Dit graf wordt maar één keer per jaar verlicht"
+   }
+  },
+  "sv": {
+   "title": "Jorden är närmast solen på vintern (varför är det då kallt?)",
+   "hook": "I januari är jorden som närmast solen, och ändå är det kallt. Vad orsakar vintern? Svaret ligger i en lutning.",
+   "shorts": {
+    "sh1": "Jorden är närmast solen mitt i vintern",
+    "sh2": "Årets kortaste dag har inte tidigaste solnedgången",
+    "sh3": "Den här graven lyses upp bara en gång om året"
+   }
+  },
+  "tr": {
+   "title": "Dünya kışın Güneş'e en yakın (peki neden soğuk?)",
+   "hook": "Ocak ayında Dünya Güneş'e en yakın noktasında, yine de soğuk. Kışı ne yapıyor? Cevap bir eğimde gizli.",
+   "shorts": {
+    "sh1": "Dünya kışın Güneş'e en yakın",
+    "sh2": "En kısa gün en erken gün batımı değil",
+    "sh3": "Bu mezar yılda sadece bir kez aydınlanıyor"
+   }
+  },
+  "ru": {
+   "title": "Зимой Земля ближе всего к Солнцу (так почему же холодно?)",
+   "hook": "В январе Земля ближе всего к Солнцу, и всё же холодно. Что тогда вызывает зиму? Ответ скрыт в наклоне оси.",
+   "shorts": {
+    "sh1": "Зимой Земля ближе всего к Солнцу",
+    "sh2": "Самый короткий день – не самый ранний закат",
+    "sh3": "Эту гробницу освещает солнце раз в год"
+   }
+  },
+  "uk": {
+   "title": "Взимку Земля найближче до Сонця (то чому ж холодно?)",
+   "hook": "У січні Земля найближче до Сонця, і все ж холодно. Що ж викликає зиму? Відповідь криється в нахилі осі.",
+   "shorts": {
+    "sh1": "Взимку Земля найближче до Сонця",
+    "sh2": "Найкоротший день – не найраніший захід",
+    "sh3": "Цю гробницю освітлює сонце раз на рік"
+   }
+  },
+  "ar": {
+   "title": "الأرض أقرب ما تكون إلى الشمس في الشتاء (فلماذا نشعر بالبرد؟)",
+   "hook": "في يناير تكون الأرض في أقرب نقطة من الشمس، ومع ذلك الجو بارد. فما سبب الشتاء؟ الجواب يكمن في الميل.",
+   "shorts": {
+    "sh1": "الأرض أقرب إلى الشمس في الشتاء",
+    "sh2": "أقصر يوم ليس أبكر غروب",
+    "sh3": "هذا القبر يضيء مرة واحدة فقط في السنة"
+   }
+  },
+  "hi": {
+   "title": "सर्दियों में पृथ्वी सूरज के सबसे क़रीब होती है (फिर ठंड क्यों?)",
+   "hook": "जनवरी में पृथ्वी सूरज के सबसे पास होती है, फिर भी ठंड पड़ती है। तो सर्दी का कारण क्या है? जवाब एक झुकाव में छिपा है।",
+   "shorts": {
+    "sh1": "सर्दियों में पृथ्वी सूरज के सबसे क़रीब होती है",
+    "sh2": "सबसे छोटा दिन सबसे जल्दी सूर्यास्त वाला नहीं",
+    "sh3": "यह मक़बरा साल में सिर्फ़ एक बार रोशन होता है"
+   }
+  },
+  "id": {
+   "title": "Bumi Paling Dekat ke Matahari Saat Musim Dingin (Lalu Kenapa Dingin?)",
+   "hook": "Pada Januari Bumi berada paling dekat dengan Matahari, tetapi tetap dingin. Lalu apa penyebab musim dingin? Jawabannya ada pada kemiringan.",
+   "shorts": {
+    "sh1": "Bumi paling dekat ke Matahari saat musim dingin",
+    "sh2": "Hari terpendek bukan matahari terbenam paling awal",
+    "sh3": "Makam ini hanya diterangi setahun sekali"
+   }
+  },
+  "ja": {
+   "title": "冬の地球は太陽に一番近い（ではなぜ寒い？）",
+   "hook": "1月、地球は太陽に最も近づきます。それでも寒いのはなぜ？冬の本当の原因は「傾き」にありました。",
+   "shorts": {
+    "sh1": "冬の地球は太陽に一番近い",
+    "sh2": "一番短い日が日没最早ではない理由",
+    "sh3": "年に一度だけ光が差し込む古代の墓"
+   }
+  },
+  "ko": {
+   "title": "겨울에 지구는 태양에 가장 가깝다 (그런데 왜 추울까?)",
+   "hook": "1월에 지구는 태양과 가장 가깝습니다. 그런데도 춥죠. 겨울의 진짜 원인은 '기울기'에 있습니다.",
+   "shorts": {
+    "sh1": "겨울에 지구는 태양에 가장 가깝다",
+    "sh2": "가장 짧은 날이 가장 이른 일몰은 아니다",
+    "sh3": "1년에 한 번만 빛이 드는 고대 무덤"
+   }
+  },
+  "vi": {
+   "title": "Mùa đông Trái Đất gần Mặt Trời nhất (vậy sao lại lạnh?)",
+   "hook": "Tháng Một, Trái Đất ở gần Mặt Trời nhất, vậy mà vẫn lạnh. Vậy nguyên nhân mùa đông là gì? Câu trả lời nằm ở độ nghiêng.",
+   "shorts": {
+    "sh1": "Mùa đông Trái Đất gần Mặt Trời nhất",
+    "sh2": "Ngày ngắn nhất không phải hoàng hôn sớm nhất",
+    "sh3": "Ngôi mộ này chỉ được chiếu sáng một lần mỗi năm"
+   }
+  },
+  "th": {
+   "title": "ฤดูหนาวโลกอยู่ใกล้ดวงอาทิตย์ที่สุด (แล้วทำไมถึงหนาว?)",
+   "hook": "เดือนมกราคมโลกอยู่ใกล้ดวงอาทิตย์ที่สุด แต่ก็ยังหนาว แล้วอะไรทำให้เกิดฤดูหนาว? คำตอบอยู่ที่แกนเอียง",
+   "shorts": {
+    "sh1": "ฤดูหนาวโลกอยู่ใกล้ดวงอาทิตย์ที่สุด",
+    "sh2": "วันที่สั้นที่สุดไม่ใช่วันที่พระอาทิตย์ตกเร็วที่สุด",
+    "sh3": "สุสานนี้ถูกแสงส่องปีละครั้งเดียว"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Here's a fact that sounds wrong: every year, Earth is closest to the Sun in the middle of the northern winter. So what really causes the cold, the dark, and the shortest day of the year? The answer is hiding in a tilt.",
+  "tags": [
+   "winter solstice",
+   "shortest day of the year",
+   "seasons",
+   "why winter",
+   "stonehenge",
+   "earth tilt",
+   "astronomy",
+   "december 21"
+  ],
+  "playlist": "Planet Earth",
+  "affiliate": [
+   {
+    "label": "Beginner star chart",
+    "q": "star chart planisphere"
+   },
+   {
+    "label": "Book about astronomy for curious people",
+    "q": "astronomy book for beginners"
+   }
+  ]
+ },
+ "format": "myth-vs-fact",
+ "style": "clean",
+ "grade": "neutral",
+ "outro_text": "TILT, NOT DISTANCE",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "WINTER IS A LIE",
+  "highlight": "LIE",
+  "badge": "DEC 21",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Winter_solstice",
+  "https://spaceplace.nasa.gov/seasons/en/",
+  "https://en.wikipedia.org/wiki/Stonehenge",
+  "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Most people believe winter happens because Earth is farther from the Sun. It sounds completely logical. Cold means far, warm means close. But it is wrong, and here is the proof. In early January, Earth reaches its closest point to the Sun all year. In the middle of the coldest stretch of the northern winter, we are nearer to our star than at any other time. So what is really going on? The answer involves a tilt, an ancient circle of stones in England, and a day when the Sun seems to stand still.",
+   "queries": [
+    "Winter solstice sunrise",
+    "Stonehenge winter",
+    "Earth axial tilt",
+    "Snowy landscape"
+   ],
+   "vqueries": [
+    "winter snow",
+    "sunset winter",
+    "stonehenge"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The myth",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's test the myth with numbers. Earth's distance from the Sun changes during the year, because our orbit is a slightly squashed circle. It is about one hundred and forty-seven million kilometers in early January, and about one hundred and fifty-two million in early July. That is a difference of only about three percent. Now think about this. If distance caused the seasons, the entire planet would be warm in January and cold in July. But half of the planet is having summer in January. Australia has beach weather while New York shovels snow. One planet, one distance, opposite seasons. So distance cannot be the cause.",
+   "queries": [
+    "Earth orbit diagram",
+    "Elliptical orbit",
+    "Sydney beach summer",
+    "New York snow"
+   ],
+   "vqueries": [
+    "beach summer",
+    "snowstorm city",
+    "earth orbit"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The real cause",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The real cause is a tilt. Earth's axis is tilted by about twenty-three and a half degrees, and that tilt always points in the same direction in space as we travel around the Sun. So for half of the year, the northern half of the planet leans toward the Sun, and gets sunlight at a steep angle, in long days. For the other half, it leans away. The light arrives at a low angle, spreads over more ground, and the days get short. Same Sun. Same distance. Different angle. That is all a season is.",
+   "queries": [
+    "Earth axial tilt diagram",
+    "Earth seasons diagram",
+    "Solstice diagram",
+    "Sun angle winter"
+   ],
+   "vqueries": [
+    "earth rotating",
+    "sunlight through window",
+    "sun low horizon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "A flashlight trick",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a way to see it yourself. Take a flashlight and shine it straight down on a table. You get a small, bright circle. Now tilt the flashlight, and the same beam stretches into a long, dim oval. The same amount of light is now spread over a larger area, so each patch of ground gets less energy. That is winter. The sunshine is not weaker. It is just smeared out. And on top of that, the Sun spends fewer hours above the horizon, so there is also less time to heat the ground before night arrives.",
+   "queries": [
+    "Flashlight beam table",
+    "Light angle diagram",
+    "Sunlight low angle",
+    "Winter sun"
+   ],
+   "vqueries": [
+    "flashlight",
+    "sunrise",
+    "winter sun"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like learning things that are not what you were taught, subscribe to Quriosa. Because the next idea is stranger. The shortest day of the year is not the day with the earliest sunset.",
+   "queries": [
+    "Sunset winter",
+    "Calendar December"
+   ],
+   "vqueries": [
+    "sunset",
+    "clock time"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The solstice itself",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the solstice. The word comes from Latin, roughly meaning the Sun stands still. In December twenty twenty-six, it falls on the twenty-first, at about eight fifty in the evening, universal time. That is the exact moment when the northern half of Earth is tilted farthest from the Sun. For a few days around it, the Sun's noon height barely seems to change. It rises low, crosses the sky in a short arc, and sets early. In London, that means a little under eight hours of daylight. In New York, about nine and a quarter.",
+   "queries": [
+    "Winter solstice",
+    "Sun path sky",
+    "London winter sunset",
+    "New York December"
+   ],
+   "vqueries": [
+    "winter sun",
+    "sun arc sky",
+    "london winter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The strange mismatch",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's the twist. The earliest sunset of the year does not fall on the solstice. In many places in the northern hemisphere, it happens in early December, around ten days before. And the latest sunrise happens in early January, days after. The solstice sits in the middle, so the shortest day is not the one that begins latest or ends earliest. The reason is that the solar day, the time from one noon to the next, is not exactly twenty-four hours all year. It changes slightly because our orbit is not a perfect circle. So the clock and the Sun drift apart.",
+   "queries": [
+    "Sundial",
+    "Analemma",
+    "Sunset time chart",
+    "Sundial shadow"
+   ],
+   "vqueries": [
+    "sundial",
+    "clock",
+    "sunset"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The land of no sun",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Go north far enough and winter becomes extreme. Inside the Arctic Circle, the Sun does not rise at all around the winter solstice. This is called the polar night. In the northern Norwegian city of Tromsø, the Sun stays below the horizon for nearly two months. But it is not pure darkness. For a few hours, the sky glows blue in a twilight, and when the sky is clear, the aurora can dance above the snow. People there do not just survive it. They have a celebration when the Sun finally comes back above the hills in January.",
+   "queries": [
+    "Tromsø polar night",
+    "Polar night",
+    "Aurora borealis",
+    "Arctic winter"
+   ],
+   "vqueries": [
+    "aurora borealis",
+    "arctic winter",
+    "northern lights"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Stones that knew",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Long before anyone could explain a tilt, people knew this day mattered. Stonehenge, in England, is thought to be aligned with the midwinter sunset and the midsummer sunrise. It was built in stages, starting about five thousand years ago, and the huge outer stones weigh around twenty-five tons each. Think about the effort. People with no machines moved enormous rocks, and set them to frame the Sun on the shortest day. It was not just a calendar. It was a message, written in rock, that the light always returns.",
+   "queries": [
+    "Stonehenge",
+    "Stonehenge sunset",
+    "Stonehenge solstice",
+    "Sarsen stone"
+   ],
+   "vqueries": [
+    "stonehenge",
+    "ancient stones",
+    "sunset field"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The light box",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Ireland has an even older one. Newgrange is a passage tomb, built about five thousand years ago, which makes it older than Stonehenge. Above its entrance is a small opening called a roof box. On the winter solstice, around sunrise, a narrow beam of sunlight comes through it, travels down a passage nearly twenty meters long, and lights the chamber floor for a few minutes. Sunlight reaches that inner room only around the days of the solstice. Someone planned this with such accuracy that it still works today.",
+   "queries": [
+    "Newgrange",
+    "Newgrange passage",
+    "Newgrange roof box",
+    "Irish passage tomb"
+   ],
+   "vqueries": [
+    "ireland landscape",
+    "ancient tomb",
+    "sunrise beam"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Does the tilt ever change",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is something that ought to bother you. Is the tilt permanent? No. Over about forty-one thousand years, Earth's tilt slowly swings between roughly twenty-two and a half and twenty-four and a half degrees. When the tilt is larger, summers and winters become more extreme. When it is smaller, the seasons soften. That slow wobble is one of the cycles that help drive the coming and going of ice ages. So the tilt that gives us winter also shapes the long history of our climate.",
+   "queries": [
+    "Milankovitch cycles",
+    "Ice age glacier",
+    "Earth obliquity",
+    "Glacier"
+   ],
+   "vqueries": [
+    "glacier",
+    "ice age",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Other worlds",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about other planets? Uranus is tilted by about ninety-eight degrees, so it basically rolls around the Sun on its side. Its poles get decades of continuous sunlight and then decades of darkness. Mars is tilted about twenty-five degrees, close to Earth's, so it has seasons too, each almost twice as long as ours because its year is longer. And Mercury, with almost no tilt, has almost no seasons at all. The same simple idea, an angle, decides whether a planet has a gentle year or an extreme one.",
+   "queries": [
+    "Uranus tilt",
+    "Mars seasons",
+    "Mercury planet",
+    "Planets of the solar system"
+   ],
+   "vqueries": [
+    "uranus",
+    "mars planet",
+    "solar system"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Why the cold arrives late",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If the solstice is the day with the least sunlight, why isn't it the coldest day? Because of something called seasonal lag. Oceans and land hold a huge amount of heat, and they take weeks to cool down. Water is especially slow, since it takes a lot of energy to change its temperature. So even though the energy coming in is at its lowest on the solstice, the ground and the sea are still releasing the heat they stored during summer. The coldest part of the northern winter usually arrives in January or even February. Your calendar says winter has just started, but the planet has been losing heat for months already. The same lag works in summer too, which is why the hottest days come after the longest day, not on it.",
+   "queries": [
+    "Frozen lake",
+    "Ocean waves winter",
+    "Snow field",
+    "Thermometer cold"
+   ],
+   "vqueries": [
+    "frozen lake",
+    "ocean waves",
+    "snow field"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What it means",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So when the shortest day arrives, here is what it really means for you. It is not the coldest day. The coldest weather usually comes weeks later, because land and oceans store heat and cool down slowly. It is also the day the long climb back begins. After the twenty-first, the days start getting longer in the north, a minute or two at a time. Winter is not Earth running away from the Sun. It is just Earth leaning away, and in a few months, the lean will reverse. And if you enjoyed this, watch the next video, because it goes much farther away from home.",
+   "queries": [
+    "Winter sunrise",
+    "Snow morning",
+    "Sun rising over hills",
+    "Frozen lake sunrise"
+   ],
+   "vqueries": [
+    "sunrise snow",
+    "winter morning",
+    "frozen lake"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Earth Is Closest to the Sun in Winter",
+   "text": "Earth is closest to the Sun in early January. In the middle of the northern winter. So why is it cold? Because distance is not the cause. The difference between closest and farthest is only about three percent. Half the planet has summer while the other half has snow. The real reason is a tilt of about twenty-three and a half degrees. And that is why winter",
+   "source_segs": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "Earth is closest to the Sun in January. Winter comes from tilt, not distance.",
+   "hashtags": [
+    "#shorts",
+    "#winter",
+    "#space",
+    "#earth"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Shortest Day Is Not the Earliest Sunset",
+   "text": "The shortest day of the year does not have the earliest sunset. In many places, the earliest sunset comes roughly ten days before the solstice. The latest sunrise comes days after it. The reason is that a solar day is not exactly twenty-four hours all year, because our orbit is not a perfect circle. So the clock and the Sun slowly drift apart. And that is why the solstice",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Earliest sunset and shortest day are not the same day.",
+   "hashtags": [
+    "#shorts",
+    "#solstice",
+    "#astronomy",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "This Tomb Is Lit Once a Year",
+   "text": "In Ireland, there is a tomb older than Stonehenge. Above its entrance is a small opening. On the winter solstice, a beam of sunlight comes through it, travels down a passage nearly twenty meters long, and lights the chamber. It lasts only a few minutes. And the builders planned it about five thousand years ago. It still works today. And that is why this tomb",
+   "source_segs": [
+    "s09",
+    "s08"
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "desc_line": "Newgrange is lit by the winter solstice sunrise.",
+   "hashtags": [
+    "#shorts",
+    "#newgrange",
+    "#history",
+    "#ancient"
+   ]
+  }
+ ]
+}
