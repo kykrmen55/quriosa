@@ -38,7 +38,8 @@ today's 2 fresh episodes are done.
      for free – use concrete b-roll: "server room", "rocket launch", "storm clouds timelapse", "stock market screen").
    - Playlists: tech/ai → "Tech & AI", science/space → "Science & Space", internet/weird/records → "Viral & Weird",
      nature-event → "Planet Earth Events", business → "Money & Companies".
-5. Mondays also: a 5-line Czech report to Telegram based on `channels/buzzwise/state/stats_latest.json`.
+5. Mondays also: a short Czech report to Telegram based on `channels/buzzwise/state/stats_latest.json` (what worked,
+   what didn't, what changes next week, subscribers).
 6. Commit `channels/buzzwise/`, `git push` (on rejection `git pull --rebase`).
-7. Telegram: `python engine/notify.py "📰 Buzzwise – dnešní témata: <title 1> · <title 2>. Výroba začne v 9:05, videa vyjdou dnes odpoledne a večer, Shorts během dne."`
-   Your turn ends only after this message. Never print or commit secrets.
+7. No routine Telegram message – follow the Telegram policy in RUNBOOK.md (top): only the Monday report or one plain
+   Czech sentence when something is really wrong. Never print or commit secrets.

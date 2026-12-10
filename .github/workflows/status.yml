@@ -1,0 +1,17 @@
+name: Evening status → Telegram
+on:
+  schedule:
+    - cron: "0 19 * * *"      # 20:00 Prague (winter time)
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send one status line
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python engine/daily_status.py

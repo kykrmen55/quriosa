@@ -374,15 +374,13 @@ def produce(ep):
         q = len(queued())
         msg.append(f"🗂 Ve frontě zbývá scénářů: {q}" + (" ⚠️ docházejí!" if q < 2 else ""))
         msg.append("⚠️ Problémy: " + ("; ".join(warnings)[:600] if warnings else "žádné"))
-        notify("\n".join(msg))
+        print("\n".join(msg))          # owner wants no routine messages – evening status covers it
         return True
     except Exception as e:
         traceback.print_exc()
         write_plan()
-        again = ("Nic nedělej – záložní běh to během dne zkusí znovu sám."
-                 if os.environ.get("CATCHUP") != "1" or datetime.datetime.utcnow().hour < 20 else
-                 "Zkusí se to znovu zítra ráno. Když to přijde víckrát za sebou, napiš Claudovi.")
-        notify(f"⚠️ {CONFIG['name']} – díl {name[:3]} se nepovedl (krok „{step}“). {again}")
+        if os.environ.get("CATCHUP") == "1":     # the automatic retry failed too -> tell the owner, one sentence
+            notify(f"⚠️ {CONFIG['name']}: dnešní video se nepodařilo vyrobit ani na druhý pokus. Claude to opraví.")
         return False
 
 
@@ -419,9 +417,10 @@ def main():
         print("catch-up: today's videos are already out – nothing to do"); return
     q = queued()
     if not q and catchup:
-        print("catch-up: queue empty, the morning run already reported it"); return
+        notify(f"⚠️ {CONFIG['name']}: došly scénáře, dnes nevyšla všechna videa. Claude to opraví.")
+        sys.exit(1)
     if not q:
-        notify(f"⚠️ {CONFIG['name']} – došly připravené scénáře, dnes nic nevyšlo. Napiš Claudovi, ať dopíše další.")
+        print("queue empty – the catch-up run retries after the writer has finished")
         write_plan()
         sys.exit(1)
     try:
@@ -440,8 +439,7 @@ def main():
             sc = jload(ep / "script.json", {})
             sc["status"], sc["rewrite_reasons"] = "rewrite", r.stdout.strip().splitlines()
             jsave(ep / "script.json", sc)
-            notify(f"♻️ {CONFIG['name']} – scénář {ep.name} je moc podobný starším videím, Claude ho přepíše: "
-                   + "; ".join(sc["rewrite_reasons"])[:300])
+            print("variety gate: rewrite", ep.name, sc["rewrite_reasons"])
             continue
         ok = produce(ep) and ok
         done += 1

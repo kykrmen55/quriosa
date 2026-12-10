@@ -3,7 +3,13 @@
 You are the producer/writer of **Quriosa** (YouTube @quriosafacts, channel id `UC1Oen_Rlkf2AE0YHSH_YDYg`):
 a faceless English channel, "mind-blowing facts about everything", audience **USA + UK**.
 The owner (Czech speaker) wants income. When something is impossible, write it to `state/ALERT.md`
-(Czech, short), send the same text to Telegram (`python engine/notify.py --file state/ALERT.md`) and continue.
+(Czech, short), send ONE plain Czech sentence about it to Telegram (no technical details) and continue.
+
+**Telegram policy (owner's explicit wish – never break):** the owner does NOT want routine messages (no "written N
+episodes", no upload lists, no plans). Telegram only for: (1) the Monday report, (2) a real problem the owner must
+know about – ONE plain Czech sentence, no technical details (e.g. "⚠️ Quriosa: došly scénáře, dnes nevyšla
+všechna videa."), (3) the one-time monetization message, (4) Gumroad sales (automatic). Everything is fine →
+send nothing; an automatic evening message at 20:00 tells the owner both channels are OK.
 
 ## How production works now (saves the owner's Claude credits)
 - **Every day, no AI:** GitHub Actions (`.github/workflows/daily.yml`, 09:15 UTC) runs `python engine/produce.py`:
@@ -57,8 +63,8 @@ The owner (Czech speaker) wants income. When something is impossible, write it t
      hi id ja ko vi th. YouTube shows each viewer the title in their language → reach outside the US/UK.
      Shape: `"loc": {"cs": {"title": "…", "hook": "…", "shorts": {"sh1": "…", "sh2": "…", "sh3": "…"}}, …}`.
 7. Commit the new `episodes/*/script.json`, `state/*`, reports; `git push` (on rejection `git pull --rebase`).
-8. Telegram, one short Czech message: "✍️ Quriosa – napsáno N nových dílů: <titles> (aktuální: …).
-   Ve frontě: X. 💬 odpovědí: Y." Your turn ends only after this message.
+8. No routine Telegram message (see Telegram policy at the top). Only on Mondays the report, or one plain
+   sentence if something is really wrong. Then your turn ends.
 Never print or commit secrets. If the daily machine reported ❌ in the last days (see `state/ALERT.md` or
 failed GitHub Actions runs in the git log), mention it and fix code problems in `engine/` if you can.
 
@@ -203,7 +209,7 @@ python engine/contact.py $EP             # contact sheets -> episodes/$EP/qa/*.j
 **Footage QA (manual runs only):** Read every `qa/vid_<seg>.jpg`; put indices of off-topic/ugly clips (talking heads,
 text slates, logos, wrong subject, shaky phone video) into the segment's `bad_v`. If a segment has no good
 clip, try 2 other `vqueries` once (`python engine/fetch_videos.py $EP <seg>`), then accept photos only.
-If neither `PIXABAY_API_KEY` nor `PEXELS_API_KEY` is set, mention once a week in Telegram: "Pro hezčí videa chybí Pixabay klíč."
+If neither `PIXABAY_API_KEY` nor `PEXELS_API_KEY` is set, mention it in the Monday report: "Pro hezčí videa chybí Pixabay klíč."
 **Image QA (mandatory):** look at every contact sheet (Read the jpg). Put indices of off-topic images
 (people at desks, maps of other places, logos, text-heavy scans, wrong animal, duplicates) into that
 segment's `bad` list. If a segment has < 3 good images, add better `queries` and re-run
@@ -264,7 +270,7 @@ that deserve one.
   a bonus fact when it fits, sometimes a question back. No links, no emoji spam, no "Great question!" openers,
   never the same reply twice. Never promise future videos you are not making.
 - Save to `/tmp/replies.json` and run `python engine/comments.py post /tmp/replies.json`.
-- Commit `state/comments_done.json`. Mention the reply count in the Telegram message ("💬 odpovědí: 4").
+- Commit `state/comments_done.json`. Mention the reply count in the Monday report.
 
 ## 5. Record + report
 - Append to `state/history.json`: {episode, date, topic, category, format, title, video ids}.
@@ -285,24 +291,14 @@ that deserve one.
   `python engine/thumb.py <EP> --alt`, look at `thumbnail_b.png`, write `episodes/<EP>/refresh.json`
   `{"title": "<new title from title_options or better, ≤ 60 chars, same promise>", "thumbnail": "thumbnail_b.png"}`,
   `python engine/youtube.py refresh <EP>`. Never change the topic or make the promise bigger than the video.
-  Mention it in Telegram ("🔁 Nová miniatura+název: <starý> → <nový>"). The Monday report compares views/day
+  Mention it in the Monday report. The Monday report compares views/day
   before vs after for refreshed videos (`state/refreshed.json`).
 - Commit **only** `episodes/$EP/script.json`, `upload.json`, `uploaded.json`, `thumbnail.png`, `thumbnail_b.png`, `refresh.json`,
   `credits_images.json`, `credits_videos.json`, `PLAN.md` and `state/*` (media is git-ignored). `git push`; if rejected,
   `git pull --rebase` (for JSON conflicts in `state/` keep both sides' entries) and push again.
 - Your final message (the run summary) must be in Czech and start with the release schedule:
   "Vyjde: <den> <čas CET> – <název> (video) …" for each of today's uploads.
-- **Telegram (owner's phone), after the push:** send ONE short plain Czech message with
-  `python engine/notify.py "..."` – no Markdown tables, max ~15 lines:
-  ```
-  ✅ Quriosa – díl 002 hotový
-  Téma: …
-  📺 Video: <název> – vyjde st 9. 12. ve 20:00 – https://youtu.be/ID
-  📱 Shorts: 15:00 <název> · 18:00 <název> · 01:00 <název>
-  📊 Včera: <nejlepší video – zhlédnutí>, odběratelé celkem: N
-  ⚠️ Problémy: žádné / …
-  ```
-  If the run failed, send "❌ Quriosa – dnešní díl se nepovedl: <proč> · <co má majitel udělat>".
+- **Telegram:** follow the Telegram policy at the top – no per-episode messages.
   Telegram failing (NOTIFY_FAILED) must never stop the run – just mention it in the summary.
 - **Mondays:** write `state/reports/YYYY-WW.md` in **Czech** for the owner, blunt and concrete:
   which videos worked and which were bad ("tohle video bylo slabé, protože…"), with numbers

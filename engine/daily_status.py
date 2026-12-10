@@ -1,0 +1,60 @@
+"""Evening status for the owner (20:00 Prague): ONE short Czech message about both channels.
+
+    python engine/daily_status.py          -> sends "✅ Oba kanály jsou v pořádku a běží." or a plain list of problems
+
+A channel is OK when today's long videos went out (2 uploads with today's UTC date in uploads.json, or the
+publishing schedule for today is already filled) and at least one script is waiting in the queue.
+"""
+import datetime
+import json
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CHANNELS = {"quriosa": (ROOT / "state", ROOT / "episodes"),
+            "buzzwise": (ROOT / "channels/buzzwise/state", ROOT / "channels/buzzwise/episodes")}
+PER_DAY = int(os.environ.get("LONG_PER_DAY", "2"))
+
+
+def jload(p, d):
+    p = Path(p)
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else d
+
+
+def problems(name, state, eps):
+    out = []
+    cfg = jload(state / "channel.json", {})
+    if cfg.get("channel_id") == "PENDING":
+        return out
+    title = cfg.get("name", name.capitalize())
+    today = datetime.datetime.now(datetime.timezone.utc).date()
+    ups = [h for h in jload(state / "uploads.json", []) if h.get("key") == "main"]
+    made_today = sum(1 for h in ups if h.get("uploaded", "")[:10] == today.isoformat())
+    planned_ahead = sum(1 for h in ups if h.get("publishAt", "")[:10] >= today.isoformat())
+    if made_today < PER_DAY and planned_ahead < PER_DAY:
+        out.append(f"{title}: dnes nevyšla všechna videa (záložní běh to ještě večer zkusí).")
+    queue = 0
+    if eps.exists():
+        for d in eps.iterdir():
+            sc = jload(d / "script.json", None)
+            if sc and sc.get("status") in ("ready", "rewrite") and "main" not in jload(d / "uploaded.json", {}):
+                queue += 1
+    if queue == 0:
+        out.append(f"{title}: došly připravené scénáře.")
+    return out
+
+
+def main():
+    probs = []
+    for name, (state, eps) in CHANNELS.items():
+        probs += problems(name, state, eps)
+    msg = "✅ Oba kanály jsou v pořádku a běží." if not probs else "⚠️ Něco není v pořádku:\n" + "\n".join(probs)
+    print(msg)
+    if "--dry" not in sys.argv:
+        subprocess.run([sys.executable, str(ROOT / "engine/notify.py"), msg], cwd=ROOT)
+
+
+if __name__ == "__main__":
+    main()
