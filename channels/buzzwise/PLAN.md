@@ -1,6 +1,6 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **čt 10. 12. 17:00** – Amazon's Stair-Climbing Delivery Robots, Explained
+Další video vyjde: **pá 11. 12. 18:00** – NASA's New Telescope Just Took a 10-Billion-Pixel Photo
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |

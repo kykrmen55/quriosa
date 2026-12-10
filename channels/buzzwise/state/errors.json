@@ -1,0 +1,26 @@
+[
+ {
+  "time": "2026-12-10T16:10:03Z",
+  "channel": "buzzwise",
+  "episode": "001-ai-dwarf-planet",
+  "step": "miniatura",
+  "error": "engine/thumb.py exit 1",
+  "output_tail": [
+   "Traceback (most recent call last):",
+   "  File \"/home/runner/work/quriosa/quriosa/engine/thumb.py\", line 111, in <module>",
+   "    main()",
+   "  File \"/home/runner/work/quriosa/quriosa/engine/thumb.py\", line 65, in main",
+   "    im = cover(ep / img)",
+   "         ^^^^^^^^^^^^^^^",
+   "  File \"/home/runner/work/quriosa/quriosa/engine/thumb.py\", line 31, in cover",
+   "    im = Image.open(path).convert(\"RGB\")",
+   "         ^^^^^^^^^^^^^^^^",
+   "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py\", line 3654, in open",
+   "    fp = builtins.open(filename, \"rb\")",
+   "         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/quriosa/quriosa/channels/buzzwise/episodes/001-ai-dwarf-planet/img/s02/01.jpg'"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 348, in produce\n    run(\"engine/thumb.py\", name)\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 58, in run\n    raise RuntimeError(f\"{args[0]} {'timed out after %d s' % timeout if killed else 'exit %d' % p.returncode}\")\nRuntimeError: engine/thumb.py exit 1\n",
+  "fixed": false
+ }
+]
