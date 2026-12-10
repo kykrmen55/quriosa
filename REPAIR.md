@@ -19,7 +19,10 @@ For every unfixed error read `step`, `error`, `output_tail`, `traceback`:
 - **Hang / timeout** → find the slow call, add a timeout/budget, keep the video complete with fallbacks.
 - **External service down / rate limited** (Wikimedia, Pixabay, YouTube 5xx) → make the code tolerate it
   (retry with cap, fallback) if it doesn't already; otherwise nothing to fix – the next run retries.
-- **YouTube quota exceeded** → nothing to fix; leftovers upload in the next run (`retry_missing`).
+- **YouTube quota / upload limit** (`state/upload_limit.json` from today, "exceeded the number of videos") → not a
+  bug: rendered videos are cached and the next run uploads them. Nothing to fix, no Telegram message. If it happens
+  several days in a row, the channel is probably not phone-verified: tell the owner once "⚠️ Tohle musíš udělat ty:
+  ověř telefon na youtube.com/verify (kanál <name>) – YouTube pak dovolí nahrávat víc videí."
 - **Queue empty / no scripts** (`fronta scénářů`) → write the missing episodes now: Quriosa by RUNBOOK section W,
   Buzzwise by `channels/buzzwise/WRITER.md` (complete script.json, passing `engine/variety.py`).
 - **Script problem** (bad JSON, missing field, too short video) → fix that episode's `script.json`.

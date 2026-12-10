@@ -128,8 +128,12 @@ def upload(ep):
             vid = upload_one(y, f, m)
         except HttpError as e:
             print("UPLOAD_FAILED", key, e.resp.status, str(e)[:200], flush=True)
-            if "quota" in str(e).lower():
-                break          # daily quota used up: the rest is retried by the next run
+            if "quota" in str(e).lower() or "exceeded the number of videos" in str(e).lower() \
+                    or "uploadlimitexceeded" in str(e).lower():
+                # daily API quota or YouTube's per-channel upload limit: stop, the next run retries
+                jsave(STATE / "upload_limit.json", {"hit": datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z",
+                                                     "reason": str(e)[:200]})
+                break
             continue
         print("uploaded", key, f"https://youtu.be/{vid}", "publishAt", m.get("publishAt"), flush=True)
         if m.get("thumbnail") and (ep / m["thumbnail"]).exists():

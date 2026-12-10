@@ -58,6 +58,19 @@ def run(*args, timeout=5400):
         raise RuntimeError(f"{args[0]} {'timed out after %d s' % timeout if killed else 'exit %d' % p.returncode}")
 
 
+class UploadLimit(Exception):
+    pass
+
+
+def limit_active(hours=20):
+    """True if YouTube refused uploads (per-channel limit / quota) in the last `hours`."""
+    h = jload(STATE / "upload_limit.json", {}).get("hit")
+    if not h:
+        return False
+    t = datetime.datetime.fromisoformat(h.replace("Z", "+00:00"))
+    return datetime.datetime.now(datetime.timezone.utc) - t < datetime.timedelta(hours=hours)
+
+
 def log_error(ep_name, step, err):
     """Append a failure to state/errors.json (committed by the workflow) so the automatic repair run can fix it."""
     errs = jload(STATE / "errors.json", [])
@@ -324,28 +337,34 @@ def produce(ep):
     step = "start"
     warnings = []
     try:
-        step = "hlas (TTS)"
-        run("engine/tts.py", name)
-        step = "obrázky"
-        run("engine/fetch_images.py", name)
-        step = "videozáběry"
-        run("engine/fetch_videos.py", name)
-        step = "kontrola obrázků"
-        try:
-            run("engine/qa_media.py", name)
-        except Exception as e:
-            warnings.append(f"kontrola obrázků neproběhla: {e}")
-        step = "doporučená videa"
-        sc = json.loads((ep / "script.json").read_text(encoding="utf-8"))
-        sc["next_videos"] = pick_next_videos(ep, sc)
-        jsave(ep / "script.json", sc)
-        step = "střih hlavního videa"
-        run("engine/build.py", "main", name, timeout=14400)
-        for s in shorts:
-            step = f"střih {s['id']}"
-            run("engine/build.py", "short", s["id"], name)
-        step = "miniatura"
-        run("engine/thumb.py", name)
+        out = ep / "out"
+        resume = (out / "main.mp4").exists() and (ep / "thumbnail.png").exists() and \
+            all((out / f"short_{x['id']}.mp4").exists() for x in shorts)
+        if resume:
+            print("resume: rendered files kept from the previous run – only upload", flush=True)
+        if not resume:
+            step = "hlas (TTS)"
+            run("engine/tts.py", name)
+            step = "obrázky"
+            run("engine/fetch_images.py", name)
+            step = "videozáběry"
+            run("engine/fetch_videos.py", name)
+            step = "kontrola obrázků"
+            try:
+                run("engine/qa_media.py", name)
+            except Exception as e:
+                warnings.append(f"kontrola obrázků neproběhla: {e}")
+            step = "doporučená videa"
+            sc = json.loads((ep / "script.json").read_text(encoding="utf-8"))
+            sc["next_videos"] = pick_next_videos(ep, sc)
+            jsave(ep / "script.json", sc)
+            step = "střih hlavního videa"
+            run("engine/build.py", "main", name, timeout=14400)
+            for s in shorts:
+                step = f"střih {s['id']}"
+                run("engine/build.py", "short", s["id"], name)
+            step = "miniatura"
+            run("engine/thumb.py", name)
         step = "kontrola kvality"
         chk = subprocess.run([PY, "engine/check.py", name], cwd=ROOT, capture_output=True, text=True)
         print(chk.stdout)
@@ -372,6 +391,8 @@ def produce(ep):
         run("engine/youtube.py", "upload", name, timeout=7200)
         ids = jload(ep / "uploaded.json", {})
         if "main" not in ids:
+            if limit_active():
+                raise UploadLimit("YouTube upload limit")
             raise RuntimeError("hlavní video se nenahrálo")
         missing = [s["id"] for s in shorts if s["id"] not in ids]
         if missing:
@@ -405,6 +426,9 @@ def produce(ep):
         msg.append("⚠️ Problémy: " + ("; ".join(warnings)[:600] if warnings else "žádné"))
         print("\n".join(msg))          # owner wants no routine messages – evening status covers it
         return True
+    except UploadLimit:
+        print("YouTube upload limit reached – rendered files are kept, the next run uploads them", flush=True)
+        return False
     except Exception as e:
         traceback.print_exc()
         log_error(name, step, e)
@@ -462,6 +486,9 @@ def main():
     for ep in q:                      # 2 long videos (each with 3 Shorts) per run
         if done >= want:
             break
+        rendered = (ep / "out" / "main.mp4").exists()
+        if limit_active() and not rendered and done == 0 and any((d / "out" / "main.mp4").exists() for d in q):
+            continue          # upload limit on: first upload what is already rendered, don't render new ones
         if done and time.time() - started > 160 * 60:   # leave room before the 6 h job limit; catch-up run does the rest
             print("time limit near – next episode left for the catch-up run"); break
         r = subprocess.run([PY, "engine/variety.py", ep.name], cwd=ROOT, capture_output=True, text=True,

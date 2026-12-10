@@ -33,8 +33,11 @@ def problems(name, state, eps):
     ups = [h for h in jload(state / "uploads.json", []) if h.get("key") == "main"]
     made_today = sum(1 for h in ups if h.get("uploaded", "")[:10] == today.isoformat())
     planned_ahead = sum(1 for h in ups if h.get("publishAt", "")[:10] >= today.isoformat())
+    lim = jload(state / "upload_limit.json", {}).get("hit", "")
+    limit_today = lim[:10] == today.isoformat()
     if made_today < PER_DAY and planned_ahead < PER_DAY:
-        out.append(f"{title}: dnes nevyšla všechna videa (záložní běh to ještě večer zkusí).")
+        out.append(f"{title}: YouTube dnes omezil počet nahraných videí, zbytek se nahraje automaticky."
+                   if limit_today else f"{title}: dnes nevyšla všechna videa.")
     queue = 0
     if eps.exists():
         for d in eps.iterdir():
