@@ -223,14 +223,14 @@
  "outro_text": "THE LAST FOOTPRINTS",
  "next_videos": [
   {
-   "thumb": "../001-ocean/thumbnail.png",
-   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
-   "video_id": "JYzb9cdZnIk"
-  },
-  {
    "thumb": "../002-voyager/thumbnail.png",
    "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
    "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../003-geminids/thumbnail.png",
+   "title": "The Geminids Peak Soon (And They Come From a Rock)",
+   "video_id": "h2FC6GHnnPk"
   }
  ],
  "thumbnail": {
@@ -265,7 +265,9 @@
     "full moon night",
     "astronaut space"
    ],
-   "bad": [],
+   "bad": [
+    4
+   ],
    "sfx": [
     [
      "drone",
@@ -280,7 +282,10 @@
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    8
+   ]
   },
   {
    "id": "s02",
@@ -300,14 +305,32 @@
     "rocket launch",
     "launch fire"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    4,
+    8,
+    9,
+    11,
+    16,
+    19
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -327,14 +350,32 @@
     "rock sample",
     "mountain valley"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -354,14 +395,26 @@
     "space capsule",
     "moon crater"
    ],
-   "bad": [],
+   "bad": [
+    5,
+    11,
+    18,
+    19,
+    20,
+    21
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    4,
+    5,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -378,7 +431,9 @@
     "moon surface",
     "astronaut"
    ],
-   "bad": [],
+   "bad": [
+    6
+   ],
    "sfx": [
     [
      "whoosh",
@@ -386,7 +441,13 @@
     ]
    ],
    "music": "Mesmerize.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    0,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s06",
@@ -406,7 +467,11 @@
     "desert drive",
     "astronaut walking"
    ],
-   "bad": [],
+   "bad": [
+    12,
+    14,
+    17
+   ],
    "sfx": [
     [
      "whoosh",
@@ -433,7 +498,13 @@
     "lava",
     "orange sand"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    4,
+    8,
+    9,
+    12
+   ],
    "sfx": [
     [
      "whoosh",
@@ -460,7 +531,11 @@
     "volcano eruption",
     "moon"
    ],
-   "bad": [],
+   "bad": [
+    3,
+    9,
+    15
+   ],
    "sfx": [
     [
      "whoosh",
@@ -514,7 +589,11 @@
     "earth rotating",
     "planet earth"
    ],
-   "bad": [],
+   "bad": [
+    5,
+    9,
+    10
+   ],
    "sfx": [
     [
      "whoosh",

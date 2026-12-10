@@ -1,7 +1,7 @@
 # Plán vydávání – Quriosa
 
 Další video vyjde: **čt 10. 12. 17:00** – The Geminids Peak Soon (And They Come From a Rock)
-Připravených scénářů ve frontě: **3**
+Připravených scénářů ve frontě: **5**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -21,3 +21,5 @@ Připravených scénářů ve frontě: **3**
 | čt 10. 12. 23:00 | Video | Fish Alive Since the 1890s Found in a Montana River | https://youtu.be/kMIZYn8SIuw |
 | pá 11. 12. 01:00 | Short | Scientists Read This Fish's Ear Stone | https://youtu.be/yLuLpzOtohc |
 | pá 11. 12. 03:00 | Short | A Fish That Lives Three Times Longer Than Expected | https://youtu.be/BFtbFrSzBQM |
+| pá 11. 12. 13:00 | Short | Two Gorillas Beat an Electric Barrier Together | https://youtu.be/EpY-YBuMs2c |
+| pá 11. 12. 18:00 | Video | Two Gorillas Built a Living Ladder to Beat a Fence | https://youtu.be/VMtvPvzwagE |

@@ -1,6 +1,6 @@
 {
  "id": "005-gorilla-ladder",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical: Dec 2026 coverage of two zoo gorillas forming a living ladder to beat an electric barrier (Primates study); animal-intelligence angle with tool-use rundown; different category from fish/space.",
  "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
@@ -36,14 +36,14 @@
  "outro_text": "SMARTER THAN WE THOUGHT",
  "next_videos": [
   {
+   "thumb": "../004-blue-sucker/thumbnail.png",
+   "title": "Fish Alive Since the 1890s Found in a Montana River",
+   "video_id": "kMIZYn8SIuw"
+  },
+  {
    "thumb": "../001-ocean/thumbnail.png",
    "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
    "video_id": "JYzb9cdZnIk"
-  },
-  {
-   "thumb": "../002-voyager/thumbnail.png",
-   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
-   "video_id": "_2L8AOcb788"
   }
  ],
  "thumbnail": {
@@ -79,7 +79,9 @@
     "gorilla zoo",
     "gorilla family"
    ],
-   "bad": [],
+   "bad": [
+    1
+   ],
    "sfx": [
     [
      "drone",
@@ -94,7 +96,11 @@
      "end"
     ]
    ],
-   "music": "Heartwarming.mp3"
+   "music": "Heartwarming.mp3",
+   "bad_v": [
+    8,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -148,7 +154,13 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    1,
+    2,
+    6,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -175,7 +187,12 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    5,
+    8,
+    9
+   ]
   },
   {
    "id": "s05",
@@ -199,7 +216,10 @@
      "end"
     ]
    ],
-   "music": "Heartwarming.mp3"
+   "music": "Heartwarming.mp3",
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s06",
@@ -219,14 +239,28 @@
     "crow bird",
     "crow intelligence"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0,
+    8,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -253,7 +287,11 @@
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    1,
+    2
+   ]
   },
   {
    "id": "s08",
@@ -273,14 +311,20 @@
     "dolphin ocean",
     "sea sponge"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s09",
@@ -300,14 +344,22 @@
     "sea otter eating",
     "otter water"
    ],
-   "bad": [],
+   "bad": [
+    7,
+    8
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s10",
@@ -354,14 +406,27 @@
     "chimpanzee tool",
     "gombe"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    4,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s12",
@@ -388,7 +453,12 @@
      "end"
     ]
    ],
-   "music": "Dreamer.mp3"
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    2,
+    5,
+    7
+   ]
   },
   {
    "id": "s13",
@@ -408,14 +478,21 @@
     "scientist observation",
     "gorilla face"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s14",
@@ -435,14 +512,28 @@
     "laboratory",
     "gorilla zoo"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Hiding_Your_Reality.mp3"
+   "music": "Hiding_Your_Reality.mp3",
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s15",
@@ -469,7 +560,15 @@
      "end"
     ]
    ],
-   "music": "Heartwarming.mp3"
+   "music": "Heartwarming.mp3",
+   "bad_v": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   }
  ],
  "shorts": [
