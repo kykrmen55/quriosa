@@ -1,7 +1,7 @@
 # Plán vydávání – Buzzwise
 
 Další video vyjde: **pá 11. 12. 18:00** – NASA's New Telescope Just Took a 10-Billion-Pixel Photo
-Připravených scénářů ve frontě: **1**
+Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -15,3 +15,7 @@ Připravených scénářů ve frontě: **1**
 | pá 11. 12. 20:00 | Short | It Cancelled Out a Whole Star | https://youtu.be/Ej806rWva4w |
 | pá 11. 12. 22:00 | Short | AI Found a Dwarf Planet in Five Hours | https://youtu.be/TOoeSgSJvYI |
 | so 12. 12. 00:00 | Video | AI Found a Hidden Dwarf Planet in Five Hours | https://youtu.be/X8VRATv8qFQ |
+| so 12. 12. 14:00 | Short | A Six-Year Satellite Lasted Twenty-Seven | https://youtu.be/ccL1yT9PRMw |
+| so 12. 12. 16:00 | Video | NASA's Earth Watcher Just Went Silent After 27 Years | https://youtu.be/7PR1pABCFbM |
+| so 12. 12. 17:00 | Short | It Switched Itself Down to Survive | https://youtu.be/As81ueX4ORo |
+| so 12. 12. 19:00 | Short | Twenty-Seven Years of Earth, Free | https://youtu.be/amukTVGH13U |

@@ -1,13 +1,29 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "days": 28,
  "channel": {
-  "viewCount": "0",
+  "viewCount": "12",
   "subscriberCount": "0",
   "hiddenSubscriberCount": false,
   "videoCount": "4"
  },
  "videos": [
+  {
+   "video": "TOoeSgSJvYI",
+   "title": "AI Found a Dwarf Planet in Five Hours #shorts",
+   "privacy": "private",
+   "published": "2026-12-10T21:49:43Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "X8VRATv8qFQ",
+   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
+   "privacy": "private",
+   "published": "2026-12-10T21:49:35Z",
+   "duration": "PT11M18S",
+   "total_views": 0
+  },
   {
    "video": "0r0gsJ2nXZM",
    "title": "Amazon Won't Say How Well It Works #shorts",
@@ -22,7 +38,7 @@
    "privacy": "public",
    "published": "2026-12-10T16:00:28Z",
    "duration": "PT9M10S",
-   "total_views": 3
+   "total_views": 5
   },
   {
    "video": "ef4cbRb04hk",
@@ -30,7 +46,7 @@
    "privacy": "public",
    "published": "2026-12-10T15:00:34Z",
    "duration": "PT25S",
-   "total_views": 2
+   "total_views": 5
   },
   {
    "video": "emc2s9_ZZso",
@@ -38,7 +54,7 @@
    "privacy": "public",
    "published": "2026-12-10T13:00:02Z",
    "duration": "PT27S",
-   "total_views": 6
+   "total_views": 8
   },
   {
    "video": "Ej806rWva4w",

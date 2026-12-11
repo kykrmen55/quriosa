@@ -1,6 +1,6 @@
 {
  "id": "004-terra-satellite-ends",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Science/Earth story of Dec 1-9, 2026: NASA's Terra satellite ended science data collection on December 1 after ~27 years; verified via NASA Science (Nov 17) and NASA Earthdata alert",
  "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
@@ -214,7 +214,18 @@
  "style": "clean",
  "grade": "neutral",
  "outro_text": "THE DATA STAYS",
- "next_videos": [],
+ "next_videos": [
+  {
+   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
+   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
+   "video_id": "X8VRATv8qFQ"
+  },
+  {
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
+  }
+ ],
  "thumbnail": {
   "image": "img/s01/01.jpg",
   "headline": "27 YEARS. DONE.",
@@ -247,7 +258,21 @@
     "earth rotating night"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    4,
+    5,
+    8,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
    "music": "Long_Road_Ahead.mp3"
   },
   {
@@ -270,7 +295,28 @@
     "earth from space"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    18
+   ],
+   "bad_v": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "s03",
@@ -292,7 +338,19 @@
     "stars timelapse"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14
+   ]
   },
   {
    "id": "s04",
@@ -314,8 +372,14 @@
     "scientist laboratory"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Inspired.mp3"
+   "bad": [
+    8
+   ],
+   "music": "Inspired.mp3",
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s05",
@@ -355,7 +419,17 @@
     "sunrise earth"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    2,
+    3,
+    4,
+    7,
+    9,
+    12
+   ],
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s07",
@@ -377,7 +451,14 @@
     "sea ice arctic"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    4,
+    5
+   ],
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s08",
@@ -423,7 +504,12 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s10",

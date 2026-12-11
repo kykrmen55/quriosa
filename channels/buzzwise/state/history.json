@@ -55,5 +55,20 @@
    "sh1": "TOoeSgSJvYI"
   },
   "why": "Biggest science/AI story of December 8-9, 2026 (TESS TNO-2); verified via Scientific American and multiple outlets"
+ },
+ {
+  "episode": "004-terra-satellite-ends",
+  "date": "2026-12-11",
+  "topic": "NASA's Terra Earth-observing satellite stopped collecting science data on December 1, 2026 after almost 27 years",
+  "category": "science",
+  "format": "story",
+  "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+  "video_ids": {
+   "main": "7PR1pABCFbM",
+   "sh1": "ccL1yT9PRMw",
+   "sh2": "As81ueX4ORo",
+   "sh3": "amukTVGH13U"
+  },
+  "why": "Science/Earth story of Dec 1-9, 2026: NASA's Terra satellite ended science data collection on December 1 after ~27 years; verified via NASA Science (Nov 17) and NASA Earthdata alert"
  }
 ]
