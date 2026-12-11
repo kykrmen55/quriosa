@@ -213,11 +213,33 @@ def make_shots(tl, total, shot_len=3.3):
     return shots
 
 
+_dur = {}
+
+
+def clip_dur(path):
+    """Clip length in seconds (cached); 0 when ffprobe cannot read it."""
+    k = str(path)
+    if k not in _dur:
+        try:
+            r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", k],
+                               capture_output=True, text=True, timeout=30)
+            _dur[k] = float(r.stdout.strip() or 0)
+        except Exception:
+            _dur[k] = 0.0
+    return _dur[k]
+
+
 class ClipReader:
     """Streams frames of one footage clip (cover-scaled to W x H) for the shot being rendered.
     Holds the last frame if the clip is shorter than the shot."""
     def __init__(self):
         self.key, self.p, self.last, self.fi = None, None, None, 0
+
+    @staticmethod
+    def seek(sh, want):
+        ss = sh["off"] + want / FPS
+        d = clip_dur(sh["img"])
+        return ss % d if d > 0.5 else 0.0      # -ss beyond the end of a looped clip yields no frames at all
 
     def close(self):
         if self.p:
@@ -233,7 +255,7 @@ class ClipReader:
             vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
             if sh["mirror"]:
                 vf += ",hflip"
-            self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", f"{sh['off'] + want / FPS:.3f}",
+            self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", f"{self.seek(sh, want):.3f}",
                                        "-stream_loop", "-1", "-i", str(sh["img"]), "-vf", vf, "-r", str(FPS),
                                        "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         n = W * H * 3
@@ -244,7 +266,7 @@ class ClipReader:
             self.last = buf
             self.fi += 1
         if self.last is None:
-            return Image.new("RGB", (W, H), (8, 12, 22))
+            return None       # unreadable clip: the caller shows a still picture instead of a dark frame
         im = Image.frombuffer("RGB", (W, H), self.last)
         if punch:   # quick zoom-punch on every cut (Shorts)
             p = (t - sh["a"]) / 0.25
@@ -566,6 +588,7 @@ def render_range(args):
                            "-crf", "18", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
     si, ci = 0, 0
     reader = ClipReader()
+    stills = [efile(it["file"]) for k in sorted(EP.cred) for it in EP.cred[k] if efile(it["file"]).exists()]
     for fi in range(f0, f1):
         t = fi / FPS
         while si < len(shots) - 1 and t >= shots[si]["b"]:
@@ -574,6 +597,12 @@ def render_range(args):
             si -= 1
         if shots[si].get("kind") == "v":
             fr = reader.frame(shots[si], t, W, H, punch=(mode != "main"))
+            if fr is None:
+                alt = [f for f in stills if f is not None]
+                if alt:
+                    fr = shot_frame(dict(shots[si], kind="i", img=alt[si % len(alt)], off=0), t, W, H)
+                else:
+                    fr = Image.new("RGB", (W, H), (8, 12, 22))
         else:
             fr = shot_frame(shots[si], t, W, H)
         hv = hud_at(tl, t) if mode == "main" else 0
