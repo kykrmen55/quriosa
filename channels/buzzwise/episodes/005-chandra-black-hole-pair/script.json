@@ -1,0 +1,606 @@
+{
+ "id": "005-chandra-black-hole-pair",
+ "status": "ready",
+ "news": true,
+ "why": "NASA Dec 9, 2026 release: Chandra confirms tightest pair of supermassive black holes in the young universe; top space story of the day",
+ "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+ "title_options": [
+  "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+  "Two Giant Black Holes, Only 570 Light-Years Apart",
+  "How a Galaxy Became a Magnifying Glass for Black Holes"
+ ],
+ "topic": "NASA Chandra confirms two supermassive black holes 570 light-years apart in MG B2016+112 when the universe was about 2 billion years old",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "NASA potvrdila nejtěsnější dvojici černých děr v raném vesmíru",
+   "hook": "Dvě obří černé díry jsou od sebe jen 570 světelných let. Jak je Chandra a gravitační čočka rozlišily?",
+   "shorts": {
+    "sh1": "Dvě obří černé díry blízko sebe",
+    "sh2": "Gravitační čočka jim odhalila tajemství",
+    "sh3": "Spojí se za dvě miliardy let"
+   }
+  },
+  "sk": {
+   "title": "NASA potvrdila najtesnejšiu dvojicu čiernych dier v ranom vesmíre",
+   "hook": "Dve obrie čierne diery sú od seba len 570 svetelných rokov. Ako ich Chandra rozlíšila?",
+   "shorts": {
+    "sh1": "Dve obrie čierne diery blízko seba",
+    "sh2": "Gravitačná šošovka odhalila tajomstvo",
+    "sh3": "Splynú o dve miliardy rokov"
+   }
+  },
+  "pl": {
+   "title": "NASA potwierdza najciaśniejszą parę czarnych dziur we wczesnym wszechświecie",
+   "hook": "Dwie olbrzymie czarne dziury dzieli tylko 570 lat świetlnych. Jak Chandra je rozdzieliła?",
+   "shorts": {
+    "sh1": "Dwie olbrzymie czarne dziury tuż obok siebie",
+    "sh2": "Soczewka grawitacyjna ujawniła sekret",
+    "sh3": "Połączą się za dwa miliardy lat"
+   }
+  },
+  "de": {
+   "title": "NASA bestätigt das engste Schwarze-Loch-Paar im jungen Universum",
+   "hook": "Zwei riesige Schwarze Löcher, nur 570 Lichtjahre voneinander entfernt. Wie Chandra sie trennte.",
+   "shorts": {
+    "sh1": "Zwei Riesen-Schwarze-Löcher ganz nah",
+    "sh2": "Eine Gravitationslinse verrät das Geheimnis",
+    "sh3": "Sie verschmelzen in zwei Milliarden Jahren"
+   }
+  },
+  "fr": {
+   "title": "La NASA confirme le duo de trous noirs le plus serré de l'Univers jeune",
+   "hook": "Deux trous noirs géants à seulement 570 années-lumière l'un de l'autre. Comment Chandra les a séparés.",
+   "shorts": {
+    "sh1": "Deux trous noirs géants très proches",
+    "sh2": "Une lentille gravitationnelle révèle le secret",
+    "sh3": "Fusion dans deux milliards d'années"
+   }
+  },
+  "es": {
+   "title": "La NASA confirma la pareja de agujeros negros más cercana del universo joven",
+   "hook": "Dos agujeros negros gigantes a solo 570 años luz. Así los separó Chandra.",
+   "shorts": {
+    "sh1": "Dos agujeros negros gigantes muy juntos",
+    "sh2": "Una lente gravitacional lo reveló",
+    "sh3": "Se fusionarán en dos mil millones de años"
+   }
+  },
+  "pt": {
+   "title": "NASA confirma o par de buracos negros mais próximo do universo jovem",
+   "hook": "Dois buracos negros gigantes a apenas 570 anos-luz. Como o Chandra os separou.",
+   "shorts": {
+    "sh1": "Dois buracos negros gigantes bem juntos",
+    "sh2": "Uma lente gravitacional revelou o segredo",
+    "sh3": "Vão se fundir em dois bilhões de anos"
+   }
+  },
+  "it": {
+   "title": "La NASA conferma la coppia di buchi neri più stretta dell'universo giovane",
+   "hook": "Due buchi neri giganti a soli 570 anni luce. Come Chandra li ha separati.",
+   "shorts": {
+    "sh1": "Due buchi neri giganti vicinissimi",
+    "sh2": "Una lente gravitazionale svela il segreto",
+    "sh3": "Si fonderanno tra due miliardi di anni"
+   }
+  },
+  "nl": {
+   "title": "NASA bevestigt het strakste zwarte-gatenpaar in het jonge heelal",
+   "hook": "Twee reusachtige zwarte gaten, slechts 570 lichtjaar uit elkaar. Zo splitste Chandra ze.",
+   "shorts": {
+    "sh1": "Twee reuzenzwarte gaten dicht bij elkaar",
+    "sh2": "Een zwaartekrachtlens onthulde het geheim",
+    "sh3": "Ze versmelten over twee miljard jaar"
+   }
+  },
+  "sv": {
+   "title": "NASA bekräftigar det tätaste paret svarta hål i det unga universum",
+   "hook": "Två gigantiska svarta hål, bara 570 ljusår isär. Så skilde Chandra dem åt.",
+   "shorts": {
+    "sh1": "Två jätteljusa svarta hål nära varandra",
+    "sh2": "En gravitationslins avslöjade hemligheten",
+    "sh3": "De smälter samman om två miljarder år"
+   }
+  },
+  "tr": {
+   "title": "NASA, genç evrendeki en yakın kara delik çiftini doğruladı",
+   "hook": "Aralarında yalnızca 570 ışık yılı olan iki dev kara delik. Chandra onları nasıl ayırdı?",
+   "shorts": {
+    "sh1": "Birbirine çok yakın iki dev kara delik",
+    "sh2": "Kütleçekim merceği sırrı açığa çıkardı",
+    "sh3": "İki milyar yıl sonra birleşecekler"
+   }
+  },
+  "ru": {
+   "title": "NASA подтвердило самую тесную пару чёрных дыр в юной Вселенной",
+   "hook": "Две гигантские чёрные дыры всего в 570 световых годах друг от друга. Как их разделил Chandra.",
+   "shorts": {
+    "sh1": "Две гигантские чёрные дыры совсем рядом",
+    "sh2": "Гравитационная линза раскрыла секрет",
+    "sh3": "Они сольются через два миллиарда лет"
+   }
+  },
+  "uk": {
+   "title": "NASA підтвердило найтіснішу пару чорних дір у молодому Всесвіті",
+   "hook": "Дві гігантські чорні діри лише за 570 світлових років одна від одної. Як їх розділив Chandra.",
+   "shorts": {
+    "sh1": "Дві гігантські чорні діри зовсім поруч",
+    "sh2": "Гравітаційна лінза розкрила таємницю",
+    "sh3": "Вони зіллються через два мільярди років"
+   }
+  },
+  "ar": {
+   "title": "ناسا تؤكد أقرب زوج من الثقوب السوداء في الكون الفتي",
+   "hook": "ثقبان أسودان عملاقان تفصلهما 570 سنة ضوئية فقط. كيف فصلهما تشاندرا؟",
+   "shorts": {
+    "sh1": "ثقبان أسودان عملاقان متجاوران",
+    "sh2": "عدسة الجاذبية كشفت السر",
+    "sh3": "سيندمجان بعد ملياري سنة"
+   }
+  },
+  "hi": {
+   "title": "नासा ने युवा ब्रह्मांड में ब्लैक होल की सबसे नज़दीकी जोड़ी की पुष्टि की",
+   "hook": "दो विशाल ब्लैक होल सिर्फ़ 570 प्रकाश-वर्ष दूर। चंद्रा ने उन्हें कैसे अलग किया।",
+   "shorts": {
+    "sh1": "दो विशाल ब्लैक होल बहुत पास",
+    "sh2": "गुरुत्वीय लेंस ने राज़ खोला",
+    "sh3": "दो अरब साल में विलय होगा"
+   }
+  },
+  "id": {
+   "title": "NASA Konfirmasi Pasangan Lubang Hitam Terdekat di Alam Semesta Muda",
+   "hook": "Dua lubang hitam raksasa hanya berjarak 570 tahun cahaya. Begini Chandra memisahkannya.",
+   "shorts": {
+    "sh1": "Dua lubang hitam raksasa berdekatan",
+    "sh2": "Lensa gravitasi ungkap rahasianya",
+    "sh3": "Bergabung dua miliar tahun lagi"
+   }
+  },
+  "ja": {
+   "title": "NASA、初期宇宙で最も近いブラックホール連星を確認",
+   "hook": "わずか570光年しか離れていない2つの巨大ブラックホール。チャンドラはどう見分けたのか。",
+   "shorts": {
+    "sh1": "巨大ブラックホールが並んでいた",
+    "sh2": "重力レンズが秘密を明かした",
+    "sh3": "20億年後に合体するかも"
+   }
+  },
+  "ko": {
+   "title": "NASA, 초기 우주에서 가장 가까운 블랙홀 쌍 확인",
+   "hook": "570광년 떨어진 거대 블랙홀 두 개. 찬드라는 어떻게 구분했을까.",
+   "shorts": {
+    "sh1": "거대 블랙홀 두 개가 나란히",
+    "sh2": "중력 렌즈가 비밀을 밝혔다",
+    "sh3": "20억 년 뒤 합쳐질 수도"
+   }
+  },
+  "vi": {
+   "title": "NASA xác nhận cặp hố đen gần nhau nhất trong vũ trụ sơ khai",
+   "hook": "Hai hố đen khổng lồ chỉ cách nhau 570 năm ánh sáng. Chandra đã tách chúng thế nào.",
+   "shorts": {
+    "sh1": "Hai hố đen khổng lồ ở rất gần nhau",
+    "sh2": "Thấu kính hấp dẫn tiết lộ bí mật",
+    "sh3": "Hai tỷ năm nữa chúng sẽ hợp nhất"
+   }
+  },
+  "th": {
+   "title": "NASA ยืนยันหลุมดำคู่ที่อยู่ใกล้กันที่สุดในเอกภพยุคแรก",
+   "hook": "หลุมดำยักษ์สองดวงห่างกันเพียง 570 ปีแสง จันทราแยกพวกมันได้อย่างไร",
+   "shorts": {
+    "sh1": "หลุมดำยักษ์สองดวงอยู่ใกล้กันมาก",
+    "sh2": "เลนส์ความโน้มถ่วงเผยความลับ",
+    "sh3": "อีกสองพันล้านปีจะรวมกัน"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 9, 2026, NASA announced that its Chandra X-ray Observatory confirmed two supermassive black holes only 570 light-years apart, seen when the universe was about two billion years old. Here is how a galaxy-sized lens made it possible, and what comes next.",
+  "tags": [
+   "black hole",
+   "NASA",
+   "Chandra",
+   "gravitational lensing",
+   "space news",
+   "supermassive black hole",
+   "quasar",
+   "astronomy",
+   "science news",
+   "universe"
+  ],
+  "playlist": "Science & Space",
+  "affiliate": []
+ },
+ "format": "scale",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "THE UNIVERSE HIDES IT BLURRED",
+ "next_videos": [
+  {
+   "thumb": "../004-terra-satellite-ends/thumbnail.png",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+   "video_id": "7PR1pABCFbM"
+  },
+  {
+   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
+   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
+   "video_id": "X8VRATv8qFQ"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "2 BLACK HOLES. 570 LY.",
+  "highlight": "570 LY",
+  "badge": "NASA",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Five hundred and seventy light-years. That is the gap between two giant black holes that NASA's Chandra X-ray Observatory has now confirmed, and it is the tightest confirmed pair ever seen that far back in time. NASA announced the result on December ninth. These two are not in some neighbouring galaxy. We are seeing them as they were when the universe was only about two billion years old. And here is the strange part: no telescope, on Earth or in space, is sharp enough to split them apart on its own. Stay to the end, because the trick that made it possible is a cosmic magnifying glass, and it comes with a catch.",
+   "queries": [
+    "black hole",
+    "Chandra X-ray Observatory",
+    "galaxy merger",
+    "quasar"
+   ],
+   "vqueries": [
+    "galaxy space",
+    "black hole animation",
+    "stars nebula"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The system",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The system has a name that sounds like a licence plate: M G B twenty-oh-sixteen plus one-twelve. Astronomers already knew it held at least one supermassive black hole, the kind that sits at the heart of a galaxy and feeds on gas until it shines brighter than all of its stars together. Those glowing monsters are called quasars. This one is so far away that its light left it when the universe was a bit under two billion years old, and has been travelling ever since. So when you look at this system, you are not looking at today. You are looking at a snapshot from the universe's youth.",
+   "queries": [
+    "quasar",
+    "supermassive black hole",
+    "Hubble Space Telescope",
+    "galaxy"
+   ],
+   "vqueries": [
+    "quasar animation",
+    "deep space stars",
+    "galaxy rotating"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "How big is 570?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, is five hundred and seventy light-years close? Let us put it in scale. The nearest star to our Sun, Proxima Centauri, is about four point two light-years away. Five hundred and seventy is roughly one hundred and thirty-five times that gap. In kilometres, it is around five quadrillion. But set against a galaxy, it is tiny. Our Milky Way is about one hundred thousand light-years across, so this pair sits closer together than six tenths of one percent of that width. Two objects each weighing millions of suns, parked in what is, cosmically speaking, the same neighbourhood. That is the part astronomers care about.",
+   "queries": [
+    "Milky Way galaxy",
+    "Proxima Centauri",
+    "Andromeda galaxy",
+    "galaxy size"
+   ],
+   "vqueries": [
+    "milky way timelapse",
+    "night sky stars",
+    "galaxy"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Why it was hard",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why did it take so long to confirm? Because at this distance, two objects only five hundred and seventy light-years apart look like a single blurry dot. Imagine trying to read two separate headlight beams from a car that is thousands of kilometres away. The pair is simply too close together on the sky for any telescope to separate. Even the most powerful instruments we own cannot do it directly. In twenty twenty-one, a team led by Dan Schwartz at the Center for Astrophysics, Harvard and Smithsonian, used Chandra and spotted two X-ray sources. But there was a problem, and it kept the whole thing in doubt.",
+   "queries": [
+    "Chandra X-ray Observatory",
+    "telescope mirror",
+    "Center for Astrophysics",
+    "X-ray astronomy"
+   ],
+   "vqueries": [
+    "telescope observatory",
+    "space telescope",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The doubt",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The second X-ray source might not have been a black hole at all. It could have been a magnified jet, a beam of particles blasted out by the first black hole, that only looked like a separate object. That is a very reasonable explanation, and it is exactly what a careful scientist should worry about. A jet is not a second monster. It is just the first monster's exhaust pipe. So for years, the honest answer was: maybe two black holes, maybe one. The only way to settle it was to collect far more X-rays, and look at what kind of light the second source really was giving off.",
+   "queries": [
+    "relativistic jet",
+    "active galactic nucleus",
+    "X-ray jet",
+    "black hole jet"
+   ],
+   "vqueries": [
+    "black hole jet animation",
+    "space",
+    "nebula"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like your space news explained in plain English, subscribe, because we cover the biggest stories every single day.",
+   "queries": [
+    "galaxy",
+    "nebula"
+   ],
+   "vqueries": [
+    "stars",
+    "galaxy"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The magnifying glass",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is where the cosmic magnifying glass comes in. Between us and this system sits a huge galaxy. Its gravity bends and splits the light passing by, a trick predicted by Einstein called gravitational lensing. The result is that the distant system appears multiple times, stretched and brightened. Astronomers can use that stretching to separate things that would otherwise blur together. NASA says that without the lens, this pair could not be resolved at this distance, even with the most powerful telescopes. Nature handed us a free lens, as big as a galaxy, and astronomers simply had to point at it.",
+   "queries": [
+    "gravitational lensing",
+    "Einstein ring",
+    "galaxy cluster lensing",
+    "Hubble gravitational lens"
+   ],
+   "vqueries": [
+    "gravitational lensing animation",
+    "galaxy cluster",
+    "space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Three lights, two holes",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And that is why the Chandra picture shows three X-ray sources, but only two black holes. The light from one black hole is split by the lens into two detected spots. The other black hole gives the third. It sounds like a puzzle, and it is one. The new, much deeper Chandra data showed that the second object's X-rays cannot be explained as a jet. Instead, they need a second supermassive black hole, one wrapped in thick gas that hides most of its light. Hubble supplied infrared pictures, and a second team using the Very Large Telescope's MUSE instrument studied the same system in visible light.",
+   "queries": [
+    "Very Large Telescope",
+    "Chandra image lensed quasar",
+    "Hubble Space Telescope",
+    "MUSE spectrograph"
+   ],
+   "vqueries": [
+    "Very Large Telescope observatory",
+    "telescope dome night",
+    "stars"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "How heavy",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How heavy are these things? The visible-light measurements suggest each black hole has at least ten million times the mass of our Sun. Notice those three words: at least. NASA gives only a lower limit, so the real numbers could be larger. For comparison, the black hole at the centre of our own Milky Way weighs roughly four million suns. So each of these two is at least about two and a half times heavier than ours, and there are two of them, side by side. Both are still growing, feeding on gas as we watch, in a universe that was only getting started.",
+   "queries": [
+    "Sagittarius A*",
+    "Milky Way center",
+    "black hole mass",
+    "supermassive black hole"
+   ],
+   "vqueries": [
+    "milky way center",
+    "black hole accretion",
+    "space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "How they got so close",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How did two giants end up this near each other? The researchers' best explanation is a galactic collision. Two big galaxies, each with its own black hole, crashed together and merged. As the new, larger galaxy settled, the black holes sank toward its centre, dragged by the gravity of surrounding stars and gas. That slow tug pulled them closer. It is the same basic process that astronomers think builds the biggest black holes in the universe: mergers, again and again. But catching a pair this close, this early, is rare, and that is why this result matters.",
+   "queries": [
+    "galaxy collision",
+    "merging galaxies",
+    "Antennae Galaxies",
+    "colliding galaxies Hubble"
+   ],
+   "vqueries": [
+    "galaxy collision simulation",
+    "galaxies merging",
+    "space"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "The catch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the catch. The five hundred and seventy light-years is an apparent separation, measured on the sky through the lens. And these two are not yet gravitationally bound, locked together in an orbit. For that, NASA says they would need to be much closer, under about one hundred light-years. Researchers do not yet know whether the pull will keep drawing them together. If it does, they could one day spiral in, shake spacetime with gravitational waves, and merge into a single, even bigger black hole. NASA's estimate for that final merger is about two billion years from now. So no, this is not a collision to wait for.",
+   "queries": [
+    "gravitational waves",
+    "LIGO",
+    "black hole merger",
+    "spacetime"
+   ],
+   "vqueries": [
+    "gravitational waves animation",
+    "black hole merger",
+    "stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What happens next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what happens next? Lensed systems like this are rare, and astronomers want more of them. NASA says the Nancy Grace Roman Space Telescope, the Vera C. Rubin Observatory, Europe's Euclid mission and the future Square Kilometre Array are all expected to find many more. Pair those discoveries with Chandra's X-ray vision, and scientists could learn how common these close pairs really were. That matters, because it tells us how black holes grew so big so early. My take: one lucky lens gave us a single example. A hundred examples could change the textbook.",
+   "queries": [
+    "Nancy Grace Roman Space Telescope",
+    "Vera C. Rubin Observatory",
+    "Euclid space telescope",
+    "Square Kilometre Array"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "telescope observatory",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Why you should care",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Does any of this matter outside an observatory? In a way, yes. Black holes this size shape the galaxies around them. When they feed, they blast out energy that can heat gas and slow down the birth of new stars. So the way these two grow, and whether they merge, helps decide what their galaxy becomes. That is how a distant, blurry dot ends up explaining where galaxies like our own came from. There is also an honest open question here. Scientists still do not know how quickly black holes got so big so early, and every confirmed close pair is another clue to that mystery.",
+   "queries": [
+    "galaxy formation",
+    "star formation",
+    "galaxy cluster",
+    "Milky Way"
+   ],
+   "vqueries": [
+    "galaxy",
+    "nebula",
+    "stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The big picture",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the takeaway. For years, this was a maybe: one black hole, or two? A galaxy-sized lens, a patient X-ray telescope launched in nineteen ninety-nine, and two research teams turned it into a confident yes. And it reminds us that the universe still hides its biggest secrets in plain sight, just blurred. If you want another story about patient instruments watching our universe, watch the video about a NASA satellite that has just gone silent after twenty-seven years, or the one about AI spotting a hidden dwarf planet. They are right here on the end screen.",
+   "queries": [
+    "Chandra launch 1999",
+    "Space Shuttle Columbia Chandra",
+    "Chandra X-ray Observatory",
+    "night sky"
+   ],
+   "vqueries": [
+    "night sky stars",
+    "space telescope",
+    "galaxy"
+   ],
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Two Black Holes, One Cosmic Lens",
+   "text": "Two monster black holes sit just five hundred and seventy light-years apart. That is closer than any confirmed pair this early in the universe. No telescope can split them alone, so astronomers used a whole galaxy as a magnifying glass. Its gravity bends the light and stretches the image. That is how Chandra finally saw two, not one. And it only worked because nature built the lens that",
+   "source_segs": [
+    "s01",
+    "s07"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "A galaxy-sized lens split two giant black holes.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#blackhole",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Each One Outweighs Our Black Hole",
+   "text": "The black hole in the middle of our galaxy weighs about four million suns. These two are each at least ten million. That makes each one over twice as heavy as ours, and there are two of them, sitting side by side. NASA only gives a minimum, so the real weight could be higher. And they are still eating gas right now. Which brings us back to how this hole in the middle of our galaxy weighs",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Ether_Vox.mp3",
+   "desc_line": "Two black holes, each heavier than ours.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#blackhole",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "They Will Merge in Two Billion Years",
+   "text": "These two giant black holes are not locked together yet. They would need to be under one hundred light-years apart. If gravity keeps pulling them in, they could spiral together and shake spacetime with gravitational waves. NASA's estimate is about two billion years from now. So there is no rush. But that is the story of how the biggest black holes grow, one merger after another, and it starts with two",
+   "source_segs": [
+    "s10",
+    "s11"
+   ],
+   "music": "Deep_Haze.mp3",
+   "desc_line": "A future black hole merger, two billion years away.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#gravitationalwaves",
+    "#nasa"
+   ]
+  }
+ ]
+}

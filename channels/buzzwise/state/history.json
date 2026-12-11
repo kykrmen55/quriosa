@@ -70,5 +70,21 @@
    "sh3": "amukTVGH13U"
   },
   "why": "Science/Earth story of Dec 1-9, 2026: NASA's Terra satellite ended science data collection on December 1 after ~27 years; verified via NASA Science (Nov 17) and NASA Earthdata alert"
+ },
+ {
+  "episode": "005-chandra-black-hole-pair",
+  "date": "2026-12-11",
+  "topic": "Chandra confirms tightest supermassive black hole pair in young universe",
+  "category": "space",
+  "format": "scale",
+  "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen"
+ },
+ {
+  "episode": "006-europa-clipper-earth",
+  "date": "2026-12-11",
+  "topic": "Europa Clipper Earth flyby images and Palomar photo",
+  "category": "space",
+  "format": "how-it-works",
+  "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back"
  }
 ]

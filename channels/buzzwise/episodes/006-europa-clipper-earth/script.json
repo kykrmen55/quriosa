@@ -1,0 +1,613 @@
+{
+ "id": "006-europa-clipper-earth",
+ "status": "ready",
+ "news": true,
+ "why": "NASA Dec 9, 2026 releases: Europa Clipper Earth flyby images (Dec 3) and Palomar photo of the spacecraft; top space story of the day",
+ "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+ "title_options": [
+  "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+  "Earth in Heat: What Europa Clipper Saw",
+  "A Spacecraft Looked Back at Earth"
+ ],
+ "topic": "NASA Europa Clipper Earth gravity-assist flyby on Dec 3, 2026, infrared and crescent Earth images, and Palomar Hale Telescope photo of the spacecraft",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Sonda NASA vyfotila Zemi cestou k Jupiteru",
+   "hook": "Europa Clipper proletěla kolem Země a poslala dva snímky. Pak ji nafotili i ze země.",
+   "shorts": {
+    "sh1": "Země v teple, ne ve světle",
+    "sh2": "Sonda se ohlédla zpátky",
+    "sh3": "Vyfotili ji z Palomaru"
+   }
+  },
+  "sk": {
+   "title": "Sonda NASA odfotila Zem na ceste k Jupiteru",
+   "hook": "Europa Clipper preletela okolo Zeme a poslala dva snímky. Potom ju odfotili aj zo Zeme.",
+   "shorts": {
+    "sh1": "Zem v teple, nie v svetle",
+    "sh2": "Sonda sa obzrela späť",
+    "sh3": "Odfotili ju z Palomaru"
+   }
+  },
+  "pl": {
+   "title": "Sonda NASA sfotografowała Ziemię w drodze do Jowisza",
+   "hook": "Europa Clipper minęła Ziemię i wysłała dwa zdjęcia. Potem sfotografowano ją z Ziemi.",
+   "shorts": {
+    "sh1": "Ziemia w cieple, nie w świetle",
+    "sh2": "Sonda obejrzała się za siebie",
+    "sh3": "Złapana teleskopem z Palomaru"
+   }
+  },
+  "de": {
+   "title": "NASA-Sonde fotografiert die Erde auf dem Weg zum Jupiter",
+   "hook": "Europa Clipper flog an der Erde vorbei und schickte zwei Bilder. Danach wurde sie vom Boden aus fotografiert.",
+   "shorts": {
+    "sh1": "Die Erde in Wärme statt Licht",
+    "sh2": "Die Sonde schaut zurück",
+    "sh3": "Vom Palomar aus erwischt"
+   }
+  },
+  "fr": {
+   "title": "Une sonde de la NASA photographie la Terre en route vers Jupiter",
+   "hook": "Europa Clipper a survolé la Terre et envoyé deux images. Puis elle a été photographiée depuis le sol.",
+   "shorts": {
+    "sh1": "La Terre en chaleur, pas en lumière",
+    "sh2": "La sonde se retourne",
+    "sh3": "Photographiée depuis Palomar"
+   }
+  },
+  "es": {
+   "title": "Una sonda de la NASA fotografía la Tierra rumbo a Júpiter",
+   "hook": "Europa Clipper pasó junto a la Tierra y envió dos imágenes. Luego la fotografiaron desde el suelo.",
+   "shorts": {
+    "sh1": "La Tierra en calor, no en luz",
+    "sh2": "La sonda mira atrás",
+    "sh3": "La captaron desde Palomar"
+   }
+  },
+  "pt": {
+   "title": "Sonda da NASA fotografa a Terra a caminho de Júpiter",
+   "hook": "A Europa Clipper passou pela Terra e enviou duas imagens. Depois foi fotografada do solo.",
+   "shorts": {
+    "sh1": "A Terra em calor, não em luz",
+    "sh2": "A sonda olhou para trás",
+    "sh3": "Flagrada de Palomar"
+   }
+  },
+  "it": {
+   "title": "Una sonda NASA fotografa la Terra verso Giove",
+   "hook": "Europa Clipper ha sorvolato la Terra e inviato due immagini. Poi è stata fotografata da terra.",
+   "shorts": {
+    "sh1": "La Terra nel calore, non nella luce",
+    "sh2": "La sonda si è voltata",
+    "sh3": "Fotografata da Palomar"
+   }
+  },
+  "nl": {
+   "title": "NASA-sonde fotografeert de aarde op weg naar Jupiter",
+   "hook": "Europa Clipper vloog langs de aarde en stuurde twee beelden. Daarna werd de sonde vanaf de grond gefotografeerd.",
+   "shorts": {
+    "sh1": "De aarde in warmte, niet in licht",
+    "sh2": "De sonde keek terug",
+    "sh3": "Gefotografeerd vanaf Palomar"
+   }
+  },
+  "sv": {
+   "title": "NASA-sond fotograferar jorden på väg mot Jupiter",
+   "hook": "Europa Clipper svepte förbi jorden och skickade två bilder. Sedan fotograferades den från marken.",
+   "shorts": {
+    "sh1": "Jorden i värme, inte i ljus",
+    "sh2": "Sonden såg tillbaka",
+    "sh3": "Fångad från Palomar"
+   }
+  },
+  "tr": {
+   "title": "NASA sondası Jüpiter yolunda Dünya'yı fotoğrafladı",
+   "hook": "Europa Clipper Dünya'nın yanından geçti ve iki görüntü gönderdi. Sonra yerden de fotoğraflandı.",
+   "shorts": {
+    "sh1": "Dünya ışıkta değil sıcaklıkta",
+    "sh2": "Sonda geriye baktı",
+    "sh3": "Palomar'dan yakalandı"
+   }
+  },
+  "ru": {
+   "title": "Зонд NASA сфотографировал Землю по пути к Юпитеру",
+   "hook": "Europa Clipper пролетел мимо Земли и прислал два снимка. Потом его сфотографировали с Земли.",
+   "shorts": {
+    "sh1": "Земля в тепле, а не в свете",
+    "sh2": "Зонд оглянулся назад",
+    "sh3": "Пойман с Паломара"
+   }
+  },
+  "uk": {
+   "title": "Зонд NASA сфотографував Землю дорогою до Юпітера",
+   "hook": "Europa Clipper пролетів повз Землю й надіслав два знімки. Потім його сфотографували із Землі.",
+   "shorts": {
+    "sh1": "Земля в теплі, а не в світлі",
+    "sh2": "Зонд озирнувся назад",
+    "sh3": "Упійманий з Паломара"
+   }
+  },
+  "ar": {
+   "title": "مسبار ناسا يصوّر الأرض في طريقه إلى المشتري",
+   "hook": "مرّ أوروبا كليبر قرب الأرض وأرسل صورتين ثم صُوّر من الأرض.",
+   "shorts": {
+    "sh1": "الأرض بالحرارة لا بالضوء",
+    "sh2": "المسبار نظر إلى الوراء",
+    "sh3": "التقطوه من بالومار"
+   }
+  },
+  "hi": {
+   "title": "नासा के यान ने बृहस्पति के रास्ते में पृथ्वी की तस्वीर ली",
+   "hook": "यूरोपा क्लिपर पृथ्वी के पास से गुज़रा और दो तस्वीरें भेजीं। फिर उसे ज़मीन से भी खींचा गया।",
+   "shorts": {
+    "sh1": "पृथ्वी गर्मी में, रोशनी में नहीं",
+    "sh2": "यान ने पीछे मुड़कर देखा",
+    "sh3": "पालोमर से पकड़ा गया"
+   }
+  },
+  "id": {
+   "title": "Wahana NASA Memotret Bumi Menuju Jupiter",
+   "hook": "Europa Clipper melintas dekat Bumi dan mengirim dua gambar. Lalu wahana itu dipotret dari darat.",
+   "shorts": {
+    "sh1": "Bumi dalam panas, bukan cahaya",
+    "sh2": "Wahana menoleh ke belakang",
+    "sh3": "Terekam dari Palomar"
+   }
+  },
+  "ja": {
+   "title": "NASA探査機、木星へ向かう途中で地球を撮影",
+   "hook": "エウロパ・クリッパーは地球をかすめ、2枚の画像を送信。その後、地上からも撮影された。",
+   "shorts": {
+    "sh1": "光ではなく熱で見た地球",
+    "sh2": "探査機が振り返った",
+    "sh3": "パロマーがとらえた"
+   }
+  },
+  "ko": {
+   "title": "NASA 탐사선, 목성 가는 길에 지구를 촬영",
+   "hook": "유로파 클리퍼가 지구 곁을 지나며 사진 두 장을 보냈고, 지상에서도 촬영되었다.",
+   "shorts": {
+    "sh1": "빛이 아닌 열로 본 지구",
+    "sh2": "탐사선이 뒤를 돌아봤다",
+    "sh3": "팔로마에서 포착했다"
+   }
+  },
+  "vi": {
+   "title": "Tàu NASA chụp ảnh Trái Đất trên đường tới Sao Mộc",
+   "hook": "Europa Clipper bay ngang Trái Đất, gửi hai bức ảnh, rồi bị chụp lại từ mặt đất.",
+   "shorts": {
+    "sh1": "Trái Đất bằng nhiệt, không phải ánh sáng",
+    "sh2": "Tàu quay lại nhìn",
+    "sh3": "Bị bắt gặp từ Palomar"
+   }
+  },
+  "th": {
+   "title": "ยานนาซาถ่ายภาพโลกระหว่างทางไปดาวพฤหัส",
+   "hook": "ยานยูโรปาคลิปเปอร์บินผ่านโลกและส่งภาพสองชุด จากนั้นถูกถ่ายจากพื้นดินด้วย",
+   "shorts": {
+    "sh1": "โลกในความร้อน ไม่ใช่แสง",
+    "sh2": "ยานหันกลับมามอง",
+    "sh3": "ถูกจับภาพจากปาโลมาร์"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 3, 2026, NASA's Europa Clipper flew past Earth on its way to Jupiter. NASA shared its infrared and crescent Earth images on December 9, plus a ground telescope photo of the probe itself. Here is the story and why it matters.",
+  "tags": [
+   "Europa Clipper",
+   "NASA",
+   "Earth from space",
+   "Jupiter",
+   "Europa",
+   "space news",
+   "gravity assist",
+   "Palomar",
+   "infrared",
+   "science news"
+  ],
+  "playlist": "Science & Space",
+  "affiliate": []
+ },
+ "format": "how-it-works",
+ "style": "punch",
+ "grade": "space",
+ "outro_text": "BORROW THE GRAVITY",
+ "next_videos": [
+  {
+   "thumb": "../004-terra-satellite-ends/thumbnail.png",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+   "video_id": "7PR1pABCFbM"
+  },
+  {
+   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
+   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
+   "video_id": "X8VRATv8qFQ"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "EARTH, SEEN IN HEAT",
+  "highlight": "HEAT",
+  "badge": "NASA",
+  "side": "left"
+ },
+ "sources": [
+  "https://nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
+  "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+  "https://www.accuweather.com/en/space-news/europa-clipper-earth-flyby-photos/1971768"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Last week, a spacecraft on its way to Jupiter flew past Earth, turned around, and took a picture of its home. On December third, NASA's Europa Clipper swung by our planet at high speed, using Earth's gravity as a slingshot. Then, thirty-six hours later, astronomers did something even stranger: they photographed the spacecraft itself, from the ground. NASA shared both sets of pictures on December ninth. One shows Earth in heat instead of light. Another shows a pale crescent. Stay to the end, because there is a reason this probe looked back, and it is not just for the photo.",
+   "queries": [
+    "Europa Clipper",
+    "Earth from space",
+    "Earth crescent space",
+    "spacecraft Earth flyby"
+   ],
+   "vqueries": [
+    "earth from space",
+    "spacecraft in space",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Why fly past Earth",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, a fair question: if the target is Jupiter, why visit Earth at all? Because the Sun's gravity and a rocket's fuel tank are both limits, and Europa Clipper is a heavy spacecraft. Launched in October twenty twenty-four, it could not carry enough fuel to go straight there. So mission planners used gravity assists. Fly close to a planet, and you can steal a tiny bit of that planet's motion to change your speed and direction. It costs almost no fuel. NASA says this Earth flyby, on December third, was used to adjust the trajectory and increase the spacecraft's speed.",
+   "queries": [
+    "Europa Clipper spacecraft",
+    "gravity assist",
+    "Jupiter",
+    "JPL Europa Clipper"
+   ],
+   "vqueries": [
+    "spacecraft launch",
+    "earth orbit",
+    "solar system animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The practice run",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The flyby was also a rehearsal. Europa Clipper carries nine science instruments, and most of them have not had a real target since launch. Earth is a perfect test. It is bright, familiar, and full of things we already know, so the team can check whether each instrument tells the truth. NASA says the science team treated the pass as a practice run with all nine of them. If an instrument had a hidden problem, better to find it now, close to home, than in twenty thirty, at Jupiter, with one chance to get it right.",
+   "queries": [
+    "Europa Clipper instruments",
+    "spacecraft instruments",
+    "JPL clean room",
+    "Europa Clipper assembly"
+   ],
+   "vqueries": [
+    "spacecraft clean room",
+    "scientists laboratory",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Earth in heat",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now to the pictures. The first is an infrared view from an instrument called E-THEMIS, which senses heat. As the spacecraft closed in, it scanned Earth about every eight hours. The final scan, the sharpest, has a resolution of about sixteen miles, or twenty-five kilometres, per pixel. Here is my own calculation: Earth is about twelve thousand seven hundred kilometres across, so at that scale, our whole planet is only around five hundred pixels wide. In the image you can make out South America, with Patagonia free of cloud, part of Africa's west coast, and Antarctica at the bottom.",
+   "queries": [
+    "South America satellite",
+    "Patagonia",
+    "Antarctica satellite",
+    "Earth infrared"
+   ],
+   "vqueries": [
+    "earth rotating",
+    "south america satellite",
+    "antarctica ice"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you enjoy space news explained simply, subscribe, because new stories land here every day.",
+   "queries": [
+    "earth",
+    "stars"
+   ],
+   "vqueries": [
+    "stars",
+    "earth from space"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Temperature map",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is a second version of that image, made at a longer infrared wavelength. It uses colour for temperature, red for the warmest places and blue for the coldest. At this wavelength, the continents vanish. All you see is heat, painted onto a disc. It looks almost like a weather map from another world. And this is not just for show. At Europa, the same instrument will hunt for slightly warmer spots in the ice. A warm patch on that frozen world could mean liquid water is close to the surface, or has even erupted onto it. Earth was the practice target.",
+   "queries": [
+    "thermal image Earth",
+    "infrared Earth",
+    "Europa ice shell",
+    "Europa surface"
+   ],
+   "vqueries": [
+    "europa moon animation",
+    "jupiter moons",
+    "ice crack"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The crescent",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The second picture is much simpler, and maybe more beautiful. After the science observations were done, mission navigators rotated the spacecraft so a star tracker could look back at Earth. A star tracker is an engineering camera. Normally, it only steers the spacecraft by photographing stars. It took a two-second exposure, and captured a thin crescent Earth. Its resolution is about three hundred and eighty-five miles, or six hundred and twenty kilometres, per pixel. By my math, that makes Earth only about twenty pixels wide. A navigation camera, used for something it was never designed for, and it made a lovely portrait.",
+   "queries": [
+    "crescent Earth",
+    "Earth from space",
+    "star tracker camera",
+    "Earth limb"
+   ],
+   "vqueries": [
+    "earth crescent space",
+    "earth from space",
+    "night sky stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Spotted from the ground",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Then comes the part that surprised me most. About thirty-six hours after the flyby, the mission team photographed the spacecraft itself. They used the Wafer-Scale camera for Prime, called WaSP, mounted on the two-hundred-inch Hale Telescope at Caltech's Palomar Observatory in San Diego County. The result is a series of images that NASA stitched into an animation: a bright spot sliding across a field of stars. That is a spacecraft roughly as big as a basketball court once its solar arrays are open, caught by a telescope mirror five metres wide.",
+   "queries": [
+    "Hale Telescope",
+    "Palomar Observatory",
+    "Palomar telescope dome",
+    "night sky stars"
+   ],
+   "vqueries": [
+    "telescope dome night",
+    "palomar observatory",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The numbers behind it",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us be careful with that last claim, though. NASA says the Hale Telescope is a two-hundred-inch instrument, and the picture was taken thirty-six hours after the pass. NASA does not give the spacecraft's exact distance in the article, so I will not invent a number. What I can say is that it was already moving away at high speed, so the dot in the images is travelling. The animation is really a record of motion. It is also a quiet reminder that tracking a spacecraft from the ground, with a telescope, is part of how navigators double-check where it is.",
+   "queries": [
+    "spacecraft tracking",
+    "Deep Space Network",
+    "Hale Telescope",
+    "telescope mirror"
+   ],
+   "vqueries": [
+    "deep space network antenna",
+    "telescope observatory",
+    "radio telescope"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Why Europa",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why is NASA sending a whole spacecraft toward one moon of Jupiter? Because Europa has an icy shell and, scientists think, a salty ocean hidden underneath. Europa Clipper will not land. Instead, after entering orbit around Jupiter in April twenty thirty, it will make dozens of close flybys of Europa to find out whether that moon has the ingredients for life. Those are not the same as finding life. It is a careful, step-by-step question: is there water, is there energy, and are the right chemicals there? Clipper is built to measure each of them.",
+   "queries": [
+    "Europa moon",
+    "Jupiter Europa",
+    "Europa ocean",
+    "Jupiter"
+   ],
+   "vqueries": [
+    "jupiter animation",
+    "europa moon",
+    "ice moon surface"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "What is still covered",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a detail I like. The spacecraft's Europa Imaging System cameras are still covered right now. NASA says they will stay covered until the probe is closer to Jupiter, because they are sensitive to sunlight. So the Earth portraits did not come from the main cameras you might expect. They came from a heat sensor and a navigation camera, doing side jobs. That tells you something about how a mission like this works: every instrument is tested and used when it can be, and the headline cameras wait for their moment, far from home.",
+   "queries": [
+    "Europa Imaging System",
+    "Europa Clipper camera",
+    "spacecraft camera",
+    "Jupiter system"
+   ],
+   "vqueries": [
+    "spacecraft camera",
+    "jupiter",
+    "space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Gravity assist, explained",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us slow down on the slingshot, because it is the cleverest part. Picture a skateboarder grabbing the back of a passing truck. The truck barely notices, but the skateboarder speeds up. A gravity assist works the same way, with a planet as the truck. The spacecraft falls toward Earth, whips around it, and leaves faster relative to the Sun. Earth pays the bill, in a tiny, unmeasurable slowdown. Here is my own comparison: that is a bit like borrowing a cup of water from the ocean. The planet will never miss it, and the probe gets a free boost.",
+   "queries": [
+    "gravity assist diagram",
+    "planet flyby",
+    "solar system",
+    "Voyager trajectory"
+   ],
+   "vqueries": [
+    "solar system animation",
+    "planet orbit",
+    "space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does it mean for you? Nothing changes tomorrow. But the next time you see a photo of Earth from deep space, you might remember that planetary missions are carefully rehearsed, with real flybys, real tests, and real corrections. The flyby also shows the clever trick behind most deep space travel: do not fight gravity, borrow it. And the open question remains honest. Nobody knows yet if Europa's ocean can support life. Clipper is built to find out, but the answers will not come until the first flybys of Europa after April twenty thirty.",
+   "queries": [
+    "Earth Moon from space",
+    "Europa Clipper mission",
+    "Jupiter",
+    "Europa"
+   ],
+   "vqueries": [
+    "earth from space",
+    "stars timelapse",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The last look",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the quiet idea at the end. A spacecraft built to explore another world turned around, looked back, and sent us a crescent. This was its one planned visit home. Next stop: Jupiter, and a moon that might hold an ocean. If you liked this, the video about a NASA Earth-watching satellite that just went silent after twenty-seven years is a perfect follow-up, along with the one about AI finding a hidden dwarf planet. Both are waiting right here on the end screen.",
+   "queries": [
+    "Earth from space",
+    "Europa Clipper",
+    "Jupiter",
+    "night sky"
+   ],
+   "vqueries": [
+    "earth from space",
+    "stars",
+    "space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreams_Become_Real.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Earth Seen in Heat, Not Light",
+   "text": "NASA's Europa Clipper just photographed Earth in heat instead of light. Its infrared camera scanned our planet every eight hours on approach. The sharpest image is twenty-five kilometres per pixel. By my math, that makes the whole Earth only about five hundred pixels wide. You can see South America, and Antarctica at the bottom. And this heat sensor was only practising, because its real job is hunting warm spots on",
+   "source_segs": [
+    "s04",
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Earth through a heat sensor, from a probe heading to Jupiter.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#europa"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "They Photographed the Spacecraft Itself",
+   "text": "Thirty-six hours after a NASA probe flew past Earth, astronomers photographed it. They used the two-hundred-inch Hale Telescope at Palomar Observatory. The pictures show a bright dot sliding across the stars. That dot is Europa Clipper, already speeding toward Jupiter. A telescope built decades ago caught it. And the thing it was heading for is a moon with a hidden ocean, and that is where this probe, Europa Clipper, is",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "A ground telescope caught NASA's probe after its Earth flyby.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#telescope"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Navigation Camera Took This Photo",
+   "text": "This crescent Earth was not taken by a science camera. It came from a star tracker, a camera built only to steer the spacecraft. Navigators turned the probe around after the flyby, and it took a two second exposure. The result is about twenty pixels wide, by my math. Its real cameras are still covered, waiting for Jupiter. Because sunlight could harm them, and the crescent you see is the work of a navigation camera, and",
+   "source_segs": [
+    "s07",
+    "s11"
+   ],
+   "music": "Ether_Vox.mp3",
+   "desc_line": "A navigation camera took a crescent Earth portrait.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#earth",
+    "#nasa"
+   ]
+  }
+ ]
+}
