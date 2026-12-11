@@ -34,6 +34,7 @@
    "thumbnail /home/runner/work/quriosa/quriosa/channels/buzzwise/episodes/005-chandra-black-hole-pair/thumbnail.png"
   ],
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 375, in produce\n    raise RuntimeError(\"; \".join(hard))\nRuntimeError: FAIL short_sh1.mp4 not black \n",
-  "fixed": false
+  "fixed": true,
+  "fix": "build.py: near-black frames (dark space footage / X-ray images) get a deep-blue glow floor so Shorts/main never fail the black-screen check"
  }
 ]

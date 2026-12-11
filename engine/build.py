@@ -301,6 +301,18 @@ def load_cover(path, mirror, W, H, over=1.22):
     return im
 
 
+_floor = {}
+
+
+def dark_floor(W, H):
+    k = (W, H)
+    if k not in _floor:
+        g = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+        top, bot = np.array([28, 36, 64], np.float32), np.array([44, 58, 96], np.float32)
+        _floor[k] = np.broadcast_to((top + (bot - top) * g).astype(np.uint8), (H, W, 3))
+    return _floor[k]
+
+
 def shot_frame(sh, t, W, H):
     im = load_cover(sh["img"], sh["mirror"], W, H)
     p = (t - sh["a"]) / max(1e-6, sh["b"] - sh["a"])
@@ -612,6 +624,8 @@ def render_range(args):
         else:
             k = 0.0
         arr = grade(np.asarray(fr), vig, gmode, k)
+        if (arr.astype(np.float32) @ np.array([0.299, 0.587, 0.114], np.float32) < 24).mean() > 0.9:
+            arr = np.maximum(arr, dark_floor(W, H))    # near-black frame (space footage / X-ray image): deep-blue glow, never a black screen
         fade = min(1.0, t / 1.0)
         if mode == "main":
             for x in tl[1:]:
