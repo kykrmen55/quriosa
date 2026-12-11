@@ -216,14 +216,14 @@
  "outro_text": "THE UNIVERSE HIDES IT BLURRED",
  "next_videos": [
   {
-   "thumb": "../004-terra-satellite-ends/thumbnail.png",
-   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
-   "video_id": "7PR1pABCFbM"
+   "thumb": "../003-roman-first-images/thumbnail.png",
+   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+   "video_id": "rY-BVYSkw14"
   },
   {
-   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
-   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
-   "video_id": "X8VRATv8qFQ"
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
   }
  ],
  "thumbnail": {
@@ -257,8 +257,21 @@
     "stars nebula"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Long_Road_Ahead.mp3"
+   "bad": [
+    0,
+    1,
+    5,
+    7,
+    11,
+    12,
+    13,
+    14,
+    16
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s02",
@@ -280,7 +293,24 @@
     "galaxy rotating"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    17,
+    20
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "s03",
@@ -302,7 +332,11 @@
     "galaxy"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    2,
+    11,
+    12
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -325,7 +359,21 @@
     "stars timelapse"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    2,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18
+   ]
   },
   {
    "id": "s05",
@@ -347,8 +395,26 @@
     "nebula"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    1,
+    3,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -367,7 +433,14 @@
     "galaxy"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [
+    2,
+    5,
+    6
+   ],
+   "bad_v": [
+    0
+   ]
   },
   {
    "id": "s07",
@@ -389,8 +462,32 @@
     "space"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Deep_Haze.mp3"
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "music": "Deep_Haze.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s08",
@@ -412,7 +509,11 @@
     "stars"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    8,
+    9
+   ]
   },
   {
    "id": "s09",

@@ -23,5 +23,17 @@
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 348, in produce\n    run(\"engine/thumb.py\", name)\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 58, in run\n    raise RuntimeError(f\"{args[0]} {'timed out after %d s' % timeout if killed else 'exit %d' % p.returncode}\")\nRuntimeError: engine/thumb.py exit 1\n",
   "fixed": true,
   "fix": "thumb.py: fallback to any episode picture, and to a plain gradient background when no picture exists"
+ },
+ {
+  "time": "2026-12-11T17:37:39Z",
+  "channel": "buzzwise",
+  "episode": "005-chandra-black-hole-pair",
+  "step": "kontrola kvality",
+  "error": "FAIL short_sh1.mp4 not black ",
+  "output_tail": [
+   "thumbnail /home/runner/work/quriosa/quriosa/channels/buzzwise/episodes/005-chandra-black-hole-pair/thumbnail.png"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 375, in produce\n    raise RuntimeError(\"; \".join(hard))\nRuntimeError: FAIL short_sh1.mp4 not black \n",
+  "fixed": false
  }
 ]

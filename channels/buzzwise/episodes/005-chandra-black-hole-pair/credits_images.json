@@ -1,0 +1,1280 @@
+{
+ "s01": [
+  {
+   "title": "File:Primordial black holes.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Primordial_black_holes.jpg/1920px-Primordial_black_holes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Primordial_black_holes.jpg",
+   "license": "Public domain",
+   "artist": "NASA’s Goddard Space Flight Center",
+   "file": "img/s01/00.jpg",
+   "query": "black hole",
+   "clip_score": 0.267
+  },
+  {
+   "title": "File:Black hole (NASA).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Black_hole_%28NASA%29.jpg/1920px-Black_hole_%28NASA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_hole_(NASA).jpg",
+   "license": "Public domain",
+   "artist": "NASA/D. Berry",
+   "file": "img/s01/01.jpg",
+   "query": "black hole",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Black-Hole-Sun.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Black-Hole-Sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Black-Hole-Sun.jpg",
+   "license": "CC0",
+   "artist": "Dasaptaerwin",
+   "file": "img/s01/02.jpg",
+   "query": "black hole",
+   "clip_score": 0.306
+  },
+  {
+   "title": "File:M82 Chandra HST Spitzer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/M82_Chandra_HST_Spitzer.jpg/1920px-M82_Chandra_HST_Spitzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M82_Chandra_HST_Spitzer.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech/STScI/CXC/UofA/ESA/AURA/JHU",
+   "file": "img/s01/03.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.32
+  },
+  {
+   "title": "File:NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg/1920px-NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/Rutgers/J.Hughes; Optical: NASA/STScI",
+   "file": "img/s01/04.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.317
+  },
+  {
+   "title": "File:Chandra X-ray Observatory.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Chandra_X-ray_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandra_X-ray_Observatory.jpg",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s01/05.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.337
+  },
+  {
+   "title": "File:Chandra X-ray Observatory after release from Space Shuttle Columbia.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chandra_X-ray_Observatory_after_release_from_Space_Shuttle_Columbia.jpg/1920px-Chandra_X-ray_Observatory_after_release_from_Space_Shuttle_Columbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandra_X-ray_Observatory_after_release_from_Space_Shuttle_Columbia.jpg",
+   "license": "Public domain",
+   "artist": "NASA/STS-93/Cady Coleman",
+   "file": "img/s01/06.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.31
+  },
+  {
+   "title": "File:Chandra X-ray space observatory - CraftBusBlack2-300.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Chandra_X-ray_space_observatory_-_CraftBusBlack2-300.jpg/1920px-Chandra_X-ray_space_observatory_-_CraftBusBlack2-300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandra_X-ray_space_observatory_-_CraftBusBlack2-300.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s01/07.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:Chandra X-ray space observatory Obs assemb2 300.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chandra_X-ray_space_observatory_Obs_assemb2_300.jpg/1920px-Chandra_X-ray_space_observatory_Obs_assemb2_300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandra_X-ray_space_observatory_Obs_assemb2_300.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s01/08.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.259
+  },
+  {
+   "title": "File:Firestorm of Star Birth in Galaxy Centaurus A.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg/1920px-Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg",
+   "license": "Public domain",
+   "artist": "NASA; uploaded by User:Dipankan001.",
+   "file": "img/s01/09.jpg",
+   "query": "galaxy merger",
+   "clip_score": 0.301
+  },
+  {
+   "title": "File:About 12 billion years ago, a dwarf galaxy known as LKH collided with a young Milky Way and merged with it (ancient-milky-way-merger).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/About_12_billion_years_ago%2C_a_dwarf_galaxy_known_as_LKH_collided_with_a_young_Milky_Way_and_merged_with_it_%28ancient-milky-way-merger%29.png/1920px-About_12_billion_years_ago%2C_a_dwarf_galaxy_known_as_LKH_collided_with_a_young_Milky_Way_and_merged_with_it_%28ancient-milky-way-merger%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:About_12_billion_years_ago,_a_dwarf_galaxy_known_as_LKH_collided_with_a_young_Milky_Way_and_merged_with_it_(ancient-milky-way-merger).png",
+   "license": "Public domain",
+   "artist": "NASA, ESA, Joseph Olmsted (STScI)",
+   "file": "img/s01/10.jpg",
+   "query": "galaxy merger",
+   "clip_score": 0.317
+  },
+  {
+   "title": "File:Galaxies Gone Wild!.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Galaxies_Gone_Wild%21.jpg/1920px-Galaxies_Gone_Wild%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Galaxies_Gone_Wild!.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration, and A. Evans (University of Virginia, Charlottesvi",
+   "file": "img/s01/11.jpg",
+   "query": "galaxy merger",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:Quasar motorcycle 1976 arp.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Quasar_motorcycle_1976_arp.jpg/1920px-Quasar_motorcycle_1976_arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Quasar_motorcycle_1976_arp.jpg",
+   "license": "Public domain",
+   "artist": "Arpingstone",
+   "file": "img/s01/12.jpg",
+   "query": "quasar",
+   "clip_score": 0.227
+  },
+  {
+   "title": "File:Quasar motorcycle 1976 fromtherear arp.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Quasar_motorcycle_1976_fromtherear_arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Quasar_motorcycle_1976_fromtherear_arp.jpg",
+   "license": "Public domain",
+   "artist": "Arpingstone",
+   "file": "img/s01/13.jpg",
+   "query": "quasar",
+   "clip_score": 0.208
+  },
+  {
+   "title": "File:Twin-Quasar or Double Quasar gravitational lensed QSO 0957 QSO561 AB.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Twin-Quasar_or_Double_Quasar_gravitational_lensed_QSO_0957_QSO561_AB.jpg/1920px-Twin-Quasar_or_Double_Quasar_gravitational_lensed_QSO_0957_QSO561_AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Twin-Quasar_or_Double_Quasar_gravitational_lensed_QSO_0957_QSO561_AB.jpg",
+   "license": "CC0",
+   "artist": "Keesscherer",
+   "file": "img/s01/14.jpg",
+   "query": "quasar",
+   "clip_score": 0.281
+  },
+  {
+   "title": "File:HST Snaps Optical Jet of Quasar 3c 273 (1993-30-121).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/HST_Snaps_Optical_Jet_of_Quasar_3c_273_%281993-30-121%29.jpg/1920px-HST_Snaps_Optical_Jet_of_Quasar_3c_273_%281993-30-121%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:HST_Snaps_Optical_Jet_of_Quasar_3c_273_(1993-30-121).jpg",
+   "license": "Public domain",
+   "artist": "R.C. Thomson, IoA, Cambridge, UK; C.D. Mackay, IoA, Cambridge, UK; A.E. Wright, ATNF, Parkes, Australia",
+   "file": "img/s01/15.jpg",
+   "query": "quasar",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Hubble probes the heart of a nearby quasar (opo0303b).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Hubble_probes_the_heart_of_a_nearby_quasar_%28opo0303b%29.jpg/1920px-Hubble_probes_the_heart_of_a_nearby_quasar_%28opo0303b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble_probes_the_heart_of_a_nearby_quasar_(opo0303b).jpg",
+   "license": "Public domain",
+   "artist": "WFPC2: NASA and J. Bahcall (IAS), A. Martel (JHU), H. Ford (JHU), M. Clampin (STScI), G. Hartig (STScI), G. Illingworth ",
+   "file": "img/s01/16.jpg",
+   "query": "quasar",
+   "clip_score": 0.281
+  }
+ ],
+ "s02": [
+  {
+   "title": "File:Quasar motorcycle 1976 arp.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Quasar_motorcycle_1976_arp.jpg/1920px-Quasar_motorcycle_1976_arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Quasar_motorcycle_1976_arp.jpg",
+   "license": "Public domain",
+   "artist": "Arpingstone",
+   "file": "img/s02/00.jpg",
+   "query": "quasar",
+   "clip_score": 0.233
+  },
+  {
+   "title": "File:Quasar motorcycle 1976 fromtherear arp.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Quasar_motorcycle_1976_fromtherear_arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Quasar_motorcycle_1976_fromtherear_arp.jpg",
+   "license": "Public domain",
+   "artist": "Arpingstone",
+   "file": "img/s02/01.jpg",
+   "query": "quasar",
+   "clip_score": 0.22
+  },
+  {
+   "title": "File:Twin-Quasar or Double Quasar gravitational lensed QSO 0957 QSO561 AB.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Twin-Quasar_or_Double_Quasar_gravitational_lensed_QSO_0957_QSO561_AB.jpg/1920px-Twin-Quasar_or_Double_Quasar_gravitational_lensed_QSO_0957_QSO561_AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Twin-Quasar_or_Double_Quasar_gravitational_lensed_QSO_0957_QSO561_AB.jpg",
+   "license": "CC0",
+   "artist": "Keesscherer",
+   "file": "img/s02/02.jpg",
+   "query": "quasar",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:HST Snaps Optical Jet of Quasar 3c 273 (1993-30-121).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/HST_Snaps_Optical_Jet_of_Quasar_3c_273_%281993-30-121%29.jpg/1920px-HST_Snaps_Optical_Jet_of_Quasar_3c_273_%281993-30-121%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:HST_Snaps_Optical_Jet_of_Quasar_3c_273_(1993-30-121).jpg",
+   "license": "Public domain",
+   "artist": "R.C. Thomson, IoA, Cambridge, UK; C.D. Mackay, IoA, Cambridge, UK; A.E. Wright, ATNF, Parkes, Australia",
+   "file": "img/s02/03.jpg",
+   "query": "quasar",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Hubble probes the heart of a nearby quasar (opo0303b).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Hubble_probes_the_heart_of_a_nearby_quasar_%28opo0303b%29.jpg/1920px-Hubble_probes_the_heart_of_a_nearby_quasar_%28opo0303b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble_probes_the_heart_of_a_nearby_quasar_(opo0303b).jpg",
+   "license": "Public domain",
+   "artist": "WFPC2: NASA and J. Bahcall (IAS), A. Martel (JHU), H. Ford (JHU), M. Clampin (STScI), G. Hartig (STScI), G. Illingworth ",
+   "file": "img/s02/04.jpg",
+   "query": "quasar",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:NASA’s Chandra Finds Black Hole With Tremendous Growth (supermassive-black-hole-2).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/NASA%E2%80%99s_Chandra_Finds_Black_Hole_With_Tremendous_Growth_%28supermassive-black-hole-2%29.jpg/1920px-NASA%E2%80%99s_Chandra_Finds_Black_Hole_With_Tremendous_Growth_%28supermassive-black-hole-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Chandra_Finds_Black_Hole_With_Tremendous_Growth_(supermassive-black-hole-2).jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/INAF-Brera/L. Ighina et al.; Illustration: NASA/CXC/SAO/M. Weiss; Image Processing: NASA/CXC/SAO/N. Wolk",
+   "file": "img/s02/05.jpg",
+   "query": "supermassive black hole",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:NASA’s Hubble, Chandra Find Supermassive Black Hole Duo (SVS14673 DUO WIDE PRINT).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/NASA%E2%80%99s_Hubble%2C_Chandra_Find_Supermassive_Black_Hole_Duo_%28SVS14673_DUO_WIDE_PRINT%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Hubble,_Chandra_Find_Supermassive_Black_Hole_Duo_(SVS14673_DUO_WIDE_PRINT).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Paul Morris, KBR Wyle Services, LLC/Dan Gallagher, ADNET",
+   "file": "img/s02/06.jpg",
+   "query": "supermassive black hole",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:Supermassive Black Holes (SVS31353).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Supermassive_Black_Holes_%28SVS31353%29.png/1920px-Supermassive_Black_Holes_%28SVS31353%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Supermassive_Black_Holes_(SVS31353).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Global Science and Technology, Inc./Marit Jentoft-Nilsen",
+   "file": "img/s02/07.jpg",
+   "query": "supermassive black hole",
+   "clip_score": 0.329
+  },
+  {
+   "title": "File:Supermassive Black Holes (1445909).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Supermassive_Black_Holes_%281445909%29.png/1920px-Supermassive_Black_Holes_%281445909%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Supermassive_Black_Holes_(1445909).png",
+   "license": "Public domain",
+   "artist": "Image: NASA, ESA, CSA, STScI, Ralf Crawford (STScI)",
+   "file": "img/s02/08.jpg",
+   "query": "supermassive black hole",
+   "clip_score": 0.336
+  },
+  {
+   "title": "File:Supermassive Black Holes (1445909).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Supermassive_Black_Holes_%281445909%29.jpg/1920px-Supermassive_Black_Holes_%281445909%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Supermassive_Black_Holes_(1445909).jpg",
+   "license": "Public domain",
+   "artist": "Image: NASA, ESA, CSA, STScI, Ralf Crawford (STScI)",
+   "file": "img/s02/09.jpg",
+   "query": "supermassive black hole",
+   "clip_score": 0.336
+  },
+  {
+   "title": "File:Grand star-forming region R136 in NGC 2070 (captured by the Hubble Space Telescope).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Grand_star-forming_region_R136_in_NGC_2070_%28captured_by_the_Hubble_Space_Telescope%29.jpg/1920px-Grand_star-forming_region_R136_in_NGC_2070_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_star-forming_region_R136_in_NGC_2070_(captured_by_the_Hubble_Space_Telescope).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, F. Paresce (INAF-IASF, Bologna, Italy), R. O'Connell (University of Virginia, Charlottesville), and the Wide ",
+   "file": "img/s02/10.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/UGC_1810_and_UGC_1813_in_Arp_273_%28captured_by_the_Hubble_Space_Telescope%29.jpg/1920px-UGC_1810_and_UGC_1813_in_Arp_273_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:UGC_1810_and_UGC_1813_in_Arp_273_(captured_by_the_Hubble_Space_Telescope).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+   "file": "img/s02/11.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.299
+  },
+  {
+   "title": "File:Sombrero Galaxy in infrared light (Hubble Space Telescope and Spitzer Space Telescope).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sombrero_Galaxy_in_infrared_light_%28Hubble_Space_Telescope_and_Spitzer_Space_Telescope%29.jpg/1920px-Sombrero_Galaxy_in_infrared_light_%28Hubble_Space_Telescope_and_Spitzer_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sombrero_Galaxy_in_infrared_light_(Hubble_Space_Telescope_and_Spitzer_Space_Telescope).jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech and The Hubble Heritage Team (STScI/AURA)",
+   "file": "img/s02/12.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:Messier83 - Heic1403a.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Messier83_-_Heic1403a.jpg/1920px-Messier83_-_Heic1403a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Messier83_-_Heic1403a.jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)\n\nAcknowledgement: William Blair (Johns Hopkins University)",
+   "file": "img/s02/13.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:Starburst in NGC 4449 (captured by the Hubble Space Telescope).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Starburst_in_NGC_4449_%28captured_by_the_Hubble_Space_Telescope%29.jpg/1920px-Starburst_in_NGC_4449_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Starburst_in_NGC_4449_(captured_by_the_Hubble_Space_Telescope).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, A. Aloisi (STScI/ESA), and The Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+   "file": "img/s02/14.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Hubble 2009 close-up.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hubble_2009_close-up.jpg/1920px-Hubble_2009_close-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s02/15.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.339
+  },
+  {
+   "title": "File:Antennae galaxies xl.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Antennae_galaxies_xl.jpg/1920px-Antennae_galaxies_xl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Antennae_galaxies_xl.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration",
+   "file": "img/s02/16.jpg",
+   "query": "galaxy",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:NGC2207+IC2163.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/NGC2207%2BIC2163.jpg/1920px-NGC2207%2BIC2163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC2207%2BIC2163.jpg",
+   "license": "Public domain",
+   "artist": "NASA/ESA and The Hubble Heritage Team (STScI)",
+   "file": "img/s02/17.jpg",
+   "query": "galaxy",
+   "clip_score": 0.3
+  },
+  {
+   "title": "File:NGC 2683 Spiral galaxy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/NGC_2683_Spiral_galaxy.jpg/1920px-NGC_2683_Spiral_galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC_2683_Spiral_galaxy.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s02/18.jpg",
+   "query": "galaxy",
+   "clip_score": 0.299
+  },
+  {
+   "title": "File:NGC 4414 (NASA-med).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/NGC_4414_%28NASA-med%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC_4414_(NASA-med).jpg",
+   "license": "Public domain",
+   "artist": "The Hubble Heritage Team (AURA/STScI/NASA)NASA Headquarters - Greatest Images of NASA (NASA-HQ-GRIN)",
+   "file": "img/s02/19.jpg",
+   "query": "galaxy",
+   "clip_score": 0.3
+  },
+  {
+   "title": "File:Hubble ultra deep field.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/1920px-Hubble_ultra_deep_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+   "license": "Public domain",
+   "artist": "NASA and the European Space Agency.",
+   "file": "img/s02/20.jpg",
+   "query": "galaxy",
+   "clip_score": 0.31
+  },
+  {
+   "title": "File:M104 ngc4594 sombrero galaxy hi-res.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/M104_ngc4594_sombrero_galaxy_hi-res.jpg/1920px-M104_ngc4594_sombrero_galaxy_hi-res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M104_ngc4594_sombrero_galaxy_hi-res.jpg",
+   "license": "Public domain",
+   "artist": "NASA/ESA and The Hubble Heritage Team (STScI/AURA)",
+   "file": "img/s02/21.jpg",
+   "query": "galaxy",
+   "clip_score": 0.301
+  }
+ ],
+ "s03": [
+  {
+   "title": "File:Center of the Milky Way Galaxy IV – Composite.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1920px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech/ESA/CXC/STScI",
+   "file": "img/s03/00.jpg",
+   "query": "Milky Way galaxy",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:Milky Way IR Spitzer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Milky_Way_IR_Spitzer.jpg/1920px-Milky_Way_IR_Spitzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Milky_Way_IR_Spitzer.jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA/JPL-Caltech/S. Stolovy (Spitzer Science Center/Caltech)",
+   "file": "img/s03/01.jpg",
+   "query": "Milky Way galaxy",
+   "clip_score": 0.294
+  },
+  {
+   "title": "File:A, B, and Proxima Centauri viewed from Proxima b.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/A%2C_B%2C_and_Proxima_Centauri_viewed_from_Proxima_b.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:A,_B,_and_Proxima_Centauri_viewed_from_Proxima_b.png",
+   "license": "CC0",
+   "artist": "Plan8-63",
+   "file": "img/s03/02.jpg",
+   "query": "Proxima Centauri",
+   "clip_score": 0.293
+  },
+  {
+   "title": "File:Andromeda Galaxy 2025.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Andromeda_Galaxy_2025.png/1920px-Andromeda_Galaxy_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_2025.png",
+   "license": "CC0",
+   "artist": "Brody Wesner",
+   "file": "img/s03/03.jpg",
+   "query": "Andromeda galaxy",
+   "clip_score": 0.324
+  },
+  {
+   "title": "File:Andromeda galaxy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Andromeda_galaxy.jpg/1920px-Andromeda_galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL/California Institute of Technology",
+   "file": "img/s03/04.jpg",
+   "query": "Andromeda galaxy",
+   "clip_score": 0.318
+  },
+  {
+   "title": "File:Infrared-Radio Image of the Andromeda Galaxy (M31) (2022-027).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Infrared-Radio_Image_of_the_Andromeda_Galaxy_%28M31%29_%282022-027%29.png/1920px-Infrared-Radio_Image_of_the_Andromeda_Galaxy_%28M31%29_%282022-027%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Infrared-Radio_Image_of_the_Andromeda_Galaxy_(M31)_(2022-027).png",
+   "license": "Public domain",
+   "artist": "IMAGE: ESA, NASA, NASA-JPL, Caltech, Christopher Clark (STScI), R. Braun (SKA Observatory), C. Nieten (MPI Radioastronom",
+   "file": "img/s03/05.jpg",
+   "query": "Andromeda galaxy",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Andromeda Galaxy 2025.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Andromeda_Galaxy_2025.jpg/1920px-Andromeda_Galaxy_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_2025.jpg",
+   "license": "CC0",
+   "artist": "Brody Wesner",
+   "file": "img/s03/06.jpg",
+   "query": "Andromeda galaxy",
+   "clip_score": 0.323
+  },
+  {
+   "title": "File:Andromeda galaxy 2023.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Andromeda_galaxy_2023.jpg/1920px-Andromeda_galaxy_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy_2023.jpg",
+   "license": "CC0",
+   "artist": "Taavi Niittee",
+   "file": "img/s03/07.jpg",
+   "query": "Andromeda galaxy",
+   "clip_score": 0.326
+  },
+  {
+   "title": "File:M104 ngc4594 sombrero galaxy hi-res.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/M104_ngc4594_sombrero_galaxy_hi-res.jpg/1920px-M104_ngc4594_sombrero_galaxy_hi-res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M104_ngc4594_sombrero_galaxy_hi-res.jpg",
+   "license": "Public domain",
+   "artist": "NASA/ESA and The Hubble Heritage Team (STScI/AURA)",
+   "file": "img/s03/08.jpg",
+   "query": "galaxy size",
+   "clip_score": 0.306
+  },
+  {
+   "title": "File:Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg/1920px-Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and The Hubble Heritage Team STScI/AURA)",
+   "file": "img/s03/09.jpg",
+   "query": "galaxy size",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:Messier83 - Heic1403a.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Messier83_-_Heic1403a.jpg/1920px-Messier83_-_Heic1403a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Messier83_-_Heic1403a.jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)\n\nAcknowledgement: William Blair (Johns Hopkins University)",
+   "file": "img/s03/10.jpg",
+   "query": "galaxy size",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:12.9 iPad Pro 1st Gen And Galaxy Tab S8 Ultra Size Comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/12.9_iPad_Pro_1st_Gen_And_Galaxy_Tab_S8_Ultra_Size_Comparison.jpg/1920px-12.9_iPad_Pro_1st_Gen_And_Galaxy_Tab_S8_Ultra_Size_Comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:12.9_iPad_Pro_1st_Gen_And_Galaxy_Tab_S8_Ultra_Size_Comparison.jpg",
+   "license": "CC0",
+   "artist": "Dylan240",
+   "file": "img/s03/11.jpg",
+   "query": "galaxy size",
+   "clip_score": 0.227
+  },
+  {
+   "title": "File:Comparison of Milky Way and compact galaxy (heic0811c).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Comparison_of_Milky_Way_and_compact_galaxy_%28heic0811c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Comparison_of_Milky_Way_and_compact_galaxy_(heic0811c).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA and A. Feild (STScI)",
+   "file": "img/s03/12.jpg",
+   "query": "galaxy size",
+   "clip_score": 0.31
+  },
+  {
+   "title": "File:UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/UGC_1810_and_UGC_1813_in_Arp_273_%28captured_by_the_Hubble_Space_Telescope%29.jpg/1920px-UGC_1810_and_UGC_1813_in_Arp_273_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:UGC_1810_and_UGC_1813_in_Arp_273_(captured_by_the_Hubble_Space_Telescope).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+   "file": "img/s03/13.jpg",
+   "query": "galaxy size",
+   "clip_score": 0.284
+  }
+ ],
+ "s04": [
+  {
+   "title": "File:M82 Chandra HST Spitzer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/M82_Chandra_HST_Spitzer.jpg/1920px-M82_Chandra_HST_Spitzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M82_Chandra_HST_Spitzer.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech/STScI/CXC/UofA/ESA/AURA/JHU",
+   "file": "img/s04/00.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.294
+  },
+  {
+   "title": "File:NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg/1920px-NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/Rutgers/J.Hughes; Optical: NASA/STScI",
+   "file": "img/s04/01.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.317
+  },
+  {
+   "title": "File:Chandra X-ray Observatory.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Chandra_X-ray_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandra_X-ray_Observatory.jpg",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s04/02.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.337
+  },
+  {
+   "title": "File:Chandra X-ray Observatory after release from Space Shuttle Columbia.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chandra_X-ray_Observatory_after_release_from_Space_Shuttle_Columbia.jpg/1920px-Chandra_X-ray_Observatory_after_release_from_Space_Shuttle_Columbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandra_X-ray_Observatory_after_release_from_Space_Shuttle_Columbia.jpg",
+   "license": "Public domain",
+   "artist": "NASA/STS-93/Cady Coleman",
+   "file": "img/s04/03.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.317
+  },
+  {
+   "title": "File:Chandra X-ray space observatory - CraftBusBlack2-300.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Chandra_X-ray_space_observatory_-_CraftBusBlack2-300.jpg/1920px-Chandra_X-ray_space_observatory_-_CraftBusBlack2-300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandra_X-ray_space_observatory_-_CraftBusBlack2-300.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s04/04.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:Chandra X-ray space observatory Obs assemb2 300.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chandra_X-ray_space_observatory_Obs_assemb2_300.jpg/1920px-Chandra_X-ray_space_observatory_Obs_assemb2_300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandra_X-ray_space_observatory_Obs_assemb2_300.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s04/05.jpg",
+   "query": "Chandra X-ray Observatory",
+   "clip_score": 0.282
+  },
+  {
+   "title": "File:James Webb Space Telescope Mirror37.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/James_Webb_Space_Telescope_Mirror37.jpg/1920px-James_Webb_Space_Telescope_Mirror37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Mirror37.jpg",
+   "license": "Public domain",
+   "artist": "NASA/MSFC/David Higginbotham/Emmett Given",
+   "file": "img/s04/06.jpg",
+   "query": "telescope mirror",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:James Webb Primary Mirror.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/James_Webb_Primary_Mirror.jpg/1920px-James_Webb_Primary_Mirror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Webb_Primary_Mirror.jpg",
+   "license": "Public domain",
+   "artist": "NASA/MSFC/David Higginbotham",
+   "file": "img/s04/07.jpg",
+   "query": "telescope mirror",
+   "clip_score": 0.325
+  },
+  {
+   "title": "File:Engineers inspecting the Hubble Space Telescope's Primary Mirror 8109563.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Engineers_inspecting_the_Hubble_Space_Telescope%27s_Primary_Mirror_8109563.jpg/1920px-Engineers_inspecting_the_Hubble_Space_Telescope%27s_Primary_Mirror_8109563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Engineers_inspecting_the_Hubble_Space_Telescope%27s_Primary_Mirror_8109563.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s04/08.jpg",
+   "query": "telescope mirror",
+   "clip_score": 0.277
+  },
+  {
+   "title": "File:Harvard-Smithsonian Center for Astrophysics - Cambridge, MA.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Harvard-Smithsonian_Center_for_Astrophysics_-_Cambridge%2C_MA.jpg/1920px-Harvard-Smithsonian_Center_for_Astrophysics_-_Cambridge%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harvard-Smithsonian_Center_for_Astrophysics_-_Cambridge,_MA.jpg",
+   "license": "CC0",
+   "artist": "Daderot",
+   "file": "img/s04/09.jpg",
+   "query": "Center for Astrophysics",
+   "clip_score": 0.291
+  },
+  {
+   "title": "File:NASA Astrophysics 2024 Highlights (SVS14755).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/NASA_Astrophysics_2024_Highlights_%28SVS14755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Astrophysics_2024_Highlights_(SVS14755).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - eMITS/Scott Wiessinger, JPL/Elizabeth Landau",
+   "file": "img/s04/10.jpg",
+   "query": "Center for Astrophysics",
+   "clip_score": 0.267
+  },
+  {
+   "title": "File:Locomotive CFA 6-BE-4.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Locomotive_CFA_6-BE-4.jpg/1920px-Locomotive_CFA_6-BE-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Locomotive_CFA_6-BE-4.jpg",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "file": "img/s04/11.jpg",
+   "query": "Center for Astrophysics",
+   "clip_score": 0.194
+  },
+  {
+   "title": "File:Locomotive CFA 060-DB - Gare de l'Agha.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Locomotive_CFA_060-DB_-_Gare_de_l%27Agha.jpg/1920px-Locomotive_CFA_060-DB_-_Gare_de_l%27Agha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Locomotive_CFA_060-DB_-_Gare_de_l%27Agha.jpg",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "file": "img/s04/12.jpg",
+   "query": "Center for Astrophysics",
+   "clip_score": 0.197
+  },
+  {
+   "title": "File:The Hi-C instrument on the integration table.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_Hi-C_instrument_on_the_integration_table.jpg/1920px-The_Hi-C_instrument_on_the_integration_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Hi-C_instrument_on_the_integration_table.jpg",
+   "license": "Public domain",
+   "artist": "NASA/MSFC",
+   "file": "img/s04/13.jpg",
+   "query": "Center for Astrophysics",
+   "clip_score": 0.257
+  },
+  {
+   "title": "File:Lynx X-Ray Surveyor.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lynx_X-Ray_Surveyor.png/1920px-Lynx_X-Ray_Surveyor.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lynx_X-Ray_Surveyor.png",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s04/14.jpg",
+   "query": "X-ray astronomy",
+   "clip_score": 0.285
+  },
+  {
+   "title": "File:Supernova Remnant W49B in x-ray, radio, and infrared.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Supernova_Remnant_W49B_in_x-ray%2C_radio%2C_and_infrared.jpg/1920px-Supernova_Remnant_W49B_in_x-ray%2C_radio%2C_and_infrared.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Supernova_Remnant_W49B_in_x-ray,_radio,_and_infrared.jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/MIT/L.Lopez et al.; Infrared: Palomar; Radio: NSF/NRAO/VLA",
+   "file": "img/s04/15.jpg",
+   "query": "X-ray astronomy",
+   "clip_score": 0.339
+  },
+  {
+   "title": "File:Earth's x-ray aurora borealis 2004 composite.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Earth%27s_x-ray_aurora_borealis_2004_composite.jpg/1920px-Earth%27s_x-ray_aurora_borealis_2004_composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Earth%27s_x-ray_aurora_borealis_2004_composite.jpg",
+   "license": "Public domain",
+   "artist": "NASA/MSFC/CXC/A.Bhardwaj &amp; R.Elsner, et al.; Earth model: NASA/GSFC/L.Perkins &amp; G.Shirah",
+   "file": "img/s04/16.jpg",
+   "query": "X-ray astronomy",
+   "clip_score": 0.235
+  },
+  {
+   "title": "File:Smithsonian Astrophysical Observatory Receives $3.2M to Transform X-ray Astronomy for the Next Generation (Lynx X-ray Observatory).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Smithsonian_Astrophysical_Observatory_Receives_%243.2M_to_Transform_X-ray_Astronomy_for_the_Next_Generation_%28Lynx_X-ray_Observatory%29.png/1920px-Smithsonian_Astrophysical_Observatory_Receives_%243.2M_to_Transform_X-ray_Astronomy_for_the_Next_Generation_%28Lynx_X-ray_Observatory%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Smithsonian_Astrophysical_Observatory_Receives_$3.2M_to_Transform_X-ray_Astronomy_for_the_Next_Generation_(Lynx_X-ray_Observatory).png",
+   "license": "CC0",
+   "artist": "G. Tremblay, CfA",
+   "file": "img/s04/17.jpg",
+   "query": "X-ray astronomy",
+   "clip_score": 0.293
+  },
+  {
+   "title": "File:RDCS1252 9-2927 (VLT and + X-ray Composite) (2004-01-1437).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/RDCS1252_9-2927_%28VLT_and_%2B_X-ray_Composite%29_%282004-01-1437%29.jpg/1920px-RDCS1252_9-2927_%28VLT_and_%2B_X-ray_Composite%29_%282004-01-1437%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:RDCS1252_9-2927_(VLT_and_%2B_X-ray_Composite)_(2004-01-1437).jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA, ESA, P. Rosati (ESO)",
+   "file": "img/s04/18.jpg",
+   "query": "X-ray astronomy",
+   "clip_score": 0.336
+  }
+ ],
+ "s05": [
+  {
+   "title": "File:M87 jet.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/M87_jet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:M87_jet.jpg",
+   "license": "Public domain",
+   "artist": "NASA and The Hubble Heritage Team (STScI/AURA)",
+   "file": "img/s05/00.jpg",
+   "query": "relativistic jet",
+   "clip_score": 0.316
+  },
+  {
+   "title": "File:HH 221 Laser-Sharp Jet Splits Water.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/HH_221_Laser-Sharp_Jet_Splits_Water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:HH_221_Laser-Sharp_Jet_Splits_Water.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech/A. Tappe (Harvard-Smithsonian CfA)",
+   "file": "img/s05/01.jpg",
+   "query": "relativistic jet",
+   "clip_score": 0.309
+  },
+  {
+   "title": "File:Creating Black Hole Jets With a NASA Supercomputer (SVS14217 - Title Card AGN WInds Jet Sim).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Creating_Black_Hole_Jets_With_a_NASA_Supercomputer_%28SVS14217_-_Title_Card_AGN_WInds_Jet_Sim%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Creating_Black_Hole_Jets_With_a_NASA_Supercomputer_(SVS14217_-_Title_Card_AGN_WInds_Jet_Sim).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Ryan Tanner, Francis Reddy, Scott Wiessinger, Amogh Thakkar, Kim Weaver, Sophia",
+   "file": "img/s05/02.jpg",
+   "query": "relativistic jet",
+   "clip_score": 0.304
+  },
+  {
+   "title": "File:Jet Structure in the Orion Nebula (1990-22-23).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Jet_Structure_in_the_Orion_Nebula_%281990-22-23%29.jpg/1920px-Jet_Structure_in_the_Orion_Nebula_%281990-22-23%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Jet_Structure_in_the_Orion_Nebula_(1990-22-23).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and STScI",
+   "file": "img/s05/03.jpg",
+   "query": "relativistic jet",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Creating Black Hole Jets With a NASA Supercomputer (SVS14217).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Creating_Black_Hole_Jets_With_a_NASA_Supercomputer_%28SVS14217%29.png/1920px-Creating_Black_Hole_Jets_With_a_NASA_Supercomputer_%28SVS14217%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Creating_Black_Hole_Jets_With_a_NASA_Supercomputer_(SVS14217).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Ryan Tanner, Francis Reddy, Scott Wiessinger, Amogh Thakkar, Kim Weaver, Sophia",
+   "file": "img/s05/04.jpg",
+   "query": "relativistic jet",
+   "clip_score": 0.227
+  },
+  {
+   "title": "File:Simulations of Weak Black Hole Jets (SVS14203).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Simulations_of_Weak_Black_Hole_Jets_%28SVS14203%29.jpg/1920px-Simulations_of_Weak_Black_Hole_Jets_%28SVS14203%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Simulations_of_Weak_Black_Hole_Jets_(SVS14203).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Ryan Tanner, Francis Reddy, Kim Weaver, Scott Wiessinger, Amogh Thakkar",
+   "file": "img/s05/05.jpg",
+   "query": "relativistic jet",
+   "clip_score": 0.256
+  },
+  {
+   "title": "File:Galaxy M84 nucleus (opo9712a).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Galaxy_M84_nucleus_%28opo9712a%29.jpg/1920px-Galaxy_M84_nucleus_%28opo9712a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Galaxy_M84_nucleus_(opo9712a).jpg",
+   "license": "Public domain",
+   "artist": "Gary Bower, Richard Green (NOAO), the STIS Instrument Definition Team, and NASA/ESA",
+   "file": "img/s05/06.jpg",
+   "query": "active galactic nucleus",
+   "clip_score": 0.32
+  },
+  {
+   "title": "File:HST image of a galaxy's Nucleus (opo9008a).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/HST_image_of_a_galaxy%27s_Nucleus_%28opo9008a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:HST_image_of_a_galaxy%27s_Nucleus_(opo9008a).jpg",
+   "license": "Public domain",
+   "artist": "NASA/ESA",
+   "file": "img/s05/07.jpg",
+   "query": "active galactic nucleus",
+   "clip_score": 0.264
+  },
+  {
+   "title": "File:A Double Nucleus in Active Galaxy Markarian 315 (1993-03-92).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/A_Double_Nucleus_in_Active_Galaxy_Markarian_315_%281993-03-92%29.jpg/1920px-A_Double_Nucleus_in_Active_Galaxy_Markarian_315_%281993-03-92%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Double_Nucleus_in_Active_Galaxy_Markarian_315_(1993-03-92).jpg",
+   "license": "Public domain",
+   "artist": "Photo Credit: J. MacKenty (STScl), and NASA.",
+   "file": "img/s05/08.jpg",
+   "query": "active galactic nucleus",
+   "clip_score": 0.328
+  },
+  {
+   "title": "File:X-ray and Radio go ‘Hand in Hand’ in New Image (x-ray-and-radio-go-hand-in-hand-in-new-image -).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/X-ray_and_Radio_go_%E2%80%98Hand_in_Hand%E2%80%99_in_New_Image_%28x-ray-and-radio-go-hand-in-hand-in-new-image_-%29.jpg/1920px-X-ray_and_Radio_go_%E2%80%98Hand_in_Hand%E2%80%99_in_New_Image_%28x-ray-and-radio-go-hand-in-hand-in-new-image_-%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:X-ray_and_Radio_go_%E2%80%98Hand_in_Hand%E2%80%99_in_New_Image_(x-ray-and-radio-go-hand-in-hand-in-new-image_-).jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/Univ. of Hong Kong/S. Zhang et al.; Radio: ATNF/CSIRO/ATCA; H-alpha: UK STFC/Royal Observatory Edinburgh",
+   "file": "img/s05/09.jpg",
+   "query": "X-ray jet",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:X-ray and Radio go ‘Hand in Hand’ in New Image (x-ray-and-radio-go-hand-in-hand-in-new-image - -vectors).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/X-ray_and_Radio_go_%E2%80%98Hand_in_Hand%E2%80%99_in_New_Image_%28x-ray-and-radio-go-hand-in-hand-in-new-image_-_-vectors%29.jpg/1920px-X-ray_and_Radio_go_%E2%80%98Hand_in_Hand%E2%80%99_in_New_Image_%28x-ray-and-radio-go-hand-in-hand-in-new-image_-_-vectors%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:X-ray_and_Radio_go_%E2%80%98Hand_in_Hand%E2%80%99_in_New_Image_(x-ray-and-radio-go-hand-in-hand-in-new-image_-_-vectors).jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/Univ. of Hong Kong/S. Zhang et al.; Radio: ATNF/CSIRO/ATCA; H-alpha: UK STFC/Royal Observatory Edinburgh",
+   "file": "img/s05/10.jpg",
+   "query": "X-ray jet",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:X-ray and Radio go ‘Hand in Hand’ in New Image (x-ray-and-radio-go-hand-in-hand-in-new-image - -labeled).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/X-ray_and_Radio_go_%E2%80%98Hand_in_Hand%E2%80%99_in_New_Image_%28x-ray-and-radio-go-hand-in-hand-in-new-image_-_-labeled%29.jpg/1920px-X-ray_and_Radio_go_%E2%80%98Hand_in_Hand%E2%80%99_in_New_Image_%28x-ray-and-radio-go-hand-in-hand-in-new-image_-_-labeled%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:X-ray_and_Radio_go_%E2%80%98Hand_in_Hand%E2%80%99_in_New_Image_(x-ray-and-radio-go-hand-in-hand-in-new-image_-_-labeled).jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/Univ. of Hong Kong/S. Zhang et al.; Radio: ATNF/CSIRO/ATCA; H-alpha: UK STFC/Royal Observatory Edinburgh",
+   "file": "img/s05/11.jpg",
+   "query": "X-ray jet",
+   "clip_score": 0.301
+  },
+  {
+   "title": "File:Artist's illustration showing material in a disk that is falling towards a supermassive black hole.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Artist%27s_illustration_showing_material_in_a_disk_that_is_falling_towards_a_supermassive_black_hole.jpg/1920px-Artist%27s_illustration_showing_material_in_a_disk_that_is_falling_towards_a_supermassive_black_hole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Artist%27s_illustration_showing_material_in_a_disk_that_is_falling_towards_a_supermassive_black_hole.jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/CfA/J. Maithil et al.; Illustration: NASA/CXC/SAO/M. Weiss; Image Processing: NASA/CXC/SAO/N. Wolk",
+   "file": "img/s05/12.jpg",
+   "query": "black hole jet",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:NASA’s Chandra Finds Black Hole With Tremendous Growth (supermassive-black-hole-2).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/NASA%E2%80%99s_Chandra_Finds_Black_Hole_With_Tremendous_Growth_%28supermassive-black-hole-2%29.jpg/1920px-NASA%E2%80%99s_Chandra_Finds_Black_Hole_With_Tremendous_Growth_%28supermassive-black-hole-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Chandra_Finds_Black_Hole_With_Tremendous_Growth_(supermassive-black-hole-2).jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/INAF-Brera/L. Ighina et al.; Illustration: NASA/CXC/SAO/M. Weiss; Image Processing: NASA/CXC/SAO/N. Wolk",
+   "file": "img/s05/13.jpg",
+   "query": "black hole jet",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:Galactic Black Hole with Optical Jet (1990-29-31).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Galactic_Black_Hole_with_Optical_Jet_%281990-29-31%29.jpg/1920px-Galactic_Black_Hole_with_Optical_Jet_%281990-29-31%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Galactic_Black_Hole_with_Optical_Jet_(1990-29-31).jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA, ESA, and D. Berry (STScI)",
+   "file": "img/s05/14.jpg",
+   "query": "black hole jet",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:Black Hole Desktop & Phone Wallpapers (SVS14146 - HerculesA desktop).png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Black_Hole_Desktop_%26_Phone_Wallpapers_%28SVS14146_-_HerculesA_desktop%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Hole_Desktop_%26_Phone_Wallpapers_(SVS14146_-_HerculesA_desktop).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Scott Wiessinger, University of Maryland College Park/Ba",
+   "file": "img/s05/15.jpg",
+   "query": "black hole jet",
+   "clip_score": 0.303
+  }
+ ],
+ "s06": [
+  {
+   "title": "File:Antennae galaxies xl.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Antennae_galaxies_xl.jpg/1920px-Antennae_galaxies_xl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Antennae_galaxies_xl.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration",
+   "file": "img/s06/00.jpg",
+   "query": "galaxy",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:Messier83 - Heic1403a.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Messier83_-_Heic1403a.jpg/1920px-Messier83_-_Heic1403a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Messier83_-_Heic1403a.jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)\n\nAcknowledgement: William Blair (Johns Hopkins University)",
+   "file": "img/s06/01.jpg",
+   "query": "galaxy",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:NGC2207+IC2163.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/NGC2207%2BIC2163.jpg/1920px-NGC2207%2BIC2163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC2207%2BIC2163.jpg",
+   "license": "Public domain",
+   "artist": "NASA/ESA and The Hubble Heritage Team (STScI)",
+   "file": "img/s06/02.jpg",
+   "query": "galaxy",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:NGC 2683 Spiral galaxy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/NGC_2683_Spiral_galaxy.jpg/1920px-NGC_2683_Spiral_galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC_2683_Spiral_galaxy.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s06/03.jpg",
+   "query": "galaxy",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:NGC 4414 (NASA-med).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/NGC_4414_%28NASA-med%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC_4414_(NASA-med).jpg",
+   "license": "Public domain",
+   "artist": "The Hubble Heritage Team (AURA/STScI/NASA)NASA Headquarters - Greatest Images of NASA (NASA-HQ-GRIN)",
+   "file": "img/s06/04.jpg",
+   "query": "galaxy",
+   "clip_score": 0.3
+  },
+  {
+   "title": "File:Hubble ultra deep field.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/1920px-Hubble_ultra_deep_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+   "license": "Public domain",
+   "artist": "NASA and the European Space Agency.",
+   "file": "img/s06/05.jpg",
+   "query": "galaxy",
+   "clip_score": 0.294
+  },
+  {
+   "title": "File:Orion Nebula - Hubble 2006 mosaic 18000.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg/1920px-Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Tea",
+   "file": "img/s06/06.jpg",
+   "query": "nebula",
+   "clip_score": 0.265
+  },
+  {
+   "title": "File:Flaming Star Nebula, IC 405.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Flaming_Star_Nebula%2C_IC_405.png/1920px-Flaming_Star_Nebula%2C_IC_405.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Flaming_Star_Nebula,_IC_405.png",
+   "license": "CC0",
+   "artist": "Chuck Ayoub",
+   "file": "img/s06/07.jpg",
+   "query": "nebula",
+   "clip_score": 0.286
+  },
+  {
+   "title": "File:Flying-Dragon-Nebula Sh 2-113.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Flying-Dragon-Nebula_Sh_2-113.png/1920px-Flying-Dragon-Nebula_Sh_2-113.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Flying-Dragon-Nebula_Sh_2-113.png",
+   "license": "CC0",
+   "artist": "Chuck Ayoub",
+   "file": "img/s06/08.jpg",
+   "query": "nebula",
+   "clip_score": 0.27
+  },
+  {
+   "title": "File:NGC6543.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/NGC6543.jpg/1920px-NGC6543.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC6543.jpg",
+   "license": "Public domain",
+   "artist": "J.P. Harrington and K.J. Borkowski (University of Maryland), and NASA",
+   "file": "img/s06/09.jpg",
+   "query": "nebula",
+   "clip_score": 0.287
+  },
+  {
+   "title": "File:Crab Nebula.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1920px-Crab_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+   "file": "img/s06/10.jpg",
+   "query": "nebula",
+   "clip_score": 0.289
+  },
+  {
+   "title": "File:Eagle nebula pillars.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Eagle_nebula_pillars.jpg/1920px-Eagle_nebula_pillars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA, Jeff Hester, and Paul Scowen (Arizona State University)",
+   "file": "img/s06/11.jpg",
+   "query": "nebula",
+   "clip_score": 0.277
+  }
+ ],
+ "s07": [
+  {
+   "title": "File:Illustration of a gravitational lensing effect (heic0814f).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Illustration_of_a_gravitational_lensing_effect_%28heic0814f%29.jpg/1920px-Illustration_of_a_gravitational_lensing_effect_%28heic0814f%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Illustration_of_a_gravitational_lensing_effect_(heic0814f).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and Johan Richard (Caltech, USA) Acknowledgement: Davide de Martin &amp; James Long (ESA/Hubble)",
+   "file": "img/s07/00.jpg",
+   "query": "gravitational lensing",
+   "clip_score": 0.279
+  },
+  {
+   "title": "File:Diagram on \"Gravitational Lensing\".jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Diagram_on_%22Gravitational_Lensing%22.jpg/1920px-Diagram_on_%22Gravitational_Lensing%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Diagram_on_%22Gravitational_Lensing%22.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech/T. Pyle (SSC/Caltech)",
+   "file": "img/s07/01.jpg",
+   "query": "gravitational lensing",
+   "clip_score": 0.271
+  },
+  {
+   "title": "File:Illustration of Strong Gravitational Lensing (2020-05-4617).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Illustration_of_Strong_Gravitational_Lensing_%282020-05-4617%29.jpg/1920px-Illustration_of_Strong_Gravitational_Lensing_%282020-05-4617%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Illustration_of_Strong_Gravitational_Lensing_(2020-05-4617).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and D. Player (STScI)",
+   "file": "img/s07/02.jpg",
+   "query": "gravitational lensing",
+   "clip_score": 0.294
+  },
+  {
+   "title": "File:Gravitational Lensing (2019-20-4377-Image).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Gravitational_Lensing_%282019-20-4377-Image%29.png/1920px-Gravitational_Lensing_%282019-20-4377-Image%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gravitational_Lensing_(2019-20-4377-Image).png",
+   "license": "Public domain",
+   "artist": "IMAGE: NASA, ESA, Zolt G. Levay (STScI), Ann Feild (STScI)",
+   "file": "img/s07/03.jpg",
+   "query": "gravitational lensing",
+   "clip_score": 0.278
+  },
+  {
+   "title": "File:Gravitational Lensing (9822270605).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Gravitational_Lensing_%289822270605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Gravitational_Lensing_(9822270605).jpg",
+   "license": "Public domain",
+   "artist": "National  Science Foundation",
+   "file": "img/s07/04.jpg",
+   "query": "gravitational lensing",
+   "clip_score": 0.287
+  },
+  {
+   "title": "File:Gravitational Lensing Diagram (2018-23-4149-Image).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gravitational_Lensing_Diagram_%282018-23-4149-Image%29.png/1920px-Gravitational_Lensing_Diagram_%282018-23-4149-Image%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gravitational_Lensing_Diagram_(2018-23-4149-Image).png",
+   "license": "Public domain",
+   "artist": "IMAGE: NASA, ESA, Ann Feild (STScI), Frank Summers (STScI)",
+   "file": "img/s07/05.jpg",
+   "query": "gravitational lensing",
+   "clip_score": 0.274
+  },
+  {
+   "title": "File:Einstein cross.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Einstein_cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Einstein_cross.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and STScI",
+   "file": "img/s07/06.jpg",
+   "query": "Einstein ring",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:SDSSJ0946+1006.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/SDSSJ0946%2B1006.jpg/1920px-SDSSJ0946%2B1006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:SDSSJ0946%2B1006.jpg",
+   "license": "Public domain",
+   "artist": "Daag",
+   "file": "img/s07/07.jpg",
+   "query": "Einstein ring",
+   "clip_score": 0.354
+  },
+  {
+   "title": "File:Einstein Rings.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Einstein_Rings.jpg/1920px-Einstein_Rings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Einstein_Rings.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s07/08.jpg",
+   "query": "Einstein ring",
+   "clip_score": 0.31
+  },
+  {
+   "title": "File:Einstein Rings (Cropped).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Einstein_Rings_%28Cropped%29.jpg/1920px-Einstein_Rings_%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Einstein_Rings_(Cropped).jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s07/09.jpg",
+   "query": "Einstein ring",
+   "clip_score": 0.327
+  },
+  {
+   "title": "File:Einstein Rings sl.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Einstein_Rings_sl.jpg/1920px-Einstein_Rings_sl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Einstein_Rings_sl.jpg",
+   "license": "Public domain",
+   "artist": "Hubble, translated by Nusha",
+   "file": "img/s07/10.jpg",
+   "query": "Einstein ring",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:Webb Telescope Detects Universe’s Most Distant Organic Molecules (Einstein Ring Explainer) (52957887826).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Webb_Telescope_Detects_Universe%E2%80%99s_Most_Distant_Organic_Molecules_%28Einstein_Ring_Explainer%29_%2852957887826%29.jpg/1920px-Webb_Telescope_Detects_Universe%E2%80%99s_Most_Distant_Organic_Molecules_%28Einstein_Ring_Explainer%29_%2852957887826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Webb_Telescope_Detects_Universe%E2%80%99s_Most_Distant_Organic_Molecules_(Einstein_Ring_Explainer)_(52957887826).jpg",
+   "license": "Public domain",
+   "artist": "James Webb Space Telescope",
+   "file": "img/s07/11.jpg",
+   "query": "Einstein ring",
+   "clip_score": 0.318
+  },
+  {
+   "title": "File:Hubble captures a \"five-star\" rated gravitational lens (heic0606b).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Hubble_captures_a_%22five-star%22_rated_gravitational_lens_%28heic0606b%29.jpg/1920px-Hubble_captures_a_%22five-star%22_rated_gravitational_lens_%28heic0606b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble_captures_a_%22five-star%22_rated_gravitational_lens_(heic0606b).jpg",
+   "license": "Public domain",
+   "artist": "European Space Agency, NASA, Keren Sharon (Tel-Aviv University) and Eran Ofek (CalTech)",
+   "file": "img/s07/12.jpg",
+   "query": "Hubble gravitational lens",
+   "clip_score": 0.332
+  },
+  {
+   "title": "File:Slacs gravitational lens candidates (opo0532j).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Slacs_gravitational_lens_candidates_%28opo0532j%29.jpg/1920px-Slacs_gravitational_lens_candidates_%28opo0532j%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Slacs_gravitational_lens_candidates_(opo0532j).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, A. Bolton (Harvard-Smithsonian CfA) and the SLACS Team",
+   "file": "img/s07/13.jpg",
+   "query": "Hubble gravitational lens",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:Gravitational Lens Helps Hubble and Keck Discover Galaxy Building Block (2001-32-1114).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Gravitational_Lens_Helps_Hubble_and_Keck_Discover_Galaxy_Building_Block_%282001-32-1114%29.jpg/1920px-Gravitational_Lens_Helps_Hubble_and_Keck_Discover_Galaxy_Building_Block_%282001-32-1114%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gravitational_Lens_Helps_Hubble_and_Keck_Discover_Galaxy_Building_Block_(2001-32-1114).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, Richard Ellis (Caltech) and Jean-Paul Kneib (Observatoire Midi-Pyrenees, France); Acknowledgment: NASA, A. Fr",
+   "file": "img/s07/14.jpg",
+   "query": "Hubble gravitational lens",
+   "clip_score": 0.327
+  }
+ ],
+ "s08": [
+  {
+   "title": "File:Large Magellanic Cloud.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Large_Magellanic_Cloud.jpg/1920px-Large_Magellanic_Cloud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Large_Magellanic_Cloud.jpg",
+   "license": "Public domain",
+   "artist": "ESA/NASA/JPL-Caltech/STScI",
+   "file": "img/s08/00.jpg",
+   "query": "Very Large Telescope",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Space telescopes measure black hole's spin.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Space_telescopes_measure_black_hole%27s_spin.jpg/1920px-Space_telescopes_measure_black_hole%27s_spin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Space_telescopes_measure_black_hole%27s_spin.jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/Univ of Michigan/R.C.Reis et al; Optical: NASA/STScI",
+   "file": "img/s08/01.jpg",
+   "query": "Chandra image lensed quasar",
+   "clip_score": 0.327
+  },
+  {
+   "title": "File:Grand star-forming region R136 in NGC 2070 (captured by the Hubble Space Telescope).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Grand_star-forming_region_R136_in_NGC_2070_%28captured_by_the_Hubble_Space_Telescope%29.jpg/1920px-Grand_star-forming_region_R136_in_NGC_2070_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_star-forming_region_R136_in_NGC_2070_(captured_by_the_Hubble_Space_Telescope).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, F. Paresce (INAF-IASF, Bologna, Italy), R. O'Connell (University of Virginia, Charlottesville), and the Wide ",
+   "file": "img/s08/02.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/UGC_1810_and_UGC_1813_in_Arp_273_%28captured_by_the_Hubble_Space_Telescope%29.jpg/1920px-UGC_1810_and_UGC_1813_in_Arp_273_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:UGC_1810_and_UGC_1813_in_Arp_273_(captured_by_the_Hubble_Space_Telescope).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+   "file": "img/s08/03.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:Sombrero Galaxy in infrared light (Hubble Space Telescope and Spitzer Space Telescope).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sombrero_Galaxy_in_infrared_light_%28Hubble_Space_Telescope_and_Spitzer_Space_Telescope%29.jpg/1920px-Sombrero_Galaxy_in_infrared_light_%28Hubble_Space_Telescope_and_Spitzer_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sombrero_Galaxy_in_infrared_light_(Hubble_Space_Telescope_and_Spitzer_Space_Telescope).jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech and The Hubble Heritage Team (STScI/AURA)",
+   "file": "img/s08/04.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.284
+  },
+  {
+   "title": "File:Messier83 - Heic1403a.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Messier83_-_Heic1403a.jpg/1920px-Messier83_-_Heic1403a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Messier83_-_Heic1403a.jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)\n\nAcknowledgement: William Blair (Johns Hopkins University)",
+   "file": "img/s08/05.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:Starburst in NGC 4449 (captured by the Hubble Space Telescope).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Starburst_in_NGC_4449_%28captured_by_the_Hubble_Space_Telescope%29.jpg/1920px-Starburst_in_NGC_4449_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Starburst_in_NGC_4449_(captured_by_the_Hubble_Space_Telescope).jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, A. Aloisi (STScI/ESA), and The Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+   "file": "img/s08/06.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:Hubble 2009 close-up.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hubble_2009_close-up.jpg/1920px-Hubble_2009_close-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s08/07.jpg",
+   "query": "Hubble Space Telescope",
+   "clip_score": 0.339
+  },
+  {
+   "title": "File:Musée Ingres-Bourdelle - Une Muse, dite Muse échevelée, 1912 - Platre - Bourdelle - Joconde06070001201.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mus%C3%A9e_Ingres-Bourdelle_-_Une_Muse%2C_dite_Muse_%C3%A9chevel%C3%A9e%2C_1912_-_Platre_-_Bourdelle_-_Joconde06070001201.jpg/1920px-Mus%C3%A9e_Ingres-Bourdelle_-_Une_Muse%2C_dite_Muse_%C3%A9chevel%C3%A9e%2C_1912_-_Platre_-_Bourdelle_-_Joconde06070001201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Ingres-Bourdelle_-_Une_Muse,_dite_Muse_%C3%A9chevel%C3%A9e,_1912_-_Platre_-_Bourdelle_-_Joconde06070001201.jpg",
+   "license": "Public domain",
+   "artist": "Didier Descouens",
+   "file": "img/s08/08.jpg",
+   "query": "MUSE spectrograph",
+   "clip_score": 0.177
+  },
+  {
+   "title": "File:MUSE goes beyond Hubble in the Hubble Deep Field South.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/MUSE_goes_beyond_Hubble_in_the_Hubble_Deep_Field_South.jpg/1920px-MUSE_goes_beyond_Hubble_in_the_Hubble_Deep_Field_South.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MUSE_goes_beyond_Hubble_in_the_Hubble_Deep_Field_South.jpg",
+   "license": "Public domain",
+   "artist": "ESO/MUSE Consortium/R. Bacon",
+   "file": "img/s08/09.jpg",
+   "query": "MUSE spectrograph",
+   "clip_score": 0.308
+  }
+ ],
+ "s09": [
+  {
+   "title": "File:Sagittarius A*.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sagittarius_A%2A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sagittarius_A*.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s09/00.jpg",
+   "query": "Sagittarius A*",
+   "clip_score": 0.327
+  }
+ ]
+}
