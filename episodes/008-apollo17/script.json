@@ -1,6 +1,6 @@
 {
  "id": "008-apollo17",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical anniversary: Apollo 17 landed Dec 11 1972 and left the Moon Dec 14 - this week; story format with a twist (orange soil), no politics, space category after animals/history.",
  "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
@@ -647,7 +647,10 @@
     "mission control",
     "rocket"
    ],
-   "bad": [],
+   "bad": [
+    9,
+    12
+   ],
    "sfx": [
     [
      "whoosh",
@@ -674,7 +677,9 @@
     "orion capsule",
     "moon"
    ],
-   "bad": [],
+   "bad": [
+    10
+   ],
    "sfx": [
     [
      "whoosh",
@@ -701,7 +706,17 @@
     "earth moon",
     "stars night sky"
    ],
-   "bad": [],
+   "bad": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17
+   ],
    "sfx": [
     [
      "whoosh",

@@ -1,100 +1,197 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "days": 28,
  "channel": {
-  "viewCount": "2264",
-  "subscriberCount": "8",
+  "viewCount": "4557",
+  "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "8"
+  "videoCount": "16"
  },
  "videos": [
   {
-   "video": "BFtbFrSzBQM",
-   "title": "A Fish That Lives Three Times Longer Than Expected #shorts",
-   "privacy": "private",
-   "published": "2026-12-10T01:36:41Z",
-   "duration": "PT27S",
-   "total_views": 0
+   "video": "lozmCEPc1Fc",
+   "views": 252,
+   "estimatedMinutesWatched": 34,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 48.24,
+   "subscribersGained": 2,
+   "likes": 4,
+   "shares": 0,
+   "title": "The Anglerfish Male Literally Melts Into the Female 😳 #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T00:00:20Z",
+   "duration": "PT40S",
+   "total_views": 678
   },
   {
-   "video": "yLuLpzOtohc",
-   "title": "Scientists Read This Fish's Ear Stone #shorts",
-   "privacy": "private",
-   "published": "2026-12-10T01:36:38Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "8ONEihFl3aY",
-   "title": "Some Fish in Montana Were Born in the 1890s #shorts",
-   "privacy": "private",
-   "published": "2026-12-10T01:36:35Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "kMIZYn8SIuw",
-   "title": "Fish Alive Since the 1890s Found in a Montana River",
-   "privacy": "private",
-   "published": "2026-12-10T01:36:08Z",
-   "duration": "PT10M19S",
-   "total_views": 1
+   "video": "JYzb9cdZnIk",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 2.93,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "privacy": "public",
+   "published": "2026-12-08T22:10:38Z",
+   "duration": "PT8M2S",
+   "total_views": 6
   },
   {
    "video": "O9qx0-cp_cE",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 38.74,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
    "title": "NASA Fixed Voyager 1 From 15 Billion Miles Away #shorts",
    "privacy": "public",
    "published": "2026-12-10T00:00:31Z",
    "duration": "PT37S",
-   "total_views": 972
-  },
-  {
-   "video": "qik_DqLWZIY",
-   "title": "This Meteor Shower Did Not Exist Until 1862 #shorts",
-   "privacy": "private",
-   "published": "2026-12-09T23:56:41Z",
-   "duration": "PT28S",
-   "total_views": 2
-  },
-  {
-   "video": "Xo7JoJDZoUc",
-   "title": "This Space Rock Gets Hotter Than Molten Lead #shorts",
-   "privacy": "private",
-   "published": "2026-12-09T23:56:37Z",
-   "duration": "PT23S",
-   "total_views": 1
-  },
-  {
-   "video": "3fcuBH7sFvY",
-   "title": "The Strangest Shooting Stars of the Year #shorts",
-   "privacy": "private",
-   "published": "2026-12-09T23:56:24Z",
-   "duration": "PT23S",
-   "total_views": 1
-  },
-  {
-   "video": "h2FC6GHnnPk",
-   "title": "The Geminids Peak Soon (And They Come From a Rock)",
-   "privacy": "private",
-   "published": "2026-12-09T23:56:04Z",
-   "duration": "PT10M51S",
-   "total_views": 1
+   "total_views": 1082
   },
   {
    "video": "Ut7dVQDi16I",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 2,
+   "averageViewPercentage": 7.62,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
    "title": "What They Found at the Bottom of the Mariana Trench #shorts",
    "privacy": "public",
    "published": "2026-12-09T21:00:15Z",
    "duration": "PT33S",
-   "total_views": 7
+   "total_views": 9
   },
   {
    "video": "_2L8AOcb788",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 41,
+   "averageViewPercentage": 7.71,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
    "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
    "privacy": "public",
    "published": "2026-12-09T19:00:09Z",
    "duration": "PT9M4S",
    "total_views": 5
+  },
+  {
+   "video": "_srqfGJs84I",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 12.03,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Ocean Made a Sound Nobody Could Explain #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T11:00:36Z",
+   "duration": "PT39S",
+   "total_views": 1256
+  },
+  {
+   "video": "qUuQ9qKCOtE",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 3,
+   "averageViewPercentage": 9.34,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T14:00:00Z",
+   "duration": "PT40S",
+   "total_views": 1171
+  },
+  {
+   "video": "BFtbFrSzBQM",
+   "title": "A Fish That Lives Three Times Longer Than Expected #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T02:00:21Z",
+   "duration": "PT27S",
+   "total_views": 215
+  },
+  {
+   "video": "yLuLpzOtohc",
+   "title": "Scientists Read This Fish's Ear Stone #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T00:00:28Z",
+   "duration": "PT24S",
+   "total_views": 244
+  },
+  {
+   "video": "kMIZYn8SIuw",
+   "title": "Fish Alive Since the 1890s Found in a Montana River",
+   "privacy": "public",
+   "published": "2026-12-10T22:00:24Z",
+   "duration": "PT10M19S",
+   "total_views": 3
+  },
+  {
+   "video": "8ONEihFl3aY",
+   "title": "Some Fish in Montana Were Born in the 1890s #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T20:00:09Z",
+   "duration": "PT23S",
+   "total_views": 1
+  },
+  {
+   "video": "qik_DqLWZIY",
+   "title": "This Meteor Shower Did Not Exist Until 1862 #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T18:00:20Z",
+   "duration": "PT28S",
+   "total_views": 3
+  },
+  {
+   "video": "h2FC6GHnnPk",
+   "title": "The Geminids Peak Soon (And They Come From a Rock)",
+   "privacy": "public",
+   "published": "2026-12-10T16:00:07Z",
+   "duration": "PT10M51S",
+   "total_views": 2
+  },
+  {
+   "video": "Xo7JoJDZoUc",
+   "title": "This Space Rock Gets Hotter Than Molten Lead #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T15:00:12Z",
+   "duration": "PT23S",
+   "total_views": 7
+  },
+  {
+   "video": "3fcuBH7sFvY",
+   "title": "The Strangest Shooting Stars of the Year #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T13:00:32Z",
+   "duration": "PT23S",
+   "total_views": 590
+  },
+  {
+   "video": "EpY-YBuMs2c",
+   "title": "Two Gorillas Beat an Electric Barrier Together #shorts",
+   "privacy": "private",
+   "published": "2026-12-10T12:04:54Z",
+   "duration": "PT24S",
+   "total_views": 4
+  },
+  {
+   "video": "VMtvPvzwagE",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "privacy": "private",
+   "published": "2026-12-10T12:04:33Z",
+   "duration": "PT10M1S",
+   "total_views": 1
   },
   {
    "video": "GD6QCzvM_dI",
@@ -103,38 +200,6 @@
    "published": "2026-12-09T17:00:12Z",
    "duration": "PT34S",
    "total_views": 4
-  },
-  {
-   "video": "qUuQ9qKCOtE",
-   "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive #shorts",
-   "privacy": "public",
-   "published": "2026-12-09T14:00:00Z",
-   "duration": "PT40S",
-   "total_views": 738
-  },
-  {
-   "video": "_srqfGJs84I",
-   "title": "The Ocean Made a Sound Nobody Could Explain #shorts",
-   "privacy": "public",
-   "published": "2026-12-09T11:00:36Z",
-   "duration": "PT39S",
-   "total_views": 1174
-  },
-  {
-   "video": "lozmCEPc1Fc",
-   "title": "The Anglerfish Male Literally Melts Into the Female 😳 #shorts",
-   "privacy": "public",
-   "published": "2026-12-09T00:00:20Z",
-   "duration": "PT40S",
-   "total_views": 624
-  },
-  {
-   "video": "JYzb9cdZnIk",
-   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
-   "privacy": "public",
-   "published": "2026-12-08T22:10:38Z",
-   "duration": "PT8M2S",
-   "total_views": 6
   }
  ]
 }

@@ -1,7 +1,7 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **čt 10. 12. 17:00** – The Geminids Peak Soon (And They Come From a Rock)
-Připravených scénářů ve frontě: **5**
+Další video vyjde: **pá 11. 12. 18:00** – Two Gorillas Built a Living Ladder to Beat a Fence
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -23,3 +23,11 @@ Připravených scénářů ve frontě: **5**
 | pá 11. 12. 03:00 | Short | A Fish That Lives Three Times Longer Than Expected | https://youtu.be/BFtbFrSzBQM |
 | pá 11. 12. 13:00 | Short | Two Gorillas Beat an Electric Barrier Together | https://youtu.be/EpY-YBuMs2c |
 | pá 11. 12. 18:00 | Video | Two Gorillas Built a Living Ladder to Beat a Fence | https://youtu.be/VMtvPvzwagE |
+| so 12. 12. 14:00 | Short | The Only Night Launch to the Moon | https://youtu.be/HbGSgzfCpqs |
+| so 12. 12. 16:00 | Video | The Last Humans on the Moon Left 54 Years Ago This Week | https://youtu.be/VxcHjDQ636Q |
+| so 12. 12. 17:00 | Short | Orange Soil on the Moon Shocked Everyone | https://youtu.be/1BwMhZKyXTE |
+| so 12. 12. 19:00 | Short | Nobody Has Stood on the Moon Since 1972 | https://youtu.be/w7QbOZwYtxw |
+| so 12. 12. 22:00 | Video | Earth Is Closest to the Sun in Winter (Here's Why It's Cold) | https://youtu.be/jDd8oQ3BKBc |
+| so 12. 12. 23:00 | Short | Earth Is Closest to the Sun in Winter | https://youtu.be/T2wLjshQMig |
+| ne 13. 12. 01:00 | Short | The Shortest Day Is Not the Earliest Sunset | https://youtu.be/hM3qrDdJ9PA |
+| ne 13. 12. 03:00 | Short | This Tomb Is Lit Once a Year | https://youtu.be/7U3FrHte9Tc |
