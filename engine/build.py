@@ -536,6 +536,14 @@ def setup(mode, sid=None):
                 vids.append(efile(lst[ix]["file"]))
         for s in short.get("source_segs", []):
             vids += [v for v in EP.vids.get(s, []) if v not in vids]
+        if not imgs and not vids:   # source segments have no media (fetch ran out of time): borrow from anywhere
+            allf = [efile(it["file"]) for k in sorted(EP.cred) for it in EP.cred[k] if efile(it["file"]).exists()]
+            allv = [v for k in sorted(EP.vids) for v in EP.vids[k]]
+            st = sum(map(ord, sid)) % max(1, len(allf))
+            imgs = (allf[st:] + allf[:st])[:8]
+            vids = allv[:4]
+            if not imgs and not vids:
+                raise RuntimeError(f"short {sid}: no pictures or footage at all in the episode")
         n = max(1, round(total / style()["pace"][1]))     # fast cuts keep people watching
         shots = [dict(a=total * j / n, b=total * (j + 1) / n, kind=kind, img=f, off=rep * 2.5,
                       mirror=rep % 2 == 1, motion=[2, 3, 0, 1][j % 4], seg=0)

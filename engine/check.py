@@ -53,6 +53,7 @@ def main():
         if p.exists():
             d, w, h = probe(p)
             res(f"{p.name} 15-59 s vertical", 15 <= d <= 59 and (w, h) == (1080, 1920), f"{d:.1f}s {w}x{h}")
+            res(f"{p.name} not black", black_ratio(p, d) < 0.05)
     res("thumbnail.png exists", (ep / "thumbnail.png").exists())
     words = sum(len(x["text"].split()) for x in sc["segments"])
     res("narration >= 1300 words", words >= 1300, f"{words} words")

@@ -1,0 +1,11 @@
+[
+ {
+  "time": "2026-12-11T12:50:00Z",
+  "channel": "quriosa",
+  "episode": "008-apollo17",
+  "step": "Short bez obrazu",
+  "error": "Short sh3 měl zdrojové segmenty bez obrázků/záběrů → černé pozadí jen s titulky",
+  "fixed": true,
+  "fix": "build.py: Short si bez médií půjčí obrázky/záběry z celé epizody; check.py: kontrola černého obrazu i u Shortů (tvrdá chyba před uploadem)"
+ }
+]
