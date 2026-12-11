@@ -3,18 +3,102 @@
  "days": 28,
  "channel": {
   "viewCount": "19",
-  "subscriberCount": "2",
+  "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "6"
+  "videoCount": "9"
  },
  "videos": [
+  {
+   "video": "0r0gsJ2nXZM",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 18.25,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Amazon Won't Say How Well It Works #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T18:00:16Z",
+   "duration": "PT28S",
+   "total_views": 1
+  },
+  {
+   "video": "PoRJVX4EYMk",
+   "views": 1,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 111,
+   "averageViewPercentage": 20.22,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "privacy": "public",
+   "published": "2026-12-10T16:00:28Z",
+   "duration": "PT9M10S",
+   "total_views": 5
+  },
+  {
+   "video": "ef4cbRb04hk",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 49.12,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Why Delivery Robots Hate Stairs #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T15:00:34Z",
+   "duration": "PT25S",
+   "total_views": 5
+  },
+  {
+   "video": "emc2s9_ZZso",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 80.26,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Robot With Legs and Wheels Delivers Packages #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T13:00:02Z",
+   "duration": "PT27S",
+   "total_views": 8
+  },
+  {
+   "video": "TOoeSgSJvYI",
+   "title": "AI Found a Dwarf Planet in Five Hours #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T21:00:22Z",
+   "duration": "PT29S",
+   "total_views": 1
+  },
+  {
+   "video": "Ej806rWva4w",
+   "title": "It Cancelled Out a Whole Star #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T19:00:27Z",
+   "duration": "PT29S",
+   "total_views": 65
+  },
+  {
+   "video": "rY-BVYSkw14",
+   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+   "privacy": "public",
+   "published": "2026-12-11T17:00:33Z",
+   "duration": "PT9M7S",
+   "total_views": 0
+  },
   {
    "video": "UIcqJVk1Xgc",
    "title": "A Spy Mirror Now Watches Space #shorts",
    "privacy": "public",
    "published": "2026-12-11T14:00:05Z",
    "duration": "PT26S",
-   "total_views": 36
+   "total_views": 70
   },
   {
    "video": "H9m2XaxJU4M",
@@ -22,7 +106,7 @@
    "privacy": "public",
    "published": "2026-12-11T12:00:27Z",
    "duration": "PT25S",
-   "total_views": 160
+   "total_views": 241
   },
   {
    "video": "lMFfrMLgWAQ",
@@ -73,67 +157,11 @@
    "total_views": 0
   },
   {
-   "video": "TOoeSgSJvYI",
-   "title": "AI Found a Dwarf Planet in Five Hours #shorts",
-   "privacy": "private",
-   "published": "2026-12-10T21:49:43Z",
-   "duration": "PT29S",
-   "total_views": 1
-  },
-  {
    "video": "X8VRATv8qFQ",
    "title": "AI Found a Hidden Dwarf Planet in Five Hours",
    "privacy": "private",
    "published": "2026-12-10T21:49:35Z",
    "duration": "PT11M18S",
-   "total_views": 0
-  },
-  {
-   "video": "0r0gsJ2nXZM",
-   "title": "Amazon Won't Say How Well It Works #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T18:00:16Z",
-   "duration": "PT28S",
-   "total_views": 1
-  },
-  {
-   "video": "PoRJVX4EYMk",
-   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
-   "privacy": "public",
-   "published": "2026-12-10T16:00:28Z",
-   "duration": "PT9M10S",
-   "total_views": 5
-  },
-  {
-   "video": "ef4cbRb04hk",
-   "title": "Why Delivery Robots Hate Stairs #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T15:00:34Z",
-   "duration": "PT25S",
-   "total_views": 5
-  },
-  {
-   "video": "emc2s9_ZZso",
-   "title": "Robot With Legs and Wheels Delivers Packages #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T13:00:02Z",
-   "duration": "PT27S",
-   "total_views": 8
-  },
-  {
-   "video": "Ej806rWva4w",
-   "title": "It Cancelled Out a Whole Star #shorts",
-   "privacy": "private",
-   "published": "2026-12-10T12:51:35Z",
-   "duration": "PT29S",
-   "total_views": 1
-  },
-  {
-   "video": "rY-BVYSkw14",
-   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
-   "privacy": "private",
-   "published": "2026-12-10T12:51:15Z",
-   "duration": "PT9M7S",
    "total_views": 0
   }
  ]
