@@ -1,7 +1,7 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **so 12. 12. 22:00** – NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **ne 13. 12. 19:00** – NASA Just Confirmed the Tightest Black Hole Pair Ever Seen
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -25,3 +25,7 @@ Připravených scénářů ve frontě: **3**
 | so 12. 12. 23:00 | Short | Earth Seen in Heat, Not Light | https://youtu.be/dmN35buHQVg |
 | ne 13. 12. 01:00 | Short | They Photographed the Spacecraft Itself | https://youtu.be/EYCuyg1sdOY |
 | ne 13. 12. 03:00 | Short | A Navigation Camera Took This Photo | https://youtu.be/M0D0K0DNgEI |
+| ne 13. 12. 13:00 | Short | Two Black Holes, One Cosmic Lens | https://youtu.be/9wzqcs6ynWo |
+| ne 13. 12. 16:00 | Short | Each One Outweighs Our Black Hole | https://youtu.be/YPi3DYYcGgs |
+| ne 13. 12. 18:00 | Short | They Will Merge in Two Billion Years | https://youtu.be/FQCGZNl-uBU |
+| ne 13. 12. 19:00 | Video | NASA Just Confirmed the Tightest Black Hole Pair Ever Seen | https://youtu.be/B1gFYpyOUgA |

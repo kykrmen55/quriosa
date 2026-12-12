@@ -1,6 +1,6 @@
 {
  "id": "005-chandra-black-hole-pair",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "NASA Dec 9, 2026 release: Chandra confirms tightest pair of supermassive black holes in the young universe; top space story of the day",
  "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
@@ -221,9 +221,9 @@
    "video_id": "rY-BVYSkw14"
   },
   {
-   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
-   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
-   "video_id": "PoRJVX4EYMk"
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
   }
  ],
  "thumbnail": {
@@ -535,7 +535,22 @@
     "space"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    8,
+    9,
+    10,
+    11,
+    13,
+    15,
+    16,
+    17,
+    19,
+    20
+   ],
    "music": "Ether_Vox.mp3"
   },
   {
@@ -558,7 +573,22 @@
     "space"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
   },
   {
    "id": "s11",
@@ -580,7 +610,16 @@
     "stars"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    12
+   ],
    "music": "Dark_Fog.mp3"
   },
   {
@@ -626,7 +665,11 @@
     "stars"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
