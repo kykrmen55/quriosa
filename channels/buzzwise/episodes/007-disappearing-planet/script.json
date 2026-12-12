@@ -1,0 +1,613 @@
+{
+ "id": "007-disappearing-planet",
+ "status": "ready",
+ "news": true,
+ "why": "Science story trending Dec 9-12, 2026: UCLA-led team reports TOI-2535 b's transits vanished; ScienceDaily/UCLA release and Phys.org/arXiv",
+ "title": "A Giant Planet Vanished From View. It's Still Out There",
+ "title_options": [
+  "A Giant Planet Vanished From View. It's Still Out There",
+  "The Planet That Disappeared on Purpose... Almost",
+  "Where Did TOI-2535 b Go?"
+ ],
+ "topic": "TOI-2535 b, a hot Jupiter whose transits vanished after its orbit tilted, UCLA-led paper in ApJ Letters",
+ "category": "science",
+ "loc": {
+  "cs": {
+   "title": "Obří planeta zmizela z dohledu. Pořád tam je",
+   "hook": "Astronomové sedm let sledovali horký Jupiter TOI-2535 b před jeho hvězdou, pak přechody ustaly. Planeta tam stále je, její dráha se naklonila a příčinou je pravděpodobně skrytý soused.",
+   "shorts": {
+    "sh1": "Planeta velká jako Jupiter zmizela",
+    "sh2": "Osm dní kolem hvězdy",
+    "sh3": "Co kdyby měsíční dráha nebyla nakloněná?"
+   }
+  },
+  "sk": {
+   "title": "Obrovská planéta zmizla z dohľadu. Stále tam je",
+   "hook": "Astronómovia sedem rokov sledovali horúci Jupiter TOI-2535 b pred jeho hviezdou, potom prechody ustali. Planéta tam stále je, jej dráha sa naklonila a príčinou je pravdepodobne skrytý sused.",
+   "shorts": {
+    "sh1": "Planéta veľká ako Jupiter zmizla",
+    "sh2": "Osem dní okolo hviezdy",
+    "sh3": "Čo keby mesačná dráha nebola naklonená?"
+   }
+  },
+  "pl": {
+   "title": "Gigantyczna planeta zniknęła z pola widzenia. Wciąż tam jest",
+   "hook": "Astronomowie przez siedem lat obserwowali gorącego Jowisza TOI-2535 b na tle jego gwiazdy, potem tranzyty ustały. Planeta nadal tam jest, jej orbita się przechyliła, a prawdopodobną przyczyną jest ukryty sąsiad.",
+   "shorts": {
+    "sh1": "Planeta wielkości Jowisza zniknęła",
+    "sh2": "Osiem dni wokół gwiazdy",
+    "sh3": "A gdyby orbita Księżyca nie była nachylona?"
+   }
+  },
+  "de": {
+   "title": "Ein Riesenplanet ist verschwunden – und doch noch da",
+   "hook": "Sieben Jahre sahen Astronomen den heißen Jupiter TOI-2535 b vor seinem Stern vorbeiziehen, dann hörten die Transits auf. Der Planet ist noch da, seine Bahn hat sich geneigt, wohl wegen eines verborgenen Nachbarn.",
+   "shorts": {
+    "sh1": "Jupiter-großer Planet plötzlich weg",
+    "sh2": "Acht Tage um seinen Stern",
+    "sh3": "Was, wenn die Mondbahn nicht geneigt wäre?"
+   }
+  },
+  "fr": {
+   "title": "Une planète géante a disparu de notre vue, mais elle est toujours là",
+   "hook": "Pendant sept ans, des astronomes ont vu le Jupiter chaud TOI-2535 b passer devant son étoile, puis les transits se sont arrêtés. La planète est toujours là : son orbite s'est inclinée, sans doute à cause d'une voisine cachée.",
+   "shorts": {
+    "sh1": "Une planète géante vient de disparaître",
+    "sh2": "Huit jours autour de son étoile",
+    "sh3": "Et si l'orbite de la Lune n'était pas inclinée ?"
+   }
+  },
+  "es": {
+   "title": "Un planeta gigante desapareció de la vista, pero sigue ahí",
+   "hook": "Durante siete años, los astrónomos vieron al Júpiter caliente TOI-2535 b cruzar su estrella; luego los tránsitos cesaron. El planeta sigue ahí: su órbita se inclinó, probablemente por un vecino oculto.",
+   "shorts": {
+    "sh1": "Un planeta como Júpiter ha desaparecido",
+    "sh2": "Ocho días alrededor de su estrella",
+    "sh3": "¿Y si la órbita de la Luna no estuviera inclinada?"
+   }
+  },
+  "pt": {
+   "title": "Um planeta gigante sumiu da vista, mas continua lá",
+   "hook": "Durante sete anos, astrónomos viram o Júpiter quente TOI-2535 b passar à frente da sua estrela; depois os trânsitos pararam. O planeta continua lá: a órbita inclinou-se, provavelmente por causa de um vizinho oculto.",
+   "shorts": {
+    "sh1": "Um planeta do tamanho de Júpiter sumiu",
+    "sh2": "Oito dias à volta da estrela",
+    "sh3": "E se a órbita da Lua não fosse inclinada?"
+   }
+  },
+  "it": {
+   "title": "Un pianeta gigante è sparito dalla vista, ma è ancora lì",
+   "hook": "Per sette anni gli astronomi hanno visto il Giove caldo TOI-2535 b transitare davanti alla sua stella, poi i transiti sono finiti. Il pianeta è ancora lì: la sua orbita si è inclinata, probabilmente per un vicino nascosto.",
+   "shorts": {
+    "sh1": "Un pianeta grande come Giove è sparito",
+    "sh2": "Otto giorni attorno alla stella",
+    "sh3": "E se l'orbita della Luna non fosse inclinata?"
+   }
+  },
+  "nl": {
+   "title": "Een reuzenplaneet verdween uit zicht, maar is er nog steeds",
+   "hook": "Zeven jaar lang zagen astronomen de hete Jupiter TOI-2535 b voor zijn ster langs trekken, daarna stopten de transits. De planeet is er nog: haar baan kantelde, waarschijnlijk door een verborgen buur.",
+   "shorts": {
+    "sh1": "Een planeet zo groot als Jupiter verdween",
+    "sh2": "Acht dagen rond zijn ster",
+    "sh3": "Wat als de maanbaan niet gekanteld was?"
+   }
+  },
+  "sv": {
+   "title": "En jättelik planet försvann ur sikte – men finns kvar",
+   "hook": "I sju år såg astronomer den heta Jupiter-planeten TOI-2535 b passera framför sin stjärna, sedan upphörde passagerna. Planeten finns kvar: dess bana lutade, troligen på grund av en dold granne.",
+   "shorts": {
+    "sh1": "En Jupiterstor planet försvann",
+    "sh2": "Åtta dagar runt sin stjärna",
+    "sh3": "Tänk om månens bana inte lutade?"
+   }
+  },
+  "tr": {
+   "title": "Dev bir gezegen gözden kayboldu ama hâlâ orada",
+   "hook": "Gökbilimciler yedi yıl boyunca sıcak Jüpiter TOI-2535 b'nin yıldızının önünden geçişini izledi, sonra geçişler durdu. Gezegen hâlâ orada: yörüngesi eğildi, büyük olasılıkla gizli bir komşu yüzünden.",
+   "shorts": {
+    "sh1": "Jüpiter boyutunda bir gezegen kayboldu",
+    "sh2": "Yıldızın etrafında sekiz gün",
+    "sh3": "Ay'ın yörüngesi eğik olmasaydı?"
+   }
+  },
+  "ru": {
+   "title": "Гигантская планета пропала из виду, но она всё ещё там",
+   "hook": "Семь лет астрономы наблюдали, как горячий юпитер TOI-2535 b проходит перед своей звездой, потом прохождения прекратились. Планета на месте: её орбита наклонилась, вероятно, из-за скрытого соседа.",
+   "shorts": {
+    "sh1": "Планета размером с Юпитер исчезла",
+    "sh2": "Восемь дней вокруг звезды",
+    "sh3": "А если бы орбита Луны не была наклонена?"
+   }
+  },
+  "uk": {
+   "title": "Гігантська планета зникла з поля зору, але вона досі там",
+   "hook": "Сім років астрономи спостерігали, як гарячий юпітер TOI-2535 b проходить перед своєю зіркою, а потім проходження припинилися. Планета на місці: її орбіта нахилилася, ймовірно, через прихованого сусіда.",
+   "shorts": {
+    "sh1": "Планета завбільшки з Юпітер зникла",
+    "sh2": "Вісім днів навколо зорі",
+    "sh3": "А якби орбіта Місяця не була нахилена?"
+   }
+  },
+  "ar": {
+   "title": "كوكب عملاق اختفى عن الأنظار، لكنه ما زال هناك",
+   "hook": "راقب علماء الفلك المشتري الساخن TOI-2535 b وهو يعبر أمام نجمه سبع سنوات، ثم توقفت العبورات. الكوكب ما زال هناك؛ فقد مال مداره على الأرجح بسبب جار خفي.",
+   "shorts": {
+    "sh1": "كوكب بحجم المشتري اختفى",
+    "sh2": "ثمانية أيام حول نجمه",
+    "sh3": "ماذا لو لم يكن مدار القمر مائلاً؟"
+   }
+  },
+  "hi": {
+   "title": "एक विशाल ग्रह नज़रों से ओझल हो गया, पर वह अब भी वहीं है",
+   "hook": "खगोलविदों ने सात साल तक गर्म बृहस्पति TOI-2535 b को अपने तारे के सामने से गुज़रते देखा, फिर ये गुज़रना बंद हो गया। ग्रह वहीं है; उसकी कक्षा झुक गई, संभवतः एक छिपे पड़ोसी की वजह से।",
+   "shorts": {
+    "sh1": "बृहस्पति जितना बड़ा ग्रह गायब हो गया",
+    "sh2": "तारे के चारों ओर आठ दिन",
+    "sh3": "अगर चंद्रमा की कक्षा झुकी न होती तो?"
+   }
+  },
+  "id": {
+   "title": "Planet raksasa lenyap dari pandangan, tapi masih ada di sana",
+   "hook": "Selama tujuh tahun astronom melihat Jupiter panas TOI-2535 b melintas di depan bintangnya, lalu transit berhenti. Planet itu masih ada: orbitnya miring, kemungkinan karena tetangga tersembunyi.",
+   "shorts": {
+    "sh1": "Planet sebesar Jupiter menghilang",
+    "sh2": "Delapan hari mengitari bintangnya",
+    "sh3": "Bagaimana jika orbit Bulan tidak miring?"
+   }
+  },
+  "ja": {
+   "title": "巨大惑星が観測から消えた。でも、まだそこにある",
+   "hook": "天文学者は7年間、ホットジュピターTOI-2535 bが恒星の前を横切る様子を観測してきましたが、やがてトランジットは止まりました。惑星は今もそこにあり、軌道が傾いたのは隠れた隣の惑星のせいとみられます。",
+   "shorts": {
+    "sh1": "木星サイズの惑星が見えなくなった",
+    "sh2": "恒星をたった8日で一周",
+    "sh3": "月の軌道が傾いていなかったら？"
+   }
+  },
+  "ko": {
+   "title": "거대 행성이 시야에서 사라졌다, 하지만 여전히 거기 있다",
+   "hook": "천문학자들은 7년 동안 뜨거운 목성 TOI-2535 b가 별 앞을 지나는 것을 관측했지만, 이후 통과가 멈췄습니다. 행성은 그대로 있고, 숨은 이웃 행성 때문에 궤도가 기운 것으로 보입니다.",
+   "shorts": {
+    "sh1": "목성만 한 행성이 사라졌다",
+    "sh2": "별을 도는 데 8일",
+    "sh3": "달 궤도가 기울지 않았다면?"
+   }
+  },
+  "vi": {
+   "title": "Một hành tinh khổng lồ biến mất khỏi tầm nhìn, nhưng vẫn ở đó",
+   "hook": "Suốt bảy năm, các nhà thiên văn thấy sao Mộc nóng TOI-2535 b đi qua trước ngôi sao của nó, rồi các lần đi qua dừng lại. Hành tinh vẫn ở đó: quỹ đạo của nó bị nghiêng, nhiều khả năng do một người hàng xóm ẩn giấu.",
+   "shorts": {
+    "sh1": "Hành tinh cỡ sao Mộc vừa biến mất",
+    "sh2": "Tám ngày quanh ngôi sao",
+    "sh3": "Nếu quỹ đạo Mặt Trăng không nghiêng?"
+   }
+  },
+  "th": {
+   "title": "ดาวเคราะห์ยักษ์หายไปจากสายตา แต่ยังอยู่ตรงนั้น",
+   "hook": "นักดาราศาสตร์เฝ้าดูดาวพฤหัสบดีร้อน TOI-2535 b ผ่านหน้าดาวแม่นาน 7 ปี แล้วการผ่านหน้าก็หยุดลง ดาวยังอยู่ที่เดิม วงโคจรเอียงไป น่าจะเพราะเพื่อนบ้านที่มองไม่เห็น",
+   "shorts": {
+    "sh1": "ดาวขนาดเท่าดาวพฤหัสหายไป",
+    "sh2": "8 วันรอบดาวแม่",
+    "sh3": "ถ้าวงโคจรของดวงจันทร์ไม่เอียงล่ะ?"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Astronomers watched the hot Jupiter TOI-2535 b cross its star for seven years, then the transits stopped. The planet is still there. Its orbit tilted, and a hidden neighbour is the likely cause. Here is the story.",
+  "tags": [
+   "TOI-2535 b",
+   "disappearing planet",
+   "hot Jupiter",
+   "TESS",
+   "exoplanet",
+   "UCLA",
+   "space news",
+   "astronomy",
+   "science news",
+   "Kitt Peak"
+  ],
+  "playlist": "Science & Space",
+  "affiliate": []
+ },
+ "format": "mystery",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "WHERE DID IT GO",
+ "next_videos": [
+  {
+   "thumb": "../003-roman-first-images/thumbnail.png",
+   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+   "video_id": "rY-BVYSkw14"
+  },
+  {
+   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
+   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
+   "video_id": "X8VRATv8qFQ"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "THE PLANET THAT VANISHED",
+  "highlight": "VANISHED",
+  "badge": "1,000 LY",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+  "https://phys.org/news/2026-11-planet-neighbor.html",
+  "https://arxiv.org/pdf/2611.13343"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A planet the size of Jupiter, burning hot and a thousand light-years away, has vanished from our telescopes. Not destroyed. Not swallowed. It is still out there, circling its star every eight days. But astronomers who watched it cross that star again and again for seven years suddenly cannot see it do that anymore. A team led by UCLA reports that the planet's orbit has tilted, and that an unseen neighbour is almost certainly the cause. The story went around again this week, and the strangest part is how long we may have to wait to see it return. Stay to the end for that number.",
+   "queries": [
+    "TESS satellite",
+    "exoplanet",
+    "hot Jupiter artist concept",
+    "star planet transit"
+   ],
+   "vqueries": [
+    "space stars",
+    "planet animation",
+    "telescope night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "How planets are found",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "To understand the vanishing act, you need to know how most planets are found. Nobody photographs them. Instead, astronomers stare at a star and wait for a tiny dip in its brightness. If a planet passes in front of the star, as seen from Earth, it blocks a sliver of light. That is called a transit. NASA's TESS satellite watches huge numbers of stars this way. It counts the dips, then works out the size and the orbit of whatever is causing them. It is simple, and it works. But it has one big weakness. The planet must line up with our view. If the orbit tilts even a little, the dips stop.",
+   "queries": [
+    "TESS spacecraft",
+    "transit method exoplanet",
+    "star light curve",
+    "NASA TESS"
+   ],
+   "vqueries": [
+    "star field timelapse",
+    "satellite orbit earth",
+    "night sky stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Meet TOI-2535 b",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The planet in this story is called TOI-2535 b. It is what astronomers call a hot Jupiter: a gas giant about the size of Jupiter, but orbiting very close to its star. How close? One trip around takes only eight and a quarter days. Mercury, the closest planet to our Sun, takes eighty-eight days. By my math, that means this giant laps its star more than ten times for every single Mercury orbit. It sits about a thousand light-years from Earth, so the light we collect from that system left it roughly a thousand years ago, around the time Vikings were reaching North America.",
+   "queries": [
+    "Jupiter",
+    "Mercury planet",
+    "hot Jupiter",
+    "Sun star"
+   ],
+   "vqueries": [
+    "jupiter planet",
+    "sun surface",
+    "planet orbit animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Seven years of data",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "TESS watched this star from April 2019 to March 2026. That is almost seven years. In that time the planet went around its star about three hundred times, by my math. The early transits looked normal: a clean dip, the same length each time. Then something started to drift. Astronomers follow up on odd signals, so a second telescope joined in, the three-and-a-half-metre WIYN telescope at Kitt Peak in Arizona. It measured the tiny wobble the planet causes in its star's motion. Together, the two kinds of data told a story that nobody had expected.",
+   "queries": [
+    "Kitt Peak National Observatory",
+    "WIYN telescope",
+    "Kitt Peak",
+    "observatory dome"
+   ],
+   "vqueries": [
+    "observatory telescope",
+    "telescope dome night",
+    "astronomer telescope"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "The timing slipped",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, the timing slipped. A transit should arrive like a train on a schedule. But for TOI-2535 b, the transits began arriving early or late, by as much as six hours compared with predictions. Then the dips got shorter. Then they got shallower, meaning the planet blocked less and less starlight. Picture a ball rolling past a lamp, but the ball keeps drifting toward the edge of the beam. At first it crosses the middle. Then it only clips the rim. And finally, in 2026, it missed the lamp completely. The transits stopped.",
+   "queries": [
+    "light curve",
+    "star brightness",
+    "eclipse",
+    "planet transit"
+   ],
+   "vqueries": [
+    "eclipse timelapse",
+    "lamp light",
+    "clock time lapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this one is bending your brain, subscribe. There is a new story explained here every day.",
+   "queries": [
+    "Earth from space",
+    "stars"
+   ],
+   "vqueries": [
+    "stars night sky"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Not gone, just tilted",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So where did the planet go? Nowhere. This is the key point, and plenty of headlines gloss over it. TOI-2535 b did not break apart and it did not fall into its star. Its orbit changed angle. Picture a hula hoop around a lamp, seen exactly edge-on, with a bead sliding around the hoop. The bead passes in front of the lamp once per lap. Now tilt the hoop. The bead still goes around, but it passes above or below the lamp. The bead is fine. Your viewing angle is the problem. That is what happened here. The planet still circles its star every eight days. We just no longer get the alignment that makes it visible.",
+   "queries": [
+    "orbit diagram",
+    "planet orbit tilt",
+    "gas giant",
+    "exoplanet"
+   ],
+   "vqueries": [
+    "planet orbit animation",
+    "hula hoop",
+    "spinning ring"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The hidden neighbour",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "But orbits do not tilt on their own. Something has to push. The team's answer is a second planet, one we cannot see, on an orbit that is tilted compared with TOI-2535 b's. Its gravity tugs on the hot Jupiter a little with every lap, and over years those tugs add up. The astronomers inferred this companion from the pattern: the shifting transit times and the measurements from Arizona point to a close, massive neighbour. Nobody has detected it directly. The researchers say it might cross the face of the star sooner than TOI-2535 b does, and that would finally give us a first direct look at it.",
+   "queries": [
+    "exoplanet system",
+    "two planets orbit star",
+    "gas giant planet",
+    "star system"
+   ],
+   "vqueries": [
+    "planet orbit animation",
+    "space stars",
+    "solar system animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Wobbling like a top",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "UCLA's description is wonderful: the two planets' orbits wobble like spinning tops. When you spin a top, its axis slowly circles around. Two nearby planets with different tilts do something similar to each other. Each one drags the other's orbit around in a slow circle, a motion astronomers call precession. In our own solar system this happens too, but gently, because the planets are far apart and their orbits are nearly flat. Here the planets are packed close together, so the effect is big. Samuel Yee, the lead author, said this is the most extreme example they have seen, because the two planets are interacting so strongly.",
+   "queries": [
+    "spinning top",
+    "gyroscope",
+    "orbit precession",
+    "UCLA campus"
+   ],
+   "vqueries": [
+    "spinning top",
+    "gyroscope spinning",
+    "planet orbit animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The Moon comparison",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Erik Petigura, the UCLA astrophysicist on the paper, offered a neat comparison. The Moon's orbit is tilted about five degrees compared with Earth's path around the Sun. That is why we do not get an eclipse every month. If the Moon's orbit were perfectly aligned, he said, we would see an eclipse every month. Five degrees is a tiny tilt, yet it decides whether the Moon's shadow lands on Earth or sails past. For TOI-2535 b, a similar change was enough to carry the planet out of our line of sight. A planet's orbit is a thin ring in space, and we look at it through a keyhole.",
+   "queries": [
+    "solar eclipse",
+    "lunar eclipse",
+    "Moon",
+    "total solar eclipse"
+   ],
+   "vqueries": [
+    "solar eclipse",
+    "moon orbit earth",
+    "full moon"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "How a giant gets so close",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the deeper puzzle. Gas giants like Jupiter are thought to form far from their star, beyond the frost line, where ice is plentiful. So how does a Jupiter end up eight days from its star? Astronomers have two main ideas. One is violent: a close encounter with another planet flings the giant into a tight orbit. The other is gentle: the planet slowly spirals inward through the disc of gas and dust around the young star. Because TOI-2535 b has a close neighbour, Yee said, it probably migrated by slowly spiraling in instead of getting flung in. A violent fling would likely have disturbed any neighbour, which is why the neighbour counts as a clue.",
+   "queries": [
+    "protoplanetary disk",
+    "young star disk",
+    "Jupiter",
+    "planet formation"
+   ],
+   "vqueries": [
+    "protoplanetary disk animation",
+    "nebula space",
+    "planet formation animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "A rare route",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The team says this gentle route does not happen very often, which makes this system valuable. Many of the hot Jupiters we know are loners. This one has company, and the company is strong enough to rearrange its orbit within a few years. That makes it a natural laboratory for a big question: how do planetary systems end up arranged the way they are? There is also a caution. The hidden planet is inferred, not seen. Other explanations deserve testing, and astronomers will want more data before they call it settled. That is how this kind of science is supposed to work.",
+   "queries": [
+    "exoplanet",
+    "planetary system",
+    "Kepler telescope",
+    "astronomy"
+   ],
+   "vqueries": [
+    "telescope night sky",
+    "space stars",
+    "galaxy timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "When it returns",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So when does it come back? The estimate is thirty to fifty years. That is the number I promised. Thirty to fifty years means roughly thirteen hundred to twenty-two hundred more laps around the star before we see another transit, by my math. If you are twenty-five today, you might be in your fifties or seventies when it returns. The hidden neighbour could show up sooner, though. If it crosses the star, astronomers would get a transit from a planet we have never seen before. Either way, the star keeps shining and the planet keeps circling. It just is not looking at us.",
+   "queries": [
+    "calendar",
+    "clock",
+    "star",
+    "telescope"
+   ],
+   "vqueries": [
+    "clock time lapse",
+    "stars time lapse",
+    "night sky timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why should an ordinary person care about a planet nobody will ever visit? Because this is how we learn to read other worlds from a flicker of light. Seven years of dips told astronomers about a planet we cannot see, pulling on one we can barely see. It also corrects a quiet assumption: that a planet we have found will always be there to find again. A missing signal is not a missing planet. Sometimes the silence is the data. The paper is called A TESS Disappearing Act, and it appears in The Astrophysical Journal Letters. If you want another story about space telescopes catching something change, watch this next.",
+   "queries": [
+    "Earth from space",
+    "TESS spacecraft",
+    "galaxy",
+    "stars"
+   ],
+   "vqueries": [
+    "earth from space",
+    "stars night sky",
+    "galaxy timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreams_Become_Real.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Jupiter-Sized Planet Just Vanished",
+   "text": "A planet the size of Jupiter has vanished, and it is still there. TOI-2535 b circles its star every eight days. NASA's TESS watched it cross that star for almost seven years. Then the crossings slipped by hours and stopped in 2026. Its orbit tilted, probably thanks to a hidden neighbour, and it may stay hidden for thirty to fifty years. That is the reason that",
+   "source_segs": [
+    "s01",
+    "s05"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "A Jupiter-sized planet vanished from view but never left.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#astronomy",
+    "#exoplanet"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Eight Days Around Its Star",
+   "text": "Eight days. That is how long this giant planet takes to circle its star, while Mercury needs eighty-eight. TOI-2535 b is a hot Jupiter, a gas giant far closer to its star than Mercury is to our Sun. Gas giants should form far away, so how did it get so close? Probably a slow spiral inward, and that slow spiral led to a planet that circles in just",
+   "source_segs": [
+    "s03",
+    "s11"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "A gas giant that orbits ten times faster than Mercury.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#planet",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "What If the Moon Were Not Tilted?",
+   "text": "What if the Moon's orbit were not tilted? Astronomers say we would see an eclipse every month. It is tilted about five degrees, so most months its shadow misses Earth. A similar tilt just hid a whole planet from view. A tiny angle decides whether you see something or nothing, and that tiny angle raises one question:",
+   "source_segs": [
+    "s10",
+    "s07"
+   ],
+   "music": "Ether_Vox.mp3",
+   "desc_line": "How a small orbital tilt hides a planet, and the Moon's eclipses.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#eclipse",
+    "#astronomy"
+   ]
+  }
+ ]
+}
