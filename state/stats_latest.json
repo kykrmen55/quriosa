@@ -1,64 +1,79 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "days": 28,
  "channel": {
-  "viewCount": "4557",
+  "viewCount": "5958",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "16"
+  "videoCount": "18"
  },
  "videos": [
   {
-   "video": "lozmCEPc1Fc",
-   "views": 252,
-   "estimatedMinutesWatched": 34,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 48.24,
-   "subscribersGained": 2,
-   "likes": 4,
+   "video": "_srqfGJs84I",
+   "views": 1179,
+   "estimatedMinutesWatched": 262,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 58.709999999999994,
+   "subscribersGained": 1,
+   "likes": 13,
    "shares": 0,
-   "title": "The Anglerfish Male Literally Melts Into the Female 😳 #shorts",
+   "title": "The Ocean Made a Sound Nobody Could Explain #shorts",
    "privacy": "public",
-   "published": "2026-12-09T00:00:20Z",
-   "duration": "PT40S",
-   "total_views": 678
-  },
-  {
-   "video": "JYzb9cdZnIk",
-   "views": 4,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 2.93,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
-   "privacy": "public",
-   "published": "2026-12-08T22:10:38Z",
-   "duration": "PT8M2S",
-   "total_views": 6
+   "published": "2026-12-09T11:00:36Z",
+   "duration": "PT39S",
+   "total_views": 1305
   },
   {
    "video": "O9qx0-cp_cE",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 38.74,
-   "subscribersGained": 0,
-   "likes": 0,
+   "views": 974,
+   "estimatedMinutesWatched": 324,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 88.09,
+   "subscribersGained": 2,
+   "likes": 19,
    "shares": 0,
    "title": "NASA Fixed Voyager 1 From 15 Billion Miles Away #shorts",
    "privacy": "public",
    "published": "2026-12-10T00:00:31Z",
    "duration": "PT37S",
-   "total_views": 1082
+   "total_views": 1248
+  },
+  {
+   "video": "qUuQ9qKCOtE",
+   "views": 725,
+   "estimatedMinutesWatched": 186,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 64.33,
+   "subscribersGained": 2,
+   "likes": 13,
+   "shares": 0,
+   "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T14:00:00Z",
+   "duration": "PT40S",
+   "total_views": 1176
+  },
+  {
+   "video": "lozmCEPc1Fc",
+   "views": 626,
+   "estimatedMinutesWatched": 108,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 52.1,
+   "subscribersGained": 3,
+   "likes": 13,
+   "shares": 0,
+   "title": "The Anglerfish Male Literally Melts Into the Female 😳 #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T00:00:20Z",
+   "duration": "PT40S",
+   "total_views": 681
   },
   {
    "video": "Ut7dVQDi16I",
-   "views": 1,
+   "views": 7,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 2,
-   "averageViewPercentage": 7.62,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 44.61,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -69,11 +84,26 @@
    "total_views": 9
   },
   {
+   "video": "JYzb9cdZnIk",
+   "views": 6,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 2.24,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "privacy": "public",
+   "published": "2026-12-08T22:10:38Z",
+   "duration": "PT8M2S",
+   "total_views": 6
+  },
+  {
    "video": "_2L8AOcb788",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 41,
-   "averageViewPercentage": 7.71,
+   "views": 5,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 5.31,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -84,34 +114,159 @@
    "total_views": 5
   },
   {
-   "video": "_srqfGJs84I",
+   "video": "GD6QCzvM_dI",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 33.56,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Earth Was Less Than One Pixel in This Photo #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T17:00:12Z",
+   "duration": "PT34S",
+   "total_views": 4
+  },
+  {
+   "video": "qik_DqLWZIY",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 106.93,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "This Meteor Shower Did Not Exist Until 1862 #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T18:00:20Z",
+   "duration": "PT28S",
+   "total_views": 3
+  },
+  {
+   "video": "3fcuBH7sFvY",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 44.74,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Strangest Shooting Stars of the Year #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T13:00:32Z",
+   "duration": "PT23S",
+   "total_views": 615
+  },
+  {
+   "video": "Xo7JoJDZoUc",
    "views": 1,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 4,
-   "averageViewPercentage": 12.03,
+   "averageViewPercentage": 21.13,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "The Ocean Made a Sound Nobody Could Explain #shorts",
+   "title": "This Space Rock Gets Hotter Than Molten Lead #shorts",
    "privacy": "public",
-   "published": "2026-12-09T11:00:36Z",
-   "duration": "PT39S",
-   "total_views": 1256
+   "published": "2026-12-10T15:00:12Z",
+   "duration": "PT23S",
+   "total_views": 7
   },
   {
-   "video": "qUuQ9qKCOtE",
+   "video": "h2FC6GHnnPk",
    "views": 1,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 3,
-   "averageViewPercentage": 9.34,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 2.23,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive #shorts",
+   "title": "The Geminids Peak Soon (And They Come From a Rock)",
    "privacy": "public",
-   "published": "2026-12-09T14:00:00Z",
-   "duration": "PT40S",
-   "total_views": 1171
+   "published": "2026-12-10T16:00:07Z",
+   "duration": "PT10M51S",
+   "total_views": 2
+  },
+  {
+   "video": "VMtvPvzwagE",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "privacy": "public",
+   "published": "2026-12-11T17:00:35Z",
+   "duration": "PT10M1S",
+   "total_views": 2
+  },
+  {
+   "video": "7U3FrHte9Tc",
+   "title": "This Tomb Is Lit Once a Year #shorts",
+   "privacy": "private",
+   "published": "2026-12-11T13:21:06Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "hM3qrDdJ9PA",
+   "title": "The Shortest Day Is Not the Earliest Sunset #shorts",
+   "privacy": "private",
+   "published": "2026-12-11T13:21:04Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "T2wLjshQMig",
+   "title": "Earth Is Closest to the Sun in Winter #shorts",
+   "privacy": "private",
+   "published": "2026-12-11T13:21:01Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "jDd8oQ3BKBc",
+   "title": "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
+   "privacy": "private",
+   "published": "2026-12-11T13:20:44Z",
+   "duration": "PT8M20S",
+   "total_views": 1
+  },
+  {
+   "video": "EpY-YBuMs2c",
+   "title": "Two Gorillas Beat an Electric Barrier Together #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T12:00:29Z",
+   "duration": "PT24S",
+   "total_views": 465
+  },
+  {
+   "video": "w7QbOZwYtxw",
+   "title": "Nobody Has Stood on the Moon Since 1972 #shorts",
+   "privacy": "private",
+   "published": "2026-12-11T11:33:54Z",
+   "duration": "PT25S",
+   "total_views": 4
+  },
+  {
+   "video": "1BwMhZKyXTE",
+   "title": "Orange Soil on the Moon Shocked Everyone #shorts",
+   "privacy": "private",
+   "published": "2026-12-11T11:33:53Z",
+   "duration": "PT25S",
+   "total_views": 3
+  },
+  {
+   "video": "HbGSgzfCpqs",
+   "title": "The Only Night Launch to the Moon #shorts",
+   "privacy": "private",
+   "published": "2026-12-11T11:33:51Z",
+   "duration": "PT28S",
+   "total_views": 2
+  },
+  {
+   "video": "VxcHjDQ636Q",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "privacy": "private",
+   "published": "2026-12-11T11:33:39Z",
+   "duration": "PT8M21S",
+   "total_views": 1
   },
   {
    "video": "BFtbFrSzBQM",
@@ -119,7 +274,7 @@
    "privacy": "public",
    "published": "2026-12-11T02:00:21Z",
    "duration": "PT27S",
-   "total_views": 215
+   "total_views": 304
   },
   {
    "video": "yLuLpzOtohc",
@@ -127,7 +282,7 @@
    "privacy": "public",
    "published": "2026-12-11T00:00:28Z",
    "duration": "PT24S",
-   "total_views": 244
+   "total_views": 261
   },
   {
    "video": "kMIZYn8SIuw",
@@ -135,7 +290,7 @@
    "privacy": "public",
    "published": "2026-12-10T22:00:24Z",
    "duration": "PT10M19S",
-   "total_views": 3
+   "total_views": 5
   },
   {
    "video": "8ONEihFl3aY",
@@ -144,62 +299,6 @@
    "published": "2026-12-10T20:00:09Z",
    "duration": "PT23S",
    "total_views": 1
-  },
-  {
-   "video": "qik_DqLWZIY",
-   "title": "This Meteor Shower Did Not Exist Until 1862 #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T18:00:20Z",
-   "duration": "PT28S",
-   "total_views": 3
-  },
-  {
-   "video": "h2FC6GHnnPk",
-   "title": "The Geminids Peak Soon (And They Come From a Rock)",
-   "privacy": "public",
-   "published": "2026-12-10T16:00:07Z",
-   "duration": "PT10M51S",
-   "total_views": 2
-  },
-  {
-   "video": "Xo7JoJDZoUc",
-   "title": "This Space Rock Gets Hotter Than Molten Lead #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T15:00:12Z",
-   "duration": "PT23S",
-   "total_views": 7
-  },
-  {
-   "video": "3fcuBH7sFvY",
-   "title": "The Strangest Shooting Stars of the Year #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T13:00:32Z",
-   "duration": "PT23S",
-   "total_views": 590
-  },
-  {
-   "video": "EpY-YBuMs2c",
-   "title": "Two Gorillas Beat an Electric Barrier Together #shorts",
-   "privacy": "private",
-   "published": "2026-12-10T12:04:54Z",
-   "duration": "PT24S",
-   "total_views": 4
-  },
-  {
-   "video": "VMtvPvzwagE",
-   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
-   "privacy": "private",
-   "published": "2026-12-10T12:04:33Z",
-   "duration": "PT10M1S",
-   "total_views": 1
-  },
-  {
-   "video": "GD6QCzvM_dI",
-   "title": "Earth Was Less Than One Pixel in This Photo #shorts",
-   "privacy": "public",
-   "published": "2026-12-09T17:00:12Z",
-   "duration": "PT34S",
-   "total_views": 4
   }
  ]
 }

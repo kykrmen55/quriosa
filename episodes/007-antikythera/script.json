@@ -1,6 +1,6 @@
 {
  "id": "007-antikythera",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Evergreen history mystery (category not yet used); classic high-curiosity 'impossible object' hook; 'why nobody can explain' format.",
  "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
@@ -98,7 +98,14 @@
      "end"
     ]
    ],
-   "music": "Lost_Frontier.mp3"
+   "music": "Lost_Frontier.mp3",
+   "bad_v": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -118,7 +125,10 @@
     "underwater wreck",
     "ancient statue"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
@@ -152,7 +162,15 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -169,7 +187,13 @@
     "ancient greece ruins",
     "mediterranean sea"
    ],
-   "bad": [],
+   "bad": [
+    3,
+    6,
+    8,
+    9,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
@@ -196,14 +220,31 @@
     "x-ray scan",
     "museum"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s06",
@@ -223,14 +264,33 @@
     "gear mechanism",
     "clockwork"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -250,14 +310,30 @@
     "moon phases",
     "night sky planets"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    9,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    8,
+    9
+   ]
   },
   {
    "id": "s08",
@@ -277,14 +353,19 @@
     "eclipse corona",
     "astronomy"
    ],
-   "bad": [],
+   "bad": [
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s09",
@@ -304,14 +385,20 @@
     "moon phases",
     "gears turning"
    ],
-   "bad": [],
+   "bad": [
+    0
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Despair_and_Triumph.mp3"
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    8,
+    9
+   ]
   },
   {
    "id": "s10",
@@ -331,7 +418,17 @@
     "harbor ancient",
     "astronomy ancient"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    11
+   ],
    "sfx": [
     [
      "whoosh",
@@ -358,7 +455,14 @@
     "ancient greece",
     "old manuscript"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -385,14 +489,29 @@
     "ancient writing",
     "laboratory"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9
+   ]
   },
   {
    "id": "s13",
@@ -419,7 +538,15 @@
      "end"
     ]
    ],
-   "music": "Inspired.mp3"
+   "music": "Inspired.mp3",
+   "bad_v": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s14",
@@ -439,7 +566,9 @@
     "clock gears",
     "medieval cathedral"
    ],
-   "bad": [],
+   "bad": [
+    0
+   ],
    "sfx": [
     [
      "whoosh",
@@ -466,7 +595,10 @@
     "night sky stars",
     "ancient greece ruins"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    3
+   ],
    "sfx": [
     [
      "whoosh",

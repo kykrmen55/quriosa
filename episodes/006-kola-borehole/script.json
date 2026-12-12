@@ -1,6 +1,6 @@
 {
  "id": "006-kola-borehole",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Evergreen 'bottom of X' journey (double down on the ocean-descent format that opened the channel); category engineering/Earth; hell-sounds myth gives a hook plus debunk.",
  "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
@@ -95,7 +95,14 @@
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    8
+   ]
   },
   {
    "id": "s02",
@@ -115,14 +122,30 @@
     "soviet archive",
     "earth layers"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ]
   },
   {
    "id": "s03",
@@ -142,14 +165,29 @@
     "rock core",
     "drill bit"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    8,
+    9,
+    10,
+    11
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -169,14 +207,30 @@
     "geologist",
     "rock layers"
    ],
-   "bad": [],
+   "bad": [
+    7,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -193,14 +247,23 @@
     "drilling rig",
     "rock layers"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    0,
+    2,
+    3,
+    6
+   ]
   },
   {
    "id": "s06",
@@ -220,14 +283,23 @@
     "rock water",
     "dripping water"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    7,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    0,
+    1
+   ]
   },
   {
    "id": "s07",
@@ -247,14 +319,27 @@
     "fossil",
     "plankton"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dreamer.mp3"
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s08",
@@ -281,7 +366,17 @@
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
   },
   {
    "id": "s09",
@@ -308,7 +403,16 @@
      "end"
     ]
    ],
-   "music": "Unseen_Horrors.mp3"
+   "music": "Unseen_Horrors.mp3",
+   "bad_v": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s10",
@@ -335,7 +439,15 @@
      "end"
     ]
    ],
-   "music": "Despair_and_Triumph.mp3"
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ]
   },
   {
    "id": "s11",
@@ -362,7 +474,12 @@
      "end"
     ]
    ],
-   "music": "Unseen_Horrors.mp3"
+   "music": "Unseen_Horrors.mp3",
+   "bad_v": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s12",

@@ -1,7 +1,7 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **pá 11. 12. 18:00** – Two Gorillas Built a Living Ladder to Beat a Fence
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **so 12. 12. 16:00** – The Last Humans on the Moon Left 54 Years Ago This Week
+Připravených scénářů ve frontě: **1**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -31,3 +31,11 @@ Připravených scénářů ve frontě: **3**
 | so 12. 12. 23:00 | Short | Earth Is Closest to the Sun in Winter | https://youtu.be/T2wLjshQMig |
 | ne 13. 12. 01:00 | Short | The Shortest Day Is Not the Earliest Sunset | https://youtu.be/hM3qrDdJ9PA |
 | ne 13. 12. 03:00 | Short | This Tomb Is Lit Once a Year | https://youtu.be/7U3FrHte9Tc |
+| ne 13. 12. 13:00 | Short | The Deepest Hole Ever Dug Is Nine Inches Wide | https://youtu.be/oSbJQUe5ifs |
+| ne 13. 12. 16:00 | Short | The Rock at the Bottom Was Far Hotter Than Expected | https://youtu.be/HKBsIh9hTio |
+| ne 13. 12. 18:00 | Short | They Found Tiny Fossils Six Kilometers Underground | https://youtu.be/hPBcMT5wR1c |
+| ne 13. 12. 19:00 | Video | Let's Go Down the Deepest Hole Humans Ever Dug | https://youtu.be/4dyZY5njCy4 |
+| ne 13. 12. 21:00 | Short | Sponge Divers Found a 2,000-Year-Old Machine | https://youtu.be/u5NeCjJtCXI |
+| po 14. 12. 00:00 | Short | This Ancient Machine Predicted Eclipses | https://youtu.be/wfiGfz6rBB4 |
+| po 14. 12. 01:00 | Video | The 2,000-Year-Old Computer Found in a Shipwreck | https://youtu.be/NwTzPIkgpR4 |
+| po 14. 12. 04:00 | Short | Nothing This Complex Appeared for 1,000 Years | https://youtu.be/4rUG_OwKAmQ |

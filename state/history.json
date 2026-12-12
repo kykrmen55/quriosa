@@ -99,5 +99,35 @@
    "sh3": "7U3FrHte9Tc"
   },
   "why": "Topical/seasonal: the December solstice is Dec 21 2026 (20:50 UT), everyone searches 'shortest day'; myth-vs-fact format after a story episode; space/Earth category."
+ },
+ {
+  "episode": "006-kola-borehole",
+  "date": "2026-12-12",
+  "topic": "Kola Superdeep Borehole, the deepest hole ever drilled (12,262 m), what it found, why it stopped, the hell-sounds myth",
+  "category": "planet Earth & engineering",
+  "format": "journey",
+  "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
+  "video_ids": {
+   "main": "4dyZY5njCy4",
+   "sh1": "oSbJQUe5ifs",
+   "sh2": "HKBsIh9hTio",
+   "sh3": "hPBcMT5wR1c"
+  },
+  "why": "Evergreen 'bottom of X' journey (double down on the ocean-descent format that opened the channel); category engineering/Earth; hell-sounds myth gives a hook plus debunk."
+ },
+ {
+  "episode": "007-antikythera",
+  "date": "2026-12-12",
+  "topic": "Antikythera mechanism: ancient Greek analogue astronomical calculator found in a Roman-era shipwreck",
+  "category": "ancient history & lost civilizations",
+  "format": "why nobody can explain",
+  "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+  "video_ids": {
+   "main": "NwTzPIkgpR4",
+   "sh1": "u5NeCjJtCXI",
+   "sh2": "wfiGfz6rBB4",
+   "sh3": "4rUG_OwKAmQ"
+  },
+  "why": "Evergreen history mystery (category not yet used); classic high-curiosity 'impossible object' hook; 'why nobody can explain' format."
  }
 ]
