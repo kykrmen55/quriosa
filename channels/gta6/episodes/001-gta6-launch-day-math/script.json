@@ -1,0 +1,453 @@
+{
+ "id": "001-gta6-launch-day-math",
+ "status": "ready",
+ "news": true,
+ "why": "Dec 2026: GTA 6 record sales (Take-Two, Nov 20) and Game Awards sweep (Dec 10) are the top searched news",
+ "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+ "title_options": [
+  "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+  "The Real Numbers Behind GTA 6's Record Launch",
+  "GTA 6 Sales: What's Confirmed and What Isn't"
+ ],
+ "topic": "GTA 6 record launch numbers: 32.5M units pre-release, $3.79B day-one retail sales, Game Awards 2026 sweep",
+ "category": "records",
+ "loc": {
+  "cs": {
+   "title": "GTA 6 vydělalo za den 3,79 miliardy dolarů. Jak to spočítat",
+   "hook": "Take-Two uvádí, že GTA 6 se před vydáním prodalo 32,5 milionu kopií a první den dosáhlo maloobchodních tržeb 3,79 miliardy dolarů. Rozebíráme čísla, výhrady i úspěch na Game Awards.",
+   "shorts": {
+    "sh1": "GTA 6 vydělává přes 43 000 $ za sekundu",
+    "sh2": "GTA 6 smetlo Game Awards",
+    "sh3": "Číslo 53 milionů nikdo nepotvrdil"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 zarobilo za deň 3,79 miliardy dolárov. Aká je matematika",
+   "hook": "Take-Two uvádza, že GTA 6 sa pred vydaním predalo v 32,5 milióna kópiách a prvý deň dosiahlo maloobchodné tržby 3,79 miliardy dolárov. Rozoberáme čísla aj výhrady.",
+   "shorts": {
+    "sh1": "GTA 6 zarába vyše 43 000 $ za sekundu",
+    "sh2": "GTA 6 vyhralo Game Awards",
+    "sh3": "Číslo 53 miliónov nikto nepotvrdil"
+   }
+  },
+  "pl": {
+   "title": "GTA 6 zarobiło 3,79 mld dolarów w jeden dzień. Oto wyliczenia",
+   "hook": "Take-Two podaje, że GTA 6 sprzedało 32,5 mln kopii przed premierą, a sprzedaż detaliczna pierwszego dnia sięgnęła 3,79 mld dolarów. Wyjaśniamy liczby i zastrzeżenia.",
+   "shorts": {
+    "sh1": "GTA 6 zarabiało ponad 43 000 $ na sekundę",
+    "sh2": "GTA 6 zmiotło Game Awards",
+    "sh3": "Liczby 53 mln nikt nie potwierdził"
+   }
+  },
+  "de": {
+   "title": "GTA 6 machte 3,79 Mrd. Dollar an einem Tag – die Rechnung",
+   "hook": "Laut Take-Two verkaufte sich GTA 6 vor Release 32,5 Millionen Mal und erreichte am ersten Tag 3,79 Milliarden Dollar Handelsumsatz. Wir erklären Zahlen und Einschränkungen.",
+   "shorts": {
+    "sh1": "GTA 6 verdiente über 43.000 $ pro Sekunde",
+    "sh2": "GTA 6 räumt bei den Game Awards ab",
+    "sh3": "Die 53-Millionen-Zahl bestätigte niemand"
+   }
+  },
+  "fr": {
+   "title": "GTA 6 : 3,79 milliards de dollars en un jour, le calcul",
+   "hook": "Selon Take-Two, GTA 6 s'est vendu à 32,5 millions d'exemplaires avant sa sortie et a atteint 3,79 milliards de dollars de ventes au détail le premier jour. On décortique les chiffres.",
+   "shorts": {
+    "sh1": "GTA 6 gagnait plus de 43 000 $ par seconde",
+    "sh2": "GTA 6 rafle les Game Awards",
+    "sh3": "Le chiffre de 53 millions jamais confirmé"
+   }
+  },
+  "es": {
+   "title": "GTA 6 ingresó 3.790 millones en un día: las cuentas",
+   "hook": "Take-Two dice que GTA 6 vendió 32,5 millones de copias antes de salir y alcanzó 3.790 millones de dólares en ventas minoristas el primer día. Analizamos las cifras y sus matices.",
+   "shorts": {
+    "sh1": "GTA 6 ingresó más de 43.000 $ por segundo",
+    "sh2": "GTA 6 arrasa en los Game Awards",
+    "sh3": "La cifra de 53 millones nadie la confirmó"
+   }
+  },
+  "pt": {
+   "title": "GTA 6 faturou US$ 3,79 bilhões em um dia: a conta",
+   "hook": "A Take-Two diz que GTA 6 vendeu 32,5 milhões de cópias antes do lançamento e chegou a US$ 3,79 bilhões em vendas no varejo no primeiro dia. Veja os números e as ressalvas.",
+   "shorts": {
+    "sh1": "GTA 6 faturou mais de US$ 43 mil por segundo",
+    "sh2": "GTA 6 varre o Game Awards",
+    "sh3": "O número de 53 milhões ninguém confirmou"
+   }
+  },
+  "it": {
+   "title": "GTA 6 ha incassato 3,79 miliardi in un giorno: i conti",
+   "hook": "Secondo Take-Two, GTA 6 ha venduto 32,5 milioni di copie prima dell'uscita e 3,79 miliardi di dollari al dettaglio il primo giorno. Analizziamo numeri e precisazioni.",
+   "shorts": {
+    "sh1": "GTA 6 incassava oltre 43.000 $ al secondo",
+    "sh2": "GTA 6 trionfa ai Game Awards",
+    "sh3": "Il numero da 53 milioni è mai confermato"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 haalde $3,79 miljard op in één dag: de som",
+   "hook": "Volgens Take-Two verkocht GTA 6 voor release 32,5 miljoen exemplaren en haalde het op dag één $3,79 miljard aan winkelverkopen. We leggen de cijfers en kanttekeningen uit.",
+   "shorts": {
+    "sh1": "GTA 6 verdiende $43.000 per seconde",
+    "sh2": "GTA 6 veegt de Game Awards schoon",
+    "sh3": "Het getal van 53 miljoen is onbevestigd"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 drog in 3,79 miljarder dollar på en dag – räkneexemplet",
+   "hook": "Take-Two säger att GTA 6 sålde 32,5 miljoner ex före lansering och nådde 3,79 miljarder dollar i detaljhandelsförsäljning första dagen. Vi går igenom siffrorna.",
+   "shorts": {
+    "sh1": "GTA 6 tjänade 43 000 $ varje sekund",
+    "sh2": "GTA 6 svepte Game Awards",
+    "sh3": "53-miljonerssiffran bekräftades aldrig"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 tek günde 3,79 milyar dolar yaptı: Hesap bu",
+   "hook": "Take-Two'ya göre GTA 6 çıkıştan önce 32,5 milyon sattı ve ilk gün 3,79 milyar dolarlık perakende satışa ulaştı. Rakamları ve dikkat edilecek noktaları anlatıyoruz.",
+   "shorts": {
+    "sh1": "GTA 6 saniyede 43.000 dolardan fazla kazandı",
+    "sh2": "GTA 6 Game Awards'ı silip süpürdü",
+    "sh3": "53 milyon rakamını kimse doğrulamadı"
+   }
+  },
+  "ru": {
+   "title": "GTA 6 заработала $3,79 млрд за день: считаем",
+   "hook": "По данным Take-Two, GTA 6 разошлась тиражом 32,5 млн до релиза, а розничные продажи в первый день достигли $3,79 млрд. Разбираем цифры и оговорки.",
+   "shorts": {
+    "sh1": "GTA 6 зарабатывала свыше $43 000 в секунду",
+    "sh2": "GTA 6 разгромила The Game Awards",
+    "sh3": "Цифру в 53 млн никто не подтвердил"
+   }
+  },
+  "uk": {
+   "title": "GTA 6 заробила $3,79 млрд за день: рахуємо",
+   "hook": "За даними Take-Two, GTA 6 розійшлася накладом 32,5 млн до релізу, а роздрібні продажі першого дня сягнули $3,79 млрд. Розбираємо цифри та застереження.",
+   "shorts": {
+    "sh1": "GTA 6 заробляла понад $43 000 за секунду",
+    "sh2": "GTA 6 розгромила The Game Awards",
+    "sh3": "Цифру 53 млн ніхто не підтвердив"
+   }
+  },
+  "ar": {
+   "title": "GTA 6 حققت 3.79 مليار دولار في يوم واحد: الحساب",
+   "hook": "تقول Take-Two إن GTA 6 باعت 32.5 مليون نسخة قبل الإصدار وبلغت مبيعاتها بالتجزئة 3.79 مليار دولار في اليوم الأول. نشرح الأرقام والتحفظات.",
+   "shorts": {
+    "sh1": "GTA 6 كسبت أكثر من 43 ألف دولار كل ثانية",
+    "sh2": "GTA 6 تكتسح جوائز Game Awards",
+    "sh3": "رقم 53 مليون لم يؤكده أحد"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 ने एक दिन में 3.79 अरब डॉलर कमाए: पूरा हिसाब",
+   "hook": "Take-Two के अनुसार GTA 6 रिलीज़ से पहले 3.25 करोड़ कॉपी बिकी और पहले दिन खुदरा बिक्री 3.79 अरब डॉलर रही। हम आँकड़े और शर्तें समझाते हैं।",
+   "shorts": {
+    "sh1": "GTA 6 हर सेकंड 43,000 डॉलर से ज़्यादा कमाता रहा",
+    "sh2": "GTA 6 ने Game Awards में बाज़ी मारी",
+    "sh3": "53 मिलियन का आँकड़ा किसी ने पुष्ट नहीं किया"
+   }
+  },
+  "id": {
+   "title": "GTA 6 raup $3,79 miliar sehari: ini hitungannya",
+   "hook": "Take-Two menyebut GTA 6 terjual 32,5 juta kopi sebelum rilis dan mencapai $3,79 miliar penjualan ritel di hari pertama. Kami bahas angka dan catatannya.",
+   "shorts": {
+    "sh1": "GTA 6 meraup lebih dari $43.000 per detik",
+    "sh2": "GTA 6 menyapu bersih Game Awards",
+    "sh3": "Angka 53 juta tak pernah dikonfirmasi"
+   }
+  },
+  "ja": {
+   "title": "GTA 6が1日で37.9億ドル。数字を読み解く",
+   "hook": "Take-Twoによると、GTA 6は発売前に3250万本を販売し、初日の小売売上は37.9億ドルに達しました。数字とその注意点を解説します。",
+   "shorts": {
+    "sh1": "GTA 6は毎秒4万3000ドル超を稼いだ",
+    "sh2": "GTA 6がGame Awardsを席巻",
+    "sh3": "5300万本という数字は未確認"
+   }
+  },
+  "ko": {
+   "title": "GTA 6, 하루 37.9억 달러: 계산해 봤습니다",
+   "hook": "Take-Two에 따르면 GTA 6는 출시 전 3,250만 장이 팔렸고 첫날 소매 매출 37.9억 달러를 기록했습니다. 숫자와 유의점을 풀어봅니다.",
+   "shorts": {
+    "sh1": "GTA 6는 매초 4만 3천 달러 넘게 벌었다",
+    "sh2": "GTA 6, 게임 어워드를 휩쓸다",
+    "sh3": "5,300만 장이라는 숫자는 미확인"
+   }
+  },
+  "vi": {
+   "title": "GTA 6 thu 3,79 tỷ USD trong một ngày: tính thế nào",
+   "hook": "Theo Take-Two, GTA 6 bán 32,5 triệu bản trước khi phát hành và đạt 3,79 tỷ USD doanh số bán lẻ ngày đầu. Chúng tôi phân tích số liệu và lưu ý.",
+   "shorts": {
+    "sh1": "GTA 6 thu hơn 43.000 USD mỗi giây",
+    "sh2": "GTA 6 thắng lớn tại Game Awards",
+    "sh3": "Con số 53 triệu chưa ai xác nhận"
+   }
+  },
+  "th": {
+   "title": "GTA 6 ทำเงิน 3.79 พันล้านดอลลาร์ในวันเดียว: คิดยังไง",
+   "hook": "Take-Two ระบุว่า GTA 6 ขายได้ 32.5 ล้านชุดก่อนวางขาย และยอดขายปลีกวันแรกแตะ 3.79 พันล้านดอลลาร์ เรามาดูตัวเลขและข้อควรระวัง",
+   "shorts": {
+    "sh1": "GTA 6 ทำเงินกว่า 43,000 ดอลลาร์ทุกวินาที",
+    "sh2": "GTA 6 กวาดรางวัล Game Awards",
+    "sh3": "ตัวเลข 53 ล้านไม่มีใครยืนยัน"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Take-Two says GTA 6 sold 32.5 million copies before release and reached $3.79 billion in day-one retail sales. Here is the math, the caveats, and what is only an estimate.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 sales",
+   "GTA 6 record",
+   "Game Awards 2026",
+   "Take-Two",
+   "Rockstar Games",
+   "GTA 6 news",
+   "Leonida"
+  ],
+  "playlist": "GTA 6 Top Lists",
+  "affiliate": []
+ },
+ "format": "scale",
+ "style": "punch",
+ "grade": "neutral",
+ "outro_text": "WATCH THE OPENING-HOURS GUIDE NEXT",
+ "next_videos": [],
+ "thumbnail": {
+  "image": "",
+  "headline": "$3.79 BILLION IN A DAY",
+  "highlight": "$3.79",
+  "badge": "RECORD",
+  "side": "left"
+ },
+ "sources": [
+  "https://forbes.com/sites/antoniopequenoiv/2026/11/20/gta-6-raked-in-38-billion-sales-on-first-day-the-largest-entertainment-launch-ever/",
+  "https://maketecheasier.com/gta-6-day-one-sales-record/",
+  "https://wccftech.com/grand-theft-auto-vi-wins-goty-tga-2026-most-awarded-game/",
+  "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+  "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
+  "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/",
+  "https://comicbook.com/gaming/news/gta-6-review-metacritic-score/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Thirty-two point five million copies. That is how many Take-Two says Grand Theft Auto six sold before the game was even out. Then came launch day, and the company reported three point seven nine billion dollars in worldwide retail sales in a single day. Take-Two calls it a record for entertainment in any medium. Those are big words, so today we do the math ourselves: what the numbers really mean, what they do not mean, and why one of them, the one you have probably seen most, was never confirmed. Stay to the end, because there is a catch hiding inside that big number, and it changes how you should read every sales headline.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The official numbers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, the facts, and only the facts. On November twentieth, 2026, Rockstar Games and its parent company Take-Two Interactive announced two figures. The first: thirty-two point five million units sold before release, which they describe as a record across all platforms. The second: three point seven nine billion dollars in worldwide retail sales on day one, with the count running through the end of November nineteenth, launch day. The announcement was also filed with the U.S. Securities and Exchange Commission, which matters, because a filing is not a tweet. Companies are legally careful about what they put in one. Remember these two numbers. Everything else today is built on them.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Dollars per second",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now let us make that number feel real. Three point seven nine billion dollars in one day. A day has eighty-six thousand, four hundred seconds. Divide, and you get roughly forty-three thousand, eight hundred dollars every single second, for twenty-four hours straight. That is my own calculation, and it assumes the sales were spread evenly across the day, which they were not. Real launches spike at midnight and around the first morning. But as an average it still works. Read this sentence slowly and, on average, another few hundred thousand dollars has been spent. That is the scale we are talking about, and we are only getting started.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Dollars per hour",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Try the same sum another way. Divide three point seven nine billion by twenty-four hours, and you get about one hundred and fifty-eight million dollars every hour. Here is a comparison to hold on to. Imagine a huge film that earns one hundred fifty-eight million dollars on its opening weekend. Now imagine a sum like that landing every hour, all day and all night. Again, this is an average, not an exact pace, because the numbers come from one total. But it shows why Take-Two calls this a record, and why the next segment matters so much.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Versus GTA 5",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "To judge a record, you need the old record. Back in 2013, Take-Two said Grand Theft Auto five made about eight hundred million dollars in its first twenty-four hours. That was huge then. Divide three point seven nine billion by eight hundred million, and you get about four point seven. So the new game's reported day one is nearly five times the old one. That is also how outlets covering the announcement described it. But pause here, because this is the part most videos skip. Prices, platforms and the size of the audience have all changed since 2013, and I have not seen an official adjusted comparison. A fair comparison needs context. The honest summary is this: it is bigger by any measure, but the gap is not all pure popularity.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "The catch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the catch I promised. The three point seven nine billion dollars is retail sales, not revenue. Retail sales means what customers paid at the checkout. But the console makers and the stores take a share. That means Take-Two itself receives less than the headline figure. This is normal in this industry, and it does not make the number false. It just makes it a different thing. Also, reports note that it is unclear whether the figure fully includes pre-orders, which reportedly brought in well over a billion dollars on their own. So when you see the number, read it as: how much shoppers spent, not how much the company banked.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Quick subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If numbers like these are your thing, subscribe. New GTA six videos every single day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "The estimate",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now to the number nobody confirmed. One analytics firm, Alinea Analytics, estimated about fifty-three million copies sold across PlayStation five and Xbox after the first week. You may have seen it in headlines. But it is an outside estimate, and Take-Two has not confirmed it. Take-Two has not released a combined total covering launch day and the days after. So treat fifty-three million the way you would treat a weather forecast: informed, useful, but not a measurement. Another outside group, Sensor Tower, estimated pre-order revenue on PlayStation and Xbox at two point three six billion dollars, which was far below what Take-Two reported later. Estimates and company reports can differ a lot.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Why estimates miss",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why was that estimate so far from the official figure? Outside analysts can only see a slice. They track store charts, public listings and sample data. They cannot see physical stores, gift cards, or every region's numbers. Take-Two sees its own sales. The company figure is about one point four three billion dollars higher than that earlier pre-order estimate. That is my own subtraction: three point seven nine minus two point three six. But careful, the two numbers measure different things, pre-orders on two platforms versus day-one retail worldwide. The lesson is simple. When two numbers disagree, first ask what each one is actually counting.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The Game Awards",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Money is one kind of record. Awards are another. On December tenth, 2026, at The Game Awards in Los Angeles, GTA six won Game of the Year. It was the first time Rockstar took the top prize at the show. Rob Nelson, head of Rockstar North, accepted it. Reports say the game won eight awards that night, including Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Action Adventure and the fan-voted Players' Voice. It also took Best Performance for Manni L. Perez as Lucia Caminos. The one category it lost, according to the reports, was Best Art Direction.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Counting awards",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, how many awards is that? Here the sources disagree, and I will not pick a side without saying so. Most outlets report eight wins on the night. Variety and Wccftech say ten, because they add two earlier Most Anticipated Game wins, from 2024 and 2025, to the total. Wccftech says that makes it the most awarded game in the show's history. Both ways of counting are defensible. The honest line is this: eight on the night, ten across the show's history, if you count the earlier ones. A good rule for any ranking video: when numbers differ, the difference is usually the counting method, not a mistake.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "The score",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about critics? Reports this week said a new seven out of ten review pulled the game's Metacritic score from ninety-nine down to ninety-eight, and that it could bounce back as more reviews arrive. That is a good reminder of how these averages work. When a game has a huge number of reviews, one lower score can move the average by a point. It does not mean the game suddenly got worse. It means the average is sensitive at the top. A score of ninety-eight or ninety-nine is extremely high either way. The point is that it keeps moving, so check the live number if you are quoting it.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "The patch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Not all news is celebration. On December eighth, Rockstar released an update for PlayStation five and Xbox Series X and S. The official notes say it fixes a mission called Fully Catered, which could appear twice in the mission list and crash on completion. It fixes a problem in Power Play, and an issue in The Cartel Heist where explosive bags would not appear in the van after dying. Rockstar also says autosaves were improved, and a heat haze graphics issue was fixed. Sources disagree on the version number and download size, so I will skip those. The takeaway: even the biggest launch in history ships with bugs, and gets patched.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "What it means",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what does all this mean for you? If you are a player, it means a huge community, and as the patch shows, Rockstar is already fixing problems. If you are a viewer of the games industry, it means the bar has moved. Other publishers now have to compare themselves to these numbers. And if you are just curious, the smartest habit to take away is how to read a number. Ask who said it, what it counts, and whether it is a measurement or an estimate. Thirty-two point five million and three point seven nine billion are company-reported. Fifty-three million is an outside estimate. Same headline, very different reliability.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "The end",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the full picture. A record pre-release total of thirty-two point five million copies, a reported three point seven nine billion dollars in day-one retail sales, about forty-three thousand dollars a second as an average, and a Game of the Year trophy ten days later. All real, all sourced, and all with fine print. If this helped you read the next sales headline more carefully, subscribe, because there is a new GTA six video every day. And if you just picked up the game, the next video covers what to do first in your opening hours. Watch that one next.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6 Earned $43,000+ Every Second",
+   "text": "Forty-three thousand dollars. Every second. For a full day. That is the average Grand Theft Auto six made on launch day, if you divide Take-Two's reported three point seven nine billion dollars in retail sales by the seconds in a day. That is my math, and real sales came in waves. Still, it is about one hundred fifty-eight million dollars every hour. And it all started with one number:",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Heartwarming.mp3",
+   "desc_line": "GTA 6 launch-day sales as dollars per second.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gta",
+    "#gaming"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "GTA 6 Swept The Game Awards",
+   "text": "Eight awards in one night. Grand Theft Auto six won Game of the Year at The Game Awards on December tenth, plus Best Direction, Best Narrative, Best Score and more. It was Rockstar's first Game of the Year at the show. Some outlets say ten wins, counting two earlier awards. Same game, two ways to count, and the difference is the whole story. It all began with this:",
+   "source_segs": [
+    "s10",
+    "s11"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "desc_line": "GTA 6 wins Game of the Year at The Game Awards 2026.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gameawards",
+    "#gaming"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The 53 Million Number Nobody Confirmed",
+   "text": "Fifty-three million copies. You have probably seen that number. But Take-Two never confirmed it. It is an estimate from an outside firm called Alinea Analytics, covering the first week. What Take-Two did confirm is thirty-two point five million sold before release. Two numbers, one headline, very different reliability. Ask what a number counts before you share it, and then ask about this one:",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Which GTA 6 sales numbers are confirmed and which are estimates.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#facts",
+    "#gaming"
+   ]
+  }
+ ]
+}
