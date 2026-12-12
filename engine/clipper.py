@@ -402,12 +402,212 @@ def make(n):
     return len(up)
 
 
+# ------------------------------------------------------------------ 3) daily long video: ranked best-of
+def crop_wide(w, h):
+    return int(w * 0.21), w            # right part of the frame – the webcam sits top-left
+
+
+def segment(m, rank, ep):
+    """One 16:9 ranked segment (webcam region cut away) or (None, reason)."""
+    WORK.mkdir(exist_ok=True)
+    t0, t1 = max(0, m["t"] - 24), m["t"] + 12
+    raw = WORK / f"w_{m['id']}.mp4"
+    if not raw.exists():
+        ytdlp("-f", "1080p/720p/best", "--download-sections", f"*{t0:.0f}-{t1:.0f}", "-o", str(raw), m["url"],
+              timeout=900)
+    if SEXUAL.search(m.get("title_hint", "")):
+        return None, "sexual topic"
+    hits, nude = faces(raw, crop_wide)
+    if hits >= 2 or nude:
+        return None, f"faces {hits} / nudity {nude}"
+    segs = transcribe(raw)
+    text = " ".join(x["text"] for x in segs)
+    if BANNED.search(text) or SEXUAL.search(text):
+        return None, "banned / sexual topic"
+    dur = float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(raw)]))
+    words = [w for x in segs for w in x["words"]]
+    lines, i = [], 0
+    while i < len(words):
+        grp = words[i:i + 5]
+        st, en = grp[0][0], min(grp[-1][1] + 0.3, grp[0][0] + 3)
+        lines.append(f"Dialogue: 0,{ass_time(st)},{ass_time(en)},Cap,,0,0,0,,{esc(' '.join(w[2] for w in grp))}")
+        i += 5
+    sub = WORK / f"w_{m['id']}.ass"
+    sub.write_text(f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,5,1,2,120,120,70,1
+Style: Rank,Barlow Condensed,150,&H00FFFFFF,&H00FFFFFF,&H00000000,&H0000D7FF,1,0,0,0,100,100,0,0,3,14,0,7,50,50,40,1
+Style: Credit,Barlow,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,3,0,9,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,{ass_time(dur)},Credit,,0,0,0,,clip: kick.com/{m['src']}
+""" + "\n".join(lines) + "\n", encoding="utf-8")
+    out = WORK / f"seg_{m['id']}.mp4"
+    subp = sub.as_posix().replace(":", "\\:")
+    vf = (f"crop=trunc(iw*0.79/2)*2:trunc(iw*0.79*9/16/2)*2:iw-trunc(iw*0.79/2)*2:ih-trunc(iw*0.79*9/16/2)*2,"
+          f"scale=1920:1080:flags=lanczos,setsar=1,fps=30,"
+          f"subtitles='{subp}':fontsdir='{FONTS.as_posix().replace(':', chr(92) + ':')}'")
+    sh(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-vf", vf, "-af", "loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000",
+        "-ac", "2", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "160k", str(out)], timeout=900)
+    raw.unlink(missing_ok=True)
+    return dict(file=out, dur=dur, hook=pick_title(segs, m["t"] - t0)[0], src=m["src"]), None
+
+
+def card(text, sub, path, secs=3.0):
+    from PIL import Image, ImageDraw, ImageFont
+    w, h = 1920, 1080
+    y = np.linspace(0, 1, h)[:, None, None]
+    a, b = np.array([25, 10, 60]), np.array([215, 40, 150])
+    im = Image.fromarray(np.broadcast_to(a + (b - a) * y, (h, w, 3)).astype("uint8"))
+    d = ImageDraw.Draw(im)
+    d.text((w // 2, h // 2 - 40), text, font=ImageFont.truetype(str(FONTS / "BarlowCondensed-Bold.ttf"), 170),
+           fill="white", anchor="mm", stroke_width=6, stroke_fill=(20, 0, 40))
+    d.text((w // 2, h // 2 + 110), sub, font=ImageFont.truetype(str(FONTS / "Barlow-Bold.ttf"), 64),
+           fill=(255, 220, 90), anchor="mm")
+    png = path.with_suffix(".png")
+    im.save(png)
+    sh(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-t", str(secs), "-i", str(png), "-f", "lavfi", "-t", str(secs),
+        "-i", "anullsrc=r=48000:cl=stereo", "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "21",
+        "-c:a", "aac", "-b:a", "160k", "-shortest", str(path)])
+    return png
+
+
+def thumbnail(seg_file, big, small, path):
+    """Most colourful, sharpest frame of the #1 moment + big text."""
+    import cv2
+    from PIL import Image, ImageDraw, ImageFont, ImageEnhance
+    cap = cv2.VideoCapture(str(seg_file))
+    best, bs, i = None, -1, 0
+    while True:
+        ok, fr = cap.read()
+        if not ok:
+            break
+        if i % 10 == 0 and i > 60:
+            g = cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY)
+            sc = cv2.Laplacian(g, cv2.CV_64F).var() ** 0.5 + cv2.cvtColor(fr, cv2.COLOR_BGR2HSV)[..., 1].mean()
+            if sc > bs:
+                best, bs = fr, sc
+        i += 1
+    cap.release()
+    im = Image.fromarray(cv2.cvtColor(best, cv2.COLOR_BGR2RGB)).resize((1280, 720))
+    im = ImageEnhance.Color(ImageEnhance.Contrast(im).enhance(1.25)).enhance(1.35)
+    d = ImageDraw.Draw(im, "RGBA")
+    d.rectangle([0, 470, 1280, 720], fill=(0, 0, 0, 120))
+    d.text((40, 590), big, font=ImageFont.truetype(str(FONTS / "BarlowCondensed-Bold.ttf"), 150), fill="white",
+           anchor="lm", stroke_width=8, stroke_fill="black")
+    d.rounded_rectangle([40, 40, 40 + 24 * len(small) + 40, 120], 14, fill=(255, 215, 0, 255))
+    d.text((60, 80), small, font=ImageFont.truetype(str(FONTS / "BarlowCondensed-Bold.ttf"), 62), fill="black", anchor="lm")
+    im.save(path)
+
+
+LONG_TITLES = ["Best GTA 6 Moments of the Day #{n}", "GTA 6 Funniest Streamer Moments #{n}",
+               "Top {k} GTA 6 Moments Today (#{n})", "GTA 6 Moments You Missed Today #{n}",
+               "Craziest GTA 6 Moments – Day {n}", "GTA 6 Highlights: Top {k} Moments #{n}"]
+
+
+def compile_long(target=16):
+    moments = jload(STATE / "moments.json", [])
+    now = datetime.datetime.now(datetime.timezone.utc)
+    fresh = [m for m in moments if not m.get("long") and m["status"] != "rejected" and
+             (now - datetime.datetime.fromisoformat(m["start"].replace(" ", "T") + "+00:00")).days <= 6]
+    fresh.sort(key=lambda m: m["score"], reverse=True)
+    if len(fresh) < 8:
+        print(f"only {len(fresh)} fresh moments – no long video today"); return 0
+    n = len(jload(STATE / "long_history.json", [])) + 1
+    ep = EPISODES / f"long-{n:03d}"
+    (ep / "out").mkdir(parents=True, exist_ok=True)
+    picked = []
+    for m in fresh:
+        if len(picked) >= target:
+            break
+        print("segment", m["id"], m["score"], flush=True)
+        try:
+            r, why = segment(m, 0, ep)
+        except Exception as e:
+            print("  failed:", e); m["long"] = "failed"; continue
+        m["long"] = str(now.date())
+        if not r:
+            print("  rejected:", why); m["long"] = "rejected"; continue
+        picked.append((m, r))
+    jsave(STATE / "moments.json", moments)
+    if len(picked) < 8:
+        print("too few usable moments for a long video"); return 0
+    # renumber: weakest first, best last (#1 at the end keeps people watching)
+    k = len(picked)
+    order = list(reversed(picked))
+    files, chapters, t = [], [], 3.0
+    intro = WORK / "intro.mp4"
+    card(f"TOP {k} GTA 6 MOMENTS", "streamer clips of the day", intro)
+    files.append(intro)
+    for idx, (m, r) in enumerate(order):
+        rank = k - idx
+        rc = WORK / f"rank_{rank:02d}.mp4"
+        card(f"#{rank}", r["hook"][:42], rc, 1.5)
+        files += [rc, r["file"]]
+        chapters.append(f"{int(t // 60)}:{int(t % 60):02d} #{rank} {r['hook'][:60]} (kick.com/{m['src']})")
+        t += 1.5 + r["dur"]
+    outro = WORK / "outro.mp4"
+    card("SUBSCRIBE", "new GTA 6 moments every day", outro, 4)
+    files.append(outro)
+    lst = WORK / "concat.txt"
+    lst.write_text("".join(f"file '{f.as_posix()}'\n" for f in files), encoding="utf-8")
+    sh(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:v", "libx264", "-preset",
+        "medium", "-crf", "21", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
+        "-movflags", "+faststart", str(ep / "out" / "main.mp4")], timeout=3600)
+    title = random.choice(LONG_TITLES).format(n=n, k=k)
+    thumbnail(picked[0][1]["file"], f"TOP {k}", "GTA 6 MOMENTS", ep / "thumbnail.png")
+    srcs = sorted({m["src"] for m, _ in picked})
+    desc = (f"The best GTA 6 moments from today's live streams, ranked from #{k} to #1.\n\n"
+            + "0:00 Intro\n" + "\n".join(chapters) + "\n\n"
+            + "Streamers (clips used with permission – go follow them):\n"
+            + "\n".join(f"• https://kick.com/{s}" for s in srcs)
+            + "\n\nEnglish captions are machine-translated.\nNew GTA 6 Shorts every day and a new ranking every day "
+              "– subscribe so you don't miss it.\n\n#GTA6 #GTAVI #GTA6Gameplay #GTA6FunnyMoments\n\n"
+              "Fan channel – not affiliated with Rockstar Games or Take-Two Interactive.")
+    pa = (now + datetime.timedelta(hours=1)).replace(minute=0, second=0, microsecond=0)
+    jsave(ep / "upload.json", {"main": dict(file="main.mp4", thumbnail="thumbnail.png", title=title, description=desc,
+                                            category="20", synthetic=False, publishAt=pa.isoformat().replace("+00:00", "Z"),
+                                            tags=["GTA 6", "GTA VI", "GTA 6 funny moments", "GTA 6 gameplay",
+                                                  "GTA 6 highlights", "GTA 6 best moments", "GTA 6 streamers"] + srcs)})
+    subprocess.run([PY, "engine/youtube.py", "upload", str(ep)], cwd=ROOT, timeout=7200)
+    ids = jload(ep / "uploaded.json", {})
+    for f in list(WORK.glob("seg_*.mp4")) + list(WORK.glob("rank_*.*")):
+        f.unlink()
+    if "main" in ids:
+        jsave(STATE / "long_history.json", jload(STATE / "long_history.json", []) +
+              [dict(date=str(now.date()), id=ids["main"], title=title, publishAt=pa.isoformat())])
+        h = jload(STATE / "history.json", [])
+        jsave(STATE / "history.json", h + [dict(date=str(now.date()), id=ids["main"], title=title, long=True,
+                                                publishAt=pa.isoformat().replace("+00:00", "Z"))])
+        try:
+            subprocess.run([PY, "engine/youtube.py", "playlist", "GTA 6 Best Moments – Daily Top", ids["main"]],
+                           cwd=ROOT, timeout=120)
+        except Exception as e:
+            print("playlist:", e)
+        print("long video uploaded", ids["main"])
+        return 1
+    print("long video not uploaded (limit?) – will retry next run")
+    for m, _ in picked:
+        m["long"] = None
+    jsave(STATE / "moments.json", moments)
+    return 0
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     cmd = a[0] if a else "scan"
     try:
         if cmd == "scan":
             scan()
+        elif cmd == "long":
+            compile_long(int(a[1]) if len(a) > 1 else 16)
         elif cmd == "make":
             make(int(a[1]) if len(a) > 1 else 4)
         elif cmd == "test":                       # render one moment locally without uploading
