@@ -321,7 +321,12 @@ def playlist(name, vid):
     jsave(STATE / "playlists.json", pls)
     have, tok = set(), None
     while not created:
-        r = y.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50, pageToken=tok).execute()
+        try:
+            r = y.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50, pageToken=tok).execute()
+        except HttpError as e:
+            if e.resp.status != 404:
+                raise
+            break                           # brand-new playlist not visible yet -> it is empty
         have |= {i["contentDetails"]["videoId"] for i in r["items"]}
         tok = r.get("nextPageToken")
         if not tok:

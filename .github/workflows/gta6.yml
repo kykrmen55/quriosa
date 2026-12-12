@@ -42,7 +42,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
 
       - name: Python packages
-        run: pip install -q numpy google-api-python-client google-auth-oauthlib google-auth tzdata faster-whisper nudenet "opencv-python-headless<5" "yt-dlp[default,curl-cffi]"
+        run: pip install -q numpy pillow google-api-python-client google-auth-oauthlib google-auth tzdata faster-whisper nudenet "opencv-python-headless<5" "yt-dlp[default,curl-cffi]"
 
       - name: Cache Whisper model
         uses: actions/cache@v4
@@ -73,6 +73,9 @@ jobs:
         run: |
           git config user.name "gta6-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add channels/gta6/state channels/gta6/episodes/*/upload.json channels/gta6/episodes/*/uploaded.json channels/gta6/episodes/*/thumbnail.png 2>/dev/null || true
+          git add -A channels/gta6/state
+          for f in channels/gta6/episodes/*/upload.json channels/gta6/episodes/*/uploaded.json channels/gta6/episodes/*/thumbnail.png; do
+            [ -f "$f" ] && git add "$f"
+          done
           git diff --cached --quiet || git commit -m "GTA 6 Moments: clips $(date -u +%F_%H%M)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

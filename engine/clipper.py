@@ -85,12 +85,27 @@ def loudness(url, key):
         a = np.frombuffer(b[: len(b) // n * n], dtype=np.int16).astype(np.float32).reshape(-1, n // 2)
         out.append(10 * np.log10((a ** 2).mean(axis=1) + 1.0))
     p.wait()
+    db = np.concatenate(out) if out else np.zeros(0)
+    # on-screen action: how much the centre of the picture (gameplay, not the webcam corner) changes
+    q = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(low), "-an", "-vf",
+                          f"fps={1 / BLOCK},crop=iw*0.6:ih*0.8:iw*0.3:ih*0.2,scale=32:18,format=gray",
+                          "-f", "rawvideo", "-"], stdout=subprocess.PIPE)
+    fr = np.frombuffer(q.stdout.read(), dtype=np.uint8).astype(np.float32)
+    q.wait()
     low.unlink(missing_ok=True)
-    return np.concatenate(out) if out else np.zeros(0)
+    fr = fr[: len(fr) // 576 * 576].reshape(-1, 576)
+    mot = np.zeros(len(db))
+    if len(fr) > 1:
+        d = np.abs(np.diff(fr, axis=0)).mean(axis=1)
+        n2 = min(len(d), len(db) - 1)
+        mot[1:n2 + 1] = d[:n2]
+        mot[fr[:len(db)].mean(axis=1) < 35] = 0     # dark / menu frames are not action
+    return db, mot
 
 
-def highlights(db, hours):
+def highlights(data, hours):
     """Times (s) of the moments that are loudest compared with their own 5-minute surroundings."""
+    db, mot = data
     if len(db) < 1200:
         return []
     k = int(3 / BLOCK)
@@ -99,13 +114,21 @@ def highlights(db, hours):
     coarse = np.array([np.median(db[i:i + step]) for i in range(0, len(db), step)])
     base = np.array([np.median(coarse[max(0, i - 15): i + 15]) for i in range(len(coarse))])
     base = np.repeat(base, step)[: len(db)]
+    gm = float(np.median(db))
+    base = np.maximum(base, gm - 2)            # silence (paused stream) must not make a normal sound look loud
     score = short - base
+    k2 = int(6 / BLOCK)
+    act = np.convolve(mot, np.ones(k2) / k2, mode="same")
+    med, iqr = np.median(act), np.subtract(*np.percentile(act, [75, 25])) + 1e-3
+    score = score + 4 * np.clip((act - med) / iqr, -1, 3)   # loud AND lots happening on screen
+    score[short < gm + 4] = -99                # a highlight is loud in absolute terms too
+    score[act < med * 0.5] = -99               # nothing moving -> talking, menus, pause
     score[: int(300 / BLOCK)] = -99            # skip stream intro / outro
     score[-int(180 / BLOCK):] = -99
     want = max(4, min(30, int(hours * 3)))
     picked = []
     for i in np.argsort(score)[::-1]:
-        if score[i] < 6 or len(picked) >= want:
+        if score[i] < 5 or len(picked) >= want:
             break
         if all(abs(i - j) * BLOCK > 90 for j, _ in picked):
             picked.append((i, float(score[i])))
@@ -217,6 +240,34 @@ def faces(path, crop):
     return hits, nude
 
 
+def boring(path, crop):
+    """Reason string if the clip is a dark or static screen (pause / menu / loading), else None."""
+    import cv2
+    cap = cv2.VideoCapture(str(path))
+    fps = cap.get(cv2.CAP_PROP_FPS) or 30
+    prev, bright, motion, i = None, [], [], 0
+    while True:
+        ok, fr = cap.read()
+        if not ok:
+            break
+        if i % max(1, int(fps / 2)) == 0:
+            x0, x1 = crop(fr.shape[1], fr.shape[0])
+            g = cv2.resize(cv2.cvtColor(fr[:, x0:x1], cv2.COLOR_BGR2GRAY), (160, 160)).astype("float32")
+            bright.append(g.mean())
+            if prev is not None:
+                motion.append(abs(g - prev).mean())
+            prev = g
+        i += 1
+    cap.release()
+    if not bright:
+        return "no frames"
+    if np.median(bright) < 45:
+        return f"too dark ({np.median(bright):.0f})"
+    if np.median(motion or [0]) < 3.5:
+        return f"static screen ({np.median(motion or [0]):.1f})"
+    return None
+
+
 def crop_x(w, h):
     cw = int(h * 9 / 16) // 2 * 2
     x0 = (w - cw) // 2
@@ -265,7 +316,12 @@ Dialogue: 1,0:00:00.00,{ass_time(dur)},Credit,,0,0,0,,GTA 6 MOMENTS  ·  clip: k
 
 
 FALLBACK = ["GTA 6 moment of the day", "Just another day in GTA 6", "GTA 6 gameplay moment",
-            "Live GTA 6 reaction", "GTA 6 never gets boring", "Today in Leonida (GTA 6)"]
+            "Live GTA 6 reaction", "GTA 6 never gets boring", "Today in Leonida (GTA 6)",
+            "GTA 6 chaos, live", "When GTA 6 gets loud", "This is GTA 6 right now", "GTA 6 stream highlight",
+            "Leonida does not disappoint", "Pure GTA 6 madness", "GTA 6, unfiltered", "Another wild GTA 6 run",
+            "GTA 6 is something else", "The loudest GTA 6 moment today", "GTA 6 live: this happened",
+            "Vice City vibes (GTA 6)", "GTA 6 streamer moment", "One more GTA 6 moment"]
+_USED = set()
 
 
 def pick_title(segs, peak):
@@ -280,7 +336,11 @@ def pick_title(segs, peak):
         q = max(cands)[1]
         q = q[0].upper() + q[1:]
         return q, f'"{q}" – GTA 6'
-    h = random.choice(FALLBACK)
+    if not _USED:
+        _USED.update(h.get("title", "").replace(" #shorts", "") for h in jload(STATE / "history.json", [])[-40:])
+    left = [f for f in FALLBACK if f not in _USED] or FALLBACK
+    h = random.choice(left)
+    _USED.add(h)
     return h, h
 
 
@@ -298,6 +358,9 @@ def render(m, ep):
         return None, f"face visible in {hits} frames"
     if nude:
         return None, f"nudity / sexual content in {nude} frames"
+    dull = boring(raw, crop_x)
+    if dull:
+        return None, dull
     segs = transcribe(raw)
     text = " ".join(s["text"] for s in segs)
     if BANNED.search(text):
@@ -420,6 +483,9 @@ def segment(m, rank, ep):
     hits, nude = faces(raw, crop_wide)
     if hits >= 2 or nude:
         return None, f"faces {hits} / nudity {nude}"
+    dull = boring(raw, crop_wide)
+    if dull:
+        return None, dull
     segs = transcribe(raw)
     text = " ".join(x["text"] for x in segs)
     if BANNED.search(text) or SEXUAL.search(text):
