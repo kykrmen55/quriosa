@@ -5,7 +5,7 @@
   "viewCount": "483",
   "subscriberCount": "2",
   "hiddenSubscriberCount": false,
-  "videoCount": "12"
+  "videoCount": "11"
  },
  "videos": [
   {
@@ -69,20 +69,52 @@
    "total_views": 8
   },
   {
-   "video": "lMFfrMLgWAQ",
-   "title": "Two Searches Found the Same Object #shorts",
+   "video": "7PR1pABCFbM",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
    "privacy": "public",
-   "published": "2026-12-12T03:00:29Z",
-   "duration": "PT29S",
-   "total_views": 141
+   "published": "2026-12-12T15:00:35Z",
+   "duration": "PT9M",
+   "total_views": 0
   },
   {
-   "video": "TiifZBMWckI",
-   "title": "The Trick That Reveals Invisible Worlds #shorts",
+   "video": "ccL1yT9PRMw",
+   "title": "A Six-Year Satellite Lasted Twenty-Seven #shorts",
    "privacy": "public",
-   "published": "2026-12-12T01:00:24Z",
+   "published": "2026-12-12T13:00:19Z",
    "duration": "PT26S",
-   "total_views": 9
+   "total_views": 98
+  },
+  {
+   "video": "M0D0K0DNgEI",
+   "title": "A Navigation Camera Took This Photo #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T10:57:00Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "EYCuyg1sdOY",
+   "title": "They Photographed the Spacecraft Itself #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T10:56:58Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "dmN35buHQVg",
+   "title": "Earth Seen in Heat, Not Light #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T10:56:55Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "WMkNP-5hUQg",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "privacy": "private",
+   "published": "2026-12-12T10:56:42Z",
+   "duration": "PT8M41S",
+   "total_views": 0
   },
   {
    "video": "X8VRATv8qFQ",
@@ -90,14 +122,6 @@
    "privacy": "public",
    "published": "2026-12-11T23:00:13Z",
    "duration": "PT11M18S",
-   "total_views": 0
-  },
-  {
-   "video": "TOoeSgSJvYI",
-   "title": "AI Found a Dwarf Planet in Five Hours #shorts",
-   "privacy": "public",
-   "published": "2026-12-11T21:00:22Z",
-   "duration": "PT29S",
    "total_views": 1
   },
   {
@@ -106,7 +130,7 @@
    "privacy": "public",
    "published": "2026-12-11T19:00:27Z",
    "duration": "PT29S",
-   "total_views": 193
+   "total_views": 200
   },
   {
    "video": "rY-BVYSkw14",
@@ -114,7 +138,7 @@
    "privacy": "public",
    "published": "2026-12-11T17:00:33Z",
    "duration": "PT9M7S",
-   "total_views": 2
+   "total_views": 3
   },
   {
    "video": "UIcqJVk1Xgc",
@@ -122,7 +146,7 @@
    "privacy": "public",
    "published": "2026-12-11T14:00:05Z",
    "duration": "PT26S",
-   "total_views": 97
+   "total_views": 101
   },
   {
    "video": "H9m2XaxJU4M",
@@ -130,7 +154,7 @@
    "privacy": "public",
    "published": "2026-12-11T12:00:27Z",
    "duration": "PT25S",
-   "total_views": 300
+   "total_views": 331
   },
   {
    "video": "amukTVGH13U",
@@ -147,22 +171,6 @@
    "published": "2026-12-11T11:35:58Z",
    "duration": "PT28S",
    "total_views": 1
-  },
-  {
-   "video": "ccL1yT9PRMw",
-   "title": "A Six-Year Satellite Lasted Twenty-Seven #shorts",
-   "privacy": "private",
-   "published": "2026-12-11T11:35:56Z",
-   "duration": "PT26S",
-   "total_views": 1
-  },
-  {
-   "video": "7PR1pABCFbM",
-   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
-   "privacy": "private",
-   "published": "2026-12-11T11:35:43Z",
-   "duration": "PT9M",
-   "total_views": 0
   }
  ]
 }

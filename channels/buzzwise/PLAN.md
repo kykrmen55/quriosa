@@ -1,6 +1,6 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **so 12. 12. 16:00** – NASA's Earth Watcher Just Went Silent After 27 Years
+Další video vyjde: **so 12. 12. 22:00** – NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back
 Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
