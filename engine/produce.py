@@ -330,7 +330,7 @@ def write_plan():
 
 
 # ------------------------------------------------------------------ main flow
-def produce(ep):
+def produce(ep, _retry=True):
     sc = json.loads((ep / "script.json").read_text(encoding="utf-8"))
     shorts = sc["shorts"][:SHORTS_PER_EP]
     name = ep.name
@@ -372,6 +372,17 @@ def produce(ep):
         hard = [l for l in fails if ("exists" in l and ("main" in l or "thumbnail" in l)) or "black" in l]
         fails = [l for l in fails if not any(f"short_{x['id']}" in l for x in sc["shorts"][SHORTS_PER_EP:])]
         if hard:
+            # a bad render must not stay in out/ (it is cached between runs and would be resumed forever):
+            # delete the failing files so the next run renders them again with the current code
+            for l in hard:
+                m = re.search(r"(main|short_\w+)\.mp4", l)
+                if m:
+                    (ep / "out" / m.group(0)).unlink(missing_ok=True)
+                if "thumbnail" in l:
+                    (ep / "thumbnail.png").unlink(missing_ok=True)
+            if resume and _retry:
+                print("cached render failed the quality check – rendering again: " + "; ".join(hard), flush=True)
+                return produce(ep, _retry=False)
             raise RuntimeError("; ".join(hard))
         warnings += fails
         step = "popis a plán"

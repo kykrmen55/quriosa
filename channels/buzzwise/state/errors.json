@@ -126,7 +126,8 @@
    "   \"title\": \"AI Found a Hidden Dwarf"
   ],
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 375, in produce\n    raise RuntimeError(\"; \".join(hard))\nRuntimeError: FAIL short_sh1.mp4 not black \n",
-  "fixed": false
+  "fixed": true,
+  "fix": "produce.py: a render failing the quality check is deleted (it was resumed from the CI cache forever) and re-rendered in the same run"
  },
  {
   "time": "2026-12-12T09:20:54Z",
@@ -217,7 +218,8 @@
    "   \"title\": \"NASA's Earth Watcher Just"
   ],
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 375, in produce\n    raise RuntimeError(\"; \".join(hard))\nRuntimeError: FAIL short_sh1.mp4 not black \n",
-  "fixed": false
+  "fixed": true,
+  "fix": "produce.py: a render failing the quality check is deleted (it was resumed from the CI cache forever) and re-rendered in the same run"
  },
  {
   "time": "2026-12-12T15:09:53Z",
@@ -308,6 +310,7 @@
    ""
   ],
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 375, in produce\n    raise RuntimeError(\"; \".join(hard))\nRuntimeError: FAIL short_sh1.mp4 not black \n",
-  "fixed": false
+  "fixed": true,
+  "fix": "produce.py: a render failing the quality check is deleted (it was resumed from the CI cache forever) and re-rendered in the same run"
  }
 ]
