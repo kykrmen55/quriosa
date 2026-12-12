@@ -1,0 +1,613 @@
+{
+ "id": "008-lego-star-destroyer-record",
+ "status": "ready",
+ "news": true,
+ "why": "Records story Dec 10-12, 2026: Guinness announced Ivan Yu's fastest Lego 75252 build; UPI and Parade/Yahoo coverage",
+ "title": "He Built a 4,784-Piece Star Destroyer in Five Hours",
+ "title_options": [
+  "He Built a 4,784-Piece Star Destroyer in Five Hours",
+  "How a Lego Record Hides in the Rules",
+  "One Brick Every Four Seconds"
+ ],
+ "topic": "Ivan Yu sets Guinness World Record for fastest Lego Star Wars 75252 Imperial Star Destroyer build, 5:01:32.62, announced Dec 10 2026",
+ "category": "records",
+ "loc": {
+  "cs": {
+   "title": "Postavil 4 784dílný Star Destroyer za pět hodin",
+   "hook": "Guinness World Records 10. prosince 2026 oznámil, že kanadský stavitel Ivan Yu složil lego Imperial Star Destroyer o 4 784 dílcích za 5 hodin, 1 minutu a 32,62 sekundy. Jak je to možné?",
+   "shorts": {
+    "sh1": "Jedna kostka za čtyři sekundy",
+    "sh2": "Nudné tajemství lego rekordu",
+    "sh3": "Jeho starý lego rekord někdo překonal"
+   }
+  },
+  "sk": {
+   "title": "Postavil 4 784-dielny Star Destroyer za päť hodín",
+   "hook": "Guinness World Records 10. decembra 2026 oznámil, že kanadský staviteľ Ivan Yu zložil lego Imperial Star Destroyer zo 4 784 dielikov za 5 hodín, 1 minútu a 32,62 sekundy. Ako je to možné?",
+   "shorts": {
+    "sh1": "Jedna kocka za štyri sekundy",
+    "sh2": "Nudné tajomstvo lego rekordu",
+    "sh3": "Jeho starý lego rekord niekto prekonal"
+   }
+  },
+  "pl": {
+   "title": "Zbudował Star Destroyera z 4784 klocków w pięć godzin",
+   "hook": "10 grudnia 2026 r. Guinness World Records ogłosił, że kanadyjski budowniczy Ivan Yu złożył lego Imperial Star Destroyer z 4784 klocków w 5 godzin, 1 minutę i 32,62 sekundy. Jak to możliwe?",
+   "shorts": {
+    "sh1": "Jeden klocek co cztery sekundy",
+    "sh2": "Nudny sekret rekordu w lego",
+    "sh3": "Jego stary rekord w lego został pobity"
+   }
+  },
+  "de": {
+   "title": "Er baute einen Star Destroyer aus 4.784 Teilen in fünf Stunden",
+   "hook": "Am 10. Dezember 2026 gab Guinness World Records bekannt: Der Kanadier Ivan Yu baute den Lego Imperial Star Destroyer mit 4.784 Teilen in 5 Stunden, 1 Minute und 32,62 Sekunden. Wie geht das?",
+   "shorts": {
+    "sh1": "Alle vier Sekunden ein Stein",
+    "sh2": "Das langweilige Geheimnis hinter dem Lego-Rekord",
+    "sh3": "Sein alter Lego-Rekord wurde geknackt"
+   }
+  },
+  "fr": {
+   "title": "Il a monté un Star Destroyer de 4 784 pièces en cinq heures",
+   "hook": "Le 10 décembre 2026, Guinness World Records a annoncé que le Canadien Ivan Yu avait assemblé le Star Destroyer Lego de 4 784 pièces en 5 h 1 min 32,62 s. Comment est-ce possible ?",
+   "shorts": {
+    "sh1": "Une brique toutes les quatre secondes",
+    "sh2": "Le secret ennuyeux d'un record Lego",
+    "sh3": "Son ancien record Lego a été battu"
+   }
+  },
+  "es": {
+   "title": "Montó un Star Destroyer de 4.784 piezas en cinco horas",
+   "hook": "El 10 de diciembre de 2026, Guinness World Records anunció que el canadiense Ivan Yu montó el Imperial Star Destroyer de Lego, de 4.784 piezas, en 5 horas, 1 minuto y 32,62 segundos. ¿Cómo es posible?",
+   "shorts": {
+    "sh1": "Una pieza cada cuatro segundos",
+    "sh2": "El aburrido secreto de un récord Lego",
+    "sh3": "Le batieron su antiguo récord Lego"
+   }
+  },
+  "pt": {
+   "title": "Montou um Star Destroyer de 4.784 peças em cinco horas",
+   "hook": "A 10 de dezembro de 2026, o Guinness World Records anunciou que o canadiano Ivan Yu montou o Imperial Star Destroyer da Lego, com 4.784 peças, em 5 horas, 1 minuto e 32,62 segundos. Como é possível?",
+   "shorts": {
+    "sh1": "Uma peça a cada quatro segundos",
+    "sh2": "O segredo aborrecido de um recorde Lego",
+    "sh3": "O antigo recorde Lego dele foi batido"
+   }
+  },
+  "it": {
+   "title": "Ha montato uno Star Destroyer da 4.784 pezzi in cinque ore",
+   "hook": "Il 10 dicembre 2026 Guinness World Records ha annunciato che il canadese Ivan Yu ha assemblato l'Imperial Star Destroyer Lego da 4.784 pezzi in 5 ore, 1 minuto e 32,62 secondi. Come è possibile?",
+   "shorts": {
+    "sh1": "Un mattoncino ogni quattro secondi",
+    "sh2": "Il noioso segreto di un record Lego",
+    "sh3": "Il suo vecchio record Lego è stato battuto"
+   }
+  },
+  "nl": {
+   "title": "Hij bouwde een Star Destroyer van 4.784 stenen in vijf uur",
+   "hook": "Op 10 december 2026 maakte Guinness World Records bekend dat de Canadees Ivan Yu de Lego Imperial Star Destroyer van 4.784 stenen bouwde in 5 uur, 1 minuut en 32,62 seconden. Hoe kan dat?",
+   "shorts": {
+    "sh1": "Elke vier seconden een steen",
+    "sh2": "Het saaie geheim van een Lego-record",
+    "sh3": "Zijn oude Lego-record werd verbroken"
+   }
+  },
+  "sv": {
+   "title": "Han byggde en Star Destroyer av 4 784 bitar på fem timmar",
+   "hook": "Den 10 december 2026 meddelade Guinness World Records att kanadensaren Ivan Yu byggt Legos Imperial Star Destroyer med 4 784 bitar på 5 timmar, 1 minut och 32,62 sekunder. Hur är det möjligt?",
+   "shorts": {
+    "sh1": "En kloss var fjärde sekund",
+    "sh2": "Den tråkiga hemligheten bakom Lego-rekordet",
+    "sh3": "Hans gamla Lego-rekord blev slaget"
+   }
+  },
+  "tr": {
+   "title": "4.784 parçalık Star Destroyer'ı beş saatte kurdu",
+   "hook": "Guinness World Records, 10 Aralık 2026'da Kanadalı Ivan Yu'nun 4.784 parçalık Lego Imperial Star Destroyer'ı 5 saat, 1 dakika ve 32,62 saniyede kurduğunu duyurdu. Nasıl mümkün?",
+   "shorts": {
+    "sh1": "Her dört saniyede bir parça",
+    "sh2": "Bir Lego rekorunun sıkıcı sırrı",
+    "sh3": "Eski Lego rekoru kırıldı"
+   }
+  },
+  "ru": {
+   "title": "Он собрал Star Destroyer из 4784 деталей за пять часов",
+   "hook": "10 декабря 2026 года Guinness World Records объявил, что канадец Иван Ю собрал лего-набор Imperial Star Destroyer из 4784 деталей за 5 часов 1 минуту 32,62 секунды. Как это возможно?",
+   "shorts": {
+    "sh1": "Одна деталь за четыре секунды",
+    "sh2": "Скучный секрет рекорда по Lego",
+    "sh3": "Его старый рекорд по Lego побит"
+   }
+  },
+  "uk": {
+   "title": "Він зібрав Star Destroyer із 4784 деталей за п'ять годин",
+   "hook": "10 грудня 2026 року Guinness World Records оголосив, що канадець Айвен Ю зібрав лего-набір Imperial Star Destroyer із 4784 деталей за 5 годин 1 хвилину 32,62 секунди. Як це можливо?",
+   "shorts": {
+    "sh1": "Одна деталь за чотири секунди",
+    "sh2": "Нудний секрет рекорду з Lego",
+    "sh3": "Його старий рекорд із Lego побито"
+   }
+  },
+  "ar": {
+   "title": "بنى مدمرة نجمية من 4784 قطعة في خمس ساعات",
+   "hook": "أعلنت غينيس للأرقام القياسية في 10 ديسمبر 2026 أن الكندي إيفان يو جمّع مجموعة ليغو Imperial Star Destroyer المؤلفة من 4784 قطعة في 5 ساعات ودقيقة و32.62 ثانية. كيف ذلك؟",
+   "shorts": {
+    "sh1": "قطعة كل أربع ثوانٍ",
+    "sh2": "السر المملّ وراء رقم ليغو قياسي",
+    "sh3": "تم كسر رقمه القياسي القديم في ليغو"
+   }
+  },
+  "hi": {
+   "title": "उसने 4,784 पीस का स्टार डेस्ट्रॉयर पाँच घंटे में बना दिया",
+   "hook": "10 दिसंबर 2026 को गिनीज़ वर्ल्ड रिकॉर्ड्स ने बताया कि कनाडा के इवान यू ने 4,784 पीस वाला लेगो इम्पीरियल स्टार डेस्ट्रॉयर 5 घंटे, 1 मिनट और 32.62 सेकंड में जोड़ा। यह कैसे संभव है?",
+   "shorts": {
+    "sh1": "हर चार सेकंड में एक ब्रिक",
+    "sh2": "लेगो रिकॉर्ड का उबाऊ राज़",
+    "sh3": "उनका पुराना लेगो रिकॉर्ड टूट गया"
+   }
+  },
+  "id": {
+   "title": "Dia merakit Star Destroyer 4.784 keping dalam lima jam",
+   "hook": "Pada 10 Desember 2026, Guinness World Records mengumumkan bahwa Ivan Yu dari Kanada merakit Lego Imperial Star Destroyer berisi 4.784 keping dalam 5 jam, 1 menit, 32,62 detik. Bagaimana bisa?",
+   "shorts": {
+    "sh1": "Satu keping tiap empat detik",
+    "sh2": "Rahasia membosankan rekor Lego",
+    "sh3": "Rekor Lego lamanya dipecahkan"
+   }
+  },
+  "ja": {
+   "title": "4,784ピースのスター・デストロイヤーを5時間で完成",
+   "hook": "2026年12月10日、ギネス世界記録は、カナダのイヴァン・ユー氏がレゴの4,784ピースのインペリアル・スター・デストロイヤーを5時間1分32.62秒で組み立てたと発表しました。どうやって？",
+   "shorts": {
+    "sh1": "4秒に1個のブロック",
+    "sh2": "レゴ記録の地味な秘密",
+    "sh3": "彼の昔のレゴ記録が破られた"
+   }
+  },
+  "ko": {
+   "title": "4,784피스 스타 디스트로이어를 5시간 만에 조립",
+   "hook": "2026년 12월 10일 기네스 세계 기록은 캐나다의 이반 유가 레고 임페리얼 스타 디스트로이어(4,784피스)를 5시간 1분 32.62초에 조립했다고 발표했습니다. 어떻게 가능할까요?",
+   "shorts": {
+    "sh1": "4초에 블록 하나",
+    "sh2": "레고 기록의 지루한 비밀",
+    "sh3": "그의 예전 레고 기록이 깨졌다"
+   }
+  },
+  "vi": {
+   "title": "Anh lắp Star Destroyer 4.784 mảnh chỉ trong năm giờ",
+   "hook": "Ngày 10/12/2026, Guinness World Records công bố Ivan Yu, người Canada, lắp bộ Lego Imperial Star Destroyer 4.784 mảnh trong 5 giờ 1 phút 32,62 giây. Làm sao có thể?",
+   "shorts": {
+    "sh1": "Cứ bốn giây một mảnh",
+    "sh2": "Bí quyết nhàm chán của kỷ lục Lego",
+    "sh3": "Kỷ lục Lego cũ của anh đã bị phá"
+   }
+  },
+  "th": {
+   "title": "ต่อสตาร์เดสทรอยเออร์ 4,784 ชิ้นใน 5 ชั่วโมง",
+   "hook": "วันที่ 10 ธันวาคม 2026 กินเนสส์เวิลด์เรเคิดส์ประกาศว่าไอวาน ยู ชาวแคนาดา ต่อเลโก้ Imperial Star Destroyer 4,784 ชิ้นได้ใน 5 ชั่วโมง 1 นาที 32.62 วินาที ทำได้อย่างไร?",
+   "shorts": {
+    "sh1": "ทุก 4 วินาทีต่อหนึ่งชิ้น",
+    "sh2": "เคล็ดลับน่าเบื่อของสถิติเลโก้",
+    "sh3": "สถิติเลโก้เก่าของเขาถูกทำลาย"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 10, 2026, Guinness World Records announced that Canadian builder Ivan Yu assembled Lego's 4,784-piece Imperial Star Destroyer in 5 hours, 1 minute and 32.62 seconds. Here is how that is possible.",
+  "tags": [
+   "Lego",
+   "Guinness World Record",
+   "Star Wars",
+   "Imperial Star Destroyer",
+   "Ivan Yu",
+   "speed build",
+   "record",
+   "viral news",
+   "weird news",
+   "Lego Star Wars"
+  ],
+  "playlist": "Viral & Weird",
+  "affiliate": []
+ },
+ "format": "versus",
+ "style": "box",
+ "grade": "neutral",
+ "outro_text": "BUILD IT FASTER",
+ "next_videos": [
+  {
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
+  },
+  {
+   "thumb": "../004-terra-satellite-ends/thumbnail.png",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+   "video_id": "7PR1pABCFbM"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "5 HOURS FOR 4,784 PIECES",
+  "highlight": "4,784",
+  "badge": "RECORD",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.upi.com/Odd_News/2026/12/10/canada-guinness-world-records-star-wars-lego-star-destroyer/1851796919349",
+  "https://www.yahoo.com/entertainment/articles/man-assembles-4-784-piece-002930903.html",
+  "https://www.lego.com/en-us/product/imperial-star-destroyer-75252"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Four thousand, seven hundred and eighty-four pieces. Five hours, one minute and thirty-two seconds. That is how long it took a Canadian builder named Ivan Yu to assemble Lego's Imperial Star Destroyer, set number seventy-five two fifty-two, and Guinness World Records announced the result on December tenth, 2026. By my math, that is one piece snapped into place every three point eight seconds. Not for a minute. For five hours. Today we compare this feat with the pace of ordinary building, with Yu's own earlier record, and with the person who beat it. Stay to the end, because the rules hide a detail that explains how a human can move this fast.",
+   "queries": [
+    "Lego bricks",
+    "Lego minifigure",
+    "toy bricks",
+    "stopwatch"
+   ],
+   "vqueries": [
+    "lego bricks",
+    "stopwatch",
+    "building blocks"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The set",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, the set itself. The Lego Star Wars Imperial Star Destroyer, number seventy-five two fifty-two, belongs to Lego's Ultimate Collector Series, the line made for adult fans and display shelves. It has four thousand, seven hundred and eighty-four pieces, and Lego retired it in 2022. So it is not a quick weekend toy. It is a long, wide, wedge-shaped ship, with thousands of small grey pieces that all look alike. That last detail matters a lot, as you will see in a moment. Finding the right grey piece among thousands of grey pieces is half the challenge.",
+   "queries": [
+    "Lego Star Wars",
+    "Star Destroyer model",
+    "Lego bricks grey",
+    "Lego instruction manual"
+   ],
+   "vqueries": [
+    "lego bricks",
+    "building blocks",
+    "toy spaceship"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The record",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the record. Guinness World Records lists it as the fastest build of that exact set, and Ivan Yu is the first person to hold the title. His time was five hours, one minute and thirty-two point six two seconds. Notice the hundredths of a second. Records like this are timed to the hundredth of a second, because somebody, someday, may beat one by a hair. Yu is from Canada, and Guinness announced the record on December tenth. News outlets around the world covered it, partly because almost everyone has built something with Lego and can feel how impossible that pace sounds.",
+   "queries": [
+    "stopwatch",
+    "timer clock",
+    "Canada flag",
+    "Guinness World Records"
+   ],
+   "vqueries": [
+    "stopwatch",
+    "clock timer",
+    "canada landscape"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The math",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us do the math. Five hours, one minute and thirty-two seconds is about eighteen thousand and ninety-three seconds. Divide that by four thousand, seven hundred and eighty-four pieces and you get roughly three point eight seconds per piece. Put another way, about sixteen pieces every minute, for three hundred minutes. And that average includes reading each step, finding every part and pressing it down firmly. A heartbeat takes about one second. So Yu was finishing a piece every three or four heartbeats, all afternoon. That is the part that makes the record feel closer to a sport than a hobby.",
+   "queries": [
+    "Lego bricks",
+    "hands building Lego",
+    "heartbeat",
+    "stopwatch"
+   ],
+   "vqueries": [
+    "hands assembling",
+    "stopwatch",
+    "clock timer"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "The rules",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what are the rules? Here is the detail I promised. According to the reports, the builder was allowed to prepare in advance. He could lay the pieces out on trays ahead of time, as long as none of them were assembled. The clock only starts when the building starts. That means the competition is not just fast hands. It is also a fast system. How you sort several thousand pieces, and how you arrange them so your hand already knows where to go, can matter as much as how quickly you press a brick down.",
+   "queries": [
+    "Lego sorting trays",
+    "sorted bricks",
+    "workbench",
+    "tray of bricks"
+   ],
+   "vqueries": [
+    "sorting objects",
+    "workbench",
+    "building blocks"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like stories that explain the numbers behind the headline, subscribe. There is a new one every day.",
+   "queries": [
+    "stopwatch",
+    "Lego bricks"
+   ],
+   "vqueries": [
+    "stopwatch"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The rehearsal",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "According to those reports, Yu did exactly that. He sorted the pieces into a layout he knew well, so for every step he already knew where to reach. He also stuck all the stickers onto their pieces during rehearsal, so the timed attempt covered assembly only. That is not cheating. It is the point of a speed-building event: you train the path until your hands know it. Think of a pit crew changing tyres. Nobody asks how fast one person could do it from scratch, with the tools in a drawer. The question is how fast a well-practised team can do it with everything ready.",
+   "queries": [
+    "pit stop",
+    "tool tray",
+    "rehearsal",
+    "hands building"
+   ],
+   "vqueries": [
+    "pit stop race",
+    "hands assembling",
+    "tools workshop"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Not perfect",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "It was not flawless, either. Yu made a few mistakes during the attempt, fixed them, and finished with no pieces left over. That detail matters for the record, because a model with missing or wrong pieces would not count as complete. It is also a reminder of how fragile the run is. A single wrong grey piece pressed into the wrong spot, discovered thirty minutes later, can cost real time. Speed-builders say the secret is not rushing. It is staying steady, because mistakes cost more than seconds saved by moving frantically.",
+   "queries": [
+    "Lego mistake",
+    "brick build error",
+    "Lego bricks",
+    "stopwatch"
+   ],
+   "vqueries": [
+    "hands assembling",
+    "building blocks",
+    "clock timer"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Versus: the first record",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here comes the versus part. This was not Yu's first Lego record. In 2023 he set a record for the Millennium Falcon set, finishing in seven hours, thirty-six minutes and thirty-seven seconds. That was a huge ship and a huge number, and it stood as the best time in the world. But it did not stay there. A German builder named Lukas Herrscher later finished the same set in seven hours, twenty-seven minutes and nine seconds, which is nine minutes and twenty-eight seconds faster. The record that made Yu famous was taken from him by another builder.",
+   "queries": [
+    "Millennium Falcon model",
+    "Germany flag",
+    "Lego Star Wars",
+    "trophy"
+   ],
+   "vqueries": [
+    "trophy",
+    "stopwatch",
+    "spaceship model"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Versus: the two ships",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How do the two ships compare? By the reported times, Yu's Star Destroyer took about two and a half hours less than the Millennium Falcon record. But I would not read that as Yu getting faster. They are different sets, with different numbers of pieces and different building steps. A Falcon record and a Destroyer record are like a marathon time and a half-marathon time. Both are impressive, and neither tells you who would win the other's race. What the two records do tell us is that this kind of speed-building has become a real competition with its own techniques, its own rivals and its own history.",
+   "queries": [
+    "Millennium Falcon Lego",
+    "Star Destroyer",
+    "marathon runners",
+    "stopwatch"
+   ],
+   "vqueries": [
+    "marathon runners",
+    "stopwatch",
+    "spaceship model"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Versus: speed and slow",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now compare the record to how most people build. For a lot of fans, a set this size is a project that stretches across several evenings, and that is part of the pleasure. The instructions are a ritual, the click of each piece is the reward, and the finished model is a thing you made slowly. Speed-building is the opposite hobby that uses the same bricks. One side enjoys the journey. The other enjoys making the journey as short as it can possibly be. The strange part is that both sides love exactly the same plastic.",
+   "queries": [
+    "Lego fan building",
+    "Lego display shelf",
+    "Lego bricks",
+    "evening table lamp"
+   ],
+   "vqueries": [
+    "hands building lego",
+    "lego bricks",
+    "time lapse building"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Why it spread",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why did a Lego record travel around the world? I think there are three reasons. First, it has a number anyone can imagine: five hours, a normal afternoon and evening. Second, it is visual: you can watch the model grow. Third, it has a clear winner and a clear rule. No expert is needed to understand it. These are the same ingredients that make a story go viral on the internet. Also, it is a cheerful story. In a week of heavy headlines, a person assembling a toy spaceship very quickly is the kind of news people enjoy sharing.",
+   "queries": [
+    "people watching video",
+    "smartphone video",
+    "Lego bricks",
+    "crowd"
+   ],
+   "vqueries": [
+    "people watching phone",
+    "lego bricks",
+    "time lapse building"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Honest caveats",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A few honest caveats. The record applies only to this set, under Guinness's rules, which allow preparation. So it does not mean Yu can build anything this fast, and it does not mean a stranger could do it. One outlet even printed the time wrongly, so check numbers if you share them. The official figure, repeated across the reports I checked, is five hours, one minute and thirty-two point six two seconds. The record is also unlikely to last forever. As the Falcon record showed, once the technique is public, someone else can improve on it.",
+   "queries": [
+    "Guinness World Records",
+    "stopwatch",
+    "newspaper headline",
+    "Lego bricks"
+   ],
+   "vqueries": [
+    "stopwatch",
+    "newspaper",
+    "clock timer"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The last piece",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The last piece went in, the clock stopped, and a brand new line was written in the record book. Under five hours is also a nice reminder of something. Big things are made of small steps: four thousand, seven hundred and eighty-four of them, each taking less than four seconds. Whether you are building a toy ship, learning a language or writing a report, the lesson is the same. Prepare the path, stay steady and fix mistakes quickly. If you want another story about numbers that look impossible, watch this next.",
+   "queries": [
+    "Lego bricks",
+    "finish line",
+    "stopwatch",
+    "trophy"
+   ],
+   "vqueries": [
+    "finish line",
+    "trophy",
+    "stopwatch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreams_Become_Real.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "One Brick Every Four Seconds",
+   "text": "Four thousand, seven hundred and eighty-four pieces in five hours. A Canadian builder, Ivan Yu, just set a Guinness record for the fastest Lego Imperial Star Destroyer. His time was five hours, one minute and thirty-two seconds. That works out to one brick every three point eight seconds, by my math. Try finding and snapping a piece in under four seconds, then repeat it, and it all starts with a number:",
+   "source_segs": [
+    "s01",
+    "s04"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "A Lego Star Destroyer built in about five hours.",
+   "hashtags": [
+    "#shorts",
+    "#lego",
+    "#record",
+    "#starwars"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Boring Secret Behind a Lego Record",
+   "text": "The real secret to this Lego record is boring, and legal. Under the rules, the builder could lay out every piece on trays beforehand, as long as none were assembled. Ivan Yu sorted his pieces into a layout he knew well, and reportedly stuck the stickers on during rehearsal. So the clock measures assembly, not searching. The race is won before the timer starts, and that quiet work is",
+   "source_segs": [
+    "s05",
+    "s07"
+   ],
+   "music": "Ether_Vox.mp3",
+   "desc_line": "The preparation behind a Guinness Lego record.",
+   "hashtags": [
+    "#shorts",
+    "#lego",
+    "#guinness",
+    "#record"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "His Old Lego Record Got Beaten",
+   "text": "His last record got beaten. In 2023, Ivan Yu set the Lego Millennium Falcon record at seven hours, thirty-six minutes and thirty-seven seconds. Then German builder Lukas Herrscher finished the same set in seven hours, twenty-seven minutes and nine seconds. That is nine minutes and twenty-eight seconds faster. Now Yu holds a new record on a different ship, and the question is who comes for this one. Because",
+   "source_segs": [
+    "s09",
+    "s10"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "How a Lego Millennium Falcon record changed hands.",
+   "hashtags": [
+    "#shorts",
+    "#lego",
+    "#starwars",
+    "#guinness"
+   ]
+  }
+ ]
+}
