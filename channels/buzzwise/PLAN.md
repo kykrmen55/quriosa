@@ -1,7 +1,7 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **so 12. 12. 00:00** – AI Found a Hidden Dwarf Planet in Five Hours
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **so 12. 12. 16:00** – NASA's Earth Watcher Just Went Silent After 27 Years
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -21,3 +21,7 @@ Připravených scénářů ve frontě: **2**
 | so 12. 12. 16:00 | Video | NASA's Earth Watcher Just Went Silent After 27 Years | https://youtu.be/7PR1pABCFbM |
 | so 12. 12. 17:00 | Short | It Switched Itself Down to Survive | https://youtu.be/As81ueX4ORo |
 | so 12. 12. 19:00 | Short | Twenty-Seven Years of Earth, Free | https://youtu.be/amukTVGH13U |
+| so 12. 12. 22:00 | Video | NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back | https://youtu.be/WMkNP-5hUQg |
+| so 12. 12. 23:00 | Short | Earth Seen in Heat, Not Light | https://youtu.be/dmN35buHQVg |
+| ne 13. 12. 01:00 | Short | They Photographed the Spacecraft Itself | https://youtu.be/EYCuyg1sdOY |
+| ne 13. 12. 03:00 | Short | A Navigation Camera Took This Photo | https://youtu.be/M0D0K0DNgEI |

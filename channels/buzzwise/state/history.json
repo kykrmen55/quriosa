@@ -86,5 +86,20 @@
   "category": "space",
   "format": "how-it-works",
   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back"
+ },
+ {
+  "episode": "006-europa-clipper-earth",
+  "date": "2026-12-12",
+  "topic": "NASA Europa Clipper Earth gravity-assist flyby on Dec 3, 2026, infrared and crescent Earth images, and Palomar Hale Telescope photo of the spacecraft",
+  "category": "space",
+  "format": "how-it-works",
+  "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+  "video_ids": {
+   "main": "WMkNP-5hUQg",
+   "sh1": "dmN35buHQVg",
+   "sh2": "EYCuyg1sdOY",
+   "sh3": "M0D0K0DNgEI"
+  },
+  "why": "NASA Dec 9, 2026 releases: Europa Clipper Earth flyby images (Dec 3) and Palomar photo of the spacecraft; top space story of the day"
  }
 ]

@@ -1,6 +1,6 @@
 {
  "id": "006-europa-clipper-earth",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "NASA Dec 9, 2026 releases: Europa Clipper Earth flyby images (Dec 3) and Palomar photo of the spacecraft; top space story of the day",
  "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
@@ -216,14 +216,14 @@
  "outro_text": "BORROW THE GRAVITY",
  "next_videos": [
   {
-   "thumb": "../004-terra-satellite-ends/thumbnail.png",
-   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
-   "video_id": "7PR1pABCFbM"
+   "thumb": "../003-roman-first-images/thumbnail.png",
+   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+   "video_id": "rY-BVYSkw14"
   },
   {
-   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
-   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
-   "video_id": "X8VRATv8qFQ"
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
   }
  ],
  "thumbnail": {
@@ -259,8 +259,25 @@
     "rocket launch"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Long_Road_Ahead.mp3"
+   "bad": [
+    1,
+    4,
+    5,
+    6,
+    9,
+    13,
+    17,
+    18,
+    19,
+    20
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    5,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -282,8 +299,26 @@
     "solar system animation"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    15,
+    16,
+    17,
+    19
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -306,7 +341,13 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Deep_Haze.mp3"
+   "music": "Deep_Haze.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "s04",
@@ -328,8 +369,20 @@
     "antarctica ice"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    1,
+    4,
+    6,
+    13,
+    15,
+    16
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    3,
+    5,
+    6
+   ]
   },
   {
    "id": "s05",
@@ -348,7 +401,18 @@
     "earth from space"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    10,
+    11
+   ],
+   "bad_v": [
+    0
+   ]
   },
   {
    "id": "s06",
@@ -370,8 +434,18 @@
     "ice crack"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Ether_Vox.mp3"
+   "bad": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "music": "Ether_Vox.mp3",
+   "bad_v": [
+    1,
+    2,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -417,7 +491,13 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    2,
+    4,
+    5,
+    7
+   ]
   },
   {
    "id": "s09",
@@ -463,7 +543,11 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Ether_Vox.mp3"
+   "music": "Ether_Vox.mp3",
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s11",
