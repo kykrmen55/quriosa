@@ -30,7 +30,7 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 WORK = ROOT / "tmp_clips"
 FONTS = ROOT / "assets" / "fonts"
 GAME = "Grand Theft Auto VI"
-MAX_VODS = int(os.environ.get("MAX_VODS", "3"))
+MAX_VODS = int(os.environ.get("MAX_VODS", "2"))
 SR = 4000                       # analysis sample rate
 BLOCK = 0.5                     # seconds per loudness block
 BANNED = re.compile(r"(cbd|promo|\bcode\b|giveaway|gagne|concours|sorteio|cupom|çekiliş|donat|sub ?goal|casino|"
@@ -57,7 +57,7 @@ def kick(path):
 
 
 def ytdlp(*args, timeout=3600):
-    return sh([PY, "-m", "yt_dlp", "--no-progress", "--retries", "5", *args], timeout=timeout)
+    return sh([PY, "-m", "yt_dlp", "--no-progress", "--retries", "5", "-N", "8", *args], timeout=timeout)
 
 
 def log_error(step, err):
@@ -73,7 +73,7 @@ def loudness(url, key):
     WORK.mkdir(exist_ok=True)
     low = WORK / f"{key}_160.mp4"
     if not low.exists():
-        ytdlp("-f", "160p/worst", "-o", str(low), url, timeout=4 * 3600)
+        ytdlp("-f", "160p/worst", "-N", "16", "-o", str(low), url, timeout=4 * 3600)
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(low), "-vn", "-ac", "1", "-ar", str(SR),
                           "-f", "s16le", "-"], stdout=subprocess.PIPE)
     n = int(SR * BLOCK) * 2
