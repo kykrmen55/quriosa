@@ -73,6 +73,14 @@ jobs:
             channels/buzzwise/episodes/*/thumbnail.png
           key: bw-shorts-${{ github.run_id }}
 
+      - name: Add custom thumbnails that YouTube refused earlier (works once the channel is verified)
+        if: always()
+        continue-on-error: true
+        env:
+          YT_TOKEN_JSON_BUZZWISE: ${{ secrets.YT_TOKEN_JSON_BUZZWISE }}
+          CHANNEL: buzzwise
+        run: python engine/youtube.py thumbs
+
       - name: Save results to the repo
         if: always()
         run: |
