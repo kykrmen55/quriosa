@@ -1,0 +1,25 @@
+name: Kick download test (temporary)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q "yt-dlp[default,curl-cffi]"
+      - name: List formats
+        run: python -m yt_dlp -F "https://kick.com/hom3r_off/videos/01a26544-1f48-759f-b298-2071a486401d" 2>&1 | tail -8
+      - name: Download one minute at 1080p
+        run: |
+          python -m yt_dlp -f 1080p --download-sections "*1:00:00-1:01:00" -o sec.mp4 \
+            "https://kick.com/hom3r_off/videos/01a26544-1f48-759f-b298-2071a486401d" 2>&1 | tail -5
+          ls -la sec.mp4 && ffprobe -v error -show_entries format=duration -of csv=p=0 sec.mp4
+      - name: Audio-only of whole VOD (speed test, 160p)
+        run: |
+          start=$(date +%s)
+          timeout 600 python -m yt_dlp -f 160p -x --audio-format m4a -o aud.%(ext)s \
+            "https://kick.com/hom3r_off/videos/01a26544-1f48-759f-b298-2071a486401d" 2>&1 | tail -3 || true
+          echo "seconds: $(( $(date +%s) - start ))"; ls -la aud.* || true
