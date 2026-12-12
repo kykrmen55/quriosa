@@ -35,6 +35,11 @@ SR = 4000                       # analysis sample rate
 BLOCK = 0.5                     # seconds per loudness block
 BANNED = re.compile(r"(cbd|promo|\bcode\b|giveaway|gagne|concours|sorteio|cupom|çekiliş|donat|sub ?goal|casino|"
                     r"\bbet\b|betting|stake\.|crypto|onlyfans|\bpix\b|nigg|fag)", re.I)
+SEXUAL = re.compile(r"(\bsex|sexy|strip ?club|stripper|strip ?tease|lap ?dance|naked|nude|nudity|boob|tits|\bporn|"
+                    r"prostitut|hooker|escort|horny|\bpute|salope|seins|\bseks|çıplak|fahişe|pelad|\bputa|gostosa|"
+                    r"\bnu(e|es)?\b)", re.I)
+NUDE = {"FEMALE_BREAST_EXPOSED", "FEMALE_GENITALIA_EXPOSED", "MALE_GENITALIA_EXPOSED", "BUTTOCKS_EXPOSED",
+        "ANUS_EXPOSED", "FEMALE_BREAST_COVERED", "BUTTOCKS_COVERED"}
 HALLU = re.compile(r"(thank(s| you) for watching|subscribe to|like and subscribe|subtitles by|amara\.org)", re.I)
 
 
@@ -179,10 +184,19 @@ def transcribe(path):
     return out
 
 
+_nude = None
+
+
 def faces(path, crop):
-    """Number of sampled frames (1 per second) in which a real-looking frontal face is visible."""
+    """(frames with a real-looking frontal face, frames with nudity / sexual content) – 1 sampled frame per second."""
+    global _nude
     import cv2
+    from nudenet import NudeDetector
+    if _nude is None:
+        _nude = NudeDetector()
     det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    tmp = WORK / "_frame.jpg"
+    nude = 0
     cap = cv2.VideoCapture(str(path))
     fps = cap.get(cv2.CAP_PROP_FPS) or 30
     hits = i = 0
@@ -195,9 +209,12 @@ def faces(path, crop):
             g = cv2.cvtColor(fr[:, x0:x1], cv2.COLOR_BGR2GRAY)
             f = det.detectMultiScale(g, scaleFactor=1.1, minNeighbors=8, minSize=(70, 70))
             hits += len(f) > 0
+            cv2.imwrite(str(tmp), fr[:, x0:x1])
+            found = {d["class"] for d in _nude.detect(str(tmp)) if d["score"] > 0.35}
+            nude += bool(found & NUDE)
         i += 1
     cap.release()
-    return hits
+    return hits, nude
 
 
 def crop_x(w, h):
@@ -274,13 +291,19 @@ def render(m, ep):
     if not raw.exists():
         ytdlp("-f", "1080p/720p/best", "--download-sections", f"*{t0:.0f}-{t1:.0f}", "-o", str(raw), m["url"],
               timeout=900)
-    hits = faces(raw, crop_x)
+    if SEXUAL.search(m.get("title_hint", "")):
+        return None, "sexual topic (clip title)"
+    hits, nude = faces(raw, crop_x)
     if hits >= 2:
         return None, f"face visible in {hits} frames"
+    if nude:
+        return None, f"nudity / sexual content in {nude} frames"
     segs = transcribe(raw)
     text = " ".join(s["text"] for s in segs)
     if BANNED.search(text):
         return None, "banned topic: " + BANNED.search(text).group(0)
+    if SEXUAL.search(text):
+        return None, "sexual topic: " + SEXUAL.search(text).group(0)
     hook, title = pick_title(segs, m["t"] - t0)
     dur = float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(raw)]))
     sub = WORK / f"{m['id']}.ass"
