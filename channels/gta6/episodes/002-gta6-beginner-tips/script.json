@@ -1,0 +1,439 @@
+{
+ "id": "002-gta6-beginner-tips",
+ "status": "ready",
+ "news": true,
+ "why": "Game launched Nov 19 2026; beginner guides are among the most searched GTA 6 topics right now",
+ "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+ "title_options": [
+  "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+  "8 GTA 6 Tips for Your First Hours (Spoiler-Light)",
+  "Do These 8 Things First in GTA 6"
+ ],
+ "topic": "GTA 6 beginner tips: saving, stashing cash, wanted icons, tracker cars, exploring early (spoiler-light)",
+ "category": "tips",
+ "loc": {
+  "cs": {
+   "title": "GTA 6 tipy pro začátečníky: 8 věcí na úvod (bez spoilerů)",
+   "hook": "Osm praktických tipů pro první hodiny v GTA 6: peníze, ukládání, policie a mapa. Jen drobné spoilery z úvodu.",
+   "shorts": {
+    "sh1": "Nenos peníze u sebe",
+    "sh2": "Policie si pamatuje oblečení i auto",
+    "sh3": "Ulož hru, než toho budeš litovat"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 tipy pre začiatočníkov: 8 vecí na úvod (bez spoilerov)",
+   "hook": "Osem praktických tipov na prvé hodiny v GTA 6: peniaze, ukladanie, polícia a mapa. Len drobné spoilery z úvodu.",
+   "shorts": {
+    "sh1": "Nenos peniaze pri sebe",
+    "sh2": "Polícia si pamätá oblečenie aj auto",
+    "sh3": "Ulož hru skôr, než budeš ľutovať"
+   }
+  },
+  "pl": {
+   "title": "GTA 6: 8 porad dla początkujących na start (bez spoilerów)",
+   "hook": "Osiem praktycznych porad na pierwsze godziny w GTA 6: pieniądze, zapisy, policja i mapa. Tylko drobne spoilery z początku gry.",
+   "shorts": {
+    "sh1": "Nie noś gotówki przy sobie",
+    "sh2": "Policja pamięta ubranie i auto",
+    "sh3": "Zapisz grę, zanim pożałujesz"
+   }
+  },
+  "de": {
+   "title": "GTA 6 Anfänger-Tipps: 8 Dinge zuerst (spoilerarm)",
+   "hook": "Acht praktische Tipps für die ersten Stunden in GTA 6: Geld, Speichern, Polizei und Karte. Nur kleine Spoiler vom Anfang.",
+   "shorts": {
+    "sh1": "Trag dein Bargeld nicht herum",
+    "sh2": "Die Polizei merkt sich Outfit und Auto",
+    "sh3": "Speichere, bevor du es bereust"
+   }
+  },
+  "fr": {
+   "title": "Conseils GTA 6 pour débuter : 8 choses à faire d'abord",
+   "hook": "Huit conseils pratiques pour les premières heures de GTA 6 : argent, sauvegarde, police et carte. Seulement de légers spoilers du début.",
+   "shorts": {
+    "sh1": "Ne garde pas ton argent sur toi",
+    "sh2": "La police retient tenue et voiture",
+    "sh3": "Sauvegarde avant de le regretter"
+   }
+  },
+  "es": {
+   "title": "Consejos de GTA 6 para empezar: 8 cosas primero (sin spoilers)",
+   "hook": "Ocho consejos prácticos para las primeras horas de GTA 6: dinero, guardado, policía y mapa. Solo pequeños spoilers del inicio.",
+   "shorts": {
+    "sh1": "No lleves tu dinero encima",
+    "sh2": "La policía recuerda tu ropa y tu coche",
+    "sh3": "Guarda la partida antes de lamentarlo"
+   }
+  },
+  "pt": {
+   "title": "Dicas de GTA 6 para iniciantes: 8 coisas primeiro",
+   "hook": "Oito dicas práticas para as primeiras horas de GTA 6: dinheiro, salvamento, polícia e mapa. Apenas pequenos spoilers do início.",
+   "shorts": {
+    "sh1": "Não ande com seu dinheiro",
+    "sh2": "A polícia lembra roupa e carro",
+    "sh3": "Salve o jogo antes de se arrepender"
+   }
+  },
+  "it": {
+   "title": "GTA 6 consigli per iniziare: 8 cose da fare prima",
+   "hook": "Otto consigli pratici per le prime ore di GTA 6: soldi, salvataggi, polizia e mappa. Solo piccoli spoiler dell'inizio.",
+   "shorts": {
+    "sh1": "Non portare i soldi con te",
+    "sh2": "La polizia ricorda vestiti e auto",
+    "sh3": "Salva prima di pentirtene"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 beginnerstips: 8 dingen om eerst te doen",
+   "hook": "Acht praktische tips voor de eerste uren in GTA 6: geld, opslaan, politie en kaart. Alleen kleine spoilers van het begin.",
+   "shorts": {
+    "sh1": "Draag je geld niet bij je",
+    "sh2": "De politie onthoudt outfit en auto",
+    "sh3": "Sla op voordat je spijt krijgt"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 nybörjartips: 8 saker att göra först",
+   "hook": "Åtta praktiska tips för de första timmarna i GTA 6: pengar, sparande, polis och karta. Bara små spoilers från början.",
+   "shorts": {
+    "sh1": "Bär inte kontanterna på dig",
+    "sh2": "Polisen minns kläder och bil",
+    "sh3": "Spara innan du ångrar dig"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 yeni başlayanlar için 8 ipucu (spoiler az)",
+   "hook": "GTA 6'nın ilk saatleri için sekiz pratik ipucu: para, kayıt, polis ve harita. Sadece girişten küçük spoiler'lar var.",
+   "shorts": {
+    "sh1": "Paranı üstünde taşıma",
+    "sh2": "Polis kıyafeti ve aracı hatırlıyor",
+    "sh3": "Pişman olmadan önce kaydet"
+   }
+  },
+  "ru": {
+   "title": "GTA 6: 8 советов новичку на старте (без спойлеров)",
+   "hook": "Восемь практичных советов на первые часы GTA 6: деньги, сохранения, полиция и карта. Только мелкие спойлеры из начала игры.",
+   "shorts": {
+    "sh1": "Не носи деньги с собой",
+    "sh2": "Полиция помнит одежду и машину",
+    "sh3": "Сохранись, пока не пожалел"
+   }
+  },
+  "uk": {
+   "title": "GTA 6: 8 порад новачкам на старті (без спойлерів)",
+   "hook": "Вісім практичних порад на перші години GTA 6: гроші, збереження, поліція та мапа. Лише дрібні спойлери з початку гри.",
+   "shorts": {
+    "sh1": "Не носи гроші з собою",
+    "sh2": "Поліція пам'ятає одяг і авто",
+    "sh3": "Збережися, поки не пошкодував"
+   }
+  },
+  "ar": {
+   "title": "نصائح GTA 6 للمبتدئين: 8 أشياء تفعلها أولاً",
+   "hook": "ثماني نصائح عملية لأول ساعات في GTA 6: المال والحفظ والشرطة والخريطة. حرق بسيط فقط من البداية.",
+   "shorts": {
+    "sh1": "لا تحمل أموالك معك",
+    "sh2": "الشرطة تتذكر ملابسك وسيارتك",
+    "sh3": "احفظ لعبتك قبل أن تندم"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 शुरुआती टिप्स: सबसे पहले ये 8 काम",
+   "hook": "GTA 6 के पहले घंटों के लिए आठ काम की टिप्स: पैसा, सेव, पुलिस और मैप। शुरुआत के बस हल्के स्पॉइलर।",
+   "shorts": {
+    "sh1": "पैसे अपने साथ मत रखो",
+    "sh2": "पुलिस कपड़े और गाड़ी याद रखती है",
+    "sh3": "पछताने से पहले गेम सेव करो"
+   }
+  },
+  "id": {
+   "title": "Tips GTA 6 untuk pemula: 8 hal pertama (minim spoiler)",
+   "hook": "Delapan tips praktis untuk jam-jam awal GTA 6: uang, simpan game, polisi, dan peta. Hanya spoiler kecil dari awal.",
+   "shorts": {
+    "sh1": "Jangan bawa uangmu kemana-mana",
+    "sh2": "Polisi ingat pakaian dan mobilmu",
+    "sh3": "Simpan game sebelum menyesal"
+   }
+  },
+  "ja": {
+   "title": "GTA 6 初心者向けヒント:最初にやる8つのこと",
+   "hook": "GTA 6の最初の数時間に役立つ8つのヒント:お金、セーブ、警察、マップ。序盤の軽いネタバレのみ。",
+   "shorts": {
+    "sh1": "現金は持ち歩かないで",
+    "sh2": "警察は服と車を覚えている",
+    "sh3": "後悔する前にセーブしよう"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 초보 팁: 먼저 할 일 8가지 (스포일러 약간)",
+   "hook": "GTA 6 첫 몇 시간을 위한 실용 팁 8가지: 돈, 저장, 경찰, 지도. 초반부 약한 스포일러만 있습니다.",
+   "shorts": {
+    "sh1": "현금을 들고 다니지 마세요",
+    "sh2": "경찰은 옷과 차를 기억한다",
+    "sh3": "후회하기 전에 저장하세요"
+   }
+  },
+  "vi": {
+   "title": "Mẹo GTA 6 cho người mới: 8 việc nên làm trước",
+   "hook": "Tám mẹo thiết thực cho những giờ đầu của GTA 6: tiền, lưu game, cảnh sát và bản đồ. Chỉ spoiler nhẹ ở phần đầu.",
+   "shorts": {
+    "sh1": "Đừng mang tiền theo người",
+    "sh2": "Cảnh sát nhớ trang phục và xe",
+    "sh3": "Lưu game trước khi hối hận"
+   }
+  },
+  "th": {
+   "title": "เคล็ดลับ GTA 6 สำหรับมือใหม่: 8 อย่างที่ควรทำก่อน",
+   "hook": "แปดเคล็ดลับใช้ได้จริงสำหรับชั่วโมงแรกใน GTA 6: เงิน เซฟ ตำรวจ และแผนที่ สปอยล์เล็กน้อยจากช่วงต้นเกม",
+   "shorts": {
+    "sh1": "อย่าพกเงินติดตัว",
+    "sh2": "ตำรวจจำชุดและรถของคุณได้",
+    "sh3": "เซฟเกมก่อนจะเสียใจ"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Eight practical tips for your first hours in GTA 6: saving, cash, the police and the map. Spoiler-light, no cheats and no glitches. Details come from several beginner guides and are flagged where sources disagree.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 tips",
+   "GTA 6 beginner guide",
+   "GTA 6 guide",
+   "Leonida",
+   "Vice City",
+   "GTA 6 how to"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "countdown",
+ "style": "box",
+ "grade": "neutral",
+ "outro_text": "SAVE BEFORE YOU DO ANYTHING BRAVE",
+ "next_videos": [],
+ "thumbnail": {
+  "image": "",
+  "headline": "DO THIS FIRST",
+  "highlight": "FIRST",
+  "badge": "8 TIPS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.gtaboss.gg/gta-6/guides/gta-6-beginners-guide",
+  "https://metaforge.app/gta-6/gta-6-beginner-tips-things-to-do-first",
+  "https://leonidainfo.com/en/articles/gta-6-beginner-tips/",
+  "https://gamerbolt.com/gta-6-beginners-guide-tips/",
+  "https://leonidahub.org/en/news/gta-6-beginner-s-guide-10-things-to-do-in-your-first-hour-how-not-to-lose-money-and-what-each-chapter-unlocks",
+  "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Spoiler warning",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Spoiler-light warning: this guide mentions a few early-game details, nothing about how the story ends. Here is the problem. In Grand Theft Auto six, the cash in your pocket can vanish in seconds. Guides agree that money you carry is lost if you die or get arrested. That one rule shapes your whole first hour. Today I count down eight things to do first, from number eight to number one, and number one will save you the most pain. These come from several beginner guides, so where they disagree, I will tell you. Stay to the end, because the best tip is not about money at all.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Tip eight: Read the objectives",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number eight sounds boring, and it is the most useful. Follow the prologue and the on-screen objectives. Guides recommend it because the opening teaches you how the game handles driving, shooting and the phone, and some systems unlock only as the story moves forward. You can rush it, but you will be missing tools later. Think of it like a tutorial that is dressed up as a story. A good rule is to play the opening the way the game wants, then start experimenting once the world opens up. The reward for patience is that every later tip in this video will make more sense. And the next tip is about the thing everyone forgets until it is too late.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Tip seven: Learn to save",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number seven: saving. Most guides say you save manually from the pause menu, under the Game tab, with fifteen manual slots. They also say you cannot save during missions or while you have a wanted level. And here is the part that surprises people: reports say there is no general mission replay, so a failed or regretted choice stays that way unless you saved before it. Another detail: loading an older manual save overwrites your single autosave, so make a fresh manual save first. One site says the slot count is not known, so it conflicts with the others. Check the menu yourself, and save before every big mission.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Tip six: Use separate slots",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number six follows from that. Do not keep every save in one slot. Use several. Guides suggest keeping your first manual save in its own slot, and saving again at the start of each chapter. Why? Because a single save can hold a mistake forever. Say you spend your money badly, or start a mission with no health, or just want to see a different choice. With three or four slots, you can step back. With fifteen available, there is no reason to be stingy. This is my own advice, based on the rules above: name a slot for the moment, like before the heist, so you remember why it exists.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Tip five: Stash your cash",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number five, and here is that money rule again. Cash on you is lost if you die or get arrested. The most common tip in the guides is to stash it. One guide says to look for the loose floorboards in Jason's bedroom early in the game and hide your money there, then move it to the bank through BuckMe once that opens. That is an early-game detail, so consider it a small spoiler. Another guide notes that most of your money may be wiped when Chapter One ends, so move it to the bank before then. I have only seen that in one place, so treat it as a guide's claim, not an official rule.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Tip four: Cops watch what you wear",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number four is about the police, and it is clever. Guides explain that the wanted icons show what the police know about you: your outfit, your face, or your car. That means a wanted level is not just a number of stars. It is a description. So the way out is to change the thing they know. Change clothes if they have your outfit. Swap cars if they know your car. It sounds simple, but it turns escaping into a puzzle rather than a pure race. Next time stars appear, look at the icon first, then decide whether you need a new look or a new ride before you drive off.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Quick subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this helps, subscribe. There is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Tip three: Split up",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number three comes from one guide, so call it a suggestion. Because the game has two main characters, Jason and Lucia, the police can be looking for a pair. The tip is to split them up, so the police are not hunting a matching couple. It fits the idea from the last tip: the less you look like what they remember, the faster you lose them. I cannot confirm how strongly this works in every situation, and it is not from Rockstar's own notes. But it is cheap to try, and if it fails you lose nothing but a few seconds. Experiment safely. Save first, which is tip seven, and then test it yourself.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Tip two: Beware tracker cars",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number two: watch the car you steal. One guide warns to avoid vehicles that show a red advanced tracker icon early on, because police can find you through them. That is a small detail that makes a big difference. A fast car is only good if it does not carry a beacon. When you pick a ride for a getaway, look at the icon before you jump in, the same way you look at the wanted icons. A slower car with no tracker can beat a faster one that tells everyone where you are. And remember what we said earlier: if you lose the police, swap cars again, because a car they know is a problem.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Tip one: Explore slowly",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number one is the one I promised. Do not rush across the map. Guides suggest exploring the starting area, which one calls Key Lento and others call the Leonida Keys, before you make the long trip to Vice City. They also point to side activities like fishing and underwater treasure diving as good early options. And a warning from one guide: once the story moves you to other regions, driving back to the Keys can take around ten minutes. Names differ across sources, so check what the game calls it. The idea is simple. Early exploration costs little, and later it costs time. Spend your first hours learning the ground you stand on.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Fast travel and cost",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One more thing, because travel is a topic everyone searches. A guide notes that a RydeMe skip costs one hundred dollars and saves time on the longest trips. Another says transit is more convenient inside Vice City, and a train line covers the region. These are tips from guides, not official numbers, and prices can change with updates. That is why I would not build a plan around them. But the idea is useful: time and money are both resources. If a trip takes ten minutes of driving, ask whether a hundred dollars is worth it. In the early game, probably not. Later, when money is easier, probably yes.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What the patch changed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A quick note on updates. On December eighth, Rockstar released a patch for PlayStation five and Xbox Series X and S. Its notes mention fixes for missions like Fully Catered, Power Play and The Cartel Heist, plus improvements to autosaves and a heat haze graphics issue. So if a guide you read was written before that, some details may have changed. This is why I keep saying to check things yourself. The game is a living product, and tips age. I will try to say when something is only one source's claim, because I would rather be honest than sound sure.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Recap",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us recap, from the top. Follow the opening. Learn how saving works, and use separate slots. Stash your cash, because carried money can be lost. Read the wanted icons and change the outfit or the car they know. Try splitting the two characters. Avoid tracker cars. And take your time exploring before the long trips. None of these need cheats or glitches, and none of them spoil the ending. They just save you from the common early mistakes. If one of them saved you a mission, tell me in the comments which one. I read them, and the best questions might become the next video.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "The end",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "That is the guide. Eight things, no glitches, no spoilers about how the story ends. If you want the numbers behind the game itself, how much it sold and what it won, the video on launch day math is the one to watch next. And if you subscribe, you will get a new GTA six video every day, a guide, a fact check or a list. See you in Leonida, and remember to save before you do anything brave.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Never Carry Your Cash Around",
+   "text": "Your cash can disappear in seconds. Guides for Grand Theft Auto six agree that money you carry is lost if you die or get arrested. So stash it early. One guide says to look for the loose floorboards in Jason's bedroom, then bank it once the bank opens. Small spoiler, big difference. The tip is simple, and it starts with a rule:",
+   "source_segs": [
+    "s05"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "Why you should stash cash early in GTA 6.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#tips",
+    "#gaming"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Cops Remember Your Outfit and Car",
+   "text": "The police in Grand Theft Auto six do not just count stars. Guides say the wanted icons show what they know about you: your outfit, your face, or your car. So the way to lose them is to change that exact thing. New clothes, or a different car. It turns escaping into a puzzle. And that puzzle begins with a simple look at an icon:",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "How GTA 6 wanted icons show what police know.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#police",
+    "#gaming"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Save Before You Regret It",
+   "text": "There is no general mission replay in Grand Theft Auto six, according to guides. So one wrong choice can stay with you. You get fifteen manual save slots through the pause menu, but not during missions or with a wanted level. And loading an old manual save overwrites your autosave. So use separate slots, and start from the thing everyone forgets:",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Lost_Frontier.mp3",
+   "desc_line": "GTA 6 saving rules in thirty seconds.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#tips",
+    "#gaming"
+   ]
+  }
+ ]
+}
