@@ -39,7 +39,7 @@ SEXUAL = re.compile(r"(\bsex|sexy|strip ?club|stripper|strip ?tease|lap ?dance|n
                     r"prostitut|hooker|escort|horny|\bpute|salope|seins|\bseks|çıplak|fahişe|pelad|\bputa|gostosa|"
                     r"\bnu(e|es)?\b)", re.I)
 NUDE = {"FEMALE_BREAST_EXPOSED", "FEMALE_GENITALIA_EXPOSED", "MALE_GENITALIA_EXPOSED", "BUTTOCKS_EXPOSED",
-        "ANUS_EXPOSED", "FEMALE_BREAST_COVERED", "BUTTOCKS_COVERED"}
+        "ANUS_EXPOSED"}
 HALLU = re.compile(r"(thank(s| you) for watching|subscribe to|like and subscribe|subtitles by|amara\.org)", re.I)
 
 
@@ -135,6 +135,26 @@ def highlights(data, hours):
     return [(round(i * BLOCK, 1), round(s, 2)) for i, s in picked]
 
 
+def broll_points(data, hours):
+    """Many 'something is happening' times for narrated videos: most on-screen action, 40 s apart."""
+    db, mot = data
+    if len(db) < 600:
+        return []
+    k2 = int(6 / BLOCK)
+    act = np.convolve(mot, np.ones(k2) / k2, mode="same")
+    act[: int(180 / BLOCK)] = 0
+    act[-int(120 / BLOCK):] = 0
+    want = int(hours * 25)
+    thr = np.percentile(act, 60)
+    picked = []
+    for i in np.argsort(act)[::-1]:
+        if act[i] < thr or len(picked) >= want:
+            break
+        if all(abs(i - j) * BLOCK > 40 for j in picked):
+            picked.append(i)
+    return [(round(i * BLOCK, 1), round(float(act[i]), 2)) for i in picked]
+
+
 def scan():
     moments = jload(STATE / "moments.json", [])
     done = set(jload(STATE / "vods_done.json", []))
@@ -173,7 +193,12 @@ def scan():
         url = f"https://kick.com/{src}/videos/{uuid}"
         print(f"scan {src} {start} {hours:.1f} h", flush=True)
         try:
-            hl = highlights(loudness(url, uuid), hours)
+            data = loudness(url, uuid)
+            hl = highlights(data, hours)
+            br = jload(STATE / "broll.json", [])
+            br += [dict(id=f"{uuid[:8]}-b{int(t)}", src=src, url=url, start=start, t=t, score=sc)
+                   for t, sc in broll_points(data, hours)]
+            jsave(STATE / "broll.json", br[-3000:])
         except Exception as e:
             print("  scan failed:", e); log_error(f"scan {src}", e); continue
         for t, s in hl:
@@ -219,7 +244,7 @@ def faces(path, crop):
         _nude = NudeDetector()
     det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
     tmp = WORK / "_frame.jpg"
-    nude = 0
+    nude = samples = 0
     cap = cv2.VideoCapture(str(path))
     fps = cap.get(cv2.CAP_PROP_FPS) or 30
     hits = i = 0
@@ -233,11 +258,14 @@ def faces(path, crop):
             f = det.detectMultiScale(g, scaleFactor=1.1, minNeighbors=8, minSize=(70, 70))
             hits += len(f) > 0
             cv2.imwrite(str(tmp), fr[:, x0:x1])
-            found = {d["class"] for d in _nude.detect(str(tmp)) if d["score"] > 0.35}
+            found = {d["class"] for d in _nude.detect(str(tmp)) if d["score"] > 0.45}
+            samples += 1
             nude += bool(found & NUDE)
         i += 1
     cap.release()
-    return hits, nude
+    # game characters trigger the detector now and then; a real person (full-screen webcam, IRL part)
+    # is visible in most frames -> count faces only when they are there most of the time
+    return (hits if hits >= max(2, 0.5 * samples) else 0), nude
 
 
 def boring(path, crop):

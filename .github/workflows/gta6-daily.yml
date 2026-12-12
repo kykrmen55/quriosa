@@ -1,0 +1,102 @@
+name: Daily episode – GTA 6 Moments (narrated)
+
+on:
+  schedule:
+    - cron: "35 9 * * *"        # 10:35 Prague – 3 h after the 06:30 UTC writer
+    - cron: "35 15 * * *"        # catch-up: only runs production if the morning run missed videos
+    - cron: "35 21 * * *"        # catch-up: only runs production if the morning run missed videos
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: production-gta6
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+
+      - name: Python packages
+        run: |
+          pip install -q -r requirements.txt tzdata nudenet "opencv-python-headless<5" "yt-dlp[default,curl-cffi]"
+          python -m spacy download en_core_web_sm -q || true
+
+      - name: Cache voice + picture-check models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: models-v1
+
+      - name: Restore yesterday's rendered Shorts (for uploads the YouTube quota postponed)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            channels/gta6/episodes/*/out/*.mp4
+            channels/gta6/episodes/*/thumbnail.png
+          key: g6-shorts-${{ github.run_id }}
+          restore-keys: g6-shorts-
+
+      - name: Refresh gameplay b-roll from new partner streams
+        continue-on-error: true
+        env:
+          CHANNEL: gta6
+        run: python engine/clipper.py scan
+
+      - name: Produce, upload, notify
+        id: produce
+        continue-on-error: true
+        env:
+          YT_TOKEN_JSON_GTA6: ${{ secrets.YT_TOKEN_JSON_GTA6 }}
+          CHANNEL: gta6
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          WORKERS: "4"
+          PYTHONUNBUFFERED: "1"
+          CATCHUP: ${{ github.event_name == 'schedule' && github.event.schedule != '35 9 * * *' && '1' || '0' }}
+        run: python engine/produce.py
+
+      - name: Keep today's rendered Shorts for a possible retry tomorrow
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            channels/gta6/episodes/*/out/*.mp4
+            channels/gta6/episodes/*/thumbnail.png
+          key: g6-shorts-${{ github.run_id }}
+
+      - name: Add custom thumbnails that YouTube refused earlier (works once the channel is verified)
+        if: always()
+        continue-on-error: true
+        env:
+          YT_TOKEN_JSON_GTA6: ${{ secrets.YT_TOKEN_JSON_GTA6 }}
+          CHANNEL: gta6
+        run: python engine/youtube.py thumbs
+
+      - name: Save results to the repo
+        if: always()
+        run: |
+          git config user.name "quriosa-bot"
+          git config user.email "kykrmen55@users.noreply.github.com"
+          git add channels/gta6 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "GTA 6 Moments daily production $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 10; done
+
+      - name: Fail if production failed
+        if: steps.produce.outcome == 'failure'
+        run: exit 1

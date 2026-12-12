@@ -3,12 +3,15 @@
  "handle": "@gta6moments-hq-p1j",
  "channel_id": "UCchjsVNhQBYzu91CXfSGuOQ",
  "watermark": "GTA 6 MOMENTS",
- "tagline": "the best GTA 6 moments, facts and secrets every day",
+ "tagline": "GTA 6 secrets, facts and guides – new videos every day",
  "same_day": true,
- "sources": ["hom3r_off"],
+ "sources": [
+  "hom3r_off"
+ ],
  "branding": {
-  "description": "GTA 6 Moments – the funniest, craziest and most impressive GTA 6 gameplay moments, plus GTA 6 facts, secrets and guides. New Shorts every day and regular long videos.\n\nGameplay clips are used with the streamers' permission – credits in every video description.\n\nFan channel, not affiliated with Rockstar Games or Take-Two Interactive. Narration may be AI-generated.",
-  "keywords": "\"GTA 6\" GTA6 \"GTA VI\" \"GTA 6 gameplay\" \"GTA 6 funny moments\" \"GTA 6 secrets\" Leonida \"Vice City\"",
+  "description": "GTA 6 Moments – GTA 6 secrets, easter eggs, hidden details, tips, guides and the craziest facts about Leonida, explained over real gameplay. New long videos and Shorts every day.\n\nGameplay footage used with permission. Narration may be AI-generated; every fact is checked against reliable sources.\n\nFan channel – not affiliated with Rockstar Games or Take-Two Interactive.",
+  "keywords": "\"GTA 6\" GTA6 \"GTA VI\" \"GTA 6 secrets\" \"GTA 6 easter eggs\" \"GTA 6 tips\" \"GTA 6 facts\" Leonida \"Vice City\"",
   "country": "CZ"
- }
+ },
+ "media": "gameplay"
 }

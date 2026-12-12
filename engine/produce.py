@@ -158,6 +158,9 @@ def credit(tracks):
 
 
 def footage_line(ep):
+    if CONFIG.get("media") == "gameplay":
+        return ("Gameplay footage used with permission. Narration is AI-generated; facts checked against the sources "
+                "above.\nFan channel – not affiliated with Rockstar Games or Take-Two Interactive.")
     srcs = sorted({it["source"] for v in jload(ep / "credits_videos.json", {}).values() for it in v})
     line = "Images: public domain (Wikimedia Commons / NASA / NOAA)."
     if srcs:
@@ -345,13 +348,18 @@ def produce(ep, _retry=True):
         if not resume:
             step = "hlas (TTS)"
             run("engine/tts.py", name)
-            step = "obrázky"
-            run("engine/fetch_images.py", name)
-            step = "videozáběry"
-            run("engine/fetch_videos.py", name)
+            if CONFIG.get("media") == "gameplay":       # GTA 6 channel: partner gameplay instead of photos
+                step = "herní záběry"
+                run("engine/fetch_gameplay.py", name, timeout=4000)
+            else:
+                step = "obrázky"
+                run("engine/fetch_images.py", name)
+                step = "videozáběry"
+                run("engine/fetch_videos.py", name)
             step = "kontrola obrázků"
             try:
-                run("engine/qa_media.py", name)
+                if CONFIG.get("media") != "gameplay":    # gameplay clips were already checked frame by frame
+                    run("engine/qa_media.py", name)
             except Exception as e:
                 warnings.append(f"kontrola obrázků neproběhla: {e}")
             step = "doporučená videa"

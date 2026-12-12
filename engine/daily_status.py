@@ -14,7 +14,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CHANNELS = {"quriosa": (ROOT / "state", ROOT / "episodes"),
-            "buzzwise": (ROOT / "channels/buzzwise/state", ROOT / "channels/buzzwise/episodes")}
+            "buzzwise": (ROOT / "channels/buzzwise/state", ROOT / "channels/buzzwise/episodes"),
+            "gta6": (ROOT / "channels/gta6/state", ROOT / "channels/gta6/episodes")}
 PER_DAY = int(os.environ.get("LONG_PER_DAY", "2"))
 
 
@@ -70,7 +71,6 @@ def main():
     probs = []
     for name, (state, eps) in CHANNELS.items():
         probs += problems(name, state, eps)
-    probs += gta6_problems()
     msg = "✅ Všechny kanály jsou v pořádku a běží." if not probs else "⚠️ Něco není v pořádku:\n" + "\n".join(probs) + "\nUž to opravuju, nemusíš nic dělat."
     print(msg)
     if "--dry" not in sys.argv:
