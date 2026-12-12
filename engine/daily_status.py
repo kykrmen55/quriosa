@@ -49,11 +49,29 @@ def problems(name, state, eps):
     return out
 
 
+def gta6_problems():
+    """GTA 6 Moments (clip channel): OK when a Short was uploaded in the last 24 h or Shorts are scheduled ahead."""
+    state = ROOT / "channels/gta6/state"
+    if not (state / "channel.json").exists():
+        return []
+    now = datetime.datetime.now(datetime.timezone.utc)
+    hist = jload(state / "history.json", [])
+    ahead = any(h.get("publishAt", "") >= now.isoformat()[:16] for h in hist)
+    recent = any(h.get("date", "") >= (now.date() - datetime.timedelta(days=1)).isoformat() for h in hist)
+    if ahead or recent:
+        return []
+    lim = jload(state / "upload_limit.json", {}).get("hit", "")
+    if lim[:10] == now.date().isoformat():
+        return ["GTA 6 Moments: YouTube dnes omezil nahrávání, klipy se nahrají automaticky."]
+    return ["GTA 6 Moments: dnes nevyšly žádné klipy."]
+
+
 def main():
     probs = []
     for name, (state, eps) in CHANNELS.items():
         probs += problems(name, state, eps)
-    msg = "✅ Oba kanály jsou v pořádku a běží." if not probs else "⚠️ Něco není v pořádku:\n" + "\n".join(probs) + "\nUž to opravuju, nemusíš nic dělat."
+    probs += gta6_problems()
+    msg = "✅ Všechny kanály jsou v pořádku a běží." if not probs else "⚠️ Něco není v pořádku:\n" + "\n".join(probs) + "\nUž to opravuju, nemusíš nic dělat."
     print(msg)
     if "--dry" not in sys.argv:
         subprocess.run([sys.executable, str(ROOT / "engine/notify.py"), msg], cwd=ROOT)

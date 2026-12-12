@@ -13,3 +13,5 @@ channels/*/episodes/*/vid/
 channels/*/episodes/*/out/
 channels/*/episodes/*/tmp/
 channels/*/episodes/*/qa/
+tmp_clips/
+channels/gta6/episodes/*/out/

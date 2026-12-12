@@ -1,0 +1,64 @@
+name: GTA 6 Moments – Shorts
+
+on:
+  schedule:
+    - cron: "40 6 * * *"
+    - cron: "40 13 * * *"
+    - cron: "40 19 * * *"
+  workflow_dispatch:
+    inputs:
+      shorts:
+        description: "How many Shorts to make"
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: production-gta6
+  cancel-in-progress: false
+
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      CHANNEL: gta6
+      YT_TOKEN_JSON_GTA6: ${{ secrets.YT_TOKEN_JSON_GTA6 }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - name: Python packages
+        run: pip install -q numpy google-api-python-client google-auth-oauthlib google-auth tzdata faster-whisper "opencv-python-headless<5" "yt-dlp[default,curl-cffi]"
+
+      - name: Cache Whisper model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
+
+      - name: Find highlights in new streams
+        continue-on-error: true
+        run: python engine/clipper.py scan
+
+      - name: Make and upload Shorts
+        continue-on-error: true
+        run: python engine/clipper.py make ${{ github.event.inputs.shorts || '2' }}
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "gta6-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add channels/gta6/state channels/gta6/episodes/*/upload.json channels/gta6/episodes/*/uploaded.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "GTA 6 Moments: clips $(date -u +%F_%H%M)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

@@ -43,3 +43,9 @@ work: dig deeper (read the whole involved script), choose a more robust fix.
 - owner needed: `python engine/notify.py "⚠️ Tohle musíš udělat ty: <one simple instruction>"` (e.g. "na počítači
   spusť soubor prihlasit-youtube.bat a přihlas se" – only what really requires the owner).
 Never print or commit secrets.
+
+## GTA 6 Moments (clip channel, `channels/gta6`, workflow gta6.yml, code engine/clipper.py)
+Errors land in `channels/gta6/state/errors.json` (episode "clipper"). Typical fixes: Kick API/yt-dlp change
+(update yt-dlp, adjust the API path), Whisper/ffmpeg failure, no new GTA VODs (nothing to fix – streamers
+were offline). Never add a streamer to `sources` yourself – only the owner decides (they need permission).
+Never weaken the face check or the banned-topic filter.
