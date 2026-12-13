@@ -1,0 +1,686 @@
+{
+ "id": "014-sun-scale",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen scale video (format not used yet, clean style, space category); makes NASA numbers visual with own calculations (model, flight times, Moon orbit inside the Sun). Verified with NASA and Wikipedia.",
+ "title": "How Big Is the Sun Really? It Gets Absurd Fast",
+ "title_options": [
+  "How Big Is the Sun Really? It Gets Absurd Fast",
+  "The Sun Is So Big the Moon's Orbit Fits Inside",
+  "How Big the Sun Really Is (You Can't Picture It)"
+ ],
+ "topic": "Scale of the Sun: Earths by width and volume, Moon orbit inside, travel times, scale model, mass share, core fusion, photon travel time, galactic orbit",
+ "category": "space",
+ "publish": {
+  "description_hook": "The Sun is so big that numbers alone stop working. Here are comparisons you can actually picture: a plane ride around it, a bead on a football field and the Moon's whole orbit inside it.",
+  "tags": [
+   "how big is the sun",
+   "sun size",
+   "space facts",
+   "size comparison",
+   "solar system",
+   "sun facts",
+   "astronomy",
+   "scale of the universe"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Solar viewing glasses",
+    "q": "solar eclipse glasses"
+   },
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   }
+  ]
+ },
+ "format": "scale",
+ "style": "clean",
+ "grade": "space",
+ "outro_text": "A STAR OF AVERAGE SIZE",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "109 EARTHS",
+  "highlight": "109",
+  "badge": "SUN SIZE",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/sun/facts/",
+  "https://en.wikipedia.org/wiki/Sun",
+  "https://science.nasa.gov/moon/facts/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Line up one hundred and nine Earths side by side. That is the width of the Sun. Now fill the Sun like a bucket, and it takes about one point three million Earths to do it. Those are NASA numbers, and they are almost impossible to picture. So in this video we will not just repeat them. We will turn them into things you can actually imagine: a plane ride, a bead on a football field, and the Moon's whole orbit tucked inside the Sun. And the last comparison is the one that made me stop and double check the math.",
+   "queries": [
+    "Sun",
+    "Sun solar flare",
+    "Sun NASA SDO",
+    "Earth and Sun size comparison"
+   ],
+   "vqueries": [
+    "sun surface",
+    "solar flare",
+    "sunrise space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "One hundred and nine Earths",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with width. The Sun's diameter is about eight hundred sixty-five thousand miles, or one point four million kilometers. NASA says that is roughly one hundred times the width of Earth, and the more precise figure is about one hundred and nine. So picture our whole planet as a small coin. You would need a row of a hundred and nine coins to cross the face of the Sun. And a row of Earths, edge to edge, is already a long line. But width is the boring way to measure a star, because a star is not flat. To feel what the Sun really is, you have to think in volume.",
+   "queries": [
+    "Sun and Earth comparison",
+    "Sun size comparison",
+    "Earth from space",
+    "Sun photosphere"
+   ],
+   "vqueries": [
+    "earth from space",
+    "sun close up",
+    "solar surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "One point three million",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "About one point three million Earths could fit inside the Sun by volume. Now compare that with mass. The Sun weighs about three hundred thirty-three thousand times as much as Earth. Here is my own calculation from those two numbers. One point three million divided into three hundred thirty-three thousand tells us the Sun is about a quarter as dense as our planet, on average. That makes sense, because the Sun is a ball of hot gas, mostly hydrogen and helium, not rock and metal. The Sun is huge, but it is also fluffy. Remember that, because in a minute the fluffy ball is going to do something truly violent.",
+   "queries": [
+    "Sun hydrogen helium",
+    "Sun composition",
+    "Solar prominence",
+    "Earth Sun volume"
+   ],
+   "vqueries": [
+    "solar prominence",
+    "hot plasma sun",
+    "space nebula"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The Moon fits inside",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now let's use something we all know. The Moon is about three hundred eighty-four thousand kilometers from Earth. Put Earth in the center of the Sun, and the Moon's entire orbit, all the way out there, would still sit inside the Sun. The Sun's radius is about six hundred ninety-five thousand kilometers. So the Moon's orbit would only reach a little over half of the way to the surface. Put another way, the Sun is about three and a half times as wide as the whole Earth-Moon distance. Every Moon landing, every Apollo trip, would fit inside this star with room to spare.",
+   "queries": [
+    "Apollo 17 Moon",
+    "Moon orbit Earth",
+    "Earth Moon distance",
+    "Moon NASA"
+   ],
+   "vqueries": [
+    "moon orbit",
+    "full moon",
+    "apollo moon landing"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like seeing space with real numbers, subscribe to Quriosa, because there is a new video every day. And next, we are going to try and drive to the Sun.",
+   "queries": [
+    "Sun",
+    "Sun corona"
+   ],
+   "vqueries": [
+    "sun corona",
+    "sunset sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The longest road trip",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How far away is it? About ninety-three million miles, or a hundred and fifty million kilometers. Light covers that in around eight minutes and twenty seconds, by my own math from the speed of light. But what if you travel like a normal person? On a highway at a hundred kilometers an hour, the trip would take about one hundred and seventy-one years. On an airliner flying nine hundred kilometers an hour, nonstop, it would take about nineteen years. These are my own estimates, assuming steady speeds. Now remember, this is the distance to the Sun's surface. The Sun is so big that even its edge looks small from here.",
+   "queries": [
+    "Airliner",
+    "Highway road",
+    "Earth Sun distance",
+    "Sun on horizon"
+   ],
+   "vqueries": [
+    "airplane flying clouds",
+    "highway driving",
+    "sunset clouds airplane"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "A model you can walk",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the best way I know to feel it. Make a scale model. Let the Sun be a one-meter ball, about the size of a big exercise ball. On that scale, Earth is about nine millimeters wide, like a pea or a small bead. And it sits roughly a hundred and eight meters away. That is about the length of a football field, plus a bit more. So stand at one goal line with a big ball. A tiny bead is at the other end. That is the real proportion of our home to the star that feeds it. All life, all history, every person who ever lived, on that bead.",
+   "queries": [
+    "Football field",
+    "Earth small bead",
+    "Blue Marble",
+    "Sun and Earth scale"
+   ],
+   "vqueries": [
+    "football field aerial",
+    "exercise ball",
+    "earth rotating"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The long flight around",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now try a lap. The Sun's circumference is about four point four million kilometers. A passenger jet at nine hundred kilometers an hour would need about two hundred and two days to go around it once. That is nearly seven months, with no stops. Flying around Earth at the same speed takes less than two days. By my calculation, that is a hundred and nine times more flying. It is the same ratio again, which tells you something. Everything on the Sun is the same Earth, just scaled up a hundred and nine times. Only here, you cannot land, because the surface is gas hotter than lava.",
+   "queries": [
+    "Airplane window",
+    "Earth circumference",
+    "Jet airliner cruise",
+    "Sun surface granulation"
+   ],
+   "vqueries": [
+    "airplane cruising",
+    "earth from plane",
+    "solar surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Almost everything",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a number to stop you cold. The Sun holds about ninety-nine point eight percent of all the mass in the solar system. Wikipedia gives it as ninety-nine point eight six. Every planet, every moon, every asteroid and comet, put together, is the leftover crumbs. That is why the planets orbit the Sun, and why the Sun barely wobbles in return. When you say our solar system, you are really saying the Sun, plus some small stuff that happens to be nearby. Earth, with all of its oceans, is part of a rounding error of about two tenths of one percent.",
+   "queries": [
+    "Solar system planets",
+    "Planets solar system",
+    "Jupiter",
+    "Solar system orbit"
+   ],
+   "vqueries": [
+    "planets orbit",
+    "solar system",
+    "jupiter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The fire inside",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the violent part. At the center, the temperature is about fifteen million degrees Celsius. At the surface, it is only around fifty-five hundred. So the inside is more than two thousand times hotter than the surface. In that core, hydrogen is fused into helium. Wikipedia estimates the Sun turns about four point two six billion kilograms of mass into energy every second. That is four million tons, every second. Per day, my own multiplication says, about three hundred sixty-eight billion tons. And it has been doing that for four and a half billion years. By my rough math, that has used up only about three hundredths of one percent of the Sun's mass.",
+   "queries": [
+    "Nuclear fusion",
+    "Sun core diagram",
+    "Sun interior",
+    "Solar flare eruption"
+   ],
+   "vqueries": [
+    "fire flames closeup",
+    "solar eruption",
+    "plasma"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Old sunlight",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And that energy is slow. Light takes a few minutes to cross space, but it spends a long time getting out of the Sun. Energy made in the core bounces around inside, getting absorbed and re-emitted again and again. NASA says it takes about one hundred seventy thousand years to reach the top of the convection zone. Wikipedia gives an estimate between ten thousand and one hundred seventy thousand years for a photon to reach the surface. So the sunlight on your face today may have started its journey before humans had farms. It spent thousands of years getting out, and then eight minutes getting to you.",
+   "queries": [
+    "Sunlight through trees",
+    "Sun rays",
+    "Sun photosphere",
+    "Sunrise over field"
+   ],
+   "vqueries": [
+    "sunlight through trees",
+    "sunrise field",
+    "sun rays clouds"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The Sun is moving",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Sun is not sitting still, either. It orbits the center of our galaxy at about two hundred fifty-one kilometers a second. By my math that is around nine hundred thousand kilometers per hour. In just ninety minutes, the Sun moves its own width, and it takes the whole solar system with it. One lap around the Milky Way takes between two hundred twenty-five and two hundred fifty million years. The last time we were at this point on the lap, early dinosaurs were starting to appear. Earth has been riding this star on a very, very long loop, and it is a quiet ride.",
+   "queries": [
+    "Milky Way galaxy",
+    "Milky Way core",
+    "Galaxy spiral",
+    "Dinosaur fossil"
+   ],
+   "vqueries": [
+    "milky way night sky",
+    "galaxy spiral",
+    "stars time lapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Floating_Cities.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "An ordinary star",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And here is the twist. For all that size, astronomers call the Sun a G-type main-sequence star, nicknamed a yellow dwarf. The word dwarf here does not mean small. It means an ordinary star in the middle of its life. It is about four and a half to four point six billion years old, and made of about seventy-three percent hydrogen and twenty-five percent helium in its visible layer. There are stars far larger than the Sun, and many that are much smaller. Ours is just one of billions of stars in our galaxy. Everything you just heard is average.",
+   "queries": [
+    "Star field",
+    "Red giant star",
+    "Stars in the Milky Way",
+    "Hubble star cluster"
+   ],
+   "vqueries": [
+    "star field space",
+    "nebula",
+    "stars night"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Back to the bead",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So let's go back to the model. A one-meter ball. A tiny bead, a hundred and eight meters away. Inside the ball, the Moon's whole orbit. Along the surface, a jet would need almost seven months for one lap. Light from inside took thousands of years to reach the outside, and eight minutes to get to the bead. That is the real size of the thing that makes your days and years. Next time the Sun is on your face, remember how big it is, and how small and lucky the bead is. If you want to go even further out, watch this next.",
+   "queries": [
+    "Sunrise",
+    "Sun in sky",
+    "Earth from space sunrise",
+    "Sun NASA"
+   ],
+   "vqueries": [
+    "sunrise timelapse",
+    "sun sky",
+    "earth sunrise"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "1.3 Million Earths Fit Inside",
+   "text": "About one point three million Earths could fit inside the Sun. That is NASA's number, by volume. Line them up across its face, and you would need about one hundred and nine. But here is the twist. The Sun is only about a quarter as dense as Earth, because it is mostly hot gas. Huge, but fluffy. And that is why about one point three million Earths",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "About 1.3 million Earths fit inside the Sun by volume.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#sun",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Moon's Orbit Fits Inside the Sun",
+   "text": "The Moon's entire orbit would fit inside the Sun. The Moon is about three hundred eighty-four thousand kilometers from Earth. The Sun's radius is about six hundred ninety-five thousand. Put Earth at the center of the Sun, and the Moon would still be only about halfway to the surface. All the way to the Moon, and still deep inside the star. And that is why the Moon's entire orbit",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "The Moon's whole orbit would fit inside the Sun with room to spare.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#moon",
+    "#sun"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Sunlight Is Thousands of Years Old",
+   "text": "The sunlight on your face may be thousands of years old. Light takes only eight minutes to cross space. But inside the Sun, energy bounces around for between ten thousand and one hundred seventy thousand years before it reaches the surface. That is Wikipedia's estimate. So it was made in the core before farming began, and it only just reached you. And that is why the sunlight on your face",
+   "source_segs": [
+    "s06",
+    "s11"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Energy in the Sun takes thousands of years to reach its surface.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#sun",
+    "#physics"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Jak velké je Slunce doopravdy? Rychle to přestává dávat smysl",
+   "hook": "Slunce je tak obří, že samotná čísla nestačí. Tady jsou srovnání, která si dokážete představit: let kolem něj, korálek na fotbalovém hřišti a celá oběžná dráha Měsíce uvnitř.",
+   "shorts": {
+    "sh1": "Do Slunce se vejde 1,3 milionu Zemí",
+    "sh2": "Dráha Měsíce se vejde do Slunce",
+    "sh3": "Sluneční světlo je tisíce let staré"
+   }
+  },
+  "sk": {
+   "title": "Aké veľké je Slnko naozaj? Rýchlo to prestáva dávať zmysel",
+   "hook": "Slnko je také obrovské, že samotné čísla nestačia. Tu sú porovnania, ktoré si viete predstaviť: let okolo neho, korálik na futbalovom ihrisku a celá obežná dráha Mesiaca vo vnútri.",
+   "shorts": {
+    "sh1": "Do Slnka sa zmestí 1,3 milióna Zemí",
+    "sh2": "Dráha Mesiaca sa zmestí do Slnka",
+    "sh3": "Slnečné svetlo má tisíce rokov"
+   }
+  },
+  "pl": {
+   "title": "Jak duże jest naprawdę Słońce? Robi się absurdalnie",
+   "hook": "Słońce jest tak ogromne, że same liczby nie wystarczą. Oto porównania, które da się sobie wyobrazić: lot dookoła niego, koralik na boisku i cała orbita Księżyca w środku.",
+   "shorts": {
+    "sh1": "W Słońcu zmieści się 1,3 mln Ziem",
+    "sh2": "Orbita Księżyca mieści się w Słońcu",
+    "sh3": "Światło słoneczne ma tysiące lat"
+   }
+  },
+  "de": {
+   "title": "Wie groß ist die Sonne wirklich? Es wird schnell absurd",
+   "hook": "Die Sonne ist so riesig, dass Zahlen allein nicht mehr helfen. Hier sind Vergleiche, die man sich vorstellen kann: ein Flug um sie herum, eine Perle auf dem Fußballfeld und die ganze Mondbahn in ihrem Inneren.",
+   "shorts": {
+    "sh1": "1,3 Millionen Erden passen in die Sonne",
+    "sh2": "Die Mondbahn passt in die Sonne",
+    "sh3": "Sonnenlicht ist Tausende Jahre alt"
+   }
+  },
+  "fr": {
+   "title": "Quelle est vraiment la taille du Soleil ? Ça devient absurde",
+   "hook": "Le Soleil est si grand que les chiffres ne suffisent plus. Voici des comparaisons que l'on peut imaginer : un vol autour de lui, une perle sur un terrain de foot et toute l'orbite de la Lune à l'intérieur.",
+   "shorts": {
+    "sh1": "1,3 million de Terres tiennent dans le Soleil",
+    "sh2": "L'orbite de la Lune tient dans le Soleil",
+    "sh3": "La lumière du Soleil a des milliers d'années"
+   }
+  },
+  "es": {
+   "title": "¿Qué tan grande es realmente el Sol? Se vuelve absurdo",
+   "hook": "El Sol es tan enorme que los números ya no bastan. Aquí van comparaciones que sí puedes imaginar: un vuelo alrededor, una cuenta en un campo de fútbol y toda la órbita de la Luna dentro de él.",
+   "shorts": {
+    "sh1": "En el Sol caben 1,3 millones de Tierras",
+    "sh2": "La órbita de la Luna cabe dentro del Sol",
+    "sh3": "La luz del Sol tiene miles de años"
+   }
+  },
+  "pt": {
+   "title": "Qual é o tamanho real do Sol? Fica absurdo rápido",
+   "hook": "O Sol é tão grande que só os números não ajudam. Aqui estão comparações que dá para imaginar: um voo ao redor dele, uma conta num campo de futebol e toda a órbita da Lua dentro dele.",
+   "shorts": {
+    "sh1": "1,3 milhão de Terras cabem no Sol",
+    "sh2": "A órbita da Lua cabe dentro do Sol",
+    "sh3": "A luz do Sol tem milhares de anos"
+   }
+  },
+  "it": {
+   "title": "Quanto è grande davvero il Sole? Diventa assurdo in fretta",
+   "hook": "Il Sole è così grande che i numeri da soli non bastano. Ecco confronti che puoi immaginare: un volo attorno a lui, una perlina su un campo da calcio e l'intera orbita della Luna al suo interno.",
+   "shorts": {
+    "sh1": "Nel Sole entrano 1,3 milioni di Terre",
+    "sh2": "L'orbita della Luna entra nel Sole",
+    "sh3": "La luce del Sole ha migliaia di anni"
+   }
+  },
+  "nl": {
+   "title": "Hoe groot is de zon echt? Het wordt snel absurd",
+   "hook": "De zon is zo groot dat getallen alleen niet meer helpen. Hier zijn vergelijkingen die je je wel kunt voorstellen: een vlucht eromheen, een kraal op een voetbalveld en de hele maanbaan erin.",
+   "shorts": {
+    "sh1": "1,3 miljoen aardes passen in de zon",
+    "sh2": "De baan van de maan past in de zon",
+    "sh3": "Zonlicht is duizenden jaren oud"
+   }
+  },
+  "sv": {
+   "title": "Hur stor är solen egentligen? Det blir snabbt absurt",
+   "hook": "Solen är så stor att siffror inte räcker. Här är jämförelser du faktiskt kan föreställa dig: en flygning runt den, en pärla på en fotbollsplan och hela månens bana inuti.",
+   "shorts": {
+    "sh1": "1,3 miljoner jordklot ryms i solen",
+    "sh2": "Månens bana ryms inuti solen",
+    "sh3": "Solljuset är tusentals år gammalt"
+   }
+  },
+  "tr": {
+   "title": "Güneş gerçekte ne kadar büyük? Hızla absürt oluyor",
+   "hook": "Güneş o kadar büyük ki rakamlar tek başına yetmiyor. İşte hayal edebileceğiniz kıyaslar: çevresinde bir uçuş, futbol sahasında bir boncuk ve içine sığan Ay'ın tüm yörüngesi.",
+   "shorts": {
+    "sh1": "Güneş'e 1,3 milyon Dünya sığar",
+    "sh2": "Ay'ın yörüngesi Güneş'in içine sığar",
+    "sh3": "Güneş ışığı binlerce yıllık"
+   }
+  },
+  "ru": {
+   "title": "Насколько велико Солнце на самом деле? Быстро становится абсурдно",
+   "hook": "Солнце так огромно, что одних цифр мало. Вот сравнения, которые можно представить: полёт вокруг него, бусина на футбольном поле и вся орбита Луны внутри.",
+   "shorts": {
+    "sh1": "В Солнце поместится 1,3 миллиона Земель",
+    "sh2": "Орбита Луны помещается внутри Солнца",
+    "sh3": "Солнечному свету тысячи лет"
+   }
+  },
+  "uk": {
+   "title": "Наскільки велике Сонце насправді? Швидко стає абсурдно",
+   "hook": "Сонце таке величезне, що самих цифр замало. Ось порівняння, які можна уявити: політ навколо нього, намистина на футбольному полі та вся орбіта Місяця всередині.",
+   "shorts": {
+    "sh1": "У Сонце вміститься 1,3 мільйона Земель",
+    "sh2": "Орбіта Місяця вміщується в Сонці",
+    "sh3": "Сонячному світлу тисячі років"
+   }
+  },
+  "ar": {
+   "title": "ما حجم الشمس فعلًا؟ يصبح الأمر سخيفًا بسرعة",
+   "hook": "الشمس ضخمة لدرجة أن الأرقام وحدها لا تكفي. إليك مقارنات يمكنك تخيلها: رحلة طيران حولها، وخرزة في ملعب كرة قدم، ومدار القمر كله داخلها.",
+   "shorts": {
+    "sh1": "تتسع الشمس لـ 1.3 مليون أرض",
+    "sh2": "مدار القمر كله يتسع داخل الشمس",
+    "sh3": "ضوء الشمس عمره آلاف السنين"
+   }
+  },
+  "hi": {
+   "title": "सूरज असल में कितना बड़ा है? बात जल्दी ही अजीब हो जाती है",
+   "hook": "सूरज इतना विशाल है कि सिर्फ़ आँकड़े काफ़ी नहीं। यहाँ ऐसी तुलनाएँ हैं जिन्हें आप सोच सकते हैं: उसके चारों ओर उड़ान, फ़ुटबॉल मैदान पर एक मनका और चंद्रमा की पूरी कक्षा उसके अंदर।",
+   "shorts": {
+    "sh1": "सूरज में 13 लाख पृथ्वियाँ समा जाती हैं",
+    "sh2": "चंद्रमा की कक्षा सूरज के अंदर समा जाती है",
+    "sh3": "धूप हज़ारों साल पुरानी है"
+   }
+  },
+  "id": {
+   "title": "Seberapa besar Matahari sebenarnya? Cepat jadi tidak masuk akal",
+   "hook": "Matahari begitu besar sampai angka saja tidak cukup. Ini perbandingan yang bisa kamu bayangkan: penerbangan mengelilinginya, sebutir manik di lapangan bola, dan seluruh orbit Bulan di dalamnya.",
+   "shorts": {
+    "sh1": "1,3 juta Bumi muat di dalam Matahari",
+    "sh2": "Orbit Bulan muat di dalam Matahari",
+    "sh3": "Sinar Matahari berusia ribuan tahun"
+   }
+  },
+  "ja": {
+   "title": "太陽は本当にどれくらい大きい？すぐに途方もなくなる",
+   "hook": "太陽は数字だけでは伝わらないほど巨大です。想像できる例えで見てみましょう。周りを飛ぶ旅、サッカー場の上のビーズ、そして中にすっぽり入る月の軌道。",
+   "shorts": {
+    "sh1": "太陽には地球が130万個入る",
+    "sh2": "月の軌道は太陽の中に収まる",
+    "sh3": "太陽の光は何千年も前のもの"
+   }
+  },
+  "ko": {
+   "title": "태양은 실제로 얼마나 클까? 금방 황당해진다",
+   "hook": "태양은 숫자만으로는 느껴지지 않을 만큼 거대합니다. 상상할 수 있는 비교로 보겠습니다. 태양 둘레를 도는 비행, 축구장 위의 구슬, 그리고 안에 들어가는 달의 궤도 전체.",
+   "shorts": {
+    "sh1": "태양에는 지구 130만 개가 들어간다",
+    "sh2": "달의 궤도가 태양 안에 들어간다",
+    "sh3": "햇빛은 수천 년 전의 것이다"
+   }
+  },
+  "vi": {
+   "title": "Mặt Trời thực sự lớn đến mức nào? Nhanh chóng trở nên phi lý",
+   "hook": "Mặt Trời lớn đến mức chỉ con số thôi là không đủ. Đây là những phép so sánh bạn có thể hình dung: một chuyến bay vòng quanh nó, một hạt cườm trên sân bóng và toàn bộ quỹ đạo Mặt Trăng nằm bên trong.",
+   "shorts": {
+    "sh1": "1,3 triệu Trái Đất nằm vừa trong Mặt Trời",
+    "sh2": "Quỹ đạo Mặt Trăng nằm gọn trong Mặt Trời",
+    "sh3": "Ánh nắng đã có tuổi hàng nghìn năm"
+   }
+  },
+  "th": {
+   "title": "ดวงอาทิตย์ใหญ่แค่ไหนกันแน่? ใหญ่จนเหลือเชื่อ",
+   "hook": "ดวงอาทิตย์ใหญ่จนตัวเลขอย่างเดียวไม่พอ นี่คือการเปรียบเทียบที่นึกภาพออก: เที่ยวบินรอบดวงอาทิตย์ ลูกปัดบนสนามฟุตบอล และวงโคจรทั้งหมดของดวงจันทร์ที่อยู่ข้างใน",
+   "shorts": {
+    "sh1": "โลก 1.3 ล้านใบใส่ในดวงอาทิตย์ได้",
+    "sh2": "วงโคจรดวงจันทร์ใส่ในดวงอาทิตย์ได้",
+    "sh3": "แสงอาทิตย์มีอายุหลายพันปี"
+   }
+  }
+ }
+}

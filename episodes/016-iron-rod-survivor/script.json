@@ -1,0 +1,692 @@
+{
+ "id": "016-iron-rod-survivor",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen human body/brain story (category not used yet), 'story' format with a myth-vs-record twist; fills the queue after topical episodes.",
+ "title": "The Man Who Survived an Iron Rod Through His Skull",
+ "title_options": [
+  "The Man Who Survived an Iron Rod Through His Skull",
+  "He Survived an Iron Rod Through His Head (Then What?)",
+  "The Real Story of Phineas Gage (It Is Not What You Heard)"
+ ],
+ "topic": "Phineas Gage story: 1848 railroad accident, recovery, the legend versus the records, life in Chile, skull and rod at Harvard, brain modeling",
+ "category": "the human body",
+ "loc": {
+  "cs": {
+   "title": "Muž, který přežil železnou tyč skrz lebku",
+   "hook": "V roce 1848 vystřelil výbuch železnou tyč skrz hlavu stavbyvedoucího na železnici. Žil ještě dvanáct let. Skutečný příběh je podivnější než legenda.",
+   "shorts": {
+    "sh1": "Železná tyč skrz hlavu a on dál mluvil",
+    "sh2": "Legenda o Gageovi je z velké části mylná",
+    "sh3": "Železná tyč je dodnes v Harvardu"
+   }
+  },
+  "sk": {
+   "title": "Muž, ktorý prežil železnú tyč cez lebku",
+   "hook": "V roku 1848 vystrelil výbuch železnú tyč cez hlavu stavbyvedúceho na železnici. Žil ešte dvanásť rokov. Skutočný príbeh je podivnejší než legenda.",
+   "shorts": {
+    "sh1": "Železná tyč cez hlavu a on stále hovoril",
+    "sh2": "Legenda o Gageovi je z veľkej časti mylná",
+    "sh3": "Železná tyč je dodnes v Harvarde"
+   }
+  },
+  "pl": {
+   "title": "Człowiek, który przeżył żelazny pręt w czaszce",
+   "hook": "W 1848 roku wybuch wystrzelił żelazny pręt przez głowę brygadzisty na kolei. Żył jeszcze dwanaście lat. Prawdziwa historia jest dziwniejsza niż legenda.",
+   "shorts": {
+    "sh1": "Żelazny pręt w głowie, a on wciąż mówił",
+    "sh2": "Legenda o Gage'u jest w dużej mierze błędna",
+    "sh3": "Żelazny pręt wciąż jest w Harvardzie"
+   }
+  },
+  "de": {
+   "title": "Der Mann, der eine Eisenstange durch den Schädel überlebte",
+   "hook": "1848 schoss eine Explosion eine Eisenstange durch den Kopf eines Eisenbahn-Vorarbeiters. Er lebte noch zwölf Jahre. Die wahre Geschichte ist seltsamer als die Legende.",
+   "shorts": {
+    "sh1": "Eisenstange durch den Kopf – und er sprach weiter",
+    "sh2": "Die Gage-Legende ist größtenteils falsch",
+    "sh3": "Die Eisenstange liegt noch heute in Harvard"
+   }
+  },
+  "fr": {
+   "title": "L'homme qui a survécu à une barre de fer dans le crâne",
+   "hook": "En 1848, une explosion a projeté une barre de fer à travers la tête d'un contremaître de chemin de fer. Il a vécu douze ans de plus. La vraie histoire est plus étrange que la légende.",
+   "shorts": {
+    "sh1": "Une barre de fer dans la tête, et il parlait encore",
+    "sh2": "La légende de Gage est en grande partie fausse",
+    "sh3": "La barre de fer est toujours à Harvard"
+   }
+  },
+  "es": {
+   "title": "El hombre que sobrevivió a una barra de hierro en el cráneo",
+   "hook": "En 1848, una explosión disparó una barra de hierro a través de la cabeza de un capataz del ferrocarril. Vivió doce años más. La historia real es más extraña que la leyenda.",
+   "shorts": {
+    "sh1": "Una barra de hierro en la cabeza y siguió hablando",
+    "sh2": "La leyenda de Gage es en gran parte falsa",
+    "sh3": "La barra de hierro sigue en Harvard"
+   }
+  },
+  "pt": {
+   "title": "O homem que sobreviveu a uma barra de ferro no crânio",
+   "hook": "Em 1848, uma explosão disparou uma barra de ferro pela cabeça de um capataz de ferrovia. Ele viveu mais doze anos. A história real é mais estranha que a lenda.",
+   "shorts": {
+    "sh1": "Barra de ferro na cabeça e ele continuou falando",
+    "sh2": "A lenda de Gage é em grande parte falsa",
+    "sh3": "A barra de ferro ainda está em Harvard"
+   }
+  },
+  "it": {
+   "title": "L'uomo sopravvissuto a una sbarra di ferro nel cranio",
+   "hook": "Nel 1848 un'esplosione sparò una sbarra di ferro attraverso la testa di un caposquadra ferroviario. Visse altri dodici anni. La storia vera è più strana della leggenda.",
+   "shorts": {
+    "sh1": "Una sbarra di ferro in testa e lui parlava ancora",
+    "sh2": "La leggenda di Gage è in gran parte falsa",
+    "sh3": "La sbarra di ferro è ancora a Harvard"
+   }
+  },
+  "nl": {
+   "title": "De man die een ijzeren staaf door zijn schedel overleefde",
+   "hook": "In 1848 schoot een explosie een ijzeren staaf door het hoofd van een spoorwegvoorman. Hij leefde nog twaalf jaar. Het ware verhaal is vreemder dan de legende.",
+   "shorts": {
+    "sh1": "IJzeren staaf door zijn hoofd en hij praatte nog",
+    "sh2": "De legende van Gage klopt grotendeels niet",
+    "sh3": "De ijzeren staaf ligt nog steeds in Harvard"
+   }
+  },
+  "sv": {
+   "title": "Mannen som överlevde en järnstång genom skallen",
+   "hook": "År 1848 sköt en explosion en järnstång genom huvudet på en järnvägsförman. Han levde tolv år till. Den sanna historien är märkligare än legenden.",
+   "shorts": {
+    "sh1": "Järnstång genom huvudet och han pratade ändå",
+    "sh2": "Legenden om Gage är mest fel",
+    "sh3": "Järnstången finns kvar på Harvard"
+   }
+  },
+  "tr": {
+   "title": "Kafatasından Demir Çubuk Geçip Hayatta Kalan Adam",
+   "hook": "1848'de bir patlama, demiryolu ustabaşının kafasından bir demir çubuk fırlattı. On iki yıl daha yaşadı. Gerçek hikâye efsaneden daha tuhaf.",
+   "shorts": {
+    "sh1": "Kafasından demir çubuk geçti, hâlâ konuşuyordu",
+    "sh2": "Gage efsanesi büyük oranda yanlış",
+    "sh3": "Demir çubuk hâlâ Harvard'da"
+   }
+  },
+  "ru": {
+   "title": "Человек, переживший железный лом в черепе",
+   "hook": "В 1848 году взрыв пробил железным ломом голову железнодорожного бригадира. Он прожил ещё двенадцать лет. Настоящая история страннее легенды.",
+   "shorts": {
+    "sh1": "Железный лом в голове, а он продолжал говорить",
+    "sh2": "Легенда о Гейдже в основном неверна",
+    "sh3": "Железный лом до сих пор хранится в Гарварде"
+   }
+  },
+  "uk": {
+   "title": "Людина, яка пережила залізний лом у черепі",
+   "hook": "У 1848 році вибух пробив залізним ломом голову залізничного бригадира. Він прожив ще дванадцять років. Справжня історія дивніша за легенду.",
+   "shorts": {
+    "sh1": "Залізний лом у голові, а він далі говорив",
+    "sh2": "Легенда про Гейджа здебільшого хибна",
+    "sh3": "Залізний лом досі зберігається в Гарварді"
+   }
+  },
+  "ar": {
+   "title": "الرجل الذي نجا من قضيب حديدي اخترق جمجمته",
+   "hook": "في عام 1848 أطلق انفجار قضيبًا حديديًا عبر رأس مشرف عمال في السكك الحديدية. عاش بعدها اثني عشر عامًا. القصة الحقيقية أغرب من الأسطورة.",
+   "shorts": {
+    "sh1": "قضيب حديدي في رأسه وبقي يتكلم",
+    "sh2": "أسطورة غيج خاطئة في معظمها",
+    "sh3": "القضيب الحديدي ما زال في هارفارد"
+   }
+  },
+  "hi": {
+   "title": "वह आदमी जो खोपड़ी के आर-पार लोहे की छड़ से बच गया",
+   "hook": "1848 में एक धमाके ने रेलवे फ़ोरमैन के सिर के आर-पार लोहे की छड़ दाग दी। वह बारह साल और जिया। असली कहानी किंवदंती से ज़्यादा अजीब है।",
+   "shorts": {
+    "sh1": "सिर में लोहे की छड़, फिर भी वह बोलता रहा",
+    "sh2": "गेज की किंवदंती ज़्यादातर ग़लत है",
+    "sh3": "लोहे की छड़ आज भी हार्वर्ड में है"
+   }
+  },
+  "id": {
+   "title": "Pria yang Selamat dari Batang Besi yang Menembus Tengkoraknya",
+   "hook": "Pada 1848, sebuah ledakan menembakkan batang besi menembus kepala mandor kereta api. Ia hidup dua belas tahun lagi. Kisah aslinya lebih aneh daripada legendanya.",
+   "shorts": {
+    "sh1": "Batang besi menembus kepalanya, ia masih bicara",
+    "sh2": "Legenda Gage sebagian besar keliru",
+    "sh3": "Batang besi itu masih ada di Harvard"
+   }
+  },
+  "ja": {
+   "title": "頭蓋骨を鉄の棒が貫いても生き延びた男",
+   "hook": "1848年、爆発で鉄の棒が鉄道の現場監督の頭を貫通しました。彼はその後12年生きました。本当の物語は伝説よりも不思議です。",
+   "shorts": {
+    "sh1": "頭を鉄の棒が貫通、それでも話し続けた",
+    "sh2": "ゲージの伝説は大部分が間違い",
+    "sh3": "あの鉄の棒は今もハーバードにある"
+   }
+  },
+  "ko": {
+   "title": "두개골을 관통한 쇠막대에서 살아남은 남자",
+   "hook": "1848년 폭발로 쇠막대가 철도 현장 감독의 머리를 관통했습니다. 그는 12년을 더 살았습니다. 진짜 이야기는 전설보다 더 기묘합니다.",
+   "shorts": {
+    "sh1": "머리를 쇠막대가 관통했는데도 말을 했다",
+    "sh2": "게이지 전설은 대부분 틀렸다",
+    "sh3": "그 쇠막대는 지금도 하버드에 있다"
+   }
+  },
+  "vi": {
+   "title": "Người đàn ông sống sót sau thanh sắt xuyên qua đầu",
+   "hook": "Năm 1848, một vụ nổ bắn thanh sắt xuyên qua đầu một đốc công đường sắt. Ông sống thêm mười hai năm. Câu chuyện thật còn lạ hơn truyền thuyết.",
+   "shorts": {
+    "sh1": "Thanh sắt xuyên đầu mà ông vẫn nói chuyện",
+    "sh2": "Truyền thuyết về Gage phần lớn là sai",
+    "sh3": "Thanh sắt ấy vẫn còn ở Harvard"
+   }
+  },
+  "th": {
+   "title": "ชายผู้รอดชีวิตจากแท่งเหล็กทะลุกะโหลก",
+   "hook": "ในปี 1848 การระเบิดทำให้แท่งเหล็กพุ่งทะลุศีรษะของหัวหน้าคนงานรถไฟ เขามีชีวิตต่ออีกสิบสองปี เรื่องจริงแปลกกว่าตำนาน",
+   "shorts": {
+    "sh1": "แท่งเหล็กทะลุหัว แต่เขายังพูดได้",
+    "sh2": "ตำนานของเกจส่วนใหญ่ผิด",
+    "sh3": "แท่งเหล็กนั้นยังอยู่ที่ฮาร์วาร์ด"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "In 1848, an explosion fired an iron bar through a railroad foreman's head, and he lived twelve more years. The real story of Phineas Gage is stranger than the legend.",
+  "tags": [
+   "phineas gage",
+   "iron rod through head",
+   "brain facts",
+   "human brain",
+   "history of neuroscience",
+   "true story",
+   "strange history",
+   "science history"
+  ],
+  "playlist": "The Human Body",
+  "affiliate": [
+   {
+    "label": "Brain science book",
+    "q": "neuroscience book for beginners"
+   },
+   {
+    "label": "Human brain model",
+    "q": "human brain model anatomy"
+   }
+  ]
+ },
+ "format": "story",
+ "style": "box",
+ "grade": "warm",
+ "outro_text": "THE REAL GAGE",
+ "next_videos": [
+  {
+   "thumb": "../007-antikythera/thumbnail.png",
+   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+   "video_id": "NwTzPIkgpR4"
+  },
+  {
+   "thumb": "../005-gorilla-ladder/thumbnail.png",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "video_id": "VMtvPvzwagE"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s03/01.jpg",
+  "headline": "THROUGH HIS HEAD",
+  "highlight": "HEAD",
+  "badge": "1848",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Phineas_Gage",
+  "https://www.sciencehistory.org/stories/disappearing-pod/everything-you-know-about-phineas-gage-is-wrong",
+  "https://www.npr.org/sections/health-shots/2017/05/21/528966102/why-brain-scientists-are-still-obsessed-with-the-curious-case-of-phineas-gage",
+  "https://news.harvard.edu/gazette/story/2015/10/lessons-of-the-brain-the-phineas-gage-story",
+  "https://www.uclahealth.org/news/release/ucla-researchers-map-damaged-connections-in-phineas-gages-brain",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3353935",
+  "https://www.mcgill.ca/oss/article/medical-history/hole-head",
+  "https://bps.org.uk/research-digest/neuroscience-still-haunted-phineas-gage"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Vermont. September thirteenth, eighteen forty-eight. Late afternoon. A railroad crew is blasting rock, and a foreman leans over a hole with an iron bar in his hands. A spark. A blast. And the bar goes straight through his head. Minutes later, he is sitting upright in a cart, talking. He would live twelve more years. But the story you have heard about what happened next is only partly true. And the real version is much stranger.",
+   "queries": [
+    "Cavendish Vermont",
+    "Railroad construction 1840s",
+    "Vermont railroad",
+    "Rock blasting"
+   ],
+   "vqueries": [
+    "railroad tracks",
+    "rock blasting",
+    "vermont"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The foreman",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The man was Phineas Gage. He was twenty-five years old, a foreman on a railroad crew near Cavendish, Vermont. His job was to clear rock for the new track, and by every account he was good at it. The method was brutal and precise. Workers drilled a hole in the rock, poured in gunpowder, added a fuse, and then packed everything down with a long iron bar called a tamping iron. Gage's iron was made for him by a local blacksmith. It was about three feet seven inches long and weighed about thirteen pounds. That is longer than a baseball bat, and about as heavy as a bowling ball.",
+   "queries": [
+    "Phineas Gage tamping iron",
+    "Tamping iron",
+    "Railroad workers 19th century",
+    "Blasting powder"
+   ],
+   "vqueries": [
+    "railroad workers",
+    "drill rock",
+    "iron bar"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The blast",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what went wrong. The powder was in the hole. Before tamping, someone was supposed to pour sand on top, so the iron could not make a spark. By most accounts, something distracted Gage, and he started tamping before the sand went in. Iron scraped rock. A spark. The powder blew. The rod shot out of the hole like a rocket, point first. It entered under his left cheekbone, passed behind his left eye, went through the front of his brain, and burst out through the top of his skull. It landed more than twenty yards away. And then something happened that nobody on that crew expected.",
+   "queries": [
+    "Phineas Gage skull",
+    "Gage skull diagram",
+    "Explosion rock",
+    "Phineas Gage"
+   ],
+   "vqueries": [
+    "explosion",
+    "smoke",
+    "dust blast"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Walking and talking",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Gage was thrown onto his back and twitched for a few minutes. Then he sat up and began to speak. His men lifted him into an ox cart, and he rode about three quarters of a mile into town, sitting upright. At the hotel, he got out of the cart and walked up the stairs. When the first doctor arrived, Gage greeted him, as Dr. John Harlow later wrote, with the words: Doctor, here is business enough for you. Harlow found a hole in the top of the head wide enough to put a finger in, and he could see the brain moving under it. Gage was awake, calm and talking.",
+   "queries": [
+    "Ox cart",
+    "Vermont town 1848",
+    "Old hotel Vermont",
+    "19th century doctor"
+   ],
+   "vqueries": [
+    "ox cart",
+    "old hotel",
+    "country road"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like true stories where the real version beats the legend, subscribe to Quriosa. Because what happened over the next few weeks is where Gage almost died, and it was not the iron that nearly killed him.",
+   "queries": [
+    "Phineas Gage",
+    "Old medical book",
+    "Vermont"
+   ],
+   "vqueries": [
+    "old book",
+    "vermont",
+    "candle"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The infection",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The rod did not kill him. Infection almost did. In the following weeks, Gage developed a fever and an infection, and he slipped in and out of awareness. Harlow drained the wound and did what a country doctor in eighteen forty-eight could do, which was before doctors widely understood germs, and long before antibiotics. By late November, Gage was recovering, and by the next year he was walking around. He had lost the sight in his left eye, and his face was scarred. But he could walk, talk and look after himself. By the standards of that century, that was a miracle.",
+   "queries": [
+    "19th century medicine",
+    "Old surgeon tools",
+    "Antique medical instruments",
+    "Hospital 1800s"
+   ],
+   "vqueries": [
+    "old medical",
+    "candle light",
+    "bandage"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The change",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Then came the part that made him famous. Harlow wrote that Gage had changed. Before the accident, he was described as capable, energetic, a good businessman. Afterward, Harlow said, he was impatient, used rude language, and could not stick to his plans. His friends said he was no longer Gage. That one phrase is why his case sits at the center of neuroscience textbooks. It was one of the first strong hints that the front of the brain helps shape personality, planning and self-control. And this is exactly where the legend starts to grow.",
+   "queries": [
+    "Brain anatomy",
+    "Frontal lobe",
+    "Human brain diagram",
+    "Neuroscience"
+   ],
+   "vqueries": [
+    "human brain",
+    "brain scan",
+    "neurons"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hiding_Your_Reality.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The legend",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Over the next hundred years, the legend grew. In some versions, Gage became a violent drunk, a drifter who lost every job and abandoned his friends. Historians who went back to the records found a different story. One survey of published accounts found that most of them distort the facts, and some simply invent details. Then, the evidence for the worst stories turns out to be thin. What we actually know is smaller, and more interesting. And a few years ago, the story gained a new piece of evidence. A photograph.",
+   "queries": [
+    "Phineas Gage daguerreotype",
+    "Old photograph 1850s",
+    "Daguerreotype",
+    "Victorian portrait"
+   ],
+   "vqueries": [
+    "old photograph",
+    "vintage",
+    "museum"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The photograph",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In two thousand nine, a collector found a rare early photograph, a daguerreotype. A second one turned up in two thousand ten. Both show a man with one eye closed, holding the very iron bar that went through his head. He is well dressed, composed, and looks proud. Researchers pointed out that this does not look like the wreck from the legend. There is a funny detail, too. Daguerreotypes are mirror images, so at first people thought the wrong eye was injured. It is the closest thing we have to meeting Phineas Gage face to face.",
+   "queries": [
+    "Phineas Gage portrait",
+    "Daguerreotype portrait",
+    "19th century portrait",
+    "Old camera"
+   ],
+   "vqueries": [
+    "old camera",
+    "vintage portrait",
+    "museum"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Chile",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what did he do after the accident? Records and letters suggest he did not simply vanish. He tried a few jobs, including work at a stable in New Hampshire. Then, a few years later, he went to Chile, where he worked as a long-distance stagecoach driver. He drove teams of horses on the road between the port of Valparaiso and the capital, Santiago. Some researchers argue that this is a job that demands planning, focus and routine, which would be very hard for a man who could not manage his own life. They suggest that his brain, and his life, may have partly adapted.",
+   "queries": [
+    "Valparaiso Chile 19th century",
+    "Stagecoach",
+    "Santiago Chile",
+    "Horse team"
+   ],
+   "vqueries": [
+    "stagecoach",
+    "horses",
+    "chile coast"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The end",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In eighteen fifty-nine, Gage's health began to fail, and he returned to the United States, to his family in San Francisco. In February eighteen sixty, he began to have seizures. On May twenty-first, after a series of fits, he died. He was thirty-six. That is twelve years after the accident, about forty-four hundred days. Twelve years that, by every medical expectation of the time, he should not have had. Gage never learned what his case meant. He died as a railroad foreman and a stagecoach driver, not as a legend.",
+   "queries": [
+    "San Francisco 1860",
+    "Old San Francisco",
+    "Grave cemetery",
+    "Gold rush San Francisco"
+   ],
+   "vqueries": [
+    "san francisco",
+    "cemetery",
+    "old city"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The skull",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "After his death, Harlow asked the family for the skull and the iron rod. They agreed. Today the skull and the very same rod are at Harvard's Warren Anatomical Museum. In twenty twelve, a team at UCLA used scans of the skull and modern brain imaging to model the path of the rod. They estimated that it damaged about four percent of the cortex and about eleven percent of the white matter, the brain's wiring. That matters. It suggests the harm was not only the tissue the iron tore through, but also the cables connecting the front of the brain to everything else. It is a model, not a direct look, so scientists treat it with care.",
+   "queries": [
+    "Warren Anatomical Museum",
+    "Harvard Medical School",
+    "Brain white matter",
+    "Diffusion MRI"
+   ],
+   "vqueries": [
+    "brain scan",
+    "harvard",
+    "mri"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What it changed",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what did Gage change? Before cases like his, many people thought the brain worked as one lump. After, his case became evidence that different regions do different jobs, and that damage to the front can change how a person plans and controls impulses. But modern scientists add a warning. One person is not a study, and old reports are not measurements. Gage is a reminder of how much a brain can survive, and of how little we knew. And one more note: today, any serious head injury is an emergency for doctors, not something to guess about.",
+   "queries": [
+    "Brain neurons",
+    "Neuroscience lab",
+    "Brain model",
+    "Human brain"
+   ],
+   "vqueries": [
+    "neurons",
+    "brain model",
+    "lab"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The twist",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the twist. Phineas Gage became famous for the damage, but the real lesson may be the recovery. The legend gave us a broken man. The records give us a man who learned to work again, travel across the world and live for twelve more years. So next time someone tells you the Gage story, ask which version they mean. The textbook one, the legend, or the one in the records. And if you want another story where the truth is stranger than the legend, watch this one next.",
+   "queries": [
+    "Phineas Gage",
+    "Harvard Gage skull",
+    "Stagecoach",
+    "Old photograph"
+   ],
+   "vqueries": [
+    "old photograph",
+    "brain",
+    "stagecoach"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Iron Rod Through His Head, Still Talking",
+   "text": "An iron rod went through his head. In eighteen forty-eight, an explosion fired a three-foot iron bar through railroad foreman Phineas Gage's skull. Minutes later, he was sitting upright in a cart, talking. At the hotel, he walked up the stairs on his own. He lived twelve more years. And that is how an iron rod went through his head",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "desc_line": "In 1848 an iron bar went through Phineas Gage's skull, and he survived 12 more years.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#brain",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Gage Legend Is Mostly Wrong",
+   "text": "Everything you know about Phineas Gage may be wrong. The legend says he became a violent drifter. Historians found many of those stories distorted or invented. Records suggest he later drove horse-drawn coaches in Chile, a job that takes focus and planning. And a rare photograph shows a well-dressed man holding the rod. The truth is stranger, and that is why everything you know about Phineas Gage",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "The famous Phineas Gage story is more myth than record.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#myth",
+    "#brain"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The Rod Is Still at Harvard",
+   "text": "The iron rod is still at Harvard. It is about three feet seven inches long, weighs about thirteen pounds. Gage's skull sits beside it in a museum. In twenty twelve, scientists used scans to estimate that it damaged about four percent of his cortex and eleven percent of the white matter. Twelve years of life came after. And that is why the rod",
+   "source_segs": [
+    "s12"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Gage's skull and iron rod are kept at Harvard's Warren Anatomical Museum.",
+   "hashtags": [
+    "#shorts",
+    "#brain",
+    "#history",
+    "#museum"
+   ]
+  }
+ ]
+}
