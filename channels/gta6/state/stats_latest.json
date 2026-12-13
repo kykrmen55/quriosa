@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-12",
+ "days": 28,
+ "channel": {
+  "viewCount": "0",
+  "subscriberCount": "0",
+  "hiddenSubscriberCount": false,
+  "videoCount": "0"
+ },
+ "videos": [
+  {
+   "video": "lUddBaUv63A",
+   "title": "Today in Leonida (GTA 6) #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T22:23:25Z",
+   "duration": "P0D",
+   "total_views": 0
+  },
+  {
+   "video": "G673gWGBVK0",
+   "title": "Today in Leonida (GTA 6) #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T22:23:23Z",
+   "duration": "P0D",
+   "total_views": 0
+  },
+  {
+   "video": "vbZl0tqvL5I",
+   "title": "Today in Leonida (GTA 6) #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T22:23:21Z",
+   "duration": "PT33S",
+   "total_views": 1
+  },
+  {
+   "video": "MJu3RVqQxJk",
+   "title": "GTA 6 never gets boring #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T22:23:19Z",
+   "duration": "PT33S",
+   "total_views": 3
+  }
+ ]
+}

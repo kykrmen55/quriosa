@@ -1,6 +1,6 @@
 {
  "id": "002-gta6-beginner-tips",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Game launched Nov 19 2026; beginner guides are among the most searched GTA 6 topics right now",
  "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
@@ -212,7 +212,13 @@
  "style": "box",
  "grade": "neutral",
  "outro_text": "SAVE BEFORE YOU DO ANYTHING BRAVE",
- "next_videos": [],
+ "next_videos": [
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
+  }
+ ],
  "thumbnail": {
   "image": "",
   "headline": "DO THIS FIRST",
