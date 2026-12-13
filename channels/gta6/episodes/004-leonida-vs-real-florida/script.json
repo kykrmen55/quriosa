@@ -1,0 +1,460 @@
+{
+ "id": "004-leonida-vs-real-florida",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen map comparison; Leonida vs Florida is a top GTA 6 search after launch",
+ "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
+ "title_options": [
+  "Leonida vs Real Florida: Where Did the Rest of the State Go?",
+  "GTA 6 Map vs Real Florida: What Rockstar Kept and Cut",
+  "Is GTA 6's Leonida Really Florida? Region by Region"
+ ],
+ "topic": "GTA 6 Leonida map compared with real Florida: regions, size, what is confirmed vs fan guesses",
+ "category": "versus",
+ "loc": {
+  "cs": {
+   "title": "Leonida vs skutečná Florida: kam zmizel zbytek státu?",
+   "hook": "Šest regionů Leonidy porovnaných se skutečnou Floridou. Co je potvrzené a co jen dohady fanoušků.",
+   "shorts": {
+    "sh1": "Leonida je proti Floridě miniatura",
+    "sh2": "Rockstar dal horu do ploché Floridy",
+    "sh3": "Grassrivers jsou ve skutečnosti Everglades"
+   }
+  },
+  "sk": {
+   "title": "Leonida vs skutočná Florida: kam zmizol zvyšok štátu?",
+   "hook": "Šesť regiónov Leonidy v porovnaní so skutočnou Floridou. Čo je potvrdené a čo sú len dohady fanúšikov.",
+   "shorts": {
+    "sh1": "Leonida je oproti Floride miniatúra",
+    "sh2": "Rockstar dal horu do plochej Floridy",
+    "sh3": "Grassrivers sú v skutočnosti Everglades"
+   }
+  },
+  "pl": {
+   "title": "Leonida kontra prawdziwa Floryda: gdzie podziała się reszta?",
+   "hook": "Sześć regionów Leonidy porównanych z prawdziwą Florydą. Co jest potwierdzone, a co to domysły fanów.",
+   "shorts": {
+    "sh1": "Leonida to miniatura Florydy",
+    "sh2": "Rockstar dodał górę na płaskiej Florydzie",
+    "sh3": "Grassrivers to w rzeczywistości Everglades"
+   }
+  },
+  "de": {
+   "title": "Leonida vs echtes Florida: Wo ist der Rest geblieben?",
+   "hook": "Leonidas sechs Regionen im Vergleich zum echten Florida. Was bestätigt ist und was nur Fan-Vermutung bleibt.",
+   "shorts": {
+    "sh1": "Leonida ist winzig gegen Florida",
+    "sh2": "Rockstar baut einen Berg ins flache Florida",
+    "sh3": "Grassrivers sind eigentlich die Everglades"
+   }
+  },
+  "fr": {
+   "title": "Leonida vs vraie Floride : où est passé le reste ?",
+   "hook": "Les six régions de Leonida comparées à la vraie Floride. Ce qui est confirmé et ce qui relève des fans.",
+   "shorts": {
+    "sh1": "Leonida est minuscule face à la Floride",
+    "sh2": "Rockstar met une montagne en Floride",
+    "sh3": "Grassrivers, ce sont les Everglades"
+   }
+  },
+  "es": {
+   "title": "Leonida vs la Florida real: ¿adónde fue el resto?",
+   "hook": "Las seis regiones de Leonida comparadas con la Florida real. Qué está confirmado y qué son teorías de fans.",
+   "shorts": {
+    "sh1": "Leonida es diminuta frente a Florida",
+    "sh2": "Rockstar puso una montaña en Florida",
+    "sh3": "Grassrivers son en realidad los Everglades"
+   }
+  },
+  "pt": {
+   "title": "Leonida vs Flórida real: para onde foi o resto?",
+   "hook": "As seis regiões de Leonida comparadas com a Flórida real. O que é confirmado e o que é palpite de fãs.",
+   "shorts": {
+    "sh1": "Leonida é minúscula perto da Flórida",
+    "sh2": "A Rockstar pôs uma montanha na Flórida",
+    "sh3": "Grassrivers são na verdade os Everglades"
+   }
+  },
+  "it": {
+   "title": "Leonida vs Florida reale: dov'è finito il resto?",
+   "hook": "Le sei regioni di Leonida a confronto con la vera Florida. Cosa è confermato e cosa è solo supposizione dei fan.",
+   "shorts": {
+    "sh1": "Leonida è minuscola rispetto alla Florida",
+    "sh2": "Rockstar mette una montagna in Florida",
+    "sh3": "Grassrivers sono in realtà le Everglades"
+   }
+  },
+  "nl": {
+   "title": "Leonida vs echt Florida: waar is de rest gebleven?",
+   "hook": "De zes regio's van Leonida vergeleken met het echte Florida. Wat bevestigd is en wat fanvermoedens zijn.",
+   "shorts": {
+    "sh1": "Leonida is piepklein naast Florida",
+    "sh2": "Rockstar zet een berg in vlak Florida",
+    "sh3": "Grassrivers is eigenlijk de Everglades"
+   }
+  },
+  "sv": {
+   "title": "Leonida mot riktiga Florida: vart tog resten vägen?",
+   "hook": "Leonidas sex regioner jämförda med det verkliga Florida. Vad som är bekräftat och vad som är fangissningar.",
+   "shorts": {
+    "sh1": "Leonida är pytteliten mot Florida",
+    "sh2": "Rockstar la ett berg i platta Florida",
+    "sh3": "Grassrivers är egentligen Everglades"
+   }
+  },
+  "tr": {
+   "title": "Leonida vs gerçek Florida: Geri kalanı nereye gitti?",
+   "hook": "Leonida'nın altı bölgesi gerçek Florida ile karşılaştırıldı. Neler kesin, neler hayran tahmini.",
+   "shorts": {
+    "sh1": "Leonida, Florida'nın yanında minicik",
+    "sh2": "Rockstar düz Florida'ya dağ koydu",
+    "sh3": "Grassrivers aslında Everglades"
+   }
+  },
+  "ru": {
+   "title": "Леонида против реальной Флориды: куда делась остальная часть?",
+   "hook": "Шесть регионов Леониды в сравнении с настоящей Флоридой. Что подтверждено, а что лишь догадки фанатов.",
+   "shorts": {
+    "sh1": "Леонида крошечная по сравнению с Флоридой",
+    "sh2": "Rockstar поставила гору во Флориде",
+    "sh3": "Grassrivers — это на самом деле Эверглейдс"
+   }
+  },
+  "uk": {
+   "title": "Леоніда проти справжньої Флориди: куди зникла решта?",
+   "hook": "Шість регіонів Леоніди в порівнянні зі справжньою Флоридою. Що підтверджено, а що лише здогади фанатів.",
+   "shorts": {
+    "sh1": "Леоніда крихітна поруч із Флоридою",
+    "sh2": "Rockstar поставила гору у Флориді",
+    "sh3": "Grassrivers — це насправді Еверглейдс"
+   }
+  },
+  "ar": {
+   "title": "ليونيدا مقابل فلوريدا الحقيقية: أين ذهب الباقي؟",
+   "hook": "مناطق ليونيدا الست مقارنة بفلوريدا الحقيقية. ما المؤكد وما هو مجرد تخمين المعجبين.",
+   "shorts": {
+    "sh1": "ليونيدا صغيرة جدًا مقارنة بفلوريدا",
+    "sh2": "روكستار وضعت جبلًا في فلوريدا المسطحة",
+    "sh3": "غراس ريفرز هي في الحقيقة الإيفرجليدز"
+   }
+  },
+  "hi": {
+   "title": "लियोनिडा बनाम असली फ्लोरिडा: बाकी राज्य कहाँ गया?",
+   "hook": "लियोनिडा के छह क्षेत्रों की असली फ्लोरिडा से तुलना। क्या पुष्ट है और क्या सिर्फ फैंस का अंदाज़ा।",
+   "shorts": {
+    "sh1": "लियोनिडा फ्लोरिडा के आगे बहुत छोटा है",
+    "sh2": "रॉकस्टार ने समतल फ्लोरिडा में पहाड़ रखा",
+    "sh3": "ग्रासरिवर्स असल में एवरग्लेड्स हैं"
+   }
+  },
+  "id": {
+   "title": "Leonida vs Florida asli: ke mana sisanya?",
+   "hook": "Enam wilayah Leonida dibandingkan dengan Florida asli. Mana yang terkonfirmasi, mana yang hanya tebakan penggemar.",
+   "shorts": {
+    "sh1": "Leonida mungil dibanding Florida",
+    "sh2": "Rockstar menaruh gunung di Florida",
+    "sh3": "Grassrivers sebenarnya Everglades"
+   }
+  },
+  "ja": {
+   "title": "レオニーダ vs 本物のフロリダ：残りはどこへ？",
+   "hook": "レオニーダの6つの地域を本物のフロリダと比較。確認済みの事実とファンの推測を分けて解説。",
+   "shorts": {
+    "sh1": "レオニーダはフロリダに比べ極小",
+    "sh2": "ロックスターは平らなフロリダに山を置いた",
+    "sh3": "グラスリバーズの正体はエバーグレーズ"
+   }
+  },
+  "ko": {
+   "title": "레오니다 vs 실제 플로리다: 나머지는 어디로 갔을까?",
+   "hook": "레오니다의 여섯 지역을 실제 플로리다와 비교합니다. 확인된 것과 팬 추측을 구분합니다.",
+   "shorts": {
+    "sh1": "레오니다는 플로리다에 비해 아주 작다",
+    "sh2": "록스타는 평평한 플로리다에 산을 넣었다",
+    "sh3": "그래스리버스의 정체는 에버글레이즈"
+   }
+  },
+  "vi": {
+   "title": "Leonida và Florida thật: phần còn lại đã đi đâu?",
+   "hook": "Sáu vùng của Leonida so với Florida thật. Điều nào đã xác nhận, điều nào chỉ là phỏng đoán của fan.",
+   "shorts": {
+    "sh1": "Leonida nhỏ xíu so với Florida",
+    "sh2": "Rockstar đặt núi giữa Florida bằng phẳng",
+    "sh3": "Grassrivers thực ra là Everglades"
+   }
+  },
+  "th": {
+   "title": "เลโอนิดา vs ฟลอริดาตัวจริง: ส่วนที่เหลือหายไปไหน?",
+   "hook": "เปรียบเทียบหกภูมิภาคของเลโอนิดากับฟลอริดาจริง อะไรยืนยันแล้ว อะไรเป็นแค่การเดาของแฟน ๆ",
+   "shorts": {
+    "sh1": "เลโอนิดาเล็กจิ๋วเมื่อเทียบกับฟลอริดา",
+    "sh2": "Rockstar ใส่ภูเขาในฟลอริดาที่ราบเรียบ",
+    "sh3": "Grassrivers คือเอเวอร์เกลดส์จริง ๆ"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Leonida versus real Florida, region by region: size, the Keys, the Everglades, the disputed spots and what Rockstar left out. Confirmed facts and fan guesses are labelled.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 map",
+   "Leonida vs Florida",
+   "GTA 6 map size",
+   "Vice City Miami",
+   "Grassrivers Everglades",
+   "GTA 6 real life"
+  ],
+  "playlist": "Leonida vs Real Life",
+  "affiliate": []
+ },
+ "format": "versus",
+ "style": "classic",
+ "grade": "neutral",
+ "outro_text": "THE MAP IS A STAGE, NOT A SURVEY",
+ "next_videos": [
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
+  },
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "NOT FLORIDA?",
+  "highlight": "FLORIDA",
+  "badge": "MAP VS REAL",
+  "side": "left"
+ },
+ "sources": [
+  "https://gta6map.org/map-real-life/",
+  "https://gtaintel.com/news/gta-6-real-florida-inspirations",
+  "https://endgametools.com/en/gta-6/news/gta-6-leonida-map-regions",
+  "https://www.gtasixmap.com/guides/gta-6-map-regions",
+  "https://esports.gg/guides/grand-theft-auto-6/how-big-is-the-map-of-leonida-in-gta-6-full-map-size-explained/",
+  "https://travel.yahoo.com/guides/united-states/florida/articles/gta-6-real-florida-175933029.html"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Florida covers roughly fifty-four thousand square miles of land. The fan measurement I trust most puts the land of Leonida at about thirty-three. That is not a copy of Florida. It is a model, and a very clever one. In this video I compare Leonida with the real thing, region by region, and at the end I give a verdict on what Rockstar kept, what it changed, and what it left out. One warning first: Rockstar has never published a map key, so most town level matches are fan guesses, and I will label them.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Fictional Florida",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with what is solid. Leonida is the game's fictional version of Florida, and Vice City stands in for Miami. That part is broad agreement across guides. Rockstar's own site lists six regions: the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga National Park and Vice City itself. One guide says Vice-Dale County is the stand-in for Miami-Dade County. That is a fan source, so take it as likely, not official. The joke is built into the name: the real state is Florida, the game state is Leonida, and everything in between is a remix.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "How big is it",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the size question. Rockstar has not published a square mile figure. What has been reported is a comparison: developer Rob Nelson is said to have called the map about twice the size of Grand Theft Auto five's, and about three times the size of Red Dead Redemption two's. Fans then measured. Land only estimates land around thirty-one to thirty-three square miles. Others include water and reach about fifty-eight to sixty-seven. The numbers swing because nobody agrees what counts as map. So the honest answer is: bigger than San Andreas, and nowhere near Florida.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The scale shock",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is my own back of the envelope math. Take thirty-three square miles for Leonida and about fifty-four thousand for Florida's land. Divide, and the real state is around sixteen hundred times larger. That is a rough number, because the fan estimate could be off, but even if it were double, the gap stays huge. So Leonida cannot copy Florida. It has to compress it. Think of it like a snow globe. You get the shape, the weather and the postcard views, but you walk from coast to coast in a short drive.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Quick subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this is useful, subscribe, because there is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Vice City versus Miami",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First stop, Vice City versus Miami. Everyone agrees Vice City is Rockstar's Miami. Beaches, neon, a busy port and a long downtown skyline are the postcard parts. Real Miami sprawls across a huge county, while Vice City has to squeeze the highlights into a compact map. That is why guides call it a greatest hits version rather than a street by street copy. Several sites list real Miami landmarks as inspirations, but those lists are fan work, so treat them as vibes, not blueprints. The mood is Miami, and the layout belongs to Rockstar.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Keys versus Keys",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Second stop, the Keys. Most sources read the Leonida Keys as the game's take on the Florida Keys, and the name is the clue. The real Keys are a chain of islands linked by about one hundred thirteen miles of highway and dozens of bridges. One guide points out the game version cannot be that long. So the Keys get shortened too. What stays is the idea: small islands, water on both sides, and a road that feels like it floats. The trick is not distance. It is how the place feels.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Everglades versus Grassrivers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Third stop is the swamp. Grassrivers is the most consistent match in the guides: Florida's Everglades. Think sawgrass marsh, mangroves, airboats and alligators. The real Everglades National Park alone covers about one and a half million acres. A map as small as Leonida cannot hold that, so Grassrivers is a swamp in miniature, squeezed next to a city. That compression is actually the point. In real life you drive for hours between wetlands and skyline. In Leonida, you can feel both within minutes.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "The disputed regions",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the disputed ones. Port Gellhorn gets linked to Panama City in one guide, the Panhandle coast in another, and Key West in a third. Ambrosia gets linked to Clewiston, a sugar town, or to St. Augustine. Lake Leonida is said to take inspiration from Lake Okeechobee, which is about seven hundred thirty square miles in real life. These are fan theories, and they disagree with each other. The fair summary is that Rockstar mixed several places into each region, so the mapping is a hint, not an answer.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Mountain in a flat state",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is my favorite contrast. Florida is famously flat. Its highest natural point, Britton Hill, is only about three hundred forty-five feet above sea level. Yet Rockstar's region list includes Mount Kalaga National Park. The name suggests hills, and I will not guess more than that, because I could not confirm details from an official source. The point is the choice itself. A game built on real Florida still invented a mountain, which shows the map is inspired by the state, not bound by it.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "North and south",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Another contrast is direction. Sources describe Mount Kalaga National Park as Leonida's wild north, near the state border, while the Keys sit at the far southern end, which is also where Jason's story begins. One source says Rockstar describes Port Gellhorn as the forgotten coast, a quieter stretch away from the neon. That mirrors real Florida in a loose way, since the south is packed with people and the Panhandle feels slower. Again, this is a pattern fans noticed, not a claim Rockstar has made. Still, it shows the map has a mood gradient: busy south, quiet edges.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What is missing",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What did Rockstar leave out? One guide notes that cities like Tampa, Orlando and Jacksonville do not appear as cities on the published map. Another describes Leonida as a compact Florida, wider than it is tall. That makes sense for gameplay. Real Florida is long, with huge empty stretches. A game map cannot afford empty hours. So Rockstar kept the famous parts and cut the long drives. If you wanted a faithful tour of the state, this is not that. If you wanted the feeling of Florida, it is much closer.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Verdict",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Time for the verdict. Real Florida wins on size, by a mountain of miles. Leonida wins on density, since every corner is built to be memorable. For accuracy, region level matches like Vice City and Miami, the Keys, and Grassrivers and the Everglades hold up well. Town level matches are guesses. My score: the real thing is a state, Leonida is a stage. Both are fascinating, but only one was designed so that a ten minute drive always passes something worth stopping for.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "What this means",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean for you? If you are planning to explore, expect compact variety rather than endless distance. If you are a Florida fan, treat the map as a love letter, not a survey. And if you read lists claiming every building is a real place, be careful, because Rockstar has not confirmed those lists. The best way to enjoy it is to play it as a remix, and then compare it with photos of the real places you know, because spotting what Rockstar kept and what it twisted is half the fun. Fans keep finding new matches, and the map is still being debated, which is part of the fun.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "The end",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So, Leonida versus Florida. One is about fifty-four thousand square miles of real land. The other is a compact stage, roughly the size of one small county, built to be explored. They share beaches, swamps, keys and neon, but not the miles. If you want more on the game, watch my beginner tips video next. And remember the answer to my opening question. The rest of Florida did not go anywhere. Rockstar simply folded it into a map you can actually cross. That is why the question is never where the rest of Florida went",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Leonida Is Tiny Compared To Florida",
+   "text": "Florida is about fifty-four thousand square miles of land. One fan measurement puts Leonida at roughly thirty-three. That makes the real state around sixteen hundred times bigger. It is my rough math, not an official number. So Rockstar had to squeeze Florida into a snow globe. Florida is about fifty-four thousand square miles of land",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Floating_Cities.mp3",
+   "desc_line": "How small Leonida is next to real Florida.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#florida"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Rockstar Put A Mountain In Florida",
+   "text": "Florida's highest natural point is only about three hundred forty-five feet. Yet Rockstar's region list for Grand Theft Auto six includes Mount Kalaga National Park. The real state is famously flat. So the map is inspired by Florida, not bound by it. And Florida's highest natural point is only about three hundred forty-five feet",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "desc_line": "A mountain in the flattest state: GTA 6 vs Florida.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#florida"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Grassrivers Is Really The Everglades",
+   "text": "Grassrivers is the Everglades, say most guides. Sawgrass, mangroves, airboats and alligators. But the real Everglades National Park covers about one and a half million acres. Leonida squeezes that swamp next to a city. Grassrivers is the Everglades, say most guides",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Dreamer.mp3",
+   "desc_line": "Grassrivers and the real Everglades.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#florida"
+   ]
+  }
+ ]
+}

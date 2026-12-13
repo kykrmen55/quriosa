@@ -1,0 +1,449 @@
+{
+ "id": "003-gta6-wanted-system-explained",
+ "status": "ready",
+ "news": true,
+ "why": "Dec 2026: wanted level fix in the Dec 8 patch and 'how to lose the cops' are among the most searched GTA 6 guide topics",
+ "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
+ "title_options": [
+  "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
+  "How to Actually Lose the Cops in GTA 6",
+  "GTA 6 Heat Icons: What the Police Remember About You"
+ ],
+ "topic": "GTA 6 wanted level system: six stars, star states, heat icons, how to lose the police",
+ "category": "guide",
+ "loc": {
+  "cs": {
+   "title": "Jak funguje hledanost v GTA 6: hvězdy a ikony vysvětleno",
+   "hook": "Šest hvězd, ikony pod nimi a postup, jak policii opravdu setřást. Bez cheatů a bez glitchů.",
+   "shorts": {
+    "sh1": "Policie o tobě vede složku",
+    "sh2": "Červené hvězdy jsou past",
+    "sh3": "Setřes policii ve čtyřech krocích"
+   }
+  },
+  "sk": {
+   "title": "Ako funguje hľadanosť v GTA 6: hviezdy a ikony vysvetlené",
+   "hook": "Šesť hviezd, ikony pod nimi a postup, ako policajtov naozaj striasť. Bez cheatov a glitchov.",
+   "shorts": {
+    "sh1": "Polícia o tebe vedie zložku",
+    "sh2": "Červené hviezdy sú pasca",
+    "sh3": "Striasť políciu v štyroch krokoch"
+   }
+  },
+  "pl": {
+   "title": "Jak działa poziom poszukiwania w GTA 6: gwiazdki i ikony",
+   "hook": "Sześć gwiazdek, ikony pod nimi i sposób, by naprawdę zgubić policję. Bez cheatów i glitchy.",
+   "shorts": {
+    "sh1": "Policja prowadzi o tobie akta",
+    "sh2": "Czerwone gwiazdki to pułapka",
+    "sh3": "Zgub policję w czterech krokach"
+   }
+  },
+  "de": {
+   "title": "GTA 6 Fahndungssystem erklärt: Sterne und Symbole",
+   "hook": "Sechs Sterne, die Symbole darunter und der Weg, die Polizei wirklich abzuschütteln. Ohne Cheats, ohne Glitches.",
+   "shorts": {
+    "sh1": "Die Polizei führt eine Akte über dich",
+    "sh2": "Rote Sterne sind eine Falle",
+    "sh3": "Polizei abhängen in vier Schritten"
+   }
+  },
+  "fr": {
+   "title": "Le système de recherche de GTA 6 expliqué : étoiles et icônes",
+   "hook": "Six étoiles, les icônes dessous et la méthode pour vraiment semer la police. Sans triche ni glitch.",
+   "shorts": {
+    "sh1": "La police tient un dossier sur toi",
+    "sh2": "Les étoiles rouges sont un piège",
+    "sh3": "Sème la police en quatre étapes"
+   }
+  },
+  "es": {
+   "title": "El sistema de búsqueda de GTA 6 explicado: estrellas e iconos",
+   "hook": "Seis estrellas, los iconos de debajo y cómo despistar de verdad a la policía. Sin trucos ni glitches.",
+   "shorts": {
+    "sh1": "La policía lleva un archivo sobre ti",
+    "sh2": "Las estrellas rojas son una trampa",
+    "sh3": "Despista a la policía en cuatro pasos"
+   }
+  },
+  "pt": {
+   "title": "Sistema de procurado do GTA 6 explicado: estrelas e ícones",
+   "hook": "Seis estrelas, os ícones abaixo delas e como despistar a polícia de verdade. Sem cheats nem glitches.",
+   "shorts": {
+    "sh1": "A polícia guarda um arquivo sobre você",
+    "sh2": "Estrelas vermelhas são uma armadilha",
+    "sh3": "Despiste a polícia em quatro passos"
+   }
+  },
+  "it": {
+   "title": "Il sistema di ricercato di GTA 6 spiegato: stelle e icone",
+   "hook": "Sei stelle, le icone sotto di esse e come seminare davvero la polizia. Niente trucchi né glitch.",
+   "shorts": {
+    "sh1": "La polizia tiene un fascicolo su di te",
+    "sh2": "Le stelle rosse sono una trappola",
+    "sh3": "Semina la polizia in quattro mosse"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 wanted-systeem uitgelegd: sterren en pictogrammen",
+   "hook": "Zes sterren, de pictogrammen eronder en hoe je de politie echt afschudt. Zonder cheats of glitches.",
+   "shorts": {
+    "sh1": "De politie houdt een dossier over je bij",
+    "sh2": "Rode sterren zijn een valstrik",
+    "sh3": "Schud de politie af in vier stappen"
+   }
+  },
+  "sv": {
+   "title": "GTA 6:s efterlysningssystem förklarat: stjärnor och ikoner",
+   "hook": "Sex stjärnor, ikonerna under dem och hur du på riktigt skakar polisen. Utan fusk eller buggar.",
+   "shorts": {
+    "sh1": "Polisen för en akt över dig",
+    "sh2": "Röda stjärnor är en fälla",
+    "sh3": "Skaka polisen i fyra steg"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 arananlık sistemi açıklandı: yıldızlar ve simgeler",
+   "hook": "Altı yıldız, altındaki simgeler ve polisi gerçekten atlatmanın yolu. Hile ve glitch yok.",
+   "shorts": {
+    "sh1": "Polis hakkında dosya tutuyor",
+    "sh2": "Kırmızı yıldızlar bir tuzak",
+    "sh3": "Polisi dört adımda atlat"
+   }
+  },
+  "ru": {
+   "title": "Система розыска GTA 6: звёзды и значки простыми словами",
+   "hook": "Шесть звёзд, значки под ними и способ по-настоящему оторваться от полиции. Без читов и глитчей.",
+   "shorts": {
+    "sh1": "Полиция ведёт на тебя досье",
+    "sh2": "Красные звёзды — это ловушка",
+    "sh3": "Оторвись от полиции за четыре шага"
+   }
+  },
+  "uk": {
+   "title": "Система розшуку GTA 6: зірки та значки простими словами",
+   "hook": "Шість зірок, значки під ними і спосіб справді відірватися від поліції. Без читів і глітчів.",
+   "shorts": {
+    "sh1": "Поліція веде на тебе досьє",
+    "sh2": "Червоні зірки — це пастка",
+    "sh3": "Відірвись від поліції за чотири кроки"
+   }
+  },
+  "ar": {
+   "title": "نظام المطلوبية في GTA 6 مشروحًا: النجوم والأيقونات",
+   "hook": "ست نجوم والأيقونات تحتها وطريقة التخلص من الشرطة فعلًا. بدون غش أو ثغرات.",
+   "shorts": {
+    "sh1": "الشرطة تحتفظ بملف عنك",
+    "sh2": "النجوم الحمراء فخ",
+    "sh3": "تخلّص من الشرطة في أربع خطوات"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 वांटेड सिस्टम समझाया: स्टार और आइकन",
+   "hook": "छह स्टार, उनके नीचे के आइकन और पुलिस से सच में बचने का तरीका। कोई चीट या ग्लिच नहीं।",
+   "shorts": {
+    "sh1": "पुलिस के पास आपकी फाइल है",
+    "sh2": "लाल स्टार एक जाल हैं",
+    "sh3": "चार कदमों में पुलिस से बचें"
+   }
+  },
+  "id": {
+   "title": "Sistem wanted GTA 6 dijelaskan: bintang dan ikon",
+   "hook": "Enam bintang, ikon di bawahnya, dan cara benar-benar lolos dari polisi. Tanpa cheat dan glitch.",
+   "shorts": {
+    "sh1": "Polisi punya berkas tentangmu",
+    "sh2": "Bintang merah itu jebakan",
+    "sh3": "Lolos dari polisi dalam empat langkah"
+   }
+  },
+  "ja": {
+   "title": "GTA 6の指名手配システム解説：星とアイコンの意味",
+   "hook": "6つ星、その下のアイコン、そして本当に警察を振り切る方法。チートもバグ技もなし。",
+   "shorts": {
+    "sh1": "警察はあなたのファイルを持っている",
+    "sh2": "赤い星は罠だ",
+    "sh3": "4ステップで警察を振り切る"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 수배 시스템 설명: 별과 아이콘의 의미",
+   "hook": "별 여섯 개, 그 아래 아이콘, 그리고 경찰을 진짜로 따돌리는 법. 치트와 버그 없이.",
+   "shorts": {
+    "sh1": "경찰은 당신의 파일을 갖고 있다",
+    "sh2": "붉은 별은 함정이다",
+    "sh3": "네 단계로 경찰 따돌리기"
+   }
+  },
+  "vi": {
+   "title": "Hệ thống truy nã GTA 6 giải thích: sao và biểu tượng",
+   "hook": "Sáu ngôi sao, các biểu tượng bên dưới và cách thật sự cắt đuôi cảnh sát. Không hack, không glitch.",
+   "shorts": {
+    "sh1": "Cảnh sát giữ hồ sơ về bạn",
+    "sh2": "Sao đỏ là một cái bẫy",
+    "sh3": "Cắt đuôi cảnh sát trong bốn bước"
+   }
+  },
+  "th": {
+   "title": "ระบบ Wanted ใน GTA 6 อธิบายครบ: ดาวและไอคอน",
+   "hook": "ดาวหกดวง ไอคอนใต้ดาว และวิธีสลัดตำรวจให้พ้นจริง ๆ ไม่ใช้โกงและไม่ใช้บั๊ก",
+   "shorts": {
+    "sh1": "ตำรวจเก็บแฟ้มของคุณไว้",
+    "sh2": "ดาวแดงคือกับดัก",
+    "sh3": "สลัดตำรวจใน 4 ขั้นตอน"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "How the GTA 6 wanted system works: six stars, the heat icons under them and the escape order that guides recommend. No cheats, no glitches. Details come from several post-launch guides and are flagged where sources disagree.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 wanted level",
+   "GTA 6 heat",
+   "how to lose cops GTA 6",
+   "GTA 6 guide",
+   "GTA 6 police",
+   "Leonida"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "how-it-works",
+ "style": "clean",
+ "grade": "neutral",
+ "outro_text": "WHEN THE STARS VANISH, THEY REMEMBER",
+ "next_videos": [
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "LOSE THE COPS",
+  "highlight": "COPS",
+  "badge": "6 STARS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained",
+  "https://www.cbr.com/gta-6-wanted-level-system-explained/",
+  "https://gamerant.com/gta-6-wanted-levels-colors/",
+  "https://tech.yahoo.com/gaming/articles/lose-cops-gta-6-wanted-170348490.html",
+  "https://beebom.com/gta-6-wanted-system-explained/",
+  "https://www.shacknews.com/article/151573/grand-theft-auto-6-title-update-930087001-patch-notes"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Most players lose the police in Grand Theft Auto six the wrong way. They drive faster, the stars fade, and ten seconds later the sirens are back. The reason is a system that keeps a file on you. In this video I explain the wanted system step by step: what the stars mean, what the little icons under them mean, and the one escape order that works every time. The details come from several guides written after launch, so where they disagree, I will say so. And near the end, there is a mistake that almost everyone makes after a chase.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Six stars",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with the basics. The wanted scale in Grand Theft Auto six has six stars, one more than Grand Theft Auto five. More stars means a bigger response, and guides describe patrols, helicopters and tougher units as the level climbs. At one star, guides say officers try to arrest you rather than shoot. Around three stars, helicopters show up. The top level is where guides get vague, and some claims about a military style response are marked unconfirmed, so treat those with care. The key idea is this: the number of stars is only half the story. The other half is what the police know, and that half is the one most players ignore until the sirens come back.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Crime needs a witness",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the first surprise. Guides say a crime on its own does not always start a chase. Several explain that someone has to notice it, like a witness or an alarm, before the police learn what happened. One guide says the response only starts once a crime is reported. That means the first few seconds matter. If nobody saw you, the stars may stay empty, which brings me to the star states. Because in this game, a star can look four different ways, and each way tells you something different about where you stand.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Four star states",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the star states. Guides describe hollow or outlined stars as a warning: police know a crime happened, but not who did it. Solid white stars mean officers have eyes on you and a chase is on. Flashing white stars mean you broke line of sight and they are searching. Red stars come last. Guides say red means the chase is over for now, but the police still hold information about you. Sources differ on small details of how each state looks, so check your own screen. But the order is the useful part: outline, solid, flashing, red. It is a ladder, and you want to climb down it.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Heat icons",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Under the stars sit small icons, and these are the real secret. Guides say each icon shows something the police have identified about you. The list usually includes your outfit, your vehicle, a visible weapon, a partner, and camera footage. Some guides also list your appearance, like your face or hair. This is the file I mentioned. Lose the stars, and the icons can still bring the wanted level back if officers spot you again. So the stars are the alarm, but the icons are the memory. Clear the memory, and the alarm has nothing to remember.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Quick subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this helps, subscribe, because there is a new GTA six video here every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Clearing the icons",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So how do you clear each icon? Guides agree on the simple ones. For your look, change your clothes, or add a hat, mask or glasses, and change your hairstyle if the game lists appearance. For a weapon, put it away, or store long guns in the trunk instead of carrying them. For a vehicle, switch cars, or respray at a Pay and Spray. One guide marks the respray as unconfirmed for clearing an active chase, so do not count on it mid pursuit. The point is that every icon has a fix, and the fix is almost always a change, not speed.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Partner and cameras",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Two icons need more thinking. The partner icon exists because the story gives you two main characters, Jason and Lucia. Guides say police look for a pair, so splitting up helps. A few pre-release guides claim that separating instantly lowers your wanted level. That claim comes from previews, so I will call it unverified. Camera footage is the hard one. One guide says cloud footage cannot be removed at all. Its advice is to leave the area instead of trying to hide. If that is right, then cameras are the one icon you outrun, not outsmart.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "The escape order",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the order that works, according to the guides. Step one: break line of sight. Side streets, tunnels and parking garages are the examples guides keep naming. Step two: leave the red search zone shown on your map. Step three: change what the police identified, using the fixes I just listed. Step four: wait while the stars fade, and stay hidden inside the search area long enough and they turn red. Notice what is missing. Nothing in this list says drive faster. Distance helps only because it gives you time to do steps one to three. Think of the whole escape as a reset button for the police's memory, and you are the one who has to press it.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The classic mistake",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the mistake I promised. Guides explain that leaving the search zone hides your stars and your icons, but it does not erase them. So if you escape in the same outfit and the same car, then drive back through the same streets, the old icons return and the chase restarts. Think of it like paying a parking ticket by moving the car. The ticket is still on the windshield. Change the car, change the clothes, and only then come back. That one habit turns a three minute chase into a ten second reset.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Escalation and violence",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One more rule, and it is a plain one. Guides warn that hurting officers pushes your wanted level up, so the fastest way to lose the police is not to fight them. One report also quotes a Rockstar developer, Rob Nelson, saying that suppressive fire and deliberate misses can scare police off. That quote appears in a guide, not in an official post I could check, so I count it as reported, not confirmed. Either way, the safest reading is that the system rewards getting out, not getting even.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Patch note",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is one fresh detail. Rockstar's December eighth update notes list a fix for wanted levels being applied incorrectly. The notes do not explain how, so I will not guess. But it means the system is still being tuned, and guide details may shift. That is also why I keep saying where sources disagree. Some guides call the update 1.003.001, others use a longer number, because console versions are labelled differently. The fix itself is listed, and that is what matters. If a chase ever feels unfair, you are not imagining things, and an update may already be on its way.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Cheat sheet",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the whole video as a cheat sheet. Stars tell you how loud the alarm is. Icons tell you what the police remember. A crime needs a witness, a chase needs eyes, and a red star means they still hold a file. To clear that file, break sight, leave the zone, change your look and your vehicle, and never return in the same outfit. Count it up: that is four moves, and every one is a change, not speed. If you remember only one thing, remember this: when the stars vanish, the police have not forgotten you.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "The end",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So the wanted system is less about running and more about being forgettable. Next time you see red stars, do not floor it. Change the car, change the jacket, and walk away like nothing happened. The system seems to reward patience, and the guides suggest it is stricter than the one in the last game. If you want the other essentials for your first hours, watch my beginner tips video next. And remember: when the stars vanish, the police have not forgotten you.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Police Keep a File On You",
+   "text": "The police keep a file on you in Grand Theft Auto six. Small icons under your stars show what they know: your outfit, your car, a visible weapon, a partner, camera footage. Lose the stars and the icons can still bring them back. So change your look, not just your speed. Guides say that is the real way out, because the police keep a file on you",
+   "source_segs": [
+    "s05"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "Why the police keep a file on you in GTA 6.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#wanted"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Why Red Stars Are A Trap",
+   "text": "Red stars do not mean you are free. Guides say they mean the chase is over but the police still hold information about you. Leave the search zone in the same car and the same clothes, and the old icons return. Change both first. Because red stars do not mean you are free",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Why red stars are a trap in GTA 6.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#wanted"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Escape The Cops In Four Moves",
+   "text": "Four moves lose the cops in Grand Theft Auto six, say the guides. Break line of sight. Leave the red zone. Change your car and clothes. Then wait. Speed is not on the list. Guides say speed only buys you time, and four moves lose the cops",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Four moves to lose the cops in GTA 6.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#wanted"
+   ]
+  }
+ ]
+}
