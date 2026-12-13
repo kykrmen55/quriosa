@@ -129,5 +129,35 @@
    "sh3": "4rUG_OwKAmQ"
   },
   "why": "Evergreen history mystery (category not yet used); classic high-curiosity 'impossible object' hook; 'why nobody can explain' format."
+ },
+ {
+  "episode": "011-space-week-countdown",
+  "date": "2026-12-13",
+  "topic": "Countdown of six real space news stories of early December 2026: Sun corona sound waves, Venus lab minerals, BepiColombo at Mercury, Roman Carina image, Welopōʻai triple star, vanishing planet TOI-2535 b",
+  "category": "space",
+  "format": "countdown",
+  "title": "6 Space Stories This Week That Sound Made Up",
+  "video_ids": {
+   "main": "DjWhh2xefwI",
+   "sh1": "WRV6w9cR4K8",
+   "sh2": "peO1AXWcuT4",
+   "sh3": "79w-97Pc4x8"
+  },
+  "why": "Topical: six science stories from Dec 1-12 2026 (BepiColombo at Mercury, Roman's first images, TOI-2535 b, Welopōʻai, Venus lab, Sun corona); countdown format not used yet; space category performed as channel's core."
+ },
+ {
+  "episode": "012-weta-comeback",
+  "date": "2026-12-13",
+  "topic": "Wētāpunga (giant weta) recovery in New Zealand explained step by step: captive breeding, pest-free islands, translocations, four generations in the wild",
+  "category": "animals",
+  "format": "how-it-works",
+  "title": "How Scientists Brought Back One of Earth's Heaviest Insects",
+  "video_ids": {
+   "main": "cH4zPHKwUB4",
+   "sh1": "pEBowLZ8pnM",
+   "sh2": "F0keFryf1zo",
+   "sh3": "VV1emOmbd3k"
+  },
+  "why": "Topical: Dec 4 2026 coverage of the wētāpunga recovery paper (NZ Journal of Zoology, Sept 2026); animals category, how-it-works format not yet used; positive conservation story, advertiser-safe."
  }
 ]

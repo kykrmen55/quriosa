@@ -1,7 +1,7 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **so 12. 12. 16:00** – The Last Humans on the Moon Left 54 Years Ago This Week
-Připravených scénářů ve frontě: **1**
+Další video vyjde: **ne 13. 12. 19:00** – Let's Go Down the Deepest Hole Humans Ever Dug
+Připravených scénářů ve frontě: **8**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -39,3 +39,11 @@ Připravených scénářů ve frontě: **1**
 | po 14. 12. 00:00 | Short | This Ancient Machine Predicted Eclipses | https://youtu.be/wfiGfz6rBB4 |
 | po 14. 12. 01:00 | Video | The 2,000-Year-Old Computer Found in a Shipwreck | https://youtu.be/NwTzPIkgpR4 |
 | po 14. 12. 04:00 | Short | Nothing This Complex Appeared for 1,000 Years | https://youtu.be/4rUG_OwKAmQ |
+| po 14. 12. 14:00 | Short | A Planet Just Vanished | https://youtu.be/WRV6w9cR4K8 |
+| po 14. 12. 16:00 | Short | Sixty Stars Every Second | https://youtu.be/peO1AXWcuT4 |
+| po 14. 12. 17:00 | Video | 6 Space Stories This Week That Sound Made Up | https://youtu.be/DjWhh2xefwI |
+| po 14. 12. 19:00 | Short | The Sun Makes Sound | https://youtu.be/79w-97Pc4x8 |
+| po 14. 12. 21:00 | Short | The Insect Heavier Than a Sparrow | https://youtu.be/pEBowLZ8pnM |
+| po 14. 12. 23:00 | Video | How Scientists Brought Back One of Earth's Heaviest Insects | https://youtu.be/cH4zPHKwUB4 |
+| út 15. 12. 01:00 | Short | Twelve Insects Saved a Species | https://youtu.be/F0keFryf1zo |
+| út 15. 12. 03:00 | Short | Success Means Grandchildren | https://youtu.be/VV1emOmbd3k |
