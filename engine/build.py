@@ -73,11 +73,11 @@ def end_screen(img, ctx, t):
 # Visual styles – each episode gets one (script.json "style", else picked from the episode id), so videos on the
 # channel don't all look like one template. Each: accent colour, caption look, font, case, position, cut pace.
 STYLES = {
-    "classic": dict(acc=(255, 210, 58), cap="word", var="Bold", upper=True, y=(0.80, 0.60), pace=(3.3, 1.7), maxw=(3, 2)),
-    "box":     dict(acc=(255, 70, 90), cap="box", var="Bold Condensed", upper=True, y=(0.78, 0.62), pace=(2.8, 1.5), maxw=(3, 2)),
-    "clean":   dict(acc=(90, 200, 255), cap="under", var="SemiBold", upper=False, y=(0.84, 0.66), pace=(3.8, 1.9), maxw=(4, 3)),
-    "punch":   dict(acc=(255, 150, 40), cap="pop", var="Bold Condensed", upper=True, y=(0.80, 0.55), pace=(2.5, 1.4), maxw=(2, 1)),
-    "violet":  dict(acc=(185, 140, 255), cap="word", var="Bold", upper=False, y=(0.82, 0.64), pace=(3.1, 1.6), maxw=(3, 2)),
+    "classic": dict(acc=(255, 210, 58), cap="word", var="Bold", upper=True, y=(0.80, 0.60), pace=(2.6, 1.7), maxw=(3, 2)),
+    "box":     dict(acc=(255, 70, 90), cap="box", var="Bold Condensed", upper=True, y=(0.78, 0.62), pace=(2.3, 1.5), maxw=(3, 2)),
+    "clean":   dict(acc=(90, 200, 255), cap="under", var="SemiBold", upper=False, y=(0.84, 0.66), pace=(3.0, 1.9), maxw=(4, 3)),
+    "punch":   dict(acc=(255, 150, 40), cap="pop", var="Bold Condensed", upper=True, y=(0.80, 0.55), pace=(2.0, 1.4), maxw=(2, 1)),
+    "violet":  dict(acc=(185, 140, 255), cap="word", var="Bold", upper=False, y=(0.82, 0.64), pace=(2.5, 1.6), maxw=(3, 2)),
 }
 
 

@@ -123,6 +123,14 @@ American stop scrolling for this title?" If not obviously yes, pick another.
 - Avoid: tragedies used for shock, politics, conspiracy theories presented as true, real living people as
   the main subject, anything needing copyrighted footage, kids content.
 - Never repeat a topic from `history.json`. Rotate categories (no same category within 3 days).
+- **US audience = higher pay per view (all channels):** ads pay most for viewers in the USA (adults 20+). When two
+  ideas are equally good, pick the one set in the USA or with a US angle (e.g. "the Los Angeles wildfires" beats a
+  similar event elsewhere; name US states/cities, give miles + km, °F + °C). Never fake a US link that isn't there.
+- **The idea wins, not the editing:** a strong idea with simple visuals beats a weak idea with expensive editing.
+  Spend the effort on the topic, title and thumbnail text.
+- **Outlier check (Mondays):** web search for channels in the same niche whose recent videos (last 30 days) got far
+  more views than the channel's usual. Note the topics in `state/outliers.md`. Use a topic only in our own format,
+  with our own research and script – never copy a video, script or title.
 - **Viral Shorts rule (every writer run):** in `stats_latest.json` find Shorts with ≥ 3× the median Shorts views.
   For each (max 2 per run) write a follow-up episode on the same subject/angle and give it 2–3 Shorts that
   repeat the winning hook pattern with new facts ("Part 2" style). Speed matters – a viral topic cools in days,
