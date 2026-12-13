@@ -1,0 +1,689 @@
+{
+ "id": "013-gobekli-tepe",
+ "status": "draft",
+ "news": false,
+ "why": "Evergreen history mystery (mystery format not used yet, violet style, ancient history category not used since 007); strong curiosity gap and verified facts from Wikipedia plus Smithsonian, National Geographic and Archaeology reporting.",
+ "title": "This 11,500-Year-Old Temple Still Has No Explanation",
+ "title_options": [
+  "This 11,500-Year-Old Temple Still Has No Explanation",
+  "Göbekli Tepe: The Temple Built Before Pottery",
+  "Why Nobody Can Explain the World's Oldest Stone Circles"
+ ],
+ "topic": "Göbekli Tepe mystery: who built it, how, what for, why it was buried (Pre-Pottery Neolithic, Turkey)",
+ "category": "ancient history & lost civilizations",
+ "publish": {
+  "description_hook": "Eleven and a half thousand years ago, people raised carved stone pillars in Turkey, long before pottery or writing. Here is what archaeologists know about Göbekli Tepe, and what they still argue about.",
+  "tags": [
+   "gobekli tepe",
+   "ancient mysteries",
+   "oldest temple",
+   "archaeology",
+   "history mysteries",
+   "neolithic",
+   "turkey",
+   "ancient history"
+  ],
+  "playlist": "History Mysteries",
+  "affiliate": [
+   {
+    "label": "Archaeology book for beginners",
+    "q": "gobekli tepe book"
+   },
+   {
+    "label": "Ancient history documentary",
+    "q": "ancient mysteries documentary"
+   }
+  ]
+ },
+ "format": "mystery",
+ "style": "violet",
+ "grade": "warm",
+ "outro_text": "NINETY PERCENT STILL BURIED",
+ "next_videos": [
+  {
+   "thumb": "../007-antikythera/thumbnail.png",
+   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+   "video_id": "NwTzPIkgpR4"
+  },
+  {
+   "thumb": "../006-kola-borehole/thumbnail.png",
+   "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
+   "video_id": "4dyZY5njCy4"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s04/01.jpg",
+  "headline": "NO EXPLANATION",
+  "highlight": "NO",
+  "badge": "11,500 YEARS",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+  "https://www.smithsonianmag.com/history/gobekli-tepe-the-worlds-first-temple-83613665/",
+  "https://www.nationalgeographic.com/history/article/gobekli-tepe",
+  "https://archaeology.org/issues/may-june-2021/features/turkey-gobekli-tepe-hunter-gatherers/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Eleven and a half thousand years ago, before pottery, before writing, before the wheel, someone carved a leaping fox into a giant stone pillar. Then they raised it in a circle with other pillars, some weighing several tons. Later, the circle was rebuilt, and the hill slowly covered it all. Nobody left a note explaining why. Today the place is called Göbekli Tepe, and it is one of the biggest puzzles in archaeology. In the next few minutes we will follow four questions. And the last one is the one experts still argue about.",
+   "queries": [
+    "Göbekli Tepe",
+    "Göbekli Tepe pillars",
+    "Göbekli Tepe enclosure",
+    "Şanlıurfa Turkey landscape"
+   ],
+   "vqueries": [
+    "ancient stone pillars",
+    "archaeological excavation",
+    "Turkey landscape"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "A hill that hid a secret",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "For most of history, this was just a hill. It sits near the village of Örencik in southeastern Turkey, about fifteen meters high and roughly eight hectares wide. That is about eleven football pitches of buried ground. A survey noted it in nineteen sixty-three, but nobody understood what was underneath. Then, in nineteen ninety-four, German archaeologist Klaus Schmidt walked across it and recognized worked stone. In nineteen ninety-five he started digging. He kept going until he died in twenty fourteen. What came out of the soil did not fit the story that textbooks told about the first societies.",
+   "queries": [
+    "Göbekli Tepe hill",
+    "Klaus Schmidt archaeologist",
+    "Şanlıurfa Province",
+    "Taurus Mountains Turkey"
+   ],
+   "vqueries": [
+    "archaeologist digging",
+    "hill steppe landscape",
+    "excavation site"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "How old is it?",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The oldest parts of Göbekli Tepe date to around ninety-five hundred BC. That is about eleven and a half thousand years ago. Stonehenge, in its first form, is roughly five thousand years old. The Great Pyramid is about forty-five hundred. Writing is around five thousand. So when you do the simple math, Göbekli Tepe was already thousands of years old when those things began. That last comparison is my own arithmetic from published dates, but the gap is real. And here is the strange part. This is the period archaeologists call the Pre-Pottery Neolithic. The people who built this place did not even have pots.",
+   "queries": [
+    "Stonehenge",
+    "Great Pyramid of Giza",
+    "Göbekli Tepe pillar",
+    "Neolithic stone tools"
+   ],
+   "vqueries": [
+    "stonehenge",
+    "pyramids giza",
+    "ancient ruins"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Circles of giants",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what the diggers found. Huge circular enclosures, between ten and thirty meters across. Four have been unearthed. Scans of the ground suggest at least sixteen more are still buried, so twenty or more in total. Each circle is lined with T-shaped limestone pillars, up to eight per enclosure, and two taller pillars stand in the middle of each ring. Geophysical surveys suggest nearly two hundred pillars in total. Think about that for a second. Nobody here lived in a city. And still, somebody organized this, again and again, for roughly fifteen hundred years.",
+   "queries": [
+    "Göbekli Tepe enclosure D",
+    "T-shaped pillars",
+    "Göbekli Tepe aerial",
+    "Neolithic stone circle"
+   ],
+   "vqueries": [
+    "stone circle",
+    "ancient temple ruins",
+    "drone archaeological site"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you love real mysteries with real evidence, subscribe to Quriosa, because there is a new episode every day. And next, the pillars start to look back at you.",
+   "queries": [
+    "Göbekli Tepe pillar relief",
+    "Neolithic carving"
+   ],
+   "vqueries": [
+    "ancient stone carving",
+    "archaeology museum"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "Pillars with arms",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Look closely at those T-shaped stones, and many researchers see something familiar. A head, a body, sometimes arms and hands carved in low relief. They read the pillars as stylized human figures, standing in a ring, facing the center. The central pillars are the biggest. Estimates of the tallest vary by source, from about sixteen to eighteen feet. Weight estimates run from roughly seven to sixteen tons, and nobody has put them on a scale, so treat those as best guesses. Either way, these were cut from limestone bedrock, hauled, and raised by people with no metal factories and no cranes.",
+   "queries": [
+    "Göbekli Tepe pillar 43",
+    "Göbekli Tepe carved arms",
+    "Enclosure D pillars",
+    "limestone pillar relief"
+   ],
+   "vqueries": [
+    "standing stones",
+    "stone carving hands",
+    "ancient sculpture"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hiding_Your_Reality.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The carved zoo",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the animals. Pillars at Göbekli Tepe are covered with carvings of foxes, boars, gazelle, wild asses called onagers, ducks, snakes and vultures. Lions and bulls also appear, and so do spiders. Notice something about that list. Many of the animals are predators or scary creatures, not livestock. Here is my own connection between two facts. The carvings show hunters and dangerous animals. But the bones found at the site tell a different story, which we will get to in a moment. The art and the dinner table do not match, and that makes the art harder to read.",
+   "queries": [
+    "Göbekli Tepe fox relief",
+    "Göbekli Tepe vulture stone",
+    "Göbekli Tepe snake relief",
+    "Göbekli Tepe animals"
+   ],
+   "vqueries": [
+    "red fox",
+    "vulture flying",
+    "wild boar",
+    "snake slithering"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Cut with flint",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How was it built? Archaeologists found flint tools all over the site: blades, scrapers, burins and cutting points. Builders used flint points to cut the limestone straight out of the bedrock. Pottery was not even in use yet. So this was muscle, rope, wood and teamwork on a very large scale. Think about what that means. Someone had to plan the circles, someone had to cut and move multi-ton stones, and somebody had to feed everyone while they worked. That is why this place hit the archaeology world so hard. It looks like a big project, built by people we thought were too simple for big projects.",
+   "queries": [
+    "flint tools",
+    "Neolithic flint blade",
+    "Göbekli Tepe flint",
+    "limestone quarry"
+   ],
+   "vqueries": [
+    "flint knapping",
+    "stone quarry",
+    "ancient tools"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "What they ate",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So how did they feed the crews? The diggers found butchered bones of deer, gazelle, pigs and geese. They also found more than seven thousand grinding stones, which points to the processing of wild cereals. The area around the hill was full of wild einkorn wheat, wild barley and other grasses. Gazelle seem to have been hunted in large numbers between midsummer and autumn. That suggests the big gatherings may have been timed to the seasons, when the food was at its peak. A feast, in other words. Maybe the first one of this scale that we can prove. It is a good idea, but scientists still treat it as a theory.",
+   "queries": [
+    "gazelle",
+    "wild einkorn wheat",
+    "grinding stones",
+    "Neolithic bones"
+   ],
+   "vqueries": [
+    "gazelle herd",
+    "wheat field wind",
+    "wild grass steppe"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The water problem",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a puzzle inside the puzzle. Where did the water come from? Today there is no spring near the hill. But the builders cut channels into the rock that fed rainwater into cisterns carved in the bedrock. Together, those cisterns could hold at least a hundred and fifty cubic meters. That is roughly a hundred and fifty thousand liters, about the volume of a small swimming pool. Some researchers think the water table was higher back then, and springs that are dry today may have flowed. Either way, planning for water means planning to stay. That detail matters for the biggest argument of all.",
+   "queries": [
+    "Göbekli Tepe cistern",
+    "rock-cut cistern",
+    "rainwater channel stone",
+    "Şanlıurfa steppe"
+   ],
+   "vqueries": [
+    "rainwater flowing rocks",
+    "dry steppe",
+    "water cistern"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Note_Four.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Temple or village?",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what was it? Klaus Schmidt thought it was a ritual center, a kind of cathedral on a hill, used by bands of nomadic hunter-gatherers who came together to gather and worship. But later work changed the picture. Researchers found buildings that look like houses, and in twenty seventeen they found human skull fragments with deliberate cuts. Some scholars now argue that people lived here, at least part of the time. Others still see a sanctuary. The excavation team has largely rejected claims that the site was an astronomical observatory. The honest answer is that scientists still disagree, and I will not pretend to settle it.",
+   "queries": [
+    "Göbekli Tepe Lion Pillar Building",
+    "Göbekli Tepe excavation",
+    "Neolithic skull",
+    "Neolithic house"
+   ],
+   "vqueries": [
+    "archaeologists brushing",
+    "ancient village ruins",
+    "excavation trench"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Buried and rebuilt",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Then there is the burial. The circles seem to have been buried and replaced over time, and why people did that is not known. Schmidt believed the enclosures were deliberately filled in when they were retired. That idea has since fallen out of favor with many researchers. What is clear is that the site was used for roughly fifteen hundred years, from about ninety-five hundred BC to about eight thousand BC, and then it was abandoned. Later, soil and landslides covered the rest. That is one reason it survived. Whatever the first builders wanted to keep safe, or to leave behind, the hill kept it for us.",
+   "queries": [
+    "Göbekli Tepe excavation layers",
+    "Göbekli Tepe backfill",
+    "buried stone pillars",
+    "tell mound archaeology"
+   ],
+   "vqueries": [
+    "hillside soil",
+    "archaeological layers",
+    "dust excavation"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "More hills like this",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And Göbekli Tepe is not alone. A nearby site called Karahan Tepe has similar architecture and carvings, and it is one of several sites in the region known as the Stone Hills, or Taş Tepeler, with T-shaped pillars. UNESCO made Göbekli Tepe a World Heritage Site in twenty eighteen. And here is the number that stays with me. As of twenty twenty-one, only about ten percent of the hill had been excavated. Roughly nine tenths of it is still under the soil. Whatever the builders were trying to say, we have read only one page of a very long book.",
+   "queries": [
+    "Karahan Tepe",
+    "Taş Tepeler",
+    "Göbekli Tepe UNESCO",
+    "Neolithic Turkey site"
+   ],
+   "vqueries": [
+    "archaeological site Turkey",
+    "ancient ruins aerial",
+    "stone hills"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Why it matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is where the evidence leaves us. Göbekli Tepe shows that people were capable of huge, organized projects at the very dawn of the Neolithic. Some researchers once thought that big monuments came only after farming. This site makes that order look much less certain. You do not need aliens or a lost advanced civilization to explain it. The evidence points to humans like us, with flint, wood, rope and an enormous shared idea. What the idea was, we may only learn when the other ninety percent is dug. If this made you look at the past differently, watch this next. It goes to another artifact nobody can fully explain.",
+   "queries": [
+    "Göbekli Tepe",
+    "Göbekli Tepe sunrise",
+    "ancient temple sunset",
+    "Neolithic monument"
+   ],
+   "vqueries": [
+    "sunset ruins",
+    "ancient temple",
+    "stars over hills"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Temple Older Than Pottery",
+   "text": "People built this temple before pottery existed. Göbekli Tepe in Turkey dates to about ninety-five hundred BC, around eleven and a half thousand years ago. That is thousands of years before Stonehenge. Its stone pillars were cut from bedrock with flint tools and weigh several tons. And the strangest part is that nobody can say for sure what it was for. And that is why people built this temple",
+   "source_segs": [
+    "s03",
+    "s06"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Göbekli Tepe in Turkey is about 11,500 years old and older than pottery.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#archaeology",
+    "#mystery"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Carved Predators, Eaten Gazelle",
+   "text": "Many of the animals carved at Göbekli Tepe are predators. Foxes, snakes, spiders, vultures, even lions. But the bones found there tell a different story. Archaeologists found butchered deer, gazelle, pigs and geese. So the art shows what people feared or respected, while the bones show what they ate. Nobody knows why those two lists do not match. And that is why many of the animals",
+   "source_segs": [
+    "s07",
+    "s09"
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "desc_line": "The animals carved at Göbekli Tepe are not the animals people ate.",
+   "hashtags": [
+    "#shorts",
+    "#archaeology",
+    "#history",
+    "#animals"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Ninety Percent Is Still Buried",
+   "text": "Ninety percent of this ancient temple is still buried. As of twenty twenty-one, only about ten percent of Göbekli Tepe had been excavated. Scans suggest at least twenty big stone circles under the soil, and only four are dug. That means nearly two hundred pillars may still wait in the dark. And that is why ninety percent of this ancient temple",
+   "source_segs": [
+    "s04",
+    "s13"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Only about 10% of Göbekli Tepe had been excavated by 2021.",
+   "hashtags": [
+    "#shorts",
+    "#archaeology",
+    "#history",
+    "#turkey"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Tento 11 500 let starý chrám dodnes nikdo nevysvětlil",
+   "hook": "Před hrnčířstvím i písmem někdo vytesal lišky a supy do obřích kamenných pilířů v Turecku. Göbekli Tepe je jedna z největších záhad archeologie.",
+   "shorts": {
+    "sh1": "Chrám starší než keramika",
+    "sh2": "Vytesaní predátoři, snědené gazely",
+    "sh3": "Devadesát procent je stále pod zemí"
+   }
+  },
+  "sk": {
+   "title": "Tento 11 500 rokov starý chrám dodnes nikto nevysvetlil",
+   "hook": "Pred hrnčiarstvom aj písmom niekto vytesal líšky a supy do obrovských kamenných pilierov v Turecku. Göbekli Tepe je jedna z najväčších záhad archeológie.",
+   "shorts": {
+    "sh1": "Chrám starší ako keramika",
+    "sh2": "Vytesaní predátori, zjedené gazely",
+    "sh3": "Deväťdesiat percent je stále pod zemou"
+   }
+  },
+  "pl": {
+   "title": "Ta świątynia ma 11 500 lat i nikt jej nie wyjaśnił",
+   "hook": "Zanim powstała ceramika i pismo, ktoś wykuł lisy i sępy w gigantycznych kamiennych filarach w Turcji. Göbekli Tepe to jedna z największych zagadek archeologii.",
+   "shorts": {
+    "sh1": "Świątynia starsza niż ceramika",
+    "sh2": "Rzeźbione drapieżniki, zjadane gazele",
+    "sh3": "Dziewięćdziesiąt procent wciąż pod ziemią"
+   }
+  },
+  "de": {
+   "title": "Dieser 11.500 Jahre alte Tempel ist bis heute ungeklärt",
+   "hook": "Vor Keramik und Schrift meißelte jemand Füchse und Geier in riesige Steinpfeiler in der Türkei. Göbekli Tepe ist eines der größten Rätsel der Archäologie.",
+   "shorts": {
+    "sh1": "Ein Tempel älter als Keramik",
+    "sh2": "Geschnitzte Raubtiere, gegessene Gazellen",
+    "sh3": "Neunzig Prozent liegen noch unter der Erde"
+   }
+  },
+  "fr": {
+   "title": "Ce temple de 11 500 ans n'a toujours pas d'explication",
+   "hook": "Avant la poterie et l'écriture, quelqu'un a sculpté des renards et des vautours dans d'immenses piliers de pierre en Turquie. Göbekli Tepe est l'une des grandes énigmes de l'archéologie.",
+   "shorts": {
+    "sh1": "Un temple plus vieux que la poterie",
+    "sh2": "Prédateurs sculptés, gazelles mangées",
+    "sh3": "Quatre-vingt-dix pour cent restent enfouis"
+   }
+  },
+  "es": {
+   "title": "Este templo de 11.500 años sigue sin explicación",
+   "hook": "Antes de la cerámica y la escritura, alguien talló zorros y buitres en enormes pilares de piedra en Turquía. Göbekli Tepe es uno de los grandes enigmas de la arqueología.",
+   "shorts": {
+    "sh1": "Un templo más antiguo que la cerámica",
+    "sh2": "Depredadores tallados, gacelas comidas",
+    "sh3": "El noventa por ciento sigue enterrado"
+   }
+  },
+  "pt": {
+   "title": "Este templo de 11.500 anos ainda não tem explicação",
+   "hook": "Antes da cerâmica e da escrita, alguém esculpiu raposas e abutres em enormes pilares de pedra na Turquia. Göbekli Tepe é um dos maiores enigmas da arqueologia.",
+   "shorts": {
+    "sh1": "Um templo mais antigo que a cerâmica",
+    "sh2": "Predadores esculpidos, gazelas comidas",
+    "sh3": "Noventa por cento ainda está enterrado"
+   }
+  },
+  "it": {
+   "title": "Questo tempio di 11.500 anni non ha ancora una spiegazione",
+   "hook": "Prima della ceramica e della scrittura, qualcuno scolpì volpi e avvoltoi in enormi pilastri di pietra in Turchia. Göbekli Tepe è uno dei più grandi enigmi dell'archeologia.",
+   "shorts": {
+    "sh1": "Un tempio più antico della ceramica",
+    "sh2": "Predatori scolpiti, gazzelle mangiate",
+    "sh3": "Il novanta per cento è ancora sepolto"
+   }
+  },
+  "nl": {
+   "title": "Deze 11.500 jaar oude tempel heeft nog steeds geen verklaring",
+   "hook": "Vóór aardewerk en schrift beeldhouwde iemand vossen en gieren in enorme stenen pilaren in Turkije. Göbekli Tepe is een van de grootste raadsels van de archeologie.",
+   "shorts": {
+    "sh1": "Een tempel ouder dan aardewerk",
+    "sh2": "Uitgehouwen roofdieren, gegeten gazellen",
+    "sh3": "Negentig procent ligt nog onder de grond"
+   }
+  },
+  "sv": {
+   "title": "Det här 11 500 år gamla templet saknar fortfarande förklaring",
+   "hook": "Före keramik och skrift högg någon in rävar och gamar i enorma stenpelare i Turkiet. Göbekli Tepe är ett av arkeologins största mysterier.",
+   "shorts": {
+    "sh1": "Ett tempel äldre än keramik",
+    "sh2": "Uthuggna rovdjur, uppätna gaseller",
+    "sh3": "Nittio procent ligger fortfarande under jord"
+   }
+  },
+  "tr": {
+   "title": "11.500 yıllık bu tapınak hâlâ açıklanamadı",
+   "hook": "Çömlekten ve yazıdan önce biri Türkiye'de dev taş sütunlara tilkiler ve akbabalar oydu. Göbekli Tepe, arkeolojinin en büyük gizemlerinden biri.",
+   "shorts": {
+    "sh1": "Çömlekten eski bir tapınak",
+    "sh2": "Oyulan avcılar, yenen ceylanlar",
+    "sh3": "Yüzde doksanı hâlâ toprak altında"
+   }
+  },
+  "ru": {
+   "title": "У этого 11 500-летнего храма до сих пор нет объяснения",
+   "hook": "До керамики и письма кто-то высек лис и грифов на гигантских каменных столбах в Турции. Гёбекли-Тепе — одна из величайших загадок археологии.",
+   "shorts": {
+    "sh1": "Храм старше керамики",
+    "sh2": "Высеченные хищники и съеденные газели",
+    "sh3": "Девяносто процентов всё ещё под землёй"
+   }
+  },
+  "uk": {
+   "title": "Цей 11 500-річний храм досі не має пояснення",
+   "hook": "До кераміки й писемності хтось висік лисиць і грифів на гігантських кам'яних стовпах у Туреччині. Ґобеклі-Тепе — одна з найбільших загадок археології.",
+   "shorts": {
+    "sh1": "Храм старший за кераміку",
+    "sh2": "Висічені хижаки, з'їдені газелі",
+    "sh3": "Дев'яносто відсотків досі під землею"
+   }
+  },
+  "ar": {
+   "title": "هذا المعبد عمره 11,500 عام ولا يزال بلا تفسير",
+   "hook": "قبل الفخار والكتابة، نحت أحدهم ثعالب ونسورًا على أعمدة حجرية عملاقة في تركيا. غوبكلي تبه من أكبر ألغاز علم الآثار.",
+   "shorts": {
+    "sh1": "معبد أقدم من الفخار",
+    "sh2": "مفترسات منحوتة وغزلان مأكولة",
+    "sh3": "تسعون بالمئة لا تزال مدفونة"
+   }
+  },
+  "hi": {
+   "title": "11,500 साल पुराने इस मंदिर की आज भी कोई व्याख्या नहीं है",
+   "hook": "मिट्टी के बर्तनों और लिखाई से पहले किसी ने तुर्की में विशाल पत्थर के खंभों पर लोमड़ी और गिद्ध उकेरे। गोबेक्ली टेपे पुरातत्व की सबसे बड़ी पहेलियों में से एक है।",
+   "shorts": {
+    "sh1": "मिट्टी के बर्तनों से भी पुराना मंदिर",
+    "sh2": "उकेरे शिकारी, खाए गए हिरण",
+    "sh3": "नब्बे प्रतिशत अब भी दबा है"
+   }
+  },
+  "id": {
+   "title": "Kuil berusia 11.500 tahun ini masih belum ada penjelasannya",
+   "hook": "Sebelum gerabah dan tulisan, seseorang memahat rubah dan burung nasar pada tiang batu raksasa di Turki. Göbekli Tepe adalah salah satu teka-teki terbesar arkeologi.",
+   "shorts": {
+    "sh1": "Kuil yang lebih tua dari gerabah",
+    "sh2": "Pemangsa terpahat, rusa dimakan",
+    "sh3": "Sembilan puluh persen masih terkubur"
+   }
+  },
+  "ja": {
+   "title": "1万1500年前の神殿は今も説明がつかない",
+   "hook": "土器も文字もなかった時代、誰かがトルコの巨大な石柱にキツネやハゲワシを刻みました。ギョベクリ・テペは考古学最大の謎の一つです。",
+   "shorts": {
+    "sh1": "土器より古い神殿",
+    "sh2": "刻まれた猛獣、食べられたガゼル",
+    "sh3": "九割はまだ地中に眠っている"
+   }
+  },
+  "ko": {
+   "title": "1만 1500년 된 이 신전은 아직도 설명되지 않는다",
+   "hook": "토기와 문자가 생기기 전, 누군가 튀르키예의 거대한 돌기둥에 여우와 독수리를 새겼습니다. 괴베클리 테페는 고고학 최대의 수수께끼 중 하나입니다.",
+   "shorts": {
+    "sh1": "토기보다 오래된 신전",
+    "sh2": "새겨진 포식자, 먹힌 가젤",
+    "sh3": "90퍼센트는 아직 땅속에"
+   }
+  },
+  "vi": {
+   "title": "Ngôi đền 11.500 năm tuổi này vẫn chưa có lời giải thích",
+   "hook": "Trước khi có đồ gốm và chữ viết, ai đó đã khắc cáo và kền kền lên những cột đá khổng lồ ở Thổ Nhĩ Kỳ. Göbekli Tepe là một trong những bí ẩn lớn nhất của khảo cổ học.",
+   "shorts": {
+    "sh1": "Ngôi đền cổ hơn đồ gốm",
+    "sh2": "Thú săn mồi được khắc, linh dương bị ăn",
+    "sh3": "Chín mươi phần trăm vẫn nằm dưới đất"
+   }
+  },
+  "th": {
+   "title": "วิหารอายุ 11,500 ปีแห่งนี้ยังไม่มีคำอธิบาย",
+   "hook": "ก่อนมีเครื่องปั้นดินเผาและตัวอักษร มีคนแกะสลักสุนัขจิ้งจอกและแร้งบนเสาหินยักษ์ในตุรกี เกอเบคลีเตเปเป็นปริศนาใหญ่ที่สุดแห่งหนึ่งของโบราณคดี",
+   "shorts": {
+    "sh1": "วิหารที่เก่ากว่าเครื่องปั้นดินเผา",
+    "sh2": "สัตว์ล่าเหยื่อบนหิน กวางที่ถูกกิน",
+    "sh3": "เก้าสิบเปอร์เซ็นต์ยังถูกฝังอยู่"
+   }
+  }
+ }
+}
