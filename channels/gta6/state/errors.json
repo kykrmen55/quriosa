@@ -6,5 +6,13 @@
   "step": "scan hom3r_off",
   "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] b9abc504-086b-4a85-97bf-c6a502994064: NOT_FOUND: Requested resource not found\n",
   "fixed": false
+ },
+ {
+  "time": "2026-12-13T11:00:14Z",
+  "channel": "GTA 6 Moments",
+  "episode": "clipper",
+  "step": "scan hom3r_off",
+  "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] b9abc504-086b-4a85-97bf-c6a502994064: NOT_FOUND: Requested resource not found\n",
+  "fixed": false
  }
 ]
