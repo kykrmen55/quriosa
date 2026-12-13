@@ -1,0 +1,701 @@
+{
+ "id": "018-gotthard-ride",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen engineering journey (megaprojects category not used since Kola; journey with HUD); tenth anniversary of passenger service on Dec 11 2026 as a soft hook.",
+ "title": "Ride Through the Longest Railway Tunnel on Earth",
+ "title_options": [
+  "Ride Through the Longest Railway Tunnel on Earth",
+  "Inside the 57 km Tunnel Under the Alps",
+  "17 Years to Dig, 17 Minutes to Cross"
+ ],
+ "topic": "Gotthard Base Tunnel ride from Erstfeld to Bodio: boring machines, Sedrun shafts, squeezing rock, Piora basin, breakthrough",
+ "category": "engineering & megaprojects",
+ "loc": {
+  "cs": {
+   "title": "Jízda nejdelším železničním tunelem světa",
+   "hook": "Gotthardský základní tunel měří 57 km pod Alpami. Projeďte ho kilometr po kilometru, od obřích vrtných strojů po skálu, která se tlačí dovnitř.",
+   "shorts": {
+    "sh1": "Stavba 17 let, jízda 17 minut",
+    "sh2": "Skála, která se mačká jako zubní pasta",
+    "sh3": "Sedm Eiffelových věží skály nad vámi"
+   }
+  },
+  "sk": {
+   "title": "Jazda najdlhším železničným tunelom sveta",
+   "hook": "Gotthardský základný tunel meria 57 km pod Alpami. Prejdite ho kilometer po kilometri, od obrovských vrtných strojov po skalu, ktorá sa tlačí dovnútra.",
+   "shorts": {
+    "sh1": "Stavba 17 rokov, jazda 17 minút",
+    "sh2": "Skala, ktorá sa mačká ako zubná pasta",
+    "sh3": "Sedem Eiffelových veží skaly nad vami"
+   }
+  },
+  "pl": {
+   "title": "Przejażdżka najdłuższym tunelem kolejowym świata",
+   "hook": "Tunel Gotthard ma 57 km pod Alpami. Przejedź go kilometr po kilometrze – od gigantycznych maszyn po skałę, która wciska się do środka.",
+   "shorts": {
+    "sh1": "17 lat budowy, 17 minut jazdy",
+    "sh2": "Skała ściskana jak pasta do zębów",
+    "sh3": "Siedem wież Eiffla skały nad tobą"
+   }
+  },
+  "de": {
+   "title": "Fahrt durch den längsten Eisenbahntunnel der Welt",
+   "hook": "Der Gotthard-Basistunnel ist 57 km lang. Fahr ihn Kilometer für Kilometer ab, von Riesenbohrmaschinen bis zum Fels, der nach innen drückt.",
+   "shorts": {
+    "sh1": "17 Jahre Bau, 17 Minuten Fahrt",
+    "sh2": "Fels, der wie Zahnpasta drückt",
+    "sh3": "Sieben Eiffeltürme Fels über dir"
+   }
+  },
+  "fr": {
+   "title": "Voyage dans le plus long tunnel ferroviaire du monde",
+   "hook": "Le tunnel de base du Saint-Gothard mesure 57 km sous les Alpes. Parcourez-le kilomètre par kilomètre, des tunneliers géants à la roche qui se referme.",
+   "shorts": {
+    "sh1": "17 ans de travaux, 17 minutes de trajet",
+    "sh2": "La roche qui se serre comme du dentifrice",
+    "sh3": "Sept tours Eiffel de roche au-dessus"
+   }
+  },
+  "es": {
+   "title": "Viaje por el túnel ferroviario más largo del mundo",
+   "hook": "El túnel de base del Gotardo mide 57 km bajo los Alpes. Recórrelo kilómetro a kilómetro, de las tuneladoras gigantes a la roca que aprieta.",
+   "shorts": {
+    "sh1": "17 años de obra, 17 minutos de viaje",
+    "sh2": "La roca que se aprieta como pasta",
+    "sh3": "Siete torres Eiffel de roca encima"
+   }
+  },
+  "pt": {
+   "title": "Viagem pelo maior túnel ferroviário do mundo",
+   "hook": "O túnel de base de São Gotardo tem 57 km sob os Alpes. Percorra-o quilômetro a quilômetro, das máquinas gigantes à rocha que aperta.",
+   "shorts": {
+    "sh1": "17 anos de obra, 17 minutos de viagem",
+    "sh2": "A rocha que aperta como pasta de dente",
+    "sh3": "Sete torres Eiffel de rocha acima"
+   }
+  },
+  "it": {
+   "title": "Viaggio nel tunnel ferroviario più lungo del mondo",
+   "hook": "Il tunnel di base del Gottardo misura 57 km sotto le Alpi. Percorrilo chilometro dopo chilometro, dalle talpe giganti alla roccia che si stringe.",
+   "shorts": {
+    "sh1": "17 anni per scavarlo, 17 minuti",
+    "sh2": "La roccia che si stringe come dentifricio",
+    "sh3": "Sette torri Eiffel di roccia sopra"
+   }
+  },
+  "nl": {
+   "title": "Reis door de langste spoortunnel ter wereld",
+   "hook": "De Gotthard-basistunnel is 57 km lang onder de Alpen. Rijd hem kilometer voor kilometer, van reuzenboormachines tot rots die naar binnen drukt.",
+   "shorts": {
+    "sh1": "17 jaar bouwen, 17 minuten rijden",
+    "sh2": "Rots die knijpt als tandpasta",
+    "sh3": "Zeven Eiffeltorens rots boven je"
+   }
+  },
+  "sv": {
+   "title": "Resa genom världens längsta järnvägstunnel",
+   "hook": "Gotthardbastunneln är 57 km lång under Alperna. Res genom den kilometer för kilometer, från jättelika borrmaskiner till berg som pressar inåt.",
+   "shorts": {
+    "sh1": "17 år att bygga, 17 minuter att åka",
+    "sh2": "Berg som kramar som tandkräm",
+    "sh3": "Sju Eiffeltorn av berg ovanför"
+   }
+  },
+  "tr": {
+   "title": "Dünyanın en uzun demiryolu tüneliyle yolculuk",
+   "hook": "Gotthard Temel Tüneli Alpler'in altında 57 km uzunlukta. Dev tünel açma makinelerinden içe doğru sıkışan kayaya kadar kilometre kilometre gidin.",
+   "shorts": {
+    "sh1": "17 yılda yapıldı, 17 dakikada geçilir",
+    "sh2": "Diş macunu gibi sıkışan kaya",
+    "sh3": "Üstünüzde yedi Eyfel Kulesi kaya"
+   }
+  },
+  "ru": {
+   "title": "Поездка по самому длинному ж/д тоннелю мира",
+   "hook": "Готардский базисный тоннель — 57 км под Альпами. Проедьте его километр за километром: от гигантских проходческих машин до породы, что давит внутрь.",
+   "shorts": {
+    "sh1": "Строили 17 лет, едут 17 минут",
+    "sh2": "Порода, что сжимается как паста",
+    "sh3": "Семь Эйфелевых башен породы над вами"
+   }
+  },
+  "uk": {
+   "title": "Подорож найдовшим залізничним тунелем світу",
+   "hook": "Готардський базисний тунель — 57 км під Альпами. Проїдьте його кілометр за кілометром: від велетенських бурильних машин до породи, що тисне всередину.",
+   "shorts": {
+    "sh1": "Будували 17 років, їдуть 17 хвилин",
+    "sh2": "Порода, що стискається як паста",
+    "sh3": "Сім Ейфелевих веж породи над вами"
+   }
+  },
+  "ar": {
+   "title": "رحلة داخل أطول نفق سكة حديد في العالم",
+   "hook": "يبلغ طول نفق غوتهارد القاعدي 57 كم تحت جبال الألب. اركبه كيلومترًا بعد آخر، من آلات الحفر العملاقة إلى الصخور التي تضغط نحو الداخل.",
+   "shorts": {
+    "sh1": "17 سنة للبناء و17 دقيقة للعبور",
+    "sh2": "صخر يضغط مثل معجون الأسنان",
+    "sh3": "سبعة أبراج إيفل من الصخر فوقك"
+   }
+  },
+  "hi": {
+   "title": "दुनिया की सबसे लंबी रेल सुरंग में सफर",
+   "hook": "गोटहार्ड बेस टनल आल्प्स के नीचे 57 किमी लंबी है। विशाल ड्रिलिंग मशीनों से लेकर अंदर दबती चट्टान तक, किलोमीटर दर किलोमीटर सफर करें।",
+   "shorts": {
+    "sh1": "17 साल बनी, 17 मिनट में पार",
+    "sh2": "टूथपेस्ट की तरह दबती चट्टान",
+    "sh3": "ऊपर सात एफिल टावर जितनी चट्टान"
+   }
+  },
+  "id": {
+   "title": "Perjalanan di Terowongan Kereta Terpanjang Dunia",
+   "hook": "Terowongan Gotthard Base sepanjang 57 km di bawah Pegunungan Alpen. Lewati kilometer demi kilometer, dari mesin bor raksasa hingga batu yang menekan ke dalam.",
+   "shorts": {
+    "sh1": "Dibangun 17 tahun, dilintasi 17 menit",
+    "sh2": "Batu yang menekan seperti pasta gigi",
+    "sh3": "Tujuh Menara Eiffel batu di atasmu"
+   }
+  },
+  "ja": {
+   "title": "世界最長の鉄道トンネルを走ってみた",
+   "hook": "ゴッタルド・ベーストンネルはアルプスの下を貫く57km。巨大掘削機から内側へ押し寄せる岩盤まで、1キロずつたどります。",
+   "shorts": {
+    "sh1": "建設17年、通過17分",
+    "sh2": "歯磨き粉のように押し出す岩",
+    "sh3": "頭上にエッフェル塔7本分の岩"
+   }
+  },
+  "ko": {
+   "title": "세계에서 가장 긴 철도 터널을 달리다",
+   "hook": "고트하르트 베이스 터널은 알프스 아래 57km입니다. 거대한 굴착기부터 안쪽으로 밀려오는 암반까지 1km씩 따라가 봅니다.",
+   "shorts": {
+    "sh1": "17년 파고 17분에 통과",
+    "sh2": "치약처럼 짓누르는 바위",
+    "sh3": "머리 위 에펠탑 7개 높이 암반"
+   }
+  },
+  "vi": {
+   "title": "Hành trình qua đường hầm đường sắt dài nhất thế giới",
+   "hook": "Hầm Gotthard Base dài 57 km dưới dãy Alps. Đi từng km, từ máy đào khổng lồ đến lớp đá ép vào trong.",
+   "shorts": {
+    "sh1": "Xây 17 năm, đi 17 phút",
+    "sh2": "Đá bị ép như kem đánh răng",
+    "sh3": "Bảy tháp Eiffel đá trên đầu"
+   }
+  },
+  "th": {
+   "title": "นั่งผ่านอุโมงค์รถไฟที่ยาวที่สุดในโลก",
+   "hook": "อุโมงค์โกทธาร์ดเบสยาว 57 กม. ใต้เทือกเขาแอลป์ ไปทีละกิโลเมตร ตั้งแต่เครื่องขุดยักษ์จนถึงหินที่บีบเข้ามา",
+   "shorts": {
+    "sh1": "สร้าง 17 ปี ผ่านแค่ 17 นาที",
+    "sh2": "หินที่บีบเหมือนยาสีฟัน",
+    "sh3": "หินสูงเท่าหอไอเฟลเจ็ดหอเหนือหัว"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "The Gotthard Base Tunnel runs about 57 km under the Swiss Alps. Ride it kilometer by kilometer and meet the machines, rock and decisions behind it.",
+  "tags": [
+   "gotthard base tunnel",
+   "longest tunnel",
+   "engineering",
+   "megaprojects",
+   "switzerland",
+   "alps",
+   "tunnel boring machine",
+   "railway"
+  ],
+  "playlist": "Engineering & Megaprojects",
+  "affiliate": [
+   {
+    "label": "Model train set",
+    "q": "model train set"
+   },
+   {
+    "label": "Book about tunnels",
+    "q": "book engineering tunnels"
+   }
+  ]
+ },
+ "format": "journey",
+ "style": "classic",
+ "grade": "depth",
+ "hud": {
+  "label": "DISTANCE",
+  "unit": "km",
+  "max": 57,
+  "marks": [
+   5,
+   17,
+   28,
+   40,
+   57
+  ]
+ },
+ "outro_text": "57 KM UNDER THE ALPS",
+ "next_videos": [
+  {
+   "thumb": "../006-kola-borehole/thumbnail.png",
+   "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
+   "video_id": "4dyZY5njCy4"
+  },
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s04/01.jpg",
+  "headline": "57 KM TUNNEL",
+  "highlight": "57",
+  "badge": "ALPS",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel",
+  "https://www.newsd.admin.ch/newsd/message/attachments/39644.pdf",
+  "https://www.cnn.com/2016/06/01/europe/switzerland-longest-tunnel-gotthard",
+  "https://www.herrenknecht.com/en/references/referencesdetail/gotthard-base-tunnel/",
+  "https://www.alptransit-portal.ch/en/overview/construction/events/ereignis/breakthrough-in-the-gotthard/true",
+  "https://swissinfo.ch/eng/switzerland-has-its-record-breaking-tunnel/28532002"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The train that goes through a mountain",
+   "label": "ERSTFELD",
+   "d0": 0,
+   "d1": 0,
+   "text": "Imagine sitting in a train seat while about two kilometers of solid rock hangs over your head. No windows to see out of, only darkness racing past. For about seventeen minutes you are crossing the heart of the Alps, and you will never see a mountain. Welcome to the Gotthard Base Tunnel, the longest railway tunnel on Earth. Today we ride it from the north end to the south end, kilometer by kilometer. We will meet drilling machines the size of a train, rock that squeezes like toothpaste, and a wall of rock that engineers feared more than anything. And one number at the end that still sounds impossible.",
+   "queries": [
+    "Gotthard Base Tunnel",
+    "Swiss Alps",
+    "Railway tunnel portal",
+    "Alps mountains"
+   ],
+   "vqueries": [
+    "swiss alps",
+    "train tunnel",
+    "mountain railway"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Ascending_the_Vale.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Why dig under the Alps",
+   "label": "THE OLD ROUTE",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why did anyone dig this? Because the Alps are a wall. For centuries goods and travelers crossed Europe by climbing. The first great railway tunnel under the Gotthard pass opened in eighteen eighty-two and was about fifteen kilometers long, a marvel in its day. But it still climbs high up the mountain, with steep slopes and tight curves. Trains had to be pulled up, slowed down, and kept short. The Swiss idea was radical. Do not climb the mountain at all. Dig a flat tunnel through the bottom, and let trains cross at full speed. The old line still exists, but the new tunnel sits much lower, at about five hundred and fifty meters above sea level, so trains stay nearly flat the whole way.",
+   "queries": [
+    "Gotthard Pass",
+    "Gotthard railway 1882",
+    "Swiss railway old",
+    "Alpine pass road"
+   ],
+   "vqueries": [
+    "alpine pass",
+    "mountain road switzerland",
+    "steam train"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Kilometer zero",
+   "label": "THE NORTH PORTAL",
+   "d0": 0,
+   "d1": 5,
+   "text": "We start at the north entrance, near the village of Erstfeld. The first kilometer is easy compared with what is coming. You roll in at up to two hundred kilometers an hour, though freight trains are slower. There is not one tunnel here, but two. Each tube carries one track, and the two are linked by small passages so that people can walk from one to the other in an emergency. The official length is about fifty-seven kilometers, so imagine one hundred and seventy-five Eiffel Towers lying end to end. And that is just the main tubes. Add all the shafts and side tunnels and the total is more than a hundred and fifty kilometers.",
+   "queries": [
+    "Erstfeld",
+    "Railway tunnel entrance",
+    "Tunnel train",
+    "Swiss train"
+   ],
+   "vqueries": [
+    "train tunnel entrance",
+    "swiss train",
+    "railway track"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Ascending_the_Vale.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The giant drilling machines",
+   "label": "THE CUTTING HEAD",
+   "d0": 5,
+   "d1": 15,
+   "text": "Now to the machines that did most of the work. Four huge tunnel boring machines chewed their way through the rock. Each one had a cutting head about nine and a half meters wide, wider than a two lane road. Rotating discs pressed into the stone and crushed it into chips, which a conveyor belt carried out. The manufacturer says that around three quarters of the main route was excavated this way. But machines like these only work in certain rock. In other places, workers had to use explosives. And the toughest places were still ahead.",
+   "queries": [
+    "Tunnel boring machine",
+    "TBM cutting head",
+    "Herrenknecht TBM",
+    "Tunnel construction"
+   ],
+   "vqueries": [
+    "tunnel boring machine",
+    "tunnel construction",
+    "drilling rig"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "KEEP GOING",
+   "d0": 15,
+   "d1": 17,
+   "text": "If you are enjoying the ride, subscribe. There is a new episode every day, and some go even deeper.",
+   "queries": [
+    "Train window dark",
+    "Tunnel lights",
+    "Railway tunnel"
+   ],
+   "vqueries": [
+    "tunnel lights",
+    "train window"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "Down the shaft",
+   "label": "SEDRUN SHAFTS",
+   "d0": 17,
+   "d1": 28,
+   "text": "Around the middle of the ride, near kilometer twenty-eight, the mountain was too high to approach from either end. So engineers did something wild. They sank two vertical shafts at a place called Sedrun, each about eight hundred meters deep. Imagine a skyscraper turned upside down and dug into the ground. Workers and machines were lowered down those shafts to start digging sideways in both directions, working on a central section of about six kilometers. It took roughly a year to sink a single shaft. Sedrun became a city underground, built in the dark, miles from the nearest open air.",
+   "queries": [
+    "Mine shaft",
+    "Shaft headframe",
+    "Sedrun",
+    "Underground construction"
+   ],
+   "vqueries": [
+    "mine shaft",
+    "construction site mountain",
+    "elevator shaft"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The rock that squeezes",
+   "label": "SQUEEZING ROCK",
+   "d0": 28,
+   "d1": 29,
+   "text": "And here the mountain fought back. Around Sedrun the rock is soft and under enormous pressure. Geologists call it squeezing rock. Dig a hole and the rock slowly pushes inward, like toothpaste, bending anything that tries to hold it. Normal concrete would crack. So engineers installed flexible steel arches that were designed to give a little, letting the rock move while still holding it. It is the opposite of what you would expect. The strongest support was the one that was allowed to bend. This is also where the tunnel is at its deepest, so the pressure is at its worst.",
+   "queries": [
+    "Rock tunnel steel arch",
+    "Tunnel support",
+    "Rock pressure",
+    "Tunnel lining"
+   ],
+   "vqueries": [
+    "tunnel construction",
+    "steel arches",
+    "rock wall"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The deepest point",
+   "label": "DEEPEST POINT",
+   "d0": 29,
+   "d1": 34,
+   "text": "Right here in the middle, you reach the deepest part of the ride. Official Swiss sources say there is up to two thousand three hundred meters of rock above you, while some other sources give a number closer to two thousand four hundred and fifty. Either way, that is about seven Eiffel Towers stacked on top of each other, and then some. The rock here is warm. Without ventilation it can reach about forty-six degrees Celsius, so the tunnel needs cooling systems to keep workers and trains comfortable. The deeper you go, the hotter it gets, which is the same rule Kola borehole drillers met.",
+   "queries": [
+    "Mountain cross section",
+    "Alps peak",
+    "Geothermal",
+    "Tunnel ventilation"
+   ],
+   "vqueries": [
+    "mountain peak alps",
+    "tunnel ventilation",
+    "snow mountain"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The sugar mountain",
+   "label": "THE PIORA BASIN",
+   "d0": 34,
+   "d1": 40,
+   "text": "The worst fear was ahead, to the south. Geologists had found a strange zone called the Piora Basin. It was full of sugar-grained dolomite, a crumbly rock that, when soaked in water under pressure, could behave like wet sand. If the tunnel hit it, water and sand could pour in and flood the work. Engineers feared it could cause serious trouble right here. So engineers drilled test holes first. The result was a relief. At tunnel level, the rock had turned into hard anhydrite, and the dangerous sugar zone stayed above. They crossed one of the most feared spots in alpine engineering.",
+   "queries": [
+    "Dolomite rock",
+    "Gypsum rock",
+    "Piora",
+    "Alpine geology"
+   ],
+   "vqueries": [
+    "rock geology",
+    "alps lake",
+    "mountain lake"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The breakthrough",
+   "label": "THE BREAKTHROUGH",
+   "d0": 40,
+   "d1": 45,
+   "text": "On October fifteenth, twenty ten, the first breakthrough came. A machine working from the south broke through the last bit of rock between two drilling sections in the eastern tube. Less than two meters of stone remained, according to different reports. Workers cheered. The western tube followed in March of twenty eleven. Think about how hard that is. Two crews drilled toward each other from opposite ends, with only maps and surveys to guide them, and they met. That is a precision almost nobody expects from digging through a mountain.",
+   "queries": [
+    "Tunnel breakthrough",
+    "Workers tunnel celebration",
+    "Swiss flag",
+    "Drilling machine"
+   ],
+   "vqueries": [
+    "tunnel workers",
+    "swiss flag",
+    "construction crew"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Mountains of rock",
+   "label": "THE ROCK PILE",
+   "d0": 45,
+   "d1": 50,
+   "text": "Where did all the rock go? About twenty-eight million tonnes of stone were removed according to some estimates, an enormous pile. Instead of dumping it all, much of it was crushed and reused, mixed into the concrete that lines the tunnel. The mountain was literally rebuilt into its own tube. Whatever number you trust, the point is that this was one of the biggest earth moving jobs in European history.",
+   "queries": [
+    "Rock crushing",
+    "Concrete tunnel lining",
+    "Gravel pile",
+    "Quarry"
+   ],
+   "vqueries": [
+    "gravel pile",
+    "concrete mixer",
+    "quarry"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Ascending_the_Vale.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Kilometer fifty-seven",
+   "label": "THE SOUTH PORTAL",
+   "d0": 50,
+   "d1": 57,
+   "text": "You are almost out. The tunnel runs slightly uphill and downhill, but it is almost level, and that is the entire point. Freight trains no longer need extra locomotives to climb. Passenger trains can run at up to two hundred kilometers an hour. At that speed, fifty-seven kilometers takes about seventeen minutes, so my own estimate is that a ride that once meant a long climb is now shorter than a TV episode. The south portal appears and sunlight hits the windows. You have crossed the Alps in under twenty minutes, without ever leaving the ground.",
+   "queries": [
+    "South portal tunnel",
+    "Bodio",
+    "Ticino valley",
+    "Train exiting tunnel"
+   ],
+   "vqueries": [
+    "train exits tunnel",
+    "ticino valley",
+    "swiss railway"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Cost and meaning",
+   "label": "THE COST",
+   "d0": 0,
+   "d1": 0,
+   "text": "It took about seventeen years of construction, according to the Swiss authorities, and the project cost well over ten billion Swiss francs. The first official opening was in June twenty sixteen, and regular passenger service began on December eleventh, twenty sixteen, almost exactly ten years ago this week. Is it worth it? Swiss voters thought so, because they had approved the plan. The goal was to move heavy freight from highways onto rails and protect the mountain valleys from truck traffic. It is not only a record. It is a bet on how a country wants to move things, decades in advance.",
+   "queries": [
+    "Freight train Switzerland",
+    "Swiss valley",
+    "Railway station Switzerland",
+    "Alpine village"
+   ],
+   "vqueries": [
+    "freight train",
+    "swiss village",
+    "alpine valley"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The number that stays",
+   "label": "THE END",
+   "d0": 57,
+   "d1": 57,
+   "text": "So what number still sounds impossible? Not the length, not the depth. It is the time. Seventeen years to dig, and seventeen minutes to cross. That is about a year of digging for every single minute of the ride. Engineers spent careers building something that a passenger will barely notice, because the train is quiet and the windows show only black. Perhaps that is the best kind of engineering, the kind you only recognize by how little happens. If you want to see another place where humans dug down into the unknown, this next video goes even deeper.",
+   "queries": [
+    "Train interior",
+    "Tunnel lights streak",
+    "Railway Alps",
+    "Swiss mountain sunrise"
+   ],
+   "vqueries": [
+    "train interior",
+    "alps sunrise",
+    "tunnel lights"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Seventeen Years Dug, Seventeen Minutes Ridden",
+   "text": "The longest railway tunnel on Earth takes about seventeen minutes to cross. It took about seventeen years to build. The Gotthard Base Tunnel runs roughly fifty-seven kilometers under the Swiss Alps, and trains can reach two hundred kilometers an hour inside. That is about a year of digging for every minute of the ride. Engineers made a mountain disappear, and that is why it took",
+   "source_segs": [
+    "s11",
+    "s13"
+   ],
+   "music": "Ascending_the_Vale.mp3",
+   "desc_line": "17 years to build, about 17 minutes to ride.",
+   "hashtags": [
+    "#shorts",
+    "#engineering",
+    "#switzerland",
+    "#tunnel"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Rock That Squeezes Like Toothpaste",
+   "text": "Some mountain rock slowly squeezes inward like toothpaste. Under the Swiss Alps, engineers hit rock that pushed against every wall they built. Normal concrete would crack. So they used steel arches that were designed to bend, letting the rock move while still holding it. The strongest support was the one that could give. That is how the tunnel survived, and that is why rock",
+   "source_segs": [
+    "s07"
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "desc_line": "Engineers beat squeezing rock with steel that bends.",
+   "hashtags": [
+    "#shorts",
+    "#engineering",
+    "#alps",
+    "#geology"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Seven Eiffel Towers of Rock Above You",
+   "text": "At its deepest, there is about two thousand three hundred meters of solid rock above the Gotthard tunnel. That is roughly seven Eiffel Towers stacked on top of each other. It is so deep that the rock inside is hot, up to about forty-six degrees Celsius without cooling. Trains run through anyway. All that weight, and it still holds. And that is why this tunnel",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "desc_line": "Up to 2,300 m of rock sits above the Gotthard Base Tunnel.",
+   "hashtags": [
+    "#shorts",
+    "#engineering",
+    "#tunnel",
+    "#facts"
+   ]
+  }
+ ]
+}

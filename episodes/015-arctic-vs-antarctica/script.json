@@ -1,0 +1,692 @@
+{
+ "id": "015-arctic-vs-antarctica",
+ "status": "draft",
+ "news": true,
+ "why": "Topical: Antarctic sea ice hit record daily lows in October 2026 (NSIDC, Australian Antarctic Division, Copernicus) while the Arctic winter peak tied its record low; versus format not used yet, Earth/ocean category.",
+ "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
+ "title_options": [
+  "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
+  "Antarctica Just Broke an Ice Record (Arctic vs Antarctica)",
+  "Two Poles, Opposite Ice: Who Wins the Showdown?"
+ ],
+ "topic": "Arctic vs Antarctica head to head: geography, ice thickness, cold, life, sea ice cycles, warming, and the October 2026 Antarctic sea ice record lows",
+ "category": "planet Earth",
+ "loc": {
+  "cs": {
+   "title": "Arktida vs. Antarktida: Který pól je opravdu v ohrožení?",
+   "hook": "Jeden pól právě zaznamenal rekordní minima mořského ledu, druhý skrývá většinu ledu na Zemi. Který z nich je opravdu v ohrožení? Tady je souboj kolo po kole.",
+   "shorts": {
+    "sh1": "Nejchladnější místo, jaké kdy někdo změřil",
+    "sh2": "Lední medvědi a tučňáci se nikdy nepotkají",
+    "sh3": "Led kolem Antarktidy každou zimu zvětší sedmkrát"
+   }
+  },
+  "sk": {
+   "title": "Arktída vs. Antarktída: Ktorý pól je naozaj v ohrození?",
+   "hook": "Jeden pól práve zaznamenal rekordné minimá morského ľadu, druhý ukrýva väčšinu ľadu na Zemi. Ktorý z nich je naozaj v ohrození? Tu je súboj kolo po kole.",
+   "shorts": {
+    "sh1": "Najchladnejšie miesto, aké kedy niekto nameral",
+    "sh2": "Ľadové medvede a tučniaky sa nikdy nestretnú",
+    "sh3": "Ľad okolo Antarktídy každú zimu vyrastie sedemkrát"
+   }
+  },
+  "pl": {
+   "title": "Arktyka kontra Antarktyda: który biegun naprawdę ma kłopoty?",
+   "hook": "Jeden biegun właśnie pobił rekordowe minima lodu morskiego, drugi skrywa większość lodu na Ziemi. Który naprawdę ma kłopoty? Oto pojedynek runda po rundzie.",
+   "shorts": {
+    "sh1": "Najzimniejsze miejsce, jakie kiedykolwiek zmierzono",
+    "sh2": "Niedźwiedzie polarne i pingwiny nigdy się nie spotkają",
+    "sh3": "Lód wokół Antarktydy co zimę rośnie prawie siedmiokrotnie"
+   }
+  },
+  "de": {
+   "title": "Arktis vs. Antarktis: Welcher Pol steckt wirklich in Schwierigkeiten?",
+   "hook": "Ein Pol hat gerade Rekordtiefs beim Meereis erreicht, der andere hält den Großteil des Eises der Erde. Welcher steckt wirklich in Schwierigkeiten? Hier ist das Duell, Runde für Runde.",
+   "shorts": {
+    "sh1": "Der kälteste Ort, der je gemessen wurde",
+    "sh2": "Eisbären und Pinguine begegnen sich nie",
+    "sh3": "Das Eis um die Antarktis wächst jeden Winter fast siebenfach"
+   }
+  },
+  "fr": {
+   "title": "Arctique vs Antarctique : quel pôle est vraiment en danger ?",
+   "hook": "Un pôle vient de battre des records de glace de mer au plus bas, l'autre garde l'essentiel de la glace de la Terre. Lequel est vraiment en danger ? Voici le duel, round après round.",
+   "shorts": {
+    "sh1": "L'endroit le plus froid jamais mesuré",
+    "sh2": "Ours polaires et manchots ne se croisent jamais",
+    "sh3": "La glace autour de l'Antarctique grossit presque sept fois chaque hiver"
+   }
+  },
+  "es": {
+   "title": "Ártico vs. Antártida: ¿qué polo está realmente en apuros?",
+   "hook": "Un polo acaba de marcar mínimos récord de hielo marino y el otro guarda la mayor parte del hielo de la Tierra. ¿Cuál está de verdad en apuros? Este es el duelo, asalto a asalto.",
+   "shorts": {
+    "sh1": "El lugar más frío que se ha medido jamás",
+    "sh2": "Osos polares y pingüinos nunca se encuentran",
+    "sh3": "El hielo de la Antártida se hace casi siete veces mayor cada invierno"
+   }
+  },
+  "pt": {
+   "title": "Ártico vs. Antártida: qual polo está mesmo em apuros?",
+   "hook": "Um polo acabou de bater recordes mínimos de gelo marinho e o outro guarda a maior parte do gelo da Terra. Qual deles está mesmo em apuros? Eis o duelo, round a round.",
+   "shorts": {
+    "sh1": "O lugar mais frio já medido na Terra",
+    "sh2": "Ursos-polares e pinguins nunca se encontram",
+    "sh3": "O gelo da Antártida fica quase sete vezes maior a cada inverno"
+   }
+  },
+  "it": {
+   "title": "Artico vs Antartide: quale polo è davvero nei guai?",
+   "hook": "Un polo ha appena toccato minimi record di ghiaccio marino, l'altro custodisce la maggior parte del ghiaccio della Terra. Quale è davvero nei guai? Ecco il duello, round dopo round.",
+   "shorts": {
+    "sh1": "Il posto più freddo mai misurato",
+    "sh2": "Orsi polari e pinguini non si incontrano mai",
+    "sh3": "Il ghiaccio attorno all'Antartide cresce quasi sette volte ogni inverno"
+   }
+  },
+  "nl": {
+   "title": "Noordpool vs. Zuidpool: welke pool zit echt in de problemen?",
+   "hook": "De ene pool zette net recordlaagtes neer voor zee-ijs, de andere bewaart het meeste ijs van de aarde. Welke zit echt in de problemen? Hier is het duel, ronde voor ronde.",
+   "shorts": {
+    "sh1": "De koudste plek die ooit gemeten is",
+    "sh2": "IJsberen en pinguïns ontmoeten elkaar nooit",
+    "sh3": "Het ijs rond Antarctica wordt elke winter bijna zeven keer groter"
+   }
+  },
+  "sv": {
+   "title": "Arktis vs. Antarktis: Vilken pol har det egentligen svårast?",
+   "hook": "Den ena polen har just slagit rekordlågt för havsis, den andra rymmer det mesta av jordens is. Vilken är egentligen i trubbel? Här är duellen, runda för runda.",
+   "shorts": {
+    "sh1": "Den kallaste plats som någonsin mätts",
+    "sh2": "Isbjörnar och pingviner möts aldrig",
+    "sh3": "Isen runt Antarktis växer nästan sju gånger varje vinter"
+   }
+  },
+  "tr": {
+   "title": "Kuzey Kutbu mu Güney Kutbu mu: Hangi Kutup Gerçekten Tehlikede?",
+   "hook": "Bir kutup deniz buzunda rekor düşük seviyelere indi, diğeri Dünya'daki buzun çoğunu barındırıyor. Hangisi gerçekten tehlikede? İşte tur tur kapışma.",
+   "shorts": {
+    "sh1": "Şimdiye kadar ölçülen en soğuk yer",
+    "sh2": "Kutup ayıları ile penguenler asla karşılaşmaz",
+    "sh3": "Antarktika çevresindeki buz her kış yaklaşık yedi kat büyüyor"
+   }
+  },
+  "ru": {
+   "title": "Арктика против Антарктиды: какому полюсу на самом деле хуже?",
+   "hook": "Один полюс только что показал рекордный минимум морского льда, другой хранит большую часть льда Земли. Кому из них правда грозит беда? Вот поединок раунд за раундом.",
+   "shorts": {
+    "sh1": "Самое холодное место, которое когда-либо измеряли",
+    "sh2": "Белые медведи и пингвины никогда не встречаются",
+    "sh3": "Лёд вокруг Антарктиды каждую зиму вырастает почти в семь раз"
+   }
+  },
+  "uk": {
+   "title": "Арктика проти Антарктиди: який полюс справді в біді?",
+   "hook": "Один полюс щойно показав рекордний мінімум морського льоду, інший зберігає більшість льоду Землі. Який із них справді в біді? Ось двобій раунд за раундом.",
+   "shorts": {
+    "sh1": "Найхолодніше місце, яке будь-коли вимірювали",
+    "sh2": "Білі ведмеді й пінгвіни ніколи не зустрічаються",
+    "sh3": "Лід навколо Антарктиди щозими зростає майже в сім разів"
+   }
+  },
+  "ar": {
+   "title": "القطب الشمالي ضد القطب الجنوبي: أي قطب في خطر حقًا؟",
+   "hook": "سجّل أحد القطبين للتو أدنى مستويات قياسية للجليد البحري، بينما يحتفظ الآخر بمعظم جليد الأرض. فأيهما في خطر حقًا؟ إليكم المواجهة جولة بعد جولة.",
+   "shorts": {
+    "sh1": "أبرد مكان قيس على الإطلاق",
+    "sh2": "الدببة القطبية والبطاريق لا تلتقي أبدًا",
+    "sh3": "جليد القطب الجنوبي يتضاعف قرابة سبع مرات كل شتاء"
+   }
+  },
+  "hi": {
+   "title": "आर्कटिक बनाम अंटार्कटिका: असल में कौन सा ध्रुव मुश्किल में है?",
+   "hook": "एक ध्रुव ने अभी समुद्री बर्फ़ का रिकॉर्ड निचला स्तर छुआ है, जबकि दूसरे के पास धरती की ज़्यादातर बर्फ़ है। असल में कौन मुश्किल में है? यह रहा राउंड-दर-राउंड मुक़ाबला।",
+   "shorts": {
+    "sh1": "अब तक मापी गई सबसे ठंडी जगह",
+    "sh2": "ध्रुवीय भालू और पेंगुइन कभी नहीं मिलते",
+    "sh3": "अंटार्कटिका के आसपास की बर्फ़ हर सर्दी लगभग सात गुना बढ़ जाती है"
+   }
+  },
+  "id": {
+   "title": "Arktik vs Antartika: Kutub Mana yang Benar-Benar Bermasalah?",
+   "hook": "Satu kutub baru saja mencatat rekor terendah es laut, sementara yang lain menyimpan sebagian besar es Bumi. Kutub mana yang benar-benar bermasalah? Inilah duelnya, ronde demi ronde.",
+   "shorts": {
+    "sh1": "Tempat terdingin yang pernah diukur",
+    "sh2": "Beruang kutub dan penguin tidak pernah bertemu",
+    "sh3": "Es di sekitar Antartika tumbuh hampir tujuh kali lipat tiap musim dingin"
+   }
+  },
+  "ja": {
+   "title": "北極 vs 南極：本当にピンチなのはどっち？",
+   "hook": "片方の極では海氷が記録的な低さになり、もう片方には地球の氷の大半があります。本当に危ないのはどちらでしょう？ラウンドごとに対決します。",
+   "shorts": {
+    "sh1": "人類が測定した地球で一番寒い場所",
+    "sh2": "ホッキョクグマとペンギンは出会わない",
+    "sh3": "南極の海氷は毎冬、ほぼ7倍に広がる"
+   }
+  },
+  "ko": {
+   "title": "북극 vs 남극: 진짜 위험한 곳은 어디일까?",
+   "hook": "한쪽 극은 방금 해빙 기록적 최저치를 찍었고, 다른 쪽은 지구 얼음 대부분을 품고 있습니다. 진짜 위험한 곳은 어디일까요? 라운드별로 맞붙여 봅니다.",
+   "shorts": {
+    "sh1": "지금까지 측정된 가장 추운 곳",
+    "sh2": "북극곰과 펭귄은 절대 만나지 않는다",
+    "sh3": "남극 주변 바다 얼음은 겨울마다 거의 7배로 커진다"
+   }
+  },
+  "vi": {
+   "title": "Bắc Cực vs Nam Cực: Cực nào thực sự gặp nguy?",
+   "hook": "Một cực vừa chạm mức băng biển thấp kỷ lục, cực kia giữ phần lớn băng của Trái Đất. Cực nào mới thật sự gặp nguy? Đây là màn so tài từng hiệp.",
+   "shorts": {
+    "sh1": "Nơi lạnh nhất từng được đo trên Trái Đất",
+    "sh2": "Gấu Bắc Cực và chim cánh cụt không bao giờ gặp nhau",
+    "sh3": "Băng quanh Nam Cực mỗi mùa đông lớn gần gấp bảy lần"
+   }
+  },
+  "th": {
+   "title": "ขั้วโลกเหนือ vs ขั้วโลกใต้: ขั้วไหนอยู่ในปัญหาจริง ๆ?",
+   "hook": "ขั้วหนึ่งเพิ่งทำสถิติน้ำแข็งทะเลต่ำสุด ขณะที่อีกขั้วเก็บน้ำแข็งส่วนใหญ่ของโลกไว้ ขั้วไหนกันแน่ที่มีปัญหา มาดูการดวลกันทีละยก",
+   "shorts": {
+    "sh1": "สถานที่หนาวที่สุดเท่าที่เคยวัดได้",
+    "sh2": "หมีขั้วโลกกับเพนกวินไม่เคยเจอกัน",
+    "sh3": "น้ำแข็งรอบแอนตาร์กติกาโตขึ้นเกือบเจ็ดเท่าทุกฤดูหนาว"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "One pole just hit record lows for sea ice, the other holds about ninety percent of the ice on Earth. Which one is really in trouble? Here is the head-to-head, round by round.",
+  "tags": [
+   "arctic vs antarctica",
+   "antarctic sea ice",
+   "sea ice record low",
+   "polar bears and penguins",
+   "coldest place on earth",
+   "earth facts",
+   "polar facts",
+   "climate science"
+  ],
+  "playlist": "Planet Earth",
+  "affiliate": [
+   {
+    "label": "Polar exploration book",
+    "q": "antarctica exploration book"
+   },
+   {
+    "label": "World globe",
+    "q": "world globe"
+   }
+  ]
+ },
+ "format": "versus",
+ "style": "punch",
+ "grade": "depth",
+ "outro_text": "TWO POLES ONE PLANET",
+ "next_videos": [
+  {
+   "thumb": "../009-winter-solstice/thumbnail.png",
+   "title": "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
+   "video_id": "jDd8oQ3BKBc"
+  },
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s03/01.jpg",
+  "headline": "WHICH POLE?",
+  "highlight": "POLE",
+  "badge": "RECORD LOW",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/earth/climate-change/arctic-and-antarctic-sea-ice-how-are-they-different",
+  "https://nsidc.org/learn/ask-scientist/how-does-antarctic-sea-ice-differ-arctic-sea-ice",
+  "https://wmo.int/asu-map?map=Temp_020",
+  "https://www.nature.com/articles/s43247-022-00498-3",
+  "https://science.nasa.gov/science-research/earth-science/climate-science/sea-ice/arctic-sea-ice-2026-min/",
+  "https://www.metoffice.gov.uk/research/approach/monitoring/sea-ice/2026/briefing-on-arctic-sea-ice-minimum-and-antarctic-sea-ice-maximum-report---september-2026",
+  "https://watchers.news/epicenter/antarctic-sea-ice-october-2026-daily-record-lows-2/",
+  "https://www.nationaltribune.com.au/antarctic-sea-ice-extent-hits-new-low-27-november-2026/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Two places on Earth are covered in ice, and for years they seemed to be doing opposite things. The Arctic kept losing ice. Antarctica's sea ice kept growing. Then this October, Antarctic sea ice dropped to record lows for the date. So which pole is really in trouble? And which one is the stranger place? We are going to put them head to head, round by round. And the winner is not the one you would guess.",
+   "queries": [
+    "Arctic sea ice",
+    "Antarctica ice shelf",
+    "Polar ice from space",
+    "Iceberg"
+   ],
+   "vqueries": [
+    "arctic ice",
+    "antarctica",
+    "iceberg ocean"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Round one: shape",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round one: shape. The Arctic is an ocean. It is a frozen sea, wrapped by Russia, Canada, Alaska, Greenland and Scandinavia. Antarctica is the opposite. It is a continent, surrounded by ocean. That single difference explains almost everything that follows. Arctic ice is boxed in by land, so it tends to stay put, and some of it survives for years. Antarctic ice sits at the edge of open water, so storms and waves can break it up and push it away. One pole is a lake with a lid. The other is a frozen mountain range with a skirt of floating ice. And that brings us to round two, where the numbers get ridiculous.",
+   "queries": [
+    "Arctic Ocean map",
+    "Antarctica map",
+    "Sea ice edge",
+    "Pack ice"
+   ],
+   "vqueries": [
+    "sea ice",
+    "arctic ocean",
+    "antarctica coast"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Round two: thickness",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round two: thickness. Arctic sea ice is frozen seawater, and it is roughly ten feet thick. That is about the height of a basketball hoop. The ice on Antarctica is a different animal. It is compacted snow, piled up over hundreds of thousands of years, and the ice sheet is over a mile thick. A mile is about sixteen hundred meters. Stack five Eiffel Towers on top of each other and you are right there. By our math, that makes the ice sheet about five hundred times thicker. Fine, that is not a fair fight, because one is a thin floating skin and the other is a frozen continent. But it tells you where most of Earth's ice really is.",
+   "queries": [
+    "Antarctic ice sheet",
+    "Ice core drilling",
+    "Glacier cliff",
+    "Eiffel Tower"
+   ],
+   "vqueries": [
+    "glacier",
+    "ice cliff",
+    "antarctica ice"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Ascending_the_Vale.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Round three: cold",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round three: cold. Antarctica wins, and it is not close. In July nineteen eighty-three, at Vostok Station on the Antarctic plateau, a thermometer read minus eighty-nine point two degrees Celsius. That is minus one hundred twenty-eight point six Fahrenheit. It is the lowest temperature ever measured directly at the surface of the Earth. A later study found it took a rare recipe: about a week of clear skies, dead calm air, and winds circling the station that sealed the cold in place. A home freezer sits around zero Fahrenheit. This was about one hundred twenty-eight degrees below that. The coldest places in the Arctic are brutal, but they do not even come close.",
+   "queries": [
+    "Vostok Station",
+    "Antarctic plateau",
+    "Thermometer cold",
+    "Antarctica winter"
+   ],
+   "vqueries": [
+    "antarctica snow",
+    "blizzard",
+    "frozen landscape"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Round four: life",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round four: life. Here is a fact that ruins a lot of cartoons. Polar bears and penguins never meet. Polar bears live in the Arctic. Penguins live almost entirely in the Southern Hemisphere, and you will not find wild ones in the Arctic at all. People are part of the Arctic story, too. Indigenous communities have lived around it for thousands of years, and millions of people live in Arctic regions today. Antarctica has no permanent residents. Only scientists and support staff live there, a few thousand in summer and far fewer in winter, under a treaty signed in nineteen fifty-nine that sets the continent aside for research. One pole is a place where people live. The other is a place people visit.",
+   "queries": [
+    "Polar bear",
+    "Emperor penguin",
+    "Arctic village",
+    "Antarctic research station"
+   ],
+   "vqueries": [
+    "polar bear",
+    "penguins",
+    "arctic village"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like head-to-head science showdowns, subscribe to Quriosa. Because the next round is about the biggest thing sea ice does, and it happens twice a year, on opposite ends of the planet.",
+   "queries": [
+    "Sea ice",
+    "Antarctic ice",
+    "Arctic landscape"
+   ],
+   "vqueries": [
+    "sea ice",
+    "antarctica",
+    "arctic"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s07",
+   "chapter": "Round five: breathing",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round five: breathing. Sea ice grows and shrinks with the seasons, like a giant lung you can see from space. Antarctica has the bigger swing. In February this year, its sea ice shrank to about two point six million square kilometers. Then it grew to a winter peak of about six point eight million square miles by mid September. That is roughly seventeen and a half million square kilometers. Do the math, and the ice grew nearly seven times larger in about seven months, rebuilding almost from scratch. In the Arctic, more of the ice survives the summer, so the swing is smaller. Same planet, two completely different rhythms.",
+   "queries": [
+    "Antarctic sea ice satellite",
+    "Earth from space",
+    "Pancake ice",
+    "Frozen ocean"
+   ],
+   "vqueries": [
+    "pancake ice",
+    "ocean waves ice",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Round six: warming",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round six: warming. The Arctic is the loud one. A study published in twenty twenty-two found that since nineteen seventy-nine the Arctic has warmed nearly four times faster than the rest of the planet. Some corners, near Novaya Zemlya, warmed even faster. The reason is a feedback loop. Bright ice reflects sunlight. When ice shrinks, dark ocean takes its place and soaks up heat, which melts more ice. This year, the Arctic winter peak statistically tied the lowest on record, and the summer low in September ranked about tenth lowest. Here is the number to remember. Each of the last twenty summers, from two thousand seven on, ranks among the twenty lowest ever recorded.",
+   "queries": [
+    "Arctic summer ice",
+    "Melting sea ice",
+    "Arctic ocean open water",
+    "Novaya Zemlya"
+   ],
+   "vqueries": [
+    "melting ice",
+    "arctic summer",
+    "ice floes"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Round seven: surprise",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round seven: surprise. For years, Antarctic sea ice was the puzzle. Around twenty fourteen it reached record highs, and some people used that to say that nothing was happening. Then it fell. In twenty twenty-three, it set record lows for both its yearly minimum and its maximum. And this year it is back in the news. The U.S. National Snow and Ice Data Center reported record daily lows in early October. The Australian Antarctic Division said October brought record daily lows, about twelve percent below normal. Not every agency agrees on the ranking. Europe's Copernicus service put the month second lowest, behind twenty twenty-three. But everybody agrees on the direction.",
+   "queries": [
+    "Antarctic sea ice extent",
+    "Ice floe Antarctica",
+    "Southern Ocean",
+    "Satellite sea ice map"
+   ],
+   "vqueries": [
+    "southern ocean",
+    "antarctic ice",
+    "ice floes"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Why they differ",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why do the poles behave so differently? Part of the answer is geography again. Around Antarctica runs the strongest ocean current on the planet, the Antarctic Circumpolar Current. It isolates the continent from warmer waters and helps keep it cold. But Antarctic sea ice sits in a stormy ocean, at the mercy of winds and the water beneath it. Scientists are still debating what changed in recent years. One idea is that warmer water from deeper down has been reaching the surface. Another points to shifts in the winds. Both could matter. We do not have a final answer yet, and that is exactly why researchers are watching so closely.",
+   "queries": [
+    "Antarctic Circumpolar Current",
+    "Southern Ocean storm",
+    "Ocean currents map",
+    "Antarctic waves"
+   ],
+   "vqueries": [
+    "storm ocean",
+    "southern ocean",
+    "ocean current"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Your coastline",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round eight: your coastline. Here is the part almost everyone gets wrong. Melting sea ice does not raise the sea level. Sea ice is already floating, like ice cubes in a glass of water. When they melt, the glass does not overflow. The ice that does raise the sea is the ice on land, the ice sheets of Antarctica and Greenland. If Antarctica's ice sheet melted completely, which will not happen any time soon, the sea would rise by tens of meters. So record-low sea ice is a warning light, not the flood itself. The flood would come from the land ice. Still, sea ice matters. It reflects sunlight, shields coasts from waves, and feeds the food chain.",
+   "queries": [
+    "Glacier calving",
+    "Coastline flooding",
+    "Ice cubes glass",
+    "Ice sheet edge"
+   ],
+   "vqueries": [
+    "ice melting",
+    "glacier calving",
+    "coastline waves"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What it means for you",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean for you? Even if you never see a glacier, the poles work like the planet's air conditioners. White ice bounces sunlight back to space. Less ice means a little more heat is absorbed. Cold polar water also helps drive the ocean currents that move heat around the globe. That is why satellites have tracked both ice covers every day since nineteen seventy-nine, giving us about forty-eight years of data. Here is a detail that surprises people. Two agencies can look at the same ice and rank it differently, because their methods differ. One report says tenth lowest. Another says fourteenth. Same ice, different yardsticks.",
+   "queries": [
+    "Satellite Earth observation",
+    "NASA satellite",
+    "Weather map",
+    "Sea ice concentration"
+   ],
+   "vqueries": [
+    "satellite earth",
+    "weather clouds",
+    "earth rotating"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The open question",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So who wins? Before the verdict, here is the honest part. Scientists still disagree about whether Antarctica's sudden drop is a lasting regime shift or a run of extreme years. A few cold, windy winters could pull the ice partly back. The Arctic story is clearer. Its long decline is well documented. Antarctica is the open question, and it is the one many polar scientists are watching hardest. If you want to follow it yourself, look at two numbers every year: the September peak and the February low. Those two numbers tell the story of each pole, over and over again.",
+   "queries": [
+    "Antarctic scientist",
+    "Research ship ice",
+    "Polar researcher",
+    "Ice breaker"
+   ],
+   "vqueries": [
+    "icebreaker ship",
+    "research antarctica",
+    "ice drilling"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The verdict",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The verdict. Antarctica wins on size, thickness, cold and mystery. It holds about ninety percent of the ice on Earth, a figure scientists widely cite. The Arctic wins on speed of change, and on people. But the real answer is that neither pole is the loser, because they are connected. What happens at one end shifts the oceans and winds the other depends on. So next time you see a cartoon with a polar bear and a penguin, you will know the secret. They never met, and they live in two very different worlds, in one shared story. And if you want to go even further, watch this one next.",
+   "queries": [
+    "Polar bear ice",
+    "Penguin colony",
+    "Earth poles",
+    "Aurora"
+   ],
+   "vqueries": [
+    "polar bear",
+    "penguin colony",
+    "aurora"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Coldest Place Ever Measured",
+   "text": "The lowest temperature ever measured on Earth was minus eighty-nine point two Celsius. It happened at Vostok Station in Antarctica, in July nineteen eighty-three. That is minus one hundred twenty-eight point six Fahrenheit. A study found it took a perfect storm: about a week of clear skies, dead calm air, and winds circling the station. Next to that, a freezer feels warm. And that is why this place, where",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "The coldest temperature ever measured on Earth was −89.2 °C in Antarctica.",
+   "hashtags": [
+    "#shorts",
+    "#antarctica",
+    "#science",
+    "#cold"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Polar Bears and Penguins Never Meet",
+   "text": "Polar bears and penguins have never met in the wild. Polar bears live in the Arctic. Penguins live almost entirely in the Southern Hemisphere. The two poles sit on opposite ends of the planet. So every cartoon that puts them side by side is wrong. One pole is an ocean with a lid of ice. The other is a continent. And that is why polar bears and penguins",
+   "source_segs": [
+    "s05"
+   ],
+   "music": "Heartwarming.mp3",
+   "desc_line": "Polar bears and penguins live at opposite ends of the Earth.",
+   "hashtags": [
+    "#shorts",
+    "#polarbear",
+    "#penguins",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Antarctica's Ice Grows Seven Times Bigger",
+   "text": "Antarctic sea ice grows nearly seven times bigger every winter. In February it shrank to about two point six million square kilometers. By September it had grown to around seventeen million. It rebuilds almost from scratch, then melts again. And this October, it hit record daily lows. You can watch the planet breathe from space. And that is why Antarctic sea ice",
+   "source_segs": [
+    "s07",
+    "s09"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Antarctic sea ice grows nearly seven times larger each winter.",
+   "hashtags": [
+    "#shorts",
+    "#antarctica",
+    "#seaice",
+    "#earth"
+   ]
+  }
+ ]
+}

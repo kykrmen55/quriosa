@@ -1,0 +1,728 @@
+{
+ "id": "011-space-week-countdown",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: six science stories from Dec 1-12 2026 (BepiColombo at Mercury, Roman's first images, TOI-2535 b, Welopōʻai, Venus lab, Sun corona); countdown format not used yet; space category performed as channel's core.",
+ "title": "6 Space Stories This Week That Sound Made Up",
+ "title_options": [
+  "6 Space Stories This Week That Sound Made Up",
+  "A Planet Vanished and 5 More Real Space Stories",
+  "Space This Week: Sound on the Sun and a Missing Planet"
+ ],
+ "topic": "Countdown of six real space news stories of early December 2026: Sun corona sound waves, Venus lab minerals, BepiColombo at Mercury, Roman Carina image, Welopōʻai triple star, vanishing planet TOI-2535 b",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "6 vesmírných zpráv tohoto týdne, které zní vymyšleně",
+   "hook": "Šest skutečných vesmírných příběhů z posledních dnů: zvuk na Slunci, Venuše v laboratoři, dvě sondy u Merkuru, miliardový snímek, nemožná trojhvězda a zmizelá planeta.",
+   "shorts": {
+    "sh1": "Planeta právě zmizela",
+    "sh2": "Šedesát hvězd každou sekundu",
+    "sh3": "Slunce vydává zvuk"
+   }
+  },
+  "sk": {
+   "title": "6 vesmírnych správ tohto týždňa, ktoré znejú vymyslene",
+   "hook": "Šesť skutočných vesmírnych príbehov z posledných dní: zvuk na Slnku, Venuša v laboratóriu, dve sondy pri Merkúre, miliardový snímok, nemožná trojhviezda a zmiznutá planéta.",
+   "shorts": {
+    "sh1": "Planéta práve zmizla",
+    "sh2": "Šesťdesiat hviezd každú sekundu",
+    "sh3": "Slnko vydáva zvuk"
+   }
+  },
+  "pl": {
+   "title": "6 kosmicznych wieści z tego tygodnia, które brzmią jak zmyślone",
+   "hook": "Sześć prawdziwych kosmicznych historii z ostatnich dni: dźwięk na Słońcu, Wenus w laboratorium, dwie sondy przy Merkurym, zdjęcie z miliardem pikseli, niemożliwa gwiazda potrójna i planeta, która zniknęła.",
+   "shorts": {
+    "sh1": "Planeta właśnie zniknęła",
+    "sh2": "Sześćdziesiąt gwiazd co sekundę",
+    "sh3": "Słońce wydaje dźwięk"
+   }
+  },
+  "de": {
+   "title": "6 Weltraum-Meldungen dieser Woche, die erfunden klingen",
+   "hook": "Sechs echte Weltraumgeschichten der letzten Tage: Schall auf der Sonne, die Venus im Labor, zwei Sonden am Merkur, ein Milliarden-Pixel-Foto, ein unmögliches Dreifachsternsystem und ein verschwundener Planet.",
+   "shorts": {
+    "sh1": "Ein Planet ist einfach verschwunden",
+    "sh2": "Sechzig Sterne pro Sekunde",
+    "sh3": "Die Sonne macht Geräusche"
+   }
+  },
+  "fr": {
+   "title": "6 infos spatiales de la semaine qui semblent inventées",
+   "hook": "Six histoires spatiales bien réelles de ces derniers jours : du son sur le Soleil, Vénus en laboratoire, deux sondes à Mercure, une photo d'un milliard de pixels, un système triple impossible et une planète disparue.",
+   "shorts": {
+    "sh1": "Une planète vient de disparaître",
+    "sh2": "Soixante étoiles par seconde",
+    "sh3": "Le Soleil fait du bruit"
+   }
+  },
+  "es": {
+   "title": "6 noticias del espacio de esta semana que parecen inventadas",
+   "hook": "Seis historias espaciales reales de los últimos días: sonido en el Sol, Venus en un laboratorio, dos sondas en Mercurio, una foto de mil millones de píxeles, un sistema triple imposible y un planeta desaparecido.",
+   "shorts": {
+    "sh1": "Un planeta acaba de desaparecer",
+    "sh2": "Sesenta estrellas por segundo",
+    "sh3": "El Sol hace ruido"
+   }
+  },
+  "pt": {
+   "title": "6 notícias espaciais desta semana que parecem inventadas",
+   "hook": "Seis histórias espaciais reais dos últimos dias: som no Sol, Vênus em laboratório, duas sondas em Mercúrio, uma foto de um bilhão de pixels, um sistema triplo impossível e um planeta que sumiu.",
+   "shorts": {
+    "sh1": "Um planeta acabou de desaparecer",
+    "sh2": "Sessenta estrelas por segundo",
+    "sh3": "O Sol faz barulho"
+   }
+  },
+  "it": {
+   "title": "6 notizie spaziali di questa settimana che sembrano inventate",
+   "hook": "Sei storie spaziali vere degli ultimi giorni: suoni sul Sole, Venere in laboratorio, due sonde su Mercurio, una foto da un miliardo di pixel, un sistema triplo impossibile e un pianeta scomparso.",
+   "shorts": {
+    "sh1": "Un pianeta è appena sparito",
+    "sh2": "Sessanta stelle al secondo",
+    "sh3": "Il Sole fa rumore"
+   }
+  },
+  "nl": {
+   "title": "6 ruimtenieuwtjes van deze week die verzonnen klinken",
+   "hook": "Zes echte ruimteverhalen van de afgelopen dagen: geluid op de Zon, Venus in een lab, twee sondes bij Mercurius, een foto van een miljard pixels, een onmogelijk drievoudig sterrenstelsel en een verdwenen planeet.",
+   "shorts": {
+    "sh1": "Een planeet is zomaar verdwenen",
+    "sh2": "Zestig sterren per seconde",
+    "sh3": "De Zon maakt geluid"
+   }
+  },
+  "sv": {
+   "title": "6 rymdnyheter den här veckan som låter påhittade",
+   "hook": "Sex äkta rymdhistorier från de senaste dagarna: ljud på solen, Venus i ett labb, två sonder vid Merkurius, en miljardpixelbild, ett omöjligt trippelstjärnsystem och en försvunnen planet.",
+   "shorts": {
+    "sh1": "En planet försvann just",
+    "sh2": "Sextio stjärnor varje sekund",
+    "sh3": "Solen låter"
+   }
+  },
+  "tr": {
+   "title": "Bu haftanın uydurma gibi görünen 6 uzay haberi",
+   "hook": "Son günlerin altı gerçek uzay hikâyesi: Güneş'te ses, laboratuvarda Venüs, Merkür'de iki uzay aracı, milyar piksellik fotoğraf, imkânsız üçlü yıldız ve kaybolan bir gezegen.",
+   "shorts": {
+    "sh1": "Bir gezegen yok oldu",
+    "sh2": "Saniyede altmış yıldız",
+    "sh3": "Güneş ses çıkarıyor"
+   }
+  },
+  "ru": {
+   "title": "6 космических новостей недели, которые звучат как выдумка",
+   "hook": "Шесть настоящих космических историй последних дней: звук на Солнце, Венера в лаборатории, два аппарата у Меркурия, снимок в миллиард пикселей, невозможная тройная звезда и исчезнувшая планета.",
+   "shorts": {
+    "sh1": "Планета просто исчезла",
+    "sh2": "Шестьдесят звёзд в секунду",
+    "sh3": "Солнце издаёт звук"
+   }
+  },
+  "uk": {
+   "title": "6 космічних новин тижня, які звучать вигадано",
+   "hook": "Шість справжніх космічних історій останніх днів: звук на Сонці, Венера в лабораторії, два апарати біля Меркурія, знімок на мільярд пікселів, неможлива потрійна зоря й планета, що зникла.",
+   "shorts": {
+    "sh1": "Планета просто зникла",
+    "sh2": "Шістдесят зірок щосекунди",
+    "sh3": "Сонце видає звук"
+   }
+  },
+  "ar": {
+   "title": "6 أخبار فضائية هذا الأسبوع تبدو مختلقة",
+   "hook": "ست قصص فضائية حقيقية من الأيام الأخيرة: صوت على الشمس، والزهرة في المختبر، ومركبتان عند عطارد، وصورة بمليار بكسل، ونظام نجمي ثلاثي مستحيل، وكوكب اختفى.",
+   "shorts": {
+    "sh1": "كوكب اختفى للتو",
+    "sh2": "ستون نجمة كل ثانية",
+    "sh3": "الشمس تُصدر صوتًا"
+   }
+  },
+  "hi": {
+   "title": "इस हफ़्ते की 6 अंतरिक्ष ख़बरें जो गढ़ी हुई लगती हैं",
+   "hook": "पिछले कुछ दिनों की छह असली अंतरिक्ष कहानियाँ: सूरज पर आवाज़, प्रयोगशाला में शुक्र, बुध पर दो यान, अरब पिक्सल की तस्वीर, असंभव तिहरा तारा और ग़ायब हुआ ग्रह।",
+   "shorts": {
+    "sh1": "एक ग्रह अभी ग़ायब हो गया",
+    "sh2": "हर सेकंड साठ तारे",
+    "sh3": "सूरज आवाज़ करता है"
+   }
+  },
+  "id": {
+   "title": "6 berita antariksa minggu ini yang terdengar mengada-ada",
+   "hook": "Enam kisah antariksa nyata dari beberapa hari terakhir: suara di Matahari, Venus di laboratorium, dua wahana di Merkurius, foto semiliar piksel, sistem tiga bintang yang mustahil, dan planet yang menghilang.",
+   "shorts": {
+    "sh1": "Sebuah planet baru saja menghilang",
+    "sh2": "Enam puluh bintang tiap detik",
+    "sh3": "Matahari bersuara"
+   }
+  },
+  "ja": {
+   "title": "今週の宇宙ニュース6選、作り話みたいだけど本当",
+   "hook": "ここ数日の本物の宇宙ニュース6本：太陽の音、実験室の金星、水星に着いた2機の探査機、10億画素の写真、ありえない三重星、そして消えた惑星。",
+   "shorts": {
+    "sh1": "惑星がたった今消えた",
+    "sh2": "1秒に60個の星",
+    "sh3": "太陽は音を出す"
+   }
+  },
+  "ko": {
+   "title": "이번 주 우주 뉴스 6가지, 지어낸 것 같지만 사실입니다",
+   "hook": "최근 며칠간의 진짜 우주 이야기 여섯 가지: 태양의 소리, 실험실의 금성, 수성에 도착한 두 탐사선, 10억 화소 사진, 불가능한 삼중성, 그리고 사라진 행성.",
+   "shorts": {
+    "sh1": "행성이 방금 사라졌다",
+    "sh2": "1초에 별 60개",
+    "sh3": "태양이 소리를 낸다"
+   }
+  },
+  "vi": {
+   "title": "6 tin vũ trụ tuần này nghe như bịa nhưng có thật",
+   "hook": "Sáu câu chuyện vũ trụ có thật trong những ngày qua: âm thanh trên Mặt Trời, sao Kim trong phòng thí nghiệm, hai tàu tới sao Thủy, bức ảnh một tỷ điểm ảnh, hệ ba sao bất khả thi và một hành tinh biến mất.",
+   "shorts": {
+    "sh1": "Một hành tinh vừa biến mất",
+    "sh2": "Sáu mươi ngôi sao mỗi giây",
+    "sh3": "Mặt Trời phát ra âm thanh"
+   }
+  },
+  "th": {
+   "title": "6 ข่าวอวกาศสัปดาห์นี้ที่ฟังเหมือนแต่งขึ้น",
+   "hook": "หกเรื่องราวอวกาศจริงจากไม่กี่วันที่ผ่านมา: เสียงบนดวงอาทิตย์ ดาวศุกร์ในห้องทดลอง ยานสองลำที่ดาวพุธ ภาพพันล้านพิกเซล ระบบดาวสามดวงที่เป็นไปไม่ได้ และดาวเคราะห์ที่หายไป",
+   "shorts": {
+    "sh1": "ดาวเคราะห์เพิ่งหายไป",
+    "sh2": "ดาวหกสิบดวงทุกวินาที",
+    "sh3": "ดวงอาทิตย์ส่งเสียง"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Six real space stories from the past two weeks, counted down from the Sun's hidden sound to a planet that slipped out of sight. Every one is verified, and each one started with something that did not fit.",
+  "tags": [
+   "space news",
+   "this week in space",
+   "TOI-2535 b",
+   "BepiColombo",
+   "Roman Space Telescope",
+   "Venus",
+   "Sun corona",
+   "astronomy",
+   "space facts"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   },
+   {
+    "label": "Star atlas book",
+    "q": "night sky star atlas"
+   }
+  ]
+ },
+ "format": "countdown",
+ "style": "box",
+ "grade": "space",
+ "outro_text": "KEEP LOOKING UP",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s13/01.jpg",
+  "headline": "PLANET GONE",
+  "highlight": "GONE",
+  "badge": "THIS WEEK",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+  "https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top",
+  "https://www.sci.news/astronomy/vanishing-transits-toi-2535b-15188.html",
+  "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+  "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury",
+  "https://le.ac.uk/news/2026/december/bepicolombo-first-two-spacecraft-mission-mercury",
+  "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+  "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+  "https://arxiv.org/pdf/2611.24533",
+  "https://popsci.com/science/rare-triple-star-system-near-earth",
+  "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+  "https://www.sci.news/space/lab-experiments-minerals-venus-watery-past-15233.html",
+  "https://www.eurekalert.org/news-releases/1152688",
+  "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A planet just vanished. Not destroyed, not swallowed. It simply stopped showing up, while a space telescope was watching. That is only one of six real space stories from the past two weeks, and every one of them sounds like science fiction. We are counting down from number six to number one. There is a sound on the Sun that no ear can hear. There is a spacecraft pair that just arrived at the smallest planet. There is a lab where rocks were cooked for sixty days. And there is a family of three stars that astronomers say should not exist. Number one is the vanishing planet. Stay for it.",
+   "queries": [
+    "Solar eclipse corona",
+    "Mercury planet",
+    "Venus planet",
+    "Carina Nebula"
+   ],
+   "vqueries": [
+    "space stars",
+    "solar eclipse",
+    "night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Number six: sound on the Sun",
+   "label": "STORY SIX",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number six. The Sun has a temperature problem, and it has puzzled scientists for about fifty years. The surface is hot, around five thousand degrees Celsius. But the thin outer atmosphere, the corona, is hundreds of times hotter, up to about three million degrees Celsius. Imagine walking away from a campfire and getting hotter with every step. That is what the Sun does. Stuff leaving the Sun should cool down. Instead, the solar wind gets far hotter, reaching a temperature of up to five point four million degrees Fahrenheit. For decades the leading explanation was magnetic waves, called Alfvén waves. They are real, and they matter. But on December eighth, a new result put another actor on stage.",
+   "queries": [
+    "Sun corona",
+    "Solar eclipse 2017 corona",
+    "Parker Solar Probe",
+    "Sun NASA"
+   ],
+   "vqueries": [
+    "sun corona",
+    "solar eclipse",
+    "sun flare"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Number six: the two-stage rocket",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The idea is that sound waves may supply energy near the surface first. Then the magnetic waves add heat and speed, and the solar wind escapes the Sun's magnetic grip. Researchers describe it as a two-stage rocket. To test it, a team led by Yeimy Rivera, at the Harvard and Smithsonian Center for Astrophysics, used the total solar eclipse of April eighth, twenty twenty-four. Eight telescopes, including one on Hawaii, followed a single stream of solar wind. Two spacecraft, Parker Solar Probe and Solar Orbiter, watched the same stream from different distances. Now the strange part. These sound waves are far too low-pitched for human hearing. Speed them up about forty-two thousand times, and you can finally hear them. Scientists still do not know exactly how fast they travel, or how quickly they hand over their energy. That is the honest open question.",
+   "queries": [
+    "Total solar eclipse",
+    "Daniel K. Inouye Solar Telescope",
+    "Solar Orbiter",
+    "Solar wind aurora"
+   ],
+   "vqueries": [
+    "total solar eclipse",
+    "sun time lapse",
+    "aurora"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Number five: Venus in a pressure cooker",
+   "label": "STORY FIVE",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number five. Venus. Its surface is hot enough to melt lead, and the air presses down almost one hundred times harder than on Earth. So how do you study what that does to rock? You build Venus in a box. At NASA's Glenn Research Center there is a chamber called GEER, the Glenn Extreme Environment Rig. It holds about eight hundred liters, and NASA calls it the most complete Venus simulator in the world. A team led by Sara Taeko Port, at the University of Texas at San Antonio, put six common minerals inside, with a mix of nine gases. Then they left them there for sixty days in a row. Two months of Venus, in a lab. The question was simple. Can rocks on Venus still remember water?",
+   "queries": [
+    "Venus planet",
+    "Venus surface Magellan",
+    "NASA Glenn Research Center",
+    "Venus atmosphere clouds"
+   ],
+   "vqueries": [
+    "venus planet",
+    "laboratory experiment",
+    "volcano lava"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hiding_Your_Reality.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Number five: what the rocks said",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what happened. A mineral called brucite, which contains water, reacted with carbon dioxide in the air and turned into magnesite, a magnesium carbonate. Hydrogen fluoride swapped places with parts of some micas, and the new fluorine-bearing micas stayed stable. Almost every sample formed sulfur compounds, which shows how hungry the Venus atmosphere is for fresh rock. And here is the careful part. Magnesite can form in other ways too, so it is not proof of an ancient ocean. It is a clue. The study suggests Venus's harsh surface may still hold chemical traces of a wetter past. Three missions are lined up to look: NASA's DAVINCI and VERITAS, and ESA's EnVision.",
+   "queries": [
+    "Venus surface rocks",
+    "Magellan Venus radar",
+    "Mineral crystal",
+    "Venus clouds"
+   ],
+   "vqueries": [
+    "venus",
+    "crystal minerals",
+    "lab rocks"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like space news explained without the hype, subscribe to Quriosa. We cover what is actually new. Because number four is a mission that took eight years to arrive, and it nearly stumbled at the last step.",
+   "queries": [
+    "Mercury planet",
+    "Spacecraft in space",
+    "Space probe"
+   ],
+   "vqueries": [
+    "space probe",
+    "stars timelapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s07",
+   "chapter": "Number four: two spacecraft at Mercury",
+   "label": "STORY FOUR",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number four. Mercury. A European and Japanese mission called BepiColombo launched on October twentieth, twenty eighteen. It is the first Mercury mission for both Europe and Japan, and only the second ever to orbit the planet. On the night of December ninth, its two orbiters separated successfully. The time was eleven forty-seven at night, Central European Time. That makes BepiColombo the first mission with two spacecraft at Mercury at once. The European orbiter is called MPO. The Japanese one is called Mio. Mio will study how the Sun shapes Mercury's strange magnetic field. MPO will map the surface and look for water ice in craters at the poles, where the Sun never shines.",
+   "queries": [
+    "Mercury planet",
+    "MESSENGER Mercury",
+    "BepiColombo",
+    "Mercury surface craters"
+   ],
+   "vqueries": [
+    "mercury planet",
+    "spacecraft orbit planet",
+    "space station orbit"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Number four: the bumpy arrival",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "It was not a smooth ride. On November twenty-first, the combined orbiters entered Mercury orbit, but a software glitch cut a thruster burn short. They ended up in a wider orbit than planned. Engineers fixed it, and on December seventh a final burn put Mio into its planned science orbit. Here is my own back-of-the-envelope math. Launched in twenty eighteen, science begins in April twenty twenty-seven. That is roughly eight and a half years from launch to the first measurement. The final orbit for MPO, between four hundred eighty and fifteen hundred kilometers up, comes in March. And there is a nice reason this matters. Mercury and Earth are the only rocky planets in our solar system with a magnetic field made in the core. Understanding Mercury may help us understand our own home.",
+   "queries": [
+    "Mercury MESSENGER image",
+    "Spacecraft engineers control room",
+    "Magnetic field Earth",
+    "Mercury planet"
+   ],
+   "vqueries": [
+    "mercury",
+    "control room",
+    "magnetic field"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Ascending_the_Vale.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Number three: a billion-pixel photo",
+   "label": "STORY THREE",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number three. A photo. NASA's new Nancy Grace Roman Space Telescope has released a billion-pixel mosaic of the Carina Nebula Complex. It shows more than two million stars across about nineteen thousand square light-years. The nebula is about seven and a half thousand light-years away. But the number that stops me is time. Roman built this picture in just nine hours. NASA says earlier telescopes would have needed more than a month for the same sharpness. Let me do some math. Two million stars in nine hours is about two hundred twenty thousand stars an hour. That is roughly sixty new stars every single second, for nine hours straight.",
+   "queries": [
+    "Carina Nebula",
+    "Carina Nebula Hubble",
+    "Nancy Grace Roman Space Telescope",
+    "Star cluster"
+   ],
+   "vqueries": [
+    "nebula",
+    "stars",
+    "telescope observatory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Floating_Cities.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Number three: twelve spikes",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Look closely at the bright stars in the image, and you will see twelve spikes around each one. They are not real. They are shadows of the struts that hold the telescope's secondary mirror. Every telescope leaves a signature like that, and now you know Roman's. Inside the picture there is a glowing bubble called Gum thirty-one, lit by young stars in a cluster named NGC thirty-three twenty-four. And in the lower right sits the Little Jewel Box Cluster. Roman is still in commissioning, which means testing. Full science operations are scheduled to begin by January first. One of its big jobs is the Galactic Plane Survey, which will map tens of billions of stars. So this beautiful image is only the warm-up.",
+   "queries": [
+    "Gum 31 Carina",
+    "NGC 3324",
+    "NGC 3293 Jewel Box",
+    "Hubble telescope mirror"
+   ],
+   "vqueries": [
+    "nebula stars",
+    "telescope mirror",
+    "galaxy"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Number two: the triple that should not exist",
+   "label": "STORY TWO",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number two. Twenty-eight light-years away, a trio of stars is breaking an astronomical rule. It has been given a Hawaiian name, Welopōʻai. It holds a small red dwarf and two white dwarfs, which are the dead cores of stars. Astronomers found it by accident. They were hunting for planets with an instrument called SPIRou, using the Canada-France-Hawaii Telescope. A star was wobbling by nearly sixteen kilometers per second, more than a thousand times too much for a planet. Something heavy was tugging on it. Follow-up work showed an unseen companion with more than half the mass of our Sun. It was a white dwarf. And that is when the puzzle began.",
+   "queries": [
+    "White dwarf star",
+    "Red dwarf star",
+    "Canada-France-Hawaii Telescope",
+    "Maunakea observatories"
+   ],
+   "vqueries": [
+    "star telescope",
+    "night sky telescope",
+    "stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Number two: why it should not exist",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A white dwarf is what is left of a star after it swells into a giant. The star that became this white dwarf was about forty percent heavier than our Sun. When it swelled, it grew to several hundred times its original size. A giant like that should wreck anything orbiting close by. Yet the small red dwarf is still there, circling every ten years or so in a calm orbit, according to the discovery paper's preprint. The system is thought to be nine to eleven billion years old. A second, more distant white dwarf orbits the pair. No similar system is known within one hundred light-years. How did the red dwarf survive? Astronomers honestly do not know yet, and they say it is a rare chance to test theories of how stars die.",
+   "queries": [
+    "White dwarf",
+    "Red giant star",
+    "Binary star system",
+    "Sirius B white dwarf"
+   ],
+   "vqueries": [
+    "stars",
+    "red giant",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Number one: the planet that vanished",
+   "label": "STORY ONE",
+   "d0": 0,
+   "d1": 0,
+   "text": "And now, number one. A planet that disappeared. Its name is TOI twenty-five thirty-five b. It is a hot Jupiter, a giant planet about the size of Jupiter, around one thousand light-years away in the constellation Corvus. It circles its star in only eight and a quarter days. Mercury needs eighty-eight. NASA's TESS satellite watched it pass in front of its star, again and again, from twenty nineteen. Each pass dims the starlight a little. That dimming is called a transit, and it is how astronomers find planets. For years, everything looked normal. Then it changed.",
+   "queries": [
+    "Hot Jupiter exoplanet",
+    "TESS satellite",
+    "Exoplanet artist",
+    "Corvus constellation"
+   ],
+   "vqueries": [
+    "planet star",
+    "exoplanet",
+    "night sky stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Number one: the missing dimming",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The transits started arriving up to six hours early or late. They grew shorter. They grew shallower. And in twenty twenty-six, they stopped completely. The planet had not been destroyed. It was still orbiting. But Earth was no longer looking at it from the right angle. The team, led by Samuel Yee and Erik Petigura at UCLA, believes an unseen neighbor planet, on a differently tilted orbit, is gravitationally pulling the hot Jupiter's orbit around, like a wobbling top. The press release calls it the first known disappearing planet. And note the careful part: that hidden neighbor has not been confirmed. They checked with a telescope at Kitt Peak in Arizona. The next transit may not come for thirty to fifty years. Perhaps sooner, if the hidden world shows itself.",
+   "queries": [
+    "Kitt Peak National Observatory",
+    "WIYN telescope",
+    "Spinning top",
+    "Exoplanet transit"
+   ],
+   "vqueries": [
+    "telescope observatory",
+    "stars night",
+    "spinning top"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "What it means",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So that is the countdown. Six: sound waves on the Sun. Five: Venus's rocks, cooked for sixty days. Four: two spacecraft reaching Mercury. Three: a billion-pixel photo made in nine hours. Two: a triple star that should not exist. One: a planet that slid out of view. Here is the connection I find fascinating. Every one of these stories started with something that did not fit. A too-hot corona. A glitchy burn. A wobbling star. A missing dip. Space science moves forward when somebody says, wait, that is not supposed to happen. If this was fun, this next video goes even further, so watch it next.",
+   "queries": [
+    "Milky Way",
+    "Night sky stars",
+    "Earth from space",
+    "Telescope"
+   ],
+   "vqueries": [
+    "milky way",
+    "earth from space",
+    "stars timelapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Planet Just Vanished",
+   "text": "A whole planet just vanished while astronomers watched. It is a giant, about a thousand light-years away, and for seven years a NASA telescope saw it pass in front of its star. Then the dips drifted by hours, got weaker, and stopped. Scientists think an unseen neighbor tugged its orbit sideways. We may not see it cross again for thirty to fifty years. And that is how a whole planet",
+   "source_segs": [
+    "s13",
+    "s14"
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "desc_line": "Hot Jupiter TOI-2535 b's transits stopped; a hidden neighbor may be why.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#exoplanet",
+    "#astronomy"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Sixty Stars Every Second",
+   "text": "One photo, two million stars, nine hours. NASA's new Roman telescope built a billion-pixel image of the Carina Nebula. Do the math and that is about sixty stars every single second. Older telescopes needed over a month. And the twelve spikes you see on bright stars? They are shadows of the mirror supports. Every telescope has a signature, and this is Roman's. That is how one photo",
+   "source_segs": [
+    "s09",
+    "s10"
+   ],
+   "music": "Floating_Cities.mp3",
+   "desc_line": "Roman's Carina Nebula mosaic holds over two million stars, made in nine hours.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#nebula"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The Sun Makes Sound",
+   "text": "The Sun is hotter in its atmosphere than on its surface, and nobody fully knows why. Now scientists think sound waves may start the heating, before magnetic waves finish it. They are far too low for human ears. Speed them up about forty-two thousand times, and you can hear them. Scientists still do not know exactly how fast they travel.  And that is why the Sun",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Sound waves may help heat the Sun's corona, a 50-year-old mystery.",
+   "hashtags": [
+    "#shorts",
+    "#sun",
+    "#space",
+    "#science"
+   ]
+  }
+ ]
+}
