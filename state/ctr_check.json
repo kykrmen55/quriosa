@@ -3,20 +3,70 @@
   "episode": "001-ocean",
   "video_id": "JYzb9cdZnIk",
   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
-  "age_h": 29,
+  "age_h": 101,
   "views": 6,
   "refreshed": false,
-  "median_views": 6,
+  "median_views": 2,
   "refresh_candidate": false
  },
  {
   "episode": "002-voyager",
   "video_id": "_2L8AOcb788",
   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
-  "age_h": 9,
+  "age_h": 81,
   "views": 5,
   "refreshed": false,
-  "median_views": 6,
+  "median_views": 2,
+  "refresh_candidate": false
+ },
+ {
+  "episode": "003-geminids",
+  "video_id": "h2FC6GHnnPk",
+  "title": "The Geminids Peak Soon (And They Come From a Rock)",
+  "age_h": 60,
+  "views": 2,
+  "refreshed": false,
+  "median_views": 2,
+  "refresh_candidate": false
+ },
+ {
+  "episode": "004-blue-sucker",
+  "video_id": "kMIZYn8SIuw",
+  "title": "Fish Alive Since the 1890s Found in a Montana River",
+  "age_h": 54,
+  "views": 5,
+  "refreshed": false,
+  "median_views": 2,
+  "refresh_candidate": false
+ },
+ {
+  "episode": "005-gorilla-ladder",
+  "video_id": "VMtvPvzwagE",
+  "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+  "age_h": 35,
+  "views": 2,
+  "refreshed": false,
+  "median_views": 2,
+  "refresh_candidate": false
+ },
+ {
+  "episode": "008-apollo17",
+  "video_id": "VxcHjDQ636Q",
+  "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+  "age_h": 13,
+  "views": 1,
+  "refreshed": false,
+  "median_views": 2,
+  "refresh_candidate": false
+ },
+ {
+  "episode": "009-winter-solstice",
+  "video_id": "jDd8oQ3BKBc",
+  "title": "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
+  "age_h": 7,
+  "views": 2,
+  "refreshed": false,
+  "median_views": 2,
   "refresh_candidate": false
  }
 ]

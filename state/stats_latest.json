@@ -1,19 +1,19 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "days": 28,
  "channel": {
-  "viewCount": "5958",
-  "subscriberCount": "10",
+  "viewCount": "6364",
+  "subscriberCount": "11",
   "hiddenSubscriberCount": false,
-  "videoCount": "18"
+  "videoCount": "24"
  },
  "videos": [
   {
    "video": "_srqfGJs84I",
-   "views": 1179,
-   "estimatedMinutesWatched": 262,
+   "views": 1267,
+   "estimatedMinutesWatched": 279,
    "averageViewDuration": 22,
-   "averageViewPercentage": 58.709999999999994,
+   "averageViewPercentage": 58.84,
    "subscribersGained": 1,
    "likes": 13,
    "shares": 0,
@@ -21,31 +21,16 @@
    "privacy": "public",
    "published": "2026-12-09T11:00:36Z",
    "duration": "PT39S",
-   "total_views": 1305
-  },
-  {
-   "video": "O9qx0-cp_cE",
-   "views": 974,
-   "estimatedMinutesWatched": 324,
-   "averageViewDuration": 32,
-   "averageViewPercentage": 88.09,
-   "subscribersGained": 2,
-   "likes": 19,
-   "shares": 0,
-   "title": "NASA Fixed Voyager 1 From 15 Billion Miles Away #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T00:00:31Z",
-   "duration": "PT37S",
-   "total_views": 1248
+   "total_views": 1366
   },
   {
    "video": "qUuQ9qKCOtE",
-   "views": 725,
-   "estimatedMinutesWatched": 186,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 64.33,
-   "subscribersGained": 2,
-   "likes": 13,
+   "views": 1174,
+   "estimatedMinutesWatched": 376,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 72.67,
+   "subscribersGained": 3,
+   "likes": 20,
    "shares": 0,
    "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive #shorts",
    "privacy": "public",
@@ -54,13 +39,28 @@
    "total_views": 1176
   },
   {
+   "video": "O9qx0-cp_cE",
+   "views": 1088,
+   "estimatedMinutesWatched": 360,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 88.47,
+   "subscribersGained": 2,
+   "likes": 21,
+   "shares": 0,
+   "title": "NASA Fixed Voyager 1 From 15 Billion Miles Away #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T00:00:31Z",
+   "duration": "PT37S",
+   "total_views": 1249
+  },
+  {
    "video": "lozmCEPc1Fc",
-   "views": 626,
-   "estimatedMinutesWatched": 108,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 52.1,
+   "views": 680,
+   "estimatedMinutesWatched": 124,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 53.44,
    "subscribersGained": 3,
-   "likes": 13,
+   "likes": 14,
    "shares": 0,
    "title": "The Anglerfish Male Literally Melts Into the Female 😳 #shorts",
    "privacy": "public",
@@ -69,11 +69,56 @@
    "total_views": 681
   },
   {
+   "video": "3fcuBH7sFvY",
+   "views": 590,
+   "estimatedMinutesWatched": 64,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 68.17,
+   "subscribersGained": 1,
+   "likes": 13,
+   "shares": 0,
+   "title": "The Strangest Shooting Stars of the Year #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T13:00:32Z",
+   "duration": "PT23S",
+   "total_views": 618
+  },
+  {
+   "video": "yLuLpzOtohc",
+   "views": 240,
+   "estimatedMinutesWatched": 24,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 78.31,
+   "subscribersGained": 1,
+   "likes": 3,
+   "shares": 0,
+   "title": "Scientists Read This Fish's Ear Stone #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T00:00:28Z",
+   "duration": "PT24S",
+   "total_views": 275
+  },
+  {
+   "video": "BFtbFrSzBQM",
+   "views": 224,
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 62.33,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "A Fish That Lives Three Times Longer Than Expected #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T02:00:21Z",
+   "duration": "PT27S",
+   "total_views": 315
+  },
+  {
    "video": "Ut7dVQDi16I",
-   "views": 7,
-   "estimatedMinutesWatched": 0,
+   "views": 9,
+   "estimatedMinutesWatched": 1,
    "averageViewDuration": 14,
-   "averageViewPercentage": 44.61,
+   "averageViewPercentage": 43.01,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -82,6 +127,21 @@
    "published": "2026-12-09T21:00:15Z",
    "duration": "PT33S",
    "total_views": 9
+  },
+  {
+   "video": "Xo7JoJDZoUc",
+   "views": 7,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 20.33,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "This Space Rock Gets Hotter Than Molten Lead #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T15:00:12Z",
+   "duration": "PT23S",
+   "total_views": 7
   },
   {
    "video": "JYzb9cdZnIk",
@@ -129,6 +189,51 @@
    "total_views": 4
   },
   {
+   "video": "EpY-YBuMs2c",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 30,
+   "averageViewPercentage": 126.08,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Gorillas Beat an Electric Barrier Together #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T12:00:29Z",
+   "duration": "PT24S",
+   "total_views": 632
+  },
+  {
+   "video": "kMIZYn8SIuw",
+   "views": 3,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 5.03,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Fish Alive Since the 1890s Found in a Montana River",
+   "privacy": "public",
+   "published": "2026-12-10T22:00:24Z",
+   "duration": "PT10M19S",
+   "total_views": 5
+  },
+  {
+   "video": "h2FC6GHnnPk",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 1.76,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Geminids Peak Soon (And They Come From a Rock)",
+   "privacy": "public",
+   "published": "2026-12-10T16:00:07Z",
+   "duration": "PT10M51S",
+   "total_views": 2
+  },
+  {
    "video": "qik_DqLWZIY",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -141,55 +246,32 @@
    "privacy": "public",
    "published": "2026-12-10T18:00:20Z",
    "duration": "PT28S",
-   "total_views": 3
+   "total_views": 5
   },
   {
-   "video": "3fcuBH7sFvY",
+   "video": "8ONEihFl3aY",
    "views": 1,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 44.74,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 40.59,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "The Strangest Shooting Stars of the Year #shorts",
+   "title": "Some Fish in Montana Were Born in the 1890s #shorts",
    "privacy": "public",
-   "published": "2026-12-10T13:00:32Z",
+   "published": "2026-12-10T20:00:09Z",
    "duration": "PT23S",
-   "total_views": 615
-  },
-  {
-   "video": "Xo7JoJDZoUc",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 4,
-   "averageViewPercentage": 21.13,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "This Space Rock Gets Hotter Than Molten Lead #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T15:00:12Z",
-   "duration": "PT23S",
-   "total_views": 7
-  },
-  {
-   "video": "h2FC6GHnnPk",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 2.23,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Geminids Peak Soon (And They Come From a Rock)",
-   "privacy": "public",
-   "published": "2026-12-10T16:00:07Z",
-   "duration": "PT10M51S",
-   "total_views": 2
+   "total_views": 1
   },
   {
    "video": "VMtvPvzwagE",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 55,
+   "averageViewPercentage": 9.3,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
    "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
    "privacy": "public",
    "published": "2026-12-11T17:00:35Z",
@@ -199,106 +281,114 @@
   {
    "video": "7U3FrHte9Tc",
    "title": "This Tomb Is Lit Once a Year #shorts",
-   "privacy": "private",
-   "published": "2026-12-11T13:21:06Z",
+   "privacy": "public",
+   "published": "2026-12-13T02:00:00Z",
    "duration": "PT25S",
-   "total_views": 0
+   "total_views": 142
   },
   {
    "video": "hM3qrDdJ9PA",
    "title": "The Shortest Day Is Not the Earliest Sunset #shorts",
-   "privacy": "private",
-   "published": "2026-12-11T13:21:04Z",
+   "privacy": "public",
+   "published": "2026-12-13T00:00:16Z",
    "duration": "PT27S",
-   "total_views": 0
+   "total_views": 546
   },
   {
    "video": "T2wLjshQMig",
    "title": "Earth Is Closest to the Sun in Winter #shorts",
-   "privacy": "private",
-   "published": "2026-12-11T13:21:01Z",
+   "privacy": "public",
+   "published": "2026-12-12T22:00:11Z",
    "duration": "PT26S",
-   "total_views": 0
+   "total_views": 53
   },
   {
    "video": "jDd8oQ3BKBc",
    "title": "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
-   "privacy": "private",
-   "published": "2026-12-11T13:20:44Z",
-   "duration": "PT8M20S",
-   "total_views": 1
-  },
-  {
-   "video": "EpY-YBuMs2c",
-   "title": "Two Gorillas Beat an Electric Barrier Together #shorts",
    "privacy": "public",
-   "published": "2026-12-11T12:00:29Z",
-   "duration": "PT24S",
-   "total_views": 465
+   "published": "2026-12-12T21:00:05Z",
+   "duration": "PT8M20S",
+   "total_views": 2
   },
   {
    "video": "w7QbOZwYtxw",
    "title": "Nobody Has Stood on the Moon Since 1972 #shorts",
-   "privacy": "private",
-   "published": "2026-12-11T11:33:54Z",
+   "privacy": "public",
+   "published": "2026-12-12T18:00:42Z",
    "duration": "PT25S",
-   "total_views": 4
-  },
-  {
-   "video": "1BwMhZKyXTE",
-   "title": "Orange Soil on the Moon Shocked Everyone #shorts",
-   "privacy": "private",
-   "published": "2026-12-11T11:33:53Z",
-   "duration": "PT25S",
-   "total_views": 3
-  },
-  {
-   "video": "HbGSgzfCpqs",
-   "title": "The Only Night Launch to the Moon #shorts",
-   "privacy": "private",
-   "published": "2026-12-11T11:33:51Z",
-   "duration": "PT28S",
-   "total_views": 2
+   "total_views": 27
   },
   {
    "video": "VxcHjDQ636Q",
    "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
-   "privacy": "private",
-   "published": "2026-12-11T11:33:39Z",
+   "privacy": "public",
+   "published": "2026-12-12T15:00:26Z",
    "duration": "PT8M21S",
    "total_views": 1
   },
   {
-   "video": "BFtbFrSzBQM",
-   "title": "A Fish That Lives Three Times Longer Than Expected #shorts",
-   "privacy": "public",
-   "published": "2026-12-11T02:00:21Z",
+   "video": "4rUG_OwKAmQ",
+   "title": "Nothing This Complex Appeared for 1,000 Years #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T14:18:18Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "wfiGfz6rBB4",
+   "title": "This Ancient Machine Predicted Eclipses #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T14:18:16Z",
    "duration": "PT27S",
-   "total_views": 304
+   "total_views": 0
   },
   {
-   "video": "yLuLpzOtohc",
-   "title": "Scientists Read This Fish's Ear Stone #shorts",
-   "privacy": "public",
-   "published": "2026-12-11T00:00:28Z",
-   "duration": "PT24S",
-   "total_views": 261
+   "video": "u5NeCjJtCXI",
+   "title": "Sponge Divers Found a 2,000-Year-Old Machine #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T14:18:12Z",
+   "duration": "PT22S",
+   "total_views": 0
   },
   {
-   "video": "kMIZYn8SIuw",
-   "title": "Fish Alive Since the 1890s Found in a Montana River",
-   "privacy": "public",
-   "published": "2026-12-10T22:00:24Z",
-   "duration": "PT10M19S",
-   "total_views": 5
+   "video": "NwTzPIkgpR4",
+   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+   "privacy": "private",
+   "published": "2026-12-12T14:17:33Z",
+   "duration": "PT10M38S",
+   "total_views": 0
   },
   {
-   "video": "8ONEihFl3aY",
-   "title": "Some Fish in Montana Were Born in the 1890s #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T20:00:09Z",
-   "duration": "PT23S",
+   "video": "hPBcMT5wR1c",
+   "title": "They Found Tiny Fossils Six Kilometers Underground #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T12:36:02Z",
+   "duration": "PT25S",
    "total_views": 1
+  },
+  {
+   "video": "HKBsIh9hTio",
+   "title": "The Rock at the Bottom Was Far Hotter Than Expected #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T12:35:59Z",
+   "duration": "PT25S",
+   "total_views": 1
+  },
+  {
+   "video": "oSbJQUe5ifs",
+   "title": "The Deepest Hole Ever Dug Is Nine Inches Wide #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T12:35:56Z",
+   "duration": "PT22S",
+   "total_views": 0
+  },
+  {
+   "video": "4dyZY5njCy4",
+   "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
+   "privacy": "private",
+   "published": "2026-12-12T12:35:04Z",
+   "duration": "PT10M23S",
+   "total_views": 0
   }
  ]
 }
