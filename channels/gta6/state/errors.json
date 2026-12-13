@@ -1,34 +1,38 @@
 [
- {
-  "time": "2026-12-12T23:04:27Z",
-  "channel": "GTA 6 Moments",
-  "episode": "clipper",
-  "step": "scan hom3r_off",
-  "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] b9abc504-086b-4a85-97bf-c6a502994064: NOT_FOUND: Requested resource not found\n",
-  "fixed": false
- },
- {
-  "time": "2026-12-13T11:00:14Z",
-  "channel": "GTA 6 Moments",
-  "episode": "clipper",
-  "step": "scan hom3r_off",
-  "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] b9abc504-086b-4a85-97bf-c6a502994064: NOT_FOUND: Requested resource not found\n",
-  "fixed": false
- },
- {
-  "time": "2026-12-13T16:36:30Z",
-  "channel": "GTA 6 Moments",
-  "episode": "clipper",
-  "step": "scan hom3r_off",
-  "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] b9abc504-086b-4a85-97bf-c6a502994064: NOT_FOUND: Requested resource not found\n",
-  "fixed": false
- },
- {
-  "time": "2026-12-13T16:36:30Z",
-  "channel": "GTA 6 Moments",
-  "episode": "clipper",
-  "step": "scan hom3r_off",
-  "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] 073c1973-c824-4260-8ef2-99fab2dc4b5c: NOT_FOUND: Requested resource not found\n",
-  "fixed": false
- }
+  {
+    "time": "2026-12-12T23:04:27Z",
+    "channel": "GTA 6 Moments",
+    "episode": "clipper",
+    "step": "scan hom3r_off",
+    "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] b9abc504-086b-4a85-97bf-c6a502994064: NOT_FOUND: Requested resource not found\n",
+    "fixed": true,
+    "fix": "VOD smazane na Kicku (NOT_FOUND) se oznaci jako hotove a uz se nezkousi znovu"
+  },
+  {
+    "time": "2026-12-13T11:00:14Z",
+    "channel": "GTA 6 Moments",
+    "episode": "clipper",
+    "step": "scan hom3r_off",
+    "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] b9abc504-086b-4a85-97bf-c6a502994064: NOT_FOUND: Requested resource not found\n",
+    "fixed": true,
+    "fix": "VOD smazane na Kicku (NOT_FOUND) se oznaci jako hotove a uz se nezkousi znovu"
+  },
+  {
+    "time": "2026-12-13T16:36:30Z",
+    "channel": "GTA 6 Moments",
+    "episode": "clipper",
+    "step": "scan hom3r_off",
+    "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] b9abc504-086b-4a85-97bf-c6a502994064: NOT_FOUND: Requested resource not found\n",
+    "fixed": true,
+    "fix": "VOD smazane na Kicku (NOT_FOUND) se oznaci jako hotove a uz se nezkousi znovu"
+  },
+  {
+    "time": "2026-12-13T16:36:30Z",
+    "channel": "GTA 6 Moments",
+    "episode": "clipper",
+    "step": "scan hom3r_off",
+    "error": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m failed: ERROR: [kick:vod] 073c1973-c824-4260-8ef2-99fab2dc4b5c: NOT_FOUND: Requested resource not found\n",
+    "fixed": true,
+    "fix": "VOD smazane na Kicku (NOT_FOUND) se oznaci jako hotove a uz se nezkousi znovu"
+  }
 ]

@@ -200,7 +200,12 @@ def scan():
                    for t, sc in broll_points(data, hours)]
             jsave(STATE / "broll.json", br[-3000:])
         except Exception as e:
-            print("  scan failed:", e); log_error(f"scan {src}", e); continue
+            print("  scan failed:", e)
+            if "NOT_FOUND" in str(e) or "HTTP Error 404" in str(e):
+                done.add(uuid)                 # VOD deleted/expired on Kick: never retry it
+                jsave(STATE / "vods_done.json", sorted(done))
+                continue
+            log_error(f"scan {src}", e); continue
         for t, s in hl:
             moments.append(dict(id=f"{uuid[:8]}-{int(t)}", src=src, vod=uuid, url=url, start=start,
                                 t=t, score=s, status="new"))
