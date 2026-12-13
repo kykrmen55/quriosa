@@ -116,5 +116,33 @@
    "sh3": "FQCGZNl-uBU"
   },
   "why": "NASA Dec 9, 2026 release: Chandra confirms tightest pair of supermassive black holes in the young universe; top space story of the day"
+ },
+ {
+  "episode": "007-disappearing-planet",
+  "date": "2026-12-13",
+  "topic": "TOI-2535 b, a hot Jupiter whose transits vanished after its orbit tilted, UCLA-led paper in ApJ Letters",
+  "category": "science",
+  "format": "mystery",
+  "title": "A Giant Planet Vanished From View. It's Still Out There",
+  "video_ids": {
+   "main": "HLP3yFfF5BA",
+   "sh1": "xgkQ0vC0s8o",
+   "sh2": "Zp-MD2z4p2M",
+   "sh3": "l6vPIQmUZd0"
+  },
+  "why": "Science story trending Dec 9-12, 2026: UCLA-led team reports TOI-2535 b's transits vanished; ScienceDaily/UCLA release and Phys.org/arXiv"
+ },
+ {
+  "episode": "008-lego-star-destroyer-record",
+  "date": "2026-12-13",
+  "topic": "Ivan Yu sets Guinness World Record for fastest Lego Star Wars 75252 Imperial Star Destroyer build, 5:01:32.62, announced Dec 10 2026",
+  "category": "records",
+  "format": "versus",
+  "title": "He Built a 4,784-Piece Star Destroyer in Five Hours",
+  "video_ids": {
+   "main": "bBTB26GLOV8",
+   "sh1": "pwINA-ugrLw"
+  },
+  "why": "Records story Dec 10-12, 2026: Guinness announced Ivan Yu's fastest Lego 75252 build; UPI and Parade/Yahoo coverage"
  }
 ]

@@ -1,6 +1,6 @@
 {
  "id": "008-lego-star-destroyer-record",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Records story Dec 10-12, 2026: Guinness announced Ivan Yu's fastest Lego 75252 build; UPI and Parade/Yahoo coverage",
  "title": "He Built a 4,784-Piece Star Destroyer in Five Hours",
@@ -216,14 +216,14 @@
  "outro_text": "BUILD IT FASTER",
  "next_videos": [
   {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  },
+  {
    "thumb": "../002-amazon-rivr-robots/thumbnail.png",
    "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
    "video_id": "PoRJVX4EYMk"
-  },
-  {
-   "thumb": "../004-terra-satellite-ends/thumbnail.png",
-   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
-   "video_id": "7PR1pABCFbM"
   }
  ],
  "thumbnail": {
@@ -259,8 +259,32 @@
     "building blocks"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Long_Road_Ahead.mp3"
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -282,8 +306,20 @@
     "toy spaceship"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    0
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s03",
@@ -305,8 +341,23 @@
     "canada landscape"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -328,8 +379,33 @@
     "clock timer"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Deep_Haze.mp3"
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14
+   ],
+   "music": "Deep_Haze.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s05",
@@ -351,8 +427,21 @@
     "building blocks"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Ether_Vox.mp3"
+   "bad": [
+    0,
+    2,
+    5
+   ],
+   "music": "Ether_Vox.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s06",
@@ -370,7 +459,19 @@
     "stopwatch"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s07",
@@ -392,8 +493,29 @@
     "tools workshop"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s08",
@@ -415,8 +537,27 @@
     "clock timer"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s09",
@@ -439,7 +580,10 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Ether_Vox.mp3"
+   "music": "Ether_Vox.mp3",
+   "bad_v": [
+    1
+   ]
   },
   {
    "id": "s10",
@@ -461,7 +605,16 @@
     "spaceship model"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+   ],
    "music": "Deep_Haze.mp3"
   },
   {
@@ -484,7 +637,17 @@
     "time lapse building"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -507,7 +670,18 @@
     "time lapse building"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
    "music": "Dark_Fog.mp3"
   },
   {
@@ -530,7 +704,21 @@
     "clock timer"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
    "music": "Ether_Vox.mp3"
   },
   {
@@ -553,7 +741,18 @@
     "stopwatch"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
    "music": "Dreams_Become_Real.mp3"
   }
  ],

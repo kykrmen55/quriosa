@@ -29,3 +29,9 @@ Připravených scénářů ve frontě: **2**
 | ne 13. 12. 16:00 | Short | Each One Outweighs Our Black Hole | https://youtu.be/YPi3DYYcGgs |
 | ne 13. 12. 18:00 | Short | They Will Merge in Two Billion Years | https://youtu.be/FQCGZNl-uBU |
 | ne 13. 12. 19:00 | Video | NASA Just Confirmed the Tightest Black Hole Pair Ever Seen | https://youtu.be/B1gFYpyOUgA |
+| po 14. 12. 14:00 | Short | A Jupiter-Sized Planet Just Vanished | https://youtu.be/xgkQ0vC0s8o |
+| po 14. 12. 16:00 | Short | Eight Days Around Its Star | https://youtu.be/Zp-MD2z4p2M |
+| po 14. 12. 17:00 | Video | A Giant Planet Vanished From View. It's Still Out There | https://youtu.be/HLP3yFfF5BA |
+| po 14. 12. 19:00 | Short | What If the Moon Were Not Tilted? | https://youtu.be/l6vPIQmUZd0 |
+| po 14. 12. 21:00 | Short | One Brick Every Four Seconds | https://youtu.be/pwINA-ugrLw |
+| po 14. 12. 23:00 | Video | He Built a 4,784-Piece Star Destroyer in Five Hours | https://youtu.be/bBTB26GLOV8 |

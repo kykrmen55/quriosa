@@ -1,6 +1,6 @@
 {
  "id": "007-disappearing-planet",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Science story trending Dec 9-12, 2026: UCLA-led team reports TOI-2535 b's transits vanished; ScienceDaily/UCLA release and Phys.org/arXiv",
  "title": "A Giant Planet Vanished From View. It's Still Out There",
@@ -216,9 +216,9 @@
  "outro_text": "WHERE DID IT GO",
  "next_videos": [
   {
-   "thumb": "../003-roman-first-images/thumbnail.png",
-   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
-   "video_id": "rY-BVYSkw14"
+   "thumb": "../004-terra-satellite-ends/thumbnail.png",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+   "video_id": "7PR1pABCFbM"
   },
   {
    "thumb": "../001-ai-dwarf-planet/thumbnail.png",
@@ -259,7 +259,20 @@
     "telescope night sky"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4,
+    5,
+    8,
+    10,
+    11,
+    12,
+    13,
+    15,
+    20,
+    21
+   ],
    "music": "Long_Road_Ahead.mp3"
   },
   {
@@ -282,7 +295,21 @@
     "night sky stars"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -305,8 +332,17 @@
     "planet orbit animation"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Deep_Haze.mp3"
+   "bad": [
+    10,
+    11,
+    12
+   ],
+   "music": "Deep_Haze.mp3",
+   "bad_v": [
+    3,
+    6,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -328,8 +364,15 @@
     "astronomer telescope"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    1
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    1,
+    5,
+    8
+   ]
   },
   {
    "id": "s05",
@@ -351,8 +394,23 @@
     "clock time lapse"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Ether_Vox.mp3"
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    13,
+    14
+   ],
+   "music": "Ether_Vox.mp3",
+   "bad_v": [
+    5,
+    8
+   ]
   },
   {
    "id": "s06",
@@ -370,7 +428,14 @@
     "stars night sky"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -392,8 +457,25 @@
     "spinning ring"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    1,
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s08",
@@ -416,7 +498,11 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    1,
+    4
+   ]
   },
   {
    "id": "s09",
@@ -439,7 +525,14 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Ether_Vox.mp3"
+   "music": "Ether_Vox.mp3",
+   "bad_v": [
+    0,
+    1,
+    4,
+    7,
+    9
+   ]
   },
   {
    "id": "s10",
@@ -462,7 +555,10 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s11",

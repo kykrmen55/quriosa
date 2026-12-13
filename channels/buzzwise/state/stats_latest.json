@@ -1,11 +1,11 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "days": 28,
  "channel": {
-  "viewCount": "836",
-  "subscriberCount": "2",
+  "viewCount": "1080",
+  "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "14"
+  "videoCount": "17"
  },
  "videos": [
   {
@@ -66,7 +66,7 @@
    "privacy": "public",
    "published": "2026-12-11T12:00:27Z",
    "duration": "PT25S",
-   "total_views": 338
+   "total_views": 345
   },
   {
    "video": "UIcqJVk1Xgc",
@@ -81,7 +81,7 @@
    "privacy": "public",
    "published": "2026-12-11T14:00:05Z",
    "duration": "PT26S",
-   "total_views": 112
+   "total_views": 118
   },
   {
    "video": "0r0gsJ2nXZM",
@@ -111,7 +111,63 @@
    "privacy": "public",
    "published": "2026-12-11T19:00:27Z",
    "duration": "PT29S",
-   "total_views": 193
+   "total_views": 202
+  },
+  {
+   "video": "M0D0K0DNgEI",
+   "title": "A Navigation Camera Took This Photo #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T02:00:00Z",
+   "duration": "PT29S",
+   "total_views": 279
+  },
+  {
+   "video": "EYCuyg1sdOY",
+   "title": "They Photographed the Spacecraft Itself #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T00:00:39Z",
+   "duration": "PT29S",
+   "total_views": 598
+  },
+  {
+   "video": "FQCGZNl-uBU",
+   "title": "They Will Merge in Two Billion Years #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T22:18:02Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "YPi3DYYcGgs",
+   "title": "Each One Outweighs Our Black Hole #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T22:18:00Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "9wzqcs6ynWo",
+   "title": "Two Black Holes, One Cosmic Lens #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T22:17:58Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "B1gFYpyOUgA",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "privacy": "private",
+   "published": "2026-12-12T22:17:47Z",
+   "duration": "PT9M5S",
+   "total_views": 0
+  },
+  {
+   "video": "dmN35buHQVg",
+   "title": "Earth Seen in Heat, Not Light #shorts",
+   "privacy": "public",
+   "published": "2026-12-12T22:00:07Z",
+   "duration": "PT29S",
+   "total_views": 1
   },
   {
    "video": "WMkNP-5hUQg",
@@ -119,7 +175,7 @@
    "privacy": "public",
    "published": "2026-12-12T21:00:23Z",
    "duration": "PT8M41S",
-   "total_views": 0
+   "total_views": 11
   },
   {
    "video": "amukTVGH13U",
@@ -127,7 +183,7 @@
    "privacy": "public",
    "published": "2026-12-12T18:00:07Z",
    "duration": "PT26S",
-   "total_views": 36
+   "total_views": 229
   },
   {
    "video": "As81ueX4ORo",
@@ -135,7 +191,7 @@
    "privacy": "public",
    "published": "2026-12-12T16:00:28Z",
    "duration": "PT28S",
-   "total_views": 6
+   "total_views": 18
   },
   {
    "video": "7PR1pABCFbM",
@@ -151,31 +207,7 @@
    "privacy": "public",
    "published": "2026-12-12T13:00:19Z",
    "duration": "PT26S",
-   "total_views": 236
-  },
-  {
-   "video": "M0D0K0DNgEI",
-   "title": "A Navigation Camera Took This Photo #shorts",
-   "privacy": "private",
-   "published": "2026-12-12T10:57:00Z",
-   "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "EYCuyg1sdOY",
-   "title": "They Photographed the Spacecraft Itself #shorts",
-   "privacy": "private",
-   "published": "2026-12-12T10:56:58Z",
-   "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "dmN35buHQVg",
-   "title": "Earth Seen in Heat, Not Light #shorts",
-   "privacy": "private",
-   "published": "2026-12-12T10:56:55Z",
-   "duration": "PT29S",
-   "total_views": 0
+   "total_views": 287
   },
   {
    "video": "X8VRATv8qFQ",
