@@ -1,0 +1,613 @@
+{
+ "id": "010-balloon-house-flight",
+ "status": "ready",
+ "news": true,
+ "why": "Viral story Dec 11-12, 2026: Up-style house lifted by 600+ helium balloons near Temecula, record attempt ended after ~8 h; Futurism, IBTimes UK, Patch, Yahoo/AOL coverage",
+ "title": "How 600 Balloons Lifted a House Into the Sky",
+ "title_options": [
+  "How 600 Balloons Lifted a House Into the Sky",
+  "The Up House Flew. Here's Why It Came Down",
+  "Why a Balloon House Can't Be Steered"
+ ],
+ "topic": "Jonathan Trappe's Up-style balloon house flight near Temecula, California on December 11, 2026, about 600 helium balloons, record attempt ended after ~8 hours",
+ "category": "weird",
+ "loc": {
+  "cs": {
+   "title": "Jak 600 balonků zvedlo dům do vzduchu",
+   "hook": "Dne 11. prosince 2026 se u Temeculy v Kalifornii zvedl dům na více než 600 heliových balonech. Rekord nepadl a let skončil po zhruba osmi hodinách. Jak to celé funguje?",
+   "shorts": {
+    "sh1": "Šest set balonů zvedlo dům",
+    "sh2": "Desetkrát víc balonů než jeho rekord",
+    "sh3": "Domek s balony nejde řídit"
+   }
+  },
+  "sk": {
+   "title": "Ako 600 balónov zodvihlo dom do vzduchu",
+   "hook": "Dňa 11. decembra 2026 sa pri Temecule v Kalifornii zdvihol dom na viac ako 600 héliových balónoch. Rekord nepadol a let skončil po približne ôsmich hodinách. Ako to funguje?",
+   "shorts": {
+    "sh1": "Šesťsto balónov zodvihlo dom",
+    "sh2": "Desaťkrát viac balónov ako jeho rekord",
+    "sh3": "Balónový dom sa riadiť nedá"
+   }
+  },
+  "pl": {
+   "title": "Jak 600 balonów uniosło dom w powietrze",
+   "hook": "11 grudnia 2026 dom unosił się nad Temeculą w Kalifornii na ponad 600 balonach z helem. Rekord nie padł, a lot zakończył się po około ośmiu godzinach. Jak to działa?",
+   "shorts": {
+    "sh1": "Sześćset balonów uniosło dom",
+    "sh2": "Dziesięć razy więcej balonów niż w rekordzie",
+    "sh3": "Domu na balonach nie da się sterować"
+   }
+  },
+  "de": {
+   "title": "Wie 600 Ballons ein Haus in die Luft hoben",
+   "hook": "Am 11. Dezember 2026 hob bei Temecula in Kalifornien ein Haus an mehr als 600 Heliumballons ab. Der Rekord blieb bestehen, der Flug endete nach etwa acht Stunden. Wie funktioniert das?",
+   "shorts": {
+    "sh1": "Sechshundert Ballons hoben ein Haus",
+    "sh2": "Zehnmal mehr Ballons als sein Rekord",
+    "sh3": "Ein Ballonhaus lässt sich nicht lenken"
+   }
+  },
+  "fr": {
+   "title": "Comment 600 ballons ont soulevé une maison",
+   "hook": "Le 11 décembre 2026, une maison s'est élevée près de Temecula, en Californie, portée par plus de 600 ballons à l'hélium. Le record n'est pas tombé et le vol a duré environ huit heures. Comment ça marche ?",
+   "shorts": {
+    "sh1": "Six cents ballons ont soulevé une maison",
+    "sh2": "Dix fois plus de ballons que son record",
+    "sh3": "On ne peut pas piloter une maison-ballon"
+   }
+  },
+  "es": {
+   "title": "Cómo 600 globos levantaron una casa",
+   "hook": "El 11 de diciembre de 2026, una casa despegó cerca de Temecula, California, con más de 600 globos de helio. El récord no cayó y el vuelo terminó tras unas ocho horas. ¿Cómo funciona?",
+   "shorts": {
+    "sh1": "Seiscientos globos levantaron una casa",
+    "sh2": "Diez veces más globos que su récord",
+    "sh3": "Una casa con globos no se puede dirigir"
+   }
+  },
+  "pt": {
+   "title": "Como 600 balões ergueram uma casa",
+   "hook": "Em 11 de dezembro de 2026, uma casa decolou perto de Temecula, na Califórnia, com mais de 600 balões de hélio. O recorde não caiu e o voo terminou após cerca de oito horas. Como isso funciona?",
+   "shorts": {
+    "sh1": "Seiscentos balões levantaram uma casa",
+    "sh2": "Dez vezes mais balões que o recorde dele",
+    "sh3": "Não dá para guiar uma casa de balões"
+   }
+  },
+  "it": {
+   "title": "Come 600 palloncini hanno sollevato una casa",
+   "hook": "L'11 dicembre 2026 una casa si è sollevata vicino a Temecula, in California, con oltre 600 palloncini di elio. Il record non è caduto e il volo è finito dopo circa otto ore. Come funziona?",
+   "shorts": {
+    "sh1": "Seicento palloncini hanno sollevato una casa",
+    "sh2": "Dieci volte più palloncini del suo record",
+    "sh3": "Una casa di palloncini non si guida"
+   }
+  },
+  "nl": {
+   "title": "Hoe 600 ballonnen een huis optilden",
+   "hook": "Op 11 december 2026 steeg bij Temecula in Californië een huis op aan meer dan 600 heliumballonnen. Het record bleef staan en de vlucht eindigde na ongeveer acht uur. Hoe werkt het?",
+   "shorts": {
+    "sh1": "Zeshonderd ballonnen tilden een huis op",
+    "sh2": "Tien keer meer ballonnen dan zijn record",
+    "sh3": "Een ballonhuis kun je niet sturen"
+   }
+  },
+  "sv": {
+   "title": "Så lyfte 600 ballonger ett hus",
+   "hook": "Den 11 december 2026 lyfte ett hus nära Temecula i Kalifornien med över 600 heliumballonger. Rekordet föll inte och flygningen tog slut efter ungefär åtta timmar. Hur funkar det?",
+   "shorts": {
+    "sh1": "Sexhundra ballonger lyfte ett hus",
+    "sh2": "Tio gånger fler ballonger än hans rekord",
+    "sh3": "Ett ballonghus går inte att styra"
+   }
+  },
+  "tr": {
+   "title": "600 balon bir evi nasıl havaya kaldırdı",
+   "hook": "11 Aralık 2026'da Kaliforniya'nın Temecula yakınlarında bir ev, 600'den fazla helyum balonuyla havalandı. Rekor kırılmadı ve uçuş yaklaşık sekiz saat sonra bitti. Bu nasıl çalışıyor?",
+   "shorts": {
+    "sh1": "Altı yüz balon bir evi kaldırdı",
+    "sh2": "Rekorundan on kat fazla balon",
+    "sh3": "Balonlu ev yönlendirilemez"
+   }
+  },
+  "ru": {
+   "title": "Как 600 шаров подняли дом в воздух",
+   "hook": "11 декабря 2026 года возле Темекулы в Калифорнии дом поднялся на более чем 600 гелиевых шарах. Рекорд не побит, полёт закончился примерно через восемь часов. Как это работает?",
+   "shorts": {
+    "sh1": "Шестьсот шаров подняли дом",
+    "sh2": "В десять раз больше шаров, чем в рекорде",
+    "sh3": "Дом на шарах нельзя направлять"
+   }
+  },
+  "uk": {
+   "title": "Як 600 кульок підняли будинок у повітря",
+   "hook": "11 грудня 2026 року біля Темекули в Каліфорнії будинок піднявся на понад 600 гелієвих кульках. Рекорд не побито, політ тривав близько восьми годин. Як це працює?",
+   "shorts": {
+    "sh1": "Шістсот кульок підняли будинок",
+    "sh2": "У десять разів більше кульок, ніж у рекорді",
+    "sh3": "Будинком на кульках не покерувати"
+   }
+  },
+  "ar": {
+   "title": "كيف رفعت 600 بالونة منزلًا في الهواء",
+   "hook": "في 11 ديسمبر 2026 ارتفع منزل قرب تيميكولا في كاليفورنيا بأكثر من 600 بالون هيليوم. لم يُكسر الرقم القياسي وانتهت الرحلة بعد نحو ثماني ساعات. كيف يعمل ذلك؟",
+   "shorts": {
+    "sh1": "ستمئة بالون رفعت منزلًا",
+    "sh2": "عشرة أضعاف بالونات رقمه القياسي",
+    "sh3": "لا يمكن توجيه منزل البالونات"
+   }
+  },
+  "hi": {
+   "title": "600 गुब्बारों ने घर को कैसे उठाया",
+   "hook": "11 दिसंबर 2026 को कैलिफ़ोर्निया के टेमेकुला के पास एक घर 600 से ज़्यादा हीलियम गुब्बारों से उड़ा। रिकॉर्ड नहीं टूटा और उड़ान लगभग आठ घंटे में खत्म हुई। यह कैसे काम करता है?",
+   "shorts": {
+    "sh1": "छह सौ गुब्बारों ने घर उठाया",
+    "sh2": "रिकॉर्ड से दस गुना ज़्यादा गुब्बारे",
+    "sh3": "गुब्बारों वाला घर मोड़ा नहीं जा सकता"
+   }
+  },
+  "id": {
+   "title": "Bagaimana 600 balon mengangkat sebuah rumah",
+   "hook": "Pada 11 Desember 2026, sebuah rumah terangkat dekat Temecula, California, oleh lebih dari 600 balon helium. Rekor tidak pecah dan penerbangan berakhir setelah sekitar delapan jam. Bagaimana cara kerjanya?",
+   "shorts": {
+    "sh1": "Enam ratus balon mengangkat rumah",
+    "sh2": "Sepuluh kali lebih banyak balon dari rekornya",
+    "sh3": "Rumah balon tak bisa dikemudikan"
+   }
+  },
+  "ja": {
+   "title": "600個の風船が家を持ち上げた仕組み",
+   "hook": "2026年12月11日、カリフォルニア州テメキュラ近郊で、600個以上のヘリウム風船が家を空に持ち上げました。記録は破れず、飛行は約8時間で終わりました。その仕組みを解説します。",
+   "shorts": {
+    "sh1": "600個の風船が家を持ち上げた",
+    "sh2": "記録の約10倍の風船",
+    "sh3": "風船の家は操縦できない"
+   }
+  },
+  "ko": {
+   "title": "풍선 600개는 어떻게 집을 띄웠을까",
+   "hook": "2026년 12월 11일 캘리포니아 테메큘라 근처에서 집이 600개가 넘는 헬륨 풍선에 매달려 떠올랐습니다. 기록은 깨지지 않았고 비행은 약 여덟 시간 만에 끝났습니다. 어떻게 가능할까요?",
+   "shorts": {
+    "sh1": "풍선 600개가 집을 띄웠다",
+    "sh2": "기록보다 열 배 많은 풍선",
+    "sh3": "풍선 집은 조종할 수 없다"
+   }
+  },
+  "vi": {
+   "title": "600 quả bóng đã nâng một ngôi nhà lên trời thế nào",
+   "hook": "Ngày 11/12/2026, một ngôi nhà bay lên gần Temecula, California, nhờ hơn 600 quả bóng heli. Kỷ lục không bị phá và chuyến bay kết thúc sau khoảng tám giờ. Nó hoạt động ra sao?",
+   "shorts": {
+    "sh1": "600 quả bóng nâng một ngôi nhà",
+    "sh2": "Nhiều bóng gấp mười lần kỷ lục của ông",
+    "sh3": "Không thể lái một ngôi nhà bóng bay"
+   }
+  },
+  "th": {
+   "title": "บอลลูน 600 ลูกยกบ้านขึ้นฟ้าได้อย่างไร",
+   "hook": "วันที่ 11 ธันวาคม 2026 บ้านหลังหนึ่งลอยขึ้นใกล้เมืองเทเมคูลา แคลิฟอร์เนีย ด้วยบอลลูนฮีเลียมกว่า 600 ลูก สถิติไม่ถูกทำลายและเที่ยวบินจบหลังประมาณแปดชั่วโมง มันทำงานอย่างไร",
+   "shorts": {
+    "sh1": "บอลลูนหกร้อยลูกยกบ้านขึ้นฟ้า",
+    "sh2": "บอลลูนมากกว่าสถิติเดิมสิบเท่า",
+    "sh3": "บ้านบอลลูนบังคับทิศทางไม่ได้"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 11, 2026, an Up-style house flew near Temecula, California on more than 600 helium balloons in a world record attempt. It landed after about eight hours. Here is how it works, step by step.",
+  "tags": [
+   "Up house",
+   "balloon house",
+   "Jonathan Trappe",
+   "helium balloons",
+   "world record attempt",
+   "Temecula",
+   "viral news",
+   "weird news",
+   "how it works",
+   "cluster ballooning"
+  ],
+  "playlist": "Viral & Weird",
+  "affiliate": []
+ },
+ "format": "how-it-works",
+ "style": "punch",
+ "grade": "neutral",
+ "outro_text": "UP, UP AND AWAY",
+ "next_videos": [
+  {
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
+  },
+  {
+   "thumb": "../004-terra-satellite-ends/thumbnail.png",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+   "video_id": "7PR1pABCFbM"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "A HOUSE ON BALLOONS",
+  "highlight": "BALLOONS",
+  "badge": "REAL",
+  "side": "left"
+ },
+ "sources": [
+  "https://futurism.com/advanced-transport/house-launches-into-california-skies-carried-by-600-balloons",
+  "https://www.ibtimes.co.uk/real-life-house-guinness-record-attempt-1838255",
+  "https://patch.com/california/temecula/real-life-flying-house-soars-over-temecula-world-record-attempt",
+  "https://www.aol.com/articles/recreation-house-tethered-balloons-takes-044411000.html"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December eleventh, 2026, a house lifted off the ground near Temecula, California, and floated away on more than six hundred helium balloons. It looked like a scene from Pixar's Up, and it carried real people, led by veteran balloon pilot Jonathan Trappe. The goal was to beat a world record for the longest helium balloon flight. It landed after about eight hours, and the record stayed. So how does a house fly on party balloons, and why did the flight end early? We will go step by step, and the last step is the one that matters most.",
+   "queries": [
+    "balloons sky",
+    "Up house balloons",
+    "helium balloons",
+    "Temecula California"
+   ],
+   "vqueries": [
+    "balloons flying",
+    "colorful balloons sky",
+    "house exterior"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What happened",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what is confirmed. On December eleventh, the house-shaped craft lifted off from the Temecula area in Southern California. Pilot Jonathan Trappe was in charge, with YouTuber Michelle Khare and balloon pilot Benni Eimers reported aboard. The plan was to fly east toward Arizona. Coverage from Futurism, the International Business Times and others describes more than six hundred balloons, although counts in reports range from about six hundred to six hundred and nine. So treat six hundred as a round number. The sky was the stage, and the record was the target.",
+   "queries": [
+    "Temecula California",
+    "balloons house",
+    "California desert",
+    "hot air balloon"
+   ],
+   "vqueries": [
+    "balloons flying",
+    "california landscape",
+    "desert landscape"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The record to beat",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What record were they chasing? Trappe's own. Guinness World Records lists his longest helium balloon flight at thirteen hours, thirty-six minutes and fifty-seven seconds, set in twenty ten. That flight used fifty-seven balloons. Do the division and this week's craft carried about ten times as many. Why so many more? Because this time, the payload was an entire house, not just a pilot in a chair. The challenge shifted from simply floating to lifting something big enough to feel like a home, and then to staying aloft overnight, for more than thirteen hours.",
+   "queries": [
+    "world record trophy",
+    "Guinness World Records",
+    "stopwatch",
+    "balloon cluster"
+   ],
+   "vqueries": [
+    "stopwatch",
+    "balloons flying",
+    "clock time"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Step one: helium lift",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step one is the physics. Helium is lighter than air, so a balloon filled with it floats, the way a cork floats in water. A good rule of thumb is that one cubic meter of helium lifts roughly one kilogram, which is about two point two pounds. So, by my math, lifting a one-ton craft takes around a thousand cubic meters of helium. That is nearly half an Olympic swimming pool of gas. Spread it across hundreds of balloons and you get a floating house. This is a rough estimate, since the real craft's weight was not published in the reports I found.",
+   "queries": [
+    "helium balloon",
+    "Olympic swimming pool",
+    "gas tank",
+    "balloon filling"
+   ],
+   "vqueries": [
+    "balloons flying",
+    "swimming pool",
+    "helium balloon"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Step two: why a cluster",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step two is why you use hundreds of balloons instead of one giant one. With a cluster, the lift is shared. If a single balloon pops, the others still carry the load, and the craft sinks only a little. One huge balloon fails all at once. Clusters are also easier to build and to repair on the ground. The trade-off is complexity. Hundreds of balloons means hundreds of tie points, hundreds of possible leaks, and a lot of rope. That is why Trappe, known for cluster ballooning, treats the rigging as seriously as the balloons themselves.",
+   "queries": [
+    "balloon cluster",
+    "rope knots",
+    "balloons sky",
+    "pilot cockpit"
+   ],
+   "vqueries": [
+    "balloons flying",
+    "rope",
+    "colorful balloons sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Is it a real house?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A fair question is whether this was a real house. Reports describe a house-shaped craft inspired by Up, built for flying, and I could not find its published weight. Here is why that matters. An ordinary wooden family home weighs tens of tons. At roughly one kilogram of lift per cubic meter of helium, my rough estimate is that lifting even twenty tons would take twenty thousand cubic meters of gas, about eight Olympic swimming pools. Six hundred party-style balloons could never hold that. So the craft had to be a lightweight shell. The picture is a house. The engineering is closer to a very light, very carefully weighed cabin.",
+   "queries": [
+    "wooden house",
+    "house construction",
+    "lightweight frame",
+    "swimming pool"
+   ],
+   "vqueries": [
+    "house exterior",
+    "construction site",
+    "swimming pool"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you want to see how things work, subscribe. A new explainer is here every day.",
+   "queries": [
+    "balloons sky",
+    "clouds sky"
+   ],
+   "vqueries": [
+    "clouds sky"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Step three: steering",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step three surprises most people: you cannot steer a balloon. There is no rudder and no engine in the usual sense. What a pilot controls is height. Wind often blows in different directions at different altitudes, so the pilot rises or sinks until the wind carries the craft where it should go. That is the logic of a plan to travel east toward Arizona. To rise, a pilot drops ballast, which is weight like sand or water. To sink, the pilot lets gas out. Every adjustment spends a limited supply, which is why long flights are a careful game of saving.",
+   "queries": [
+    "wind weather map",
+    "sandbags ballast",
+    "clouds layers",
+    "balloon basket"
+   ],
+   "vqueries": [
+    "clouds timelapse",
+    "wind sky",
+    "balloons flying"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Step four: staying up",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step four is staying up for hours. Helium slowly seeps out through the rubber and fabric, so a balloon loses lift as time passes. Sunshine heats the gas and makes it lift more, and when the sun goes down the gas cools and the craft sinks. So a flight meant to last thirteen hours has to cross dusk and the night, when the pilot must manage ballast with the least margin. That is one reason this record has stood since twenty ten. Time aloft is not about big balloons. It is about careful budgeting of lift hour after hour.",
+   "queries": [
+    "sunset sky",
+    "night sky balloon",
+    "clouds dusk",
+    "gas pressure"
+   ],
+   "vqueries": [
+    "sunset sky",
+    "night sky stars",
+    "clouds sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "What went wrong",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what happened on December eleventh? The flight ended early. Reports say the house landed shortly before sunset near Desert Mirage High School in Thermal, California, after approximately eight hours, in what some outlets call an emergency or unplanned landing. It did not reach Arizona. Sources disagree on how far it traveled, with figures from about eighty-two to one hundred and thirty-two miles, so I will not give you one number. I also could not find a confirmed cause in the reports. Anyone who tells you exactly why is guessing. What is clear is the clock stopped before the record.",
+   "queries": [
+    "Thermal California",
+    "desert landscape",
+    "school building",
+    "balloons landing"
+   ],
+   "vqueries": [
+    "desert landscape",
+    "balloons flying",
+    "sunset desert"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The numbers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us put numbers on the shortfall. The record is thirteen hours, thirty-six minutes and fifty-seven seconds. Eight hours is about fifty-nine percent of that. So the flight was roughly five and a half hours short. That is still a long time for a house to hang in the sky. Consider that a regular commercial flight from Los Angeles to Phoenix takes about one hour. This craft stayed up for roughly eight times that long, and went nowhere near as fast. Failing a record is not the same as failing a flight, and the flight did what balloons do best: it floated for hours.",
+   "queries": [
+    "Los Angeles skyline",
+    "Phoenix Arizona",
+    "airplane wing sky",
+    "clock hours"
+   ],
+   "vqueries": [
+    "airplane sky",
+    "city skyline",
+    "clock ticking"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Why it went viral",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why did this go viral? Because everyone knows the picture. Pixar's Up came out in two thousand nine, and a small house under a rainbow of balloons has been a symbol of adventure ever since. Headlines quoted the joke Pixar, I know it's you. The flight was also reported as an effort to benefit St. Jude Children's Research Hospital. I could only confirm that from the coverage, not from an organizer statement. The mix of a famous image, a real pilot and a world record attempt is almost perfect for sharing, even when the record attempt does not succeed.",
+   "queries": [
+    "Pixar Up house",
+    "colorful balloons",
+    "children hospital",
+    "social media phone"
+   ],
+   "vqueries": [
+    "colorful balloons sky",
+    "balloons flying",
+    "phone social media"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What this means for you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean for you? Mostly, it is a lesson in how much we misjudge the sky. Weather, wind and temperature decide a balloon flight, not courage. It is also a reminder that records are hard because the margin is thin: one leak, one cold evening, one change in wind. And please do not try this at home. Cluster ballooning needs training, permits and air traffic coordination. If you want to experience something similar, a commercial hot air balloon ride is a controlled version of the same physics. The Up house is a spectacle, not a travel plan.",
+   "queries": [
+    "hot air balloon ride",
+    "weather forecast",
+    "air traffic control",
+    "balloon pilot"
+   ],
+   "vqueries": [
+    "hot air balloon",
+    "clouds sky",
+    "weather map"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What to watch next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the summary. Helium gives lift. Clusters share the risk. Pilots steer by choosing altitude. Staying up takes careful budgeting of gas and ballast. And on December eleventh, the craft came down after about eight hours, short of Trappe's thirteen hour record. What to watch next: whether another attempt follows, and whether the organizers publish the flight data and the reason for the landing. Until then, the honest answer is that we know how it floats, and only partly why it came down. If you want another story from this week, watch this next.",
+   "queries": [
+    "balloons sunset",
+    "balloon horizon",
+    "clouds sky",
+    "map route"
+   ],
+   "vqueries": [
+    "balloons flying",
+    "sunset sky",
+    "clouds timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Six Hundred Balloons Lifted a House",
+   "text": "A house flew over California on more than six hundred balloons. On December eleventh, pilot Jonathan Trappe lifted off near Temecula, aiming for Arizona. The craft landed after about eight hours, short of Trappe's own record of thirteen hours, thirty-six minutes and fifty-seven seconds. The record stood, and the reason the flight ended early is still",
+   "source_segs": [
+    "s01",
+    "s10"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "A balloon house flew over California.",
+   "hashtags": [
+    "#shorts",
+    "#viral",
+    "#balloons",
+    "#record"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Ten Times More Balloons Than His Record",
+   "text": "His record used fifty-seven balloons. This house used about six hundred. Do the division and that is roughly ten times as many. Guinness lists Jonathan Trappe's twenty ten flight at thirteen hours, thirty-six minutes. The new flight ended after about eight hours, which is fifty-nine percent of the time, by my math. More balloons did not mean more time, and the lesson from that is",
+   "source_segs": [
+    "s03",
+    "s11"
+   ],
+   "music": "Ether_Vox.mp3",
+   "desc_line": "Why more balloons did not beat the record.",
+   "hashtags": [
+    "#shorts",
+    "#math",
+    "#balloons",
+    "#guinness"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Nobody Can Steer a Balloon House",
+   "text": "A balloon house has no steering wheel. A pilot cannot turn it. Winds blow in different directions at different heights, so the pilot goes up or down to find the one that goes the right way. To rise, they drop ballast, and to sink, they let gas out. Each move spends a limited supply. That is the reason that steering a balloon is really about",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "How a balloon pilot picks a direction.",
+   "hashtags": [
+    "#shorts",
+    "#science",
+    "#balloons",
+    "#physics"
+   ]
+  }
+ ]
+}
