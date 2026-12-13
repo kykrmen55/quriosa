@@ -1,0 +1,701 @@
+{
+ "id": "019-gold-cube",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen money-history what-if in a new angle (not yet covered), strong 'one cube' visual hook; facts only, no financial advice; fills queue.",
+ "title": "What If All the Gold Ever Mined Were in One Place?",
+ "title_options": [
+  "What If All the Gold Ever Mined Were in One Place?",
+  "All the Gold on Earth Fits in One Cube (Here's the Math)",
+  "The Gold Cube: Every Ounce Ever Mined, in One Place"
+ ],
+ "topic": "What-if: all gold ever mined melted into one cube - size, weight, who holds it, Fort Knox book value, mining, and the star-collision origin of gold",
+ "category": "money history",
+ "loc": {
+  "cs": {
+   "title": "Co kdyby všechno vytěžené zlato leželo na jednom místě?",
+   "hook": "Všechno zlato, které lidé kdy vytěžili, by se vešlo do jediné krychle o hraně asi 22 metrů. Je menší, než čekáš, a odkud zlato pochází, je ještě divnější.",
+   "shorts": {
+    "sh1": "Všechno zlato světa se vejde do krychle",
+    "sh2": "Zlato z Fort Knoxu stojí 42 dolarů za unci",
+    "sh3": "Zlato se zrodilo v mrtvých hvězdách"
+   }
+  },
+  "sk": {
+   "title": "Čo ak by všetko vyťažené zlato ležalo na jednom mieste?",
+   "hook": "Všetko zlato, ktoré ľudia kedy vyťažili, by sa zmestilo do jednej kocky s hranou asi 22 metrov. Je menšia, než čakáš, a pôvod zlata je ešte zvláštnejší.",
+   "shorts": {
+    "sh1": "Všetko zlato sveta sa zmestí do kocky",
+    "sh2": "Zlato z Fort Knoxu stojí 42 dolárov za uncu",
+    "sh3": "Zlato sa zrodilo v mŕtvych hviezdach"
+   }
+  },
+  "pl": {
+   "title": "Co gdyby całe wydobyte złoto leżało w jednym miejscu?",
+   "hook": "Całe złoto wydobyte kiedykolwiek przez ludzi zmieściłoby się w jednej kostce o boku około 22 metrów. Jest mniejsza, niż myślisz, a skąd pochodzi złoto, jest jeszcze dziwniejsze.",
+   "shorts": {
+    "sh1": "Całe złoto świata mieści się w sześcianie",
+    "sh2": "Złoto z Fort Knox kosztuje 42 dolary za uncję",
+    "sh3": "Złoto narodziło się w martwych gwiazdach"
+   }
+  },
+  "de": {
+   "title": "Was wäre, wenn alles je geförderte Gold an einem Ort läge?",
+   "hook": "Alles Gold, das Menschen je gefördert haben, passt in einen einzigen Würfel mit rund 22 Metern Kantenlänge. Er ist kleiner als gedacht, und die Herkunft des Goldes ist noch seltsamer.",
+   "shorts": {
+    "sh1": "Alles Gold der Welt passt in einen Würfel",
+    "sh2": "Gold in Fort Knox kostet 42 Dollar pro Unze",
+    "sh3": "Gold entstand in toten Sternen"
+   }
+  },
+  "fr": {
+   "title": "Et si tout l'or jamais extrait était au même endroit ?",
+   "hook": "Tout l'or extrait par l'humanité tiendrait dans un seul cube d'environ 22 mètres de côté. Il est plus petit qu'on le croit, et l'origine de l'or est encore plus étrange.",
+   "shorts": {
+    "sh1": "Tout l'or du monde tient dans un cube",
+    "sh2": "L'or de Fort Knox vaut 42 dollars l'once",
+    "sh3": "L'or est né dans des étoiles mortes"
+   }
+  },
+  "es": {
+   "title": "¿Y si todo el oro extraído estuviera en un solo lugar?",
+   "hook": "Todo el oro que la humanidad ha extraído cabría en un solo cubo de unos 22 metros de lado. Es más pequeño de lo que crees, y el origen del oro es aún más extraño.",
+   "shorts": {
+    "sh1": "Todo el oro del mundo cabe en un cubo",
+    "sh2": "El oro de Fort Knox cuesta 42 dólares la onza",
+    "sh3": "El oro nació en estrellas muertas"
+   }
+  },
+  "pt": {
+   "title": "E se todo o ouro já extraído estivesse num só lugar?",
+   "hook": "Todo o ouro que a humanidade já extraiu caberia num único cubo de cerca de 22 metros de lado. É menor do que você pensa, e a origem do ouro é ainda mais estranha.",
+   "shorts": {
+    "sh1": "Todo o ouro do mundo cabe num cubo",
+    "sh2": "O ouro de Fort Knox custa 42 dólares a onça",
+    "sh3": "O ouro nasceu em estrelas mortas"
+   }
+  },
+  "it": {
+   "title": "E se tutto l'oro mai estratto fosse in un solo posto?",
+   "hook": "Tutto l'oro che l'umanità ha estratto entrerebbe in un unico cubo di circa 22 metri di lato. È più piccolo di quanto pensi, e l'origine dell'oro è ancora più strana.",
+   "shorts": {
+    "sh1": "Tutto l'oro del mondo sta in un cubo",
+    "sh2": "L'oro di Fort Knox costa 42 dollari l'oncia",
+    "sh3": "L'oro è nato in stelle morte"
+   }
+  },
+  "nl": {
+   "title": "Wat als al het ooit gedolven goud op één plek lag?",
+   "hook": "Al het goud dat mensen ooit hebben gedolven past in één kubus van zo'n 22 meter breed. Hij is kleiner dan je denkt, en waar goud vandaan komt is nog vreemder.",
+   "shorts": {
+    "sh1": "Al het goud ter wereld past in een kubus",
+    "sh2": "Goud in Fort Knox kost 42 dollar per ounce",
+    "sh3": "Goud ontstond in dode sterren"
+   }
+  },
+  "sv": {
+   "title": "Tänk om allt guld som någonsin brutits låg på ett ställe?",
+   "hook": "Allt guld som människor någonsin brutit får plats i en enda kub på cirka 22 meter per sida. Den är mindre än du tror, och guldets ursprung är ännu konstigare.",
+   "shorts": {
+    "sh1": "Allt guld i världen ryms i en kub",
+    "sh2": "Guldet i Fort Knox kostar 42 dollar per uns",
+    "sh3": "Guld föddes i döda stjärnor"
+   }
+  },
+  "tr": {
+   "title": "Çıkarılan tüm altın tek bir yerde olsaydı ne olurdu?",
+   "hook": "İnsanlığın çıkardığı tüm altın, kenarı yaklaşık 22 metre olan tek bir küpe sığar. Düşündüğünden küçük, altının kökeni ise daha da garip.",
+   "shorts": {
+    "sh1": "Dünyadaki tüm altın bir küpe sığıyor",
+    "sh2": "Fort Knox altını ons başına 42 dolar",
+    "sh3": "Altın ölü yıldızlarda doğdu"
+   }
+  },
+  "ru": {
+   "title": "Что если бы всё добытое золото лежало в одном месте?",
+   "hook": "Всё золото, добытое людьми, поместилось бы в один куб со стороной около 22 метров. Он меньше, чем кажется, а происхождение золота ещё страннее.",
+   "shorts": {
+    "sh1": "Всё золото мира помещается в куб",
+    "sh2": "Золото Форт-Нокса стоит 42 доллара за унцию",
+    "sh3": "Золото родилось в мёртвых звёздах"
+   }
+  },
+  "uk": {
+   "title": "Що якби все видобуте золото лежало в одному місці?",
+   "hook": "Усе золото, яке людство колись видобуло, вмістилося б в один куб зі стороною близько 22 метрів. Він менший, ніж здається, а походження золота ще дивніше.",
+   "shorts": {
+    "sh1": "Усе золото світу вміщається в куб",
+    "sh2": "Золото Форт-Нокса коштує 42 долари за унцію",
+    "sh3": "Золото народилося в мертвих зірках"
+   }
+  },
+  "ar": {
+   "title": "ماذا لو كان كل الذهب المستخرج في مكان واحد؟",
+   "hook": "كل الذهب الذي استخرجه البشر يتسع في مكعب واحد طول ضلعه نحو 22 مترًا. إنه أصغر مما تتخيل، وأصل الذهب أغرب من ذلك.",
+   "shorts": {
+    "sh1": "كل ذهب العالم يتسع في مكعب واحد",
+    "sh2": "ذهب فورت نوكس بـ 42 دولارًا للأونصة",
+    "sh3": "وُلد الذهب في نجوم ميتة"
+   }
+  },
+  "hi": {
+   "title": "अगर अब तक खोदा गया सारा सोना एक जगह होता तो?",
+   "hook": "इंसानों ने आज तक जितना सोना निकाला, वह लगभग 22 मीटर की भुजा वाले एक घन में समा जाएगा। यह सोचने से छोटा है, और सोने की उत्पत्ति और भी अजीब है।",
+   "shorts": {
+    "sh1": "दुनिया का सारा सोना एक घन में",
+    "sh2": "फ़ोर्ट नॉक्स का सोना 42 डॉलर प्रति औंस",
+    "sh3": "सोना मरे हुए तारों में जन्मा"
+   }
+  },
+  "id": {
+   "title": "Bagaimana jika semua emas yang pernah ditambang ada di satu tempat?",
+   "hook": "Semua emas yang pernah ditambang manusia muat dalam satu kubus dengan sisi sekitar 22 meter. Lebih kecil dari dugaanmu, dan asal-usul emas lebih aneh lagi.",
+   "shorts": {
+    "sh1": "Semua emas dunia muat dalam satu kubus",
+    "sh2": "Emas Fort Knox seharga 42 dolar per ons",
+    "sh3": "Emas lahir di bintang yang mati"
+   }
+  },
+  "ja": {
+   "title": "これまで採掘された金がすべて一か所にあったら?",
+   "hook": "人類がこれまで採掘した金は、一辺約22メートルの立方体ひとつに収まります。思ったより小さく、金の起源はさらに不思議です。",
+   "shorts": {
+    "sh1": "世界の金は1つの立方体に収まる",
+    "sh2": "フォートノックスの金は1オンス42ドル",
+    "sh3": "金は死んだ星で生まれた"
+   }
+  },
+  "ko": {
+   "title": "지금까지 채굴된 모든 금이 한곳에 있다면?",
+   "hook": "인류가 채굴한 모든 금은 한 변이 약 22미터인 정육면체 하나에 들어갑니다. 생각보다 작고, 금의 기원은 더 놀랍습니다.",
+   "shorts": {
+    "sh1": "세상의 모든 금이 정육면체 하나에",
+    "sh2": "포트녹스 금은 온스당 42달러",
+    "sh3": "금은 죽은 별에서 태어났다"
+   }
+  },
+  "vi": {
+   "title": "Nếu toàn bộ vàng từng khai thác nằm ở một nơi thì sao?",
+   "hook": "Toàn bộ vàng con người từng khai thác vừa trong một khối lập phương cạnh khoảng 22 mét. Nó nhỏ hơn bạn nghĩ, và nguồn gốc của vàng còn kỳ lạ hơn.",
+   "shorts": {
+    "sh1": "Toàn bộ vàng thế giới nằm gọn trong một khối",
+    "sh2": "Vàng Fort Knox giá 42 đô la mỗi ounce",
+    "sh3": "Vàng sinh ra từ những ngôi sao chết"
+   }
+  },
+  "th": {
+   "title": "ถ้าทองคำที่เคยขุดได้ทั้งหมดอยู่ในที่เดียวล่ะ?",
+   "hook": "ทองคำทั้งหมดที่มนุษย์เคยขุดได้จะใส่ในลูกบาศก์ด้านละประมาณ 22 เมตรได้ลูกเดียว เล็กกว่าที่คิด และที่มาของทองคำยิ่งแปลกกว่า",
+   "shorts": {
+    "sh1": "ทองคำทั้งโลกอยู่ในลูกบาศก์เดียว",
+    "sh2": "ทองคำฟอร์ตนอกซ์ ออนซ์ละ 42 ดอลลาร์",
+    "sh3": "ทองคำเกิดในดาวที่ตายแล้ว"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Every gold ring, coin and bar ever made would fit in one cube about twenty-two meters wide. The cube is smaller than you think, and where its gold came from is stranger than the number itself.",
+  "tags": [
+   "gold",
+   "how much gold in the world",
+   "fort knox",
+   "gold facts",
+   "money history",
+   "what if",
+   "neutron star",
+   "gold cube"
+  ],
+  "playlist": "Money History",
+  "affiliate": [
+   {
+    "label": "Gold panning kit",
+    "q": "gold panning kit"
+   },
+   {
+    "label": "Book on the history of gold",
+    "q": "history of gold book"
+   }
+  ]
+ },
+ "format": "what-if",
+ "style": "box",
+ "grade": "warm",
+ "outro_text": "STARDUST ON YOUR HAND",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "ALL THE GOLD",
+  "highlight": "GOLD",
+  "badge": "ONE CUBE",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.gold.org/goldhub/data/how-much-gold",
+  "https://www.cronista.com/en/health-science/the-gold-humanity-has-managed-to-mine-throughout-history-could-fit-inside-a-cube-just-226-meters-on-a-side-from-antiquity-to-the-present-day/",
+  "https://www.ebc.com/forex/how-much-gold-in-the-world",
+  "https://fiscal.treasury.gov/resources/gold-report/15-07",
+  "https://www.coinworld.com/news/precious-metals/treasury-report-details-u-s-gold-reserve-supply-in-government-vaults",
+  "https://www.toureiffel.paris/en/news/history-and-culture/15-essential-things-know-about-eiffel-tower",
+  "https://www.harmony.co.za/operations/south-africa/mponeng/",
+  "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine",
+  "https://www.ligo.org/science/Publication-GW170817Kilonova/index.php",
+  "https://arxiv.org/pdf/1710.05858",
+  "https://en.wikipedia.org/wiki/Gold"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Picture one cube of solid gold, taller than a six-story building. Every ring, every coin, every crown, every bar that humans have ever dug out of the ground fits inside it. Not a mountain. Not a lake. One cube, about twenty-two meters on each side. That sounds impossibly small for something that has driven empires, wars and gold rushes for five thousand years. So what if we actually built it? What would it weigh, who would own it, and how much of it is just sitting in a drawer? The strangest part is where this metal came from in the first place, and that comes at the end.",
+   "queries": [
+    "Gold bars",
+    "Gold nuggets",
+    "Gold ingots",
+    "Gold bullion"
+   ],
+   "vqueries": [
+    "gold bars",
+    "gold nuggets",
+    "gold coins"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Building the cube",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The World Gold Council estimates that humans have mined about two hundred twenty thousand tonnes of gold in all of history. The exact total is revised every year, and the count for ancient centuries is only an estimate. Gold is incredibly dense, nearly nineteen and a half times heavier than water. That is why the pile is so compact. Do the math, and all of it melts down into a cube about twenty-two and a half meters wide. Standing next to it, you would feel small. Standing next to it, you would also wonder why anything this small has mattered so much.",
+   "queries": [
+    "Gold bar",
+    "Gold smelting",
+    "Molten gold",
+    "Gold refinery"
+   ],
+   "vqueries": [
+    "molten gold",
+    "gold refinery",
+    "pouring gold"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Weighing it against the Eiffel Tower",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's put that cube on a scale. Its volume is about eleven and a half thousand cubic meters. That is roughly four and a half Olympic swimming pools, if you could fill them with solid gold instead of water. And the weight? The Eiffel Tower, with everything attached, weighs about ten thousand one hundred tonnes. Divide the gold by that, and you get about twenty-two Eiffel Towers. Picture twenty-two of Paris's most famous landmarks piled up, and then squeezed into a block you could walk around in a couple of minutes. That is the real density of this metal.",
+   "queries": [
+    "Eiffel Tower",
+    "Olympic swimming pool",
+    "Paris skyline",
+    "Gold bars stacked"
+   ],
+   "vqueries": [
+    "eiffel tower",
+    "swimming pool",
+    "paris city"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Floating_Cities.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Who holds it",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, who owns this cube? Here is the part most people get wrong. They imagine it all sits in bank vaults. It does not. According to the World Gold Council, about forty-four percent of all gold ever mined is jewelry. Roughly eighteen percent is held by central banks. A good chunk of the rest is bars, coins and funds. So the biggest share of the cube is not locked in a fortress. It is on fingers, around necks and in dresser drawers, and in a lot of the world, it is a wedding tradition. The cube is more personal than it looks.",
+   "queries": [
+    "Gold jewelry",
+    "Gold necklace",
+    "Wedding rings",
+    "Jewellery market"
+   ],
+   "vqueries": [
+    "gold jewelry",
+    "wedding ring",
+    "jewelry shop"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this changed how you see a gold ring, subscribe. There is a new fact-packed video here every single day. And the gold story is about to get stranger.",
+   "queries": [
+    "Subscribe button"
+   ],
+   "vqueries": [
+    "gold coins"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "Inside Fort Knox",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Say the words Fort Knox, and people picture the whole cube. Reality is smaller. The United States Treasury reports about one hundred forty-seven million ounces of gold at the Fort Knox depository. That is roughly four thousand five hundred eighty tonnes. In the language of our cube, about two percent of all gold ever mined. The Treasury's entire reserve, across every location, is about eight thousand one hundred tonnes. Even the most famous gold vault on Earth holds only a thin slice of the pile. And the books hold a stranger detail, which is coming up next.",
+   "queries": [
+    "Fort Knox",
+    "United States Bullion Depository",
+    "Gold vault",
+    "Treasury building"
+   ],
+   "vqueries": [
+    "gold vault",
+    "bank vault door",
+    "gold bars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The forty-two dollar secret",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the detail. The Treasury lists its gold at a legal rate of forty-two dollars and twenty-two cents per ounce. That number was set by law long ago, and it was never updated. Multiply it by one hundred forty-seven million ounces, and you get a book value of about six point two billion dollars, which is my own calculation. The real market value is dozens of times larger, and it changes every day. So the same gold has two prices, one on paper and one in the market. It is a good reminder that a price is a number people agree on, not a property of the metal.",
+   "queries": [
+    "Gold coins",
+    "Old US currency",
+    "Treasury accounting",
+    "Gold certificate"
+   ],
+   "vqueries": [
+    "gold coins",
+    "money counting",
+    "old coins"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Your share",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now let's split the cube evenly. Divide about two hundred twenty thousand tonnes by roughly eight billion people, and each of us gets about twenty-seven grams. That is less than one ounce, about what you would find in a small chain. Everything that ever started a gold rush, every ship that sank full of it, would give you a share that fits in your palm. Yet people have crossed oceans and deserts for it. Sometimes the smallest pile has the biggest story, and the cost of getting each gram is where the story turns heavy.",
+   "queries": [
+    "Gold nugget in hand",
+    "Gold chain",
+    "Gold panning",
+    "California Gold Rush"
+   ],
+   "vqueries": [
+    "gold panning",
+    "gold nugget",
+    "gold rush"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Digging it out",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "To dig each gram, miners go deep. The Mponeng mine in South Africa is generally cited as the deepest operating mine on Earth, with workings between about three and four kilometers below the surface. Rock down there is hot, and mines use huge cooling systems. The ore is rich by gold standards, about eight to eleven grams per tonne of rock, depending on the year and how it is measured. Most mines around the world have much lower grades. Think about that. To get one wedding ring, you may have to move several tonnes of rock.",
+   "queries": [
+    "Gold mine",
+    "Underground mine",
+    "Mine shaft",
+    "Mining drill"
+   ],
+   "vqueries": [
+    "gold mine",
+    "mining underground",
+    "mine elevator"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "A cube you can't shrink",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a number that surprises people. Mines add about three thousand six hundred seventy tonnes each year, based on 2025 estimates. In cube terms, that is a block less than six meters wide, something you could park a small bus beside. At that pace, it would take about sixty years to mine as much gold again as humans have already mined in all of history. So the cube keeps growing, slowly. But the cost keeps growing too, because the easy gold is gone. What is left is deeper, poorer and harder to reach.",
+   "queries": [
+    "Gold mining truck",
+    "Open pit gold mine",
+    "Gold ore",
+    "Mining machinery"
+   ],
+   "vqueries": [
+    "open pit mine",
+    "mining truck",
+    "gold ore"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The metal that never leaves",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why is the cube so large after five thousand years? Because gold almost never goes away. It does not rust, and it barely reacts with air or water. Old gold gets melted down and reused again and again. Some of the gold in a ring today may once have been in a crown, a coin or a temple. That is a connection sources do not usually mention. The cube is not just a pile. It is a very slow-moving river of metal that humans keep moving between shapes. Nothing is thrown away, which is why nearly all of it is still here.",
+   "queries": [
+    "Ancient gold artifacts",
+    "Gold mask",
+    "Gold coin Roman",
+    "Gold treasure"
+   ],
+   "vqueries": [
+    "ancient gold",
+    "treasure",
+    "gold coins"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Where the gold came from",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, the payoff. Gold was not made on Earth. It was forged in violent events in space. In 2017, astronomers watched two neutron stars crash into each other, and the light that followed showed signs of heavy elements being made on the spot. Estimates of how much gold that single collision produced vary a lot, from a few Earth masses to far more, depending on the study. Many scientists now think collisions like this made a large share of the universe's gold. Others suspect that other extreme events help too. That is still an open question.",
+   "queries": [
+    "Neutron star merger",
+    "Kilonova",
+    "Gravitational waves",
+    "LIGO"
+   ],
+   "vqueries": [
+    "neutron star",
+    "galaxy",
+    "space explosion"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "boom",
+     3
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Why it's all near the top",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is one more twist. When Earth was young and molten, scientists think most of its original gold sank toward the core, along with iron. That means the gold we can reach is a leftover, and researchers still debate whether it was delivered later by space rocks. If so, the cube in your imagination is stardust, carried by asteroids, lying in a thin layer where humans could dig it up. We are not mining the planet. We are picking up the dust of dead stars that happened to land on the surface.",
+   "queries": [
+    "Earth core",
+    "Early Earth",
+    "Asteroid impact",
+    "Earth cross section"
+   ],
+   "vqueries": [
+    "molten lava",
+    "asteroid",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What it means",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what is the cube, really? It is twenty-two Eiffel Towers of metal. It is a ring on every other finger. It is a vault in Kentucky valued at six billion dollars on paper. And it is stardust from a collision that happened before the Sun existed. The real lesson is that scarcity and story make value, and gold has both. Next time you see a gold ring, remember what it took to arrive on your hand. And if you want a story about an even deeper journey, watch this one next.",
+   "queries": [
+    "Gold ring",
+    "Gold bars",
+    "Gold in space",
+    "Golden sunset"
+   ],
+   "vqueries": [
+    "gold ring",
+    "sunset",
+    "stars space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "All Gold Ever Mined Fits One Cube",
+   "text": "Every ounce of gold ever mined fits in one cube. It is only about twenty-two meters on each side. You could walk around it in two minutes. It would weigh as much as twenty-two Eiffel Towers. People fought wars for five thousand years over it. And the strangest part is the price of it, because that is exactly why the cube",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "All gold ever mined fits in a cube about 22 meters wide.",
+   "hashtags": [
+    "#shorts",
+    "#gold",
+    "#facts",
+    "#money"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Fort Knox Gold Costs $42 an Ounce",
+   "text": "Fort Knox holds about one hundred forty-seven million ounces of gold. On the government's books, each ounce is valued at forty-two dollars and twenty-two cents. That is a law from long ago, never updated. Multiply it, and the entire vault is worth about six billion dollars on paper. The real market price is dozens of times higher. Same gold, two prices. And that is why Fort Knox",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "Fort Knox gold is valued at $42.22 an ounce on the Treasury's books.",
+   "hashtags": [
+    "#shorts",
+    "#fortknox",
+    "#gold",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Gold Was Born in Dead Stars",
+   "text": "Gold was not made on Earth. In twenty seventeen, astronomers watched two dead stars crash together and fill space with heavy metals. Scientists think collisions like that made much of the universe's gold. Your ring may be older than the Sun. The gold we dig up probably arrived from space, because most of Earth's own gold sank into the core. So every gold ring starts as something else, and",
+   "source_segs": [
+    "s12",
+    "s13"
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "desc_line": "Much of the gold in the universe may come from colliding neutron stars.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#gold",
+    "#science"
+   ]
+  }
+ ]
+}
