@@ -1,0 +1,689 @@
+{
+ "id": "012-weta-comeback",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: Dec 4 2026 coverage of the wētāpunga recovery paper (NZ Journal of Zoology, Sept 2026); animals category, how-it-works format not yet used; positive conservation story, advertiser-safe.",
+ "title": "How Scientists Brought Back One of Earth's Heaviest Insects",
+ "title_options": [
+  "How Scientists Brought Back One of Earth's Heaviest Insects",
+  "The Insect As Heavy As a Sparrow That Almost Vanished",
+  "7 Steps That Saved a Giant Insect From Extinction"
+ ],
+ "topic": "Wētāpunga (giant weta) recovery in New Zealand explained step by step: captive breeding, pest-free islands, translocations, four generations in the wild",
+ "category": "animals",
+ "loc": {
+  "cs": {
+   "title": "Jak vědci vrátili jeden z nejtěžších hmyzů světa",
+   "hook": "Wētāpunga, obří novozélandský hmyz těžký jako vrabec, přežíval jen na jednom ostrově. Tady je sedm kroků, kterými ho vědci vrátili do přírody.",
+   "shorts": {
+    "sh1": "Hmyz těžší než vrabec",
+    "sh2": "Dvanáct broučků zachránilo druh",
+    "sh3": "Úspěch jsou vnoučata"
+   }
+  },
+  "sk": {
+   "title": "Ako vedci vrátili jeden z najťažších hmyzov sveta",
+   "hook": "Wētāpunga, obrovský novozélandský hmyz ťažký ako vrabec, prežíval len na jednom ostrove. Tu je sedem krokov, ktorými ho vedci vrátili do prírody.",
+   "shorts": {
+    "sh1": "Hmyz ťažší než vrabec",
+    "sh2": "Dvanásť jedincov zachránilo druh",
+    "sh3": "Úspech sú vnúčatá"
+   }
+  },
+  "pl": {
+   "title": "Jak naukowcy przywrócili jednego z najcięższych owadów świata",
+   "hook": "Wētāpunga, olbrzymi nowozelandzki owad ważący tyle co wróbel, przetrwał tylko na jednej wyspie. Oto siedem kroków, którymi naukowcy przywrócili go naturze.",
+   "shorts": {
+    "sh1": "Owad cięższy od wróbla",
+    "sh2": "Dwanaście owadów uratowało gatunek",
+    "sh3": "Sukces to wnuki"
+   }
+  },
+  "de": {
+   "title": "Wie Forscher eines der schwersten Insekten der Welt zurückbrachten",
+   "hook": "Die Wētāpunga, ein riesiges neuseeländisches Insekt so schwer wie ein Spatz, überlebte nur auf einer einzigen Insel. Hier sind die sieben Schritte ihrer Rettung.",
+   "shorts": {
+    "sh1": "Ein Insekt schwerer als ein Spatz",
+    "sh2": "Zwölf Insekten retteten eine Art",
+    "sh3": "Erfolg heißt Enkelkinder"
+   }
+  },
+  "fr": {
+   "title": "Comment des scientifiques ont ramené l'un des plus lourds insectes du monde",
+   "hook": "Le wētāpunga, un insecte géant de Nouvelle-Zélande aussi lourd qu'un moineau, ne survivait que sur une seule île. Voici les sept étapes de son sauvetage.",
+   "shorts": {
+    "sh1": "Un insecte plus lourd qu'un moineau",
+    "sh2": "Douze insectes ont sauvé une espèce",
+    "sh3": "Le succès, ce sont les petits-enfants"
+   }
+  },
+  "es": {
+   "title": "Cómo los científicos devolvieron a uno de los insectos más pesados del mundo",
+   "hook": "El wētāpunga, un insecto gigante de Nueva Zelanda tan pesado como un gorrión, sobrevivía en una sola isla. Estos son los siete pasos de su rescate.",
+   "shorts": {
+    "sh1": "Un insecto más pesado que un gorrión",
+    "sh2": "Doce insectos salvaron una especie",
+    "sh3": "El éxito son los nietos"
+   }
+  },
+  "pt": {
+   "title": "Como cientistas trouxeram de volta um dos insetos mais pesados do mundo",
+   "hook": "O wētāpunga, um inseto gigante da Nova Zelândia tão pesado quanto um pardal, sobrevivia em uma única ilha. Veja os sete passos do seu resgate.",
+   "shorts": {
+    "sh1": "Um inseto mais pesado que um pardal",
+    "sh2": "Doze insetos salvaram uma espécie",
+    "sh3": "Sucesso são os netos"
+   }
+  },
+  "it": {
+   "title": "Come gli scienziati hanno riportato uno degli insetti più pesanti del mondo",
+   "hook": "Il wētāpunga, un insetto gigante neozelandese pesante quanto un passero, sopravviveva su una sola isola. Ecco i sette passi del suo salvataggio.",
+   "shorts": {
+    "sh1": "Un insetto più pesante di un passero",
+    "sh2": "Dodici insetti hanno salvato una specie",
+    "sh3": "Il successo sono i nipoti"
+   }
+  },
+  "nl": {
+   "title": "Hoe wetenschappers een van de zwaarste insecten ter wereld terugbrachten",
+   "hook": "De wētāpunga, een reusachtig Nieuw-Zeelands insect zo zwaar als een mus, overleefde op één enkel eiland. Dit zijn de zeven stappen van de redding.",
+   "shorts": {
+    "sh1": "Een insect zwaarder dan een mus",
+    "sh2": "Twaalf insecten redden een soort",
+    "sh3": "Succes zijn de kleinkinderen"
+   }
+  },
+  "sv": {
+   "title": "Så fick forskarna tillbaka ett av världens tyngsta insekter",
+   "hook": "Wētāpunga, ett jättelikt nyzeeländskt insekt lika tungt som en sparv, överlevde på bara en ö. Här är de sju stegen i räddningen.",
+   "shorts": {
+    "sh1": "Ett insekt tyngre än en sparv",
+    "sh2": "Tolv insekter räddade en art",
+    "sh3": "Framgång är barnbarn"
+   }
+  },
+  "tr": {
+   "title": "Bilim insanları dünyanın en ağır böceklerinden birini nasıl geri getirdi",
+   "hook": "Bir serçe kadar ağır olan dev Yeni Zelanda böceği wētāpunga yalnızca tek bir adada hayatta kalıyordu. İşte kurtarılışının yedi adımı.",
+   "shorts": {
+    "sh1": "Serçeden ağır bir böcek",
+    "sh2": "On iki böcek bir türü kurtardı",
+    "sh3": "Başarı torunlardır"
+   }
+  },
+  "ru": {
+   "title": "Как учёные вернули одно из самых тяжёлых насекомых мира",
+   "hook": "Ветапунга, гигантское новозеландское насекомое весом с воробья, выжила только на одном острове. Вот семь шагов её спасения.",
+   "shorts": {
+    "sh1": "Насекомое тяжелее воробья",
+    "sh2": "Двенадцать насекомых спасли вид",
+    "sh3": "Успех — это внуки"
+   }
+  },
+  "uk": {
+   "title": "Як науковці повернули одну з найважчих комах світу",
+   "hook": "Ветапунга, гігантська новозеландська комаха вагою з горобця, вижила лише на одному острові. Ось сім кроків її порятунку.",
+   "shorts": {
+    "sh1": "Комаха важча за горобця",
+    "sh2": "Дванадцять комах врятували вид",
+    "sh3": "Успіх — це онуки"
+   }
+  },
+  "ar": {
+   "title": "كيف أعاد العلماء واحدة من أثقل الحشرات في العالم",
+   "hook": "حشرة الويتابونغا العملاقة من نيوزيلندا، بوزن عصفور، كانت تعيش في جزيرة واحدة فقط. إليك الخطوات السبع لإنقاذها.",
+   "shorts": {
+    "sh1": "حشرة أثقل من عصفور",
+    "sh2": "اثنتا عشرة حشرة أنقذت نوعًا",
+    "sh3": "النجاح هو الأحفاد"
+   }
+  },
+  "hi": {
+   "title": "वैज्ञानिकों ने दुनिया के सबसे भारी कीड़ों में से एक को कैसे लौटाया",
+   "hook": "न्यूज़ीलैंड का विशाल कीट वेताप्युंगा, जो गौरैया जितना भारी है, सिर्फ़ एक द्वीप पर बचा था। उसे बचाने के सात कदम यहाँ हैं।",
+   "shorts": {
+    "sh1": "गौरैया से भारी कीड़ा",
+    "sh2": "बारह कीड़ों ने प्रजाति बचाई",
+    "sh3": "सफलता यानी पोते-पोतियाँ"
+   }
+  },
+  "id": {
+   "title": "Bagaimana ilmuwan mengembalikan salah satu serangga terberat di dunia",
+   "hook": "Wētāpunga, serangga raksasa Selandia Baru seberat burung pipit, hanya bertahan di satu pulau. Inilah tujuh langkah penyelamatannya.",
+   "shorts": {
+    "sh1": "Serangga lebih berat dari burung pipit",
+    "sh2": "Dua belas serangga menyelamatkan satu spesies",
+    "sh3": "Sukses berarti cucu"
+   }
+  },
+  "ja": {
+   "title": "科学者は世界最重量級の昆虫をどう蘇らせたのか",
+   "hook": "スズメほどの重さがあるニュージーランドの巨大昆虫ウェタプンガは、たった一つの島でしか生き残っていませんでした。その復活の7つのステップを紹介します。",
+   "shorts": {
+    "sh1": "スズメより重い昆虫",
+    "sh2": "12匹が一つの種を救った",
+    "sh3": "成功とは孫の誕生"
+   }
+  },
+  "ko": {
+   "title": "과학자들은 세계에서 가장 무거운 곤충을 어떻게 되살렸나",
+   "hook": "참새만큼 무거운 뉴질랜드의 거대 곤충 웨타풍가는 단 한 섬에서만 살아남았습니다. 복원의 일곱 단계를 소개합니다.",
+   "shorts": {
+    "sh1": "참새보다 무거운 곤충",
+    "sh2": "열두 마리가 한 종을 살렸다",
+    "sh3": "성공은 손주의 탄생"
+   }
+  },
+  "vi": {
+   "title": "Các nhà khoa học đã đưa một trong những loài côn trùng nặng nhất thế giới trở lại như thế nào",
+   "hook": "Wētāpunga, loài côn trùng khổng lồ của New Zealand nặng như một con chim sẻ, chỉ còn sống sót trên một hòn đảo. Đây là bảy bước giải cứu nó.",
+   "shorts": {
+    "sh1": "Côn trùng nặng hơn chim sẻ",
+    "sh2": "Mười hai con cứu cả một loài",
+    "sh3": "Thành công là có cháu"
+   }
+  },
+  "th": {
+   "title": "นักวิทยาศาสตร์นำแมลงที่หนักที่สุดชนิดหนึ่งของโลกกลับมาได้อย่างไร",
+   "hook": "เวตาปุงกา แมลงยักษ์ของนิวซีแลนด์ที่หนักเท่านกกระจอก เคยรอดอยู่บนเกาะเดียว นี่คือเจ็ดขั้นตอนการกู้คืน",
+   "shorts": {
+    "sh1": "แมลงที่หนักกว่านกกระจอก",
+    "sh2": "แมลงสิบสองตัวช่วยทั้งสปีชีส์",
+    "sh3": "ความสำเร็จคือหลาน"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "One of the heaviest insects on Earth survived on a single island. Here are the seven steps scientists used to bring it back, from twelve founders to four generations in the wild.",
+  "tags": [
+   "wetapunga",
+   "giant weta",
+   "heaviest insect",
+   "conservation",
+   "New Zealand wildlife",
+   "insects",
+   "animal facts",
+   "how it works"
+  ],
+  "playlist": "Animals & Nature",
+  "affiliate": [
+   {
+    "label": "Insect field guide",
+    "q": "insect field guide book"
+   }
+  ]
+ },
+ "format": "how-it-works",
+ "style": "classic",
+ "grade": "warm",
+ "outro_text": "BORING MEANS IT WORKS",
+ "next_videos": [
+  {
+   "thumb": "../005-gorilla-ladder/thumbnail.png",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "video_id": "VMtvPvzwagE"
+  },
+  {
+   "thumb": "../004-blue-sucker/thumbnail.png",
+   "title": "Fish Alive Since the 1890s Found in a Montana River",
+   "video_id": "kMIZYn8SIuw"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "HEAVY AS A BIRD",
+  "highlight": "BIRD",
+  "badge": "INSECT",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nationaltribune.com.au/science-paper-outlines-blueprint-for-successful-giant-weta-recovery/",
+  "https://scitechdaily.com/a-giant-insect-on-the-brink-of-extinction-is-making-an-extraordinary-comeback/",
+  "https://www.doc.govt.nz/news/media-releases/2026-media-releases/science-paper-outlines-blueprint-for-successful-giant-weta-recovery/",
+  "https://www.1news.co.nz/2026/10/04/amazing-conservation-success-zoologists-celebrate-weta-growth/",
+  "https://www.doc.govt.nz/nature/native-animals/invertebrates/weta/giant-weta-wetapunga",
+  "https://predatorfreenz.org/?p=9681",
+  "https://www.aucklandzoo.co.nz/animals/weta-punga",
+  "https://en.wikipedia.org/wiki/Deinacrida_heteracantha"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "By the nineteen nineties, one of the heaviest insects on Earth lived in exactly one place. One island. If something had gone wrong there, it would have been gone forever. Now, in twenty twenty-six, scientists have published the full recipe for how they pulled it back. Eleven thousand of these giants have been moved to new homes. Their grandchildren are being born in the wild. And the method works like a machine with seven steps. This is the story of the wētāpunga, an insect as heavy as a small bird. Follow the steps, and you will see how a species is rebuilt, one careful move at a time. And the final step is the hardest one.",
+   "queries": [
+    "Giant weta",
+    "New Zealand island forest",
+    "Hauraki Gulf",
+    "Little Barrier Island"
+   ],
+   "vqueries": [
+    "new zealand forest",
+    "island forest",
+    "insect macro"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Meet the giant",
+   "label": "STEP ZERO",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, meet the animal. The wētāpunga, scientific name Deinacrida heteracantha, is the largest of New Zealand's giant wētā. The Department of Conservation calls it the heaviest orthopteran in the world. Orthoptera is the group that includes crickets and grasshoppers. A typical adult female weighs around thirty-five grams, about the same as a sparrow. A female packed with eggs has been recorded at about seventy grams. For comparison, a house mouse is roughly twenty grams, so that is about three mice worth of insect. The name is often translated from the Māori as the god of ugly things. Looks aside, this animal is a survivor. And for a long time, it was surviving in only one place.",
+   "queries": [
+    "Giant weta",
+    "Deinacrida heteracantha",
+    "Weta insect",
+    "House sparrow"
+   ],
+   "vqueries": [
+    "insect macro",
+    "cricket insect",
+    "beetle close up"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "What went wrong",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why did a giant insect almost vanish? Because its home changed. Rats, stoats and other introduced predators arrived in New Zealand, along with habitat loss. A heavy insect that cannot fly away is easy prey. Over time the wētāpunga disappeared from its former range. By the nineteen nineties, it survived only on one island, Hauturu, also called Little Barrier Island, in the Hauraki Gulf. In twenty-oh-four, its status was listed as Threatened, Nationally Endangered. One island is a fragile place to keep a whole species. One disease, one fire, one invading rat, and that is the end of the story. So the scientists needed a plan. That plan had seven steps, and the first one is the one nobody wants to hear.",
+   "queries": [
+    "Little Barrier Island",
+    "Hauturu",
+    "Rat invasive species",
+    "Stoat"
+   ],
+   "vqueries": [
+    "island aerial",
+    "ocean island",
+    "forest night"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Step one: count the survivors",
+   "label": "STEP ONE",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step one: find out how many animals you really have. Between two thousand five and two thousand nine, surveys on Little Barrier Island found that the population was too small to simply catch some and move them. Taking too many from a small group could damage the very population you are trying to save. This is a hard rule in conservation. You cannot rescue a species by hurting the last place it lives. So the team made a clever choice. Instead of taking a lot, they would take only a few founders and let a breeding programme do the multiplying. A few animals, carefully chosen, would become many. Which brings us to step two.",
+   "queries": [
+    "Weta survey",
+    "Biologist field research",
+    "Island forest New Zealand",
+    "Insect field study"
+   ],
+   "vqueries": [
+    "field research",
+    "forest night",
+    "scientist insect"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Step two: found a colony",
+   "label": "STEP TWO",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step two: start a safe colony. A small group of founders were taken from the island and brought to a breeding facility at Butterfly Creek. Later, in May twenty twelve, Auckland Zoo joined, and staff captured twelve adults from the island and brought them to purpose-built facilities. Now think about what that means. Twelve animals. That is the starting team. Insects have an advantage here. A female wētā lays many eggs, so a few adults can produce a large number of young. Which is why, over the years, tens of thousands of wētāpunga have been bred at these two places. Now the team had plenty of animals. But they had nowhere safe to put them.",
+   "queries": [
+    "Auckland Zoo",
+    "Butterfly Creek",
+    "Insect breeding",
+    "Weta eggs"
+   ],
+   "vqueries": [
+    "zoo",
+    "insect macro",
+    "laboratory insects"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you enjoy stories of how things really work, subscribe to Quriosa. A new one comes out every day. Because step three is the one that changes everything, and it has nothing to do with the insect itself. It is about the island.",
+   "queries": [
+    "Giant weta",
+    "Hauraki Gulf",
+    "New Zealand forest"
+   ],
+   "vqueries": [
+    "new zealand forest",
+    "ocean waves"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s07",
+   "chapter": "Step three: find a safe island",
+   "label": "STEP THREE",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step three: find a home with no predators. You can breed ten thousand animals, but if you release them where rats live, you have made a very expensive meal. So the team used islands that had been made pest-free. Tiritiri Matangi, Motuora and other Hauraki Gulf islands became new homes. Predator Free New Zealand says Auckland Zoo alone has bred and released more than four thousand wētāpunga onto pest-free islands since twenty twelve. And the first wild release was on Tiritiri Matangi, in December twenty eleven. Here is the thing that makes this clever. The insect was never the hard part. Making a safe place was. The animals were just waiting for a house with the lights on.",
+   "queries": [
+    "Tiritiri Matangi",
+    "Motuora Island",
+    "Hauraki Gulf island",
+    "Pest free island New Zealand"
+   ],
+   "vqueries": [
+    "island aerial",
+    "new zealand island",
+    "forest"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Floating_Cities.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Step four: move them carefully",
+   "label": "STEP FOUR",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step four: release, over and over. Here is the number that surprised me. Over fifteen years, the programme carried out forty-five translocations, which moved eleven thousand wētā to ten new wild sites. Let me do some math. Eleven thousand divided by forty-five is about two hundred forty per move. And eleven thousand over fifteen years is around seven hundred thirty a year. So this was never one big heroic rescue. It was a routine, repeated again and again, with the same careful methods. Boring on purpose. In conservation, boring usually means it works. Though sources differ on the total number bred. One says tens of thousands, another is more cautious, so treat the exact breeding figure as approximate.",
+   "queries": [
+    "Weta release",
+    "Conservation volunteers",
+    "Giant weta",
+    "Forest New Zealand night"
+   ],
+   "vqueries": [
+    "forest night",
+    "volunteers forest",
+    "insect macro"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Step five: wait for the grandchildren",
+   "label": "STEP FIVE",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step five: wait. Releasing an animal is not success. Success is when its grandchildren show up. Monitoring on Motuora and Tiritiri Matangi islands has found at least four generations of wētāpunga born there. Four generations means the animals survived, found food, found each other, laid eggs, and their young survived to do it again. It means the island is now the nursery, not the zoo. That is the line between keeping animals alive and restoring a species. And it is why scientists in this field keep watching long after the cameras leave. A release is a beginning. A fourth generation is a proof.",
+   "queries": [
+    "Weta nymph",
+    "Insect life cycle",
+    "Forest night New Zealand",
+    "Giant weta"
+   ],
+   "vqueries": [
+    "insect macro",
+    "forest night",
+    "insect hatch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Ascending_the_Vale.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Step six: check the report card",
+   "label": "STEP SIX",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step six: check the report card. In twenty twenty-two, the wētāpunga's national status moved from Threatened, Nationally Endangered, which it held in two thousand four, to Threatened, Nationally Increasing. That is a rare piece of good news. The word increasing is the one to notice. It does not say safe. It says the numbers are going up. And in September twenty twenty-six, lead author Dr Chris Green and six co-authors published the programme's full story in the New Zealand Journal of Zoology. The title says it plainly: Captive breeding programme enables a successful wētāpunga recovery programme. Not luck. A programme.",
+   "queries": [
+    "Scientific journal",
+    "New Zealand Department of Conservation",
+    "Giant weta",
+    "Research paper"
+   ],
+   "vqueries": [
+    "laboratory",
+    "scientist writing",
+    "new zealand"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Step seven: share the recipe",
+   "label": "STEP SEVEN",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step seven, the hardest one: make it useful for someone else. A recovery story that only works once is a happy accident. A recovery story that works again is a method. Dr Green said the point is not just to record what happened, but to make the lessons transferable. And that is already happening. What the team learned is now informing the breeding of another species, the critically endangered Māhoenui giant wētā, at Ōtorohanga Kiwi House. So the work on one big insect is becoming the starting guide for a different one. One island's rescue becomes a template.",
+   "queries": [
+    "Otorohanga Kiwi House",
+    "Giant weta",
+    "New Zealand conservation",
+    "Insect breeding"
+   ],
+   "vqueries": [
+    "zoo",
+    "insect macro",
+    "new zealand"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hiding_Your_Reality.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What could still go wrong",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the honest part. This is a success, but it is not a guarantee. The animals live on islands, and islands depend on staying free of predators. One careless landing, and a rat can undo years of work. The wētāpunga also lives in a world where the climate is changing, though the science on exactly how that will affect these islands is still unfolding. And the original problem has not gone away. The predators that nearly erased them still exist on the mainland. This is why the word increasing matters more than the word saved. It says the story is moving in the right direction, and that people have to keep paying attention.",
+   "queries": [
+    "Rat invasive",
+    "Island biosecurity",
+    "Forest night New Zealand",
+    "Weta night"
+   ],
+   "vqueries": [
+    "forest night",
+    "ocean island",
+    "rain forest"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What it means for you",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what does this mean for you? Three things. First, extinction is not always a single dramatic moment. Often it is an animal clinging to one place, and a lucky decision to protect that place. Second, small founders can rebuild big populations when the habitat is right. A handful of founders became a breeding line that now helps populate several islands. Third, the least charming animals often get the least attention. A giant, wingless, spiky-legged insect is not a panda, and yet people spent fifteen years on it, because it matters to the forest. Ugly, in the end, is only a word. Numbers are what tell the truth.",
+   "queries": [
+    "Giant weta",
+    "Forest New Zealand",
+    "Insect macro",
+    "Conservation"
+   ],
+   "vqueries": [
+    "insect macro",
+    "forest",
+    "wildlife"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us return to the beginning. One island, one species, one fragile line of survivors. Then seven steps. Count the survivors. Start a colony. Find a safe island. Release again and again. Wait for the grandchildren. Check the report card. Share the recipe. Eleven thousand giants moved. Ten new wild sites. At least four generations born away from the original island. That is how one of the heaviest insects on Earth came back. If you liked this, the next video is about another animal that surprised scientists. Watch it next.",
+   "queries": [
+    "Giant weta",
+    "Little Barrier Island",
+    "Hauraki Gulf",
+    "New Zealand forest night"
+   ],
+   "vqueries": [
+    "new zealand forest",
+    "island sunset",
+    "insect macro"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Insect Heavier Than a Sparrow",
+   "text": "One insect can weigh as much as a sparrow. The wētāpunga, from New Zealand, is called the heaviest orthopteran on Earth. A typical female is about thirty-five grams, and one full of eggs reached about seventy. That is roughly three mice. By the nineteen nineties, it lived on one island only. Rats and stoats had wiped out the rest. Scientists decided to bring it back. And that is an insect",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The wētāpunga can weigh as much as a sparrow.",
+   "hashtags": [
+    "#shorts",
+    "#insects",
+    "#newzealand",
+    "#nature"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Twelve Insects Saved a Species",
+   "text": "Twelve insects started a zoo's part of a rescue. In twenty twelve, Auckland Zoo took twelve adult wētāpunga from the last island they lived on. Over fifteen years, the programme moved eleven thousand of them to ten new wild sites. That is about seven hundred thirty a year. And monitoring has found at least four generations born on the new islands. That is how twelve",
+   "source_segs": [
+    "s05",
+    "s08"
+   ],
+   "music": "Floating_Cities.mp3",
+   "desc_line": "A breeding programme moved 11,000 giant wētā to ten new sites.",
+   "hashtags": [
+    "#shorts",
+    "#conservation",
+    "#animals",
+    "#nature"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Success Means Grandchildren",
+   "text": "When is an animal rescue a success? Not when you release the animals. It is when their grandchildren show up. On two New Zealand islands, scientists have found at least four generations of giant wētā born in the wild. In twenty twenty-two the species moved from Nationally Endangered to Nationally Increasing. The word is increasing, not safe. And that is why success",
+   "source_segs": [
+    "s09",
+    "s10"
+   ],
+   "music": "Ascending_the_Vale.mp3",
+   "desc_line": "Four generations of giant wētā have been born on the new islands.",
+   "hashtags": [
+    "#shorts",
+    "#wildlife",
+    "#conservation",
+    "#newzealand"
+   ]
+  }
+ ]
+}
