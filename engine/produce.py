@@ -303,7 +303,8 @@ def stats_lines():
         lines.append("🏆 Nejlepší: " + " · ".join(
             f"{re.sub(r' #shorts', '', v['title'], flags=re.I)[:40]} ({v.get('total_views', 0)})" for v in top))
     hours = sum(float(v.get("estimatedMinutesWatched") or 0) for v in vids) / 60
-    lines.append(f"⏱ Sledováno za 28 dní: {hours:.0f} h (monetizace: 1000 odběratelů + 4000 h za rok)")
+    lines.append(f"⏱ Sledováno za 28 dní: {hours:.0f} h (monetizace: 500 odběratelů + 3000 h nebo 3 mil. zhlédnutí"
+                 f" Shorts = členství a Super Thanks; 1000 odběratelů + 4000 h nebo 10 mil. Shorts = reklamy)")
     return lines
 
 

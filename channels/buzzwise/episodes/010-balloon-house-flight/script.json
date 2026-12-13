@@ -1,6 +1,6 @@
 {
  "id": "010-balloon-house-flight",
- "status": "ready",
+ "status": "rewrite",
  "news": true,
  "why": "Viral story Dec 11-12, 2026: Up-style house lifted by 600+ helium balloons near Temecula, record attempt ended after ~8 h; Futurism, IBTimes UK, Patch, Yahoo/AOL coverage",
  "title": "How 600 Balloons Lifted a House Into the Sky",
@@ -609,5 +609,9 @@
     "#physics"
    ]
   }
+ ],
+ "rewrite_reasons": [
+  "háček je moc dlouhý – první 3 věty mají mít max ~45 slov a říct, co divák dostane",
+  "Přestavět podle RUNBOOK 'Quest structure' (krátký háček se slibem, 5–7 úkolů otázka→odpověď)."
  ]
 }

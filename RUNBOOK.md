@@ -140,7 +140,7 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
 - Total narration **1,600–1,850 words** (Kokoro at speed 0.86 ≈ 150 wpm → ~10:30–12:00). Hard minimum: the
   rendered `main.mp4` must be ≥ 8:00 (`check.py` enforces it). If shorter, add a segment and re-render.
   Length must come from more great facts, never from padding or repetition – retention matters more.
-- 0–30 s hook: start in the middle of the most extreme fact, promise a payoff at the end ("…and what we
+- 0–20 s hook (see "Quest structure" below): start in the middle of the most extreme fact, promise a payoff at the end ("…and what we
   found at the bottom isn't an animal"). No intro, no "welcome back", no channel name.
 - 12–16 segments, each 80–150 words, each with its own mini-hook and a cliffhanger into the next.
 - A pattern interrupt every 30–60 s (number, comparison to something familiar, twist "but here's the thing").
@@ -158,6 +158,20 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
   NASA, NOAA, Smithsonian, peer-reviewed papers, major newspapers). Use hedges ("about", "may") where
   science is uncertain. Put sources in `script.json` → `sources`. Never invent quotes or numbers.
 
+
+**Quest structure (mandatory for every long video on all channels – the video is a game, the viewer is the player):**
+- **Tutorial = hook, max 15–20 s (≤ 45 words):** the first 2–3 sentences say exactly what the viewer gets if they
+  stay ("By the end you'll know …"). No backstory, no context dump before the promise.
+- **Many quests, not one:** build the script as 5–7 quests. Each quest = one concrete question or problem the viewer
+  now wants solved, paid off within 60–120 s. Open the next quest *before* you close the current one, so there is
+  never a natural exit point. The big end goal (the hook's promise) is the final boss – delivered in the last segment.
+- Mark each quest with a question in the narration (at least 5 segments contain a "?") – `variety.py` checks it.
+- **Every video stands alone:** YouTube tests each upload on strangers who don't know the channel. Never "welcome back",
+  "as I said last time", "in my previous video", channel in-jokes. Title + thumbnail + first 20 s must win a stranger.
+- **Keep them on YouTube:** the ending chains into the next video (end screen + last line) – YouTube rewards videos
+  after which people keep watching.
+- **Consistency beats one viral hit:** steady 10k-view videos build a monetizable channel. Never trade quality or
+  honesty for a one-off viral gamble.
 
 **Retention playbook (every long video and Short – honest, never misleading):**
 - Second 0: start mid-action with the most surprising fact or a question the viewer needs answered. No intro, no "hey guys".

@@ -1,6 +1,6 @@
 {
  "id": "009-geminids-myths",
- "status": "ready",
+ "status": "rewrite",
  "news": true,
  "why": "Geminid meteor shower peaks Dec 13-14, 2026 and is trending; myth-vs-fact angle on '150 an hour' headline; sources NHM, Space.com",
  "title": "Why You Won't See 150 Meteors an Hour (Geminids)",
@@ -610,5 +610,9 @@
     "#science"
    ]
   }
+ ],
+ "rewrite_reasons": [
+  "jen 2 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)",
+  "Přestavět podle RUNBOOK 'Quest structure' (krátký háček se slibem, 5–7 úkolů otázka→odpověď)."
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "003-gta6-wanted-system-explained",
- "status": "ready",
+ "status": "rewrite",
  "news": true,
  "why": "Dec 2026: wanted level fix in the Dec 8 patch and 'how to lose the cops' are among the most searched GTA 6 guide topics",
  "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
@@ -445,5 +445,9 @@
     "#wanted"
    ]
   }
+ ],
+ "rewrite_reasons": [
+  "jen 1 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)",
+  "Přestavět podle RUNBOOK 'Quest structure' (krátký háček se slibem, 5–7 úkolů otázka→odpověď)."
  ]
 }

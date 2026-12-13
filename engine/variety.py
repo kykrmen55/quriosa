@@ -9,6 +9,7 @@ Checks (all must pass):
 - the "format" is not the same as in both of the 2 previous episodes
 - no Short opening line repeated from recent Shorts (overlap < 0.7)
 - the title does not start with the same 3 words as a recent title
+- quest structure: hook (first 3 sentences) <= ~55 words, >= 5 segments with a question, no "welcome back"-style lines
 """
 import re
 import sys
@@ -59,6 +60,19 @@ def check(ep):
             probs.append(f"titulek začíná stejně jako {r.get('id')}")
     if sc.get("format") and len(recent) >= 2 and all(r.get("format") == sc["format"] for r in recent[:2]):
         probs.append(f"formát „{sc['format']}“ potřetí za sebou")
+    # quest structure (RUNBOOK): short hook that promises, several mini-questions, every video standalone
+    segs = sc.get("segments") or []
+    if segs:
+        hook = re.split(r"(?<=[.!?])\s+", segs[0].get("text", "").strip())[:3]
+        if len(" ".join(hook).split()) > 55:
+            probs.append("háček je moc dlouhý – první 3 věty mají mít max ~45 slov a říct, co divák dostane")
+        quests = sum("?" in s.get("text", "") for s in segs)
+        if quests < 5:
+            probs.append(f"jen {quests} segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)")
+    alltext = " ".join(s.get("text", "") for s in segs + list(sc.get("shorts", []))).lower()
+    for bad in ("welcome back", "in my last video", "in my previous video", "as i said last time", "last time we"):
+        if bad in alltext:
+            probs.append(f"„{bad}“ – každé video musí fungovat samo pro nového diváka")
     old_sh = [s.get("text", "").split(".")[0] for r in recent for s in r.get("shorts", [])]
     for s in sc.get("shorts", []):
         line = s.get("text", "").split(".")[0]
