@@ -1,0 +1,691 @@
+{
+ "id": "017-honey-never-spoils",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen everyday-food myth-vs-fact (format and kitchen category not used yet); invites shareable 'one jar = 500 bees' calculation.",
+ "title": "Does Honey Really Never Spoil? 5 Myths Tested",
+ "title_options": [
+  "Does Honey Really Never Spoil? 5 Myths Tested",
+  "The Truth About Honey That Never Goes Bad",
+  "Why Honey Lasts So Long (And When It Doesn't)"
+ ],
+ "topic": "Honey shelf life and five honey myths: bee vomit, never spoils, tomb honey, crystals, just sugar",
+ "category": "food & everyday things",
+ "loc": {
+  "cs": {
+   "title": "Opravdu med nikdy nezkazí? Pět mýtů o medu",
+   "hook": "Med vydrží v komoře roky, ale je to pravda? Prověříme pět oblíbených mýtů, a jeden z nich zahrnuje včelí „zvracení“.",
+   "shorts": {
+    "sh1": "Jedna sklenice = 500 včel",
+    "sh2": "Med vysává vodu z bakterií",
+    "sh3": "Ztuhlý med není zkažený"
+   }
+  },
+  "sk": {
+   "title": "Naozaj med nikdy nepokazí? Päť mýtov o mede",
+   "hook": "Med vydrží v špajzi roky, no je to pravda? Preveríme päť obľúbených mýtov a jeden z nich sa týka včelieho „vracania“.",
+   "shorts": {
+    "sh1": "Jedna fľaša = 500 včiel",
+    "sh2": "Med vysáva vodu z baktérií",
+    "sh3": "Stuhnutý med nie je pokazený"
+   }
+  },
+  "pl": {
+   "title": "Czy miód naprawdę się nie psuje? Pięć mitów",
+   "hook": "Miód stoi w szafce latami, ale czy to prawda? Sprawdzamy pięć popularnych mitów, a jeden dotyczy pszczelich „wymiotów”.",
+   "shorts": {
+    "sh1": "Jeden słoik to 500 pszczół",
+    "sh2": "Miód wysysa wodę z bakterii",
+    "sh3": "Skrystalizowany miód nie jest zepsuty"
+   }
+  },
+  "de": {
+   "title": "Verdirbt Honig wirklich nie? Fünf Mythen im Check",
+   "hook": "Honig hält im Schrank jahrelang – aber stimmt das? Wir prüfen fünf beliebte Mythen, einer davon handelt von Bienenerbrochenem.",
+   "shorts": {
+    "sh1": "Ein Glas = 500 Bienenleben",
+    "sh2": "Honig saugt Bakterien aus",
+    "sh3": "Kristalliner Honig ist nicht schlecht"
+   }
+  },
+  "fr": {
+   "title": "Le miel ne périt-il vraiment jamais ? 5 mythes",
+   "hook": "Le miel dure des années dans un placard, mais est-ce vrai ? On teste cinq mythes, dont un sur les « vomis » d'abeilles.",
+   "shorts": {
+    "sh1": "Un pot = 500 abeilles",
+    "sh2": "Le miel assèche les bactéries",
+    "sh3": "Miel cristallisé n'est pas périmé"
+   }
+  },
+  "es": {
+   "title": "¿De verdad la miel nunca caduca? 5 mitos",
+   "hook": "La miel dura años en la alacena, ¿pero es cierto? Ponemos a prueba cinco mitos, uno sobre el «vómito» de abeja.",
+   "shorts": {
+    "sh1": "Un frasco = 500 abejas",
+    "sh2": "La miel seca a las bacterias",
+    "sh3": "Miel cristalizada no está mala"
+   }
+  },
+  "pt": {
+   "title": "O mel nunca estraga mesmo? 5 mitos testados",
+   "hook": "O mel dura anos no armário, mas será verdade? Testamos cinco mitos, um deles sobre o «vômito» das abelhas.",
+   "shorts": {
+    "sh1": "Um pote = 500 abelhas",
+    "sh2": "O mel seca as bactérias",
+    "sh3": "Mel cristalizado não estragou"
+   }
+  },
+  "it": {
+   "title": "Il miele non scade mai? Cinque miti sul miele",
+   "hook": "Il miele dura anni in dispensa, ma è vero? Mettiamo alla prova cinque miti, uno sul «vomito» delle api.",
+   "shorts": {
+    "sh1": "Un vasetto = 500 api",
+    "sh2": "Il miele secca i batteri",
+    "sh3": "Miele cristallizzato non è andato a male"
+   }
+  },
+  "nl": {
+   "title": "Bederft honing echt nooit? Vijf mythes getest",
+   "hook": "Honing blijft jaren goed in de kast, maar klopt dat? We testen vijf mythes, waaronder die over bijenbraaksel.",
+   "shorts": {
+    "sh1": "Eén pot = 500 bijen",
+    "sh2": "Honing droogt bacteriën uit",
+    "sh3": "Gekristalliseerde honing is niet slecht"
+   }
+  },
+  "sv": {
+   "title": "Förstörs honung verkligen aldrig? Fem myter",
+   "hook": "Honung håller i åratal i skafferiet, men stämmer det? Vi testar fem myter, en handlar om bikräkas.",
+   "shorts": {
+    "sh1": "En burk = 500 bin",
+    "sh2": "Honung torkar ut bakterier",
+    "sh3": "Kristalliserad honung är inte dålig"
+   }
+  },
+  "tr": {
+   "title": "Bal gerçekten hiç bozulmaz mı? 5 mit",
+   "hook": "Bal dolapta yıllarca durur ama bu doğru mu? Beş yaygın miti sınıyoruz, biri arıların «kusmuğu» hakkında.",
+   "shorts": {
+    "sh1": "Bir kavanoz = 500 arı",
+    "sh2": "Bal bakterileri kurutur",
+    "sh3": "Şekerlenen bal bozulmamıştır"
+   }
+  },
+  "ru": {
+   "title": "Правда ли, что мёд не портится? 5 мифов",
+   "hook": "Мёд годами стоит в шкафу, но правда ли это? Проверяем пять мифов, один из них про «рвоту» пчёл.",
+   "shorts": {
+    "sh1": "Одна банка — 500 пчёл",
+    "sh2": "Мёд высушивает бактерии",
+    "sh3": "Засахаренный мёд не испорчен"
+   }
+  },
+  "uk": {
+   "title": "Чи правда, що мед не псується? 5 міфів",
+   "hook": "Мед роками стоїть у шафі, але чи це правда? Перевіряємо п'ять міфів, один із них про «блювоту» бджіл.",
+   "shorts": {
+    "sh1": "Одна банка — 500 бджіл",
+    "sh2": "Мед висушує бактерії",
+    "sh3": "Зацукрований мед не зіпсований"
+   }
+  },
+  "ar": {
+   "title": "هل العسل لا يفسد أبدًا؟ خمس خرافات",
+   "hook": "يبقى العسل سنوات في الخزانة، لكن هل هذا صحيح؟ نختبر خمس خرافات، إحداها عن «قيء» النحل.",
+   "shorts": {
+    "sh1": "برطمان واحد = 500 نحلة",
+    "sh2": "العسل يجفف البكتيريا",
+    "sh3": "العسل المتبلور ليس فاسدًا"
+   }
+  },
+  "hi": {
+   "title": "क्या शहद कभी खराब नहीं होता? 5 मिथक",
+   "hook": "शहद सालों अलमारी में रहता है, पर क्या यह सच है? हम पाँच मिथकों की जाँच करते हैं, एक मधुमक्खी की «उल्टी» का भी है।",
+   "shorts": {
+    "sh1": "एक जार = 500 मधुमक्खियाँ",
+    "sh2": "शहद बैक्टीरिया को सुखा देता है",
+    "sh3": "जमा शहद खराब नहीं होता"
+   }
+  },
+  "id": {
+   "title": "Benarkah Madu Tak Pernah Basi? 5 Mitos",
+   "hook": "Madu awet bertahun-tahun di lemari, tapi benarkah? Kita uji lima mitos, salah satunya soal «muntahan» lebah.",
+   "shorts": {
+    "sh1": "Satu toples = 500 lebah",
+    "sh2": "Madu mengeringkan bakteri",
+    "sh3": "Madu mengkristal tidak basi"
+   }
+  },
+  "ja": {
+   "title": "はちみつは本当に腐らない？5つの俗説を検証",
+   "hook": "はちみつは何年も持つと言われますが本当？5つの俗説を検証します。その1つはミツバチの「吐いたもの」説です。",
+   "shorts": {
+    "sh1": "1瓶に500匹分の一生",
+    "sh2": "はちみつは細菌の水分を奪う",
+    "sh3": "固まったはちみつは腐ってない"
+   }
+  },
+  "ko": {
+   "title": "꿀은 정말 절대 안 상할까? 5가지 속설",
+   "hook": "꿀은 찬장에서 몇 년이나 가지만 정말일까요? 5가지 속설을 검증합니다. 그중 하나는 꿀벌의 «토사물» 이야기예요.",
+   "shorts": {
+    "sh1": "꿀 한 병 = 벌 500마리",
+    "sh2": "꿀은 세균의 물을 빼앗는다",
+    "sh3": "굳은 꿀은 상한 게 아니다"
+   }
+  },
+  "vi": {
+   "title": "Mật ong có thật sự không bao giờ hỏng? 5 lầm tưởng",
+   "hook": "Mật ong để tủ bếp nhiều năm, nhưng có đúng không? Ta kiểm chứng năm lầm tưởng, một trong số đó về «chất nôn» của ong.",
+   "shorts": {
+    "sh1": "Một hũ = 500 con ong",
+    "sh2": "Mật ong hút nước của vi khuẩn",
+    "sh3": "Mật ong đóng đường không hỏng"
+   }
+  },
+  "th": {
+   "title": "น้ำผึ้งไม่เสียจริงไหม? 5 ความเชื่อที่ต้องเช็ก",
+   "hook": "น้ำผึ้งอยู่ในตู้ได้หลายปี แต่จริงไหม? เราตรวจสอบห้าความเชื่อ หนึ่งในนั้นคือเรื่อง «อาเจียน» ของผึ้ง",
+   "shorts": {
+    "sh1": "หนึ่งขวดคือผึ้ง 500 ตัว",
+    "sh2": "น้ำผึ้งดูดน้ำจากแบคทีเรีย",
+    "sh3": "น้ำผึ้งตกผลึกไม่ได้เสีย"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Honey can sit in your cupboard for years. We test five popular honey myths and show the chemistry that keeps it from spoiling, and the one condition that can ruin it.",
+  "tags": [
+   "honey",
+   "does honey spoil",
+   "honey facts",
+   "bee facts",
+   "food science",
+   "myths",
+   "kitchen science",
+   "honey bees"
+  ],
+  "playlist": "Animals & Nature",
+  "affiliate": [
+   {
+    "label": "Honey dipper set",
+    "q": "honey dipper wooden"
+   },
+   {
+    "label": "Book about bees",
+    "q": "book honey bees"
+   }
+  ]
+ },
+ "format": "myth-vs-fact",
+ "style": "violet",
+ "grade": "warm",
+ "outro_text": "MYTHS TESTED",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../005-gorilla-ladder/thumbnail.png",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "video_id": "VMtvPvzwagE"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "HONEY MYTHS",
+  "highlight": "MYTHS",
+  "badge": "5",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Honey",
+  "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/",
+  "https://mymodernmet.com/honey-never-spoils-science/",
+  "https://en.wikipedia.org/wiki/Honey_bee"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The jar that outlasts you",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A jar of honey can sit in your cupboard for ten years and still pour like new. Nothing else in your kitchen does that. Milk dies in days. Bread goes green in a week. Even salt-packed meat needs care. But honey just waits. So is it true that honey never spoils? Or is that one of the internet's favorite half-truths? We are going to test five popular honey beliefs, one by one. Some are right, some are wrong, and one of them involves insects throwing up. Stay for the last one.",
+   "queries": [
+    "Honey jar",
+    "Honey dipper",
+    "Honey pouring",
+    "Honeycomb"
+   ],
+   "vqueries": [
+    "honey pouring",
+    "honey jar",
+    "honeycomb"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "How bees make honey",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, how honey is made, because it explains everything. A forager bee sucks up flower nectar and stores it in a special pouch called the honey stomach. Nectar is mostly water, often more than half. Back at the hive, she passes it mouth to mouth to other workers. Each one adds enzymes from her own body. Then the bees spread the drops in wax cells and fan them with their wings. The water evaporates. The nectar thickens. Finally the bees seal the cell with a wax cap. That cap is the finished product. The whole process takes days of nonstop teamwork, and the bees do it in the dark, inside a wax maze, without a single instruction manual.",
+   "queries": [
+    "Honey bee on flower",
+    "Bee collecting nectar",
+    "Honeycomb cells",
+    "Bee hive frame"
+   ],
+   "vqueries": [
+    "honey bee flower",
+    "bee hive",
+    "honey bee macro"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Myth one: bee vomit",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number one. Honey is bee vomit. This one is half true, and the half matters. Bees do carry nectar in the honey stomach and bring it back up. But the honey stomach is not the digestive stomach. It is a separate storage pouch, built like a tiny shopping bag. The bee does not digest the nectar. She changes it with enzymes, and then she passes it on. So it is not vomit in the way you imagine. A better word would be regurgitated, and chemists would call the process enzymatic transformation. Verdict: technically yes, but not the gross version.",
+   "queries": [
+    "Honey bee",
+    "Bee mouthparts",
+    "Bee close up",
+    "Honey bee worker"
+   ],
+   "vqueries": [
+    "honey bee macro",
+    "bee close up",
+    "bees on honeycomb"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Fact: honey is thirsty",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the real secret of honey. Finished honey is only about seventeen or eighteen percent water. The rest is mostly sugar, mainly glucose and fructose. That makes it incredibly thirsty. Honey is hygroscopic, which means it pulls water out of whatever touches it. Drop a bacterium into honey and the sugar sucks the water out of its cell. The microbe shrivels up. Scientists call this osmosis, and the effect works like salting a slug, only less cruel. Microbes need water to grow, and honey simply does not have any to spare.",
+   "queries": [
+    "Honey droplet",
+    "Sugar crystals",
+    "Bacteria microscope",
+    "Honey texture"
+   ],
+   "vqueries": [
+    "honey drip",
+    "sugar macro",
+    "microscope bacteria"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this is already making you look at your cupboard differently, subscribe. There is a new episode every day, and the next facts get stranger.",
+   "queries": [
+    "Honey jar shelf",
+    "Kitchen cupboard",
+    "Honey spoon"
+   ],
+   "vqueries": [
+    "honey spoon",
+    "kitchen shelf"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The acid shield",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Water is only the first wall. Honey is also acidic. Its pH is usually somewhere between three and four and a half, about as sour as many fruit juices, though you cannot taste it through all the sweetness. Most bacteria dislike that. Then comes the third defense. Bees add an enzyme called glucose oxidase. When honey gets slightly diluted, this enzyme slowly turns glucose into gluconic acid and a little hydrogen peroxide. That is the same chemical in some household disinfectants, made by the honey itself, in tiny amounts, only when it is needed.",
+   "queries": [
+    "Hydrogen peroxide",
+    "Laboratory flask",
+    "pH paper",
+    "Honey on spoon"
+   ],
+   "vqueries": [
+    "laboratory chemistry",
+    "honey on spoon",
+    "liquid macro"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Myth two: never spoils",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number two. Honey never spoils. Here is the catch. Honey in a sealed jar can last extraordinarily long. But honey that soaks up moisture can ferment. If the water content climbs above roughly twenty percent, wild yeast that is already in honey can wake up and turn sugar into alcohol and gas. Leave a lid off in a humid kitchen and the honey slowly grows thinner and starts to smell sour and boozy. So honey does not defy time. It simply keeps the water out. Verdict: mostly true, as long as the lid stays on.",
+   "queries": [
+    "Honey fermentation",
+    "Open honey jar",
+    "Yeast",
+    "Bubbles liquid"
+   ],
+   "vqueries": [
+    "bubbles liquid",
+    "honey jar open",
+    "yeast fermentation"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Myth three: tomb honey",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number three. Archaeologists found three thousand year old honey in Egyptian tombs and ate it. You have probably seen that story. The truth is a bit more careful. Honey and honey residues really have been found in ancient Egyptian burials, because honey was a valuable offering. Jars of it were sealed for the afterlife. And honey really can last for millennia. But the famous claim that someone tasted it is mostly repeated from article to article, and it is hard to trace to a proper scientific record. So the science is solid. The dinner party is probably legend.",
+   "queries": [
+    "Egyptian tomb",
+    "Ancient Egypt jar",
+    "Egyptian offering",
+    "Tutankhamun tomb"
+   ],
+   "vqueries": [
+    "ancient egypt",
+    "tomb egypt",
+    "egypt pyramids"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Myth four: crystals",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number four. If your honey turns solid and grainy, it has gone bad. Wrong, and this is the one people throw away most often. Honey is a supersaturated solution, which means it holds more sugar than it comfortably can. Over time, glucose forms tiny crystals, especially in the cold. The honey turns cloudy and thick. But the crystals are just sugar being sugar. Sit the jar in warm water, not boiling water, and the crystals melt back. Verdict: false alarm. Crystallized honey is not spoiled honey. In fact, some honeys, like clover, crystallize quickly, and others stay runny for years.",
+   "queries": [
+    "Crystallized honey",
+    "Candied honey",
+    "Honey jar warm",
+    "Sugar crystals"
+   ],
+   "vqueries": [
+    "honey crystals",
+    "honey spoon",
+    "warm water jar"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The math of one jar",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now my own favorite calculation. A worker bee makes about one twelfth of a teaspoon of honey in her whole lifetime, which in summer lasts only around six weeks. A typical twelve ounce jar holds about three hundred and forty grams. A teaspoon of honey is roughly seven grams. So a jar is about forty-eight teaspoons. Multiply by twelve and you get roughly five hundred and eighty bees, working themselves to death for one jar. Different sources give slightly different numbers, so call it several hundred. The next time you stir honey into tea, remember that spoonful is the whole life of a dozen bees.",
+   "queries": [
+    "Honey bee swarm",
+    "Honey jar",
+    "Teaspoon honey",
+    "Beekeeper frame"
+   ],
+   "vqueries": [
+    "bees swarm hive",
+    "teaspoon honey",
+    "beekeeper"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Myth five: just sugar",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number five. Honey is just sugar. Mostly, yes. About eighty percent of honey is sugar, and your body treats it like sugar. It is not a health miracle, and this channel is not giving any medical advice. But it is not only sugar. It also contains tiny amounts of enzymes, acids, minerals, and pollen, and those traces are why honey from lavender tastes different from honey from buckwheat. Color and flavor come from the flowers. Some honeys are nearly clear and some are almost black. Verdict: sugar plus a fingerprint of the landscape the bees visited.",
+   "queries": [
+    "Lavender field",
+    "Buckwheat flowers",
+    "Dark honey",
+    "Clover field"
+   ],
+   "vqueries": [
+    "lavender field",
+    "flower field bees",
+    "wildflowers"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Why bees do all this",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why would bees evolve to make something this durable? Because honey is winter food. In cold regions the colony cannot forage for months, so thousands of bees stay in the hive and eat stored honey to keep warm. A healthy colony can store dozens of pounds of it. To survive, the food has to last. The same traits that keep honey from rotting in a cupboard keep it from rotting in a hive. The jar in your kitchen is a happy accident of insect engineering. Nature built a food storage system that works for months, and humans discovered it works for years. Here is the question that makes it stranger. If honey is that tough, why do beekeepers still care about moisture? Because the hive itself guards the water level, fanning and sealing cells, so the fortress is something the bees actively maintain, not something they simply leave behind.",
+   "queries": [
+    "Beehive winter",
+    "Honey bee cluster",
+    "Hive snow",
+    "Honeycomb frame"
+   ],
+   "vqueries": [
+    "beehive winter",
+    "bees in hive",
+    "snow forest"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What we learned",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So let us score the five myths. Bee vomit: half true. Never spoils: true only while the lid is on. Tomb honey: real science, shaky story. Crystals mean spoiled: false. Just sugar: mostly true, but flavored by flowers. The common thread is that honey is not magic. It is a carefully built chemical fortress. Low water, strong sugar, acid, and a pinch of peroxide. Knock down one wall, by adding water, and the whole thing becomes vulnerable. That is what makes it so much better than magic. We can understand it.",
+   "queries": [
+    "Honeycomb macro",
+    "Honey bee",
+    "Honey jar",
+    "Beekeeper"
+   ],
+   "vqueries": [
+    "honeycomb",
+    "honey bee macro",
+    "honey pouring"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The last surprise",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And now the promised last surprise. That fortress was invented by insects long before humans existed. Bees have been making honey for tens of millions of years, according to the fossil record of bee relatives, and we are only the latest species to steal it. Every spoonful is a chemistry trick older than our species. So yes, honey can last a very long time, but only because thousands of bees built the perfect jar. If you enjoyed this one, this next video goes somewhere even stranger.",
+   "queries": [
+    "Bee fossil",
+    "Honey bee",
+    "Hive",
+    "Flowers sunrise"
+   ],
+   "vqueries": [
+    "honey bee flower",
+    "sunrise flowers",
+    "bee hive"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "One Jar, Five Hundred Bees",
+   "text": "One jar of honey took roughly five hundred bees their entire lives. A worker bee makes about one twelfth of a teaspoon of honey, and lives only around six weeks. A twelve ounce jar holds roughly forty-eight teaspoons. Do the math and it is several hundred bees. Every spoonful in your tea is the whole life of a dozen workers. And that is why one jar",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "desc_line": "A jar of honey is the lifetime work of hundreds of bees.",
+   "hashtags": [
+    "#shorts",
+    "#honey",
+    "#bees",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Honey Pulls Water From Bacteria",
+   "text": "Bacteria cannot live in honey, and the reason is thirst. Honey is only about seventeen percent water and the rest is sugar. It sucks water out of any microbe that lands in it. The microbe shrivels up. Honey is also acidic, and it can make a little hydrogen peroxide. Three defenses in one jar. Nothing grows there, and that is why honey",
+   "source_segs": [
+    "s04",
+    "s06"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Honey is so thirsty it dries out bacteria.",
+   "hashtags": [
+    "#shorts",
+    "#honey",
+    "#chemistry",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Crystallized Honey Is Not Spoiled",
+   "text": "Is your honey rock solid? You can stop throwing it away. Crystals are just glucose separating out of honey, which holds more sugar than it comfortably can. Sit the jar in warm water, not boiling, and it melts back. Some honeys, like clover, harden in weeks, and others stay runny for years. Honey that is solid is not spoiled. It is just honey, because honey",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "Crystallized honey is not bad honey.",
+   "hashtags": [
+    "#shorts",
+    "#honey",
+    "#kitchen",
+    "#facts"
+   ]
+  }
+ ]
+}
