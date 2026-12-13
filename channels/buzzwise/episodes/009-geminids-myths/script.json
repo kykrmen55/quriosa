@@ -1,0 +1,614 @@
+{
+ "id": "009-geminids-myths",
+ "status": "ready",
+ "news": true,
+ "why": "Geminid meteor shower peaks Dec 13-14, 2026 and is trending; myth-vs-fact angle on '150 an hour' headline; sources NHM, Space.com",
+ "title": "Why You Won't See 150 Meteors an Hour (Geminids)",
+ "title_options": [
+  "Why You Won't See 150 Meteors an Hour (Geminids)",
+  "7 Meteor Shower Myths, Checked Before Tonight",
+  "The Geminids: What Scientists Still Can't Explain"
+ ],
+ "topic": "Geminid meteor shower 2026 peaks December 14: myths vs facts, 3200 Phaethon, real hourly rates",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Proč neuvidíte 150 meteorů za hodinu (Geminidy)",
+   "hook": "Meteorický roj Geminidy vrcholí 14. prosince 2026 a titulky slibují až 150 meteorů za hodinu. Odhad NASA toho, co zachytí lidské oko, je mnohem nižší – tady je pravda.",
+   "shorts": {
+    "sh1": "Neuvidíte 150 meteorů za hodinu",
+    "sh2": "Asteroid, který rozsévá prach",
+    "sh3": "Z pobřeží na pobřeží za dvě minuty"
+   }
+  },
+  "sk": {
+   "title": "Prečo neuvidíte 150 meteorov za hodinu (Geminidy)",
+   "hook": "Meteorický roj Geminidy vrcholí 14. decembra 2026 a titulky sľubujú až 150 meteorov za hodinu. Odhad NASA toho, čo zachytí oko, je oveľa nižší – tu je pravda.",
+   "shorts": {
+    "sh1": "Neuvidíte 150 meteorov za hodinu",
+    "sh2": "Asteroid, ktorý rozsieva prach",
+    "sh3": "Z pobrežia na pobrežie za dve minúty"
+   }
+  },
+  "pl": {
+   "title": "Dlaczego nie zobaczysz 150 meteorów na godzinę (Geminidy)",
+   "hook": "Rój Geminidów osiąga maksimum 14 grudnia 2026, a nagłówki obiecują do 150 meteorów na godzinę. Szacunek NASA tego, co zobaczy oko, jest znacznie niższy – oto prawda.",
+   "shorts": {
+    "sh1": "Nie zobaczysz 150 meteorów na godzinę",
+    "sh2": "Asteroida, która zostawia pył",
+    "sh3": "Od wybrzeża do wybrzeża w dwie minuty"
+   }
+  },
+  "de": {
+   "title": "Warum du keine 150 Sternschnuppen pro Stunde siehst (Geminiden)",
+   "hook": "Die Geminiden erreichen am 14. Dezember 2026 ihr Maximum, und Schlagzeilen versprechen bis zu 150 Meteore pro Stunde. Die NASA schätzt, was das Auge sieht, deutlich niedriger – hier die Fakten.",
+   "shorts": {
+    "sh1": "Du siehst keine 150 Meteore pro Stunde",
+    "sh2": "Der Asteroid, der Staub verliert",
+    "sh3": "Von Küste zu Küste in zwei Minuten"
+   }
+  },
+  "fr": {
+   "title": "Pourquoi vous ne verrez pas 150 météores par heure (Géminides)",
+   "hook": "Les Géminides culminent le 14 décembre 2026 et les titres promettent jusqu'à 150 météores par heure. L'estimation de la NASA pour ce que l'œil voit est bien plus basse – voici la vérité.",
+   "shorts": {
+    "sh1": "Vous ne verrez pas 150 météores par heure",
+    "sh2": "L'astéroïde qui perd sa poussière",
+    "sh3": "D'une côte à l'autre en deux minutes"
+   }
+  },
+  "es": {
+   "title": "Por qué no verás 150 meteoros por hora (Gemínidas)",
+   "hook": "Las Gemínidas alcanzan su máximo el 14 de diciembre de 2026 y los titulares prometen hasta 150 meteoros por hora. La estimación de la NASA para lo que ve el ojo es mucho menor: esta es la verdad.",
+   "shorts": {
+    "sh1": "No verás 150 meteoros por hora",
+    "sh2": "El asteroide que suelta polvo",
+    "sh3": "De costa a costa en dos minutos"
+   }
+  },
+  "pt": {
+   "title": "Por que você não verá 150 meteoros por hora (Geminídeas)",
+   "hook": "As Geminídeas atingem o pico em 14 de dezembro de 2026 e as manchetes prometem até 150 meteoros por hora. A estimativa da NASA para o que o olho vê é bem menor – eis a verdade.",
+   "shorts": {
+    "sh1": "Você não verá 150 meteoros por hora",
+    "sh2": "O asteroide que solta poeira",
+    "sh3": "De costa a costa em dois minutos"
+   }
+  },
+  "it": {
+   "title": "Perché non vedrai 150 meteore all'ora (Geminidi)",
+   "hook": "Le Geminidi raggiungono il picco il 14 dicembre 2026 e i titoli promettono fino a 150 meteore all'ora. La stima della NASA per ciò che vede l'occhio è molto più bassa: ecco la verità.",
+   "shorts": {
+    "sh1": "Non vedrai 150 meteore all'ora",
+    "sh2": "L'asteroide che perde polvere",
+    "sh3": "Da costa a costa in due minuti"
+   }
+  },
+  "nl": {
+   "title": "Waarom je geen 150 meteoren per uur ziet (Geminiden)",
+   "hook": "De Geminiden pieken op 14 december 2026 en koppen beloven tot 150 meteoren per uur. De schatting van NASA voor wat het oog ziet is veel lager – dit is de waarheid.",
+   "shorts": {
+    "sh1": "Je ziet geen 150 meteoren per uur",
+    "sh2": "De asteroïde die stof verliest",
+    "sh3": "Van kust tot kust in twee minuten"
+   }
+  },
+  "sv": {
+   "title": "Därför ser du inte 150 stjärnfall i timmen (Geminiderna)",
+   "hook": "Geminiderna når sin topp den 14 december 2026 och rubrikerna lovar upp till 150 meteorer i timmen. NASA:s uppskattning av vad ögat ser är mycket lägre – här är sanningen.",
+   "shorts": {
+    "sh1": "Du ser inte 150 meteorer i timmen",
+    "sh2": "Asteroiden som tappar damm",
+    "sh3": "Från kust till kust på två minuter"
+   }
+  },
+  "tr": {
+   "title": "Saatte 150 meteoru neden göremezsiniz (Geminidler)",
+   "hook": "Geminid meteor yağmuru 14 Aralık 2026'da zirve yapıyor ve manşetler saatte 150 meteor vaat ediyor. NASA'nın gözün görebileceği miktar tahmini çok daha düşük – işte gerçek.",
+   "shorts": {
+    "sh1": "Saatte 150 meteor göremezsiniz",
+    "sh2": "Toz saçan asteroit",
+    "sh3": "İki dakikada kıyıdan kıyıya"
+   }
+  },
+  "ru": {
+   "title": "Почему вы не увидите 150 метеоров в час (Геминиды)",
+   "hook": "Геминиды достигают максимума 14 декабря 2026 года, а заголовки обещают до 150 метеоров в час. Оценка NASA того, что видит глаз, намного ниже – вот правда.",
+   "shorts": {
+    "sh1": "Вы не увидите 150 метеоров в час",
+    "sh2": "Астероид, который теряет пыль",
+    "sh3": "От побережья до побережья за две минуты"
+   }
+  },
+  "uk": {
+   "title": "Чому ви не побачите 150 метеорів за годину (Гемініди)",
+   "hook": "Гемініди досягають піку 14 грудня 2026 року, а заголовки обіцяють до 150 метеорів за годину. Оцінка NASA того, що бачить око, значно нижча – ось правда.",
+   "shorts": {
+    "sh1": "Ви не побачите 150 метеорів за годину",
+    "sh2": "Астероїд, що губить пил",
+    "sh3": "Від узбережжя до узбережжя за дві хвилини"
+   }
+  },
+  "ar": {
+   "title": "لماذا لن ترى 150 شهابًا في الساعة (الجِمّينيدات)",
+   "hook": "تبلغ الجمينيدات ذروتها في 14 ديسمبر 2026 وتعد العناوين بما يصل إلى 150 شهابًا في الساعة. تقدير ناسا لما تراه العين أقل بكثير – إليك الحقيقة.",
+   "shorts": {
+    "sh1": "لن ترى 150 شهابًا في الساعة",
+    "sh2": "الكويكب الذي ينثر الغبار",
+    "sh3": "من الساحل إلى الساحل في دقيقتين"
+   }
+  },
+  "hi": {
+   "title": "आप एक घंटे में 150 उल्काएँ क्यों नहीं देखेंगे (जेमिनिड्स)",
+   "hook": "जेमिनिड उल्कावृष्टि 14 दिसंबर 2026 को चरम पर होगी और सुर्खियाँ प्रति घंटे 150 उल्काओं का वादा करती हैं। आँख जितना देख पाती है, उसका नासा का अनुमान बहुत कम है – यह है सच।",
+   "shorts": {
+    "sh1": "आप 150 उल्काएँ प्रति घंटे नहीं देखेंगे",
+    "sh2": "धूल छोड़ने वाला क्षुद्रग्रह",
+    "sh3": "दो मिनट में तट से तट तक"
+   }
+  },
+  "id": {
+   "title": "Mengapa Anda tak akan melihat 150 meteor per jam (Geminid)",
+   "hook": "Hujan meteor Geminid memuncak pada 14 Desember 2026 dan berita menjanjikan hingga 150 meteor per jam. Perkiraan NASA untuk yang terlihat mata jauh lebih rendah – ini faktanya.",
+   "shorts": {
+    "sh1": "Anda tak akan lihat 150 meteor per jam",
+    "sh2": "Asteroid yang menebar debu",
+    "sh3": "Dari pantai ke pantai dalam dua menit"
+   }
+  },
+  "ja": {
+   "title": "なぜ1時間に150個の流星は見えないのか(ふたご座流星群)",
+   "hook": "ふたご座流星群は2026年12月14日に極大を迎え、見出しは「1時間に最大150個」と伝えます。NASAが見積もる肉眼で見える数はずっと少なく、その真相を解説します。",
+   "shorts": {
+    "sh1": "1時間150個は見えません",
+    "sh2": "塵をまく小惑星の正体",
+    "sh3": "2分でアメリカ横断の速さ"
+   }
+  },
+  "ko": {
+   "title": "왜 시간당 유성 150개를 볼 수 없을까 (쌍둥이자리 유성우)",
+   "hook": "쌍둥이자리 유성우가 2026년 12월 14일 절정을 맞고, 헤드라인은 시간당 최대 150개를 약속합니다. 눈으로 볼 수 있는 수에 대한 NASA의 추정은 훨씬 적습니다. 진실은 이렇습니다.",
+   "shorts": {
+    "sh1": "시간당 유성 150개는 못 봅니다",
+    "sh2": "먼지를 뿌리는 소행성",
+    "sh3": "2분 만에 해안에서 해안까지"
+   }
+  },
+  "vi": {
+   "title": "Vì sao bạn không thấy 150 sao băng mỗi giờ (Geminids)",
+   "hook": "Mưa sao băng Geminids đạt đỉnh ngày 14/12/2026 và các tiêu đề hứa hẹn tới 150 sao băng mỗi giờ. Ước tính của NASA về những gì mắt thấy thấp hơn nhiều – đây là sự thật.",
+   "shorts": {
+    "sh1": "Bạn sẽ không thấy 150 sao băng mỗi giờ",
+    "sh2": "Tiểu hành tinh rải bụi",
+    "sh3": "Từ bờ biển này sang bờ biển kia trong hai phút"
+   }
+  },
+  "th": {
+   "title": "ทำไมคุณจะไม่เห็นดาวตก 150 ดวงต่อชั่วโมง (เจมินิดส์)",
+   "hook": "ฝนดาวตกเจมินิดส์สูงสุดวันที่ 14 ธันวาคม 2026 และพาดหัวข่าวสัญญาว่าจะมีถึง 150 ดวงต่อชั่วโมง แต่ NASA ประเมินว่าตาเปล่าเห็นน้อยกว่ามาก นี่คือความจริง",
+   "shorts": {
+    "sh1": "คุณจะไม่เห็นดาวตก 150 ดวงต่อชั่วโมง",
+    "sh2": "ดาวเคราะห์น้อยที่ปล่อยฝุ่น",
+    "sh3": "ข้ามฝั่งสหรัฐฯ ใน 2 นาที"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "The Geminid meteor shower peaks on December 14, 2026, and headlines promise up to 150 meteors an hour. NASA's estimate of what the naked eye catches is far lower. Here are seven myths checked against the facts.",
+  "tags": [
+   "Geminids",
+   "meteor shower",
+   "Geminid meteor shower 2026",
+   "shooting stars",
+   "3200 Phaethon",
+   "space news",
+   "astronomy",
+   "myth vs fact",
+   "how to watch meteor shower",
+   "night sky"
+  ],
+  "playlist": "Science & Space",
+  "affiliate": []
+ },
+ "format": "myth-vs-fact",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "LOOK UP TONIGHT",
+ "next_videos": [
+  {
+   "thumb": "../003-roman-first-images/thumbnail.png",
+   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+   "video_id": "rY-BVYSkw14"
+  },
+  {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "NOT 150 AN HOUR",
+  "highlight": "150",
+  "badge": "MYTH",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nhm.ac.uk/discover/meteor-shower-lyrids-perseids-geminids-leonids-orionids.html",
+  "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+  "https://starwalk.space/en/news/geminid-meteor-shower",
+  "https://en.wikipedia.org/wiki/Geminids"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "You will not see one hundred and fifty meteors an hour this weekend, no matter what the headlines say. The Geminid meteor shower peaks on December fourteenth, 2026, and almost every article repeats that big number. But NASA's own estimate of what a person actually sees is far smaller. So today we sort myth from fact: what a shooting star really is, where it comes from, how fast it moves, and how to catch one tonight. Stay to the end, because the strangest fact is about the object that makes the dust, and scientists still argue about what it is.",
+   "queries": [
+    "Geminid meteor shower",
+    "meteor night sky",
+    "milky way meteor",
+    "shooting star"
+   ],
+   "vqueries": [
+    "meteor shower night sky",
+    "shooting star timelapse",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Myth one: falling stars",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number one: a shooting star is a star falling out of the sky. It is not. Real stars are enormous suns, and not one of them is falling toward us. A meteor is a tiny piece of space dust, usually a speck, hitting the top of our atmosphere. It does not burn like a log. It crashes into the air so fast that the air in front of it is squeezed and heated until it glows, and the speck vaporizes dozens of miles above your head. The streak you see is mostly glowing air. The Geminids are one of the best displays of this each year.",
+   "queries": [
+    "meteor streak sky",
+    "night sky stars",
+    "Earth atmosphere from space",
+    "meteor photograph"
+   ],
+   "vqueries": [
+    "meteor night sky",
+    "falling star",
+    "earth atmosphere"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Where the dust comes from",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So where does the dust come from? Earth is crossing a trail left behind by an object called three thousand two hundred Phaethon. A satellite discovered it in nineteen eighty-three. It circles the Sun once every five hundred and twenty-four days, which is about one point four years. And its orbit is extreme. At its closest, Phaethon passes nearer to the Sun than Mercury does, and its surface reaches roughly seven hundred and thirty degrees Celsius. That heat cracks the rock and releases gas and dust, and that dust is what we call the Geminids.",
+   "queries": [
+    "3200 Phaethon asteroid",
+    "asteroid space",
+    "Mercury planet",
+    "Sun solar corona"
+   ],
+   "vqueries": [
+    "asteroid space",
+    "sun corona",
+    "mercury planet"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Asteroid or comet?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the part that surprises people. Phaethon is classified as an asteroid, specifically a B-type asteroid. But it sheds dust like a comet, and that is not what most asteroids do. So some scientists call it a rock comet, or a dead comet. Honestly, they do not agree on the label. The Natural History Museum in London says it may be either one. Japan's DESTINY plus spacecraft is scheduled to launch in twenty twenty-eight to study it up close. So the fact check here is simple: the Geminids come from a body that does not fit neatly in either box. That is the open question of this video.",
+   "queries": [
+    "asteroid close up",
+    "comet tail space",
+    "spacecraft launch",
+    "dust cloud space"
+   ],
+   "vqueries": [
+    "comet space",
+    "spacecraft launch",
+    "asteroid space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Myth two: slow and gentle",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number two: meteors drift down gently. They do not. Space dot com says Geminid meteors hit the atmosphere at up to about seventy-nine thousand miles an hour. That is roughly thirty-five kilometers every second, or twenty-two miles per second. By my math, at that speed you could cross the United States from coast to coast in about two minutes. Now think about that speed hitting a piece of dust smaller than a grain of rice. It has nowhere to go. It turns into light in a heartbeat, and then it is gone, scattered as atoms high in the sky. That is why a Geminid streak is short.",
+   "queries": [
+    "meteor fast streak",
+    "night sky timelapse",
+    "United States map",
+    "grain of rice"
+   ],
+   "vqueries": [
+    "meteor shower night sky",
+    "timelapse night sky",
+    "rice grains"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this is already changing how you see the night sky, subscribe. There is a new explainer here every day.",
+   "queries": [
+    "night sky stars",
+    "meteor shower"
+   ],
+   "vqueries": [
+    "night sky stars"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Myth three: 150 an hour",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number three, the big one: you will see one hundred and fifty meteors an hour. That headline number is called the zenithal hourly rate. It is what you would count under a perfect dark sky, with the radiant straight overhead. Space dot com reports that NASA estimates a far more humble forty to fifty meteors an hour for what the naked eye really catches. Do the arithmetic. Fifty an hour is one about every seventy-two seconds. Forty an hour is one every ninety seconds. One hundred and fifty an hour would be one every twenty-four seconds. So the shower is still excellent. It is just not the number in the headline.",
+   "queries": [
+    "meteor shower long exposure",
+    "night sky dark",
+    "clock stopwatch",
+    "stargazing"
+   ],
+   "vqueries": [
+    "stargazing night",
+    "meteor shower night sky",
+    "clock ticking"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Myth four: you need a telescope",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number four: you need a telescope. This is the opposite of true. A telescope or binoculars would show you only a tiny patch of sky, and meteors can flash anywhere. The best tool is your own eyes, a chair you can lean back in, and time. The Natural History Museum advises allowing about ten minutes for your eyes to adjust to the dark, and says faint meteors keep appearing the longer you watch. Phone screens ruin that adjustment, so keep them away. The shower is named after the constellation Gemini, where the streaks seem to start, but you do not have to stare at it. The radiant is highest around two in the morning.",
+   "queries": [
+    "person stargazing",
+    "night sky observatory",
+    "constellation Gemini",
+    "reclining chair stars"
+   ],
+   "vqueries": [
+    "stargazing night",
+    "person looking at stars",
+    "night sky timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Myth five: the Moon ruins it",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number five: moonlight ruins every meteor shower. Sometimes it does, but not this year. Sources differ slightly on the exact percentage, between about thirteen and twenty-five percent lit, but they agree on the main point: the Moon is a young crescent that sets in the evening. The Natural History Museum notes that moonlight may interrupt a little, because the peak falls just before a first quarter Moon. For most of the night after midnight, the sky should be dark. That makes this one of the better years for the Geminids, which is exactly why people are talking about them now.",
+   "queries": [
+    "crescent moon",
+    "moon phases",
+    "night sky moonset",
+    "dark sky stars"
+   ],
+   "vqueries": [
+    "crescent moon",
+    "moon night sky",
+    "sunset sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Ether_Vox.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Myth: is it dangerous?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A quieter myth is that a meteor shower is a risk. It is not. The dust that makes a Geminid is typically a speck, and it vaporizes dozens of miles up, long before it gets close to a rooftop, a car or you. Nothing about watching it needs special gear or special caution beyond a warm coat. The risk people actually face is boredom, or a cloud. That is also why the Geminids are such a friendly first shower for beginners and families. You learn the sky by just lying back and counting streaks for an evening. And honestly, nothing beats a first one.",
+   "queries": [
+    "night sky family",
+    "meteor over house",
+    "stars over roof",
+    "stargazing child"
+   ],
+   "vqueries": [
+    "stargazing night",
+    "person looking at stars",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Myth six: only one night",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number six: it all happens in one minute. In fact, the Geminids are active from about December fourth to about December twentieth. Sources disagree on the exact peak hour. One guide cites the International Meteor Organization at around fourteen hundred UTC on December fourteenth, while others list early morning that day. What matters for you is this: the nights of December thirteenth and fourteenth are both worth trying, and rates build slowly and fade slowly. If clouds ruin one night, you get another. No single minute decides it. Pick the night with the clearest sky and the fewest streetlights.",
+   "queries": [
+    "calendar December",
+    "night sky clouds",
+    "clear night sky",
+    "streetlights city night"
+   ],
+   "vqueries": [
+    "night sky clouds timelapse",
+    "city lights night",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Myth seven: all meteors look the same",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number seven: every meteor is a white flash. The Natural History Museum describes the Geminids as multicoloured. Different materials in a meteoroid glow in different colors as they vaporize, so you can see hints of yellow, green or blue. Geminids also tend to look a bit slower than some other showers, which is why the best ones seem to glide. Still, this is where honest caution matters. Colors are faint, and your eyes are poor at color in the dark. So treat color as a bonus. Brighter streaks are easiest to see even from a city, the museum says. You do not need a remote mountaintop.",
+   "queries": [
+    "colorful meteor",
+    "fireball meteor",
+    "night sky city",
+    "aurora colors"
+   ],
+   "vqueries": [
+    "meteor shower night sky",
+    "city skyline night",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What this means for you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what does all of this mean for an ordinary person? A free show, with a cheap plan. Dress warmer than you think, because the museum warns it will be cold. Find the darkest place you can get to, like a hillside or a coast. Lie back, put your phone away, and give it twenty minutes instead of two. Expect a streak every minute or so, not every twenty seconds, and treat the extra ones as a gift. The real value is not the count. It is knowing that every streak is a speck from a rock that nobody can quite classify.",
+   "queries": [
+    "family stargazing",
+    "dark sky camping",
+    "blanket night sky",
+    "stars over hills"
+   ],
+   "vqueries": [
+    "stargazing night",
+    "camping night sky",
+    "hills night stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What to watch next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the scoreboard. A star falling: myth. One hundred and fifty an hour: true only in theory, and NASA's estimate is forty to fifty. Telescope needed: myth. Moon ruins it: not this year. One night only: myth. The one fact scientists still argue about is Phaethon itself, asteroid or rock comet, and the DESTINY plus mission in twenty twenty-eight may finally settle it. So tonight, look up, give your eyes ten minutes, and count how many you catch. If you want another new space story from this week, watch this next.",
+   "queries": [
+    "night sky meteor",
+    "spacecraft asteroid",
+    "stars milky way",
+    "telescope observatory"
+   ],
+   "vqueries": [
+    "night sky stars",
+    "spacecraft launch",
+    "milky way timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "You Won't See 150 Meteors an Hour",
+   "text": "You will not see one hundred and fifty meteors an hour. That number is the theoretical maximum, under a perfect dark sky. NASA estimates that your eyes will catch only forty to fifty an hour during the Geminid peak. That is still about one every seventy-two seconds. The headline number is for a perfect sky, and yours is not, so the real number is",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The real number of Geminid meteors you can see.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#meteorshower",
+    "#geminids"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Asteroid That Sheds Dust",
+   "text": "A rock circling the Sun is making tonight's shooting stars. It is called three thousand two hundred Phaethon, and it passes closer to the Sun than Mercury does. Its surface reaches about seven hundred and thirty degrees Celsius, and the heat sheds dust. Scientists still argue whether it is an asteroid or a dead comet. A Japanese spacecraft is due there in twenty twenty-eight, and this rock is",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "The strange rock behind the Geminid meteor shower.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#asteroid",
+    "#geminids"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Coast to Coast in Two Minutes",
+   "text": "A Geminid meteor moves about twenty-two miles every second. By my math, that would cross the entire United States in about two minutes. Space dot com says top speeds reach roughly seventy-nine thousand miles an hour. The object doing it is smaller than a grain of rice. It becomes light dozens of miles up, so every streak is brief, and you will blink and miss",
+   "source_segs": [
+    "s05",
+    "s02"
+   ],
+   "music": "Ether_Vox.mp3",
+   "desc_line": "How fast a Geminid meteor really moves.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#meteors",
+    "#science"
+   ]
+  }
+ ]
+}
