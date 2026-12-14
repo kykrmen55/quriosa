@@ -1,6 +1,6 @@
 {
  "id": "009-geminids-myths",
- "status": "rewrite",
+ "status": "ready",
  "news": true,
  "why": "Geminid meteor shower peaks Dec 13-14, 2026 and is trending; myth-vs-fact angle on '150 an hour' headline; sources NHM, Space.com",
  "title": "Why You Won't See 150 Meteors an Hour (Geminids)",
@@ -270,7 +270,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Myth number one: a shooting star is a star falling out of the sky. It is not. Real stars are enormous suns, and not one of them is falling toward us. A meteor is a tiny piece of space dust, usually a speck, hitting the top of our atmosphere. It does not burn like a log. It crashes into the air so fast that the air in front of it is squeezed and heated until it glows, and the speck vaporizes dozens of miles above your head. The streak you see is mostly glowing air. The Geminids are one of the best displays of this each year.",
+   "text": "Myth number one: is a shooting star really a star falling out of the sky? It is not. Real stars are enormous suns, and not one of them is falling toward us. A meteor is a tiny piece of space dust, usually a speck, hitting the top of our atmosphere. It does not burn like a log. It crashes into the air so fast that the air in front of it is squeezed and heated until it glows, and the speck vaporizes dozens of miles above your head. The streak you see is mostly glowing air. The Geminids are one of the best displays of this each year.",
    "queries": [
     "meteor streak sky",
     "night sky stars",
@@ -316,7 +316,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Here is the part that surprises people. Phaethon is classified as an asteroid, specifically a B-type asteroid. But it sheds dust like a comet, and that is not what most asteroids do. So some scientists call it a rock comet, or a dead comet. Honestly, they do not agree on the label. The Natural History Museum in London says it may be either one. Japan's DESTINY plus spacecraft is scheduled to launch in twenty twenty-eight to study it up close. So the fact check here is simple: the Geminids come from a body that does not fit neatly in either box. That is the open question of this video.",
+   "text": "Here is the part that surprises people: what is Phaethon, exactly? Phaethon is classified as an asteroid, specifically a B-type asteroid. But it sheds dust like a comet, and that is not what most asteroids do. So some scientists call it a rock comet, or a dead comet. Honestly, they do not agree on the label. The Natural History Museum in London says it may be either one. Japan's DESTINY plus spacecraft is scheduled to launch in twenty twenty-eight to study it up close. So the fact check here is simple: the Geminids come from a body that does not fit neatly in either box. That is the open question of this video.",
    "queries": [
     "asteroid close up",
     "comet tail space",
@@ -339,7 +339,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Myth number two: meteors drift down gently. They do not. Space dot com says Geminid meteors hit the atmosphere at up to about seventy-nine thousand miles an hour. That is roughly thirty-five kilometers every second, or twenty-two miles per second. By my math, at that speed you could cross the United States from coast to coast in about two minutes. Now think about that speed hitting a piece of dust smaller than a grain of rice. It has nowhere to go. It turns into light in a heartbeat, and then it is gone, scattered as atoms high in the sky. That is why a Geminid streak is short.",
+   "text": "Myth number two: do meteors drift down gently? They do not. Space dot com says Geminid meteors hit the atmosphere at up to about seventy-nine thousand miles an hour. That is roughly thirty-five kilometers every second, or twenty-two miles per second. By my math, at that speed you could cross the United States from coast to coast in about two minutes. Now think about that speed hitting a piece of dust smaller than a grain of rice. It has nowhere to go. It turns into light in a heartbeat, and then it is gone, scattered as atoms high in the sky. That is why a Geminid streak is short.",
    "queries": [
     "meteor fast streak",
     "night sky timelapse",
@@ -403,7 +403,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Myth number four: you need a telescope. This is the opposite of true. A telescope or binoculars would show you only a tiny patch of sky, and meteors can flash anywhere. The best tool is your own eyes, a chair you can lean back in, and time. The Natural History Museum advises allowing about ten minutes for your eyes to adjust to the dark, and says faint meteors keep appearing the longer you watch. Phone screens ruin that adjustment, so keep them away. The shower is named after the constellation Gemini, where the streaks seem to start, but you do not have to stare at it. The radiant is highest around two in the morning.",
+   "text": "Myth number four: do you need a telescope? This is the opposite of true. A telescope or binoculars would show you only a tiny patch of sky, and meteors can flash anywhere. The best tool is your own eyes, a chair you can lean back in, and time. The Natural History Museum advises allowing about ten minutes for your eyes to adjust to the dark, and says faint meteors keep appearing the longer you watch. Phone screens ruin that adjustment, so keep them away. The shower is named after the constellation Gemini, where the streaks seem to start, but you do not have to stare at it. The radiant is highest around two in the morning.",
    "queries": [
     "person stargazing",
     "night sky observatory",
@@ -426,7 +426,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Myth number five: moonlight ruins every meteor shower. Sometimes it does, but not this year. Sources differ slightly on the exact percentage, between about thirteen and twenty-five percent lit, but they agree on the main point: the Moon is a young crescent that sets in the evening. The Natural History Museum notes that moonlight may interrupt a little, because the peak falls just before a first quarter Moon. For most of the night after midnight, the sky should be dark. That makes this one of the better years for the Geminids, which is exactly why people are talking about them now.",
+   "text": "Myth number five: does moonlight ruin every meteor shower? Sometimes it does, but not this year. Sources differ slightly on the exact percentage, between about thirteen and twenty-five percent lit, but they agree on the main point: the Moon is a young crescent that sets in the evening. The Natural History Museum notes that moonlight may interrupt a little, because the peak falls just before a first quarter Moon. For most of the night after midnight, the sky should be dark. That makes this one of the better years for the Geminids, which is exactly why people are talking about them now.",
    "queries": [
     "crescent moon",
     "moon phases",
@@ -610,9 +610,5 @@
     "#science"
    ]
   }
- ],
- "rewrite_reasons": [
-  "jen 2 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)",
-  "Přestavět podle RUNBOOK 'Quest structure' (krátký háček se slibem, 5–7 úkolů otázka→odpověď)."
  ]
 }

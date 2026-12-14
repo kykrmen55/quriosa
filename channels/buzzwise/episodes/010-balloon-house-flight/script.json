@@ -1,6 +1,6 @@
 {
  "id": "010-balloon-house-flight",
- "status": "rewrite",
+ "status": "ready",
  "news": true,
  "why": "Viral story Dec 11-12, 2026: Up-style house lifted by 600+ helium balloons near Temecula, record attempt ended after ~8 h; Futurism, IBTimes UK, Patch, Yahoo/AOL coverage",
  "title": "How 600 Balloons Lifted a House Into the Sky",
@@ -247,7 +247,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "On December eleventh, 2026, a house lifted off the ground near Temecula, California, and floated away on more than six hundred helium balloons. It looked like a scene from Pixar's Up, and it carried real people, led by veteran balloon pilot Jonathan Trappe. The goal was to beat a world record for the longest helium balloon flight. It landed after about eight hours, and the record stayed. So how does a house fly on party balloons, and why did the flight end early? We will go step by step, and the last step is the one that matters most.",
+   "text": "On December eleventh, 2026, a house floated away from Temecula, California, lifted by more than six hundred helium balloons. It missed the world record by hours. So how does a house fly on party balloons, and why did it come down early? Stay to the end for the answer that matters most.",
    "queries": [
     "balloons sky",
     "Up house balloons",
@@ -270,7 +270,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Here is what is confirmed. On December eleventh, the house-shaped craft lifted off from the Temecula area in Southern California. Pilot Jonathan Trappe was in charge, with YouTuber Michelle Khare and balloon pilot Benni Eimers reported aboard. The plan was to fly east toward Arizona. Coverage from Futurism, the International Business Times and others describes more than six hundred balloons, although counts in reports range from about six hundred to six hundred and nine. So treat six hundred as a round number. The sky was the stage, and the record was the target.",
+   "text": "Here is what is confirmed. First question: who flew, and when? On December eleventh, the house-shaped craft lifted off from the Temecula area in Southern California. Pilot Jonathan Trappe was in charge, with YouTuber Michelle Khare and balloon pilot Benni Eimers reported aboard. The plan was to fly east toward Arizona. Who was actually aboard? Coverage from Futurism, the International Business Times and others describes more than six hundred balloons, although counts in reports range from about six hundred to six hundred and nine. So treat six hundred as a round number. The sky was the stage, and the record was the target.",
    "queries": [
     "Temecula California",
     "balloons house",
@@ -316,7 +316,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Step one is the physics. Helium is lighter than air, so a balloon filled with it floats, the way a cork floats in water. A good rule of thumb is that one cubic meter of helium lifts roughly one kilogram, which is about two point two pounds. So, by my math, lifting a one-ton craft takes around a thousand cubic meters of helium. That is nearly half an Olympic swimming pool of gas. Spread it across hundreds of balloons and you get a floating house. This is a rough estimate, since the real craft's weight was not published in the reports I found.",
+   "text": "Next question: how much can a balloon really lift? Step one is the physics. Helium is lighter than air, so a balloon filled with it floats, the way a cork floats in water. A good rule of thumb is that one cubic meter of helium lifts roughly one kilogram, which is about two point two pounds. So, by my math, lifting a one-ton craft takes around a thousand cubic meters of helium. That is nearly half an Olympic swimming pool of gas. Spread it across hundreds of balloons and you get a floating house. This is a rough estimate, since the real craft's weight was not published in the reports I found.",
    "queries": [
     "helium balloon",
     "Olympic swimming pool",
@@ -385,7 +385,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "If you want to see how things work, subscribe. A new explainer is here every day.",
+   "text": "Now the big question: what actually limits a flight like this? If you want to see how things work, subscribe. A new explainer is here every day.",
    "queries": [
     "balloons sky",
     "clouds sky"
@@ -609,9 +609,5 @@
     "#physics"
    ]
   }
- ],
- "rewrite_reasons": [
-  "háček je moc dlouhý – první 3 věty mají mít max ~45 slov a říct, co divák dostane",
-  "Přestavět podle RUNBOOK 'Quest structure' (krátký háček se slibem, 5–7 úkolů otázka→odpověď)."
  ]
 }
