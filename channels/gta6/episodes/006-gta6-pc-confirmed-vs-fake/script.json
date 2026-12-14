@@ -1,0 +1,442 @@
+{
+ "id": "006-gta6-pc-confirmed-vs-fake",
+ "status": "ready",
+ "news": true,
+ "why": "Dec 2026: Take-Two's GitHub takedown wording fuels 'GTA 6 PC' searches and fake PC installers spread malware (TechRadar/Huntress); top-searched news now",
+ "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
+ "title_options": [
+  "GTA 6 on PC? What's Confirmed vs Fake Downloads",
+  "GTA 6 PC Release: Confirmed, Reported or Fake?",
+  "Is GTA 6 Coming to PC? What We Actually Know"
+ ],
+ "topic": "GTA 6 PC: what is confirmed (nothing announced), what is reported (Q1 2027 window), and the fake PC installers spreading malware",
+ "category": "news",
+ "publish": {
+  "description_hook": "Is GTA 6 coming to PC? Take-Two's copyright notices hint at it, but nothing has been announced. We separate confirmed facts from reports and show how fake PC downloads spread malware.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 PC",
+   "GTA 6 PC release date",
+   "GTA 6 news",
+   "GTA 6 fake download",
+   "Take-Two",
+   "Rockstar"
+  ],
+  "playlist": "GTA 6 News",
+  "affiliate": []
+ },
+ "format": "myth-vs-fact",
+ "style": "punch",
+ "grade": "neutral",
+ "outro_text": "OFFICIAL SOURCES ONLY",
+ "next_videos": [
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "PC VERSION?",
+  "highlight": "PC",
+  "badge": "FAKE?",
+  "side": "left"
+ },
+ "sources": [
+  "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release",
+  "https://tech.yahoo.com/gaming/articles/gta-6-pc-release-confirmed-170005227.html",
+  "https://www.gtaboom.com/is-gta-6-on-pc-confirmed-for-q1-2027-whats-confirmed-whats-reported-and-whats-still-missing-373e",
+  "https://www.techradar.com/pro/security/fake-gta-vi-pc-installers-seen-distributing-infostealers-and-backdoors",
+  "https://www.techradar.com/vpn/vpn-privacy-security/fake-gta-6-pc-downloads-are-spreading-malware-through-dark-web-scam-bundle-nordvpn-warns",
+  "https://www.techradar.com/pro/security/as-gta-vi-arrives-mcafee-warns-of-new-malware-as-a-service-targeting-gamers-and-its-own-customers-alike"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is GTA 6 coming to PC? Searches are exploding, and so are fake downloads. By the end you will know what is truly confirmed, what is only reported, and how to spot a fake installer before it steals your passwords.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Myth one: it is confirmed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number one: Take-Two has announced Grand Theft Auto six for PC. Is that true? No. Rockstar's own page lists the game only for PlayStation five and Xbox Series X and S, which is where it launched on November nineteenth. So where does the myth come from? From legal paperwork, which I will explain in a moment. The fair label for this myth is: not announced. Keep that phrase in your head, because the whole video is about the gap between what a company implies and what it actually announces. And a lot of people, and a lot of scammers, live inside that gap. Think of it like a restaurant that prints a menu before the kitchen opens. The menu proves somebody is thinking about it. It does not prove dinner is served.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Where the rumor started",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what happened? In early December, Take-Two sent two waves of copyright notices to take down twenty one unauthorized Grand Theft Auto six projects from GitHub. Those were unofficial attempts to run the game on PC. One report puts the total at over seven thousand unofficial projects, but counts differ between outlets, so I will stick with the twenty one that several outlets agree on. The notices refer to a build made prior to Take-Two's commercial release. Readers spotted the wording and decided it hints at a future official PC version. Is that reasonable? Let us look closely.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "What the wording really says",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the honest reading. The phrase suggests Take-Two thinks a commercial release exists or is planned. That is a hint, and it is a fair one. But it is not an announcement. One outlet points out that this may simply be standard legal language, and lawyers often write it that way. So the fact is this: a legal filing implies it, and no company has said it. No date, no store page, no system requirements. If you see a video claiming confirmed PC specs, ask where they came from. Because so far, nobody can show an official source. That brings us to the next claim. Here is my own rule of thumb: a company announces things on its own channels, with a name, a date and a platform. A lawyer's sentence in a takedown notice has none of those three.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Myth two: the date",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number two: the PC version launches in the first quarter of twenty twenty seven. What is the evidence? One report from GamesBeat mentions a potential first quarter window. Other outlets repeat it without adding a new source, and the report itself says Rockstar may adjust its timeline. So the label is: reported, unconfirmed. This is the difference between a window and a date. A window can slip, and nobody has promised it. If you are planning your upgrade budget around a quarter that no company has named, you are planning around a rumor. Waiting costs nothing. Spending early could.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this keeps you safe, subscribe, because there is a new GTA six video here every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Myth three: that download",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the dangerous myth. Myth number three: that PC download you saw is real. Can you trust it? No. Security researchers say criminals are using the demand for a PC version to spread malware. Huntress reported fake installers that carry an infostealer or a backdoor. NordVPN described a fake kit on the dark web that bundles cookie stealers, crypto drainers and hidden miners. All of this is possible because there is nothing official to compare against. When nobody knows what the real thing looks like, the fake does not have to look perfect. It only has to look hopeful. That is also why scammers love a launch period. Demand is at its peak, and there is no official page to compare with, so even a sloppy fake can look like the real thing to someone in a hurry.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "How the trap works",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How does the trap work? Huntress described one case where a legitimate text editor loads a malicious file next to it. You think you are opening a harmless program, but the editor quietly runs the bad code. The malware then goes after browser passwords, login cookies, and game accounts like Steam. Cookies matter because they let a thief log in as you without a password. That is why changing your password after the fact is not always enough. The lesson is that the danger is not the game. It is the file you run to get it, and a game that does not exist cannot be downloaded. Treat any program that asks you to run something as administrator, just to start a game, with extra suspicion.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Do the math",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a small calculation that shows the trick. A security report from Cynet, covered by McAfee, found a fake installer advertised as seventy two megabytes. The actual file was about seven hundred ninety six kilobytes. Divide seventy two thousand by seven hundred ninety six, and you get roughly ninety. So the file was about ninety times smaller than promised. Think about it: a modern open world game is dozens of gigabytes, so a file under one megabyte cannot be the game, or even a launcher for it. It can only be something else. The size alone should have been the warning.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Seven red flags",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what should you look out for? Here are seven red flags. One: any file that claims to be a PC version when none is announced. Two: a download that asks you to disable your antivirus. Three: a tiny installer for a huge game. Four: a site that wants you to complete surveys first. Five: a torrent or crack, which is also piracy. Six: a video with no official source in the description. Seven: a link in a comment. If you spot even one, close the tab. You will not miss anything, because the real version, if it ever comes, will not be hidden in a comment. Bonus flag: a deal that sounds too good, like a free copy before release.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "If you already clicked",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What if you already ran one of these files? Do not panic, and do not log in to anything on that machine. First, disconnect from the internet. Then, from a different device, change the passwords of your important accounts, starting with email, and turn on two step login. Run a full scan with a trusted security tool, and consider a clean reinstall if the scan finds something. Sign out of all sessions, because stolen cookies can keep working. This is general safety advice, not a guarantee, and if you are worried, ask a trusted professional. Acting quickly is the part that matters. And if a friend sent you the link, ask them where it came from. Many people spread these files without knowing.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What is actually confirmed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us gather the facts that are solid. The game launched on November nineteenth, twenty twenty six, on PlayStation five and Xbox Series X and S. Take-Two sent copyright notices that mention a commercial release, and twenty one projects were taken down. Rockstar and Take-Two have not announced a PC version, a date, a store or requirements. A first quarter window is a report, nothing more. And criminals are already exploiting the wait. That is the whole list. Everything else you see online, from specs to price to trailer, is either speculation or a scam wearing a costume.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "The honest verdict",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So will it come to PC? Maybe, and the legal wording makes that plausible, but plausible is not confirmed. The smart move is boring. Play it where it is officially released, or wait for a real announcement from Rockstar's own channels. Do not pay, download or click anything until then. A game that has been delayed before can wait a little longer, and your accounts are worth more than a few weeks of impatience. If you want to know what to do first when you play, watch my beginner tips video next. And remember: until it is announced, every PC download is a trap. One last thing worth remembering: patience is free. Official news will arrive loudly, in every major outlet, within minutes, so you will not miss it by waiting.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Take-Two Never Announced a PC Version",
+   "text": "Take-Two has not announced Grand Theft Auto six for PC. Rockstar lists only PlayStation five and Xbox Series X and S. The confusion comes from copyright notices against twenty one unofficial projects, which mention a build made before Take-Two's commercial release. That wording implies something, but it is not an announcement. No date, no store, no requirements. So here is the catch:",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "What is really confirmed about GTA 6 on PC.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#pc",
+    "#gaming"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A 72 MB Game That Was 796 KB",
+   "text": "A fake Grand Theft Auto six installer was advertised at seventy two megabytes. The real file was about seven hundred ninety six kilobytes. That is roughly ninety times smaller, and a security report says it carried an infostealer. A real open world game is dozens of gigabytes. If a download looks wrong, it is wrong. And the first rule is simple:",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "The file size trick behind fake GTA 6 PC downloads.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#scam",
+    "#gaming"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "No GTA 6 PC Download Is Real",
+   "text": "Right now, no Grand Theft Auto six PC download is real. Not a torrent, not a crack, not an installer. Security researchers say the fake ones go after browser passwords and login sessions. The only official versions are on PlayStation five and Xbox Series X and S. If a PC version ever comes, the news will come from Rockstar. And so far, nobody has seen that:",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "desc_line": "Why every GTA 6 PC download is a trap for now.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#safety",
+    "#gaming"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "GTA 6 na PC? Co je potvrzené a co jsou falešné stažení",
+   "hook": "Vychází GTA 6 na PC? Copyrightová upozornění Take-Two to naznačují, ale nic oznámeno nebylo. Oddělujeme potvrzená fakta od zpráv a ukazujeme, jak falešná PC stažení šíří malware.",
+   "shorts": {
+    "sh1": "Take-Two PC verzi nikdy neoznámilo",
+    "sh2": "Hra o 72 MB, která měla 796 KB",
+    "sh3": "Žádné stažení GTA 6 na PC není pravé"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 na PC? Čo je potvrdené a čo sú falošné sťahovania",
+   "hook": "Vychádza GTA 6 na PC? Copyrightové upozornenia Take-Two to naznačujú, ale nič oznámené nebolo. Oddeľujeme potvrdené fakty od správ a ukazujeme, ako falošné PC sťahovania šíria malvér.",
+   "shorts": {
+    "sh1": "Take-Two PC verziu nikdy neoznámilo",
+    "sh2": "Hra s 72 MB, ktorá mala 796 KB",
+    "sh3": "Žiadne sťahovanie GTA 6 na PC nie je pravé"
+   }
+  },
+  "pl": {
+   "title": "GTA 6 na PC? Co jest potwierdzone, a co to fałszywe pliki",
+   "hook": "Czy GTA 6 wyjdzie na PC? Zawiadomienia Take-Two to sugerują, ale nic nie ogłoszono. Oddzielamy potwierdzone fakty od doniesień i pokazujemy, jak fałszywe wersje PC rozsyłają malware.",
+   "shorts": {
+    "sh1": "Take-Two nigdy nie ogłosiło wersji na PC",
+    "sh2": "Gra 72 MB, która miała 796 KB",
+    "sh3": "Żadne pobranie GTA 6 na PC nie jest prawdziwe"
+   }
+  },
+  "de": {
+   "title": "GTA 6 für PC? Was bestätigt ist – und was Fake-Downloads sind",
+   "hook": "Kommt GTA 6 auf den PC? Take-Twos Urheberrechtsmeldungen deuten es an, doch angekündigt ist nichts. Wir trennen bestätigte Fakten von Berichten und zeigen, wie Fake-Downloads Malware verbreiten.",
+   "shorts": {
+    "sh1": "Take-Two hat keine PC-Version angekündigt",
+    "sh2": "72 MB versprochen, nur 796 KB geliefert",
+    "sh3": "Kein GTA-6-PC-Download ist echt"
+   }
+  },
+  "fr": {
+   "title": "GTA 6 sur PC ? Ce qui est confirmé et les faux téléchargements",
+   "hook": "GTA 6 arrive-t-il sur PC ? Les notifications de Take-Two le laissent penser, mais rien n'est annoncé. On sépare les faits confirmés des rumeurs et on montre comment les faux téléchargements diffusent des malwares.",
+   "shorts": {
+    "sh1": "Take-Two n'a jamais annoncé de version PC",
+    "sh2": "72 Mo annoncés, 796 Ko réels",
+    "sh3": "Aucun téléchargement GTA 6 PC n'est réel"
+   }
+  },
+  "es": {
+   "title": "¿GTA 6 en PC? Lo confirmado y las descargas falsas",
+   "hook": "¿Llegará GTA 6 a PC? Los avisos de copyright de Take-Two lo insinúan, pero nada está anunciado. Separamos lo confirmado de lo rumoreado y mostramos cómo las descargas falsas esparcen malware.",
+   "shorts": {
+    "sh1": "Take-Two nunca anunció una versión para PC",
+    "sh2": "72 MB prometidos, 796 KB reales",
+    "sh3": "Ninguna descarga de GTA 6 para PC es real"
+   }
+  },
+  "pt": {
+   "title": "GTA 6 no PC? O que é confirmado e os downloads falsos",
+   "hook": "GTA 6 vai sair no PC? Os avisos de direitos autorais da Take-Two sugerem isso, mas nada foi anunciado. Separamos o confirmado do boato e mostramos como downloads falsos espalham malware.",
+   "shorts": {
+    "sh1": "A Take-Two nunca anunciou versão para PC",
+    "sh2": "72 MB prometidos, 796 KB reais",
+    "sh3": "Nenhum download de GTA 6 para PC é real"
+   }
+  },
+  "it": {
+   "title": "GTA 6 su PC? Cosa è confermato e i falsi download",
+   "hook": "GTA 6 arriverà su PC? Gli avvisi di copyright di Take-Two lo lasciano intendere, ma nulla è stato annunciato. Distinguiamo i fatti confermati dalle voci e mostriamo come i falsi download diffondono malware.",
+   "shorts": {
+    "sh1": "Take-Two non ha mai annunciato una versione PC",
+    "sh2": "72 MB promessi, 796 KB reali",
+    "sh3": "Nessun download di GTA 6 per PC è vero"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 op pc? Wat bevestigd is en de nepdownloads",
+   "hook": "Komt GTA 6 naar pc? De auteursrechtmeldingen van Take-Two suggereren het, maar er is niets aangekondigd. We scheiden bevestigde feiten van geruchten en laten zien hoe nepdownloads malware verspreiden.",
+   "shorts": {
+    "sh1": "Take-Two kondigde nooit een pc-versie aan",
+    "sh2": "72 MB beloofd, 796 KB echt",
+    "sh3": "Geen enkele GTA 6 pc-download is echt"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 till PC? Vad som är bekräftat och falska nedladdningar",
+   "hook": "Kommer GTA 6 till PC? Take-Twos upphovsrättsanmälningar antyder det, men inget är tillkännagivet. Vi skiljer bekräftade fakta från rapporter och visar hur falska nedladdningar sprider skadlig kod.",
+   "shorts": {
+    "sh1": "Take-Two har aldrig meddelat någon PC-version",
+    "sh2": "72 MB utlovat, 796 KB på riktigt",
+    "sh3": "Ingen GTA 6-nedladdning till PC är äkta"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 PC'ye geliyor mu? Onaylananlar ve sahte indirmeler",
+   "hook": "GTA 6 PC'ye gelecek mi? Take-Two'nun telif bildirimleri bunu ima ediyor ama duyuru yok. Onaylı bilgileri söylentilerden ayırıyor ve sahte indirmelerin nasıl zararlı yazılım yaydığını gösteriyoruz.",
+   "shorts": {
+    "sh1": "Take-Two PC sürümünü hiç duyurmadı",
+    "sh2": "72 MB denildi, gerçekte 796 KB",
+    "sh3": "Hiçbir GTA 6 PC indirmesi gerçek değil"
+   }
+  },
+  "ru": {
+   "title": "GTA 6 на ПК? Что подтверждено и что — фейковые загрузки",
+   "hook": "Выйдет ли GTA 6 на ПК? Уведомления Take-Two о нарушении авторских прав намекают на это, но ничего не объявлено. Отделяем факты от слухов и показываем, как фейковые загрузки распространяют вредоносы.",
+   "shorts": {
+    "sh1": "Take-Two не объявляла версию для ПК",
+    "sh2": "Обещали 72 МБ, на деле 796 КБ",
+    "sh3": "Ни одна загрузка GTA 6 для ПК не настоящая"
+   }
+  },
+  "uk": {
+   "title": "GTA 6 на ПК? Що підтверджено і що — фейкові завантаження",
+   "hook": "Чи вийде GTA 6 на ПК? Повідомлення Take-Two про авторські права натякають на це, але нічого не оголошено. Відокремлюємо факти від чуток і показуємо, як фейкові завантаження поширюють шкідливе ПЗ.",
+   "shorts": {
+    "sh1": "Take-Two не оголошувала версію для ПК",
+    "sh2": "Обіцяли 72 МБ, насправді 796 КБ",
+    "sh3": "Жодне завантаження GTA 6 для ПК не справжнє"
+   }
+  },
+  "ar": {
+   "title": "GTA 6 على الكمبيوتر؟ ما المؤكد وما التنزيلات المزيفة",
+   "hook": "هل ستصدر GTA 6 على الكمبيوتر؟ إشعارات حقوق النشر من Take-Two توحي بذلك لكن لم يُعلن شيء. نفصل الحقائق المؤكدة عن التقارير ونوضح كيف تنشر التنزيلات المزيفة البرمجيات الخبيثة.",
+   "shorts": {
+    "sh1": "Take-Two لم تعلن أبدًا نسخة للكمبيوتر",
+    "sh2": "وُعد بـ ٧٢ ميغابايت والحقيقة ٧٩٦ كيلوبايت",
+    "sh3": "لا يوجد تنزيل حقيقي لـ GTA 6 للكمبيوتر"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 PC पर? क्या पक्का है और कौन से डाउनलोड नकली हैं",
+   "hook": "क्या GTA 6 PC पर आएगा? Take-Two के कॉपीराइट नोटिस इशारा करते हैं, पर कोई घोषणा नहीं हुई। हम पुष्ट तथ्यों को रिपोर्ट्स से अलग करते हैं और दिखाते हैं कि नकली डाउनलोड मैलवेयर कैसे फैलाते हैं।",
+   "shorts": {
+    "sh1": "Take-Two ने PC वर्ज़न की घोषणा नहीं की",
+    "sh2": "72 MB का वादा, असल में 796 KB",
+    "sh3": "GTA 6 का कोई PC डाउनलोड असली नहीं"
+   }
+  },
+  "id": {
+   "title": "GTA 6 di PC? Yang terkonfirmasi dan unduhan palsu",
+   "hook": "Apakah GTA 6 hadir di PC? Pemberitahuan hak cipta Take-Two mengisyaratkannya, tapi belum ada pengumuman. Kami pisahkan fakta terkonfirmasi dari laporan dan tunjukkan bagaimana unduhan palsu menyebar malware.",
+   "shorts": {
+    "sh1": "Take-Two tak pernah umumkan versi PC",
+    "sh2": "Dijanjikan 72 MB, aslinya 796 KB",
+    "sh3": "Tidak ada unduhan GTA 6 PC yang asli"
+   }
+  },
+  "ja": {
+   "title": "GTA 6のPC版は?確認済みの事実と偽ダウンロード",
+   "hook": "GTA 6はPCに来るのか?Take-Twoの著作権通知は示唆しますが、正式発表はありません。確認済みの事実と報道を分け、偽ダウンロードがマルウェアを広める仕組みを解説します。",
+   "shorts": {
+    "sh1": "Take-TwoはPC版を発表していない",
+    "sh2": "72MBのはずが実際は796KB",
+    "sh3": "本物のGTA 6 PCダウンロードは存在しない"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 PC 출시? 확인된 사실과 가짜 다운로드",
+   "hook": "GTA 6가 PC로 나올까요? Take-Two의 저작권 통지가 암시하지만 공식 발표는 없습니다. 확인된 사실과 보도를 구분하고, 가짜 다운로드가 악성코드를 퍼뜨리는 방식을 보여드립니다.",
+   "shorts": {
+    "sh1": "Take-Two는 PC 버전을 발표한 적 없다",
+    "sh2": "72MB라더니 실제는 796KB",
+    "sh3": "진짜 GTA 6 PC 다운로드는 없다"
+   }
+  },
+  "vi": {
+   "title": "GTA 6 trên PC? Điều đã xác nhận và các bản tải giả",
+   "hook": "GTA 6 có ra mắt trên PC không? Thông báo bản quyền của Take-Two gợi ý điều đó nhưng chưa có công bố. Chúng tôi tách sự thật đã xác nhận khỏi tin đồn và chỉ cách bản tải giả phát tán mã độc.",
+   "shorts": {
+    "sh1": "Take-Two chưa từng công bố bản PC",
+    "sh2": "Quảng cáo 72 MB, thực tế 796 KB",
+    "sh3": "Không có bản tải GTA 6 PC nào là thật"
+   }
+  },
+  "th": {
+   "title": "GTA 6 บนพีซี? อะไรยืนยันแล้ว และไฟล์ดาวน์โหลดปลอม",
+   "hook": "GTA 6 จะมาบนพีซีไหม? หนังสือแจ้งลิขสิทธิ์ของ Take-Two บอกเป็นนัย แต่ยังไม่มีประกาศ เราแยกข้อเท็จจริงที่ยืนยันแล้วออกจากข่าว และแสดงว่าไฟล์ปลอมแพร่มัลแวร์อย่างไร",
+   "shorts": {
+    "sh1": "Take-Two ไม่เคยประกาศเวอร์ชันพีซี",
+    "sh2": "โฆษณา 72 MB แต่จริงๆ 796 KB",
+    "sh3": "ไม่มีไฟล์ดาวน์โหลด GTA 6 พีซีที่เป็นของจริง"
+   }
+  }
+ }
+}
