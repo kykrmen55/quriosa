@@ -1,0 +1,583 @@
+{
+ "id": "012-bepicolombo-splits-at-mercury",
+ "status": "ready",
+ "news": true,
+ "why": "Space story of Dec 9-11, 2026: BepiColombo's MPO and Mio orbiters separated in orbit around Mercury on Dec 9 after a shortened orbit-insertion burn on Nov 21; verified via ESA, Nature, Eos, Phys.org",
+ "title": "Two Spacecraft Just Split Apart Above Mercury",
+ "title_options": [
+  "Two Spacecraft Just Split Apart Above Mercury",
+  "The Glitch That Almost Sank an Eight-Year Mission",
+  "Why It Took Nine Flybys to Reach Mercury"
+ ],
+ "topic": "BepiColombo MPO and Mio orbiters separated in orbit around Mercury on December 9, 2026 after a shortened insertion burn on November 21",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Dvě sondy se rozdělily nad Merkurem",
+   "hook": "V noci 9. prosince 2026 se nad Merkurem oddělily dvě sondy BepiColombo po osmi letech společné cesty. Co se stalo, co se pokazilo a co bude dál?",
+   "shorts": {
+    "sh1": "Dvě sondy se rozdělily nad Merkurem",
+    "sh2": "Chyba softwaru málem zničila osmiletou cestu",
+    "sh3": "Proč trvalo devět průletů dostat se k Merkuru"
+   }
+  },
+  "sk": {
+   "title": "Dve sondy sa rozdelili nad Merkúrom",
+   "hook": "V noci 9. decembra 2026 sa nad Merkúrom oddelili dve sondy BepiColombo po ôsmich rokoch spoločnej cesty. Čo sa stalo, čo sa pokazilo a čo bude ďalej?",
+   "shorts": {
+    "sh1": "Dve sondy sa rozdelili nad Merkúrom",
+    "sh2": "Chyba softvéru takmer zničila osemročnú cestu",
+    "sh3": "Prečo trvalo deväť preletov dostať sa k Merkúru"
+   }
+  },
+  "pl": {
+   "title": "Dwie sondy rozdzieliły się nad Merkurym",
+   "hook": "W nocy 9 grudnia 2026 dwie sondy BepiColombo rozdzieliły się nad Merkurym po ośmiu latach wspólnej drogi. Co poszło nie tak i co dalej?",
+   "shorts": {
+    "sh1": "Dwie sondy rozdzieliły się nad Merkurym",
+    "sh2": "Błąd oprogramowania prawie zepsuł ośmioletnią podróż",
+    "sh3": "Dlaczego do Merkurego trzeba dziewięciu przelotów"
+   }
+  },
+  "de": {
+   "title": "Zwei Raumsonden trennen sich über dem Merkur",
+   "hook": "In der Nacht zum 10. Dezember 2026 trennten sich über dem Merkur die zwei BepiColombo-Sonden nach acht Jahren gemeinsamer Reise. Was schiefging und was jetzt kommt.",
+   "shorts": {
+    "sh1": "Zwei Sonden trennen sich über dem Merkur",
+    "sh2": "Ein Softwarefehler gefährdete die Acht-Jahres-Reise",
+    "sh3": "Warum neun Vorbeiflüge bis zum Merkur nötig waren"
+   }
+  },
+  "fr": {
+   "title": "Deux sondes se séparent au-dessus de Mercure",
+   "hook": "Dans la nuit du 9 décembre 2026, les deux sondes de BepiColombo se sont séparées au-dessus de Mercure après huit ans de voyage. Ce qui a failli mal tourner, et la suite.",
+   "shorts": {
+    "sh1": "Deux sondes se séparent près de Mercure",
+    "sh2": "Un bug a failli ruiner huit ans de voyage",
+    "sh3": "Pourquoi neuf survols pour atteindre Mercure"
+   }
+  },
+  "es": {
+   "title": "Dos sondas se separan sobre Mercurio",
+   "hook": "En la noche del 9 de diciembre de 2026, las dos sondas de BepiColombo se separaron sobre Mercurio tras ocho años juntas. Qué falló y qué viene ahora.",
+   "shorts": {
+    "sh1": "Dos sondas se separan sobre Mercurio",
+    "sh2": "Un fallo casi arruina un viaje de ocho años",
+    "sh3": "Por qué hicieron falta nueve sobrevuelos"
+   }
+  },
+  "pt": {
+   "title": "Duas sondas se separam sobre Mercúrio",
+   "hook": "Na noite de 9 de dezembro de 2026, as duas sondas da BepiColombo se separaram sobre Mercúrio após oito anos juntas. O que deu errado e o que vem agora.",
+   "shorts": {
+    "sh1": "Duas sondas se separam sobre Mercúrio",
+    "sh2": "Uma falha quase arruinou oito anos de viagem",
+    "sh3": "Por que foram precisos nove sobrevoos"
+   }
+  },
+  "it": {
+   "title": "Due sonde si separano sopra Mercurio",
+   "hook": "Nella notte del 9 dicembre 2026 le due sonde di BepiColombo si sono separate sopra Mercurio dopo otto anni insieme. Cosa è andato storto e cosa succede ora.",
+   "shorts": {
+    "sh1": "Due sonde si separano sopra Mercurio",
+    "sh2": "Un errore software ha rischiato otto anni di viaggio",
+    "sh3": "Perché servono nove sorvoli per Mercurio"
+   }
+  },
+  "nl": {
+   "title": "Twee ruimtesondes splitsen boven Mercurius",
+   "hook": "In de nacht van 9 december 2026 splitsten de twee BepiColombo-sondes boven Mercurius na acht jaar samen reizen. Wat ging bijna mis en wat komt er nu?",
+   "shorts": {
+    "sh1": "Twee sondes splitsen boven Mercurius",
+    "sh2": "Softwarefout bedreigde acht jaar reizen",
+    "sh3": "Waarom negen scheervluchten naar Mercurius"
+   }
+  },
+  "sv": {
+   "title": "Två rymdsonder delar sig ovanför Merkurius",
+   "hook": "Natten till den 10 december 2026 delade sig BepiColombos två sonder ovanför Merkurius efter åtta år tillsammans. Vad gick snett och vad händer nu?",
+   "shorts": {
+    "sh1": "Två sonder delar sig ovanför Merkurius",
+    "sh2": "Ett mjukvarufel hotade åtta års resa",
+    "sh3": "Varför nio förbiflygningar till Merkurius"
+   }
+  },
+  "tr": {
+   "title": "İki uzay sondası Merkür'ün üzerinde ayrıldı",
+   "hook": "9 Aralık 2026 gecesi BepiColombo'nun iki sondası, sekiz yıllık ortak yolculuğun ardından Merkür'ün üzerinde ayrıldı. Ne ters gitti, sırada ne var?",
+   "shorts": {
+    "sh1": "İki sonda Merkür'ün üzerinde ayrıldı",
+    "sh2": "Bir yazılım hatası sekiz yılı riske attı",
+    "sh3": "Merkür'e neden dokuz yakın geçiş gerekti"
+   }
+  },
+  "ru": {
+   "title": "Два зонда разделились над Меркурием",
+   "hook": "В ночь на 10 декабря 2026 года два зонда BepiColombo разделились над Меркурием после восьми лет совместного пути. Что пошло не так и что дальше?",
+   "shorts": {
+    "sh1": "Два зонда разделились над Меркурием",
+    "sh2": "Сбой ПО чуть не погубил восьмилетний полёт",
+    "sh3": "Зачем девять облётов до Меркурия"
+   }
+  },
+  "uk": {
+   "title": "Два зонди розділилися над Меркурієм",
+   "hook": "У ніч проти 10 грудня 2026 року два зонди BepiColombo розділилися над Меркурієм після восьми років спільного шляху. Що пішло не так і що далі?",
+   "shorts": {
+    "sh1": "Два зонди розділилися над Меркурієм",
+    "sh2": "Збій ПЗ мало не зіпсував восьмирічну подорож",
+    "sh3": "Навіщо дев'ять прольотів до Меркурія"
+   }
+  },
+  "ar": {
+   "title": "مسباران ينفصلان فوق عطارد",
+   "hook": "في ليلة 9 ديسمبر 2026 انفصل مسبارا بيبي كولومبو فوق عطارد بعد ثماني سنوات معًا. ماذا حدث، وما الذي ينتظرنا؟",
+   "shorts": {
+    "sh1": "مسبارا عطارد ينفصلان في المدار",
+    "sh2": "خلل برمجي كاد يفسد رحلة ثماني سنوات",
+    "sh3": "لماذا احتاج عطارد تسع عمليات مرور"
+   }
+  },
+  "hi": {
+   "title": "बुध के ऊपर दो अंतरिक्ष यान अलग हुए",
+   "hook": "9 दिसंबर 2026 की रात BepiColombo के दोनों यान आठ साल साथ चलने के बाद बुध के ऊपर अलग हुए। क्या गड़बड़ हुई और आगे क्या होगा?",
+   "shorts": {
+    "sh1": "बुध के ऊपर दो यान अलग हुए",
+    "sh2": "सॉफ्टवेयर की गड़बड़ी से आठ साल की यात्रा खतरे में",
+    "sh3": "बुध तक पहुँचने में नौ फ्लाईबाई क्यों लगे"
+   }
+  },
+  "id": {
+   "title": "Dua Wahana Berpisah di Atas Merkurius",
+   "hook": "Pada malam 9 Desember 2026, dua wahana BepiColombo berpisah di atas Merkurius setelah delapan tahun bersama. Apa yang nyaris gagal dan apa selanjutnya?",
+   "shorts": {
+    "sh1": "Dua wahana berpisah di atas Merkurius",
+    "sh2": "Gangguan perangkat lunak nyaris gagalkan misi",
+    "sh3": "Mengapa butuh sembilan lintasan ke Merkurius"
+   }
+  },
+  "ja": {
+   "title": "2機の探査機が水星の上空で分離",
+   "hook": "2026年12月9日の夜、ベピコロンボの2機の探査機が8年の旅を経て水星上空で分離しました。何が起き、次に何が待っているのか。",
+   "shorts": {
+    "sh1": "2機の探査機が水星上空で分離",
+    "sh2": "ソフトの不具合で8年の旅が危機に",
+    "sh3": "水星到達になぜ9回のフライバイ？"
+   }
+  },
+  "ko": {
+   "title": "두 탐사선이 수성 상공에서 분리됐다",
+   "hook": "2026년 12월 9일 밤, 베피콜롬보의 두 탐사선이 8년의 동행을 마치고 수성 상공에서 분리됐습니다. 무엇이 잘못됐고 다음은 무엇일까요?",
+   "shorts": {
+    "sh1": "두 탐사선이 수성 상공에서 분리",
+    "sh2": "소프트웨어 오류가 8년 여정을 위협",
+    "sh3": "수성까지 왜 9번의 근접비행이 필요했나"
+   }
+  },
+  "vi": {
+   "title": "Hai tàu thăm dò tách nhau trên sao Thủy",
+   "hook": "Đêm 9/12/2026, hai tàu BepiColombo tách nhau trên sao Thủy sau tám năm đồng hành. Điều gì suýt hỏng và tiếp theo là gì?",
+   "shorts": {
+    "sh1": "Hai tàu tách nhau trên sao Thủy",
+    "sh2": "Lỗi phần mềm suýt phá hỏng chuyến đi 8 năm",
+    "sh3": "Vì sao cần chín lần bay ngang để tới sao Thủy"
+   }
+  },
+  "th": {
+   "title": "ยานสองลำแยกตัวเหนือดาวพุธ",
+   "hook": "คืนวันที่ 9 ธ.ค. 2026 ยานสองลำของ BepiColombo แยกกันเหนือดาวพุธหลังเดินทางด้วยกัน 8 ปี อะไรเกือบพัง และต่อไปคืออะไร",
+   "shorts": {
+    "sh1": "ยานสองลำแยกตัวเหนือดาวพุธ",
+    "sh2": "ซอฟต์แวร์ขัดข้องเกือบทำภารกิจ 8 ปีพัง",
+    "sh3": "ทำไมต้องบินผ่าน 9 ครั้งกว่าจะถึงดาวพุธ"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On the night of December 9, 2026, ESA's and JAXA's BepiColombo orbiters separated above Mercury after eight years of travel and one near-miss glitch. Here is the story, what was fixed and what comes next.",
+  "tags": [
+   "BepiColombo",
+   "Mercury",
+   "ESA",
+   "JAXA",
+   "Mio",
+   "space news",
+   "spacecraft",
+   "gravity assist",
+   "space explained",
+   "solar system"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "story",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "TWO PROBES, ONE PLANET",
+ "next_videos": [
+  {
+   "thumb": "../004-terra-satellite-ends/thumbnail.png",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+   "video_id": "7PR1pABCFbM"
+  },
+  {
+   "thumb": "../003-roman-first-images/thumbnail.png",
+   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+   "video_id": "rY-BVYSkw14"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s08/01.jpg",
+  "headline": "SPLIT ABOVE MERCURY",
+  "highlight": "MERCURY",
+  "badge": "8 YEARS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+  "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+  "https://www.nature.com/articles/d41586-026-03803-8",
+  "https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury",
+  "https://phys.org/news/2026-12-years-flybys-bepicolombo-orbiting-mercury.html",
+  "https://www.technology.org/2026/12/11/bepicolombo-mpo-mio-separate-mercury-first-image/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The promise",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On the night of December ninth, 2026, two spacecraft that had traveled together for eight years separated above Mercury. One tiny glitch almost spoiled the arrival. By the end you will know what went wrong, what was fixed, and what these two probes will study next.",
+   "queries": [
+    "Mercury planet",
+    "BepiColombo spacecraft",
+    "ESA",
+    "space probe"
+   ],
+   "vqueries": [
+    "planet mercury",
+    "spacecraft in space",
+    "solar system animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Launch and the long road",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How do you even get to Mercury? Not in a straight line. BepiColombo launched on October twentieth, 2018, a joint mission of the European Space Agency and Japan's JAXA. It carried two orbiters stacked together: ESA's Mercury Planetary Orbiter and Japan's Mio. Then it began a looping route that ESA counts as nine flybys: one of Earth, two of Venus, and six of Mercury itself. By my math, that is roughly one gravity-assist encounter every eleven months for eight years. The mission is named after Giuseppe Colombo, nicknamed Bepi, an Italian scientist whose orbital ideas made routes like this possible. Eight years and one month is about two thousand nine hundred and fifty days between launch and arrival.",
+   "queries": [
+    "rocket launch",
+    "BepiColombo launch",
+    "Ariane 5",
+    "Earth from space"
+   ],
+   "vqueries": [
+    "rocket launch night",
+    "earth from space",
+    "venus planet"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Why so many flybys",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why not fly straight in? Because Mercury sits deep in the Sun's gravity. A spacecraft falling toward the Sun keeps speeding up, and slowing down enough to be captured by a small planet takes enormous fuel. Flybys act like free brakes. Each pass bends the path and trims some speed without burning much propellant. So the eight-year trip was not a delay. It was the cheapest way to arrive slowly enough to stay. Think of it as the long way around that makes the short stop possible. Here is a comparison. Reaching Mars can take about seven months. Reaching Mercury took eight years. Distance in space is not about how far away something is. It is about how much speed you must lose.",
+   "queries": [
+    "gravity assist diagram",
+    "sun solar flare",
+    "orbit diagram",
+    "planet flyby"
+   ],
+   "vqueries": [
+    "sun flare",
+    "solar system orbit",
+    "space animation"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "November twenty-first",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Then came the hard part. On November twenty-first, 2026, starting at about eighteen twenty-four UTC, the spacecraft had to enter orbit around Mercury. Will the engines do what they must? ESA says it used a method called weak stability capture, which lets Mercury's gentle pull grab the spacecraft with the least possible braking. It is a delicate dance between the Sun's gravity and the planet's. One mistake, and the probe simply keeps flying past. This was the moment the mission had been built for. Imagine catching a thrown ball while running toward the person who threw it. You must slow down gently or you will fly right past. That is the scale of the problem, only at thousands of kilometers per hour.",
+   "queries": [
+    "Mercury surface",
+    "spacecraft engine",
+    "mission control",
+    "orbit insertion"
+   ],
+   "vqueries": [
+    "mission control room",
+    "spacecraft thruster",
+    "mercury planet"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this is making space news easier to follow, subscribe. There is a new explainer here every day.",
+   "queries": [
+    "subscribe button"
+   ],
+   "vqueries": [
+    "notification bell"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "The glitch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And here is the twist. Reports say a software problem cut the engine burn shorter than planned. Did the mission fail? No. ESA's own headline says BepiColombo reached orbit safely despite an unexpected challenge. The capture still worked, but the orbit was not the one planners wanted. It was longer and different, so the team had to design a new route to the final science orbit. A shortened burn sounds like a disaster. In practice it became a puzzle that engineers had days, not years, to solve. Why does that matter to you? Because software is part of every modern machine, from cars to phones. The same kind of problem, a small instruction in the wrong place, can show up anywhere, and the best defense is the same one: testing, margins and a plan B.",
+   "queries": [
+    "engineer at computer",
+    "software code",
+    "mission control",
+    "satellite"
+   ],
+   "vqueries": [
+    "engineers working computers",
+    "software developer coding",
+    "control room screens"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The fix",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How did they fix it? ESA says it planned a new route to Mio's science orbit within days, and that no additional burns were required beyond those already planned. The last of the corrections was completed on December seventh. Notice the quiet lesson. The mission had been designed with margins, so that one bad burn did not end an eight-year investment. Good engineering is often invisible. The headline is the glitch. The real story is that the plan had room for it. Some people ask whether this changes the science. Mission teams say the plan still leads to the same destination, though it adds waiting time. The honest answer is that the effect on the final data will only be clear once routine observations begin in twenty twenty-seven.",
+   "queries": [
+    "spacecraft thrusters",
+    "control room",
+    "engineer team",
+    "space mission patch"
+   ],
+   "vqueries": [
+    "spacecraft thrusters",
+    "engineers meeting",
+    "space animation"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "The separation",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Next question: why split in two? On the night of December ninth, 2026, the two orbiters separated. Eos puts the moment at eleven forty-seven p.m. Central European Time, about eight thousand eight hundred and fifty kilometers above Mercury's surface. Technology dot org says eight thousand eight hundred and forty-seven, so the two reports differ slightly. That is about five thousand five hundred miles. ESA says BepiColombo is now the first mission to put two spacecraft around Mercury, and Mio's first signal arrived after the separation. Why separate at all? Each orbiter must fly a different path at a different height, so they cannot stay stacked forever. Staying together was useful for the journey. Separation is the moment the two probes stop traveling and start working.",
+   "queries": [
+    "spacecraft separation",
+    "two satellites orbit",
+    "Mercury orbit",
+    "ESA ESOC"
+   ],
+   "vqueries": [
+    "spacecraft in orbit",
+    "planet mercury",
+    "satellite orbiting earth"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Floating_Cities.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Two orbiters, two jobs",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why two spacecraft? Because Mercury has two big puzzles. ESA's orbiter will study the planet itself: its surface, its inside, its thin atmosphere. Japan's Mio will study Mercury's magnetic field and the charged particles streaming past it. Together they let scientists see the planet and its surroundings at the same time. It is like studying a lake and the weather above it, with two observers instead of one. Neither can see everything alone, which is exactly why the mission was built as a pair. Mercury is also odd because it has a magnetic field at all. Scientists still debate why such a small, slowly spinning planet keeps one. That is one of the big open questions this pair of probes was built to attack, and no single instrument could settle it alone.",
+   "queries": [
+    "Mercury magnetic field",
+    "charged particles",
+    "Mercury planet surface",
+    "solar wind"
+   ],
+   "vqueries": [
+    "solar wind aurora",
+    "planet surface",
+    "magnetic field animation"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Not the first, but the second",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is this the first time anyone orbits Mercury? No. NASA's MESSENGER orbited from March twenty eleven until April twenty fifteen. Before that, Mariner Ten made flybys in the mid nineteen seventies. So BepiColombo is the second orbital mission, and the first with two spacecraft. The difference matters. MESSENGER mapped the whole planet. BepiColombo aims to ask deeper questions: what is Mercury made of, why is its magnetic field so strange, and why does such a small planet have such a huge metal core? Think of MESSENGER as the first detailed map, and BepiColombo as the follow-up survey. A map tells you where things are. A survey tells you why they are there.",
+   "queries": [
+    "MESSENGER spacecraft",
+    "Mariner 10",
+    "Mercury map",
+    "NASA"
+   ],
+   "vqueries": [
+    "nasa spacecraft",
+    "mercury planet",
+    "space probe"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "How big is Mercury",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How small is Mercury really? It is about forty-eight hundred and eighty kilometers across, around thirty-eight percent of Earth's width, and about forty percent wider than our Moon. Yet it is the closest planet to the Sun, so its daytime side bakes while its night side freezes. The swings between day and night are huge. That makes it a natural laboratory for extremes, and spacecraft there must be built with heat shields and special radiators. A normal satellite would not survive for long. Compare that with Earth, where the atmosphere spreads heat around. Mercury has almost none, so the heat has nowhere to go. That is why scientists find it such a clean test of how planets behave without a thick air blanket.",
+   "queries": [
+    "Mercury and Earth comparison",
+    "moon surface",
+    "heat shield",
+    "sun close up"
+   ],
+   "vqueries": [
+    "moon surface",
+    "sun flare",
+    "planet comparison animation"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What happens next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What happens next? The ESA orbiter will gradually descend until March twenty twenty-seven, when it should reach its working orbit between about four hundred and fifteen hundred kilometers above the surface. Routine science is expected to begin in April twenty twenty-seven. So the real data is still months away. Watch for the first image releases, and remember that early pictures from a new mission are often a preview, not the full discovery. Patience is part of space science. There is also a practical caution. Spacecraft schedules slip. If dates move by weeks or months, that does not mean something went wrong. It usually means the team is being careful, and careful is how an eight-year mission reaches the finish.",
+   "queries": [
+    "calendar 2027",
+    "spacecraft orbit",
+    "Mercury craters",
+    "science data"
+   ],
+   "vqueries": [
+    "calendar pages",
+    "planet mercury",
+    "spacecraft in orbit"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What it means for you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what does this mean for an ordinary person? Three things. First, it shows how patient science can be: a mission launched in twenty eighteen is only starting its main work now. Second, it shows how engineers handle trouble: with backups, not panic. Third, it is a reminder that our own Solar System still has unanswered questions. If a glitch can't stop a probe eight years from home, maybe your own long project can survive a bad day. If you want another space story from this week, watch this next. Long projects feel slow, until the day the first picture arrives.",
+   "queries": [
+    "space exploration",
+    "telescope observatory",
+    "mission control cheering",
+    "night sky"
+   ],
+   "vqueries": [
+    "night sky stars",
+    "mission control room",
+    "solar system animation"
+   ],
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Two Spacecraft Just Split Above Mercury",
+   "text": "Two spacecraft just split apart above Mercury after traveling together for eight years. On the night of December ninth, twenty twenty-six, ESA's orbiter and Japan's Mio separated about eight thousand eight hundred kilometers above the surface. It is the first time two spacecraft will study Mercury at once. One does the planet, the other does the magnetic space around it. Two spacecraft just split apart,",
+   "source_segs": [
+    "s08",
+    "s09"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "BepiColombo's two orbiters separate at Mercury.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#mercury",
+    "#esa"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Glitch Almost Ruined an Eight-Year Trip",
+   "text": "A software glitch almost ruined an eight-year trip. On November twenty-first, BepiColombo's engine burn was cut shorter than planned as it entered orbit around Mercury. The probe was still captured. ESA planned a new route within days, and no extra burns were needed. The lesson is simple: build in margins. A software glitch almost ruined",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "How BepiColombo survived a shortened engine burn.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#engineering",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Why It Took Nine Flybys To Reach Mercury",
+   "text": "Mercury is close to us, yet it took nine flybys to reach. The reason is the Sun. Falling toward it makes a spacecraft speed up, so each flyby of Earth, Venus and Mercury works like a free brake. BepiColombo launched in twenty eighteen and arrived in twenty twenty-six. Closer does not mean easier, because Mercury is close to us, yet",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Floating_Cities.mp3",
+   "desc_line": "Why Mercury is so hard to reach.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#physics",
+    "#mercury"
+   ]
+  }
+ ]
+}
