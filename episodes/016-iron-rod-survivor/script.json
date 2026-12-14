@@ -1,6 +1,6 @@
 {
  "id": "016-iron-rod-survivor",
- "status": "ready",
+ "status": "rewrite",
  "news": false,
  "why": "Evergreen human body/brain story (category not used yet), 'story' format with a myth-vs-record twist; fills the queue after topical episodes.",
  "title": "The Man Who Survived an Iron Rod Through His Skull",
@@ -688,5 +688,8 @@
     "#museum"
    ]
   }
+ ],
+ "rewrite_reasons": [
+  "jen 2 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)"
  ]
 }

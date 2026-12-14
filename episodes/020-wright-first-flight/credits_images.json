@@ -1,0 +1,904 @@
+{
+ "s01": [
+  {
+   "title": "File:First flight2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1920px-First_flight2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s01/00.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.336
+  },
+  {
+   "title": "File:Wrightflyer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wrightflyer.jpg/1920px-Wrightflyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s01/01.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.328
+  },
+  {
+   "title": "File:1903-12 Wright-Flyer-side-view.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/1903-12_Wright-Flyer-side-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:1903-12_Wright-Flyer-side-view.jpg",
+   "license": "Public domain",
+   "artist": "Wright brothers",
+   "file": "img/s01/02.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:1903 Wright Flyer and buildings at Kill Devil Hills.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/1903_Wright_Flyer_and_buildings_at_Kill_Devil_Hills.jpg/1920px-1903_Wright_Flyer_and_buildings_at_Kill_Devil_Hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_and_buildings_at_Kill_Devil_Hills.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Wilbur Wright (1867–1912) and/or Orville Wright (1871–1948).",
+   "file": "img/s01/03.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:1903 Wright Flyer on launch track before unsuccessful flight attempt 14 December 1903.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg/1920px-1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Wilbur Wright (1867–1912) and/or Orville Wright (1871–1948).",
+   "file": "img/s01/04.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.348
+  },
+  {
+   "title": "File:NASM-NASM2022-00100A-000001 I 1903 Wright Flyer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg/1920px-NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg",
+   "license": "CC0",
+   "artist": "Smithsonian\n\n3d Digitization",
+   "file": "img/s01/05.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.335
+  },
+  {
+   "title": "File:Orville Katherine Wilbur Wright c1910.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Orville_Katherine_Wilbur_Wright_c1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Orville_Katherine_Wilbur_Wright_c1910.jpg",
+   "license": "Public domain",
+   "artist": "Unattributed",
+   "file": "img/s01/06.jpg",
+   "query": "Wright brothers",
+   "clip_score": 0.318
+  },
+  {
+   "title": "File:19060107 Another attempt to solve aerial navigation problem - Wright Brothers - The New York Times.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/19060107_Another_attempt_to_solve_aerial_navigation_problem_-_Wright_Brothers_-_The_New_York_Times.jpg/1920px-19060107_Another_attempt_to_solve_aerial_navigation_problem_-_Wright_Brothers_-_The_New_York_Times.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:19060107_Another_attempt_to_solve_aerial_navigation_problem_-_Wright_Brothers_-_The_New_York_Times.jpg",
+   "license": "Public domain",
+   "artist": "The New York Times (newspaper, 1906)",
+   "file": "img/s01/07.jpg",
+   "query": "Wright brothers",
+   "clip_score": 0.291
+  },
+  {
+   "title": "File:Orville and Wilbur Wright, full length portrait, standing, wearing derbies LCCN2016649438.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Orville_and_Wilbur_Wright%2C_full_length_portrait%2C_standing%2C_wearing_derbies_LCCN2016649438.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Orville_and_Wilbur_Wright,_full_length_portrait,_standing,_wearing_derbies_LCCN2016649438.jpg",
+   "license": "Public domain",
+   "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "file": "img/s01/08.jpg",
+   "query": "Wright brothers",
+   "clip_score": 0.349
+  },
+  {
+   "title": "File:The Wright Brothers; first powered flight HU98267.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_Wright_Brothers%3B_first_powered_flight_HU98267.jpg/1920px-The_Wright_Brothers%3B_first_powered_flight_HU98267.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Wright_Brothers;_first_powered_flight_HU98267.jpg",
+   "license": "Public domain",
+   "artist": "\nDaniels John T, Kill Devil Hills Life Saving Station",
+   "file": "img/s01/09.jpg",
+   "query": "Wright brothers",
+   "clip_score": 0.329
+  },
+  {
+   "title": "File:1902 Wright Brothers' Glider Tests - GPN-2002-000125.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg/1920px-1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "file": "img/s01/10.jpg",
+   "query": "Wright brothers",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:Pau - Miss Catherine, MM. Orville et Wilbur Wright en promenade - btv1b10566666d.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Pau_-_Miss_Catherine%2C_MM._Orville_et_Wilbur_Wright_en_promenade_-_btv1b10566666d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Pau_-_Miss_Catherine,_MM._Orville_et_Wilbur_Wright_en_promenade_-_btv1b10566666d.jpg",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s01/11.jpg",
+   "query": "Wright brothers",
+   "clip_score": 0.279
+  }
+ ],
+ "s02": [],
+ "s03": [
+  {
+   "title": "File:First flight2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1920px-First_flight2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s03/00.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.336
+  },
+  {
+   "title": "File:Wrightflyer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wrightflyer.jpg/1920px-Wrightflyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s03/01.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.328
+  },
+  {
+   "title": "File:1903-12 Wright-Flyer-side-view.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/1903-12_Wright-Flyer-side-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:1903-12_Wright-Flyer-side-view.jpg",
+   "license": "Public domain",
+   "artist": "Wright brothers",
+   "file": "img/s03/02.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:1903 Wright Flyer and buildings at Kill Devil Hills.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/1903_Wright_Flyer_and_buildings_at_Kill_Devil_Hills.jpg/1920px-1903_Wright_Flyer_and_buildings_at_Kill_Devil_Hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_and_buildings_at_Kill_Devil_Hills.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Wilbur Wright (1867–1912) and/or Orville Wright (1871–1948).",
+   "file": "img/s03/03.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:1903 Wright Flyer on launch track before unsuccessful flight attempt 14 December 1903.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg/1920px-1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Wilbur Wright (1867–1912) and/or Orville Wright (1871–1948).",
+   "file": "img/s03/04.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.327
+  },
+  {
+   "title": "File:NASM-NASM2022-00100A-000001 I 1903 Wright Flyer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg/1920px-NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg",
+   "license": "CC0",
+   "artist": "Smithsonian\n\n3d Digitization",
+   "file": "img/s03/05.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.335
+  },
+  {
+   "title": "File:1903 Wright Flyer engine section.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/1903_Wright_Flyer_engine_section.jpg/1920px-1903_Wright_Flyer_engine_section.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_engine_section.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Orville Wright (1871–1948).",
+   "file": "img/s03/06.jpg",
+   "query": "Wright Flyer engine",
+   "clip_score": 0.301
+  },
+  {
+   "title": "File:1903 Wright Flyer engine section view 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/1903_Wright_Flyer_engine_section_view_2.jpg/1920px-1903_Wright_Flyer_engine_section_view_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_engine_section_view_2.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Orville Wright (1871–1948).",
+   "file": "img/s03/07.jpg",
+   "query": "Wright Flyer engine",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:1903 Wright Flyer pilot seat and engine view 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/1903_Wright_Flyer_pilot_seat_and_engine_view_2.jpg/1920px-1903_Wright_Flyer_pilot_seat_and_engine_view_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_pilot_seat_and_engine_view_2.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Orville Wright (1871–1948).",
+   "file": "img/s03/08.jpg",
+   "query": "Wright Flyer engine",
+   "clip_score": 0.274
+  },
+  {
+   "title": "File:1903 Wright Flyer pilot seat and engine.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/1903_Wright_Flyer_pilot_seat_and_engine.jpg/1920px-1903_Wright_Flyer_pilot_seat_and_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_pilot_seat_and_engine.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Orville Wright (1871–1948).",
+   "file": "img/s03/09.jpg",
+   "query": "Wright Flyer engine",
+   "clip_score": 0.315
+  },
+  {
+   "title": "File:1903 Wright Flyer horizontal 4-cylinder engine underside.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1903_Wright_Flyer_horizontal_4-cylinder_engine_underside.jpg/1920px-1903_Wright_Flyer_horizontal_4-cylinder_engine_underside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_horizontal_4-cylinder_engine_underside.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Orville Wright (1871–1948).",
+   "file": "img/s03/10.jpg",
+   "query": "Wright Flyer engine",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:1903 Wright Flyer horizontal 4-cylinder engine left front.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/1903_Wright_Flyer_horizontal_4-cylinder_engine_left_front.jpg/1920px-1903_Wright_Flyer_horizontal_4-cylinder_engine_left_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_horizontal_4-cylinder_engine_left_front.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Orville Wright (1871–1948).",
+   "file": "img/s03/11.jpg",
+   "query": "Wright Flyer engine",
+   "clip_score": 0.292
+  }
+ ],
+ "s04": [
+  {
+   "title": "File:Wright Flyer 4th Flight 1903Dec17.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Wright_Flyer_4th_Flight_1903Dec17.jpg/1920px-Wright_Flyer_4th_Flight_1903Dec17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_Flyer_4th_Flight_1903Dec17.jpg",
+   "license": "Public domain",
+   "artist": "Wilbur &amp; Orville Wright (contributors)",
+   "file": "img/s04/00.jpg",
+   "query": "Wright brothers 1903 launch rail",
+   "clip_score": 0.286
+  },
+  {
+   "title": "File:US-NACA-Seal-EO10492.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/US-NACA-Seal-EO10492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:US-NACA-Seal-EO10492.jpg",
+   "license": "Public domain",
+   "artist": "U.S. Government",
+   "file": "img/s04/01.jpg",
+   "query": "Wright brothers 1903 launch rail",
+   "clip_score": 0.248
+  },
+  {
+   "title": "File:1902 Wright Brothers' Glider Tests - GPN-2002-000125.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg/1920px-1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "file": "img/s04/02.jpg",
+   "query": "Orville Wright",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:Orville and Wilbur Wright, full length portrait, standing, wearing derbies LCCN2016649438.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Orville_and_Wilbur_Wright%2C_full_length_portrait%2C_standing%2C_wearing_derbies_LCCN2016649438.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Orville_and_Wilbur_Wright,_full_length_portrait,_standing,_wearing_derbies_LCCN2016649438.jpg",
+   "license": "Public domain",
+   "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "file": "img/s04/03.jpg",
+   "query": "Orville Wright",
+   "clip_score": 0.335
+  },
+  {
+   "title": "File:19060107 Another attempt to solve aerial navigation problem - Wright Brothers - The New York Times.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/19060107_Another_attempt_to_solve_aerial_navigation_problem_-_Wright_Brothers_-_The_New_York_Times.jpg/1920px-19060107_Another_attempt_to_solve_aerial_navigation_problem_-_Wright_Brothers_-_The_New_York_Times.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:19060107_Another_attempt_to_solve_aerial_navigation_problem_-_Wright_Brothers_-_The_New_York_Times.jpg",
+   "license": "Public domain",
+   "artist": "The New York Times (newspaper, 1906)",
+   "file": "img/s04/04.jpg",
+   "query": "Orville Wright",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Orville Katherine Wilbur Wright c1910.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Orville_Katherine_Wilbur_Wright_c1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Orville_Katherine_Wilbur_Wright_c1910.jpg",
+   "license": "Public domain",
+   "artist": "Unattributed",
+   "file": "img/s04/05.jpg",
+   "query": "Orville Wright",
+   "clip_score": 0.329
+  },
+  {
+   "title": "File:Pau - Miss Catherine, MM. Orville et Wilbur Wright en promenade - btv1b10566666d.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Pau_-_Miss_Catherine%2C_MM._Orville_et_Wilbur_Wright_en_promenade_-_btv1b10566666d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Pau_-_Miss_Catherine,_MM._Orville_et_Wilbur_Wright_en_promenade_-_btv1b10566666d.jpg",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s04/06.jpg",
+   "query": "Orville Wright",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:19031228 Machine That Flies - The Newark Daily Advocate.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/19031228_Machine_That_Flies_-_The_Newark_Daily_Advocate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:19031228_Machine_That_Flies_-_The_Newark_Daily_Advocate.jpg",
+   "license": "Public domain",
+   "artist": "The Newark Daily Advocate (newspaper in Newark, Ohio, U.S., 1903)",
+   "file": "img/s04/07.jpg",
+   "query": "Orville Wright",
+   "clip_score": 0.198
+  }
+ ],
+ "s05": [],
+ "s06": [
+  {
+   "title": "File:First flight3.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/First_flight3.jpg/1920px-First_flight3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:First_flight3.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s06/00.jpg",
+   "query": "Wright Flyer first flight",
+   "clip_score": 0.331
+  },
+  {
+   "title": "File:The Wright Brothers; first powered flight HU98267.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_Wright_Brothers%3B_first_powered_flight_HU98267.jpg/1920px-The_Wright_Brothers%3B_first_powered_flight_HU98267.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Wright_Brothers;_first_powered_flight_HU98267.jpg",
+   "license": "Public domain",
+   "artist": "\nDaniels John T, Kill Devil Hills Life Saving Station",
+   "file": "img/s06/01.jpg",
+   "query": "Wright Flyer first flight",
+   "clip_score": 0.331
+  },
+  {
+   "title": "File:First flight2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1920px-First_flight2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s06/02.jpg",
+   "query": "Wright Flyer first flight",
+   "clip_score": 0.332
+  },
+  {
+   "title": "File:1903 Wright Flyer on launch track before unsuccessful flight attempt 14 December 1903.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg/1920px-1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Wilbur Wright (1867–1912) and/or Orville Wright (1871–1948).",
+   "file": "img/s06/03.jpg",
+   "query": "Wright Flyer first flight",
+   "clip_score": 0.335
+  },
+  {
+   "title": "File:The Wright Brothers First Heavier-than-air Flight - GPN-2002-000128.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/The_Wright_Brothers_First_Heavier-than-air_Flight_-_GPN-2002-000128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Wright_Brothers_First_Heavier-than-air_Flight_-_GPN-2002-000128.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s06/04.jpg",
+   "query": "Wright Flyer first flight",
+   "clip_score": 0.353
+  },
+  {
+   "title": "File:Wrightflyer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wrightflyer.jpg/1920px-Wrightflyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s06/05.jpg",
+   "query": "Wright Flyer first flight",
+   "clip_score": 0.331
+  }
+ ],
+ "s07": [
+  {
+   "title": "File:Boeing 747 on the wing.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Boeing_747_on_the_wing.JPG/1920px-Boeing_747_on_the_wing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_747_on_the_wing.JPG",
+   "license": "CC0",
+   "artist": "Alf van Beem",
+   "file": "img/s07/00.jpg",
+   "query": "Boeing 747 wing",
+   "clip_score": 0.293
+  },
+  {
+   "title": "File:LX-VCI (aircraft) Cargolux Airlines International Boeing 747-8R7F - cn 35822 takeoff from Schiphol pic5.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/LX-VCI_%28aircraft%29_Cargolux_Airlines_International_Boeing_747-8R7F_-_cn_35822_takeoff_from_Schiphol_pic5.JPG/1920px-LX-VCI_%28aircraft%29_Cargolux_Airlines_International_Boeing_747-8R7F_-_cn_35822_takeoff_from_Schiphol_pic5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:LX-VCI_(aircraft)_Cargolux_Airlines_International_Boeing_747-8R7F_-_cn_35822_takeoff_from_Schiphol_pic5.JPG",
+   "license": "Public domain",
+   "artist": "Alf van Beem",
+   "file": "img/s07/01.jpg",
+   "query": "Boeing 747 takeoff",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:LX-VCI (aircraft) Cargolux Airlines International Boeing 747-8R7F - cn 35822 takeoff from Schiphol pic6.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/LX-VCI_%28aircraft%29_Cargolux_Airlines_International_Boeing_747-8R7F_-_cn_35822_takeoff_from_Schiphol_pic6.JPG/1920px-LX-VCI_%28aircraft%29_Cargolux_Airlines_International_Boeing_747-8R7F_-_cn_35822_takeoff_from_Schiphol_pic6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:LX-VCI_(aircraft)_Cargolux_Airlines_International_Boeing_747-8R7F_-_cn_35822_takeoff_from_Schiphol_pic6.JPG",
+   "license": "Public domain",
+   "artist": "Alf van Beem",
+   "file": "img/s07/02.jpg",
+   "query": "Boeing 747 takeoff",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:LX-VCI (aircraft) Cargolux Airlines International Boeing 747-8R7F - cn 35822 takeoff from Schiphol pic1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/LX-VCI_%28aircraft%29_Cargolux_Airlines_International_Boeing_747-8R7F_-_cn_35822_takeoff_from_Schiphol_pic1.jpg/1920px-LX-VCI_%28aircraft%29_Cargolux_Airlines_International_Boeing_747-8R7F_-_cn_35822_takeoff_from_Schiphol_pic1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:LX-VCI_(aircraft)_Cargolux_Airlines_International_Boeing_747-8R7F_-_cn_35822_takeoff_from_Schiphol_pic1.jpg",
+   "license": "CC0",
+   "artist": "Alf van Beem",
+   "file": "img/s07/03.jpg",
+   "query": "Boeing 747 takeoff",
+   "clip_score": 0.27
+  },
+  {
+   "title": "File:PH-BFV KLM Boeing 747-400 takeoff from Schiphol (AMS - EHAM), The Netherlands, 16may2014.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/PH-BFV_KLM_Boeing_747-400_takeoff_from_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands%2C_16may2014.JPG/1920px-PH-BFV_KLM_Boeing_747-400_takeoff_from_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands%2C_16may2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PH-BFV_KLM_Boeing_747-400_takeoff_from_Schiphol_(AMS_-_EHAM),_The_Netherlands,_16may2014.JPG",
+   "license": "CC0",
+   "artist": "Alf van Beem",
+   "file": "img/s07/04.jpg",
+   "query": "Boeing 747 takeoff",
+   "clip_score": 0.285
+  },
+  {
+   "title": "File:VQ-BVB - Boeing 747-83Q(F) - Silk Way West Airlines takeoff from Schiphol.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/VQ-BVB_-_Boeing_747-83Q%28F%29_-_Silk_Way_West_Airlines_takeoff_from_Schiphol.jpg/1920px-VQ-BVB_-_Boeing_747-83Q%28F%29_-_Silk_Way_West_Airlines_takeoff_from_Schiphol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:VQ-BVB_-_Boeing_747-83Q(F)_-_Silk_Way_West_Airlines_takeoff_from_Schiphol.jpg",
+   "license": "CC0",
+   "artist": "Alf van Beem",
+   "file": "img/s07/05.jpg",
+   "query": "Boeing 747 takeoff",
+   "clip_score": 0.287
+  },
+  {
+   "title": "File:PH-BFP KLM Boeing 747-400 takeoff from Schiphol (AMS - EHAM), The Netherlands, 18may2014, pic-1.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/PH-BFP_KLM_Boeing_747-400_takeoff_from_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands%2C_18may2014%2C_pic-1.JPG/1920px-PH-BFP_KLM_Boeing_747-400_takeoff_from_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands%2C_18may2014%2C_pic-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PH-BFP_KLM_Boeing_747-400_takeoff_from_Schiphol_(AMS_-_EHAM),_The_Netherlands,_18may2014,_pic-1.JPG",
+   "license": "CC0",
+   "artist": "Alf van Beem",
+   "file": "img/s07/06.jpg",
+   "query": "Boeing 747 takeoff",
+   "clip_score": 0.306
+  }
+ ],
+ "s08": [],
+ "s09": [],
+ "s10": [
+  {
+   "title": "File:Airplane in sky.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Airplane_in_sky.jpg/1920px-Airplane_in_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Airplane_in_sky.jpg",
+   "license": "CC0",
+   "artist": "Henryemix",
+   "file": "img/s10/00.jpg",
+   "query": "Airplane in the sky",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:2024year airplane in sky(20241528).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2024year_airplane_in_sky%2820241528%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:2024year_airplane_in_sky(20241528).jpg",
+   "license": "CC0",
+   "artist": "緑さん",
+   "file": "img/s10/01.jpg",
+   "query": "Airplane in the sky",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:Airplane flying in the sky.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Airplane_flying_in_the_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Airplane_flying_in_the_sky.jpg",
+   "license": "CC0",
+   "artist": "Yann Kemper",
+   "file": "img/s10/02.jpg",
+   "query": "Airplane in the sky",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Nicotine Trace on China Airline Flight 611.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Nicotine_Trace_on_China_Airline_Flight_611.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicotine_Trace_on_China_Airline_Flight_611.png",
+   "license": "CC0",
+   "artist": "Aviation Safety Council Taipei, Taiwan",
+   "file": "img/s10/03.jpg",
+   "query": "Airline flight",
+   "clip_score": 0.27
+  },
+  {
+   "title": "File:Wreckage of United Airlines Flight 173.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Wreckage_of_United_Airlines_Flight_173.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Wreckage_of_United_Airlines_Flight_173.jpg",
+   "license": "Public domain",
+   "artist": "National Transportation Safety Board",
+   "file": "img/s10/04.jpg",
+   "query": "Airline flight",
+   "clip_score": 0.263
+  },
+  {
+   "title": "File:US-Bangla Airlines Flight 211.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/US-Bangla_Airlines_Flight_211.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:US-Bangla_Airlines_Flight_211.png",
+   "license": "Public domain",
+   "artist": "Tribhuvan International Airport",
+   "file": "img/s10/05.jpg",
+   "query": "Airline flight",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:N-flight lunch on Turkish Airlines.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/N-flight_lunch_on_Turkish_Airlines.jpg/1920px-N-flight_lunch_on_Turkish_Airlines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:N-flight_lunch_on_Turkish_Airlines.jpg",
+   "license": "CC0",
+   "artist": "Houss 2020",
+   "file": "img/s10/06.jpg",
+   "query": "Airline flight",
+   "clip_score": 0.262
+  }
+ ],
+ "s11": [
+  {
+   "title": "File:Apollo 11 Crew.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Apollo_11_Crew.jpg/1920px-Apollo_11_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s11/00.jpg",
+   "query": "Apollo 11",
+   "clip_score": 0.322
+  },
+  {
+   "title": "File:Apollo 11 Lunar Lander - 5927 NASA.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Apollo_11_Lunar_Lander_-_5927_NASA.jpg/1920px-Apollo_11_Lunar_Lander_-_5927_NASA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Lunar_Lander_-_5927_NASA.jpg",
+   "license": "Public domain",
+   "artist": "Neil Armstrong",
+   "file": "img/s11/01.jpg",
+   "query": "Apollo 11",
+   "clip_score": 0.332
+  },
+  {
+   "title": "File:Apollo 11 bootprint.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Apollo_11_bootprint.jpg/1920px-Apollo_11_bootprint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Buzz Aldrin",
+   "file": "img/s11/02.jpg",
+   "query": "Apollo 11",
+   "clip_score": 0.328
+  },
+  {
+   "title": "File:Buzz Aldrin's bootprint on the Moon, AS11-40-5877 (21472308758).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877_%2821472308758%29.jpg/1920px-Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877_%2821472308758%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon,_AS11-40-5877_(21472308758).jpg",
+   "license": "Public domain",
+   "artist": "Buzz Aldrin",
+   "file": "img/s11/03.jpg",
+   "query": "Apollo 11",
+   "clip_score": 0.329
+  },
+  {
+   "title": "File:Aldrin Apollo 11.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Aldrin_Apollo_11.jpg/1920px-Aldrin_Apollo_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+   "license": "Public domain",
+   "artist": "Neil A. Armstrong",
+   "file": "img/s11/04.jpg",
+   "query": "Apollo 11",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:NASA Apollo 17 Lunar Roving Vehicle.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg/1920px-NASA_Apollo_17_Lunar_Roving_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Apollo_17_Lunar_Roving_Vehicle.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Harrison H. Schmitt",
+   "file": "img/s11/05.jpg",
+   "query": "Apollo 11",
+   "clip_score": 0.301
+  },
+  {
+   "title": "File:Buzz Aldrin by Neil Armstrong.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Buzz_Aldrin_by_Neil_Armstrong.jpg/1920px-Buzz_Aldrin_by_Neil_Armstrong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin_by_Neil_Armstrong.jpg",
+   "license": "Public domain",
+   "artist": "Neil Armstrong",
+   "file": "img/s11/06.jpg",
+   "query": "Neil Armstrong Apollo 11",
+   "clip_score": 0.306
+  },
+  {
+   "title": "File:Aldrin Apollo 11 original.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/1920px-Aldrin_Apollo_11_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg",
+   "license": "Public domain",
+   "artist": "Neil Armstrong",
+   "file": "img/s11/07.jpg",
+   "query": "Neil Armstrong Apollo 11",
+   "clip_score": 0.301
+  },
+  {
+   "title": "File:Neil Armstrong.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Neil_Armstrong.jpg/1920px-Neil_Armstrong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Edwin E. Aldrin, Jr.",
+   "file": "img/s11/08.jpg",
+   "query": "Neil Armstrong Apollo 11",
+   "clip_score": 0.312
+  },
+  {
+   "title": "File:Neil Armstrong, a little over an hour following Apollo 11 liftoff (48322500431).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Neil_Armstrong%2C_a_little_over_an_hour_following_Apollo_11_liftoff_%2848322500431%29.jpg/1920px-Neil_Armstrong%2C_a_little_over_an_hour_following_Apollo_11_liftoff_%2848322500431%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong,_a_little_over_an_hour_following_Apollo_11_liftoff_(48322500431).jpg",
+   "license": "Public domain",
+   "artist": "Project Apollo Archive",
+   "file": "img/s11/09.jpg",
+   "query": "Neil Armstrong Apollo 11",
+   "clip_score": 0.323
+  },
+  {
+   "title": "File:Neil Armstrong in the Command Module.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Neil_Armstrong_in_the_Command_Module.jpg/1920px-Neil_Armstrong_in_the_Command_Module.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong_in_the_Command_Module.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s11/10.jpg",
+   "query": "Neil Armstrong Apollo 11",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:AS11-36-5291 - Apollo 11 - Apollo 11 Mission image - Spacecraft interior with astronaut Neil A. Armstrong looking at camera - NARA - 16682935.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/AS11-36-5291_-_Apollo_11_-_Apollo_11_Mission_image_-_Spacecraft_interior_with_astronaut_Neil_A._Armstrong_looking_at_camera_-_NARA_-_16682935.jpg/1920px-AS11-36-5291_-_Apollo_11_-_Apollo_11_Mission_image_-_Spacecraft_interior_with_astronaut_Neil_A._Armstrong_looking_at_camera_-_NARA_-_16682935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:AS11-36-5291_-_Apollo_11_-_Apollo_11_Mission_image_-_Spacecraft_interior_with_astronaut_Neil_A._Armstrong_looking_at_camera_-_NARA_-_16682935.jpg",
+   "license": "Public domain",
+   "artist": "\nUnknown authorUnknown author or not provided",
+   "file": "img/s11/11.jpg",
+   "query": "Neil Armstrong Apollo 11",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Apollo 15 flag, rover, LM, Irwin.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg/1920px-Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_flag,_rover,_LM,_Irwin.jpg",
+   "license": "Public domain",
+   "artist": "Astronaut David R. Scott, Apollo 15 commander.",
+   "file": "img/s11/12.jpg",
+   "query": "Moon surface Apollo",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg/1920px-Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg",
+   "license": "Public domain",
+   "artist": "Eugene A. CernanPhotomontage by User:Grunpfnul",
+   "file": "img/s11/13.jpg",
+   "query": "Moon surface Apollo",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:Apollo 17 Cernan on moon.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Apollo_17_Cernan_on_moon.jpg/1920px-Apollo_17_Cernan_on_moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_17_Cernan_on_moon.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Harrison H. Schmitt",
+   "file": "img/s11/14.jpg",
+   "query": "Moon surface Apollo",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:Partial view of the deployed Apollo Lunar Surface Experiments Package (as16-113-18347).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Partial_view_of_the_deployed_Apollo_Lunar_Surface_Experiments_Package_%28as16-113-18347%29.jpg/1920px-Partial_view_of_the_deployed_Apollo_Lunar_Surface_Experiments_Package_%28as16-113-18347%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Partial_view_of_the_deployed_Apollo_Lunar_Surface_Experiments_Package_(as16-113-18347).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center",
+   "file": "img/s11/15.jpg",
+   "query": "Moon surface Apollo",
+   "clip_score": 0.309
+  },
+  {
+   "title": "File:AS15-88-11866 - Apollo 15 flag, rover, LM, Irwin - restoration1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/AS15-88-11866_-_Apollo_15_flag%2C_rover%2C_LM%2C_Irwin_-_restoration1.jpg/1920px-AS15-88-11866_-_Apollo_15_flag%2C_rover%2C_LM%2C_Irwin_-_restoration1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:AS15-88-11866_-_Apollo_15_flag,_rover,_LM,_Irwin_-_restoration1.jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center Restored by Bammesk",
+   "file": "img/s11/16.jpg",
+   "query": "Moon surface Apollo",
+   "clip_score": 0.31
+  },
+  {
+   "title": "File:Apollo 15 Mission image - View of the Apollo Lunar Surface Experiments Package (ALSEP) (as15-85-11471).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Apollo_15_Mission_image_-_View_of_the_Apollo_Lunar_Surface_Experiments_Package_%28ALSEP%29_%28as15-85-11471%29.jpg/1920px-Apollo_15_Mission_image_-_View_of_the_Apollo_Lunar_Surface_Experiments_Package_%28ALSEP%29_%28as15-85-11471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_Mission_image_-_View_of_the_Apollo_Lunar_Surface_Experiments_Package_(ALSEP)_(as15-85-11471).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center",
+   "file": "img/s11/17.jpg",
+   "query": "Moon surface Apollo",
+   "clip_score": 0.283
+  }
+ ],
+ "s12": [
+  {
+   "title": "File:Perseverance Landing Skycrane.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Perseverance_Landing_Skycrane.jpg/1920px-Perseverance_Landing_Skycrane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Perseverance_Landing_Skycrane.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s12/00.jpg",
+   "query": "Mars Perseverance rover",
+   "clip_score": 0.286
+  },
+  {
+   "title": "File:Diagram of the perseverance rover-instruments.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Diagram_of_the_perseverance_rover-instruments.jpg/1920px-Diagram_of_the_perseverance_rover-instruments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_perseverance_rover-instruments.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s12/01.jpg",
+   "query": "Mars Perseverance rover",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:NASA Perseverance Rover Lands on Mars (NHQ202102180057).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180057%29.jpg/1920px-NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Perseverance_Rover_Lands_on_Mars_(NHQ202102180057).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s12/02.jpg",
+   "query": "Mars Perseverance rover",
+   "clip_score": 0.184
+  },
+  {
+   "title": "File:NASA Perseverance Rover Lands on Mars (NHQ202102180059).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180059%29.jpg/1920px-NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180059%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Perseverance_Rover_Lands_on_Mars_(NHQ202102180059).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s12/03.jpg",
+   "query": "Mars Perseverance rover",
+   "clip_score": 0.193
+  },
+  {
+   "title": "File:NASA Perseverance Rover Lands on Mars (NHQ202102180061).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180061%29.jpg/1920px-NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180061%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Perseverance_Rover_Lands_on_Mars_(NHQ202102180061).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s12/04.jpg",
+   "query": "Mars Perseverance rover",
+   "clip_score": 0.233
+  },
+  {
+   "title": "File:NASA Perseverance Rover Lands on Mars (NHQ202102180049).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180049%29.jpg/1920px-NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180049%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Perseverance_Rover_Lands_on_Mars_(NHQ202102180049).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s12/05.jpg",
+   "query": "Mars Perseverance rover",
+   "clip_score": 0.247
+  }
+ ],
+ "s13": [
+  {
+   "title": "File:First flight2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1920px-First_flight2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s13/00.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.336
+  },
+  {
+   "title": "File:Wrightflyer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wrightflyer.jpg/1920px-Wrightflyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg",
+   "license": "Public domain",
+   "artist": "John T. Daniels",
+   "file": "img/s13/01.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.328
+  },
+  {
+   "title": "File:1903-12 Wright-Flyer-side-view.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/1903-12_Wright-Flyer-side-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:1903-12_Wright-Flyer-side-view.jpg",
+   "license": "Public domain",
+   "artist": "Wright brothers",
+   "file": "img/s13/02.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:1903 Wright Flyer and buildings at Kill Devil Hills.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/1903_Wright_Flyer_and_buildings_at_Kill_Devil_Hills.jpg/1920px-1903_Wright_Flyer_and_buildings_at_Kill_Devil_Hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_and_buildings_at_Kill_Devil_Hills.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Wilbur Wright (1867–1912) and/or Orville Wright (1871–1948).",
+   "file": "img/s13/03.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:1903 Wright Flyer on launch track before unsuccessful flight attempt 14 December 1903.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg/1920px-1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_on_launch_track_before_unsuccessful_flight_attempt_14_December_1903.jpg",
+   "license": "Public domain",
+   "artist": "Attributed to Wilbur Wright (1867–1912) and/or Orville Wright (1871–1948).",
+   "file": "img/s13/04.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.348
+  },
+  {
+   "title": "File:NASM-NASM2022-00100A-000001 I 1903 Wright Flyer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg/1920px-NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg",
+   "license": "CC0",
+   "artist": "Smithsonian\n\n3d Digitization",
+   "file": "img/s13/05.jpg",
+   "query": "Wright Flyer 1903",
+   "clip_score": 0.335
+  },
+  {
+   "title": "File:Wright Brothers NMem VC NPS1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Wright_Brothers_NMem_VC_NPS1.jpg/1920px-Wright_Brothers_NMem_VC_NPS1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_NMem_VC_NPS1.jpg",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "file": "img/s13/06.jpg",
+   "query": "Wright Brothers National Memorial",
+   "clip_score": 0.27
+  },
+  {
+   "title": "File:Wright Brothers National Memorial fee booth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Wright_Brothers_National_Memorial_fee_booth.jpg/1920px-Wright_Brothers_National_Memorial_fee_booth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_National_Memorial_fee_booth.jpg",
+   "license": "Public domain",
+   "artist": "WrightBrosNPS",
+   "file": "img/s13/07.jpg",
+   "query": "Wright Brothers National Memorial",
+   "clip_score": 0.253
+  },
+  {
+   "title": "File:Wright Brothers National Memorial entrance - 50263047852.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Wright_Brothers_National_Memorial_entrance_-_50263047852.jpg/1920px-Wright_Brothers_National_Memorial_entrance_-_50263047852.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_National_Memorial_entrance_-_50263047852.jpg",
+   "license": "Public domain",
+   "artist": "WrightBrosNPS",
+   "file": "img/s13/08.jpg",
+   "query": "Wright Brothers National Memorial",
+   "clip_score": 0.32
+  },
+  {
+   "title": "File:Wright Brothers National Memorial entrance - 50263042612.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Wright_Brothers_National_Memorial_entrance_-_50263042612.jpg/1920px-Wright_Brothers_National_Memorial_entrance_-_50263042612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_National_Memorial_entrance_-_50263042612.jpg",
+   "license": "Public domain",
+   "artist": "WrightBrosNPS",
+   "file": "img/s13/09.jpg",
+   "query": "Wright Brothers National Memorial",
+   "clip_score": 0.347
+  },
+  {
+   "title": "File:Wright Brothers National Memorial entrance.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Wright_Brothers_National_Memorial_entrance.jpg/1920px-Wright_Brothers_National_Memorial_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_National_Memorial_entrance.jpg",
+   "license": "Public domain",
+   "artist": "WrightBrosNPS",
+   "file": "img/s13/10.jpg",
+   "query": "Wright Brothers National Memorial",
+   "clip_score": 0.382
+  },
+  {
+   "title": "File:Wright Brothers National Memorial entrance - 50262844131.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Wright_Brothers_National_Memorial_entrance_-_50262844131.jpg/1920px-Wright_Brothers_National_Memorial_entrance_-_50262844131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_National_Memorial_entrance_-_50262844131.jpg",
+   "license": "Public domain",
+   "artist": "WrightBrosNPS",
+   "file": "img/s13/11.jpg",
+   "query": "Wright Brothers National Memorial",
+   "clip_score": 0.288
+  }
+ ]
+}

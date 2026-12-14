@@ -1,6 +1,6 @@
 {
  "id": "010-moon-vanishes",
- "status": "ready",
+ "status": "rewrite",
  "news": false,
  "why": "Evergreen what-if (format not used yet), high search interest, space/Earth category with real science; fills the queue after two topical episodes.",
  "title": "What Happens to Earth If the Moon Disappears Tonight?",
@@ -684,5 +684,8 @@
     "#nature"
    ]
   }
+ ],
+ "rewrite_reasons": [
+  "jen 2 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)"
  ]
 }

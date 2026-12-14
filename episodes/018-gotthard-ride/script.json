@@ -1,6 +1,6 @@
 {
  "id": "018-gotthard-ride",
- "status": "ready",
+ "status": "rewrite",
  "news": false,
  "why": "Evergreen engineering journey (megaprojects category not used since Kola; journey with HUD); tenth anniversary of passenger service on Dec 11 2026 as a soft hook.",
  "title": "Ride Through the Longest Railway Tunnel on Earth",
@@ -697,5 +697,8 @@
     "#facts"
    ]
   }
+ ],
+ "rewrite_reasons": [
+  "jen 4 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)"
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "014-sun-scale",
- "status": "ready",
+ "status": "rewrite",
  "news": false,
  "why": "Evergreen scale video (format not used yet, clean style, space category); makes NASA numbers visual with own calculations (model, flight times, Moon orbit inside the Sun). Verified with NASA and Wikipedia.",
  "title": "How Big Is the Sun Really? It Gets Absurd Fast",
@@ -682,5 +682,9 @@
     "sh3": "แสงอาทิตย์มีอายุหลายพันปี"
    }
   }
- }
+ },
+ "rewrite_reasons": [
+  "jen 1 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)",
+  "„last time we“ – každé video musí fungovat samo pro nového diváka"
+ ]
 }

@@ -1,7 +1,7 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **ne 13. 12. 19:00** – Let's Go Down the Deepest Hole Humans Ever Dug
-Připravených scénářů ve frontě: **8**
+Další video vyjde: **po 14. 12. 17:00** – 6 Space Stories This Week That Sound Made Up
+Připravených scénářů ve frontě: **1**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -47,3 +47,11 @@ Připravených scénářů ve frontě: **8**
 | po 14. 12. 23:00 | Video | How Scientists Brought Back One of Earth's Heaviest Insects | https://youtu.be/cH4zPHKwUB4 |
 | út 15. 12. 01:00 | Short | Twelve Insects Saved a Species | https://youtu.be/F0keFryf1zo |
 | út 15. 12. 03:00 | Short | Success Means Grandchildren | https://youtu.be/VV1emOmbd3k |
+| út 15. 12. 13:00 | Short | The First Flight Was Shorter Than a 747's Wings | https://youtu.be/WABwwOcEyU8 |
+| út 15. 12. 15:00 | Short | A Coin Toss Decided Who Flew First | https://youtu.be/Li7kdpV7stM |
+| út 15. 12. 18:00 | Video | The First Airplane Flight Was Shorter Than a 747's Wingspan | https://youtu.be/vgd9szoXQbw |
+| út 15. 12. 20:00 | Short | A Piece of the First Airplane Is on Mars | https://youtu.be/FLhqrc_yMmI |
+| út 15. 12. 22:00 | Short | All Gold Ever Mined Fits One Cube | https://youtu.be/BgSCTpPJN8M |
+| st 16. 12. 00:00 | Video | What If All the Gold Ever Mined Were in One Place? | https://youtu.be/weXqT7mTq8U |
+| st 16. 12. 02:00 | Short | Fort Knox Gold Costs $42 an Ounce | https://youtu.be/e5KBq9VQzQU |
+| st 16. 12. 04:00 | Short | Gold Was Born in Dead Stars | https://youtu.be/MDGKwZ7TSPs |

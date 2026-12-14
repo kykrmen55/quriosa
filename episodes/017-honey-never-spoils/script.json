@@ -1,6 +1,6 @@
 {
  "id": "017-honey-never-spoils",
- "status": "ready",
+ "status": "rewrite",
  "news": false,
  "why": "Evergreen everyday-food myth-vs-fact (format and kitchen category not used yet); invites shareable 'one jar = 500 bees' calculation.",
  "title": "Does Honey Really Never Spoil? 5 Myths Tested",
@@ -687,5 +687,8 @@
     "#facts"
    ]
   }
+ ],
+ "rewrite_reasons": [
+  "jen 2 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)"
  ]
 }

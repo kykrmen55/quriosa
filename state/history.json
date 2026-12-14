@@ -159,5 +159,35 @@
    "sh3": "VV1emOmbd3k"
   },
   "why": "Topical: Dec 4 2026 coverage of the wētāpunga recovery paper (NZ Journal of Zoology, Sept 2026); animals category, how-it-works format not yet used; positive conservation story, advertiser-safe."
+ },
+ {
+  "episode": "020-wright-first-flight",
+  "date": "2026-12-14",
+  "topic": "The Wright brothers' first flights, Dec 17 1903 - scale of 120 ft vs a 747 wingspan, coin toss, own speed math, fabric on Apollo 11 and Ingenuity",
+  "category": "engineering & history",
+  "format": "scale",
+  "title": "The First Airplane Flight Was Shorter Than a 747's Wingspan",
+  "video_ids": {
+   "main": "vgd9szoXQbw",
+   "sh1": "WABwwOcEyU8",
+   "sh2": "Li7kdpV7stM",
+   "sh3": "FLhqrc_yMmI"
+  },
+  "why": "Topical: 123rd anniversary of the first powered flight (Dec 17, 1903) this week; scale format with own calculations (speed, quarter mile) and the Moon/Mars fabric twist; history/engineering after animals and space."
+ },
+ {
+  "episode": "019-gold-cube",
+  "date": "2026-12-14",
+  "topic": "What-if: all gold ever mined melted into one cube - size, weight, who holds it, Fort Knox book value, mining, and the star-collision origin of gold",
+  "category": "money history",
+  "format": "what-if",
+  "title": "What If All the Gold Ever Mined Were in One Place?",
+  "video_ids": {
+   "main": "weXqT7mTq8U",
+   "sh1": "BgSCTpPJN8M",
+   "sh2": "e5KBq9VQzQU",
+   "sh3": "MDGKwZ7TSPs"
+  },
+  "why": "Evergreen money-history what-if in a new angle (not yet covered), strong 'one cube' visual hook; facts only, no financial advice; fills queue."
  }
 ]

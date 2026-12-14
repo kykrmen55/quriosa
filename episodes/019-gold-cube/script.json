@@ -1,6 +1,6 @@
 {
  "id": "019-gold-cube",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Evergreen money-history what-if in a new angle (not yet covered), strong 'one cube' visual hook; facts only, no financial advice; fills queue.",
  "title": "What If All the Gold Ever Mined Were in One Place?",
@@ -272,7 +272,12 @@
     "gold nuggets",
     "gold coins"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    4
+   ],
    "sfx": [
     [
      "drone",
@@ -287,7 +292,17 @@
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
   },
   {
    "id": "s02",
@@ -314,7 +329,14 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    3,
+    4,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -341,7 +363,14 @@
      "end"
     ]
    ],
-   "music": "Floating_Cities.mp3"
+   "music": "Floating_Cities.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s04",
@@ -368,7 +397,15 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s05",
@@ -391,7 +428,11 @@
     ]
    ],
    "music": "Clean_Soul.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    0,
+    3
+   ]
   },
   {
    "id": "s06",
@@ -418,7 +459,18 @@
      "end"
     ]
    ],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -438,14 +490,27 @@
     "money counting",
     "old coins"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s08",
@@ -465,14 +530,27 @@
     "gold nugget",
     "gold rush"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dreamer.mp3"
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s09",
@@ -499,7 +577,14 @@
      "end"
     ]
    ],
-   "music": "Lost_Frontier.mp3"
+   "music": "Lost_Frontier.mp3",
+   "bad_v": [
+    0,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s10",
@@ -526,7 +611,12 @@
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s11",
@@ -553,7 +643,16 @@
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s12",
@@ -573,7 +672,17 @@
     "galaxy",
     "space explosion"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
    "sfx": [
     [
      "drone",
@@ -608,7 +717,10 @@
     "asteroid",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
@@ -642,7 +754,11 @@
      "end"
     ]
    ],
-   "music": "Inspired.mp3"
+   "music": "Inspired.mp3",
+   "bad_v": [
+    0,
+    1
+   ]
   }
  ],
  "shorts": [
