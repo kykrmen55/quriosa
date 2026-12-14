@@ -1,60 +1,60 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "days": 28,
  "channel": {
-  "viewCount": "0",
-  "subscriberCount": "0",
+  "viewCount": "1791",
+  "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "0"
+  "videoCount": "6"
  },
  "videos": [
   {
-   "video": "KLrOFQLUEFk",
-   "title": "Never Carry Your Cash Around #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T01:14:59Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
    "video": "XjVjJQCjwtM",
    "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
-   "privacy": "private",
-   "published": "2026-12-13T01:14:32Z",
+   "privacy": "public",
+   "published": "2026-12-14T00:00:21Z",
    "duration": "PT8M49S",
-   "total_views": 0
+   "total_views": 3
   },
   {
-   "video": "lW6wAoGdYCc",
-   "title": "The 53 Million Number Nobody Confirmed #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T00:14:13Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "YVV-lAEhZLQ",
-   "title": "GTA 6 Swept The Game Awards #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T00:14:06Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "dJOKHb9QG5A",
-   "title": "GTA 6 Earned $43,000+ Every Second #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T00:13:57Z",
-   "duration": "PT28S",
+   "video": "KLrOFQLUEFk",
+   "title": "Never Carry Your Cash Around #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T20:00:38Z",
+   "duration": "PT25S",
    "total_views": 0
   },
   {
    "video": "w357OUKYObA",
    "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
-   "privacy": "private",
-   "published": "2026-12-13T00:12:27Z",
+   "privacy": "public",
+   "published": "2026-12-13T18:00:08Z",
    "duration": "PT10M33S",
    "total_views": 0
+  },
+  {
+   "video": "lW6wAoGdYCc",
+   "title": "The 53 Million Number Nobody Confirmed #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T17:00:16Z",
+   "duration": "PT27S",
+   "total_views": 130
+  },
+  {
+   "video": "YVV-lAEhZLQ",
+   "title": "GTA 6 Swept The Game Awards #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T15:00:28Z",
+   "duration": "PT26S",
+   "total_views": 631
+  },
+  {
+   "video": "dJOKHb9QG5A",
+   "title": "GTA 6 Earned $43,000+ Every Second #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T12:00:18Z",
+   "duration": "PT28S",
+   "total_views": 1076
   },
   {
    "video": "lUddBaUv63A",
@@ -78,7 +78,7 @@
    "privacy": "private",
    "published": "2026-12-12T22:23:21Z",
    "duration": "PT33S",
-   "total_views": 1
+   "total_views": 0
   },
   {
    "video": "MJu3RVqQxJk",
@@ -86,7 +86,7 @@
    "privacy": "private",
    "published": "2026-12-12T22:23:19Z",
    "duration": "PT33S",
-   "total_views": 3
+   "total_views": 2
   }
  ]
 }

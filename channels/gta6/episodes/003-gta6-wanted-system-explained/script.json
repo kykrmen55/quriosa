@@ -1,6 +1,6 @@
 {
  "id": "003-gta6-wanted-system-explained",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Dec 2026: wanted level fix in the Dec 8 patch and 'how to lose the cops' are among the most searched GTA 6 guide topics",
  "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
@@ -214,14 +214,14 @@
  "outro_text": "WHEN THE STARS VANISH, THEY REMEMBER",
  "next_videos": [
   {
-   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
-   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
-   "video_id": "w357OUKYObA"
-  },
-  {
    "thumb": "../002-gta6-beginner-tips/thumbnail.png",
    "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
    "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
   }
  ],
  "thumbnail": {
