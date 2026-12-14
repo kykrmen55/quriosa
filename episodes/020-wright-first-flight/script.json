@@ -1,0 +1,669 @@
+{
+ "id": "020-wright-first-flight",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: 123rd anniversary of the first powered flight (Dec 17, 1903) this week; scale format with own calculations (speed, quarter mile) and the Moon/Mars fabric twist; history/engineering after animals and space.",
+ "title": "The First Airplane Flight Was Shorter Than a 747's Wingspan",
+ "title_options": [
+  "The First Airplane Flight Was Shorter Than a 747's Wingspan",
+  "The Coin Toss That Started Flight (And Who Lost It)",
+  "The First Flight Lasted 12 Seconds. A Piece of It Is on Mars"
+ ],
+ "topic": "The Wright brothers' first flights, Dec 17 1903 - scale of 120 ft vs a 747 wingspan, coin toss, own speed math, fabric on Apollo 11 and Ingenuity",
+ "category": "engineering & history",
+ "loc": {
+  "cs": {
+   "title": "První let v dějinách byl kratší než křídla Boeingu 747",
+   "hook": "První let letadla v dějinách trval dvanáct vteřin a měřil 120 stop, méně než rozpětí křídel jumbo jetu. Rozhodl o něm hod mincí a kus toho stroje už byl na Měsíci i na Marsu.",
+   "shorts": {
+    "sh1": "První let byl kratší než křídla 747",
+    "sh2": "O prvním letu rozhodl hod mincí",
+    "sh3": "Kus prvního letadla je na Marsu"
+   }
+  },
+  "sk": {
+   "title": "Prvý let v dejinách bol kratší než krídla Boeingu 747",
+   "hook": "Prvý let lietadla v dejinách trval dvanásť sekúnd a meral 120 stôp, menej než rozpätie krídel jumbo jetu. Rozhodol o ňom hod mincou a kus toho stroja už bol na Mesiaci aj na Marse.",
+   "shorts": {
+    "sh1": "Prvý let bol kratší než krídla 747",
+    "sh2": "O prvom lete rozhodol hod mincou",
+    "sh3": "Kus prvého lietadla je na Marse"
+   }
+  },
+  "pl": {
+   "title": "Pierwszy lot w historii był krótszy niż skrzydła Boeinga 747",
+   "hook": "Pierwszy lot samolotu trwał dwanaście sekund i miał 120 stóp, mniej niż rozpiętość skrzydeł jumbo jeta. Zdecydował o nim rzut monetą, a kawałek maszyny był już na Księżycu i Marsie.",
+   "shorts": {
+    "sh1": "Pierwszy lot był krótszy niż skrzydła 747",
+    "sh2": "O pierwszym locie zdecydował rzut monetą",
+    "sh3": "Kawałek pierwszego samolotu jest na Marsie"
+   }
+  },
+  "de": {
+   "title": "Der erste Flug der Geschichte war kürzer als die Flügel einer 747",
+   "hook": "Der erste Flug dauerte zwölf Sekunden und war nur 120 Fuß lang, weniger als die Spannweite eines Jumbojets. Eine Münze entschied, wer fliegt, und ein Stück der Maschine war später auf Mond und Mars.",
+   "shorts": {
+    "sh1": "Der erste Flug war kürzer als die Flügel einer 747",
+    "sh2": "Eine Münze entschied über den ersten Flug",
+    "sh3": "Ein Stück des ersten Flugzeugs ist auf dem Mars"
+   }
+  },
+  "fr": {
+   "title": "Le premier vol de l'histoire était plus court que les ailes d'un 747",
+   "hook": "Le premier vol a duré douze secondes sur 120 pieds, moins que l'envergure d'un jumbo jet. Une pièce de monnaie a décidé qui volerait, et un morceau de l'engin est allé sur la Lune et sur Mars.",
+   "shorts": {
+    "sh1": "Le premier vol était plus court que les ailes d'un 747",
+    "sh2": "Une pièce a décidé du premier vol",
+    "sh3": "Un morceau du premier avion est sur Mars"
+   }
+  },
+  "es": {
+   "title": "El primer vuelo de la historia fue más corto que las alas de un 747",
+   "hook": "El primer vuelo duró doce segundos y 120 pies, menos que la envergadura de un jumbo. Una moneda decidió quién volaba, y un trozo de la máquina llegó a la Luna y a Marte.",
+   "shorts": {
+    "sh1": "El primer vuelo fue más corto que las alas de un 747",
+    "sh2": "Una moneda decidió el primer vuelo",
+    "sh3": "Un trozo del primer avión está en Marte"
+   }
+  },
+  "pt": {
+   "title": "O primeiro voo da história foi mais curto que as asas de um 747",
+   "hook": "O primeiro voo durou doze segundos e 120 pés, menos que a envergadura de um jumbo. Uma moeda decidiu quem voaria, e um pedaço da máquina chegou à Lua e a Marte.",
+   "shorts": {
+    "sh1": "O primeiro voo foi mais curto que as asas de um 747",
+    "sh2": "Uma moeda decidiu o primeiro voo",
+    "sh3": "Um pedaço do primeiro avião está em Marte"
+   }
+  },
+  "it": {
+   "title": "Il primo volo della storia fu più corto delle ali di un 747",
+   "hook": "Il primo volo durò dodici secondi e 120 piedi, meno dell'apertura alare di un jumbo. Una moneta decise chi volava, e un pezzo della macchina è arrivato sulla Luna e su Marte.",
+   "shorts": {
+    "sh1": "Il primo volo fu più corto delle ali di un 747",
+    "sh2": "Una moneta decise il primo volo",
+    "sh3": "Un pezzo del primo aereo è su Marte"
+   }
+  },
+  "nl": {
+   "title": "De eerste vlucht ooit was korter dan de vleugels van een 747",
+   "hook": "De eerste vlucht duurde twaalf seconden en was 120 voet lang, minder dan de spanwijdte van een jumbojet. Een munt besliste wie vloog, en een stukje van het toestel kwam op de Maan en Mars.",
+   "shorts": {
+    "sh1": "De eerste vlucht was korter dan de vleugels van een 747",
+    "sh2": "Een munt besliste over de eerste vlucht",
+    "sh3": "Een stukje van het eerste vliegtuig ligt op Mars"
+   }
+  },
+  "sv": {
+   "title": "Historiens första flygning var kortare än vingarna på en 747",
+   "hook": "Den första flygningen varade tolv sekunder och var 120 fot lång, kortare än vingspannet på en jumbojet. Ett slantsingling avgjorde vem som flög, och en bit av planet har varit på Månen och Mars.",
+   "shorts": {
+    "sh1": "Första flygningen var kortare än en 747:s vingar",
+    "sh2": "Ett slantsingling avgjorde första flygningen",
+    "sh3": "En bit av första flygplanet finns på Mars"
+   }
+  },
+  "tr": {
+   "title": "Tarihteki ilk uçuş, bir 747'nin kanatlarından bile kısaydı",
+   "hook": "İlk uçuş on iki saniye sürdü ve 120 fit uzunluğundaydı, bir jumbo jetin kanat açıklığından kısaydı. Kimin uçacağını yazı tura belirledi ve makinenin bir parçası Ay'a ve Mars'a gitti.",
+   "shorts": {
+    "sh1": "İlk uçuş bir 747'nin kanatlarından kısaydı",
+    "sh2": "İlk uçuşa yazı tura karar verdi",
+    "sh3": "İlk uçağın bir parçası Mars'ta"
+   }
+  },
+  "ru": {
+   "title": "Первый полёт в истории был короче крыльев «Боинга 747»",
+   "hook": "Первый полёт длился двенадцать секунд и составил 120 футов, меньше размаха крыльев джамбо-джета. Кто полетит, решила монета, а кусочек аппарата побывал на Луне и на Марсе.",
+   "shorts": {
+    "sh1": "Первый полёт был короче крыльев 747",
+    "sh2": "Первый полёт решила монета",
+    "sh3": "Кусочек первого самолёта лежит на Марсе"
+   }
+  },
+  "uk": {
+   "title": "Перший політ в історії був коротший за крила «Боїнга 747»",
+   "hook": "Перший політ тривав дванадцять секунд і склав 120 футів, менше за розмах крил джамбо-джета. Хто летітиме, вирішила монета, а шматочок апарата побував на Місяці та Марсі.",
+   "shorts": {
+    "sh1": "Перший політ був коротший за крила 747",
+    "sh2": "Перший політ вирішила монета",
+    "sh3": "Шматочок першого літака лежить на Марсі"
+   }
+  },
+  "ar": {
+   "title": "أول رحلة طيران في التاريخ كانت أقصر من جناحي بوينغ 747",
+   "hook": "استغرقت أول رحلة اثنتي عشرة ثانية وبلغت 120 قدمًا، أقل من باع جناحي طائرة جامبو. قطعة نقود حسمت من يطير أولًا، وقطعة من الطائرة وصلت لاحقًا إلى القمر والمريخ.",
+   "shorts": {
+    "sh1": "أول رحلة كانت أقصر من جناحي 747",
+    "sh2": "قطعة نقود حسمت أول رحلة طيران",
+    "sh3": "قطعة من أول طائرة موجودة على المريخ"
+   }
+  },
+  "hi": {
+   "title": "इतिहास की पहली उड़ान बोइंग 747 के पंखों से भी छोटी थी",
+   "hook": "पहली उड़ान सिर्फ़ बारह सेकंड चली और 120 फ़ीट लंबी थी, जो जंबो जेट के पंखों के फैलाव से भी कम है। सिक्का उछालकर तय हुआ कि कौन उड़ेगा, और विमान का एक टुकड़ा चाँद और मंगल तक पहुँचा।",
+   "shorts": {
+    "sh1": "पहली उड़ान 747 के पंखों से छोटी थी",
+    "sh2": "पहली उड़ान का फ़ैसला सिक्के ने किया",
+    "sh3": "पहले विमान का टुकड़ा मंगल पर है"
+   }
+  },
+  "id": {
+   "title": "Penerbangan pertama sejarah lebih pendek dari sayap Boeing 747",
+   "hook": "Penerbangan pertama berlangsung dua belas detik sejauh 120 kaki, lebih pendek dari bentang sayap jumbo jet. Lempar koin menentukan siapa yang terbang, dan sepotong pesawat itu pernah ke Bulan dan Mars.",
+   "shorts": {
+    "sh1": "Penerbangan pertama lebih pendek dari sayap 747",
+    "sh2": "Lempar koin menentukan penerbangan pertama",
+    "sh3": "Sepotong pesawat pertama ada di Mars"
+   }
+  },
+  "ja": {
+   "title": "人類初の飛行は、ボーイング747の翼幅より短かった",
+   "hook": "初飛行はわずか12秒、約120フィート。ジャンボジェットの翼幅より短いのです。コイン投げで操縦者が決まり、機体の一片は月と火星にも行きました。",
+   "shorts": {
+    "sh1": "初飛行は747の翼より短かった",
+    "sh2": "最初の飛行はコイン投げで決まった",
+    "sh3": "最初の飛行機の破片が火星にある"
+   }
+  },
+  "ko": {
+   "title": "역사상 첫 비행은 보잉 747의 날개보다 짧았다",
+   "hook": "첫 비행은 12초, 약 120피트로 점보제트의 날개 길이보다 짧았습니다. 동전 던지기로 조종사가 정해졌고, 기체의 조각은 달과 화성까지 갔습니다.",
+   "shorts": {
+    "sh1": "첫 비행은 747 날개보다 짧았다",
+    "sh2": "동전 던지기가 첫 비행을 정했다",
+    "sh3": "최초 비행기의 조각이 화성에 있다"
+   }
+  },
+  "vi": {
+   "title": "Chuyến bay đầu tiên trong lịch sử còn ngắn hơn đôi cánh của Boeing 747",
+   "hook": "Chuyến bay đầu tiên kéo dài mười hai giây, dài 120 feet, ngắn hơn sải cánh của một chiếc jumbo. Một đồng xu quyết định ai bay trước, và một mảnh của cỗ máy đã lên Mặt Trăng và sao Hỏa.",
+   "shorts": {
+    "sh1": "Chuyến bay đầu tiên ngắn hơn cánh 747",
+    "sh2": "Một đồng xu quyết định chuyến bay đầu tiên",
+    "sh3": "Một mảnh máy bay đầu tiên có trên sao Hỏa"
+   }
+  },
+  "th": {
+   "title": "เที่ยวบินแรกของโลกสั้นกว่าปีกโบอิ้ง 747",
+   "hook": "เที่ยวบินแรกใช้เวลาสิบสองวินาที ยาว 120 ฟุต สั้นกว่าช่วงปีกของเครื่องบินจัมโบ้ เหรียญเสี่ยงทายเป็นตัวตัดสินว่าใครจะบิน และชิ้นส่วนของเครื่องเคยไปถึงดวงจันทร์และดาวอังคาร",
+   "shorts": {
+    "sh1": "เที่ยวบินแรกสั้นกว่าปีก 747",
+    "sh2": "เหรียญตัดสินเที่ยวบินแรก",
+    "sh3": "ชิ้นส่วนเครื่องบินลำแรกอยู่บนดาวอังคาร"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "The first airplane flight in history lasted twelve seconds and covered one hundred twenty feet, less than the wingspan of a jumbo jet. Decided by a coin toss, it still carried a piece of itself to the Moon and to Mars.",
+  "tags": [
+   "wright brothers",
+   "first flight",
+   "kitty hawk",
+   "1903",
+   "wright flyer",
+   "aviation history",
+   "ingenuity",
+   "apollo 11",
+   "history facts"
+  ],
+  "playlist": "Engineering & Megaprojects",
+  "affiliate": [
+   {
+    "label": "Wright brothers biography",
+    "q": "wright brothers book"
+   },
+   {
+    "label": "Model airplane kit",
+    "q": "wright flyer model kit"
+   }
+  ]
+ },
+ "format": "scale",
+ "style": "clean",
+ "grade": "warm",
+ "outro_text": "TWELVE SECONDS THAT OPENED THE SKY",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s06/01.jpg",
+  "headline": "12 SECONDS",
+  "highlight": "12",
+  "badge": "120 FT",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nps.gov/articles/wrightflyer.htm",
+  "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+  "https://si.edu/object/1903-wright-flyer%3Anasm_A19610048000",
+  "https://www.jpl.nasa.gov/images/pia24434-the-wright-brothers/",
+  "https://www.smithsonianmag.com/smart-news/mars-helicopter-ingenuity-holds-piece-wright-brothers-history-180977381/",
+  "https://www.nps.gov/places/3-four-powered-flights.htm",
+  "https://blogs.libraries.wright.edu/news/outofthebox/2017/12/17/december-17-1903-success-four-flights/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December seventeenth, nineteen oh three, a human being flew for twelve seconds. By the end of this video you'll know how small that first flight really was, and why a scrap of it is now sitting on Mars. Start with one number: one hundred twenty feet. That is shorter than the wingspan of a Boeing seven forty-seven. So how did something that small change the whole world? The answer starts on a freezing beach, with a coin toss that went wrong.",
+   "queries": [
+    "Wright Flyer 1903",
+    "First flight Wright brothers",
+    "Kitty Hawk 1903",
+    "Wright brothers"
+   ],
+   "vqueries": [
+    "airplane takeoff",
+    "beach wind sand",
+    "vintage airplane"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Kitty Hawk",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Two brothers, Wilbur and Orville Wright, arrived at Kitty Hawk, North Carolina, from Dayton, Ohio, where they ran a bicycle shop. Why drive a flying machine to a lonely strip of sand? Because Kitty Hawk had strong, steady winds and soft ground to land on. Soft sand is forgiving when you crash. And they expected to crash. Their camp was cold, damp and windy in December, and they hauled every part of the machine out to the dunes. Nobody was there to cheer. There was no crowd, no grandstand, just two men with a plan and a few helpers from the nearby lifesaving station. The brothers had sailed through years of failed experiments to get here, and this was the last chance before winter. Every gust of wind mattered, because a flying machine that heavy needs the right air to lift.",
+   "queries": [
+    "Kitty Hawk North Carolina",
+    "Kill Devil Hills",
+    "Wright brothers camp",
+    "Outer Banks dunes"
+   ],
+   "vqueries": [
+    "sand dunes wind",
+    "beach waves cold",
+    "dunes sunrise"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "chapter": "The machine",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now meet the machine. The Wright Flyer had a wingspan of forty feet, four inches. Its empty weight was about six hundred five pounds, about as heavy as a big motorcycle. It had one twelve-horsepower engine, roughly what a modern riding lawn mower makes, turning two propellers at the back. The pilot did not sit. He lay face down on the lower wing, and he steered by shifting his hips, which twisted the wings. Imagine flying a plane while lying on your stomach. So was this thing really ready to fly? The brothers had spent years testing gliders and wind tunnel models to find out.",
+   "queries": [
+    "Wright Flyer 1903",
+    "Wright Flyer replica",
+    "Wright brothers glider",
+    "Wright Flyer engine"
+   ],
+   "vqueries": [
+    "airplane propeller",
+    "biplane",
+    "engine pistons"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The coin toss",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the part most people don't know. Three days before the famous flight, on December fourteenth, the brothers tossed a coin to decide who would try first. Wilbur won the toss. He climbed aboard, the machine rolled down its sixty-foot launch rail, and it rose, climbed too steeply, stalled and dropped into the sand. The Flyer was slightly damaged. Winning the coin toss meant he was the one who crashed. Was that the end? No. Repairs took three days, and when the weather cleared on December seventeenth, it was Orville's turn. The brother who lost the toss got the history books.",
+   "queries": [
+    "Wright brothers 1903 launch rail",
+    "Wright Flyer December 1903",
+    "Orville Wright",
+    "Wilbur Wright"
+   ],
+   "vqueries": [
+    "coin flip",
+    "wooden rail",
+    "sand beach wind"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you didn't know about the coin toss, subscribe. There is a new fact-packed video here every single day. And the number you're about to hear is smaller than you think. Stay with me, because it gets stranger.",
+   "queries": [
+    "Subscribe button"
+   ],
+   "vqueries": [
+    "airplane takeoff"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "Twelve seconds",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On the morning of December seventeenth, a strong wind blew from the north, around twenty-five miles an hour. Orville lay down on the wing. The engine roared. The Flyer slid down the rail into the headwind and lifted off. It flew one hundred twenty feet in twelve seconds, then touched the sand. Do the math. That's ten feet per second, which is about seven miles an hour over the ground. A brisk jog. The strong headwind helped, so through the air it was moving faster, but compared with the ground, you could have kept up on foot. Humanity's first powered flight was slower than your morning run.",
+   "queries": [
+    "First flight 1903 photograph",
+    "Wright Flyer first flight",
+    "Orville Wright flying",
+    "Kitty Hawk first flight monument"
+   ],
+   "vqueries": [
+    "jogger running",
+    "wind blowing grass",
+    "airplane takeoff",
+    "airplane propeller"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "boom",
+     20
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "How small is one hundred twenty feet",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's put that in perspective. A Boeing seven forty-seven has a wingspan of roughly one hundred ninety-five to two hundred twenty-five feet, depending on the version. That means the entire first flight would fit inside the width of a jumbo jet's wings, with room to spare. You could fit it inside many airport terminals. Does that make it unimpressive? Quite the opposite. Before this, no machine had ever carried a person off the ground under its own power and under the pilot's control. Twelve seconds was not a short flight. It was a door opening, and everything since walked through it.",
+   "queries": [
+    "Boeing 747",
+    "Boeing 747 wing",
+    "Airport terminal",
+    "Boeing 747 takeoff"
+   ],
+   "vqueries": [
+    "jumbo jet takeoff",
+    "airport runway",
+    "airplane wing"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Ascending_the_Vale.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Flights two and three",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The brothers didn't stop. They took turns. Wilbur flew next, about one hundred seventy-five feet. Then Orville again, about one hundred eighty. Only a handful of people were watching. Yet one of them squeezed the bulb of a camera set up on a tripod for the very first flight, and that single picture is the reason we can see it today. Think about that. One of the most important moments in human history survives in one grainy photograph, because someone remembered to point a camera at the right place. It shows the Flyer just above the sand, with Wilbur running beside it. Nothing more. How long could the machine keep this up? The next flight answered that.",
+   "queries": [
+    "Wright brothers photograph 1903",
+    "Wright Flyer 1903 photograph",
+    "Early aviation photograph",
+    "Wilbur Wright flying"
+   ],
+   "vqueries": [
+    "vintage camera",
+    "old photographs",
+    "beach dunes"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The big flight",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The fourth flight was Wilbur's, and it was the best of the day. He flew eight hundred fifty-two feet in fifty-nine seconds, nearly three football fields, not counting the end zones. Do the math again: about fourteen feet per second, close to ten miles an hour over the ground. For the first time, a plane stayed in the air for almost a full minute. But just as the brothers stood talking about the next flight, a gust of wind picked up the Flyer and tumbled it across the sand. It was wrecked. Twelve seconds, fifty-nine seconds, and then it never flew again. So where is it now?",
+   "queries": [
+    "Wright Flyer fourth flight",
+    "Wright Flyer wreck",
+    "Kitty Hawk 1903 sand",
+    "Wright Flyer museum"
+   ],
+   "vqueries": [
+    "wind gust sand",
+    "airplane wreck",
+    "football field"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "rumble",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "A quarter mile",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Add up all four flights from that morning: one hundred twenty, one hundred seventy-five, one hundred eighty and eight hundred fifty-two feet. That's thirteen hundred twenty-seven feet. Just over a quarter mile. An airliner cruising at about five hundred fifty miles an hour covers that distance in under two seconds. Everything the Wright brothers achieved on their biggest day of flying, a modern jet does in the time it takes you to blink twice. And yet, that quarter mile is the seed for every airline ticket, every cargo plane, every jet fighter, every astronaut who first learned to fly. Why does something so small matter so much?",
+   "queries": [
+    "Airliner cruising",
+    "Airplane in the sky",
+    "Airline flight",
+    "Boeing 777 cruise"
+   ],
+   "vqueries": [
+    "airplane clouds",
+    "jet flying",
+    "airplane window view"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "To the Moon",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Sixty-six years later, in nineteen sixty-nine, something strange happened. Apollo eleven flew to the Moon. And according to NASA, it carried a small piece of muslin fabric and a splinter of wood from the original Wright Flyer. The Wright family had given them to Neil Armstrong. Think about the distance. The first airplane flew one hundred twenty feet. A piece of that same airplane then traveled about two hundred forty thousand miles to the Moon. That's not a metaphor. That is a real scrap of cloth from a Kitty Hawk wing, flown to the Moon. And that wasn't even its farthest trip.",
+   "queries": [
+    "Apollo 11",
+    "Apollo 11 lunar module",
+    "Neil Armstrong Apollo 11",
+    "Moon surface Apollo"
+   ],
+   "vqueries": [
+    "moon surface",
+    "rocket launch",
+    "apollo moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Floating_Cities.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Mars",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In April twenty twenty-one, NASA's Ingenuity helicopter made the first powered controlled flight on another planet. Tucked under its solar panel, wrapped in tape around a cable, was a postage-stamp-sized piece of muslin from the Wright Flyer's lower left wing. Ingenuity's first flight lasted about thirty-nine seconds. That's more than three times as long as the Wrights' first flight. Think about that for a second. From a windy beach in North Carolina, to a helicopter on a planet with air about one percent as thick as Earth's. Same fabric. Same idea. Same dream. Is that what a big idea looks like when it keeps going?",
+   "queries": [
+    "Ingenuity helicopter",
+    "Ingenuity Mars helicopter flight",
+    "Mars Perseverance rover",
+    "Mars surface"
+   ],
+   "vqueries": [
+    "mars rover",
+    "mars surface",
+    "helicopter flying"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The payoff",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the payoff. The first flight in history was shorter than a jumbo jet's wings. It was slower than a jog. It was decided by a coin toss, and the winner crashed. Only a handful of people saw it. It lasted twelve seconds. And yet a piece of it has been to the Moon and to Mars. Size never decides what matters. A twelve-second hop on a cold beach opened the sky for all of us, and the sky turned out to be only the beginning. If you want to go even further, watch this one next.",
+   "queries": [
+    "Wright Flyer 1903",
+    "First flight Wright brothers",
+    "Airplane sunset",
+    "Wright Brothers National Memorial"
+   ],
+   "vqueries": [
+    "airplane sunset",
+    "airplane takeoff",
+    "clouds sunrise"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The First Flight Was Shorter Than a 747's Wings",
+   "text": "The first airplane flight ever was shorter than a jumbo jet's wings. It covered one hundred twenty feet in twelve seconds. That is about seven miles an hour over the ground, a brisk jog. A Boeing seven forty-seven has wings between one hundred ninety-five and two hundred twenty-five feet wide. The whole flight fits inside them. And the pilots were two bicycle shop owners from Ohio. Twelve seconds that opened the sky, and it started with a coin toss",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "The first airplane flight was 120 feet long, shorter than a 747's wingspan.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#aviation",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Coin Toss Decided Who Flew First",
+   "text": "A coin toss decided who flew first, and the winner crashed. Wilbur Wright won the toss in December nineteen oh three. He took off, climbed too steeply, stalled and dropped into the sand. Three days later it was Orville's turn, and Orville made history. The loser of the toss got the first flight. The winner got a repair bill. Luck is strange like that. And that is how a coin toss",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "A coin toss decided who flew first: Wilbur won, crashed, and Orville made history.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#wrightbrothers",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Piece of the First Airplane Is on Mars",
+   "text": "A piece of the first airplane is on Mars. In twenty twenty-one, NASA's Ingenuity helicopter carried a postage-stamp-sized scrap of fabric from the Wright Flyer's wing. Ingenuity flew about thirty-nine seconds. The Wrights' first flight lasted twelve. That cloth had flown on a beach, then to the Moon with Apollo eleven, then to another planet. One piece of cloth, three worlds. And it began with a hop shorter than a jumbo jet's wings, so a piece of the first airplane is on Mars",
+   "source_segs": [
+    "s11",
+    "s12"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "A scrap of the Wright Flyer's wing fabric flew on Mars aboard NASA's Ingenuity.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#mars",
+    "#facts"
+   ]
+  }
+ ]
+}

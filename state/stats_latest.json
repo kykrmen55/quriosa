@@ -1,19 +1,19 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "days": 28,
  "channel": {
-  "viewCount": "6364",
+  "viewCount": "8866",
   "subscriberCount": "11",
   "hiddenSubscriberCount": false,
-  "videoCount": "24"
+  "videoCount": "32"
  },
  "videos": [
   {
    "video": "_srqfGJs84I",
-   "views": 1267,
-   "estimatedMinutesWatched": 279,
+   "views": 1307,
+   "estimatedMinutesWatched": 289,
    "averageViewDuration": 22,
-   "averageViewPercentage": 58.84,
+   "averageViewPercentage": 58.9,
    "subscribersGained": 1,
    "likes": 13,
    "shares": 0,
@@ -21,14 +21,29 @@
    "privacy": "public",
    "published": "2026-12-09T11:00:36Z",
    "duration": "PT39S",
-   "total_views": 1401
+   "total_views": 1408
+  },
+  {
+   "video": "O9qx0-cp_cE",
+   "views": 1249,
+   "estimatedMinutesWatched": 397,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 86.85,
+   "subscribersGained": 3,
+   "likes": 25,
+   "shares": 1,
+   "title": "NASA Fixed Voyager 1 From 15 Billion Miles Away #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T00:00:31Z",
+   "duration": "PT37S",
+   "total_views": 1250
   },
   {
    "video": "qUuQ9qKCOtE",
-   "views": 1174,
-   "estimatedMinutesWatched": 376,
+   "views": 1180,
+   "estimatedMinutesWatched": 378,
    "averageViewDuration": 29,
-   "averageViewPercentage": 72.67,
+   "averageViewPercentage": 72.72,
    "subscribersGained": 3,
    "likes": 20,
    "shares": 0,
@@ -39,26 +54,11 @@
    "total_views": 1176
   },
   {
-   "video": "O9qx0-cp_cE",
-   "views": 1088,
-   "estimatedMinutesWatched": 360,
-   "averageViewDuration": 32,
-   "averageViewPercentage": 88.47,
-   "subscribersGained": 2,
-   "likes": 21,
-   "shares": 0,
-   "title": "NASA Fixed Voyager 1 From 15 Billion Miles Away #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T00:00:31Z",
-   "duration": "PT37S",
-   "total_views": 1249
-  },
-  {
    "video": "lozmCEPc1Fc",
-   "views": 678,
+   "views": 681,
    "estimatedMinutesWatched": 124,
    "averageViewDuration": 21,
-   "averageViewPercentage": 53.44,
+   "averageViewPercentage": 53.18999999999999,
    "subscribersGained": 3,
    "likes": 14,
    "shares": 0,
@@ -66,14 +66,14 @@
    "privacy": "public",
    "published": "2026-12-09T00:00:20Z",
    "duration": "PT40S",
-   "total_views": 681
+   "total_views": 682
   },
   {
    "video": "3fcuBH7sFvY",
-   "views": 590,
-   "estimatedMinutesWatched": 64,
+   "views": 619,
+   "estimatedMinutesWatched": 67,
    "averageViewDuration": 15,
-   "averageViewPercentage": 68.17,
+   "averageViewPercentage": 68.32,
    "subscribersGained": 1,
    "likes": 13,
    "shares": 0,
@@ -81,29 +81,29 @@
    "privacy": "public",
    "published": "2026-12-10T13:00:32Z",
    "duration": "PT23S",
-   "total_views": 618
+   "total_views": 621
   },
   {
-   "video": "yLuLpzOtohc",
-   "views": 240,
-   "estimatedMinutesWatched": 24,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 78.31,
-   "subscribersGained": 1,
-   "likes": 3,
+   "video": "EpY-YBuMs2c",
+   "views": 476,
+   "estimatedMinutesWatched": 67,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 68.13,
+   "subscribersGained": 0,
+   "likes": 5,
    "shares": 0,
-   "title": "Scientists Read This Fish's Ear Stone #shorts",
+   "title": "Two Gorillas Beat an Electric Barrier Together #shorts",
    "privacy": "public",
-   "published": "2026-12-11T00:00:28Z",
+   "published": "2026-12-11T12:00:29Z",
    "duration": "PT24S",
-   "total_views": 275
+   "total_views": 707
   },
   {
    "video": "BFtbFrSzBQM",
-   "views": 224,
-   "estimatedMinutesWatched": 23,
+   "views": 308,
+   "estimatedMinutesWatched": 32,
    "averageViewDuration": 16,
-   "averageViewPercentage": 62.33,
+   "averageViewPercentage": 59.43000000000001,
    "subscribersGained": 0,
    "likes": 2,
    "shares": 0,
@@ -112,6 +112,21 @@
    "published": "2026-12-11T02:00:21Z",
    "duration": "PT27S",
    "total_views": 319
+  },
+  {
+   "video": "yLuLpzOtohc",
+   "views": 263,
+   "estimatedMinutesWatched": 26,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 76.86,
+   "subscribersGained": 1,
+   "likes": 3,
+   "shares": 0,
+   "title": "Scientists Read This Fish's Ear Stone #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T00:00:28Z",
+   "duration": "PT24S",
+   "total_views": 275
   },
   {
    "video": "Ut7dVQDi16I",
@@ -141,7 +156,7 @@
    "privacy": "public",
    "published": "2026-12-10T15:00:12Z",
    "duration": "PT23S",
-   "total_views": 8
+   "total_views": 9
   },
   {
    "video": "JYzb9cdZnIk",
@@ -156,7 +171,7 @@
    "privacy": "public",
    "published": "2026-12-08T22:10:38Z",
    "duration": "PT8M2S",
-   "total_views": 6
+   "total_views": 7
   },
   {
    "video": "_2L8AOcb788",
@@ -171,6 +186,21 @@
    "privacy": "public",
    "published": "2026-12-09T19:00:09Z",
    "duration": "PT9M4S",
+   "total_views": 5
+  },
+  {
+   "video": "kMIZYn8SIuw",
+   "views": 5,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 3.93,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Fish Alive Since the 1890s Found in a Montana River",
+   "privacy": "public",
+   "published": "2026-12-10T22:00:24Z",
+   "duration": "PT10M19S",
    "total_views": 5
   },
   {
@@ -189,34 +219,49 @@
    "total_views": 4
   },
   {
-   "video": "EpY-YBuMs2c",
-   "views": 3,
+   "video": "w7QbOZwYtxw",
+   "views": 4,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 30,
-   "averageViewPercentage": 126.08,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 99.52,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Two Gorillas Beat an Electric Barrier Together #shorts",
+   "title": "Nobody Has Stood on the Moon Since 1972 #shorts",
    "privacy": "public",
-   "published": "2026-12-11T12:00:29Z",
-   "duration": "PT24S",
-   "total_views": 686
+   "published": "2026-12-12T18:00:42Z",
+   "duration": "PT25S",
+   "total_views": 73
   },
   {
-   "video": "kMIZYn8SIuw",
+   "video": "qik_DqLWZIY",
    "views": 3,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 31,
-   "averageViewPercentage": 5.03,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 53.54,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Fish Alive Since the 1890s Found in a Montana River",
+   "title": "This Meteor Shower Did Not Exist Until 1862 #shorts",
    "privacy": "public",
-   "published": "2026-12-10T22:00:24Z",
-   "duration": "PT10M19S",
+   "published": "2026-12-10T18:00:20Z",
+   "duration": "PT28S",
    "total_views": 5
+  },
+  {
+   "video": "VMtvPvzwagE",
+   "views": 2,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 74,
+   "averageViewPercentage": 12.48,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "privacy": "public",
+   "published": "2026-12-11T17:00:35Z",
+   "duration": "PT10M1S",
+   "total_views": 2
   },
   {
    "video": "h2FC6GHnnPk",
@@ -234,21 +279,6 @@
    "total_views": 2
   },
   {
-   "video": "qik_DqLWZIY",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 106.93,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "This Meteor Shower Did Not Exist Until 1862 #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T18:00:20Z",
-   "duration": "PT28S",
-   "total_views": 5
-  },
-  {
    "video": "8ONEihFl3aY",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -264,62 +294,14 @@
    "total_views": 1
   },
   {
-   "video": "VMtvPvzwagE",
+   "video": "VxcHjDQ636Q",
    "views": 1,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 55,
-   "averageViewPercentage": 9.3,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 3.84,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
-   "privacy": "public",
-   "published": "2026-12-11T17:00:35Z",
-   "duration": "PT10M1S",
-   "total_views": 2
-  },
-  {
-   "video": "7U3FrHte9Tc",
-   "title": "This Tomb Is Lit Once a Year #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T02:00:00Z",
-   "duration": "PT25S",
-   "total_views": 920
-  },
-  {
-   "video": "hM3qrDdJ9PA",
-   "title": "The Shortest Day Is Not the Earliest Sunset #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T00:00:16Z",
-   "duration": "PT27S",
-   "total_views": 851
-  },
-  {
-   "video": "T2wLjshQMig",
-   "title": "Earth Is Closest to the Sun in Winter #shorts",
-   "privacy": "public",
-   "published": "2026-12-12T22:00:11Z",
-   "duration": "PT26S",
-   "total_views": 69
-  },
-  {
-   "video": "jDd8oQ3BKBc",
-   "title": "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
-   "privacy": "public",
-   "published": "2026-12-12T21:00:05Z",
-   "duration": "PT8M20S",
-   "total_views": 2
-  },
-  {
-   "video": "w7QbOZwYtxw",
-   "title": "Nobody Has Stood on the Moon Since 1972 #shorts",
-   "privacy": "public",
-   "published": "2026-12-12T18:00:42Z",
-   "duration": "PT25S",
-   "total_views": 48
-  },
-  {
-   "video": "VxcHjDQ636Q",
    "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
    "privacy": "public",
    "published": "2026-12-12T15:00:26Z",
@@ -327,68 +309,171 @@
    "total_views": 1
   },
   {
+   "video": "jDd8oQ3BKBc",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 2.69,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
+   "privacy": "public",
+   "published": "2026-12-12T21:00:05Z",
+   "duration": "PT8M20S",
+   "total_views": 2
+  },
+  {
    "video": "4rUG_OwKAmQ",
    "title": "Nothing This Complex Appeared for 1,000 Years #shorts",
-   "privacy": "private",
-   "published": "2026-12-12T14:18:18Z",
+   "privacy": "public",
+   "published": "2026-12-14T03:00:11Z",
    "duration": "PT25S",
+   "total_views": 140
+  },
+  {
+   "video": "NwTzPIkgpR4",
+   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+   "privacy": "public",
+   "published": "2026-12-14T00:00:31Z",
+   "duration": "PT10M38S",
    "total_views": 0
   },
   {
    "video": "wfiGfz6rBB4",
    "title": "This Ancient Machine Predicted Eclipses #shorts",
-   "privacy": "private",
-   "published": "2026-12-12T14:18:16Z",
+   "privacy": "public",
+   "published": "2026-12-13T23:00:10Z",
    "duration": "PT27S",
-   "total_views": 0
+   "total_views": 185
   },
   {
    "video": "u5NeCjJtCXI",
    "title": "Sponge Divers Found a 2,000-Year-Old Machine #shorts",
-   "privacy": "private",
-   "published": "2026-12-12T14:18:12Z",
+   "privacy": "public",
+   "published": "2026-12-13T20:00:39Z",
    "duration": "PT22S",
-   "total_views": 0
+   "total_views": 1192
   },
   {
-   "video": "NwTzPIkgpR4",
-   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
-   "privacy": "private",
-   "published": "2026-12-12T14:17:33Z",
-   "duration": "PT10M38S",
+   "video": "4dyZY5njCy4",
+   "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
+   "privacy": "public",
+   "published": "2026-12-13T18:00:06Z",
+   "duration": "PT10M23S",
    "total_views": 0
   },
   {
    "video": "hPBcMT5wR1c",
    "title": "They Found Tiny Fossils Six Kilometers Underground #shorts",
-   "privacy": "private",
-   "published": "2026-12-12T12:36:02Z",
+   "privacy": "public",
+   "published": "2026-12-13T17:00:20Z",
    "duration": "PT25S",
-   "total_views": 1
+   "total_views": 423
   },
   {
    "video": "HKBsIh9hTio",
    "title": "The Rock at the Bottom Was Far Hotter Than Expected #shorts",
-   "privacy": "private",
-   "published": "2026-12-12T12:35:59Z",
+   "privacy": "public",
+   "published": "2026-12-13T15:00:19Z",
    "duration": "PT25S",
-   "total_views": 1
+   "total_views": 50
+  },
+  {
+   "video": "VV1emOmbd3k",
+   "title": "Success Means Grandchildren #shorts",
+   "privacy": "private",
+   "published": "2026-12-13T14:09:27Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "F0keFryf1zo",
+   "title": "Twelve Insects Saved a Species #shorts",
+   "privacy": "private",
+   "published": "2026-12-13T14:09:24Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "pEBowLZ8pnM",
+   "title": "The Insect Heavier Than a Sparrow #shorts",
+   "privacy": "private",
+   "published": "2026-12-13T14:09:22Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "cH4zPHKwUB4",
+   "title": "How Scientists Brought Back One of Earth's Heaviest Insects",
+   "privacy": "private",
+   "published": "2026-12-13T14:09:00Z",
+   "duration": "PT10M5S",
+   "total_views": 0
+  },
+  {
+   "video": "79w-97Pc4x8",
+   "title": "The Sun Makes Sound #shorts",
+   "privacy": "private",
+   "published": "2026-12-13T12:43:47Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "peO1AXWcuT4",
+   "title": "Sixty Stars Every Second #shorts",
+   "privacy": "private",
+   "published": "2026-12-13T12:43:45Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "WRV6w9cR4K8",
+   "title": "A Planet Just Vanished #shorts",
+   "privacy": "private",
+   "published": "2026-12-13T12:43:42Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "DjWhh2xefwI",
+   "title": "6 Space Stories This Week That Sound Made Up",
+   "privacy": "private",
+   "published": "2026-12-13T12:43:22Z",
+   "duration": "PT11M37S",
+   "total_views": 0
   },
   {
    "video": "oSbJQUe5ifs",
    "title": "The Deepest Hole Ever Dug Is Nine Inches Wide #shorts",
-   "privacy": "private",
-   "published": "2026-12-12T12:35:56Z",
+   "privacy": "public",
+   "published": "2026-12-13T12:00:26Z",
    "duration": "PT22S",
-   "total_views": 0
+   "total_views": 17
   },
   {
-   "video": "4dyZY5njCy4",
-   "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
-   "privacy": "private",
-   "published": "2026-12-12T12:35:04Z",
-   "duration": "PT10M23S",
-   "total_views": 0
+   "video": "7U3FrHte9Tc",
+   "title": "This Tomb Is Lit Once a Year #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T02:00:00Z",
+   "duration": "PT25S",
+   "total_views": 907
+  },
+  {
+   "video": "hM3qrDdJ9PA",
+   "title": "The Shortest Day Is Not the Earliest Sunset #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T00:00:16Z",
+   "duration": "PT27S",
+   "total_views": 836
+  },
+  {
+   "video": "T2wLjshQMig",
+   "title": "Earth Is Closest to the Sun in Winter #shorts",
+   "privacy": "public",
+   "published": "2026-12-12T22:00:11Z",
+   "duration": "PT26S",
+   "total_views": 118
   }
  ]
 }
