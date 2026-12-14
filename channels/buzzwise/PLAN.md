@@ -1,6 +1,6 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **ne 13. 12. 19:00** – NASA Just Confirmed the Tightest Black Hole Pair Ever Seen
+Další video vyjde: **po 14. 12. 17:00** – A Giant Planet Vanished From View. It's Still Out There
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
@@ -35,3 +35,11 @@ Připravených scénářů ve frontě: **2**
 | po 14. 12. 19:00 | Short | What If the Moon Were Not Tilted? | https://youtu.be/l6vPIQmUZd0 |
 | po 14. 12. 21:00 | Short | One Brick Every Four Seconds | https://youtu.be/pwINA-ugrLw |
 | po 14. 12. 23:00 | Video | He Built a 4,784-Piece Star Destroyer in Five Hours | https://youtu.be/bBTB26GLOV8 |
+| út 15. 12. 13:00 | Short | You Won't See 150 Meteors an Hour | https://youtu.be/cLPMasarqF4 |
+| út 15. 12. 15:00 | Short | The Asteroid That Sheds Dust | https://youtu.be/ryCSomXu5L0 |
+| út 15. 12. 18:00 | Video | Why You Won't See 150 Meteors an Hour (Geminids) | https://youtu.be/_E1u0caxkHw |
+| út 15. 12. 20:00 | Short | Coast to Coast in Two Minutes | https://youtu.be/jVoFy0MFOOs |
+| út 15. 12. 22:00 | Short | Six Hundred Balloons Lifted a House | https://youtu.be/Mg9sBaSNY1s |
+| st 16. 12. 00:00 | Video | How 600 Balloons Lifted a House Into the Sky | https://youtu.be/v2aUvZKjEwY |
+| st 16. 12. 02:00 | Short | Ten Times More Balloons Than His Record | https://youtu.be/m2ciyrkIkks |
+| st 16. 12. 04:00 | Short | Nobody Can Steer a Balloon House | https://youtu.be/Y6ktMOp3hO8 |

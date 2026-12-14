@@ -1,6 +1,6 @@
 {
  "id": "009-geminids-myths",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Geminid meteor shower peaks Dec 13-14, 2026 and is trending; myth-vs-fact angle on '150 an hour' headline; sources NHM, Space.com",
  "title": "Why You Won't See 150 Meteors an Hour (Geminids)",
@@ -216,14 +216,14 @@
  "outro_text": "LOOK UP TONIGHT",
  "next_videos": [
   {
-   "thumb": "../003-roman-first-images/thumbnail.png",
-   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
-   "video_id": "rY-BVYSkw14"
-  },
-  {
    "thumb": "../006-europa-clipper-earth/thumbnail.png",
    "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
    "video_id": "WMkNP-5hUQg"
+  },
+  {
+   "thumb": "../003-roman-first-images/thumbnail.png",
+   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+   "video_id": "rY-BVYSkw14"
   }
  ],
  "thumbnail": {
@@ -260,8 +260,18 @@
     "stars timelapse"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Long_Road_Ahead.mp3"
+   "bad": [
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    0,
+    1
+   ]
   },
   {
    "id": "s02",
@@ -283,8 +293,17 @@
     "earth atmosphere"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    7,
+    12,
+    14
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -306,8 +325,16 @@
     "mercury planet"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    0,
+    1,
+    3,
+    11
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    8
+   ]
   },
   {
    "id": "s04",
@@ -329,8 +356,24 @@
     "asteroid space"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Deep_Haze.mp3"
+   "bad": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    15
+   ],
+   "music": "Deep_Haze.mp3",
+   "bad_v": [
+    4,
+    6
+   ]
   },
   {
    "id": "s05",
@@ -352,8 +395,14 @@
     "rice grains"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Ether_Vox.mp3"
+   "bad": [
+    0
+   ],
+   "music": "Ether_Vox.mp3",
+   "bad_v": [
+    0,
+    1
+   ]
   },
   {
    "id": "s06",
@@ -371,7 +420,9 @@
     "night sky stars"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [
+    7
+   ]
   },
   {
    "id": "s07",
@@ -393,7 +444,16 @@
     "clock ticking"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ],
    "music": "Dark_Fog.mp3"
   },
   {
@@ -416,8 +476,16 @@
     "night sky timelapse"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    6
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s09",
@@ -439,7 +507,9 @@
     "sunset sky"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    3
+   ],
    "music": "Ether_Vox.mp3"
   },
   {
@@ -462,8 +532,20 @@
     "stars timelapse"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dreamer.mp3"
+   "bad": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s11",
@@ -485,8 +567,16 @@
     "stars timelapse"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    0,
+    1
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    4,
+    5,
+    7
+   ]
   },
   {
    "id": "s12",
@@ -508,7 +598,10 @@
     "stars timelapse"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    2,
+    9
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -531,7 +624,11 @@
     "hills night stars"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    7,
+    8,
+    9
+   ],
    "music": "Dreams_Become_Real.mp3"
   },
   {
@@ -554,7 +651,10 @@
     "milky way timelapse"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    9,
+    10
+   ],
    "music": "Long_Road_Ahead.mp3"
   }
  ],

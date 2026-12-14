@@ -144,5 +144,35 @@
    "sh1": "pwINA-ugrLw"
   },
   "why": "Records story Dec 10-12, 2026: Guinness announced Ivan Yu's fastest Lego 75252 build; UPI and Parade/Yahoo coverage"
+ },
+ {
+  "episode": "009-geminids-myths",
+  "date": "2026-12-14",
+  "topic": "Geminid meteor shower 2026 peaks December 14: myths vs facts, 3200 Phaethon, real hourly rates",
+  "category": "space",
+  "format": "myth-vs-fact",
+  "title": "Why You Won't See 150 Meteors an Hour (Geminids)",
+  "video_ids": {
+   "main": "_E1u0caxkHw",
+   "sh1": "cLPMasarqF4",
+   "sh2": "ryCSomXu5L0",
+   "sh3": "jVoFy0MFOOs"
+  },
+  "why": "Geminid meteor shower peaks Dec 13-14, 2026 and is trending; myth-vs-fact angle on '150 an hour' headline; sources NHM, Space.com"
+ },
+ {
+  "episode": "010-balloon-house-flight",
+  "date": "2026-12-14",
+  "topic": "Jonathan Trappe's Up-style balloon house flight near Temecula, California on December 11, 2026, about 600 helium balloons, record attempt ended after ~8 hours",
+  "category": "weird",
+  "format": "how-it-works",
+  "title": "How 600 Balloons Lifted a House Into the Sky",
+  "video_ids": {
+   "main": "v2aUvZKjEwY",
+   "sh1": "Mg9sBaSNY1s",
+   "sh2": "m2ciyrkIkks",
+   "sh3": "Y6ktMOp3hO8"
+  },
+  "why": "Viral story Dec 11-12, 2026: Up-style house lifted by 600+ helium balloons near Temecula, record attempt ended after ~8 h; Futurism, IBTimes UK, Patch, Yahoo/AOL coverage"
  }
 ]

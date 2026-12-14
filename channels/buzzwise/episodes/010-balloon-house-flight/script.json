@@ -1,6 +1,6 @@
 {
  "id": "010-balloon-house-flight",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Viral story Dec 11-12, 2026: Up-style house lifted by 600+ helium balloons near Temecula, record attempt ended after ~8 h; Futurism, IBTimes UK, Patch, Yahoo/AOL coverage",
  "title": "How 600 Balloons Lifted a House Into the Sky",
@@ -216,9 +216,9 @@
  "outro_text": "UP, UP AND AWAY",
  "next_videos": [
   {
-   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
-   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
-   "video_id": "PoRJVX4EYMk"
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
   },
   {
    "thumb": "../004-terra-satellite-ends/thumbnail.png",
@@ -260,8 +260,18 @@
     "house exterior"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Long_Road_Ahead.mp3"
+   "bad": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    2,
+    3,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -283,8 +293,22 @@
     "desert landscape"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "s03",
@@ -306,8 +330,20 @@
     "clock time"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    1,
+    2
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -329,8 +365,25 @@
     "helium balloon"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Deep_Haze.mp3"
+   "bad": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "music": "Deep_Haze.mp3",
+   "bad_v": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -352,8 +405,19 @@
     "colorful balloons sky"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Ether_Vox.mp3"
+   "bad": [
+    4,
+    5,
+    6
+   ],
+   "music": "Ether_Vox.mp3",
+   "bad_v": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -375,8 +439,23 @@
     "swimming pool"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dreamer.mp3"
+   "bad": [
+    0,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    3,
+    5,
+    6,
+    8,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -394,7 +473,9 @@
     "clouds sky"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [
+    1
+   ]
   },
   {
    "id": "s08",
@@ -416,7 +497,11 @@
     "balloons flying"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -439,7 +524,10 @@
     "clouds sky"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    4
+   ],
    "music": "Dark_Fog.mp3"
   },
   {
@@ -462,8 +550,18 @@
     "sunset desert"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Ether_Vox.mp3"
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "music": "Ether_Vox.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s11",
@@ -485,7 +583,13 @@
     "clock ticking"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
    "music": "Deep_Haze.mp3"
   },
   {
@@ -508,8 +612,13 @@
     "phone social media"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    0
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s13",
@@ -531,7 +640,12 @@
     "weather map"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    5
+   ],
    "music": "Dreams_Become_Real.mp3"
   },
   {
@@ -554,8 +668,14 @@
     "clouds timelapse"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Long_Road_Ahead.mp3"
+   "bad": [
+    1,
+    2
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    2
+   ]
   }
  ],
  "shorts": [
