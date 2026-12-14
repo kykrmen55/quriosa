@@ -1,0 +1,445 @@
+{
+ "id": "005-gta6-easter-eggs-real-or-rumor",
+ "status": "ready",
+ "news": false,
+ "why": "Easter egg and secret lists are among the most searched GTA 6 topics since launch (Nov 19 2026); count and details vary a lot between sources, so a real-vs-rumor angle adds value",
+ "title": "GTA 6 Easter Eggs: 7 Secrets Players Found (Real or Rumor?)",
+ "title_options": [
+  "GTA 6 Easter Eggs: 7 Secrets Players Found (Real or Rumor?)",
+  "7 GTA 6 Secrets Players Say They Found: Which Are Real?",
+  "GTA 6 Hidden Secrets: What Players Actually Found"
+ ],
+ "topic": "GTA 6 easter eggs and secrets reported by players: tower nest, rescue dog, Paul Walker tribute car, Red Dead nods, Skunk Ape, UFO, Tommy Vercetti portal; reliability of each",
+ "category": "easter-eggs",
+ "publish": {
+  "description_hook": "Seven hidden secrets players report finding in GTA 6, from a nest on a tower to a portal at a power station. For each one we say how many sources back it and where guides disagree. Everything is player-reported, not confirmed by Rockstar.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 easter eggs",
+   "GTA 6 secrets",
+   "GTA 6 hidden details",
+   "Skunk Ape",
+   "Leonida",
+   "Vice City",
+   "Red Dead nods"
+  ],
+  "playlist": "GTA 6 Secrets & Easter Eggs",
+  "affiliate": []
+ },
+ "format": "mystery",
+ "style": "violet",
+ "grade": "neutral",
+ "outro_text": "TWO SOURCES BEFORE YOU HUNT",
+ "next_videos": [
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "REAL OR RUMOR?",
+  "highlight": "RUMOR",
+  "badge": "7 SECRETS",
+  "side": "left"
+ },
+ "sources": [
+  "https://vicecitytimes.com/news/gta-6-easter-eggs-found-so-far/",
+  "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
+  "https://gtaside.com/tips/gta6/easter-eggs/",
+  "https://www.gta6metric.com/easter-eggs/",
+  "https://endgametools.com/en/gta-6/news/gta-6-easter-eggs",
+  "https://gtaviceguides.com/guides/gta-6-easter-eggs/",
+  "https://thegta6map.com/easter-eggs",
+  "https://everyeasteregg.com/",
+  "https://vice.com/en/article/creepiest-gta-6-easter-eggs"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Spoiler-free",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Which GTA 6 secrets are real, and which are only rumors? Players report a portal to the past, a swamp creature and a nest on top of a tower. By the end you will know which finds deserve your time.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "How many secrets?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with a puzzle. One list says twenty three secrets have been found in Leonida. Another says sixty six. A tracker site says seven hundred nine. How can the same game have three such different counts? The answer is that nobody agrees on what counts as an easter egg. Some lists include every poster and radio joke. Others only count hidden interactions. So I will not give you a number. Instead I picked seven finds that guides describe in some detail, and for each one I will tell you how many sources I found and where they disagree. Treat everything here as player reports, not as something Rockstar has announced. The first one sits on top of the tallest thing in the city.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Secret one: the tower nest",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What is at the top of the tallest radio tower in Vice City? According to one report, a nest with eggs. You can pick the eggs up, or throw them, and throwing one reportedly sets off a short scene. This one comes from a single outlet so far, so I call it a find to check, not a fact. Still, it fits a pattern. Game designers love to hide a small reward at the top of the hardest thing to climb. If the report is right, the lesson is simple: when you see a very tall structure in Leonida, look up, because the view may not be the only reward. And the next secret is about something you find at sea.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Secret two: the rescue dog",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Next, a rescue at sea. One guide lists a dog on a jet ski that comes to save you when you are in trouble in the water. It is one of the finds that guides mention most often, which counts for something. Why does it matter? Because it shows the game reacts to a moment of failure with a small joke, instead of only a game over screen. I could not confirm exactly when it triggers, and guides do not agree on the details, so I will not guess. If you go looking, spend time near open water and be patient. Failure is the whole trigger. And before the next secret, a quick favor.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you want more of these hunts, subscribe, because there is a new GTA six video here every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Secret three: the green car",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Secret three is about a car. Several outlets report a bright green sports car sitting in a villa garage on Vespucci Island. Jalopnik and BGR are named as having reported it, and the car is described as a tribute to the late actor Paul Walker and his films. That makes it one of the better backed finds, because more than one outlet wrote about it. Is it an easter egg or just a nice car? Both, probably. Rockstar has a long habit of putting film and car culture into its games. The lesson here is to check garages, not just streets. Cars hide where rich people live.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Secret four: Red Dead nods",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, a nod to the studio's other big game. Reports mention a hat that looks like the one Arthur Morgan wears, found at a yard sale, plus several Red Dead Redemption books. GameSpot reports a Red Dead novel set in New Austin, sitting at a place called Jacob's Tavern in Millport. Why would Rockstar do this? Because sharing a little of one world with another rewards people who played both. One outlet notes that some of these finds depend on a single source, so check the details yourself. The good news is that this kind of secret is low risk. A hat or a book is easy to spot, and there is no chain of steps to get wrong.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Secret five: Bigfoot",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Secret five is a legend. Bigfoot exists in Leonida, but the game calls it the Skunk Ape, which is the name Floridians use for their own swamp monster. Guides say you can find it early, in the swamps. Here is the catch: they disagree on where. One points to mangroves near Watson Bay. Another says Gullet Marsh. Which one is right? I could not confirm either from an official source. This is the best example of why I labeled everything. Two guides, two spots, and nobody can say who is correct. If you go hunting, try both, and tell people in the comments what you found.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Secret six: the UFO",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, aliens. Reports describe two different alien secrets, and I am not sure they are the same one. In the first, a UFO abducts you on a dirt road in Kelly County, and finishing it reportedly unlocks a bronze trophy. In the second, a guide describes an alien bunker at an abandoned site northeast of Cottonmouth Lake, where you feed the alien milk and a UFO comes to take it away. Are these one quest seen from two angles, or two separate ones? I do not know, and I would rather say so than invent an answer. Either way, Leonida seems to have more than one place where the sky is not empty.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Secret seven: the portal",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Finally, the longest chain I found. Reports say a player discovered a portal at the Turtle Head power station. To open it, you reportedly switch on a radio tower, flip twelve power substations in the right order, then open a reactor at night. The portal leads to the two thousand two Malibu Club, and the way back is said to give you Tommy Vercetti's shirt and his motorcycle. But sources disagree on the radio tower. One says Key Lento, another says Vice-Dale County. Why does that matter? Because twelve steps in a row is a lot of work if the first step is wrong. So read two guides before you start.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Real or rumor?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So which of the seven is most believable? Here is my own ranking. The green car has multiple outlets behind it, so it is the strongest. The Red Dead items are next, though some depend on one source. The tower nest and the rescue dog come from fewer reports. The swamp creature is real in name, but its location is disputed. The alien and the portal have the most moving parts and the most disagreement. Notice the pattern: the more steps a secret needs, the more the guides disagree. That is not a reason to skip them. It is a reason to test them with an open mind and a spare hour. There is one more filter I use. Ask yourself whether the claim says exactly where, when and how. A vague claim, like somewhere in the swamp, is hard to test. A precise claim, like a power station at night, is easy to test, and easy to disprove. Precise claims are not always true, but at least they can be checked, and that is what makes a rumor useful.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "How to hunt safely",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How do you hunt secrets without wasting your evening? First, save before you start anything with many steps, because some chains cannot be redone easily. Second, read at least two guides and look for the details they share. Third, never use cheats, mods or glitches, because those can break the game's rules and put your account at risk. Fourth, remember that updates change games. Rockstar patched missions on December eighth, so a guide written before that date may be a little out of date. Last, write down where you found things. If your notes disagree with a guide, you may have found something new. And if a secret needs you to wait for a certain hour of the day, remember that the in game clock moves faster than the real one, so patience is cheaper than it sounds.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Verdict",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the verdict. Leonida is full of small things, and the best ones reward curiosity rather than speed. The count depends on who you ask, so ignore the biggest number and trust the finds that more than one outlet reports. If you only have one evening, check the green car, then the Red Dead nods, then go on a swamp walk. And if you try the portal, tell me which tower worked. We are all still learning where Rockstar hid things, and the map is far from solved. If you want a guide to what else is going on in the game, watch my beginner tips video next. Before you go, a challenge. Pick one secret from this list that has the fewest sources, test it yourself, and report back honestly, even if nothing happens. A clear no is just as useful as a yes, because it tells everyone else to stop wasting time.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Portal to Tommy Vercetti's Era",
+   "text": "Players report a portal in Grand Theft Auto six that leads to the two thousand two Malibu Club. The reported steps: switch on a radio tower, flip twelve power substations in order, then open a reactor at the Turtle Head power station at night. Guides disagree on where the radio tower is. So treat it as a player claim. And here is the strangest part:",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Reported GTA 6 secret: a portal to the past.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#eastereggs",
+    "#gaming"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Bigfoot Lives in Leonida",
+   "text": "Bigfoot exists in Grand Theft Auto six, but the game calls it the Skunk Ape. Guides place it in the swamps, and they disagree where. One says mangroves near Watson Bay. Another says Gullet Marsh. That is the pattern with many secrets in Leonida: different guides, different spots. So check two sources before you drive across the map. And the swamp is not the only place with a legend:",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "GTA 6 Skunk Ape: where guides say to look.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#bigfoot",
+    "#gaming"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Nest on the Tallest Tower",
+   "text": "One report says the tallest radio tower in Vice City hides a nest with eggs at the very top. You can pick them up or throw them, and throwing one reportedly starts a short scene. It comes from one outlet so far, so call it a find to check, not a fact. The climb may be worth it anyway. And that is only one secret, because there is another one:",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "A reported GTA 6 easter egg on the tallest tower.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#eastereggs",
+    "#gaming"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "GTA 6 easter eggy: 7 tajemství od hráčů (pravda, nebo fáma?)",
+   "hook": "Sedm skrytých tajemství, která hráči hlásí v GTA 6 – od hnízda na věži po portál v elektrárně. U každého říkáme, kolik zdrojů ho potvrzuje.",
+   "shorts": {
+    "sh1": "Portál do éry Tommyho Vercettiho",
+    "sh2": "Bigfoot žije v Leonidě",
+    "sh3": "Hnízdo na nejvyšší věži"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 easter eggy: 7 tajomstiev od hráčov (pravda, alebo chýr?)",
+   "hook": "Sedem skrytých tajomstiev, ktoré hráči hlásia v GTA 6 – od hniezda na veži po portál v elektrárni. Pri každom hovoríme, koľko zdrojov ho potvrdzuje.",
+   "shorts": {
+    "sh1": "Portál do éry Tommyho Vercettiho",
+    "sh2": "Bigfoot žije v Leonide",
+    "sh3": "Hniezdo na najvyššej veži"
+   }
+  },
+  "pl": {
+   "title": "GTA 6: 7 easter eggów od graczy (prawda czy plotka?)",
+   "hook": "Siedem ukrytych sekretów, które gracze znaleźli w GTA 6 – od gniazda na wieży po portal w elektrowni. Przy każdym mówimy, ile źródeł go potwierdza.",
+   "shorts": {
+    "sh1": "Portal do epoki Tommy'ego Vercettiego",
+    "sh2": "Bigfoot żyje w Leonidzie",
+    "sh3": "Gniazdo na najwyższej wieży"
+   }
+  },
+  "de": {
+   "title": "GTA 6 Easter Eggs: 7 Geheimnisse der Spieler – echt oder Gerücht?",
+   "hook": "Sieben versteckte Geheimnisse, die Spieler in GTA 6 melden – vom Nest auf dem Turm bis zum Portal im Kraftwerk. Wir sagen, wie viele Quellen sie stützen.",
+   "shorts": {
+    "sh1": "Ein Portal in Tommy Vercettis Zeit",
+    "sh2": "Bigfoot lebt in Leonida",
+    "sh3": "Ein Nest auf dem höchsten Turm"
+   }
+  },
+  "fr": {
+   "title": "GTA 6 : 7 easter eggs trouvés par les joueurs (vrai ou rumeur ?)",
+   "hook": "Sept secrets cachés signalés par les joueurs dans GTA 6, du nid au sommet d'une tour au portail d'une centrale. Pour chacun, on dit combien de sources le confirment.",
+   "shorts": {
+    "sh1": "Un portail vers l'époque de Tommy Vercetti",
+    "sh2": "Bigfoot vit à Leonida",
+    "sh3": "Un nid sur la plus haute tour"
+   }
+  },
+  "es": {
+   "title": "GTA 6: 7 easter eggs de los jugadores (¿real o rumor?)",
+   "hook": "Siete secretos ocultos que los jugadores dicen haber encontrado en GTA 6, del nido en una torre al portal en una central eléctrica. Te decimos cuántas fuentes los respaldan.",
+   "shorts": {
+    "sh1": "Un portal a la época de Tommy Vercetti",
+    "sh2": "Bigfoot vive en Leonida",
+    "sh3": "Un nido en la torre más alta"
+   }
+  },
+  "pt": {
+   "title": "GTA 6: 7 easter eggs dos jogadores (real ou boato?)",
+   "hook": "Sete segredos escondidos que jogadores dizem ter achado em GTA 6, do ninho na torre ao portal na usina. Para cada um, dizemos quantas fontes o confirmam.",
+   "shorts": {
+    "sh1": "Um portal para a época de Tommy Vercetti",
+    "sh2": "O Bigfoot vive em Leonida",
+    "sh3": "Um ninho na torre mais alta"
+   }
+  },
+  "it": {
+   "title": "GTA 6: 7 easter egg dei giocatori (vero o voce?)",
+   "hook": "Sette segreti nascosti segnalati dai giocatori in GTA 6, dal nido su una torre al portale in una centrale. Per ognuno diciamo quante fonti lo confermano.",
+   "shorts": {
+    "sh1": "Un portale nell'epoca di Tommy Vercetti",
+    "sh2": "Bigfoot vive a Leonida",
+    "sh3": "Un nido sulla torre più alta"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 easter eggs: 7 geheimen van spelers (echt of gerucht?)",
+   "hook": "Zeven verborgen geheimen die spelers in GTA 6 melden, van een nest op een toren tot een portaal in een centrale. We zeggen bij elk hoeveel bronnen het bevestigen.",
+   "shorts": {
+    "sh1": "Een portaal naar de tijd van Tommy Vercetti",
+    "sh2": "Bigfoot woont in Leonida",
+    "sh3": "Een nest op de hoogste toren"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 easter eggs: 7 hemligheter från spelare (sant eller rykte?)",
+   "hook": "Sju dolda hemligheter som spelare rapporterar i GTA 6, från ett bo på ett torn till en portal i ett kraftverk. Vi säger hur många källor som styrker varje.",
+   "shorts": {
+    "sh1": "En portal till Tommy Vercettis tid",
+    "sh2": "Bigfoot lever i Leonida",
+    "sh3": "Ett bo på det högsta tornet"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 easter egg'leri: Oyuncuların bulduğu 7 sır (gerçek mi, söylenti mi?)",
+   "hook": "Oyuncuların GTA 6'da bulduğunu söylediği yedi gizli sır: kuledeki yuvadan santraldeki portala. Her biri için kaç kaynağın doğruladığını söylüyoruz.",
+   "shorts": {
+    "sh1": "Tommy Vercetti dönemine açılan portal",
+    "sh2": "Bigfoot Leonida'da yaşıyor",
+    "sh3": "En yüksek kulede bir yuva"
+   }
+  },
+  "ru": {
+   "title": "Пасхалки GTA 6: 7 секретов от игроков (правда или слухи?)",
+   "hook": "Семь скрытых секретов, о которых сообщают игроки GTA 6: от гнезда на башне до портала на электростанции. Для каждого говорим, сколько источников его подтверждает.",
+   "shorts": {
+    "sh1": "Портал в эпоху Томми Версетти",
+    "sh2": "Бигфут живёт в Леониде",
+    "sh3": "Гнездо на самой высокой башне"
+   }
+  },
+  "uk": {
+   "title": "Пасхалки GTA 6: 7 секретів від гравців (правда чи чутки?)",
+   "hook": "Сім прихованих секретів, про які повідомляють гравці GTA 6: від гнізда на вежі до порталу на електростанції. Для кожного кажемо, скільки джерел його підтверджує.",
+   "shorts": {
+    "sh1": "Портал в епоху Томмі Верчетті",
+    "sh2": "Бігфут живе в Леоніді",
+    "sh3": "Гніздо на найвищій вежі"
+   }
+  },
+  "ar": {
+   "title": "أسرار GTA 6: ٧ أسرار وجدها اللاعبون (حقيقة أم إشاعة؟)",
+   "hook": "سبعة أسرار مخفية يقول اللاعبون إنهم وجدوها في GTA 6، من عش فوق برج إلى بوابة في محطة كهرباء. نذكر لكل سر عدد المصادر التي تؤكده.",
+   "shorts": {
+    "sh1": "بوابة إلى زمن تومي فيرسيتي",
+    "sh2": "بيغ فوت يعيش في ليونيدا",
+    "sh3": "عش على أعلى برج"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 ईस्टर एग्स: खिलाड़ियों के 7 राज़ (सच या अफ़वाह?)",
+   "hook": "खिलाड़ियों ने GTA 6 में सात छिपे राज़ मिलने की बात कही है – टावर के घोंसले से बिजलीघर के पोर्टल तक। हर राज़ के साथ बताते हैं कि कितने स्रोत उसे मानते हैं।",
+   "shorts": {
+    "sh1": "टॉमी वर्सेटी के दौर का पोर्टल",
+    "sh2": "बिगफुट लियोनिडा में रहता है",
+    "sh3": "सबसे ऊँचे टावर पर घोंसला"
+   }
+  },
+  "id": {
+   "title": "Easter egg GTA 6: 7 rahasia temuan pemain (fakta atau rumor?)",
+   "hook": "Tujuh rahasia tersembunyi yang dilaporkan pemain GTA 6, dari sarang di menara sampai portal di pembangkit listrik. Kami sebut berapa sumber yang mendukung tiap temuan.",
+   "shorts": {
+    "sh1": "Portal ke era Tommy Vercetti",
+    "sh2": "Bigfoot tinggal di Leonida",
+    "sh3": "Sarang di menara tertinggi"
+   }
+  },
+  "ja": {
+   "title": "GTA 6 イースターエッグ:プレイヤーが見つけた7つの秘密(本当?噂?)",
+   "hook": "GTA 6でプレイヤーが報告した7つの隠し要素を紹介。塔の上の巣から発電所のポータルまで。各項目を裏付ける情報源の数も解説します。",
+   "shorts": {
+    "sh1": "トミー・ベルセッティ時代へのポータル",
+    "sh2": "ビッグフットはレオニダにいる",
+    "sh3": "一番高い塔の上の巣"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 이스터 에그: 플레이어가 찾은 비밀 7가지 (진짜? 소문?)",
+   "hook": "GTA 6에서 플레이어들이 발견했다는 숨겨진 비밀 7가지. 탑 위의 둥지부터 발전소의 포털까지, 각각 몇 개의 출처가 뒷받침하는지 알려드립니다.",
+   "shorts": {
+    "sh1": "토미 베르세티 시대로 가는 포털",
+    "sh2": "빅풋은 레오니다에 산다",
+    "sh3": "가장 높은 탑 위의 둥지"
+   }
+  },
+  "vi": {
+   "title": "Easter egg GTA 6: 7 bí mật người chơi tìm thấy (thật hay tin đồn?)",
+   "hook": "Bảy bí mật ẩn mà người chơi báo cáo trong GTA 6, từ tổ chim trên tháp đến cổng dịch chuyển ở nhà máy điện. Mỗi bí mật đều nêu rõ có bao nhiêu nguồn xác nhận.",
+   "shorts": {
+    "sh1": "Cổng dịch chuyển về thời Tommy Vercetti",
+    "sh2": "Bigfoot sống ở Leonida",
+    "sh3": "Tổ chim trên ngọn tháp cao nhất"
+   }
+  },
+  "th": {
+   "title": "อีสเตอร์เอ้ก GTA 6: 7 ความลับที่ผู้เล่นพบ (จริงหรือข่าวลือ?)",
+   "hook": "เจ็ดความลับที่ผู้เล่นรายงานใน GTA 6 ตั้งแต่รังบนหอคอยไปจนถึงพอร์ทัลที่โรงไฟฟ้า เราบอกด้วยว่าแต่ละอย่างมีแหล่งข่าวยืนยันกี่แห่ง",
+   "shorts": {
+    "sh1": "พอร์ทัลสู่ยุคทอมมี่ เวอร์เซ็ตติ",
+    "sh2": "บิ๊กฟุตอาศัยอยู่ในลีโอนิดา",
+    "sh3": "รังบนหอคอยที่สูงที่สุด"
+   }
+  }
+ }
+}
