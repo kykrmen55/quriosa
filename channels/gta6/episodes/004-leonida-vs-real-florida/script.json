@@ -1,6 +1,6 @@
 {
  "id": "004-leonida-vs-real-florida",
- "status": "rewrite",
+ "status": "ready",
  "news": false,
  "why": "Evergreen map comparison; Leonida vs Florida is a top GTA 6 search after launch",
  "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
@@ -247,7 +247,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Florida covers roughly fifty-four thousand square miles of land. The fan measurement I trust most puts the land of Leonida at about thirty-three. That is not a copy of Florida. It is a model, and a very clever one. In this video I compare Leonida with the real thing, region by region, and at the end I give a verdict on what Rockstar kept, what it changed, and what it left out. One warning first: Rockstar has never published a map key, so most town level matches are fan guesses, and I will label them.",
+   "text": "How much of Florida did Rockstar actually fit into Leonida? Florida covers about fifty-four thousand square miles of land. Leonida, by one fan measurement, about thirty-three. By the end you get a verdict on what was kept, changed and cut.",
    "subscribe": false,
    "bad": [],
    "music": "Lost_Frontier.mp3"
@@ -259,7 +259,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Start with what is solid. Leonida is the game's fictional version of Florida, and Vice City stands in for Miami. That part is broad agreement across guides. Rockstar's own site lists six regions: the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga National Park and Vice City itself. One guide says Vice-Dale County is the stand-in for Miami-Dade County. That is a fan source, so take it as likely, not official. The joke is built into the name: the real state is Florida, the game state is Leonida, and everything in between is a remix.",
+   "text": "Start with what is solid. What is Leonida, exactly? Leonida is the game's fictional version of Florida, and Vice City stands in for Miami. That part is broad agreement across guides. Rockstar's own site lists six regions: the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga National Park and Vice City itself. One guide says Vice-Dale County is the stand-in for Miami-Dade County. That is a fan source, so take it as likely, not official. The joke is built into the name: the real state is Florida, the game state is Leonida, and everything in between is a remix.",
    "subscribe": false,
    "bad": []
   },
@@ -270,7 +270,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Now the size question. Rockstar has not published a square mile figure. What has been reported is a comparison: developer Rob Nelson is said to have called the map about twice the size of Grand Theft Auto five's, and about three times the size of Red Dead Redemption two's. Fans then measured. Land only estimates land around thirty-one to thirty-three square miles. Others include water and reach about fifty-eight to sixty-seven. The numbers swing because nobody agrees what counts as map. So the honest answer is: bigger than San Andreas, and nowhere near Florida.",
+   "text": "Now the size question. How big is the map? Rockstar has not published a square mile figure. What has been reported is a comparison: developer Rob Nelson is said to have called the map about twice the size of Grand Theft Auto five's, and about three times the size of Red Dead Redemption two's. Fans then measured. Land only estimates land around thirty-one to thirty-three square miles. Others include water and reach about fifty-eight to sixty-seven. The numbers swing because nobody agrees what counts as map. So the honest answer is: bigger than San Andreas, and nowhere near Florida.",
    "subscribe": false,
    "bad": []
   },
@@ -303,7 +303,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "First stop, Vice City versus Miami. Everyone agrees Vice City is Rockstar's Miami. Beaches, neon, a busy port and a long downtown skyline are the postcard parts. Real Miami sprawls across a huge county, while Vice City has to squeeze the highlights into a compact map. That is why guides call it a greatest hits version rather than a street by street copy. Several sites list real Miami landmarks as inspirations, but those lists are fan work, so treat them as vibes, not blueprints. The mood is Miami, and the layout belongs to Rockstar.",
+   "text": "First stop: is Vice City really Miami? Everyone agrees Vice City is Rockstar's Miami. Beaches, neon, a busy port and a long downtown skyline are the postcard parts. Real Miami sprawls across a huge county, while Vice City has to squeeze the highlights into a compact map. That is why guides call it a greatest hits version rather than a street by street copy. Several sites list real Miami landmarks as inspirations, but those lists are fan work, so treat them as vibes, not blueprints. The mood is Miami, and the layout belongs to Rockstar.",
    "subscribe": false,
    "bad": []
   },
@@ -325,7 +325,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Third stop is the swamp. Grassrivers is the most consistent match in the guides: Florida's Everglades. Think sawgrass marsh, mangroves, airboats and alligators. The real Everglades National Park alone covers about one and a half million acres. A map as small as Leonida cannot hold that, so Grassrivers is a swamp in miniature, squeezed next to a city. That compression is actually the point. In real life you drive for hours between wetlands and skyline. In Leonida, you can feel both within minutes.",
+   "text": "Third stop is the swamp. Where is the Everglades? Grassrivers is the most consistent match in the guides: Florida's Everglades. Think sawgrass marsh, mangroves, airboats and alligators. The real Everglades National Park alone covers about one and a half million acres. A map as small as Leonida cannot hold that, so Grassrivers is a swamp in miniature, squeezed next to a city. That compression is actually the point. In real life you drive for hours between wetlands and skyline. In Leonida, you can feel both within minutes.",
    "subscribe": false,
    "bad": []
   },
@@ -347,7 +347,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Here is my favorite contrast. Florida is famously flat. Its highest natural point, Britton Hill, is only about three hundred forty-five feet above sea level. Yet Rockstar's region list includes Mount Kalaga National Park. The name suggests hills, and I will not guess more than that, because I could not confirm details from an official source. The point is the choice itself. A game built on real Florida still invented a mountain, which shows the map is inspired by the state, not bound by it.",
+   "text": "Here is my favorite contrast. Florida is flat, so where does a mountain come from? Florida is famously flat. Its highest natural point, Britton Hill, is only about three hundred forty-five feet above sea level. Yet Rockstar's region list includes Mount Kalaga National Park. The name suggests hills, and I will not guess more than that, because I could not confirm details from an official source. The point is the choice itself. A game built on real Florida still invented a mountain, which shows the map is inspired by the state, not bound by it.",
    "subscribe": false,
    "bad": []
   },
@@ -456,9 +456,5 @@
     "#florida"
    ]
   }
- ],
- "rewrite_reasons": [
-  "jen 2 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)",
-  "Přestavět podle RUNBOOK 'Quest structure' (krátký háček se slibem, 5–7 úkolů otázka→odpověď)."
  ]
 }

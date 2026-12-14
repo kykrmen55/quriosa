@@ -1,6 +1,6 @@
 {
  "id": "003-gta6-wanted-system-explained",
- "status": "rewrite",
+ "status": "ready",
  "news": true,
  "why": "Dec 2026: wanted level fix in the Dec 8 patch and 'how to lose the cops' are among the most searched GTA 6 guide topics",
  "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
@@ -247,7 +247,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Most players lose the police in Grand Theft Auto six the wrong way. They drive faster, the stars fade, and ten seconds later the sirens are back. The reason is a system that keeps a file on you. In this video I explain the wanted system step by step: what the stars mean, what the little icons under them mean, and the one escape order that works every time. The details come from several guides written after launch, so where they disagree, I will say so. And near the end, there is a mistake that almost everyone makes after a chase.",
+   "text": "Why do the police keep finding you after you escape? Because the wanted system keeps a file on you. By the end you will know what every star and icon means, the escape order that works, and the one mistake almost everyone makes.",
    "subscribe": false,
    "bad": [],
    "music": "Investigations.mp3"
@@ -259,7 +259,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Start with the basics. The wanted scale in Grand Theft Auto six has six stars, one more than Grand Theft Auto five. More stars means a bigger response, and guides describe patrols, helicopters and tougher units as the level climbs. At one star, guides say officers try to arrest you rather than shoot. Around three stars, helicopters show up. The top level is where guides get vague, and some claims about a military style response are marked unconfirmed, so treat those with care. The key idea is this: the number of stars is only half the story. The other half is what the police know, and that half is the one most players ignore until the sirens come back.",
+   "text": "Start with the basics. How many stars are there? The wanted scale in Grand Theft Auto six has six stars, one more than Grand Theft Auto five. More stars means a bigger response, and guides describe patrols, helicopters and tougher units as the level climbs. At one star, guides say officers try to arrest you rather than shoot. Around three stars, helicopters show up. The top level is where guides get vague, and some claims about a military style response are marked unconfirmed, so treat those with care. The key idea is this: the number of stars is only half the story. The other half is what the police know, and that half is the one most players ignore until the sirens come back.",
    "subscribe": false,
    "bad": []
   },
@@ -270,7 +270,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Here is the first surprise. Guides say a crime on its own does not always start a chase. Several explain that someone has to notice it, like a witness or an alarm, before the police learn what happened. One guide says the response only starts once a crime is reported. That means the first few seconds matter. If nobody saw you, the stars may stay empty, which brings me to the star states. Because in this game, a star can look four different ways, and each way tells you something different about where you stand.",
+   "text": "Here is the first surprise. Does every crime start a chase? Guides say a crime on its own does not always start a chase. Several explain that someone has to notice it, like a witness or an alarm, before the police learn what happened. One guide says the response only starts once a crime is reported. That means the first few seconds matter. If nobody saw you, the stars may stay empty, which brings me to the star states. Because in this game, a star can look four different ways, and each way tells you something different about where you stand.",
    "subscribe": false,
    "bad": []
   },
@@ -281,7 +281,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Now the star states. Guides describe hollow or outlined stars as a warning: police know a crime happened, but not who did it. Solid white stars mean officers have eyes on you and a chase is on. Flashing white stars mean you broke line of sight and they are searching. Red stars come last. Guides say red means the chase is over for now, but the police still hold information about you. Sources differ on small details of how each state looks, so check your own screen. But the order is the useful part: outline, solid, flashing, red. It is a ladder, and you want to climb down it.",
+   "text": "Now the star states. What do the four looks mean? Guides describe hollow or outlined stars as a warning: police know a crime happened, but not who did it. Solid white stars mean officers have eyes on you and a chase is on. Flashing white stars mean you broke line of sight and they are searching. Red stars come last. Guides say red means the chase is over for now, but the police still hold information about you. Sources differ on small details of how each state looks, so check your own screen. But the order is the useful part: outline, solid, flashing, red. It is a ladder, and you want to climb down it.",
    "subscribe": false,
    "bad": []
   },
@@ -292,7 +292,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Under the stars sit small icons, and these are the real secret. Guides say each icon shows something the police have identified about you. The list usually includes your outfit, your vehicle, a visible weapon, a partner, and camera footage. Some guides also list your appearance, like your face or hair. This is the file I mentioned. Lose the stars, and the icons can still bring the wanted level back if officers spot you again. So the stars are the alarm, but the icons are the memory. Clear the memory, and the alarm has nothing to remember.",
+   "text": "Under the stars sit small icons. What are they, and why are they the real secret? Guides say each icon shows something the police have identified about you. The list usually includes your outfit, your vehicle, a visible weapon, a partner, and camera footage. Some guides also list your appearance, like your face or hair. This is the file I mentioned. Lose the stars, and the icons can still bring the wanted level back if officers spot you again. So the stars are the alarm, but the icons are the memory. Clear the memory, and the alarm has nothing to remember.",
    "subscribe": false,
    "bad": []
   },
@@ -336,7 +336,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Now the order that works, according to the guides. Step one: break line of sight. Side streets, tunnels and parking garages are the examples guides keep naming. Step two: leave the red search zone shown on your map. Step three: change what the police identified, using the fixes I just listed. Step four: wait while the stars fade, and stay hidden inside the search area long enough and they turn red. Notice what is missing. Nothing in this list says drive faster. Distance helps only because it gives you time to do steps one to three. Think of the whole escape as a reset button for the police's memory, and you are the one who has to press it.",
+   "text": "So what is the order that works, according to the guides? Step one: break line of sight. Side streets, tunnels and parking garages are the examples guides keep naming. Step two: leave the red search zone shown on your map. Step three: change what the police identified, using the fixes I just listed. Step four: wait while the stars fade, and stay hidden inside the search area long enough and they turn red. Notice what is missing. Nothing in this list says drive faster. Distance helps only because it gives you time to do steps one to three. Think of the whole escape as a reset button for the police's memory, and you are the one who has to press it.",
    "subscribe": false,
    "bad": []
   },
@@ -347,7 +347,7 @@
    "sub": "",
    "d0": 0,
    "d1": 0,
-   "text": "Now the mistake I promised. Guides explain that leaving the search zone hides your stars and your icons, but it does not erase them. So if you escape in the same outfit and the same car, then drive back through the same streets, the old icons return and the chase restarts. Think of it like paying a parking ticket by moving the car. The ticket is still on the windshield. Change the car, change the clothes, and only then come back. That one habit turns a three minute chase into a ten second reset.",
+   "text": "And what is the mistake I promised? Guides explain that leaving the search zone hides your stars and your icons, but it does not erase them. So if you escape in the same outfit and the same car, then drive back through the same streets, the old icons return and the chase restarts. Think of it like paying a parking ticket by moving the car. The ticket is still on the windshield. Change the car, change the clothes, and only then come back. That one habit turns a three minute chase into a ten second reset.",
    "subscribe": false,
    "bad": []
   },
@@ -445,9 +445,5 @@
     "#wanted"
    ]
   }
- ],
- "rewrite_reasons": [
-  "jen 1 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)",
-  "Přestavět podle RUNBOOK 'Quest structure' (krátký háček se slibem, 5–7 úkolů otázka→odpověď)."
  ]
 }
