@@ -1,0 +1,660 @@
+{
+ "id": "021-fastest-animals",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen animals countdown (record-breakers), myth-busting angle on 'fastest animal'; animals category performs (Shorts 1k+ views on ocean/space; animals follow-up of 004/005); countdown format not used yet.",
+ "title": "The Fastest Animal on Earth Is Not the Cheetah",
+ "title_options": [
+  "The Fastest Animal on Earth Is Not the Cheetah",
+  "6 Speed Records in Nature (One Is a Myth)",
+  "This Punch Is Faster Than a Blink (And It's Not the Fastest)"
+ ],
+ "topic": "Countdown of fastest movers: human sprinters, cheetah, pronghorn, sailfish myth, mantis shrimp, trap-jaw ants, peregrine falcon dive",
+ "category": "animals",
+ "loc": {
+  "cs": {
+   "title": "Nejrychlejší zvíře na Zemi není gepard",
+   "hook": "Nejrychlejší zvíře světa není gepard, ale pták, který se řítí vzduchem rychlostí přes 180 mil za hodinu. A rekord, který znáte u plachetníka, je z velké části mýtus.",
+   "shorts": {
+    "sh1": "Nejrychlejší zvíře není gepard",
+    "sh2": "Rekord plachetníka je asi mýtus",
+    "sh3": "Úder rychlejší než mrknutí oka"
+   }
+  },
+  "sk": {
+   "title": "Najrýchlejšie zviera na Zemi nie je gepard",
+   "hook": "Najrýchlejšie zviera sveta nie je gepard, ale vták, ktorý sa rúti vzduchom rýchlosťou vyše 180 míľ za hodinu. A rekord plachetníka je z veľkej časti mýtus.",
+   "shorts": {
+    "sh1": "Najrýchlejšie zviera nie je gepard",
+    "sh2": "Rekord plachetníka je asi mýtus",
+    "sh3": "Úder rýchlejší než žmurknutie oka"
+   }
+  },
+  "pl": {
+   "title": "Najszybsze zwierzę na Ziemi to nie gepard",
+   "hook": "Najszybsze zwierzę świata to nie gepard, tylko ptak spadający z prędkością ponad 180 mil na godzinę. A rekord żaglicy to w dużej mierze mit.",
+   "shorts": {
+    "sh1": "Najszybsze zwierzę to nie gepard",
+    "sh2": "Rekord żaglicy to chyba mit",
+    "sh3": "Cios szybszy niż mrugnięcie"
+   }
+  },
+  "de": {
+   "title": "Das schnellste Tier der Erde ist nicht der Gepard",
+   "hook": "Das schnellste Tier der Welt ist nicht der Gepard, sondern ein Vogel im Sturzflug mit über 180 Meilen pro Stunde. Und der berühmte Rekord des Fächerfisches ist größtenteils ein Mythos.",
+   "shorts": {
+    "sh1": "Das schnellste Tier ist nicht der Gepard",
+    "sh2": "Der Fächerfisch-Rekord ist wohl ein Mythos",
+    "sh3": "Ein Schlag schneller als ein Wimpernschlag"
+   }
+  },
+  "fr": {
+   "title": "Le plus rapide des animaux n'est pas le guépard",
+   "hook": "L'animal le plus rapide du monde n'est pas le guépard, mais un oiseau en piqué à plus de 180 miles par heure. Et le célèbre record du voilier est en grande partie un mythe.",
+   "shorts": {
+    "sh1": "L'animal le plus rapide n'est pas le guépard",
+    "sh2": "Le record du voilier est sans doute un mythe",
+    "sh3": "Un coup plus rapide qu'un clignement d'œil"
+   }
+  },
+  "es": {
+   "title": "El animal más rápido de la Tierra no es el guepardo",
+   "hook": "El animal más rápido del mundo no es el guepardo, sino un ave que cae a más de 180 millas por hora. Y el famoso récord del pez vela es en gran parte un mito.",
+   "shorts": {
+    "sh1": "El animal más rápido no es el guepardo",
+    "sh2": "El récord del pez vela es casi un mito",
+    "sh3": "Un golpe más rápido que un parpadeo"
+   }
+  },
+  "pt": {
+   "title": "O animal mais rápido da Terra não é o guepardo",
+   "hook": "O animal mais rápido do mundo não é o guepardo, e sim uma ave que mergulha a mais de 180 milhas por hora. E o famoso recorde do peixe-vela é em grande parte um mito.",
+   "shorts": {
+    "sh1": "O animal mais rápido não é o guepardo",
+    "sh2": "O recorde do peixe-vela é quase um mito",
+    "sh3": "Um golpe mais rápido que uma piscada"
+   }
+  },
+  "it": {
+   "title": "L'animale più veloce della Terra non è il ghepardo",
+   "hook": "L'animale più veloce del mondo non è il ghepardo, ma un uccello in picchiata a oltre 180 miglia all'ora. E il famoso record del pesce vela è in gran parte un mito.",
+   "shorts": {
+    "sh1": "L'animale più veloce non è il ghepardo",
+    "sh2": "Il record del pesce vela è quasi un mito",
+    "sh3": "Un colpo più veloce di un battito di ciglia"
+   }
+  },
+  "nl": {
+   "title": "Het snelste dier op aarde is niet de cheetah",
+   "hook": "Het snelste dier ter wereld is niet de cheetah, maar een vogel in duikvlucht met meer dan 180 mijl per uur. En het beroemde record van de zeilvis is grotendeels een mythe.",
+   "shorts": {
+    "sh1": "Het snelste dier is niet de cheetah",
+    "sh2": "Het record van de zeilvis is waarschijnlijk een mythe",
+    "sh3": "Een klap sneller dan een knipoog"
+   }
+  },
+  "sv": {
+   "title": "Jordens snabbaste djur är inte geparden",
+   "hook": "Världens snabbaste djur är inte geparden utan en fågel i störtdykning med över 180 miles i timmen. Och seglarfiskens berömda rekord är till stor del en myt.",
+   "shorts": {
+    "sh1": "Det snabbaste djuret är inte geparden",
+    "sh2": "Seglarfiskens rekord är nog en myt",
+    "sh3": "Ett slag snabbare än ett ögonblink"
+   }
+  },
+  "tr": {
+   "title": "Dünyanın en hızlı hayvanı çita değil",
+   "hook": "Dünyanın en hızlı hayvanı çita değil, saatte 180 milin üzerinde dalan bir kuş. Yelken balığının ünlü rekoru da büyük ölçüde bir efsane.",
+   "shorts": {
+    "sh1": "En hızlı hayvan çita değil",
+    "sh2": "Yelken balığı rekoru büyük ihtimalle efsane",
+    "sh3": "Göz kırpmadan hızlı bir yumruk"
+   }
+  },
+  "ru": {
+   "title": "Самое быстрое животное на Земле — не гепард",
+   "hook": "Самое быстрое животное мира — не гепард, а птица, пикирующая со скоростью более 180 миль в час. А знаменитый рекорд рыбы-парусника во многом миф.",
+   "shorts": {
+    "sh1": "Самое быстрое животное — не гепард",
+    "sh2": "Рекорд парусника — скорее миф",
+    "sh3": "Удар быстрее, чем моргание"
+   }
+  },
+  "uk": {
+   "title": "Найшвидша тварина на Землі — не гепард",
+   "hook": "Найшвидша тварина світу — не гепард, а птах, що пікірує зі швидкістю понад 180 миль на годину. А відомий рекорд риби-вітрильника значною мірою міф.",
+   "shorts": {
+    "sh1": "Найшвидша тварина — не гепард",
+    "sh2": "Рекорд вітрильника — радше міф",
+    "sh3": "Удар швидший за кліпання"
+   }
+  },
+  "ar": {
+   "title": "أسرع حيوان على الأرض ليس الفهد",
+   "hook": "أسرع حيوان في العالم ليس الفهد، بل طائر ينقضّ بسرعة تتجاوز 180 ميلًا في الساعة. أما الرقم القياسي الشهير لسمكة الشراع فهو في الغالب خرافة.",
+   "shorts": {
+    "sh1": "أسرع حيوان ليس الفهد",
+    "sh2": "رقم سمكة الشراع القياسي أقرب إلى الخرافة",
+    "sh3": "لكمة أسرع من رمشة عين"
+   }
+  },
+  "hi": {
+   "title": "पृथ्वी का सबसे तेज़ जानवर चीता नहीं है",
+   "hook": "दुनिया का सबसे तेज़ जानवर चीता नहीं, बल्कि 180 मील प्रति घंटे से ज़्यादा की गति से गोता लगाने वाला एक पक्षी है। और सेलफ़िश का मशहूर रिकॉर्ड काफ़ी हद तक एक मिथक है।",
+   "shorts": {
+    "sh1": "सबसे तेज़ जानवर चीता नहीं है",
+    "sh2": "सेलफ़िश का रिकॉर्ड शायद मिथक है",
+    "sh3": "पलक झपकने से तेज़ घूँसा"
+   }
+  },
+  "id": {
+   "title": "Hewan tercepat di Bumi bukan cheetah",
+   "hook": "Hewan tercepat di dunia bukan cheetah, melainkan burung yang menukik lebih dari 180 mil per jam. Dan rekor terkenal ikan layaran sebagian besar hanyalah mitos.",
+   "shorts": {
+    "sh1": "Hewan tercepat bukan cheetah",
+    "sh2": "Rekor ikan layaran mungkin mitos",
+    "sh3": "Pukulan lebih cepat dari kedipan mata"
+   }
+  },
+  "ja": {
+   "title": "地球で最速の動物はチーターではない",
+   "hook": "世界最速の動物はチーターではなく、時速180マイル超で急降下する鳥です。そしてバショウカジキの有名な記録は、ほぼ神話です。",
+   "shorts": {
+    "sh1": "最速の動物はチーターじゃない",
+    "sh2": "バショウカジキの記録はたぶん神話",
+    "sh3": "まばたきより速いパンチ"
+   }
+  },
+  "ko": {
+   "title": "지구에서 가장 빠른 동물은 치타가 아니다",
+   "hook": "세계에서 가장 빠른 동물은 치타가 아니라 시속 180마일 넘게 급강하하는 새입니다. 그리고 돛새치의 유명한 기록은 대부분 신화입니다.",
+   "shorts": {
+    "sh1": "가장 빠른 동물은 치타가 아니다",
+    "sh2": "돛새치 기록은 아마 신화",
+    "sh3": "눈 깜빡임보다 빠른 펀치"
+   }
+  },
+  "vi": {
+   "title": "Con vật nhanh nhất Trái Đất không phải báo gepard",
+   "hook": "Con vật nhanh nhất thế giới không phải báo gepard mà là một loài chim lao xuống hơn 180 dặm mỗi giờ. Còn kỷ lục nổi tiếng của cá cờ phần lớn chỉ là huyền thoại.",
+   "shorts": {
+    "sh1": "Con vật nhanh nhất không phải báo gepard",
+    "sh2": "Kỷ lục cá cờ có lẽ là huyền thoại",
+    "sh3": "Cú đấm nhanh hơn một cái chớp mắt"
+   }
+  },
+  "th": {
+   "title": "สัตว์ที่เร็วที่สุดในโลกไม่ใช่เสือชีตาห์",
+   "hook": "สัตว์ที่เร็วที่สุดในโลกไม่ใช่เสือชีตาห์ แต่เป็นนกที่ดิ่งลงด้วยความเร็วกว่า 180 ไมล์ต่อชั่วโมง ส่วนสถิติอันโด่งดังของปลาใบเรือนั้นส่วนใหญ่เป็นแค่ตำนาน",
+   "shorts": {
+    "sh1": "สัตว์ที่เร็วที่สุดไม่ใช่เสือชีตาห์",
+    "sh2": "สถิติปลาใบเรืออาจเป็นแค่ตำนาน",
+    "sh3": "หมัดที่เร็วกว่าการกะพริบตา"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "The fastest animal on Earth is not the cheetah. Count down six speed champions, from a pronghorn that outruns a cheetah's stamina to a mantis shrimp punch faster than a blink, and find out which famous record is mostly a myth.",
+  "tags": [
+   "fastest animal",
+   "cheetah",
+   "peregrine falcon",
+   "mantis shrimp",
+   "sailfish",
+   "pronghorn",
+   "animal facts",
+   "nature facts"
+  ],
+  "playlist": "Animals & Nature",
+  "affiliate": [
+   {
+    "label": "Animal records book",
+    "q": "animal records book for adults"
+   },
+   {
+    "label": "Birdwatching binoculars",
+    "q": "birdwatching binoculars"
+   }
+  ]
+ },
+ "format": "countdown",
+ "style": "punch",
+ "grade": "neutral",
+ "outro_text": "THE FASTEST FALLS WITH STYLE",
+ "next_videos": [
+  {
+   "thumb": "../004-blue-sucker/thumbnail.png",
+   "title": "Fish Alive Since the 1890s Found in a Montana River",
+   "video_id": "kMIZYn8SIuw"
+  },
+  {
+   "thumb": "../005-gorilla-ladder/thumbnail.png",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "video_id": "VMtvPvzwagE"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s10/01.jpg",
+  "headline": "NOT THE CHEETAH",
+  "highlight": "CHEETAH",
+  "badge": "6 RECORDS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.livescience.com/59822-fastest-animals.html",
+  "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch",
+  "https://pateklab.biology.duke.edu/research/ultrafast-systems/",
+  "https://www.worldatlas.com/animals/the-cheetah-is-not-the-world-s-fastest-animal.html",
+  "https://www.mentalfloss.com/animals/fastest-animals-in-world",
+  "https://www.fastcompany.com/3040131/the-fastest-animal-on-earth-is-not-a-cheetah"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The fastest animal on Earth is not the cheetah. By the end of this video you'll know the real top speeds of six champions, and which famous record is mostly a myth. One of them moves so fast that its whole attack is over in three thousandths of a second. Let's count down from number six, and the number one on this list will surprise you.",
+   "queries": [
+    "Cheetah running",
+    "Peregrine falcon",
+    "Mantis shrimp",
+    "Pronghorn"
+   ],
+   "vqueries": [
+    "cheetah running",
+    "falcon flying",
+    "mantis shrimp"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "boom",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Number six: the fastest human",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number six is us. The very fastest human sprinters reach about twenty-eight miles an hour, but only for a few seconds. Why start with humans? Because it gives you a ruler. Keep twenty-eight in your head. A car on a highway does sixty-five. A city bus does thirty. The best runner who ever lived would barely beat a bus for a block, then fade. So when we say an animal is fast, we should ask: fast compared to what, and for how long? That second question is where this list gets interesting, and it is the reason the cheetah's crown is complicated.",
+   "queries": [
+    "Sprinter running track",
+    "Running track",
+    "Sprint race",
+    "City bus"
+   ],
+   "vqueries": [
+    "sprinter running",
+    "city bus street",
+    "highway traffic"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Number five: the cheetah",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number five is the famous one. The cheetah is the fastest land animal. Documented top speeds reach about sixty-four miles an hour, and GPS collars on wild cheetahs have recorded one at fifty-nine. But here is the twist. In that same collar study, the average top speed in the wild was only about thirty-three miles an hour. Why so much slower? Because at full speed, a cheetah cannot turn, and the prey it hunts can. So it runs just fast enough. And the sprint lasts only seconds, because the cheetah tires fast. Is the fastest land animal really fast at hunting?",
+   "queries": [
+    "Cheetah",
+    "Cheetah running",
+    "Cheetah hunting",
+    "Cheetah Africa"
+   ],
+   "vqueries": [
+    "cheetah running",
+    "cheetah savanna",
+    "gazelle running"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Number four: the pronghorn",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number four doesn't win a sprint with the cheetah, but it wins everything else. Meet the pronghorn, the American antelope of the western plains. Its top speed is around fifty to sixty miles an hour. The real shock is endurance. A pronghorn can hold about thirty-five miles an hour for roughly three and a half miles. Do the math. That's about six minutes of nonstop racing. A cheetah would be exhausted after about half a minute. So who is the fastest? The one who starts first, or the one who is still running when the other quits? The pronghorn would simply outlast it.",
+   "queries": [
+    "Pronghorn",
+    "Pronghorn running",
+    "Pronghorn Wyoming",
+    "Pronghorn antelope"
+   ],
+   "vqueries": [
+    "pronghorn antelope",
+    "antelope running",
+    "prairie grassland"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If the cheetah's story surprised you, subscribe. There is a new fact-packed video here every single day. And the next animal doesn't run at all.",
+   "queries": [
+    "Subscribe button"
+   ],
+   "vqueries": [
+    "cheetah running"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "Number three: the sailfish",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number three lives in the sea, and its record is mostly a myth. You've probably heard the sailfish swims at sixty-eight miles an hour. That number comes from a nineteen forty-one magazine article, not from a scientific experiment. A later study estimated the true top speed far lower, around nineteen miles an hour. Lab measurements of many fish show they burst at roughly ten body lengths per second. So is the sailfish still fast? Yes. It's one of the fastest fish. But water is about eight hundred times denser than air, so swimming fast is brutally hard. The sixty-eight miles an hour record may simply be wrong.",
+   "queries": [
+    "Sailfish",
+    "Sailfish swimming",
+    "Sailfish hunting sardines",
+    "Sailfish fin"
+   ],
+   "vqueries": [
+    "sailfish",
+    "fish swimming fast",
+    "ocean fish school"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Number two: the mantis shrimp",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number two is smaller than your hand. The mantis shrimp punches its prey with a club that accelerates in under three thousandths of a second. That's roughly fifty miles an hour, in water, which is brutally hard. A human blink takes around a tenth of a second or more. So the punch is dozens of times faster than the blink you just made. How does a small animal manage it? Muscles are too slow for that. So the mantis shrimp stores energy in a spring-like part of its arm, locks it with a latch, then releases it all at once.",
+   "queries": [
+    "Mantis shrimp",
+    "Peacock mantis shrimp",
+    "Mantis shrimp claw",
+    "Coral reef"
+   ],
+   "vqueries": [
+    "mantis shrimp",
+    "coral reef",
+    "colorful shrimp"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Spring and latch",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This spring-and-latch trick is the secret of the fastest movements in nature. Think of a mousetrap, or a crossbow. You pull slowly and store energy. Then you release it in an instant. The release can be far faster than the muscle that loaded it. Scientists call this power amplification. And here is the strange part. The mantis shrimp is not even the champion of this trick. According to researchers at Duke University, trap-jaw ants snap their jaws even faster. An insect you could hide under a fingernail uses the same idea, and it beats the shrimp. So does the champion of speed live in the sea, or in the soil?",
+   "queries": [
+    "Trap-jaw ant",
+    "Odontomachus ant",
+    "Ant mandibles",
+    "Mousetrap"
+   ],
+   "vqueries": [
+    "ant macro",
+    "mousetrap",
+    "crossbow"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Why not number one",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why aren't trap-jaw ants number one? Because a jaw snap is not travel. It covers a tiny distance, then stops. That is the problem with the question, which animal is fastest. Every list you've seen quietly mixes sprints, dives and punches into one ranking, and then pretends they are the same thing. They are not. A falcon can't win a race on the ground, and a cheetah can't dive. Imagine ranking a sprinter, a skydiver and a boxer by one number. There are three different kinds of fast. A sprint is how quickly you cover ground, like the cheetah. Endurance is how long you can keep it up, like the pronghorn. A strike is how quick a movement is, like the mantis shrimp or the ant. A different animal wins every category. If you only count moving your whole body from place to place, the winner has to be in the sky. And that brings us to the top.",
+   "queries": [
+    "Dragonfly",
+    "Bird flight",
+    "Falcon in flight",
+    "Sky birds"
+   ],
+   "vqueries": [
+    "bird flying",
+    "dragonfly",
+    "sky clouds"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Number one: the peregrine falcon",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number one is the peregrine falcon. In level flight it is fast but not record-setting. The record comes from its dive, called a stoop. Reported dive speeds vary depending on how they are measured, from about one hundred eighty-three miles an hour in a National Geographic test to about two hundred forty-two in commonly cited tables. Even the low end is nearly three times a highway speed limit. Notice what powers it. Mostly gravity. The falcon climbs high, folds its wings and falls on its prey. So is it cheating? Not really. It simply found the fastest way to use the pull of the Earth.",
+   "queries": [
+    "Peregrine falcon",
+    "Peregrine falcon diving",
+    "Peregrine falcon flight",
+    "Falcon hunting"
+   ],
+   "vqueries": [
+    "peregrine falcon",
+    "falcon diving",
+    "bird of prey flying"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     0
+    ],
+    [
+     "boom",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The speed scale",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's put the whole list on one scale. A sprinter: twenty-eight. A cheetah in the wild, on average: thirty-three. A pronghorn marathon: thirty-five. A sailfish, if the later study is right: about nineteen. A mantis shrimp's punch: around fifty. And a falcon in a dive: one hundred eighty to two hundred forty. The falcon is more than three times faster than a car on a highway. Do you see the pattern? Every speed champion found a trick. The cheetah uses a flexible spine. The pronghorn has huge lungs and heart. The mantis shrimp uses a spring. The falcon uses gravity. Nobody wins by brute force.",
+   "queries": [
+    "Peregrine falcon",
+    "Cheetah",
+    "Pronghorn",
+    "Mantis shrimp"
+   ],
+   "vqueries": [
+    "falcon flying",
+    "cheetah sprint",
+    "race"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What it means",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean for you? Next time you see a list called the fastest animals, ask three questions. How was it measured? Was it a sprint, a strike or a dive? And how long did it last? The answer changes everything. The cheetah's sixty-four miles an hour lasts seconds. The falcon's dive needs a cliff or the sky. The shrimp's punch covers a few centimeters, so it is fast but never travels far. And the sailfish's famous number may be a magazine's guess. Real science is almost never as clean as a list. Is that disappointing? I think it's more exciting. When a number sounds too perfect, someone usually rounded it, repeated it, or never checked it. Good science checks again, and sometimes the checking is the best part of the story. It means every record still has a story behind it.",
+   "queries": [
+    "Peregrine falcon",
+    "Cheetah running",
+    "Sailfish",
+    "Scientist field research"
+   ],
+   "vqueries": [
+    "wildlife nature",
+    "scientist laboratory",
+    "falcon flying"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The payoff",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the final ranking. Humans, twenty-eight miles an hour. The cheetah, fast but short. The pronghorn, the endurance champion. The sailfish, a record built on a myth. The mantis shrimp, a punch faster than a blink. And the peregrine falcon, the real speed king, thanks to gravity. The fastest animal on Earth is not the cheetah. It's a bird that falls with style. And if you want to see even stranger records in nature, watch this one next.",
+   "queries": [
+    "Peregrine falcon",
+    "Peregrine falcon diving",
+    "Cheetah",
+    "Sky at sunset"
+   ],
+   "vqueries": [
+    "falcon flying",
+    "sky sunset",
+    "wildlife nature"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Fastest Animal Is Not the Cheetah",
+   "text": "The fastest animal on Earth is not the cheetah. It's a bird. The peregrine falcon dives at somewhere between one hundred eighty and two hundred forty miles an hour. That's more than three times a highway speed limit. And gravity does most of the work. The falcon climbs, folds its wings, and falls on its prey. The cheetah tops out near sixty-four, for seconds. So the real speed king is a bird, and the fastest animal on Earth is not the cheetah",
+   "source_segs": [
+    "s10",
+    "s11"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "desc_line": "A peregrine falcon in a dive is faster than any cheetah, mostly thanks to gravity.",
+   "hashtags": [
+    "#shorts",
+    "#animals",
+    "#facts",
+    "#nature"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Sailfish Record Is Probably a Myth",
+   "text": "The sailfish record is probably a myth. You've heard it swims sixty-eight miles an hour. That number comes from a nineteen forty-one magazine article, not an experiment. A later study estimated it at around nineteen. Water is about eight hundred times denser than air, so swimming fast is brutally hard. A famous number can be wrong for eighty years, and the sailfish record is probably a myth",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Dreamer.mp3",
+   "desc_line": "The famous 68 mph sailfish record comes from a 1941 magazine, not an experiment.",
+   "hashtags": [
+    "#shorts",
+    "#ocean",
+    "#facts",
+    "#animals"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Punch Faster Than Your Blink",
+   "text": "This shrimp punches faster than you blink. The mantis shrimp's club accelerates in under three thousandths of a second. A human blink takes around a tenth of a second or more. How? Muscles are too slow, so it stores energy in a spring, locks it with a latch, then lets go. Trap-jaw ants use the same trick, even faster, say researchers at Duke. Small animals, huge speed, faster than you blink, like this shrimp",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "A mantis shrimp punches in under three thousandths of a second, thanks to a spring and latch.",
+   "hashtags": [
+    "#shorts",
+    "#ocean",
+    "#facts",
+    "#animals"
+   ]
+  }
+ ]
+}
