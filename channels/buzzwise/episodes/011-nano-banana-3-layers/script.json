@@ -1,0 +1,582 @@
+{
+ "id": "011-nano-banana-3-layers",
+ "status": "ready",
+ "news": true,
+ "why": "Top AI/tech story of Dec 8-13, 2026: Google's Nano Banana 3 image model (layers, object-level editing, 8K upscaling); verified via Google blog, The Next Web, Digital Trends, CineD",
+ "title": "Google's AI Can Now Split Any Image Into Layers",
+ "title_options": [
+  "Google's AI Can Now Split Any Image Into Layers",
+  "Nano Banana 3: What the 8K Claim Really Means",
+  "Google's New AI Edits One Object. Here's the Catch"
+ ],
+ "topic": "Google Nano Banana 3 image model launched December 8, 2026: object-level editing, layers, transparent backgrounds, 8K upscaling, SynthID/C2PA labels",
+ "category": "ai",
+ "loc": {
+  "cs": {
+   "title": "Google AI teď rozdělí obrázek na vrstvy",
+   "hook": "8. prosince 2026 Google představil Nano Banana 3: umí upravit jediný objekt na fotce a zbytek nechat beze změny. Vysvětlujeme, co je nové a co znamená „8K“.",
+   "shorts": {
+    "sh1": "Google AI upraví jediný objekt",
+    "sh2": "8K: desetkrát dražší, 32× víc pixelů",
+    "sh3": "Obrázky z AI nesou skrytý štítek"
+   }
+  },
+  "sk": {
+   "title": "Google AI teraz rozdelí obrázok na vrstvy",
+   "hook": "8. decembra 2026 Google predstavil Nano Banana 3: vie upraviť jediný objekt na fotke a zvyšok nechať bez zmeny. Vysvetľujeme, čo je nové a čo znamená „8K“.",
+   "shorts": {
+    "sh1": "Google AI upraví jediný objekt",
+    "sh2": "8K: desaťkrát drahšie, 32× viac pixelov",
+    "sh3": "Obrázky z AI nesú skrytú značku"
+   }
+  },
+  "pl": {
+   "title": "Google AI dzieli obraz na warstwy",
+   "hook": "8 grudnia 2026 Google pokazał Nano Banana 3: potrafi zmienić jeden obiekt na zdjęciu, nie ruszając reszty. Wyjaśniamy, co nowego i co naprawdę znaczy „8K”.",
+   "shorts": {
+    "sh1": "AI Google edytuje jeden obiekt",
+    "sh2": "8K: 10× drożej, 32× więcej pikseli",
+    "sh3": "Obrazy z AI mają ukrytą etykietę"
+   }
+  },
+  "de": {
+   "title": "Googles KI zerlegt Bilder jetzt in Ebenen",
+   "hook": "Am 8. Dezember 2026 stellte Google Nano Banana 3 vor: Es ändert ein einzelnes Objekt und lässt den Rest unberührt. Was neu ist und was „8K“ wirklich heißt.",
+   "shorts": {
+    "sh1": "Googles KI ändert nur ein Objekt",
+    "sh2": "8K: zehnfacher Preis, 32-fache Pixel",
+    "sh3": "KI-Bilder tragen ein verstecktes Label"
+   }
+  },
+  "fr": {
+   "title": "L'IA de Google découpe vos images en calques",
+   "hook": "Le 8 décembre 2026, Google a lancé Nano Banana 3 : modifier un seul objet sans toucher au reste. Ce qui change vraiment, et ce que « 8K » veut dire.",
+   "shorts": {
+    "sh1": "L'IA de Google modifie un seul objet",
+    "sh2": "8K : 10 fois le prix, 32 fois les pixels",
+    "sh3": "Les images IA portent une étiquette cachée"
+   }
+  },
+  "es": {
+   "title": "La IA de Google ahora separa imágenes en capas",
+   "hook": "El 8 de diciembre de 2026 Google lanzó Nano Banana 3: edita un solo objeto sin tocar el resto. Qué hay de nuevo y qué significa de verdad «8K».",
+   "shorts": {
+    "sh1": "La IA de Google edita un solo objeto",
+    "sh2": "8K: diez veces el precio, 32 veces los píxeles",
+    "sh3": "Las imágenes de IA llevan una etiqueta oculta"
+   }
+  },
+  "pt": {
+   "title": "A IA do Google agora separa imagens em camadas",
+   "hook": "Em 8 de dezembro de 2026, o Google lançou o Nano Banana 3: edita um só objeto sem mexer no resto. O que é novo e o que significa de verdade «8K».",
+   "shorts": {
+    "sh1": "A IA do Google edita só um objeto",
+    "sh2": "8K: dez vezes o preço, 32 vezes os pixels",
+    "sh3": "Imagens de IA têm um rótulo escondido"
+   }
+  },
+  "it": {
+   "title": "L'IA di Google ora divide le immagini in livelli",
+   "hook": "L'8 dicembre 2026 Google ha lanciato Nano Banana 3: modifica un solo oggetto senza toccare il resto. Cosa c'è di nuovo e cosa significa davvero «8K».",
+   "shorts": {
+    "sh1": "L'IA di Google modifica un solo oggetto",
+    "sh2": "8K: prezzo ×10, pixel ×32",
+    "sh3": "Le immagini IA hanno un'etichetta nascosta"
+   }
+  },
+  "nl": {
+   "title": "Google-AI splitst beelden nu in lagen",
+   "hook": "Op 8 december 2026 lanceerde Google Nano Banana 3: één object aanpassen zonder de rest aan te raken. Wat is nieuw en wat betekent „8K” echt?",
+   "shorts": {
+    "sh1": "Google-AI past één object aan",
+    "sh2": "8K: tien keer de prijs, 32 keer de pixels",
+    "sh3": "AI-beelden dragen een verborgen label"
+   }
+  },
+  "sv": {
+   "title": "Googles AI delar nu upp bilder i lager",
+   "hook": "Den 8 december 2026 lanserade Google Nano Banana 3: ändra ett enda objekt utan att röra resten. Vad är nytt och vad betyder ”8K” egentligen?",
+   "shorts": {
+    "sh1": "Googles AI ändrar bara ett objekt",
+    "sh2": "8K: tio gånger priset, 32 gånger pixlarna",
+    "sh3": "AI-bilder har en dold etikett"
+   }
+  },
+  "tr": {
+   "title": "Google'ın yapay zekâsı artık görüntüyü katmanlara ayırıyor",
+   "hook": "8 Aralık 2026'da Google, Nano Banana 3'ü tanıttı: fotoğraftaki tek bir nesneyi değiştirip geri kalanına dokunmuyor. Yenilik ne, «8K» gerçekte ne demek?",
+   "shorts": {
+    "sh1": "Google yapay zekâsı tek nesneyi düzenliyor",
+    "sh2": "8K: 10 kat fiyat, 32 kat piksel",
+    "sh3": "Yapay zekâ görselleri gizli etiket taşıyor"
+   }
+  },
+  "ru": {
+   "title": "ИИ Google теперь делит картинку на слои",
+   "hook": "8 декабря 2026 года Google представил Nano Banana 3: он меняет один объект на фото, не трогая остальное. Что нового и что на самом деле значит «8K».",
+   "shorts": {
+    "sh1": "ИИ Google правит только один объект",
+    "sh2": "8K: цена ×10, пикселей ×32",
+    "sh3": "У ИИ-картинок есть скрытая метка"
+   }
+  },
+  "uk": {
+   "title": "ШІ Google тепер ділить зображення на шари",
+   "hook": "8 грудня 2026 року Google представив Nano Banana 3: змінює один об'єкт на фото, не чіпаючи решту. Що нового і що насправді означає «8K».",
+   "shorts": {
+    "sh1": "ШІ Google редагує лише один об'єкт",
+    "sh2": "8K: ціна ×10, пікселів ×32",
+    "sh3": "ШІ-зображення мають приховану мітку"
+   }
+  },
+  "ar": {
+   "title": "ذكاء جوجل يقسّم الصورة إلى طبقات",
+   "hook": "في 8 ديسمبر 2026 أطلقت جوجل Nano Banana 3: يعدّل عنصرًا واحدًا دون المساس بالباقي. ما الجديد وماذا تعني «8K» فعلًا؟",
+   "shorts": {
+    "sh1": "ذكاء جوجل يعدّل عنصرًا واحدًا فقط",
+    "sh2": "8K: سعر ×10 وبكسلات ×32",
+    "sh3": "صور الذكاء الاصطناعي تحمل علامة خفية"
+   }
+  },
+  "hi": {
+   "title": "गूगल का AI अब तस्वीर को परतों में बाँटता है",
+   "hook": "8 दिसंबर 2026 को गूगल ने Nano Banana 3 पेश किया: फोटो की सिर्फ़ एक चीज़ बदलता है, बाकी जस की तस। नया क्या है और «8K» का असली मतलब क्या है।",
+   "shorts": {
+    "sh1": "गूगल का AI सिर्फ़ एक चीज़ एडिट करता है",
+    "sh2": "8K: दाम 10 गुना, पिक्सल 32 गुना",
+    "sh3": "AI तस्वीरों पर छिपा लेबल होता है"
+   }
+  },
+  "id": {
+   "title": "AI Google Kini Memecah Gambar Jadi Lapisan",
+   "hook": "Pada 8 Desember 2026 Google merilis Nano Banana 3: mengedit satu objek tanpa menyentuh sisanya. Apa yang baru dan apa arti sebenarnya «8K».",
+   "shorts": {
+    "sh1": "AI Google edit satu objek saja",
+    "sh2": "8K: harga 10×, piksel 32×",
+    "sh3": "Gambar AI membawa label tersembunyi"
+   }
+  },
+  "ja": {
+   "title": "GoogleのAI、画像をレイヤーに分割できるように",
+   "hook": "2026年12月8日、GoogleはNano Banana 3を発表。写真の一つの物だけを編集し、残りはそのまま。何が新しく、「8K」は本当は何を意味するのか。",
+   "shorts": {
+    "sh1": "GoogleのAIが物を1つだけ編集",
+    "sh2": "8Kは価格10倍、画素数32倍",
+    "sh3": "AI画像には隠れたラベルがある"
+   }
+  },
+  "ko": {
+   "title": "구글 AI, 이제 이미지를 레이어로 나눈다",
+   "hook": "2026년 12월 8일 구글이 Nano Banana 3를 공개했습니다. 사진 속 물체 하나만 바꾸고 나머지는 그대로 둡니다. 무엇이 새롭고 «8K»는 진짜 무슨 뜻일까요?",
+   "shorts": {
+    "sh1": "구글 AI가 물체 하나만 편집",
+    "sh2": "8K: 가격 10배, 픽셀 32배",
+    "sh3": "AI 이미지엔 숨은 라벨이 있다"
+   }
+  },
+  "vi": {
+   "title": "AI của Google giờ tách ảnh thành các lớp",
+   "hook": "Ngày 8/12/2026 Google ra mắt Nano Banana 3: chỉnh sửa một vật thể mà không đụng đến phần còn lại. Có gì mới và «8K» thực sự nghĩa là gì?",
+   "shorts": {
+    "sh1": "AI Google chỉ sửa đúng một vật thể",
+    "sh2": "8K: giá gấp 10, điểm ảnh gấp 32",
+    "sh3": "Ảnh AI mang nhãn ẩn"
+   }
+  },
+  "th": {
+   "title": "AI ของ Google แยกภาพเป็นเลเยอร์ได้แล้ว",
+   "hook": "วันที่ 8 ธ.ค. 2026 Google เปิดตัว Nano Banana 3 แก้ไขวัตถุเดียวโดยไม่แตะส่วนอื่น มีอะไรใหม่ และ «8K» หมายถึงอะไรจริงๆ",
+   "shorts": {
+    "sh1": "AI ของ Google แก้ไขแค่วัตถุเดียว",
+    "sh2": "8K: ราคา 10 เท่า พิกเซล 32 เท่า",
+    "sh3": "ภาพจาก AI มีป้ายซ่อนอยู่"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 8, 2026, Google launched Nano Banana 3, an AI image model that edits one object and leaves the rest alone, splits pictures into layers and upscales to 8K. Here is what is new, what the 8K claim really means, and how to spot AI edits.",
+  "tags": [
+   "Nano Banana 3",
+   "Google Gemini",
+   "AI image editing",
+   "AI news",
+   "image layers",
+   "8K upscaling",
+   "SynthID",
+   "C2PA",
+   "Google Flow",
+   "tech news",
+   "AI explained"
+  ],
+  "playlist": "Tech & AI"
+ },
+ "format": "news-explainer",
+ "style": "clean",
+ "grade": "neutral",
+ "outro_text": "EDIT ONE THING, KEEP THE REST",
+ "next_videos": [
+  {
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
+  },
+  {
+   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
+   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
+   "video_id": "X8VRATv8qFQ"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s06/01.jpg",
+  "headline": "AI SPLITS IMAGES",
+  "highlight": "SPLITS",
+  "badge": "NEW",
+  "side": "left"
+ },
+ "sources": [
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "https://thenextweb.com/news/google-nano-banana-3-image-model-layers-object-editing",
+  "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/",
+  "https://www.cined.com/google-nano-banana-3-released-object-isolation-editable-layers-hex-color-8k-upscaling/",
+  "https://www.talkandroid.com/537958-nano-banana-3-google-flow-image-editor/",
+  "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The promise",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December eighth, 2026, Google released Nano Banana 3, an AI image model that can pull one object out of a picture and leave everything else untouched. By the end you will know what is really new, what the eight K claim means, and how to spot an AI-edited image.",
+   "queries": [
+    "Google headquarters",
+    "artificial intelligence",
+    "photo editing",
+    "digital art"
+   ],
+   "vqueries": [
+    "server room",
+    "typing on laptop",
+    "photo editing screen"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What happened",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what did Google actually announce? On December eighth, Google said Nano Banana 3 is its most precise image model yet. It is available in the Gemini app, in Google's creative tool called Flow, and for developers through the Gemini API. Coverage from Google's own blog, The Next Web and Digital Trends all describes the same headline idea: instead of regenerating a whole picture every time you ask for a change, you can now edit one thing and keep the rest exactly as it was. That sounds small, but it is the kind of change that decides whether professionals actually adopt a tool. Remember this date: December eighth, twenty twenty-six.",
+   "queries": [
+    "Gemini app",
+    "smartphone app",
+    "Google",
+    "artificial intelligence"
+   ],
+   "vqueries": [
+    "smartphone scrolling",
+    "software developer coding",
+    "laptop typing"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Why editing was hard",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why was that so hard before? Older AI image tools worked like a roll of the dice. You asked for a different shirt, and the face changed too. The background shifted. A hand grew an extra finger. Every request redrew the whole scene from scratch, so small edits caused big surprises. That is the real problem Google says it is solving, and it is the difference between a toy that makes pictures and a tool that a designer can trust with a client's photo. Picture asking a painter to change one flower in a bouquet, and getting a completely new bouquet every time. Would you hire that painter? That was the daily frustration, and it is why reliability matters more than raw beauty.",
+   "queries": [
+    "photo retouching",
+    "graphic designer",
+    "portrait photo",
+    "digital illustration"
+   ],
+   "vqueries": [
+    "graphic designer working",
+    "photo editing screen",
+    "computer monitor code"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Select by tap",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the first new trick. Google says you can point at an object with a tap, a doodle, or a text prompt, and the model works out its edges. Then you change only that object. Think of it like a very fast, very good pair of digital scissors. Instead of carefully tracing a lamp with a mouse for ten minutes, you touch the lamp. Do you need to be an editor to use it? Google's pitch is that you do not. And that is exactly why people are talking about it today. Reviewers also say the same idea works with a doodle, so you can circle a rough area and describe the change in plain words. The more natural the input, the fewer people give up halfway.",
+   "queries": [
+    "scissors cutting paper",
+    "lamp",
+    "touch screen",
+    "tablet drawing"
+   ],
+   "vqueries": [
+    "touchscreen tapping",
+    "drawing on tablet",
+    "hands typing"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this is making AI news easier to follow, subscribe. There is a new explainer here every day.",
+   "queries": [
+    "subscribe button"
+   ],
+   "vqueries": [
+    "notification bell"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Layers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the part designers noticed first: layers. Google says the model can split a flat image into separate layers, for example a background, objects and text, and it can make backgrounds transparent. Why does that matter? Because every professional editing program is built on layers. A flat picture is like a printed photo. A layered picture is like a stack of clear sheets you can slide around. Coverage says Flow can even pull out an editable vector file, called an SVG, and one report says text inside it stays live and editable. There is a sensible limit, though. One source says layers inside the vector file are capped at two K, so asking for four K or eight K only enlarges the preview. Always read the fine print before promising a client a poster-sized print.",
+   "queries": [
+    "layered paper",
+    "transparent glass",
+    "graphic design",
+    "vector art"
+   ],
+   "vqueries": [
+    "stack of papers",
+    "designer sketching",
+    "computer screen colorful"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Floating_Cities.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The eight K claim",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Next, the number in the headlines: eight K. Is it real? Partly. Reviewers report that the model generates natively at one K or two K and then upscales to four K or eight K. An upscale adds detail by guessing, so the extra pixels are generated, not photographed. Still, the scale is huge. Eight K is seven thousand six hundred and eighty by four thousand three hundred and twenty pixels, about thirty-three million. A one K square picture has about one million. By my math, that is roughly thirty-two times more pixels. For a phone screen, you will almost never see the difference. For a billboard, you might. So ask yourself where the picture will actually be shown, and choose the size that fits that, not the biggest number.",
+   "queries": [
+    "8K television",
+    "pixels macro",
+    "high resolution display",
+    "camera sensor"
+   ],
+   "vqueries": [
+    "pixels screen macro",
+    "television screen",
+    "camera lens"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "The price",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does it cost? For developers, reports put the price of a one K image at about three point four cents, about the same as the previous version. One source lists larger sizes at about eleven cents for four K and about thirty-four cents for eight K. Notice the pattern. Eight K costs about ten times more than one K, but gives about thirty-two times the pixels. So higher resolution is a better deal per pixel, if you truly need it. Prices can change, so check Google's pricing page. Here is a simple example. A shop owner who needs fifty product photos at one K would pay about one dollar and seventy cents at the reported rate. That is an estimate from the published price, not an offer, but it shows why developers pay attention.",
+   "queries": [
+    "price tag",
+    "calculator",
+    "credit card payment",
+    "cash register"
+   ],
+   "vqueries": [
+    "calculator numbers",
+    "cash counting",
+    "online shopping"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Who can use it",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Who can try it today? Reports say the Gemini app version reaches signed-in users aged eighteen and older in supported countries, including the free plan, though daily limits are unclear. Flow gets a new image editor with eight editing tools, and those tools are web only. In the developer API, the model is on the paid tier. So the honest answer is: most people can try it, but not everyone gets everything on day one. Rollouts like this usually arrive in waves, and some features may take days to appear. If you use a work or school account, rules can differ again, and some countries are not supported yet. Check the app on your own phone rather than trusting a headline, because availability is the one detail that changes fastest.",
+   "queries": [
+    "web browser",
+    "smartphone",
+    "laptop and phone",
+    "internet users"
+   ],
+   "vqueries": [
+    "people using smartphones",
+    "laptop browsing",
+    "tablet screen"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Labels",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now a question that matters for everyone, not just designers. If AI can edit one object perfectly, how do you know what is real? Google says every image created or edited with Nano Banana 3 carries an invisible watermark called SynthID plus C2PA content credentials, which are like a digital nutrition label. That is useful. But here is the catch: a label only helps if the platform reads it. And a screenshot or a re-upload may strip some of it away. Think of it like a sealed envelope. It tells you the letter came from a certain sender, but it cannot tell you whether the letter is true. A fake can still be sincere, and a real photo can still be misleading.",
+   "queries": [
+    "magnifying glass",
+    "digital watermark",
+    "fingerprint scan",
+    "fact check"
+   ],
+   "vqueries": [
+    "magnifying glass",
+    "computer security",
+    "scrolling social media"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Experts disagree",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Do experts agree this is good? Not entirely. Supporters say precise editing is a gift for small businesses, teachers and artists who cannot afford a studio. Critics worry that the same precision makes small fakes easier. Changing one number on a sign, or one object in a news photo, is more convincing than a fully fake scene. Both sides are right about something. The tool is neutral, and the outcome depends on labels, platforms and our own habits. Scientists who study media call this the honest open question. Notice what neither side disputes: the technology works. The argument is about rules, not capability. That is a healthier debate than it sounds, because rules can change quickly while technology rarely goes backward.",
+   "queries": [
+    "newspaper",
+    "photo of a street sign",
+    "debate",
+    "media literacy"
+   ],
+   "vqueries": [
+    "newspaper printing",
+    "people discussing",
+    "scrolling news"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What it means for you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what does this mean for an ordinary person? Three things. First, expect more polished images everywhere, from shop listings to school posters, because editing got easier. Second, when a picture makes you angry or amazed, check the source before you share. Third, if you edit your own photos, remember that a fast edit can still change the meaning. Removing a person from a family photo is a choice, not just a click. Use the tool, but keep the original file. And if you are a parent or a teacher, this is a good moment to talk about it. Ask a simple question: what would I check before believing this picture? A habit like that lasts longer than any app.",
+   "queries": [
+    "family photo album",
+    "smartphone photo",
+    "social media feed",
+    "online shopping"
+   ],
+   "vqueries": [
+    "social media scrolling",
+    "phone camera",
+    "person editing photo"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "What to watch next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What should you watch next? Three things: whether other companies match layers and object editing, whether platforms start showing content credentials, and how Google handles free daily limits. Remember the history. Nano Banana Pro arrived in November twenty twenty-five, and an update followed in late February twenty twenty-six. The pace is about one big step every few months. So the real story is not one model. It is that editing a picture is becoming as simple as pointing at it. If you want another story from this week, watch this next. A final comparison: the first cameras made photography possible, editing programs made it flexible, and tools like this make it conversational. You describe a change in words, and the picture follows. That shift is bigger than any single feature, and it will keep moving.",
+   "queries": [
+    "technology future",
+    "artificial intelligence",
+    "timeline",
+    "digital innovation"
+   ],
+   "vqueries": [
+    "futuristic technology",
+    "server room",
+    "city night timelapse"
+   ],
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Google AI Now Edits Just One Object",
+   "text": "Google's new AI can edit one object and leave everything else alone. Tap a lamp, change only the lamp. Nano Banana 3 launched on December eighth, twenty twenty-six. Older tools redrew everything. This one finds the edges of an object from a tap, a doodle, or a prompt. That is why Google's new AI can edit",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "How Google's new AI edits a single object.",
+   "hashtags": [
+    "#shorts",
+    "#ai",
+    "#google",
+    "#tech"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Eight K Costs Ten Times, Gives Thirty-Two",
+   "text": "Eight K sounds like ten times better than one K. It is not. It is thirty-two times more pixels. One K is about one million pixels, and eight K is about thirty-three million. One report lists about three cents for one K, and thirty-four cents for eight K. The extra detail is guessed, not photographed. So eight K sounds like ten times better, but it is",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Ether_Vox.mp3",
+   "desc_line": "The math behind the eight K claim.",
+   "hashtags": [
+    "#shorts",
+    "#math",
+    "#ai",
+    "#tech"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "AI Images Now Carry A Hidden Label",
+   "text": "Every image Nano Banana 3 makes carries a hidden label. Google says it is an invisible watermark called SynthID, plus content credentials that work like a nutrition label. Here is the catch. A screenshot can strip part of it away. So the label helps, but it is not magic. Before you share a shocking picture, check where it came from, because every image carries a hidden label,",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Why AI image labels are not magic.",
+   "hashtags": [
+    "#shorts",
+    "#ai",
+    "#factcheck",
+    "#tech"
+   ]
+  }
+ ]
+}
