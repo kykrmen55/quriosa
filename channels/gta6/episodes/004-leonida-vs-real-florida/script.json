@@ -1,6 +1,6 @@
 {
  "id": "004-leonida-vs-real-florida",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Evergreen map comparison; Leonida vs Florida is a top GTA 6 search after launch",
  "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
@@ -214,14 +214,14 @@
  "outro_text": "THE MAP IS A STAGE, NOT A SURVEY",
  "next_videos": [
   {
-   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
-   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
-   "video_id": "w357OUKYObA"
-  },
-  {
    "thumb": "../002-gta6-beginner-tips/thumbnail.png",
    "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
    "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
   }
  ],
  "thumbnail": {

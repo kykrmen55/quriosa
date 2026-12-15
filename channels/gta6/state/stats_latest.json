@@ -1,71 +1,37 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "days": 28,
  "channel": {
-  "viewCount": "1791",
+  "viewCount": "1843",
   "subscriberCount": "3",
   "hiddenSubscriberCount": false,
   "videoCount": "6"
  },
  "videos": [
   {
-   "video": "XjVjJQCjwtM",
-   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
-   "privacy": "public",
-   "published": "2026-12-14T00:00:21Z",
-   "duration": "PT8M49S",
-   "total_views": 3
-  },
-  {
-   "video": "KLrOFQLUEFk",
-   "title": "Never Carry Your Cash Around #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T20:00:38Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "w357OUKYObA",
-   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
-   "privacy": "public",
-   "published": "2026-12-13T18:00:08Z",
-   "duration": "PT10M33S",
-   "total_views": 0
-  },
-  {
-   "video": "lW6wAoGdYCc",
-   "title": "The 53 Million Number Nobody Confirmed #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T17:00:16Z",
-   "duration": "PT27S",
-   "total_views": 130
-  },
-  {
-   "video": "YVV-lAEhZLQ",
-   "title": "GTA 6 Swept The Game Awards #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T15:00:28Z",
-   "duration": "PT26S",
-   "total_views": 631
-  },
-  {
-   "video": "dJOKHb9QG5A",
-   "title": "GTA 6 Earned $43,000+ Every Second #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T12:00:18Z",
-   "duration": "PT28S",
-   "total_views": 1076
-  },
-  {
-   "video": "lUddBaUv63A",
-   "title": "Today in Leonida (GTA 6) #shorts",
+   "video": "MJu3RVqQxJk",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 25.14,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 never gets boring #shorts",
    "privacy": "private",
-   "published": "2026-12-12T22:23:25Z",
+   "published": "2026-12-12T22:23:19Z",
    "duration": "PT33S",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "G673gWGBVK0",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 16.09,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
    "title": "Today in Leonida (GTA 6) #shorts",
    "privacy": "private",
    "published": "2026-12-12T22:23:23Z",
@@ -73,7 +39,29 @@
    "total_views": 1
   },
   {
+   "video": "lUddBaUv63A",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 42.27,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Today in Leonida (GTA 6) #shorts",
+   "privacy": "private",
+   "published": "2026-12-12T22:23:25Z",
+   "duration": "PT33S",
+   "total_views": 1
+  },
+  {
    "video": "vbZl0tqvL5I",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
    "title": "Today in Leonida (GTA 6) #shorts",
    "privacy": "private",
    "published": "2026-12-12T22:23:21Z",
@@ -81,12 +69,116 @@
    "total_views": 0
   },
   {
-   "video": "MJu3RVqQxJk",
-   "title": "GTA 6 never gets boring #shorts",
+   "video": "_SaLco7hEJ4",
+   "title": "No GTA 6 PC Download Is Real #shorts",
    "privacy": "private",
-   "published": "2026-12-12T22:23:19Z",
-   "duration": "PT33S",
-   "total_views": 2
+   "published": "2026-12-14T13:20:19Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "uT_Q9hn-mvo",
+   "title": "A 72 MB Game That Was 796 KB #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T13:20:18Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "DcGw3ck_dVk",
+   "title": "Take-Two Never Announced a PC Version #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T13:20:16Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "cpnGQo8cVvU",
+   "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
+   "privacy": "private",
+   "published": "2026-12-14T13:20:07Z",
+   "duration": "PT8M59S",
+   "total_views": 0
+  },
+  {
+   "video": "XW5otf2zu78",
+   "title": "Escape The Cops In Four Moves #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T12:28:37Z",
+   "duration": "PT19S",
+   "total_views": 0
+  },
+  {
+   "video": "A7dFJYFIKZs",
+   "title": "Why Red Stars Are A Trap #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T12:28:35Z",
+   "duration": "PT20S",
+   "total_views": 0
+  },
+  {
+   "video": "h7puvstskKI",
+   "title": "The Police Keep a File On You #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T12:28:34Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "K1s7NJhE5AU",
+   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
+   "privacy": "private",
+   "published": "2026-12-14T12:28:24Z",
+   "duration": "PT8M8S",
+   "total_views": 0
+  },
+  {
+   "video": "XjVjJQCjwtM",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "privacy": "public",
+   "published": "2026-12-14T00:00:21Z",
+   "duration": "PT8M49S",
+   "total_views": 9
+  },
+  {
+   "video": "KLrOFQLUEFk",
+   "title": "Never Carry Your Cash Around #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T20:00:38Z",
+   "duration": "PT25S",
+   "total_views": 10
+  },
+  {
+   "video": "w357OUKYObA",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "privacy": "public",
+   "published": "2026-12-13T18:00:08Z",
+   "duration": "PT10M33S",
+   "total_views": 8
+  },
+  {
+   "video": "lW6wAoGdYCc",
+   "title": "The 53 Million Number Nobody Confirmed #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T17:00:16Z",
+   "duration": "PT27S",
+   "total_views": 133
+  },
+  {
+   "video": "YVV-lAEhZLQ",
+   "title": "GTA 6 Swept The Game Awards #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T15:00:28Z",
+   "duration": "PT26S",
+   "total_views": 635
+  },
+  {
+   "video": "dJOKHb9QG5A",
+   "title": "GTA 6 Earned $43,000+ Every Second #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T12:00:18Z",
+   "duration": "PT28S",
+   "total_views": 1069
   }
  ]
 }

@@ -19,3 +19,9 @@ Připravených scénářů ve frontě: **2**
 | st 16. 12. 00:00 | Video | GTA 6 on PC? What's Confirmed vs Fake Downloads | https://youtu.be/cpnGQo8cVvU |
 | st 16. 12. 02:00 | Short | A 72 MB Game That Was 796 KB | https://youtu.be/uT_Q9hn-mvo |
 | st 16. 12. 04:00 | Short | No GTA 6 PC Download Is Real | https://youtu.be/_SaLco7hEJ4 |
+| st 16. 12. 14:00 | Short | GTA 6 Critics Say 99, Users Say 6 | https://youtu.be/y_0_ctWoSnQ |
+| st 16. 12. 16:00 | Video | 5 GTA 6 Headlines: Confirmed, Reported or Guess? | https://youtu.be/n1P4j6qZiXM |
+| st 16. 12. 22:00 | Video | Leonida vs Real Florida: Where Did the Rest of the State Go? | https://youtu.be/SxmdEt6LoDQ |
+| st 16. 12. 23:00 | Short | Leonida Is Tiny Compared To Florida | https://youtu.be/RnW_o4nnlEA |
+| čt 17. 12. 01:00 | Short | Rockstar Put A Mountain In Florida | https://youtu.be/HA0V7J8-9KU |
+| čt 17. 12. 03:00 | Short | Grassrivers Is Really The Everglades | https://youtu.be/KoLiS3LQlU4 |

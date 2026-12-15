@@ -1,6 +1,6 @@
 {
  "id": "008-gta6-headlines-confirmed-vs-reported",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Dec 2026: critic vs user score gap, patch 1.003.001 (Dec 8), Xbox suspension reversal (Dec 14) and Online-date reports (Dec 9) are the top GTA 6 headlines; sorting confirmed vs reported adds own value",
  "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
@@ -215,14 +215,14 @@
  "outro_text": "WHO SAID IT, ON THE RECORD?",
  "next_videos": [
   {
-   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
-   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
-   "video_id": "w357OUKYObA"
-  },
-  {
    "thumb": "../006-gta6-pc-confirmed-vs-fake/thumbnail.png",
    "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
    "video_id": "cpnGQo8cVvU"
+  },
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
   }
  ],
  "thumbnail": {
