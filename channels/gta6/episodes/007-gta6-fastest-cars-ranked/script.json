@@ -1,0 +1,483 @@
+{
+ "id": "007-gta6-fastest-cars-ranked",
+ "status": "ready",
+ "news": false,
+ "why": "Dec 2026: 'fastest car in GTA 6' is a top guide search since the Nov 19 launch; sources disagree (rating vs estimated mph, stock vs upgraded), so a sorted-out ranking adds own value",
+ "title": "GTA 6 Fastest Cars: Why Every Ranking Disagrees",
+ "title_options": [
+  "GTA 6 Fastest Cars: Why Every Ranking Disagrees",
+  "The Fastest Vehicle in GTA 6 Isn't What You Think",
+  "GTA 6 Fastest Car and Bike, Ranked (Stock vs Upgraded)"
+ ],
+ "topic": "GTA 6 fastest vehicles: Thrax 8.7/9.2, Emerus, Vitello 8.2, Nagasaki SFB 1000 7.1, Alvino 7.6 aftermarket, Cliffhanger 4.9 off-road; speed rating vs mph estimates",
+ "category": "guide",
+ "loc": {
+  "cs": {
+   "title": "GTA 6 nejrychlejší auta: proč se žebříčky liší",
+   "hook": "Které auto je v GTA 6 nejrychlejší? Žebříčky se liší, protože řadí podle herního hodnocení rychlosti, odhadu mph nebo i vylepšených aut. Ukážeme čísla i výhrady.",
+   "shorts": {
+    "sh1": "V GTA 6 nejsou žádné mph",
+    "sh2": "Nejrychlejší auto má dvě verze",
+    "sh3": "Nejrychlejší motorka? Záleží"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 najrýchlejšie autá: prečo sa rebríčky líšia",
+   "hook": "Ktoré auto je v GTA 6 najrýchlejšie? Rebríčky sa líšia, lebo radia podľa herného hodnotenia, odhadu mph alebo aj vylepšených áut. Ukážeme čísla aj výhrady.",
+   "shorts": {
+    "sh1": "V GTA 6 nie sú žiadne mph",
+    "sh2": "Najrýchlejšie auto má dve verzie",
+    "sh3": "Najrýchlejšia motorka? Záleží"
+   }
+  },
+  "pl": {
+   "title": "Najszybsze auta w GTA 6: czemu rankingi się różnią",
+   "hook": "Które auto jest najszybsze w GTA 6? Rankingi się różnią, bo liczą ocenę prędkości w grze, szacunki mph albo ulepszone auta. Pokazujemy liczby i zastrzeżenia.",
+   "shorts": {
+    "sh1": "W GTA 6 nie ma mph",
+    "sh2": "Najszybsze auto ma dwie wersje",
+    "sh3": "Najszybszy motor? To zależy"
+   }
+  },
+  "de": {
+   "title": "GTA 6 schnellste Autos: Warum Ranglisten sich widersprechen",
+   "hook": "Welches Auto ist in GTA 6 am schnellsten? Ranglisten widersprechen sich, weil sie Spielwerte, mph-Schätzungen oder getunte Autos zählen. Wir zeigen Zahlen und Vorbehalte.",
+   "shorts": {
+    "sh1": "In GTA 6 gibt es kein mph",
+    "sh2": "Das schnellste Auto hat zwei Versionen",
+    "sh3": "Schnellstes Motorrad? Kommt drauf an"
+   }
+  },
+  "fr": {
+   "title": "GTA 6 : les voitures les plus rapides, pourquoi les classements divergent",
+   "hook": "Quelle voiture est la plus rapide dans GTA 6 ? Les classements divergent : note de vitesse du jeu, estimations en mph ou voitures améliorées. Voici les chiffres et les réserves.",
+   "shorts": {
+    "sh1": "Pas de mph dans GTA 6",
+    "sh2": "La voiture la plus rapide a deux versions",
+    "sh3": "Moto la plus rapide ? Ça dépend"
+   }
+  },
+  "es": {
+   "title": "Los coches más rápidos de GTA 6: por qué los rankings no coinciden",
+   "hook": "¿Cuál es el coche más rápido de GTA 6? Los rankings difieren porque usan la nota de velocidad del juego, estimaciones en mph o coches mejorados. Te damos cifras y matices.",
+   "shorts": {
+    "sh1": "GTA 6 no muestra mph",
+    "sh2": "El coche más rápido tiene dos versiones",
+    "sh3": "¿Moto más rápida? Depende"
+   }
+  },
+  "pt": {
+   "title": "Carros mais rápidos do GTA 6: por que os rankings divergem",
+   "hook": "Qual é o carro mais rápido do GTA 6? Os rankings divergem por usarem a nota de velocidade do jogo, estimativas em mph ou carros melhorados. Mostramos números e ressalvas.",
+   "shorts": {
+    "sh1": "O GTA 6 não mostra mph",
+    "sh2": "O carro mais rápido tem duas versões",
+    "sh3": "Moto mais rápida? Depende"
+   }
+  },
+  "it": {
+   "title": "Le auto più veloci di GTA 6: perché le classifiche non coincidono",
+   "hook": "Qual è l'auto più veloce di GTA 6? Le classifiche divergono: voto di velocità del gioco, stime in mph o auto potenziate. Ecco numeri e precisazioni.",
+   "shorts": {
+    "sh1": "In GTA 6 non ci sono mph",
+    "sh2": "L'auto più veloce ha due versioni",
+    "sh3": "Moto più veloce? Dipende"
+   }
+  },
+  "nl": {
+   "title": "Snelste auto's in GTA 6: waarom ranglijsten verschillen",
+   "hook": "Welke auto is het snelst in GTA 6? Ranglijsten verschillen door de snelheidsscore, mph-schattingen of opgevoerde auto's. Wij laten cijfers en kanttekeningen zien.",
+   "shorts": {
+    "sh1": "Geen mph in GTA 6",
+    "sh2": "De snelste auto heeft twee versies",
+    "sh3": "Snelste motor? Het hangt ervan af"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 snabbaste bilar: varför topplistorna skiljer sig",
+   "hook": "Vilken bil är snabbast i GTA 6? Listorna skiljer sig eftersom de använder spelets fartbetyg, mph-uppskattningar eller uppgraderade bilar. Vi visar siffror och förbehåll.",
+   "shorts": {
+    "sh1": "Inga mph i GTA 6",
+    "sh2": "Snabbaste bilen har två versioner",
+    "sh3": "Snabbaste motorcykeln? Det beror på"
+   }
+  },
+  "tr": {
+   "title": "GTA 6'nın en hızlı arabaları: sıralamalar neden farklı?",
+   "hook": "GTA 6'da en hızlı araba hangisi? Sıralamalar oyun içi hız puanı, mph tahmini veya geliştirilmiş arabalara göre değişiyor. Rakamları ve çekinceleri gösteriyoruz.",
+   "shorts": {
+    "sh1": "GTA 6'da mph yok",
+    "sh2": "En hızlı arabanın iki sürümü var",
+    "sh3": "En hızlı motor? Duruma göre"
+   }
+  },
+  "ru": {
+   "title": "Самые быстрые машины GTA 6: почему рейтинги расходятся",
+   "hook": "Какая машина в GTA 6 самая быстрая? Рейтинги расходятся: одни берут игровой рейтинг скорости, другие оценки в mph или улучшенные машины. Показываем цифры и оговорки.",
+   "shorts": {
+    "sh1": "В GTA 6 нет mph",
+    "sh2": "У самой быстрой машины две версии",
+    "sh3": "Самый быстрый мотоцикл? Зависит"
+   }
+  },
+  "uk": {
+   "title": "Найшвидші авто GTA 6: чому рейтинги не збігаються",
+   "hook": "Яке авто в GTA 6 найшвидше? Рейтинги розходяться: одні беруть ігровий рейтинг швидкості, інші оцінки в mph чи покращені авто. Показуємо цифри та застереження.",
+   "shorts": {
+    "sh1": "У GTA 6 немає mph",
+    "sh2": "Найшвидше авто має дві версії",
+    "sh3": "Найшвидший мотоцикл? Залежить"
+   }
+  },
+  "ar": {
+   "title": "أسرع سيارات GTA 6: لماذا تختلف التصنيفات؟",
+   "hook": "ما أسرع سيارة في GTA 6؟ تختلف التصنيفات لأنها تعتمد على تقييم السرعة داخل اللعبة أو تقديرات الميل في الساعة أو السيارات المطورة. نعرض الأرقام والتحفظات.",
+   "shorts": {
+    "sh1": "لا وجود لعداد ميل في GTA 6",
+    "sh2": "أسرع سيارة لها نسختان",
+    "sh3": "أسرع دراجة؟ يعتمد"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 की सबसे तेज़ कारें: रैंकिंग अलग क्यों हैं",
+   "hook": "GTA 6 में सबसे तेज़ कार कौन सी है? रैंकिंग अलग हैं क्योंकि कोई गेम की स्पीड रेटिंग, कोई mph अनुमान तो कोई अपग्रेडेड कारें गिनता है। हम आंकड़े और सावधानियाँ बताते हैं।",
+   "shorts": {
+    "sh1": "GTA 6 में mph नहीं है",
+    "sh2": "सबसे तेज़ कार के दो वर्शन",
+    "sh3": "सबसे तेज़ बाइक? निर्भर करता है"
+   }
+  },
+  "id": {
+   "title": "Mobil tercepat GTA 6: kenapa peringkatnya beda-beda",
+   "hook": "Mobil apa yang paling cepat di GTA 6? Peringkat berbeda karena memakai rating kecepatan game, perkiraan mph, atau mobil yang di-upgrade. Kami tunjukkan angka dan catatannya.",
+   "shorts": {
+    "sh1": "GTA 6 tidak punya mph",
+    "sh2": "Mobil tercepat punya dua versi",
+    "sh3": "Motor tercepat? Tergantung"
+   }
+  },
+  "ja": {
+   "title": "GTA 6 最速の車:ランキングが食い違う理由",
+   "hook": "GTA 6で一番速い車は?ランキングが違うのは、ゲーム内の速度評価、mph推定、改造車のどれを使うかが違うから。数字と注意点を解説します。",
+   "shorts": {
+    "sh1": "GTA 6にmph表示はない",
+    "sh2": "最速の車には2つのバージョン",
+    "sh3": "最速バイク?それは条件次第"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 가장 빠른 차: 순위가 제각각인 이유",
+   "hook": "GTA 6에서 가장 빠른 차는? 게임 내 속도 평점, mph 추정치, 업그레이드 차량 중 무엇을 쓰느냐에 따라 순위가 달라집니다. 수치와 단서를 정리했어요.",
+   "shorts": {
+    "sh1": "GTA 6에는 mph가 없다",
+    "sh2": "가장 빠른 차는 두 가지 버전",
+    "sh3": "가장 빠른 바이크? 상황에 따라"
+   }
+  },
+  "vi": {
+   "title": "Xe nhanh nhất GTA 6: vì sao bảng xếp hạng khác nhau",
+   "hook": "Xe nào nhanh nhất trong GTA 6? Các bảng xếp hạng khác nhau vì dùng điểm tốc độ trong game, ước tính mph hoặc xe nâng cấp. Chúng tôi nêu số liệu và lưu ý.",
+   "shorts": {
+    "sh1": "GTA 6 không hiển thị mph",
+    "sh2": "Xe nhanh nhất có hai phiên bản",
+    "sh3": "Xe máy nhanh nhất? Tùy cách tính"
+   }
+  },
+  "th": {
+   "title": "รถเร็วที่สุดใน GTA 6 ทำไมอันดับไม่ตรงกัน",
+   "hook": "รถคันไหนเร็วที่สุดใน GTA 6? อันดับต่างกันเพราะใช้คะแนนความเร็วในเกม ค่าประมาณ mph หรือรถที่อัปเกรดแล้ว เราสรุปตัวเลขและข้อควรระวังให้",
+   "shorts": {
+    "sh1": "GTA 6 ไม่มีหน่วย mph",
+    "sh2": "รถเร็วที่สุดมีสองเวอร์ชัน",
+    "sh3": "มอเตอร์ไซค์เร็วสุด? แล้วแต่เกณฑ์"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Which car is the fastest in GTA 6? Guides disagree, because some rank by in-game speed rating and others by estimated mph, and some count upgraded cars. We sort it out, with the numbers and the caveats.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 fastest car",
+   "GTA 6 best cars",
+   "GTA 6 vehicles",
+   "GTA 6 motorcycles",
+   "Truffade Thrax",
+   "Leonida",
+   "GTA 6 guide"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "countdown",
+ "style": "box",
+ "grade": "neutral",
+ "outro_text": "CHECK THE VEHICLE LOG",
+ "next_videos": [
+  {
+   "thumb": "../006-gta6-pc-confirmed-vs-fake/thumbnail.png",
+   "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
+   "video_id": "cpnGQo8cVvU"
+  },
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "FASTEST CAR?",
+  "highlight": "FASTEST",
+  "badge": "5 RIDES",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.gamespot.com/articles/dont-blink-these-are-the-fastest-cars-in-gta-6/",
+  "https://www.gamespot.com/articles/fastest-land-air-and-sea-vehicles-in-gta-6-and-how-to-get-them/",
+  "https://www.redbull.com/us-en/gta-6-fastest-cars-and-vehicles",
+  "https://game8.co/games/GTA-6/archives/639240",
+  "https://progameguides.com/gta/fastest-cars-in-gta-6-vehicle-top-speed/",
+  "https://meowdb.com/gta6/vehicles/nagasaki-sfb-1000"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Spoiler-free",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Which car is the fastest in GTA six? Ask five guides and you get three different answers. By the end you will know why they disagree, which ride tops the list, and which one is actually worth chasing first.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "How speed is measured",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the first surprise. GTA six does not show miles per hour for its cars. What guides quote is a speed rating, an in-game stat on a scale up to ten. One guide says it plainly: the rankings use that stat, not a measured top speed. So why do two lists crown two different cars? Because one list sorts by the rating, and another sorts by its own estimated speed. Keep that in mind, because every disagreement in this video comes back to it.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Rules of the countdown",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "We will count down five rides, from number five to number one. Each one comes with the numbers guides report, and where sources disagree, I will tell you. No glitches, no cheats, nothing that breaks the rules of the game. Just the vehicles and the facts. And one of the five is not here for speed at all. Can you guess which?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Number five: the Cliffhanger",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number five is the nineteen seventy-two Cliffhanger, a racing motorcycle. Its speed rating is four point nine out of ten, so it is no speed king. Why is it on a speed list? Because guides call it the best bike for rough ground, with the top off-road rating. That is the first lesson of the countdown. Fastest on the road is not the same as fastest everywhere. If your mission leads you through dirt and swamp, this slow-looking bike can beat a supercar.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Number four: the fastest stock bike",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number four is the Nagasaki SFB one thousand. Several guides list it as the fastest stock motorcycle, with a speed rating of seven point one. Now here is the twist. Another bike, the Principe Burnished Alvino, is listed at seven point six, higher still. So is the Alvino the real champion? GameSpot classes it as aftermarket, not stock, and one guide says its spawn is not even confirmed. That is why the Nagasaki holds the stock title. Stock versus aftermarket changes the winner.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "A quick word from me",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If these breakdowns save you time, subscribe, because there is a new GTA six video here every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Number three: the Vitello",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number three is the Pegassi Vitello. GameSpot's ranking gives it a speed rating of eight point two. Guides also point out that it is the fastest car you can actually steal off the street, which makes it the most reachable car on this list. Is it worth it? Do the math. The top car in this video is rated nine point two. Eight point two is about eleven percent lower. That is a real gap on paper. But a car you can drive today beats a car you are still hunting for.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Number two: the Emerus",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number two is the Progen Emerus, a name that GTA Online players will know at once. GameSpot puts it second in its speed ranking, just behind the king. How do you get one? Guides disagree here, too. Some point to rare spawns in rich districts. Others describe a different route. So treat any single location with caution, and check the in-game vehicle log before you drive across the map. Which brings us to the car that sits above it.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Number one: the Thrax",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number one is the Truffade Thrax. Game8 rates the standard version at eight point seven for speed, eight point six for acceleration, seven point five on the road, and only three point eight off-road. Guides call it the most expensive supercar. And there is a second, upgraded version. A fully upgraded Thrax reaches a rating of nine point two. Red Bull's guide names it as the fastest vehicle with an official speed rating. So the question is not only which car is fastest. It is which version.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The 0.5 gap",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's do the math nobody else does. Stock Thrax, eight point seven. Upgraded, nine point two. That is a gap of half a point, about six percent. Now compare it with the fastest stock bike at seven point one. The bike sits one point six below the stock Thrax, roughly eighteen percent lower. In plain words, the best car is much faster than the best bike on paper. And the road rating of seven point five tells you something else. A high speed number does not mean a car grips every corner.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "What about boats and aircraft?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about boats and aircraft? One source names the Speeder seven hundred GT as the fastest boat and the Hauners P-nine-nine-six Lazer as the fastest aircraft. But there is no published speed rating for either, so there is no official leaderboard. Treat those two as one site's pick. Why does that matter? Because a list with no numbers behind it is an opinion. A list with numbers, like the cars above, at least lets you check the work.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Speed is not the whole story",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does a rating of eight point seven not tell you everything? Because the Thrax has four numbers, not one. Speed eight point seven, acceleration eight point six, road seven point five, off-road three point eight. Top speed only matters on long straight highways. Inside a city, with corners every few seconds, you rarely reach it. Then acceleration and road grip matter more. That is my own reading of the numbers, not a rule from Rockstar, but it is why the fastest car on paper is not always the best car to own.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "A myth worth killing",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a common myth: the car with the highest speed rating wins every chase. Is that true? Look again at the Thrax. Its off-road rating is only three point eight, far below the Cliffhanger's reputation in rough country. Take it into the swamp, and the king of the highway can struggle. Fast is a number. Good is a match between the car and the job. And no guide can pick the job for you.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "How to check any ranking",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So how can you check a ranking yourself? Three quick tests. One: does the list say what it measures, a rating or an estimate? Two: does it say stock or upgraded? Three: does it say when it was last updated? Several pages in this research were edited in recent days, and the sources still disagreed. A list that answers all three questions is worth your time. A list that answers none is just a list.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "The miles per hour trap",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the trap. Some sites do publish miles per hour. One guide estimates the Grotti Itali RSX at around one hundred thirty-five. The same guide gives the Alvino V one around one hundred fifty-five. But those are estimates, because the game does not display mph. So should you trust them? Use them as rough comparisons only. If one site says the fastest car is the Itali and another says the Thrax, they are measuring different things, and both can be honest.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "Which one should you drive?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So which one should you drive? Think in three steps. First, is the car reachable today? Then the Vitello wins. Second, will you drive on roads or in the wild? Roads favor the Thrax and Emerus, the wild favors the Cliffhanger. Third, is the rating a stock number or an upgraded one? That single question explains most of the arguments online. Pick the ride for the job, not for the leaderboard.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s17",
+   "chapter": "The answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the answer, and it has a catch. The fastest car with an official speed rating is the Truffade Thrax, nine point two when fully upgraded and eight point seven stock. The fastest stock bike is the Nagasaki SFB one thousand at seven point one. Every other ranking depends on what the list counts: a rating, an estimate, a stock car or an upgraded one. That is the honest answer, and it is more useful than a single name. Today's gaming sites will keep updating these lists as players find more cars. Check the in-game vehicle log before you trust any guide, mine included. And if you want to see how big the world these cars drive in really is, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "There Is No MPH in GTA 6",
+   "text": "The fastest car in Grand Theft Auto six has no speed in miles per hour. The game shows none. Guides rank cars by a speed rating out of ten instead. Some sites still print miles per hour, but those are their own estimates. That is why two lists can name two different winners. And the car on top has a twist of its own:",
+   "source_segs": [
+    "s02"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Why GTA 6 car lists never agree.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#cars"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Fastest Car Has Two Versions",
+   "text": "The Truffade Thrax is rated eight point seven for speed. Fully upgraded, the rating climbs to nine point two. That half point is about six percent. Guides call it the fastest vehicle with an official rating. But its off-road rating is only three point eight. So the king of the highway struggles in the wild. And the wild has its own champion:",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The GTA 6 Thrax: 8.7 or 9.2?",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#cars"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Fastest Bike? It Depends",
+   "text": "Ask which motorcycle is fastest in Grand Theft Auto six and you get two names. The Nagasaki SFB one thousand is the fastest stock bike, rated seven point one. The Principe Burnished Alvino is rated seven point six, but GameSpot calls it aftermarket. Same game, two winners. It all depends on one word: stock. And stock is exactly where the fastest car story starts:",
+   "source_segs": [
+    "s05"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Two winners for the fastest GTA 6 bike.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#motorcycles"
+   ]
+  }
+ ]
+}
