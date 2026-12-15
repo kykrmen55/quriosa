@@ -1,34 +1,34 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "days": 28,
  "channel": {
-  "viewCount": "8866",
-  "subscriberCount": "11",
+  "viewCount": "11985",
+  "subscriberCount": "12",
   "hiddenSubscriberCount": false,
-  "videoCount": "32"
+  "videoCount": "40"
  },
  "videos": [
   {
    "video": "_srqfGJs84I",
-   "views": 1307,
-   "estimatedMinutesWatched": 289,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 58.9,
+   "views": 1397,
+   "estimatedMinutesWatched": 312,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 59.01,
    "subscribersGained": 1,
-   "likes": 13,
+   "likes": 15,
    "shares": 0,
    "title": "The Ocean Made a Sound Nobody Could Explain #shorts",
    "privacy": "public",
    "published": "2026-12-09T11:00:36Z",
    "duration": "PT39S",
-   "total_views": 1408
+   "total_views": 1409
   },
   {
    "video": "O9qx0-cp_cE",
-   "views": 1249,
-   "estimatedMinutesWatched": 397,
+   "views": 1250,
+   "estimatedMinutesWatched": 398,
    "averageViewDuration": 32,
-   "averageViewPercentage": 86.85,
+   "averageViewPercentage": 87.29,
    "subscribersGained": 3,
    "likes": 25,
    "shares": 1,
@@ -40,10 +40,10 @@
   },
   {
    "video": "qUuQ9qKCOtE",
-   "views": 1180,
-   "estimatedMinutesWatched": 378,
+   "views": 1176,
+   "estimatedMinutesWatched": 377,
    "averageViewDuration": 29,
-   "averageViewPercentage": 72.72,
+   "averageViewPercentage": 72.71,
    "subscribersGained": 3,
    "likes": 20,
    "shares": 0,
@@ -54,11 +54,56 @@
    "total_views": 1176
   },
   {
+   "video": "7U3FrHte9Tc",
+   "views": 928,
+   "estimatedMinutesWatched": 100,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 58.60999999999999,
+   "subscribersGained": 1,
+   "likes": 5,
+   "shares": 0,
+   "title": "This Tomb Is Lit Once a Year #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T02:00:00Z",
+   "duration": "PT25S",
+   "total_views": 965
+  },
+  {
+   "video": "hM3qrDdJ9PA",
+   "views": 849,
+   "estimatedMinutesWatched": 89,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 50.83,
+   "subscribersGained": 0,
+   "likes": 20,
+   "shares": 0,
+   "title": "The Shortest Day Is Not the Earliest Sunset #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T00:00:16Z",
+   "duration": "PT27S",
+   "total_views": 998
+  },
+  {
+   "video": "EpY-YBuMs2c",
+   "views": 690,
+   "estimatedMinutesWatched": 94,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 66.49,
+   "subscribersGained": 0,
+   "likes": 5,
+   "shares": 0,
+   "title": "Two Gorillas Beat an Electric Barrier Together #shorts",
+   "privacy": "public",
+   "published": "2026-12-11T12:00:29Z",
+   "duration": "PT24S",
+   "total_views": 709
+  },
+  {
    "video": "lozmCEPc1Fc",
-   "views": 681,
+   "views": 682,
    "estimatedMinutesWatched": 124,
    "averageViewDuration": 21,
-   "averageViewPercentage": 53.18999999999999,
+   "averageViewPercentage": 53.29999999999999,
    "subscribersGained": 3,
    "likes": 14,
    "shares": 0,
@@ -70,7 +115,7 @@
   },
   {
    "video": "3fcuBH7sFvY",
-   "views": 619,
+   "views": 620,
    "estimatedMinutesWatched": 67,
    "averageViewDuration": 15,
    "averageViewPercentage": 68.32,
@@ -84,28 +129,13 @@
    "total_views": 621
   },
   {
-   "video": "EpY-YBuMs2c",
-   "views": 476,
-   "estimatedMinutesWatched": 67,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 68.13,
-   "subscribersGained": 0,
-   "likes": 5,
-   "shares": 0,
-   "title": "Two Gorillas Beat an Electric Barrier Together #shorts",
-   "privacy": "public",
-   "published": "2026-12-11T12:00:29Z",
-   "duration": "PT24S",
-   "total_views": 708
-  },
-  {
    "video": "BFtbFrSzBQM",
-   "views": 308,
-   "estimatedMinutesWatched": 32,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 59.43000000000001,
+   "views": 320,
+   "estimatedMinutesWatched": 34,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 58.709999999999994,
    "subscribersGained": 0,
-   "likes": 2,
+   "likes": 3,
    "shares": 0,
    "title": "A Fish That Lives Three Times Longer Than Expected #shorts",
    "privacy": "public",
@@ -115,10 +145,10 @@
   },
   {
    "video": "yLuLpzOtohc",
-   "views": 263,
-   "estimatedMinutesWatched": 26,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 76.86,
+   "views": 275,
+   "estimatedMinutesWatched": 29,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 80.94,
    "subscribersGained": 1,
    "likes": 3,
    "shares": 0,
@@ -127,6 +157,36 @@
    "published": "2026-12-11T00:00:28Z",
    "duration": "PT24S",
    "total_views": 275
+  },
+  {
+   "video": "T2wLjshQMig",
+   "views": 72,
+   "estimatedMinutesWatched": 8,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 58.48,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Earth Is Closest to the Sun in Winter #shorts",
+   "privacy": "public",
+   "published": "2026-12-12T22:00:11Z",
+   "duration": "PT26S",
+   "total_views": 120
+  },
+  {
+   "video": "w7QbOZwYtxw",
+   "views": 46,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 65.59,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Nobody Has Stood on the Moon Since 1972 #shorts",
+   "privacy": "public",
+   "published": "2026-12-12T18:00:42Z",
+   "duration": "PT25S",
+   "total_views": 73
   },
   {
    "video": "Ut7dVQDi16I",
@@ -145,10 +205,10 @@
   },
   {
    "video": "Xo7JoJDZoUc",
-   "views": 7,
+   "views": 8,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 4,
-   "averageViewPercentage": 20.33,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 37.4,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -171,7 +231,7 @@
    "privacy": "public",
    "published": "2026-12-08T22:10:38Z",
    "duration": "PT8M2S",
-   "total_views": 7
+   "total_views": 12
   },
   {
    "video": "_2L8AOcb788",
@@ -204,6 +264,21 @@
    "total_views": 5
   },
   {
+   "video": "qik_DqLWZIY",
+   "views": 5,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 66.64,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "This Meteor Shower Did Not Exist Until 1862 #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T18:00:20Z",
+   "duration": "PT28S",
+   "total_views": 5
+  },
+  {
    "video": "GD6QCzvM_dI",
    "views": 4,
    "estimatedMinutesWatched": 0,
@@ -217,36 +292,6 @@
    "published": "2026-12-09T17:00:12Z",
    "duration": "PT34S",
    "total_views": 4
-  },
-  {
-   "video": "w7QbOZwYtxw",
-   "views": 4,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 99.52,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Nobody Has Stood on the Moon Since 1972 #shorts",
-   "privacy": "public",
-   "published": "2026-12-12T18:00:42Z",
-   "duration": "PT25S",
-   "total_views": 73
-  },
-  {
-   "video": "qik_DqLWZIY",
-   "views": 3,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 53.54,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "This Meteor Shower Did Not Exist Until 1862 #shorts",
-   "privacy": "public",
-   "published": "2026-12-10T18:00:20Z",
-   "duration": "PT28S",
-   "total_views": 5
   },
   {
    "video": "VMtvPvzwagE",
@@ -276,6 +321,21 @@
    "privacy": "public",
    "published": "2026-12-10T16:00:07Z",
    "duration": "PT10M51S",
+   "total_views": 2
+  },
+  {
+   "video": "jDd8oQ3BKBc",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 3.9900000000000007,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
+   "privacy": "public",
+   "published": "2026-12-12T21:00:05Z",
+   "duration": "PT8M20S",
    "total_views": 2
   },
   {
@@ -309,19 +369,162 @@
    "total_views": 1
   },
   {
-   "video": "jDd8oQ3BKBc",
-   "views": 1,
+   "video": "HKBsIh9hTio",
+   "views": 0,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 2.69,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Earth Is Closest to the Sun in Winter (Here's Why It's Cold)",
+   "title": "The Rock at the Bottom Was Far Hotter Than Expected #shorts",
    "privacy": "public",
-   "published": "2026-12-12T21:00:05Z",
-   "duration": "PT8M20S",
-   "total_views": 2
+   "published": "2026-12-13T15:00:19Z",
+   "duration": "PT25S",
+   "total_views": 56
+  },
+  {
+   "video": "hPBcMT5wR1c",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "They Found Tiny Fossils Six Kilometers Underground #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T17:00:20Z",
+   "duration": "PT25S",
+   "total_views": 505
+  },
+  {
+   "video": "VV1emOmbd3k",
+   "title": "Success Means Grandchildren #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T02:00:19Z",
+   "duration": "PT26S",
+   "total_views": 68
+  },
+  {
+   "video": "F0keFryf1zo",
+   "title": "Twelve Insects Saved a Species #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T00:00:08Z",
+   "duration": "PT26S",
+   "total_views": 25
+  },
+  {
+   "video": "cH4zPHKwUB4",
+   "title": "How Scientists Brought Back One of Earth's Heaviest Insects",
+   "privacy": "public",
+   "published": "2026-12-14T22:00:30Z",
+   "duration": "PT10M5S",
+   "total_views": 0
+  },
+  {
+   "video": "pEBowLZ8pnM",
+   "title": "The Insect Heavier Than a Sparrow #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T20:00:09Z",
+   "duration": "PT28S",
+   "total_views": 144
+  },
+  {
+   "video": "79w-97Pc4x8",
+   "title": "The Sun Makes Sound #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T18:00:19Z",
+   "duration": "PT25S",
+   "total_views": 80
+  },
+  {
+   "video": "DjWhh2xefwI",
+   "title": "6 Space Stories This Week That Sound Made Up",
+   "privacy": "public",
+   "published": "2026-12-14T16:00:21Z",
+   "duration": "PT11M37S",
+   "total_views": 0
+  },
+  {
+   "video": "peO1AXWcuT4",
+   "title": "Sixty Stars Every Second #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T15:00:12Z",
+   "duration": "PT28S",
+   "total_views": 159
+  },
+  {
+   "video": "MDGKwZ7TSPs",
+   "title": "Gold Was Born in Dead Stars #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T13:25:43Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "e5KBq9VQzQU",
+   "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T13:25:41Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "BgSCTpPJN8M",
+   "title": "All Gold Ever Mined Fits One Cube #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T13:25:38Z",
+   "duration": "PT23S",
+   "total_views": 1
+  },
+  {
+   "video": "weXqT7mTq8U",
+   "title": "What If All the Gold Ever Mined Were in One Place?",
+   "privacy": "private",
+   "published": "2026-12-14T13:25:25Z",
+   "duration": "PT8M14S",
+   "total_views": 0
+  },
+  {
+   "video": "WRV6w9cR4K8",
+   "title": "A Planet Just Vanished #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T13:00:31Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "FLhqrc_yMmI",
+   "title": "A Piece of the First Airplane Is on Mars #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T12:25:02Z",
+   "duration": "PT32S",
+   "total_views": 0
+  },
+  {
+   "video": "Li7kdpV7stM",
+   "title": "A Coin Toss Decided Who Flew First #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T12:24:59Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "WABwwOcEyU8",
+   "title": "The First Flight Was Shorter Than a 747's Wings #shorts",
+   "privacy": "private",
+   "published": "2026-12-14T12:24:57Z",
+   "duration": "PT30S",
+   "total_views": 0
+  },
+  {
+   "video": "vgd9szoXQbw",
+   "title": "The First Airplane Flight Was Shorter Than a 747's Wingspan",
+   "privacy": "private",
+   "published": "2026-12-14T12:24:45Z",
+   "duration": "PT8M28S",
+   "total_views": 0
   },
   {
    "video": "4rUG_OwKAmQ",
@@ -329,7 +532,7 @@
    "privacy": "public",
    "published": "2026-12-14T03:00:11Z",
    "duration": "PT25S",
-   "total_views": 447
+   "total_views": 452
   },
   {
    "video": "NwTzPIkgpR4",
@@ -345,7 +548,7 @@
    "privacy": "public",
    "published": "2026-12-13T23:00:10Z",
    "duration": "PT27S",
-   "total_views": 325
+   "total_views": 673
   },
   {
    "video": "u5NeCjJtCXI",
@@ -353,7 +556,7 @@
    "privacy": "public",
    "published": "2026-12-13T20:00:39Z",
    "duration": "PT22S",
-   "total_views": 1355
+   "total_views": 1471
   },
   {
    "video": "4dyZY5njCy4",
@@ -364,116 +567,12 @@
    "total_views": 0
   },
   {
-   "video": "hPBcMT5wR1c",
-   "title": "They Found Tiny Fossils Six Kilometers Underground #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T17:00:20Z",
-   "duration": "PT25S",
-   "total_views": 458
-  },
-  {
-   "video": "HKBsIh9hTio",
-   "title": "The Rock at the Bottom Was Far Hotter Than Expected #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T15:00:19Z",
-   "duration": "PT25S",
-   "total_views": 54
-  },
-  {
-   "video": "VV1emOmbd3k",
-   "title": "Success Means Grandchildren #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T14:09:27Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "F0keFryf1zo",
-   "title": "Twelve Insects Saved a Species #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T14:09:24Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "pEBowLZ8pnM",
-   "title": "The Insect Heavier Than a Sparrow #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T14:09:22Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "cH4zPHKwUB4",
-   "title": "How Scientists Brought Back One of Earth's Heaviest Insects",
-   "privacy": "private",
-   "published": "2026-12-13T14:09:00Z",
-   "duration": "PT10M5S",
-   "total_views": 0
-  },
-  {
-   "video": "79w-97Pc4x8",
-   "title": "The Sun Makes Sound #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T12:43:47Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "peO1AXWcuT4",
-   "title": "Sixty Stars Every Second #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T12:43:45Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "WRV6w9cR4K8",
-   "title": "A Planet Just Vanished #shorts",
-   "privacy": "private",
-   "published": "2026-12-13T12:43:42Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "DjWhh2xefwI",
-   "title": "6 Space Stories This Week That Sound Made Up",
-   "privacy": "private",
-   "published": "2026-12-13T12:43:22Z",
-   "duration": "PT11M37S",
-   "total_views": 0
-  },
-  {
    "video": "oSbJQUe5ifs",
    "title": "The Deepest Hole Ever Dug Is Nine Inches Wide #shorts",
    "privacy": "public",
    "published": "2026-12-13T12:00:26Z",
    "duration": "PT22S",
-   "total_views": 17
-  },
-  {
-   "video": "7U3FrHte9Tc",
-   "title": "This Tomb Is Lit Once a Year #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T02:00:00Z",
-   "duration": "PT25S",
-   "total_views": 958
-  },
-  {
-   "video": "hM3qrDdJ9PA",
-   "title": "The Shortest Day Is Not the Earliest Sunset #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T00:00:16Z",
-   "duration": "PT27S",
-   "total_views": 993
-  },
-  {
-   "video": "T2wLjshQMig",
-   "title": "Earth Is Closest to the Sun in Winter #shorts",
-   "privacy": "public",
-   "published": "2026-12-12T22:00:11Z",
-   "duration": "PT26S",
-   "total_views": 120
+   "total_views": 18
   }
  ]
 }

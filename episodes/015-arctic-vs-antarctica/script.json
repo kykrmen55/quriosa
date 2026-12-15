@@ -1,6 +1,6 @@
 {
  "id": "015-arctic-vs-antarctica",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical: Antarctic sea ice hit record daily lows in October 2026 (NSIDC, Australian Antarctic Division, Copernicus) while the Arctic winter peak tied its record low; versus format not used yet, Earth/ocean category.",
  "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
@@ -269,7 +269,10 @@
     "antarctica",
     "iceberg ocean"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1
+   ],
    "sfx": [
     [
      "drone",
@@ -284,7 +287,11 @@
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    5,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -304,14 +311,19 @@
     "arctic ocean",
     "antarctica coast"
    ],
-   "bad": [],
+   "bad": [
+    10
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s03",
@@ -338,7 +350,10 @@
      "end"
     ]
    ],
-   "music": "Ascending_the_Vale.mp3"
+   "music": "Ascending_the_Vale.mp3",
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s04",
@@ -358,7 +373,12 @@
     "blizzard",
     "frozen landscape"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
@@ -385,14 +405,20 @@
     "penguins",
     "arctic village"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Heartwarming.mp3"
+   "music": "Heartwarming.mp3",
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s06",
@@ -419,7 +445,10 @@
     ]
    ],
    "music": "Dreamer.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    5
+   ]
   },
   {
    "id": "s07",
@@ -466,14 +495,22 @@
     "arctic summer",
     "ice floes"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    6,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Despair_and_Triumph.mp3"
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s09",
@@ -493,14 +530,22 @@
     "antarctic ice",
     "ice floes"
    ],
-   "bad": [],
+   "bad": [
+    3,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0,
+    1,
+    3
+   ]
   },
   {
    "id": "s10",
@@ -527,7 +572,12 @@
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    4,
+    5,
+    7
+   ]
   },
   {
    "id": "s11",
@@ -554,7 +604,11 @@
      "end"
     ]
    ],
-   "music": "Inspired.mp3"
+   "music": "Inspired.mp3",
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s12",
@@ -608,7 +662,11 @@
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    6,
+    7
+   ]
   },
   {
    "id": "s14",

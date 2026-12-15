@@ -1,7 +1,7 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **po 14. 12. 17:00** – 6 Space Stories This Week That Sound Made Up
-Připravených scénářů ve frontě: **1**
+Další video vyjde: **út 15. 12. 18:00** – The First Airplane Flight Was Shorter Than a 747's Wingspan
+Připravených scénářů ve frontě: **6**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -55,3 +55,11 @@ Připravených scénářů ve frontě: **1**
 | st 16. 12. 00:00 | Video | What If All the Gold Ever Mined Were in One Place? | https://youtu.be/weXqT7mTq8U |
 | st 16. 12. 02:00 | Short | Fort Knox Gold Costs $42 an Ounce | https://youtu.be/e5KBq9VQzQU |
 | st 16. 12. 04:00 | Short | Gold Was Born in Dead Stars | https://youtu.be/MDGKwZ7TSPs |
+| st 16. 12. 14:00 | Short | The Coldest Place Ever Measured | https://youtu.be/dKp_71Tjg6o |
+| st 16. 12. 16:00 | Video | Arctic vs Antarctica: Which Pole Is Really in Trouble? | https://youtu.be/UuANbQbX_cI |
+| st 16. 12. 17:00 | Short | Polar Bears and Penguins Never Meet | https://youtu.be/l9Ym0KPCY24 |
+| st 16. 12. 19:00 | Short | Antarctica's Ice Grows Seven Times Bigger | https://youtu.be/KCkZvoqsbM4 |
+| st 16. 12. 22:00 | Video | What Happens to Earth If the Moon Disappears Tonight? | https://youtu.be/Ygd50xnJtjY |
+| st 16. 12. 23:00 | Short | The Moon Is Escaping Earth | https://youtu.be/bO55uO986bQ |
+| čt 17. 12. 01:00 | Short | If the Moon Vanished, Tides Would Shrink | https://youtu.be/NDr1dBb0eUo |
+| čt 17. 12. 03:00 | Short | Corals Spawn by Moonlight | https://youtu.be/uc1dMM-OJ6o |

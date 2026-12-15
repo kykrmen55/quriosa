@@ -189,5 +189,35 @@
    "sh3": "MDGKwZ7TSPs"
   },
   "why": "Evergreen money-history what-if in a new angle (not yet covered), strong 'one cube' visual hook; facts only, no financial advice; fills queue."
+ },
+ {
+  "episode": "015-arctic-vs-antarctica",
+  "date": "2026-12-15",
+  "topic": "Arctic vs Antarctica head to head: geography, ice thickness, cold, life, sea ice cycles, warming, and the October 2026 Antarctic sea ice record lows",
+  "category": "planet Earth",
+  "format": "versus",
+  "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
+  "video_ids": {
+   "main": "UuANbQbX_cI",
+   "sh1": "dKp_71Tjg6o",
+   "sh2": "l9Ym0KPCY24",
+   "sh3": "KCkZvoqsbM4"
+  },
+  "why": "Topical: Antarctic sea ice hit record daily lows in October 2026 (NSIDC, Australian Antarctic Division, Copernicus) while the Arctic winter peak tied its record low; versus format not used yet, Earth/ocean category."
+ },
+ {
+  "episode": "010-moon-vanishes",
+  "date": "2026-12-15",
+  "topic": "What-if: the Moon vanishes - tides, nights, ocean life, climate stability, and how the Moon already shaped Earth",
+  "category": "space",
+  "format": "what-if",
+  "title": "What Happens to Earth If the Moon Disappears Tonight?",
+  "video_ids": {
+   "main": "Ygd50xnJtjY",
+   "sh1": "bO55uO986bQ",
+   "sh2": "NDr1dBb0eUo",
+   "sh3": "uc1dMM-OJ6o"
+  },
+  "why": "Evergreen what-if (format not used yet), high search interest, space/Earth category with real science; fills the queue after two topical episodes."
  }
 ]
