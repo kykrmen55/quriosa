@@ -1,6 +1,6 @@
 {
  "id": "011-nano-banana-3-layers",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Top AI/tech story of Dec 8-13, 2026: Google's Nano Banana 3 image model (layers, object-level editing, 8K upscaling); verified via Google blog, The Next Web, Digital Trends, CineD",
  "title": "Google's AI Can Now Split Any Image Into Layers",
@@ -216,14 +216,14 @@
  "outro_text": "EDIT ONE THING, KEEP THE REST",
  "next_videos": [
   {
-   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
-   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
-   "video_id": "PoRJVX4EYMk"
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
   },
   {
-   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
-   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
-   "video_id": "X8VRATv8qFQ"
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
   }
  ],
  "thumbnail": {
@@ -262,8 +262,30 @@
     "photo editing screen"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -285,7 +307,26 @@
     "laptop typing"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "bad_v": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -307,7 +348,15 @@
     "computer monitor code"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0
+   ],
+   "bad_v": [
+    3,
+    4,
+    5,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -329,7 +378,24 @@
     "hands typing"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s05",
@@ -346,7 +412,11 @@
     "notification bell"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s06",
@@ -368,8 +438,23 @@
     "computer screen colorful"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Floating_Cities.mp3"
+   "bad": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "music": "Floating_Cities.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s07",
@@ -391,7 +476,20 @@
     "camera lens"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    9
+   ]
   },
   {
    "id": "s08",
@@ -413,7 +511,19 @@
     "online shopping"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0
+   ],
+   "bad_v": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s09",
@@ -435,7 +545,14 @@
     "tablet screen"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    5,
+    7,
+    12
+   ],
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s10",
@@ -457,7 +574,31 @@
     "scrolling social media"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s11",
@@ -479,8 +620,17 @@
     "scrolling news"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Investigations.mp3"
+   "bad": [
+    4,
+    5
+   ],
+   "music": "Investigations.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    9
+   ]
   },
   {
    "id": "s12",
@@ -502,7 +652,9 @@
     "person editing photo"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    3
+   ]
   },
   {
    "id": "s13",
@@ -524,7 +676,27 @@
     "city night timelapse"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "bad_v": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+   ]
   }
  ],
  "shorts": [

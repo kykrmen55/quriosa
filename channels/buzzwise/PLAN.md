@@ -1,6 +1,6 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **po 14. 12. 17:00** – A Giant Planet Vanished From View. It's Still Out There
+Další video vyjde: **út 15. 12. 18:00** – Why You Won't See 150 Meteors an Hour (Geminids)
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
@@ -43,3 +43,9 @@ Připravených scénářů ve frontě: **2**
 | st 16. 12. 00:00 | Video | How 600 Balloons Lifted a House Into the Sky | https://youtu.be/v2aUvZKjEwY |
 | st 16. 12. 02:00 | Short | Ten Times More Balloons Than His Record | https://youtu.be/m2ciyrkIkks |
 | st 16. 12. 04:00 | Short | Nobody Can Steer a Balloon House | https://youtu.be/Y6ktMOp3hO8 |
+| st 16. 12. 14:00 | Short | Google AI Now Edits Just One Object | https://youtu.be/Gjkmi7O2wX0 |
+| st 16. 12. 16:00 | Video | Google's AI Can Now Split Any Image Into Layers | https://youtu.be/7jFAgkRM5L8 |
+| st 16. 12. 22:00 | Video | Two Spacecraft Just Split Apart Above Mercury | https://youtu.be/3T9BODp_yJU |
+| st 16. 12. 23:00 | Short | Two Spacecraft Just Split Above Mercury | https://youtu.be/Zq8wfdoy4Cs |
+| čt 17. 12. 01:00 | Short | A Glitch Almost Ruined an Eight-Year Trip | https://youtu.be/T1_i3DWXMDM |
+| čt 17. 12. 03:00 | Short | Why It Took Nine Flybys To Reach Mercury | https://youtu.be/tthahko_1ns |

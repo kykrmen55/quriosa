@@ -1,6 +1,6 @@
 {
  "id": "012-bepicolombo-splits-at-mercury",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Space story of Dec 9-11, 2026: BepiColombo's MPO and Mio orbiters separated in orbit around Mercury on Dec 9 after a shortened orbit-insertion burn on Nov 21; verified via ESA, Nature, Eos, Phys.org",
  "title": "Two Spacecraft Just Split Apart Above Mercury",
@@ -215,14 +215,14 @@
  "outro_text": "TWO PROBES, ONE PLANET",
  "next_videos": [
   {
-   "thumb": "../004-terra-satellite-ends/thumbnail.png",
-   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
-   "video_id": "7PR1pABCFbM"
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
   },
   {
-   "thumb": "../003-roman-first-images/thumbnail.png",
-   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
-   "video_id": "rY-BVYSkw14"
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
   }
  ],
  "thumbnail": {
@@ -261,8 +261,27 @@
     "solar system animation"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    17,
+    18
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -284,7 +303,15 @@
     "venus planet"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    3
+   ],
+   "bad_v": [
+    1,
+    2
+   ]
   },
   {
    "id": "s03",
@@ -306,7 +333,21 @@
     "space animation"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "bad_v": [
+    9
+   ]
   },
   {
    "id": "s04",
@@ -328,7 +369,33 @@
     "mercury planet"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    2,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -345,7 +412,11 @@
     "notification bell"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s06",
@@ -368,7 +439,10 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0
+   ]
   },
   {
    "id": "s07",
@@ -390,7 +464,29 @@
     "space animation"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s08",
@@ -412,8 +508,16 @@
     "satellite orbiting earth"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Floating_Cities.mp3"
+   "bad": [
+    8
+   ],
+   "music": "Floating_Cities.mp3",
+   "bad_v": [
+    0,
+    2,
+    3,
+    9
+   ]
   },
   {
    "id": "s09",
@@ -435,7 +539,16 @@
     "magnetic field animation"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1
+   ],
+   "bad_v": [
+    1,
+    2,
+    8,
+    9
+   ]
   },
   {
    "id": "s10",
@@ -457,7 +570,19 @@
     "space probe"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    5,
+    7
+   ],
+   "bad_v": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s11",
@@ -479,7 +604,13 @@
     "planet comparison animation"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    2
+   ],
+   "bad_v": [
+    1,
+    9
+   ]
   },
   {
    "id": "s12",
@@ -502,7 +633,13 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Dreamer.mp3"
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    0,
+    3,
+    7,
+    8
+   ]
   },
   {
    "id": "s13",
@@ -524,7 +661,13 @@
     "solar system animation"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   }
  ],
  "shorts": [

@@ -174,5 +174,33 @@
    "sh3": "Y6ktMOp3hO8"
   },
   "why": "Viral story Dec 11-12, 2026: Up-style house lifted by 600+ helium balloons near Temecula, record attempt ended after ~8 h; Futurism, IBTimes UK, Patch, Yahoo/AOL coverage"
+ },
+ {
+  "episode": "011-nano-banana-3-layers",
+  "date": "2026-12-15",
+  "topic": "Google Nano Banana 3 image model launched December 8, 2026: object-level editing, layers, transparent backgrounds, 8K upscaling, SynthID/C2PA labels",
+  "category": "ai",
+  "format": "news-explainer",
+  "title": "Google's AI Can Now Split Any Image Into Layers",
+  "video_ids": {
+   "main": "7jFAgkRM5L8",
+   "sh1": "Gjkmi7O2wX0"
+  },
+  "why": "Top AI/tech story of Dec 8-13, 2026: Google's Nano Banana 3 image model (layers, object-level editing, 8K upscaling); verified via Google blog, The Next Web, Digital Trends, CineD"
+ },
+ {
+  "episode": "012-bepicolombo-splits-at-mercury",
+  "date": "2026-12-15",
+  "topic": "BepiColombo MPO and Mio orbiters separated in orbit around Mercury on December 9, 2026 after a shortened insertion burn on November 21",
+  "category": "space",
+  "format": "story",
+  "title": "Two Spacecraft Just Split Apart Above Mercury",
+  "video_ids": {
+   "main": "3T9BODp_yJU",
+   "sh1": "Zq8wfdoy4Cs",
+   "sh2": "T1_i3DWXMDM",
+   "sh3": "tthahko_1ns"
+  },
+  "why": "Space story of Dec 9-11, 2026: BepiColombo's MPO and Mio orbiters separated in orbit around Mercury on Dec 9 after a shortened orbit-insertion burn on Nov 21; verified via ESA, Nature, Eos, Phys.org"
  }
 ]
