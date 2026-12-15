@@ -1,0 +1,475 @@
+{
+ "id": "008-gta6-headlines-confirmed-vs-reported",
+ "status": "ready",
+ "news": true,
+ "why": "Dec 2026: critic vs user score gap, patch 1.003.001 (Dec 8), Xbox suspension reversal (Dec 14) and Online-date reports (Dec 9) are the top GTA 6 headlines; sorting confirmed vs reported adds own value",
+ "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
+ "title_options": [
+  "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
+  "GTA 6 News This Month: What's Actually True",
+  "GTA 6: Scores, Patches, Xbox Bans and Online, Sorted"
+ ],
+ "topic": "GTA 6 December 2026 news recap: Metacritic 99 vs user score, patches 01.002.002 and 1.003.001, Xbox suspensions reversed, Online window report, PC unannounced",
+ "category": "news",
+ "loc": {
+  "cs": {
+   "title": "5 titulků o GTA 6: potvrzené, hlášené, nebo tip?",
+   "hook": "Skóre, patche, suspendace na Xboxu a fáma o GTA 6 Online: pět titulků roztříděných na potvrzené, hlášené a nepotvrzené, včetně zdrojů.",
+   "shorts": {
+    "sh1": "Kritici 99, hráči 6",
+    "sh2": "Xbox trestal hráče za achievement",
+    "sh3": "GTA 6 Online: fakt, nebo zpráva"
+   }
+  },
+  "sk": {
+   "title": "5 titulkov o GTA 6: potvrdené, hlásené, či tip?",
+   "hook": "Skóre, patche, suspendácie na Xboxe a fáma o GTA 6 Online: päť titulkov roztriedených na potvrdené, hlásené a nepotvrdené, aj so zdrojmi.",
+   "shorts": {
+    "sh1": "Kritici 99, hráči 6",
+    "sh2": "Xbox trestal hráčov za achievement",
+    "sh3": "GTA 6 Online: fakt, či správa"
+   }
+  },
+  "pl": {
+   "title": "5 nagłówków o GTA 6: potwierdzone, doniesienia czy domysły?",
+   "hook": "Oceny, łatki, blokady na Xboksie i plotka o GTA 6 Online: pięć nagłówków podzielonych na potwierdzone, zgłaszane i niepotwierdzone, ze źródłami.",
+   "shorts": {
+    "sh1": "Krytycy 99, gracze 6",
+    "sh2": "Xbox karał graczy za osiągnięcie",
+    "sh3": "GTA 6 Online: fakt czy doniesienie"
+   }
+  },
+  "de": {
+   "title": "5 GTA-6-Schlagzeilen: bestätigt, berichtet oder geraten?",
+   "hook": "Wertungen, Patches, Xbox-Sperren und das Gerücht um GTA 6 Online: fünf Schlagzeilen, sortiert in bestätigt, berichtet und unbestätigt, mit Quellen.",
+   "shorts": {
+    "sh1": "Kritiker 99, Spieler 6",
+    "sh2": "Xbox sperrte Spieler wegen Erfolg",
+    "sh3": "GTA 6 Online: Fakt oder Bericht"
+   }
+  },
+  "fr": {
+   "title": "5 titres sur GTA 6 : confirmé, rapporté ou supposé ?",
+   "hook": "Notes, correctifs, suspensions Xbox et rumeur sur GTA 6 Online : cinq titres triés en confirmé, rapporté et non confirmé, avec les sources.",
+   "shorts": {
+    "sh1": "Critiques 99, joueurs 6",
+    "sh2": "Xbox a suspendu des joueurs",
+    "sh3": "GTA 6 Online : fait ou rumeur"
+   }
+  },
+  "es": {
+   "title": "5 titulares de GTA 6: ¿confirmado, reportado o suposición?",
+   "hook": "Notas, parches, suspensiones en Xbox y el rumor de GTA 6 Online: cinco titulares clasificados en confirmado, reportado y sin confirmar, con fuentes.",
+   "shorts": {
+    "sh1": "Crítica 99, jugadores 6",
+    "sh2": "Xbox suspendió a jugadores",
+    "sh3": "GTA 6 Online: dato o rumor"
+   }
+  },
+  "pt": {
+   "title": "5 manchetes de GTA 6: confirmado, relatado ou palpite?",
+   "hook": "Notas, patches, suspensões no Xbox e o rumor de GTA 6 Online: cinco manchetes separadas em confirmado, relatado e não confirmado, com fontes.",
+   "shorts": {
+    "sh1": "Crítica 99, jogadores 6",
+    "sh2": "Xbox suspendeu jogadores",
+    "sh3": "GTA 6 Online: fato ou relato"
+   }
+  },
+  "it": {
+   "title": "5 titoli su GTA 6: confermato, riportato o ipotesi?",
+   "hook": "Voti, patch, sospensioni su Xbox e la voce su GTA 6 Online: cinque titoli divisi in confermato, riportato e non confermato, con le fonti.",
+   "shorts": {
+    "sh1": "Critica 99, giocatori 6",
+    "sh2": "Xbox ha sospeso dei giocatori",
+    "sh3": "GTA 6 Online: fatto o voce"
+   }
+  },
+  "nl": {
+   "title": "5 GTA 6-koppen: bevestigd, gemeld of gok?",
+   "hook": "Scores, patches, Xbox-schorsingen en het gerucht over GTA 6 Online: vijf koppen gesorteerd in bevestigd, gemeld en onbevestigd, met bronnen.",
+   "shorts": {
+    "sh1": "Critici 99, spelers 6",
+    "sh2": "Xbox schorste spelers",
+    "sh3": "GTA 6 Online: feit of bericht"
+   }
+  },
+  "sv": {
+   "title": "5 GTA 6-rubriker: bekräftat, rapporterat eller gissning?",
+   "hook": "Betyg, patchar, Xbox-avstängningar och ryktet om GTA 6 Online: fem rubriker sorterade i bekräftat, rapporterat och obekräftat, med källor.",
+   "shorts": {
+    "sh1": "Kritiker 99, spelare 6",
+    "sh2": "Xbox stängde av spelare",
+    "sh3": "GTA 6 Online: fakta eller rapport"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 hakkında 5 başlık: doğrulanmış, iddia ya da tahmin?",
+   "hook": "Puanlar, yamalar, Xbox askıya almaları ve GTA 6 Online söylentisi: beş başlık doğrulanmış, bildirilen ve doğrulanmamış diye ayrıldı, kaynaklarıyla.",
+   "shorts": {
+    "sh1": "Eleştirmen 99, oyuncu 6",
+    "sh2": "Xbox oyuncuları askıya aldı",
+    "sh3": "GTA 6 Online: gerçek mi, iddia mı"
+   }
+  },
+  "ru": {
+   "title": "5 заголовков о GTA 6: подтверждено, сообщают или догадка?",
+   "hook": "Оценки, патчи, блокировки на Xbox и слухи о GTA 6 Online: пять заголовков, разобранных на подтверждённые, сообщаемые и неподтверждённые, с источниками.",
+   "shorts": {
+    "sh1": "Критики 99, игроки 6",
+    "sh2": "Xbox блокировал игроков",
+    "sh3": "GTA 6 Online: факт или слух"
+   }
+  },
+  "uk": {
+   "title": "5 заголовків про GTA 6: підтверджено, повідомляють чи здогад?",
+   "hook": "Оцінки, патчі, блокування на Xbox і чутки про GTA 6 Online: п'ять заголовків, розібраних на підтверджені, повідомлені й непідтверджені, з джерелами.",
+   "shorts": {
+    "sh1": "Критики 99, гравці 6",
+    "sh2": "Xbox блокував гравців",
+    "sh3": "GTA 6 Online: факт чи чутка"
+   }
+  },
+  "ar": {
+   "title": "5 عناوين عن GTA 6: مؤكد أم مُبلَّغ عنه أم تخمين؟",
+   "hook": "التقييمات والتحديثات وإيقافات إكس بوكس وشائعة GTA 6 Online: خمسة عناوين مصنفة إلى مؤكد ومُبلَّغ عنه وغير مؤكد مع المصادر.",
+   "shorts": {
+    "sh1": "النقاد 99 واللاعبون 6",
+    "sh2": "إكس بوكس أوقف لاعبين",
+    "sh3": "GTA 6 Online: حقيقة أم تقرير"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 की 5 सुर्खियाँ: पुष्ट, रिपोर्टेड या अनुमान?",
+   "hook": "स्कोर, पैच, Xbox सस्पेंशन और GTA 6 Online की अफवाह: पाँच सुर्खियाँ पुष्ट, रिपोर्टेड और अपुष्ट में बाँटी गईं, स्रोतों के साथ।",
+   "shorts": {
+    "sh1": "क्रिटिक 99, खिलाड़ी 6",
+    "sh2": "Xbox ने खिलाड़ियों को सस्पेंड किया",
+    "sh3": "GTA 6 Online: तथ्य या रिपोर्ट"
+   }
+  },
+  "id": {
+   "title": "5 berita GTA 6: terkonfirmasi, dilaporkan, atau tebakan?",
+   "hook": "Skor, patch, penangguhan Xbox, dan rumor GTA 6 Online: lima berita dipilah jadi terkonfirmasi, dilaporkan, dan belum terkonfirmasi, lengkap dengan sumber.",
+   "shorts": {
+    "sh1": "Kritikus 99, pemain 6",
+    "sh2": "Xbox menangguhkan pemain",
+    "sh3": "GTA 6 Online: fakta atau laporan"
+   }
+  },
+  "ja": {
+   "title": "GTA 6の5つの見出し:確定?報道?憶測?",
+   "hook": "スコア、パッチ、Xboxのアカウント停止、GTA 6 Onlineの噂。5つの見出しを「確定」「報道」「未確認」に仕分け、出典つきで解説します。",
+   "shorts": {
+    "sh1": "批評家99、ユーザー6",
+    "sh2": "Xboxが実績でプレイヤーを停止",
+    "sh3": "GTA 6 Online:事実か報道か"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 헤드라인 5개: 확정, 보도, 아니면 추측?",
+   "hook": "점수, 패치, Xbox 정지, GTA 6 Online 소문. 헤드라인 5개를 확정·보도·미확인으로 나누고 출처를 함께 정리했어요.",
+   "shorts": {
+    "sh1": "평론가 99점, 유저 6점",
+    "sh2": "Xbox가 업적 때문에 정지",
+    "sh3": "GTA 6 Online: 사실일까 보도일까"
+   }
+  },
+  "vi": {
+   "title": "5 tiêu đề về GTA 6: xác nhận, được đưa tin hay đoán?",
+   "hook": "Điểm số, bản vá, vụ Xbox đình chỉ và tin đồn GTA 6 Online: năm tiêu đề được chia thành đã xác nhận, được đưa tin và chưa xác nhận, kèm nguồn.",
+   "shorts": {
+    "sh1": "Giới phê bình 99, người chơi 6",
+    "sh2": "Xbox đình chỉ người chơi",
+    "sh3": "GTA 6 Online: sự thật hay tin đồn"
+   }
+  },
+  "th": {
+   "title": "5 พาดหัว GTA 6: ยืนยัน มีรายงาน หรือแค่เดา?",
+   "hook": "คะแนน แพตช์ การระงับบัญชี Xbox และข่าวลือ GTA 6 Online: แยกห้าพาดหัวเป็นยืนยันแล้ว มีรายงาน และยังไม่ยืนยัน พร้อมแหล่งที่มา",
+   "shorts": {
+    "sh1": "นักวิจารณ์ 99 ผู้เล่น 6",
+    "sh2": "Xbox ระงับผู้เล่นเพราะแอชีฟเมนต์",
+    "sh3": "GTA 6 Online: ข้อเท็จจริงหรือรายงาน"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Scores, patches, Xbox suspensions and the GTA 6 Online rumor: five headlines sorted into confirmed, reported and unconfirmed, with the sources behind each.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 news",
+   "GTA 6 update",
+   "GTA 6 Online",
+   "GTA 6 Metacritic",
+   "GTA 6 patch notes",
+   "Xbox",
+   "Leonida"
+  ],
+  "playlist": "GTA 6 News",
+  "affiliate": []
+ },
+ "format": "news-explainer",
+ "style": "clean",
+ "grade": "neutral",
+ "outro_text": "WHO SAID IT, ON THE RECORD?",
+ "next_videos": [
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
+  },
+  {
+   "thumb": "../006-gta6-pc-confirmed-vs-fake/thumbnail.png",
+   "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
+   "video_id": "cpnGQo8cVvU"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "TRUE OR GUESS?",
+  "highlight": "GUESS",
+  "badge": "5 HEADLINES",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.forbes.com/sites/paultassi/2026/11/23/grand-theft-auto-6-is-being-review-bombed-on-metacritic/",
+  "https://www.gtabase.com/gta-6/articles/gta-6-review-bombed-on-metacritic",
+  "https://esports.gg/guides/grand-theft-auto-6/gta-6-patch-notes-now-live-update-01-002-002-fixes-weather-crashes-and-more/",
+  "https://www.keengamer.com/articles/news/gta-vi-update-1-003-001-fixes-mission-progression-bugs-and-some-bizarre-glitches/",
+  "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes",
+  "https://www.notebookcheck.net/Microsoft-reverses-GTA-6-Xbox-bans-triggered-by-profane-achievement.1478775.0.html",
+  "https://www.xda-developers.com/gta-6-achievement-ban/",
+  "https://www.vice.com/en/article/gta-6-online-release-date-rumors/",
+  "https://www.golem.de/news/rockstar-games-microsoft-sperrt-xbox-spieler-fuer-vulgaeren-erfolg-in-gta-6-2612-216338.html"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Spoiler-free",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Four GTA six headlines went viral this month, and not all of them mean what they say. By the end you will know which are confirmed, which are only reported, and which are still pure guesses. Let's sort them, one headline at a time, starting with the one everybody saw first.",
+   "subscribe": false,
+   "bad": [],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The sorting rule",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the rule I use. Confirmed means the company said it, on the record. Reported means journalists say they have sources, but nobody official has agreed. Unconfirmed means a claim with no solid backing at all. Why does this matter? Because the same headline can sound identical in all three cases. And in a month like this one, with a game this big, the difference decides whether you plan your week around a fact or a rumor.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Headline one: the critic score",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Headline one: critics. On Metacritic, GTA six sits at ninety-nine from roughly one hundred fifty reviews, which several outlets say ties the nineteen ninety-eight Zelda game Ocarina of Time for the highest score on record. OpenCritic shows ninety-eight. Is that confirmed? The scores are public and checkable, so yes, with one warning. Scores move as new reviews arrive, so the number you see today may differ from the one I read.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Headline one, part two: the user score",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the strange part. The same page shows a user score around five to six out of ten. One report in late November had it at five point six. By December fourth it was six point zero, and a more recent snapshot showed six point two. Why such a gap with critics? Reports point to review bombing, where accounts post low scores in bulk. Forbes noted many accounts with only two reviews. Meanwhile one source cites verified PlayStation Store buyers at four point seven five out of five. Same game, different crowds.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "How to read these two scores",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So which score should you trust? Neither on its own. Critics see the game early, and they are paid to finish it. Open user scores can be flooded in a day. Verified-buyer ratings show people who really own the game, but they skew happy. My rule: look at all three, and trust the pattern, not the number. When critics and verified buyers agree, and only the open score disagrees, the open score is usually the odd one out. Is that proof? No. It is a habit that has never made me look foolish.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "A quick word from me",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If sorting out headlines like this helps you, subscribe, because there is a new GTA six video here every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Headline two: the patches",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Headline two: patches. Did Rockstar fix the game? Yes, and the notes are public. Update zero one point zero zero two point zero zero two arrived on November twenty-third with seven fixes, covering crashes, autosave, missed phone calls and the wanted level. It also dealt with weather that stayed the same for long periods. Digital Foundry found no visual downgrade in what it tested. Then on December eighth came update one point zero zero three point zero zero one.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "What the December patch fixed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What did the December eighth update change? Mission progression first. Fully Catered no longer shows twice in the mission list or crashes on completion. Power Play players can photograph objectives. The Cartel Heist's explosive bags no longer vanish after a death. On top of that, autosave reliability improved, merged or invisible player models were fixed, and getting stuck in Joey's Mod Shop was fixed. Sources disagree on whether it was thirteen fixes or fourteen, so treat the exact count with care.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Why patches matter this early",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why do patch notes matter in the first weeks? Because a launch fix tells you what players actually hit. Crashes, stuck missions, lost progress. Look at the list from the last two updates. Autosave appears twice. Mission progression appears twice. That repeat is my own observation, but it tells you where the pain was. If you are stuck on a mission, the first thing to check is whether your game is on the latest update. Why does that simple step solve so many problems?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Headline three: the Xbox suspensions",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Headline three: Xbox. Some players got suspended after finishing the main missions of Chapter two. Was the game to blame? Not exactly. On December fourteenth, Xbox Support said some accounts were incorrectly suspended after achievements containing profanity were automatically shared online and reported by other players. The suspensions were two days long and limited features like messaging and voice chat. Microsoft says it has begun lifting them. So this one is confirmed, and it is a moderation error, not a game bug.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "What to do if it happens",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What if it happens to you? Xbox Support told affected players to contact them. One more thing worth knowing: suspensions can add strikes to an account, so contacting support matters. And one report says the suspensions did not stop anyone from playing the game itself, though Microsoft has not confirmed that detail. Why am I telling you this? Because a two-day messaging ban sounds scary, and the fix is simply to ask for help. There is also a wider lesson. Some commentators warn that a system like this could be abused to get other people's chat features switched off on purpose. That is a concern, not a confirmed case, and I would not repeat it as fact.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Headline four: GTA 6 Online",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Headline four, the big one: online multiplayer. Is it coming? Here is what is confirmed. Take-Two said, quote, we will continue to support GTA Online after GTA VI release and beyond. Here is what is only reported. On December ninth, Kotaku said its sources point to roughly six months after the console launch, likely summer twenty twenty-seven or later. Anonymous sources, no official date. And here is what is unconfirmed: any exact day. Several sites guess spring or summer, and those guesses come from financial reasoning, not from Rockstar. One analyst is quoted expecting a new online version in the first quarter of twenty twenty-seven, which shows how wide the guesses are. Wide guesses are a sign that nobody outside the studio knows. So when a video promises an exact date, ask where it came from.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "The math on the online rumor",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's do the math. The game launched on November nineteenth. Six months later is May nineteenth. Summer starts in June. So Kotaku's phrasing, summer or later, fits a window of about six to nine months after launch. That is my own calculation from the report, not a promise. What would change my mind? One thing only: an announcement from Rockstar or Take-Two with a date. Until then, plan around the single word we do have, which is later.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Headline five: PC",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Headline five: PC. Has Rockstar announced a PC version? As of mid-December, no date has been announced. Some reports talk about a window in early twenty twenty-seven, but that is reporting, not confirmation. We covered the fake PC installers in another video, and the warning stands. Any site offering a download is not official. Notice the pattern across all five headlines: the confirmed parts are boring and exact, and the exciting parts are the ones with no name attached.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Three questions before you share",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a filter you can use on any headline, GTA six or not. One: who said it? A named company statement beats an anonymous source. Two: when? A claim from before the launch can be out of date by now, and this month proved it. Three: what exactly is claimed? Summer twenty twenty-seven or later is a very different claim from a launch date. Ask these three and most clickbait falls apart in ten seconds. Ready for the scoreboard?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "The final tally",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the scoreboard. Confirmed: critic scores, the public patches, the Xbox suspensions and their reversal, and Take-Two's promise to keep supporting GTA Online. Reported: the summer twenty twenty-seven online window. Unconfirmed: any exact online date and any PC date. Before you share a headline, ask one question: who said it, and on the record? That single habit would have saved a lot of people from believing the wrong number this month. If you want to see how fast the game made its money, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6 Critics Say 99, Users Say 6",
+   "text": "Grand Theft Auto six has a critic score of ninety-nine on Metacritic. Its open user score sits around six out of ten. Reports point to review bombing, with many accounts posting only two reviews. Meanwhile one source cites verified PlayStation Store buyers at four point seven five out of five. Same game, three very different crowds. And those numbers keep moving:",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Why GTA 6 scores disagree so much.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#news"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Xbox Banned Players For an Achievement",
+   "text": "Some Xbox players were suspended for two days after finishing Chapter two of Grand Theft Auto six. The cause was not the game. Achievements with profanity were shared automatically and reported by other players. Xbox Support said the suspensions were wrong, and began lifting them. It is a moderation error, not a bug. And the next headline is even less certain:",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The Xbox suspension story, explained.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#xbox",
+    "#gaming"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "GTA 6 Online: Fact vs Report",
+   "text": "Is GTA six online confirmed? Take-Two did say it will keep supporting GTA Online after the new game. But the summer twenty twenty-seven window comes from a Kotaku report with anonymous sources. No official date exists. So there are three levels: said, reported, guessed. And the same three levels sort every other headline in this month:",
+   "source_segs": [
+    "s12"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "What is confirmed about GTA 6 Online.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#news"
+   ]
+  }
+ ]
+}
