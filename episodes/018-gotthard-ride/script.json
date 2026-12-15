@@ -1,6 +1,6 @@
 {
  "id": "018-gotthard-ride",
- "status": "rewrite",
+ "status": "ready",
  "news": false,
  "why": "Evergreen engineering journey (megaprojects category not used since Kola; journey with HUD); tenth anniversary of passenger service on Dec 11 2026 as a soft hook.",
  "title": "Ride Through the Longest Railway Tunnel on Earth",
@@ -463,7 +463,7 @@
    "label": "DEEPEST POINT",
    "d0": 29,
    "d1": 34,
-   "text": "Right here in the middle, you reach the deepest part of the ride. Official Swiss sources say there is up to two thousand three hundred meters of rock above you, while some other sources give a number closer to two thousand four hundred and fifty. Either way, that is about seven Eiffel Towers stacked on top of each other, and then some. The rock here is warm. Without ventilation it can reach about forty-six degrees Celsius, so the tunnel needs cooling systems to keep workers and trains comfortable. The deeper you go, the hotter it gets, which is the same rule Kola borehole drillers met.",
+   "text": "How deep is the mountain above you right now? Right here in the middle, you reach the deepest part of the ride. Official Swiss sources say there is up to two thousand three hundred meters of rock above you, while some other sources give a number closer to two thousand four hundred and fifty. Either way, that is about seven Eiffel Towers stacked on top of each other, and then some. The rock here is warm. Without ventilation it can reach about forty-six degrees Celsius, so the tunnel needs cooling systems to keep workers and trains comfortable. The deeper you go, the hotter it gets, which is the same rule Kola borehole drillers met.",
    "queries": [
     "Mountain cross section",
     "Alps peak",
@@ -697,8 +697,5 @@
     "#facts"
    ]
   }
- ],
- "rewrite_reasons": [
-  "jen 4 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)"
  ]
 }

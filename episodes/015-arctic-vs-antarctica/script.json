@@ -1,6 +1,6 @@
 {
  "id": "015-arctic-vs-antarctica",
- "status": "rewrite",
+ "status": "ready",
  "news": true,
  "why": "Topical: Antarctic sea ice hit record daily lows in October 2026 (NSIDC, Australian Antarctic Division, Copernicus) while the Arctic winter peak tied its record low; versus format not used yet, Earth/ocean category.",
  "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
@@ -373,7 +373,7 @@
    "label": "",
    "d0": 0,
    "d1": 0,
-   "text": "Round four: life. Here is a fact that ruins a lot of cartoons. Polar bears and penguins never meet. Polar bears live in the Arctic. Penguins live almost entirely in the Southern Hemisphere, and you will not find wild ones in the Arctic at all. People are part of the Arctic story, too. Indigenous communities have lived around it for thousands of years, and millions of people live in Arctic regions today. Antarctica has no permanent residents. Only scientists and support staff live there, a few thousand in summer and far fewer in winter, under a treaty signed in nineteen fifty-nine that sets the continent aside for research. One pole is a place where people live. The other is a place people visit.",
+   "text": "Do polar bears ever meet penguins? Round four: life. Here is a fact that ruins a lot of cartoons. Polar bears and penguins never meet. Polar bears live in the Arctic. Penguins live almost entirely in the Southern Hemisphere, and you will not find wild ones in the Arctic at all. People are part of the Arctic story, too. Indigenous communities have lived around it for thousands of years, and millions of people live in Arctic regions today. Antarctica has no permanent residents. Only scientists and support staff live there, a few thousand in summer and far fewer in winter, under a treaty signed in nineteen fifty-nine that sets the continent aside for research. One pole is a place where people live. The other is a place people visit.",
    "queries": [
     "Polar bear",
     "Emperor penguin",
@@ -688,8 +688,5 @@
     "#earth"
    ]
   }
- ],
- "rewrite_reasons": [
-  "jen 4 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)"
  ]
 }

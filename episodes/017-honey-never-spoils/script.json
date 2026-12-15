@@ -1,6 +1,6 @@
 {
  "id": "017-honey-never-spoils",
- "status": "rewrite",
+ "status": "ready",
  "news": false,
  "why": "Evergreen everyday-food myth-vs-fact (format and kitchen category not used yet); invites shareable 'one jar = 500 bees' calculation.",
  "title": "Does Honey Really Never Spoil? 5 Myths Tested",
@@ -315,7 +315,7 @@
    "label": "",
    "d0": 0,
    "d1": 0,
-   "text": "Myth number one. Honey is bee vomit. This one is half true, and the half matters. Bees do carry nectar in the honey stomach and bring it back up. But the honey stomach is not the digestive stomach. It is a separate storage pouch, built like a tiny shopping bag. The bee does not digest the nectar. She changes it with enzymes, and then she passes it on. So it is not vomit in the way you imagine. A better word would be regurgitated, and chemists would call the process enzymatic transformation. Verdict: technically yes, but not the gross version.",
+   "text": "Is honey really bee vomit? Myth number one. Honey is bee vomit. This one is half true, and the half matters. Bees do carry nectar in the honey stomach and bring it back up. But the honey stomach is not the digestive stomach. It is a separate storage pouch, built like a tiny shopping bag. The bee does not digest the nectar. She changes it with enzymes, and then she passes it on. So it is not vomit in the way you imagine. A better word would be regurgitated, and chemists would call the process enzymatic transformation. Verdict: technically yes, but not the gross version.",
    "queries": [
     "Honey bee",
     "Bee mouthparts",
@@ -422,7 +422,7 @@
    "label": "",
    "d0": 0,
    "d1": 0,
-   "text": "Myth number two. Honey never spoils. Here is the catch. Honey in a sealed jar can last extraordinarily long. But honey that soaks up moisture can ferment. If the water content climbs above roughly twenty percent, wild yeast that is already in honey can wake up and turn sugar into alcohol and gas. Leave a lid off in a humid kitchen and the honey slowly grows thinner and starts to smell sour and boozy. So honey does not defy time. It simply keeps the water out. Verdict: mostly true, as long as the lid stays on.",
+   "text": "Does honey really never spoil? Myth number two. Honey never spoils. Here is the catch. Honey in a sealed jar can last extraordinarily long. But honey that soaks up moisture can ferment. If the water content climbs above roughly twenty percent, wild yeast that is already in honey can wake up and turn sugar into alcohol and gas. Leave a lid off in a humid kitchen and the honey slowly grows thinner and starts to smell sour and boozy. So honey does not defy time. It simply keeps the water out. Verdict: mostly true, as long as the lid stays on.",
    "queries": [
     "Honey fermentation",
     "Open honey jar",
@@ -476,7 +476,7 @@
    "label": "",
    "d0": 0,
    "d1": 0,
-   "text": "Myth number four. If your honey turns solid and grainy, it has gone bad. Wrong, and this is the one people throw away most often. Honey is a supersaturated solution, which means it holds more sugar than it comfortably can. Over time, glucose forms tiny crystals, especially in the cold. The honey turns cloudy and thick. But the crystals are just sugar being sugar. Sit the jar in warm water, not boiling water, and the crystals melt back. Verdict: false alarm. Crystallized honey is not spoiled honey. In fact, some honeys, like clover, crystallize quickly, and others stay runny for years.",
+   "text": "Has your honey gone bad if it turns solid? Myth number four. If your honey turns solid and grainy, it has gone bad. Wrong, and this is the one people throw away most often. Honey is a supersaturated solution, which means it holds more sugar than it comfortably can. Over time, glucose forms tiny crystals, especially in the cold. The honey turns cloudy and thick. But the crystals are just sugar being sugar. Sit the jar in warm water, not boiling water, and the crystals melt back. Verdict: false alarm. Crystallized honey is not spoiled honey. In fact, some honeys, like clover, crystallize quickly, and others stay runny for years.",
    "queries": [
     "Crystallized honey",
     "Candied honey",
@@ -687,8 +687,5 @@
     "#facts"
    ]
   }
- ],
- "rewrite_reasons": [
-  "jen 2 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)"
  ]
 }

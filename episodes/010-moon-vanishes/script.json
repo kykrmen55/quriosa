@@ -1,6 +1,6 @@
 {
  "id": "010-moon-vanishes",
- "status": "rewrite",
+ "status": "ready",
  "news": false,
  "why": "Evergreen what-if (format not used yet), high search interest, space/Earth category with real science; fills the queue after two topical episodes.",
  "title": "What Happens to Earth If the Moon Disappears Tonight?",
@@ -316,7 +316,7 @@
    "label": "",
    "d0": 0,
    "d1": 0,
-   "text": "Now the oceans. Tides come mostly from the Moon's gravity pulling on the water. The Sun also pulls, but its tidal force is only about forty-six percent of the Moon's. So if the Moon vanished, tides would not stop. They would shrink to roughly a third of their usual size, driven by the Sun alone. Instead of the highest tides on Earth, like the one in Canada's Bay of Fundy, where the water can rise more than sixteen meters, you would see tides of a few meters at most. A coastline would look very different. And so would the life that lives there.",
+   "text": "So what happens to the oceans first? Now the oceans. Tides come mostly from the Moon's gravity pulling on the water. The Sun also pulls, but its tidal force is only about forty-six percent of the Moon's. So if the Moon vanished, tides would not stop. They would shrink to roughly a third of their usual size, driven by the Sun alone. Instead of the highest tides on Earth, like the one in Canada's Bay of Fundy, where the water can rise more than sixteen meters, you would see tides of a few meters at most. A coastline would look very different. And so would the life that lives there.",
    "queries": [
     "Bay of Fundy tide",
     "Low tide",
@@ -395,7 +395,7 @@
    "label": "",
    "d0": 0,
    "d1": 0,
-   "text": "On the Great Barrier Reef, corals release their eggs and sperm in a mass spawning that happens a few nights after a full moon in late spring. Researchers believe moonlight is one of the cues that help coordinate it. The whole reef acts as one organism, and it works because everyone follows the same signal. Many other animals, from owls to insects, change their hunting with the lunar cycle. Remove the Moon, and a signal that has worked for hundreds of millions of years goes quiet. Some species would find other cues. Others might struggle to time their reproduction at all.",
+   "text": "How does a coral know when to spawn? On the Great Barrier Reef, corals release their eggs and sperm in a mass spawning that happens a few nights after a full moon in late spring. Researchers believe moonlight is one of the cues that help coordinate it. The whole reef acts as one organism, and it works because everyone follows the same signal. Many other animals, from owls to insects, change their hunting with the lunar cycle. Remove the Moon, and a signal that has worked for hundreds of millions of years goes quiet. Some species would find other cues. Others might struggle to time their reproduction at all.",
    "queries": [
     "Coral spawning",
     "Great Barrier Reef",
@@ -530,7 +530,7 @@
    "label": "",
    "d0": 0,
    "d1": 0,
-   "text": "There is one more thing we would lose, and it is a coincidence. The Sun is about four hundred times wider than the Moon. It is also about four hundred times farther away. That is why, from Earth, they look almost exactly the same size in the sky. During a total solar eclipse, the Moon fits over the Sun like a lid, and the Sun's glowing outer layer, the corona, appears. No other planet in our solar system has an eclipse quite like it. Without the Moon, that show would never exist. And since the Moon is drifting away, it will end on its own, in the far future.",
+   "text": "Why do total eclipses look so perfect from Earth? There is one more thing we would lose, and it is a coincidence. The Sun is about four hundred times wider than the Moon. It is also about four hundred times farther away. That is why, from Earth, they look almost exactly the same size in the sky. During a total solar eclipse, the Moon fits over the Sun like a lid, and the Sun's glowing outer layer, the corona, appears. No other planet in our solar system has an eclipse quite like it. Without the Moon, that show would never exist. And since the Moon is drifting away, it will end on its own, in the far future.",
    "queries": [
     "Total solar eclipse",
     "Solar corona",
@@ -684,8 +684,5 @@
     "#nature"
    ]
   }
- ],
- "rewrite_reasons": [
-  "jen 2 segmentů s otázkou – potřeba aspoň 5 „úkolů“ (otázka → odpověď)"
  ]
 }
