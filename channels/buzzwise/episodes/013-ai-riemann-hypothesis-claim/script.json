@@ -1,0 +1,585 @@
+{
+ "id": "013-ai-riemann-hypothesis-claim",
+ "status": "ready",
+ "news": true,
+ "why": "Biggest AI/science story of Nov 20 - Dec 12, 2026: AI-assisted Riemann hypothesis proof claim and OpenAI's Dec 12 manuscripts; verified via Scientific American, Science, Washington Post, TechCrunch, Rubinstein's page",
+ "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
+ "title_options": [
+  "AI Says It Solved Math's $1 Million Mystery. Is It True?",
+  "The Proof Nobody Can Read",
+  "Did AI Just Solve the Riemann Hypothesis?"
+ ],
+ "topic": "AI-assisted claimed proof of the Riemann hypothesis (Nov 20, 2026) and OpenAI's twelve math manuscripts (Dec 12, 2026): what is checked and what is not",
+ "category": "ai",
+ "loc": {
+  "cs": {
+   "title": "AI prý vyřešila matematickou záhadu za milion dolarů. Je to pravda?",
+   "hook": "Matematik 20. listopadu 2026 oznámil důkaz Riemannovy hypotézy s pomocí AI, 12. prosince přišel OpenAI s dalším. Co je ověřené a co ne?",
+   "shorts": {
+    "sh1": "AI prý vyřešila největší matematický problém",
+    "sh2": "Důkaz, který nikdo nepřečte",
+    "sh3": "OpenAI zveřejnila dvanáct matematických prací"
+   }
+  },
+  "sk": {
+   "title": "AI vraj vyriešila matematickú záhadu za milión dolárov. Je to pravda?",
+   "hook": "Matematik 20. novembra 2026 oznámil dôkaz Riemannovej hypotézy s pomocou AI, 12. decembra prišlo OpenAI s ďalším. Čo je overené a čo nie?",
+   "shorts": {
+    "sh1": "AI vraj vyriešila najväčší matematický problém",
+    "sh2": "Dôkaz, ktorý nikto neprečíta",
+    "sh3": "OpenAI zverejnilo dvanásť matematických prác"
+   }
+  },
+  "pl": {
+   "title": "AI podobno rozwiązała zagadkę matematyczną wartą milion dolarów. Czy to prawda?",
+   "hook": "20 listopada 2026 matematyk ogłosił dowód hipotezy Riemanna z pomocą AI, a 12 grudnia OpenAI pokazało własny. Co jest sprawdzone, a co nie?",
+   "shorts": {
+    "sh1": "AI podobno rozwiązała największy problem matematyki",
+    "sh2": "Dowód, którego nikt nie przeczyta",
+    "sh3": "OpenAI opublikowało dwanaście prac matematycznych"
+   }
+  },
+  "de": {
+   "title": "KI löst angeblich das Millionen-Dollar-Rätsel der Mathematik. Stimmt das?",
+   "hook": "Am 20. November 2026 verkündete ein Mathematiker mit KI-Hilfe einen Beweis der Riemannschen Vermutung, am 12. Dezember folgte OpenAI. Was ist geprüft, was nicht?",
+   "shorts": {
+    "sh1": "KI löst angeblich Mathes größtes Rätsel",
+    "sh2": "Ein Beweis, den niemand lesen kann",
+    "sh3": "OpenAI veröffentlicht zwölf Mathe-Arbeiten"
+   }
+  },
+  "fr": {
+   "title": "Une IA aurait résolu l'énigme à un million de dollars des maths. Vrai ?",
+   "hook": "Le 20 novembre 2026, un mathématicien annonce une preuve de l'hypothèse de Riemann avec une IA ; le 12 décembre, OpenAI publie la sienne. Qu'est-ce qui est vérifié ?",
+   "shorts": {
+    "sh1": "Une IA aurait résolu le plus grand problème des maths",
+    "sh2": "Une preuve que personne ne peut lire",
+    "sh3": "OpenAI publie douze articles de maths"
+   }
+  },
+  "es": {
+   "title": "Una IA dice haber resuelto el misterio matemático de un millón de dólares. ¿Es cierto?",
+   "hook": "El 20 de noviembre de 2026 un matemático anunció con ayuda de IA una prueba de la hipótesis de Riemann; el 12 de diciembre llegó la de OpenAI. ¿Qué está verificado?",
+   "shorts": {
+    "sh1": "Una IA dice haber resuelto el mayor problema matemático",
+    "sh2": "Una prueba que nadie puede leer",
+    "sh3": "OpenAI publica doce artículos de matemáticas"
+   }
+  },
+  "pt": {
+   "title": "IA diz ter resolvido o mistério de um milhão de dólares da matemática. É verdade?",
+   "hook": "Em 20 de novembro de 2026 um matemático anunciou, com ajuda de IA, uma prova da hipótese de Riemann; em 12 de dezembro veio a da OpenAI. O que foi verificado?",
+   "shorts": {
+    "sh1": "IA diz ter resolvido o maior problema da matemática",
+    "sh2": "Uma prova que ninguém consegue ler",
+    "sh3": "OpenAI publica doze artigos de matemática"
+   }
+  },
+  "it": {
+   "title": "Un'IA avrebbe risolto il mistero da un milione di dollari della matematica. È vero?",
+   "hook": "Il 20 novembre 2026 un matematico ha annunciato con l'IA una prova dell'ipotesi di Riemann; il 12 dicembre è arrivata quella di OpenAI. Cosa è verificato?",
+   "shorts": {
+    "sh1": "Un'IA avrebbe risolto il più grande problema della matematica",
+    "sh2": "Una dimostrazione che nessuno può leggere",
+    "sh3": "OpenAI pubblica dodici articoli di matematica"
+   }
+  },
+  "nl": {
+   "title": "AI zou het miljoenenraadsel van de wiskunde hebben opgelost. Klopt dat?",
+   "hook": "Op 20 november 2026 meldde een wiskundige met AI een bewijs van de Riemann-hypothese; op 12 december volgde OpenAI. Wat is gecontroleerd en wat niet?",
+   "shorts": {
+    "sh1": "AI zou het grootste wiskundeprobleem hebben opgelost",
+    "sh2": "Een bewijs dat niemand kan lezen",
+    "sh3": "OpenAI publiceert twaalf wiskundepapers"
+   }
+  },
+  "sv": {
+   "title": "AI säger sig ha löst matematikens miljonmysterium. Stämmer det?",
+   "hook": "Den 20 november 2026 meddelade en matematiker ett bevis för Riemannhypotesen med hjälp av AI, och 12 december kom OpenAI med ett eget. Vad är kontrollerat?",
+   "shorts": {
+    "sh1": "AI säger sig ha löst matematikens största gåta",
+    "sh2": "Ett bevis som ingen kan läsa",
+    "sh3": "OpenAI publicerade tolv matematikartiklar"
+   }
+  },
+  "tr": {
+   "title": "Yapay zekâ matematiğin 1 milyon dolarlık gizemini çözdü mü? Doğru mu?",
+   "hook": "20 Kasım 2026'da bir matematikçi yapay zekâyla Riemann hipotezinin kanıtını duyurdu, 12 Aralık'ta OpenAI de kendi iddiasını paylaştı. Neler doğrulandı?",
+   "shorts": {
+    "sh1": "Yapay zekâ matematiğin en büyük bilmecesini mi çözdü?",
+    "sh2": "Kimsenin okuyamadığı bir kanıt",
+    "sh3": "OpenAI on iki matematik makalesi yayımladı"
+   }
+  },
+  "ru": {
+   "title": "ИИ якобы решил математическую загадку на миллион долларов. Правда ли?",
+   "hook": "20 ноября 2026 математик объявил о доказательстве гипотезы Римана с помощью ИИ, а 12 декабря свою версию выложила OpenAI. Что проверено, а что нет?",
+   "shorts": {
+    "sh1": "ИИ якобы решил главную задачу математики",
+    "sh2": "Доказательство, которое никто не прочтёт",
+    "sh3": "OpenAI выложила двенадцать математических работ"
+   }
+  },
+  "uk": {
+   "title": "ШІ нібито розв'язав математичну загадку на мільйон доларів. Правда?",
+   "hook": "20 листопада 2026 математик оголосив про доведення гіпотези Рімана за допомогою ШІ, а 12 грудня своє виклала OpenAI. Що перевірено, а що ні?",
+   "shorts": {
+    "sh1": "ШІ нібито розв'язав головну задачу математики",
+    "sh2": "Доведення, яке ніхто не прочитає",
+    "sh3": "OpenAI оприлюднила дванадцять математичних робіт"
+   }
+  },
+  "ar": {
+   "title": "هل حلّ الذكاء الاصطناعي لغز الرياضيات بمليون دولار؟ وهل هذا صحيح؟",
+   "hook": "في 20 نوفمبر 2026 أعلن عالم رياضيات إثباتًا لفرضية ريمان بمساعدة الذكاء الاصطناعي، وفي 12 ديسمبر نشرت OpenAI إثباتها. ما الذي تم التحقق منه؟",
+   "shorts": {
+    "sh1": "الذكاء الاصطناعي يدّعي حل أكبر لغز رياضي",
+    "sh2": "إثبات لا يستطيع أحد قراءته",
+    "sh3": "OpenAI تنشر اثنتي عشرة ورقة رياضيات"
+   }
+  },
+  "hi": {
+   "title": "क्या AI ने गणित की 10 लाख डॉलर वाली पहेली सुलझा दी? सच क्या है?",
+   "hook": "20 नवंबर 2026 को एक गणितज्ञ ने AI की मदद से रीमान परिकल्पना का प्रमाण बताया और 12 दिसंबर को OpenAI ने भी अपना दावा रखा। क्या जाँचा गया है?",
+   "shorts": {
+    "sh1": "AI ने गणित की सबसे बड़ी पहेली सुलझाई?",
+    "sh2": "एक प्रमाण जिसे कोई पढ़ नहीं सकता",
+    "sh3": "OpenAI ने बारह गणित शोधपत्र जारी किए"
+   }
+  },
+  "id": {
+   "title": "AI mengaku memecahkan misteri matematika senilai sejuta dolar. Benarkah?",
+   "hook": "Pada 20 November 2026 seorang matematikawan mengumumkan bukti hipotesis Riemann dengan bantuan AI, lalu 12 Desember OpenAI menyusul. Apa yang sudah diverifikasi?",
+   "shorts": {
+    "sh1": "AI mengaku memecahkan teka-teki terbesar matematika",
+    "sh2": "Bukti yang tak bisa dibaca siapa pun",
+    "sh3": "OpenAI merilis dua belas makalah matematika"
+   }
+  },
+  "ja": {
+   "title": "AIが100万ドルの数学の謎を解いた？本当なのか",
+   "hook": "2026年11月20日、数学者がAIの助けでリーマン予想の証明を発表し、12月12日にはOpenAIも続きました。何が検証済みで何がまだなのか。",
+   "shorts": {
+    "sh1": "AIが数学最大の謎を解いたと主張",
+    "sh2": "誰にも読めない証明",
+    "sh3": "OpenAIが12本の数学論文を公開"
+   }
+  },
+  "ko": {
+   "title": "AI가 수학의 100만 달러짜리 난제를 풀었다? 사실일까",
+   "hook": "2026년 11월 20일 한 수학자가 AI의 도움으로 리만 가설 증명을 발표했고, 12월 12일 OpenAI도 자체 주장을 공개했습니다. 무엇이 검증됐을까요?",
+   "shorts": {
+    "sh1": "AI가 수학 최대 난제를 풀었다고 주장",
+    "sh2": "아무도 읽을 수 없는 증명",
+    "sh3": "OpenAI가 수학 논문 12편을 공개"
+   }
+  },
+  "vi": {
+   "title": "AI giải được bí ẩn toán học triệu đô? Có thật không?",
+   "hook": "Ngày 20/11/2026 một nhà toán học công bố chứng minh giả thuyết Riemann nhờ AI, ngày 12/12 OpenAI đưa ra bản của mình. Điều gì đã được kiểm chứng?",
+   "shorts": {
+    "sh1": "AI tuyên bố giải bài toán lớn nhất",
+    "sh2": "Một chứng minh không ai đọc nổi",
+    "sh3": "OpenAI đăng mười hai bài báo toán học"
+   }
+  },
+  "th": {
+   "title": "AI แก้ปริศนาคณิตศาสตร์มูลค่าล้านดอลลาร์ได้จริงหรือ?",
+   "hook": "วันที่ 20 พ.ย. 2026 นักคณิตศาสตร์ประกาศหลักฐานสมมติฐานรีมันน์ด้วยความช่วยเหลือของ AI และวันที่ 12 ธ.ค. OpenAI ก็เปิดเผยของตัวเอง อะไรตรวจสอบแล้วบ้าง?",
+   "shorts": {
+    "sh1": "AI อ้างว่าแก้ปริศนาคณิตศาสตร์ใหญ่ที่สุด",
+    "sh2": "หลักฐานที่ไม่มีใครอ่านไหว",
+    "sh3": "OpenAI เผยแพร่งานคณิตศาสตร์สิบสองชิ้น"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On November 20, 2026, a mathematician said Claude helped him prove the Riemann hypothesis, and on December 12 OpenAI posted its own claims. Here is what has been checked, what has not, and why experts are careful.",
+  "tags": [
+   "Riemann hypothesis",
+   "AI math",
+   "Lean",
+   "OpenAI",
+   "Anthropic",
+   "Claude",
+   "Millennium Prize",
+   "prime numbers",
+   "AI news",
+   "math explained"
+  ],
+  "playlist": "Tech & AI"
+ },
+ "format": "how-it-works",
+ "style": "punch",
+ "grade": "neutral",
+ "outro_text": "CHECKED, NOT YET UNDERSTOOD",
+ "next_videos": [
+  {
+   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
+   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
+   "video_id": "X8VRATv8qFQ"
+  },
+  {
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s06/01.jpg",
+  "headline": "AI SOLVED MATH?",
+  "highlight": "SOLVED",
+  "badge": "$1M",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+  "https://www.science.org/content/article/ai-may-have-solved-math-s-greatest-mystery-can-humans-understand-answer",
+  "https://www.washingtonpost.com/technology/2026/11/20/using-anthropic-ai-mathematician-claims-have-solved-riemann-hypothesis/",
+  "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+  "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
+  "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+  "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+  "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The promise",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On November twentieth, 2026, a mathematician announced that an AI helped him prove the most famous unsolved problem in math. By the end you will know what the claim is, who has checked it, and why experts are still being careful.",
+   "queries": [
+    "mathematics blackboard",
+    "Bernhard Riemann",
+    "prime numbers",
+    "supercomputer"
+   ],
+   "vqueries": [
+    "chalkboard equations",
+    "server room",
+    "typing on laptop"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What was announced",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On Friday, November twentieth, Levent Alpöge, a mathematician at Anthropic, said he had worked with the company's Claude AI to find a proof of the Riemann hypothesis. He released it as a formal proof written in Lean, a programming language that checks mathematical arguments step by step. The problem is one of seven Millennium Prize Problems, each with a one million dollar prize from the Clay Mathematics Institute. Only one of the seven has ever been solved. The one that has been solved is the Poincaré conjecture, settled by Grigori Perelman in the early two thousands. He famously turned the prize down. So what exactly is this puzzle that has stood since eighteen fifty-nine?",
+   "queries": [
+    "Clay Mathematics Institute",
+    "Millennium Prize",
+    "mathematician",
+    "blackboard"
+   ],
+   "vqueries": [
+    "chalkboard equations",
+    "laptop code screen",
+    "university library"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "What the puzzle is",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with prime numbers: two, three, five, seven, eleven. They are divisible only by one and themselves, and they look completely random. In eighteen fifty-nine, Bernhard Riemann found a hidden connection. A special function, called the zeta function, has certain points called zeros, and where those zeros sit controls how evenly the primes are spread out. The Riemann hypothesis says every important zero lies on one single straight line. Think of the primes as a song and the zeros as its notes. The hypothesis says every note sits on one perfectly clean line. Here is a way to feel it. There are twenty-five primes below one hundred, one hundred sixty-eight below one thousand, and seventy-eight thousand four hundred ninety-eight below one million. The counts follow a smooth curve, and the zeros tell you exactly how far the real count can wobble away from it. Why would anyone believe that without a proof?",
+   "queries": [
+    "Bernhard Riemann",
+    "prime numbers",
+    "number line",
+    "mathematics equations"
+   ],
+   "vqueries": [
+    "numbers floating",
+    "chalkboard equations",
+    "abstract mathematics"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Why it stayed open",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the strange part. Computers have already checked trillions of those zeros, and every single one sits exactly on the line. But in mathematics, trillions of examples are not a proof. One stray zero, somewhere impossibly far away, would break the whole idea. That is why mathematicians have chased a proof for about one hundred sixty-seven years. A true proof has to cover every zero that will ever exist, not just the ones we have checked. So how do you prove something about infinitely many cases? Think of it as testing a bridge by driving over it a trillion times. It holds every time. An engineer still wants the calculation that explains why it holds. That is where the new claim gets weird.",
+   "queries": [
+    "supercomputer",
+    "data center",
+    "infinity symbol",
+    "mathematics"
+   ],
+   "vqueries": [
+    "server room",
+    "data center",
+    "numbers on screen"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like big stories explained in plain English, subscribe. There is a new one every day. Now, back to the proof nobody can read.",
+   "queries": [
+    "subscribe button"
+   ],
+   "vqueries": [
+    "notification bell"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "The size of the proof",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Reports describe the Lean proof as roughly seventeen million lines of code. Let me do the math. If you read one line every second, without sleeping, that is about one hundred ninety-seven days. The human-readable explanation is reportedly more than two hundred fifty thousand pages. At one page a minute, that is around one hundred seventy-four days of nonstop reading. No human will read all of this in a weekend. So how can anyone say the proof is correct? Alpöge says he worked with Claude to find the proof, which is a different job from a calculator. A calculator crunches the numbers you hand it. This kind of system proposes arguments, tries them, and gets corrected when the checker says no. The answer is a tool that never gets tired.",
+   "queries": [
+    "library books",
+    "stack of books",
+    "computer code",
+    "server rack"
+   ],
+   "vqueries": [
+    "scrolling code",
+    "library shelves",
+    "server room"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "How Lean checks",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Lean works like a ruthless referee. Every step of an argument has to follow from earlier steps by fixed logical rules. If one step has a gap, the program refuses to compile. On November twenty-first, the Lean Focused Research Organization and the Mathlib Initiative said they had full confidence the proof is correct. Andrew Sutherland, a mathematician at MIT, compiled it himself. He said it uses only the three standard axioms, and that the chance something is wrong is approximately zero. So is the problem solved? Why does that matter? Because before tools like this, a long proof could hide a mistake for years. The first proof of Fermat's Last Theorem, announced in nineteen ninety-three, had a gap that took another year to repair. Not quite, and here is why.",
+   "queries": [
+    "computer code",
+    "programming language",
+    "MIT",
+    "mathematician"
+   ],
+   "vqueries": [
+    "typing code",
+    "computer screen code",
+    "university campus"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "The catch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Lean can only check that the proof matches the statement it was given. A human still has to confirm that the statement written in code really is the Riemann hypothesis. Kevin Buzzard of Imperial College London raised exactly that kind of question. And the Clay Mathematics Institute said formal correctness alone is not enough. It wants real human understanding and an unhurried review. Its prize process has barely begun. Think of it like a spellchecker that approves a perfectly spelled sentence that says the wrong thing. Under the Clay rules, a solution generally has to be published and then stand for two years before the prize is even considered. Then a second claim landed.",
+   "queries": [
+    "Imperial College London",
+    "review committee",
+    "spell check",
+    "mathematics paper"
+   ],
+   "vqueries": [
+    "reading documents",
+    "office desk papers",
+    "laptop screen"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "OpenAI's twelve papers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December twelfth, OpenAI added twelve manuscripts to its public math repository on GitHub. The headline item is a one hundred forty-five page paper claiming a proof of the extended Riemann hypothesis, a broader version of the problem. Others cover the abc conjecture and Schanuel's conjecture. Michael Rubinstein of the University of Waterloo reported that all one thousand eighty-three Lean files compile, using only the three standard axioms. That sounds decisive. OpenAI says the papers came from an internal model that has not been released or named, so outsiders cannot yet test how it works. The repository does include the Lean files, so anyone can download them and run the check, which is exactly what Rubinstein did. But what did the experts say?",
+   "queries": [
+    "OpenAI",
+    "GitHub",
+    "University of Waterloo",
+    "mathematics research"
+   ],
+   "vqueries": [
+    "laptop code screen",
+    "typing on laptop",
+    "server room"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The skeptics",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "None of the twelve papers has been peer reviewed. Abhishek Saha called the extended Riemann proof, quote, a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics. And OpenAI's earlier October batch had problems: some formalizations appear to prove weaker results than the papers claimed. So even a passing check can hide a mismatch. There is another twist. The head of the American Mathematical Society pointed out that a human mathematician, Alessandro Masullo, had proposed a proof without AI months earlier. For you, here is a rule of thumb. A Lean check tells you the logic follows. It does not tell you the question was the right question, and it does not make the argument understandable. Why does all of this matter to you?",
+   "queries": [
+    "mathematics paper",
+    "skeptic",
+    "journal article",
+    "mathematician writing"
+   ],
+   "vqueries": [
+    "chalkboard equations",
+    "reading documents",
+    "writing notes"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "What it means for you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Be honest about what this is not. The hypothesis is about how prime numbers are spread out. It is not a code-breaking trick, so nothing about your bank account changes this week. The bigger story is how we decide what is true. Mathematics has always trusted proofs that people can read and argue about. Now proofs may arrive that machines can check but humans struggle to follow. That is a new kind of knowledge, and nobody has settled the rules for it yet. Still, the long-term effect could be big. Many results in number theory are written as, assuming the Riemann hypothesis, then this follows. If the hypothesis is settled, many of those results stop being conditional. So what should we watch next?",
+   "queries": [
+    "laptop person",
+    "internet security",
+    "bank",
+    "student studying"
+   ],
+   "vqueries": [
+    "people using smartphones",
+    "city street timelapse",
+    "typing on laptop"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What to watch next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Three things. First, whether independent human mathematicians can produce a readable explanation of the Alpöge proof. Second, how the Clay Mathematics Institute handles a result like this, since its review is slow on purpose. Third, whether anyone can find a gap between what the Lean code says and what the Riemann hypothesis actually says. Mathematicians still disagree on whether a proof that no human can follow counts as understanding. There is also a fairness question: should credit go to the human, the model, or the company behind it? Nobody has agreed on that either. That is the open question underneath the headline.",
+   "queries": [
+    "Clay Mathematics Institute",
+    "mathematics conference",
+    "mathematician",
+    "future"
+   ],
+   "vqueries": [
+    "conference audience",
+    "chalkboard equations",
+    "university hallway"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The payoff",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is where things stand. A mathematician and an AI say they proved a one hundred sixty-seven year old problem. A proof checker says the code is sound. Independent mathematicians have compiled it. And the people who hand out the prize say, slow down. Both things can be true: the code can pass, and the human story can still be unfinished. Next, a story where AI and a very different search collided: watch this one next.",
+   "queries": [
+    "mathematics blackboard",
+    "Riemann",
+    "AI",
+    "computer"
+   ],
+   "vqueries": [
+    "chalkboard equations",
+    "server room",
+    "night city timelapse"
+   ],
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "AI Says It Solved Math's Biggest Puzzle",
+   "text": "A mathematician says an AI helped him solve a puzzle that stood for one hundred sixty-seven years. On November twentieth, twenty twenty-six, Levent Alpöge announced a proof of the Riemann hypothesis, made with Claude. It comes as about seventeen million lines of code. Reading one line a second would take around two hundred days. So a computer checked it instead. And that is why a mathematician says an AI helped him solve a puzzle",
+   "source_segs": [
+    "s02",
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "An AI-assisted claim on the Riemann hypothesis.",
+   "hashtags": [
+    "#shorts",
+    "#ai",
+    "#math",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Proof Nobody Can Read",
+   "text": "Nobody can read this proof. It is seventeen million lines of code, reportedly backed by a quarter of a million pages of explanation. So how do you trust it? You let a program called Lean check every step. MIT's Andrew Sutherland compiled it himself and found no error. But a computer passing it is not the same as humans understanding it. And that is the problem, because nobody can read this proof",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "How do you trust a proof no human can read?",
+   "hashtags": [
+    "#shorts",
+    "#math",
+    "#ai",
+    "#explained"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "OpenAI Posted Twelve Math Papers At Once",
+   "text": "On December twelfth, OpenAI posted twelve math papers on GitHub. One claims to prove the extended Riemann hypothesis in a hundred forty-five pages. A checker confirmed all one thousand eighty-three Lean files compile. But none of the papers is peer reviewed, and one expert called it a psychedelic dream conjured up by a superhuman AI. That is twelve math papers posted at once, on December twelfth",
+   "source_segs": [
+    "s09",
+    "s10"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "OpenAI's twelve math manuscripts, checked but not reviewed.",
+   "hashtags": [
+    "#shorts",
+    "#openai",
+    "#math",
+    "#tech"
+   ]
+  }
+ ]
+}
