@@ -1,0 +1,585 @@
+{
+ "id": "015-storm58-exomoon-candidates",
+ "status": "ready",
+ "news": true,
+ "why": "Science story of Dec 9-12, 2026: JWST candidate exomoons around young planet STORM 58 (ApJ Letters, arXiv); verified via Sky at Night, EarthSky, ScienceAlert, Science Times, arXiv",
+ "title": "Webb May Have Found the First Moons Beyond Our Solar System",
+ "title_options": [
+  "Webb May Have Found the First Moons Beyond Our Solar System",
+  "Three Shadows May Be the First Moons Beyond Our Sun's Family",
+  "Astronomers Think They See Moons Around a Baby Giant Planet"
+ ],
+ "topic": "JWST reports three candidate exomoons around the young super-Jupiter STORM 58 in the Orion Nebula Cluster, papers released December 9-10, 2026",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Webb možná našel první měsíce mimo naši soustavu",
+   "hook": "Teleskop Webb zachytil u mladé obří planety STORM 58 tři stíny, které mohou být prvními exoměsíci. Nebo je to jen prach? Co víme a jak to ověřit.",
+   "shorts": {
+    "sh1": "Tři měsíce kolem novorozeného obra?",
+    "sh2": "Měsíc jedenáctkrát širší než ten náš",
+    "sh3": "Toto světlo vyrazilo kolem roku 526"
+   }
+  },
+  "sk": {
+   "title": "Webb možno objavil prvé mesiace mimo našej sústavy",
+   "hook": "Teleskop Webb zachytil pri mladej obrej planéte STORM 58 tri tiene, ktoré môžu byť prvými exomesiacmi. Alebo je to len prach? Čo vieme a ako to overiť.",
+   "shorts": {
+    "sh1": "Tri mesiace okolo novorodeného obra?",
+    "sh2": "Mesiac jedenásťkrát širší ako náš",
+    "sh3": "Toto svetlo vyrazilo okolo roku 526"
+   }
+  },
+  "pl": {
+   "title": "Webb mógł znaleźć pierwsze księżyce poza Układem Słonecznym",
+   "hook": "Teleskop Webba zauważył przy młodej gigantycznej planecie STORM 58 trzy cienie, które mogą być pierwszymi egzoksiężycami. A może to tylko pył? Co wiemy i jak to sprawdzić.",
+   "shorts": {
+    "sh1": "Trzy księżyce wokół noworodka-giganta?",
+    "sh2": "Księżyc jedenaście razy szerszy niż nasz",
+    "sh3": "To światło wyruszyło około roku 526"
+   }
+  },
+  "de": {
+   "title": "Hat Webb die ersten Monde außerhalb unseres Sonnensystems gefunden?",
+   "hook": "Das Webb-Teleskop sah beim jungen Riesenplaneten STORM 58 drei Schatten, die die ersten Exomonde sein könnten. Oder ist es nur Staub? Was wir wissen und wie man es prüft.",
+   "shorts": {
+    "sh1": "Drei Monde um einen neugeborenen Riesen?",
+    "sh2": "Ein Mond elfmal breiter als unserer",
+    "sh3": "Dieses Licht startete um das Jahr 526"
+   }
+  },
+  "fr": {
+   "title": "Webb a peut-être trouvé les premières lunes hors du Système solaire",
+   "hook": "Webb a repéré trois ombres autour de la jeune planète géante STORM 58, peut-être les premières exolunes. Ou juste de la poussière ? Ce qu'on sait et comment trancher.",
+   "shorts": {
+    "sh1": "Trois lunes autour d'un géant nouveau-né ?",
+    "sh2": "Une lune onze fois plus large que la nôtre",
+    "sh3": "Cette lumière est partie vers l'an 526"
+   }
+  },
+  "es": {
+   "title": "¿Ha encontrado Webb las primeras lunas fuera del Sistema Solar?",
+   "hook": "Webb detectó tres sombras alrededor del joven planeta gigante STORM 58, quizá las primeras exolunas. ¿O solo polvo? Lo que sabemos y cómo comprobarlo.",
+   "shorts": {
+    "sh1": "¿Tres lunas alrededor de un gigante recién nacido?",
+    "sh2": "Una luna once veces más ancha que la nuestra",
+    "sh3": "Esta luz salió hacia el año 526"
+   }
+  },
+  "pt": {
+   "title": "O Webb pode ter achado as primeiras luas fora do Sistema Solar",
+   "hook": "O Webb viu três sombras em torno do jovem planeta gigante STORM 58, talvez as primeiras exoluas. Ou só poeira? O que sabemos e como confirmar.",
+   "shorts": {
+    "sh1": "Três luas em torno de um gigante recém-nascido?",
+    "sh2": "Uma lua onze vezes mais larga que a nossa",
+    "sh3": "Esta luz partiu por volta do ano 526"
+   }
+  },
+  "it": {
+   "title": "Webb potrebbe aver trovato le prime lune fuori dal Sistema Solare",
+   "hook": "Webb ha visto tre ombre attorno al giovane pianeta gigante STORM 58, forse le prime esolune. O è solo polvere? Cosa sappiamo e come verificarlo.",
+   "shorts": {
+    "sh1": "Tre lune attorno a un gigante appena nato?",
+    "sh2": "Una luna undici volte più larga della nostra",
+    "sh3": "Questa luce è partita intorno all'anno 526"
+   }
+  },
+  "nl": {
+   "title": "Heeft Webb de eerste manen buiten ons zonnestelsel gevonden?",
+   "hook": "Webb zag drie schaduwen rond de jonge reuzenplaneet STORM 58, misschien de eerste exomanen. Of is het stof? Wat we weten en hoe we het testen.",
+   "shorts": {
+    "sh1": "Drie manen rond een pasgeboren reus?",
+    "sh2": "Een maan elf keer breder dan de onze",
+    "sh3": "Dit licht vertrok rond het jaar 526"
+   }
+  },
+  "sv": {
+   "title": "Har Webb hittat de första månarna utanför vårt solsystem?",
+   "hook": "Webb såg tre skuggor kring den unga jätteplaneten STORM 58, kanske de första exomånarna. Eller bara damm? Vad vi vet och hur man kan avgöra det.",
+   "shorts": {
+    "sh1": "Tre månar runt en nyfödd jätte?",
+    "sh2": "En måne elva gånger bredare än vår",
+    "sh3": "Det här ljuset gav sig av omkring år 526"
+   }
+  },
+  "tr": {
+   "title": "Webb Güneş Sistemi dışındaki ilk uyduları mı buldu?",
+   "hook": "Webb, genç dev gezegen STORM 58 çevresinde üç gölge gördü; bunlar ilk ötegezegen uyduları olabilir. Yoksa sadece toz mu? Bildiklerimiz ve nasıl doğrulanır.",
+   "shorts": {
+    "sh1": "Yeni doğmuş devin etrafında üç uydu mu?",
+    "sh2": "Bizimkinden on bir kat geniş bir uydu",
+    "sh3": "Bu ışık yaklaşık 526 yılında yola çıktı"
+   }
+  },
+  "ru": {
+   "title": "Нашёл ли Уэбб первые луны за пределами Солнечной системы?",
+   "hook": "Телескоп Уэбб заметил три тени у молодой планеты-гиганта STORM 58 — возможно, первые экзолуны. Или это просто пыль? Что мы знаем и как проверить.",
+   "shorts": {
+    "sh1": "Три луны вокруг новорождённого гиганта?",
+    "sh2": "Луна в одиннадцать раз шире нашей",
+    "sh3": "Этот свет вышел примерно в 526 году"
+   }
+  },
+  "uk": {
+   "title": "Чи знайшов Вебб перші місяці за межами Сонячної системи?",
+   "hook": "Телескоп Вебб помітив три тіні біля молодої планети-гіганта STORM 58 — можливо, перші екзомісяці. Чи це просто пил? Що ми знаємо і як перевірити.",
+   "shorts": {
+    "sh1": "Три місяці навколо новонародженого гіганта?",
+    "sh2": "Місяць в одинадцять разів ширший за наш",
+    "sh3": "Це світло вирушило близько 526 року"
+   }
+  },
+  "ar": {
+   "title": "هل عثر ويب على أول أقمار خارج المجموعة الشمسية؟",
+   "hook": "رصد تلسكوب ويب ثلاثة ظلال حول الكوكب العملاق الفتي STORM 58، وقد تكون أولى الأقمار الخارجية. أم مجرد غبار؟ ما نعرفه وكيف نتحقق.",
+   "shorts": {
+    "sh1": "ثلاثة أقمار حول عملاق وليد؟",
+    "sh2": "قمر أعرض من قمرنا بأحد عشر ضعفاً",
+    "sh3": "هذا الضوء انطلق في حدود عام 526"
+   }
+  },
+  "hi": {
+   "title": "क्या वेब ने सौरमंडल के बाहर पहले चाँद खोज लिए?",
+   "hook": "वेब टेलीस्कोप ने युवा विशाल ग्रह STORM 58 के पास तीन छायाएँ देखीं, जो पहले एक्सोमून हो सकते हैं। या सिर्फ धूल? हम क्या जानते हैं और जाँच कैसे होगी।",
+   "shorts": {
+    "sh1": "नवजात दैत्य के चारों ओर तीन चाँद?",
+    "sh2": "हमारे चाँद से ग्यारह गुना चौड़ा चाँद",
+    "sh3": "यह रोशनी लगभग 526 ईस्वी में चली थी"
+   }
+  },
+  "id": {
+   "title": "Apakah Webb menemukan bulan pertama di luar tata surya?",
+   "hook": "Webb melihat tiga bayangan di sekitar planet raksasa muda STORM 58, mungkin eksobulan pertama. Atau hanya debu? Apa yang kita tahu dan cara mengujinya.",
+   "shorts": {
+    "sh1": "Tiga bulan mengitari raksasa yang baru lahir?",
+    "sh2": "Bulan sebelas kali lebih lebar dari bulan kita",
+    "sh3": "Cahaya ini berangkat sekitar tahun 526"
+   }
+  },
+  "ja": {
+   "title": "ウェッブ望遠鏡が太陽系外で初の衛星を見つけたかも",
+   "hook": "ウェッブは若い巨大惑星STORM 58の周りに3つの影を捉え、初の系外衛星かもしれません。それとも塵? わかっていることと確かめ方。",
+   "shorts": {
+    "sh1": "生まれたての巨人に月が3つ?",
+    "sh2": "私たちの月の11倍の幅の衛星",
+    "sh3": "この光は西暦526年ごろに出発した"
+   }
+  },
+  "ko": {
+   "title": "웹 망원경이 태양계 밖 첫 위성을 찾았을까?",
+   "hook": "웹 망원경이 젊은 거대 행성 STORM 58 주변에서 세 개의 그림자를 포착했습니다. 첫 외계 위성일까요, 먼지일까요? 알려진 것과 확인 방법.",
+   "shorts": {
+    "sh1": "갓 태어난 거인 주위의 달 세 개?",
+    "sh2": "우리 달보다 열한 배 넓은 위성",
+    "sh3": "이 빛은 서기 526년쯤 출발했다"
+   }
+  },
+  "vi": {
+   "title": "Webb có thể đã tìm thấy những mặt trăng đầu tiên ngoài hệ Mặt Trời",
+   "hook": "Webb thấy ba cái bóng quanh hành tinh khổng lồ trẻ STORM 58, có thể là những ngoại mặt trăng đầu tiên. Hay chỉ là bụi? Điều ta biết và cách kiểm chứng.",
+   "shorts": {
+    "sh1": "Ba mặt trăng quanh gã khổng lồ sơ sinh?",
+    "sh2": "Mặt trăng rộng gấp mười một lần của ta",
+    "sh3": "Ánh sáng này lên đường quanh năm 526"
+   }
+  },
+  "th": {
+   "title": "เว็บบ์อาจพบดวงจันทร์ดวงแรกนอกระบบสุริยะ",
+   "hook": "เว็บบ์เห็นเงา 3 ดวงรอบดาวเคราะห์ยักษ์อายุน้อย STORM 58 อาจเป็นดวงจันทร์นอกระบบดวงแรก หรือเป็นแค่ฝุ่น? สิ่งที่รู้และวิธีพิสูจน์",
+   "shorts": {
+    "sh1": "ดวงจันทร์สามดวงรอบยักษ์แรกเกิด?",
+    "sh2": "ดวงจันทร์กว้างกว่าของเราสิบเอ็ดเท่า",
+    "sh3": "แสงนี้ออกเดินทางราวปี ค.ศ. 526"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "In the second week of December 2026, astronomers using the James Webb Space Telescope reported three possible moons around a young giant planet called STORM 58. Here is what the signal looks like, why dust is still a rival explanation, and what would prove it.",
+  "tags": [
+   "exomoon",
+   "STORM 58",
+   "James Webb",
+   "JWST",
+   "Orion Nebula",
+   "astronomy",
+   "space news",
+   "exoplanet",
+   "science explained"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "scale",
+ "style": "clean",
+ "grade": "space",
+ "outro_text": "MOONS OR DUST?",
+ "next_videos": [
+  {
+   "thumb": "../012-bepicolombo-splits-at-mercury/thumbnail.png",
+   "title": "Two Spacecraft Just Split Apart Above Mercury",
+   "video_id": "3T9BODp_yJU"
+  },
+  {
+   "thumb": "../007-disappearing-planet/thumbnail.png",
+   "title": "A Giant Planet Vanished From View. It's Still Out There",
+   "video_id": "HLP3yFfF5BA"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s04/01.jpg",
+  "headline": "FIRST EXOMOONS?",
+  "highlight": "EXOMOONS",
+  "badge": "WEBB",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.skyatnightmagazine.com/news/storm-58-exomoons",
+  "https://earthsky.org/space/newborn-exomoons-storm-58-orion-nebula-webb-space-telescope/",
+  "https://www.sciencealert.com/huge-discovery-could-be-the-first-moons-ever-seen-outside-our-solar-system",
+  "https://www.sciencetimes.com/articles/63032/20261210/storm-58-could-first-planet-outside-our-solar-system-found-three-moons.htm",
+  "https://arxiv.org/pdf/2612.13875"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The promise",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Astronomers may have just spotted the first moons ever found around a planet outside our solar system. Three of them, circling a giant, glowing young planet in the Orion Nebula. By the end you will know what the signal looks like, why nobody is popping champagne yet, and what test would settle it.",
+   "queries": [
+    "Orion Nebula",
+    "James Webb Space Telescope",
+    "Jupiter and its moons",
+    "exoplanet artist concept"
+   ],
+   "vqueries": [
+    "nebula in space",
+    "telescope in space",
+    "planet in space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What was announced",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In the second week of December twenty twenty-six, teams using the James Webb Space Telescope published a set of papers about one object called STORM fifty-eight. It sits in the Orion Nebula Cluster, roughly fifteen hundred light-years from us. It is a young world, about eight and a half times the mass of Jupiter, and it glows with its own heat. In its light, Webb saw something that looks like tiny shadows sliding across it. Not one shadow. Three different kinds. So what exactly did Webb catch? And why do astronomers say moons, not planets?",
+   "queries": [
+    "James Webb Space Telescope",
+    "Orion Nebula",
+    "Trapezium cluster",
+    "Jupiter"
+   ],
+   "vqueries": [
+    "Orion nebula timelapse",
+    "space telescope",
+    "stars night sky"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The signal",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Webb watched STORM fifty-eight's brightness over many hours. Every so often the light dipped for an hour or two, then recovered. That is what a transit looks like: something passes in front of a light source and blocks a small slice of it. It is the same trick astronomers have used to find thousands of planets around other stars. Here, the twist is that the dips do not repeat like a single object on a single track. They look like several separate things crossing the planet, each with its own size and its own rhythm. That is exactly how a family of moons would behave. But is that really what they are? To picture it, imagine standing on a beach at night, watching a distant lighthouse. Now imagine a few tiny boats crossing in front of the beam, each one blocking it for a moment. You would not see the boats, only the light flicker. That is how astronomers read these dips: not as pictures, but as patterns of blocked light.",
+   "queries": [
+    "light curve graph",
+    "transit method exoplanet",
+    "eclipse",
+    "Jupiter moons"
+   ],
+   "vqueries": [
+    "eclipse timelapse",
+    "planet transit animation",
+    "stars time lapse"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "How big are they?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is where the numbers get strange. From how much light each dip blocks, the team estimates the three candidates are several times wider than Earth. The papers and press summaries give figures from about three to about nine Earth radii, depending on the analysis. Our Moon is about a quarter of Earth's width. So even the smallest candidate would be around eleven times wider than our Moon. And Ganymede, the biggest moon in our solar system, is only about forty percent of Earth's width. These would be giants among moons, bigger than anything we have at home. So are they even moons?",
+   "queries": [
+    "Ganymede",
+    "Earth and Moon size comparison",
+    "Jupiter Galilean moons",
+    "Moon"
+   ],
+   "vqueries": [
+    "moon close up",
+    "earth from space",
+    "jupiter planet"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "A quick ask",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like space news explained without the hype, subscribe. There is a new story every day. Now back to those three shadows and the biggest question about them.",
+   "queries": [
+    "subscribe button",
+    "James Webb Space Telescope",
+    "Orion Nebula"
+   ],
+   "vqueries": [
+    "space nebula",
+    "telescope in space"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "A baby planet",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the part that makes this story so fun. If these are moons, they are newborns. STORM fifty-eight is only about one million years old, and the papers allow anything from a hundred thousand to three million years. Our solar system is about four and a half billion years old. That is roughly four thousand five hundred times older. Astronomers think big moons form in disks of gas and dust that swirl around young giant planets, which is how Jupiter's four large moons are thought to have formed. A young giant wrapped in a disk is exactly where moons should be forming. We might be catching moon-making in the act. But that same disk is also the reason for doubt. Why?",
+   "queries": [
+    "protoplanetary disk",
+    "Jupiter",
+    "young star forming region",
+    "Io Europa Ganymede Callisto"
+   ],
+   "vqueries": [
+    "dust cloud space",
+    "nebula",
+    "jupiter rotating"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The doubt: dust",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The same papers say clumps of dust passing in front of the planet could cause similar dips. Dust is common around very young worlds. The team argues the shapes of the dips fit moons a bit better, but they do not claim to have ruled dust out. They call the candidates tentative, and so should we. There is another catch. Only one of the three candidates has been seen crossing twice. Two crossings is how you begin to prove an orbit. One crossing is just an event. So what would settle it? Simple: do the shadows come back on schedule? Think of it like a detective story with two suspects. Suspect one is moons: neat, round, orbiting on regular tracks. Suspect two is dust: messy, drifting, and common around babies of any kind. Right now the evidence fits suspect one slightly better, but nobody has an alibi for the other.",
+   "queries": [
+    "cosmic dust cloud",
+    "light curve graph",
+    "scientist at computer",
+    "nebula dust"
+   ],
+   "vqueries": [
+    "dust cloud space",
+    "astronomer telescope",
+    "stars night sky"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Why exomoons are hard",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This is not the first time astronomers have thought they spotted a moon. Over the last decade a few candidate exomoons were reported, including one around a planet called Kepler sixteen twenty-five b. None has been accepted as certain. More than six thousand planets have now been confirmed beyond our solar system, yet the number of confirmed exomoons is still zero. Why is it so hard? Because a moon is tiny next to its planet and star, and its signal hides in noise. A system like this one, a young planet that glows by its own heat, gives astronomers a rare chance to look for the shadows. That is why this candidate is getting so much attention.",
+   "queries": [
+    "Kepler space telescope",
+    "exoplanet",
+    "Kepler-1625b",
+    "telescope"
+   ],
+   "vqueries": [
+    "telescope observatory",
+    "space telescope",
+    "stars night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Looking into the past",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Think about the distance. STORM fifty-eight is about fifteen hundred light-years away. So the light Webb collected left that system around the year five twenty-six. That was roughly fifty years after the Western Roman Empire fell. That light crossed space for all those centuries, passed through the Orion region, and landed on a mirror made of eighteen gold-coated segments. Whatever those shadows are, we are watching a moment from deep in the past. Astronomers are not waiting for the future of the system. They are waiting for the next time Webb can look. And what would proof look like?",
+   "queries": [
+    "Western Roman Empire",
+    "James Webb Space Telescope mirror",
+    "light years",
+    "Orion constellation"
+   ],
+   "vqueries": [
+    "telescope mirror",
+    "night sky stars",
+    "space nebula"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Why it matters to you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why should anyone outside astronomy care about a few dips in light? Because moons matter. Some of the most interesting places in our own solar system for studying whether life could exist, like Europa and Enceladus, are moons, not planets. If astronomers can show how moons are born around giant planets, they can better judge how common such worlds are across the galaxy. And right now nobody has a measured mass, a composition or a surface for any of these three candidates. All we have is how much light they block and roughly how often. That is honest science: a strong clue, not a finished answer. It also matters because it shows how science works in public. Today's headline says candidate, and that word is doing real work. A good astronomy story tells you what is measured, what is guessed, and what would change the answer.",
+   "queries": [
+    "Europa moon",
+    "Enceladus",
+    "Saturn",
+    "Jupiter moon Europa"
+   ],
+   "vqueries": [
+    "saturn planet",
+    "jupiter planet",
+    "moon surface"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "What happens next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what happens next? The team has applied for more Webb observing time. If the dips return at the predicted times, the case for moons gets much stronger. If they do not, dust or some other explanation wins. Either answer teaches astronomers something: how moons are born, or how messy the surroundings of young planets really are. Remember the key dates. The papers appeared in the second week of December twenty twenty-six. Any new observations will take time to schedule and analyze, so do not expect an answer tomorrow. But when it comes, it will be a big one.",
+   "queries": [
+    "James Webb Space Telescope",
+    "observatory control room",
+    "astronomers",
+    "Orion Nebula"
+   ],
+   "vqueries": [
+    "telescope in space",
+    "scientist computer",
+    "stars night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What we know and what we don't",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us sort this out. What is known: a young giant planet in Orion, about eight and a half times Jupiter's mass, shows several short dips in its light. What is probably true: the dips come from objects passing in front of it. What is not known: whether those objects are moons or dust, how big they really are, and how long they last. That is the difference between a headline and a discovery. And if a friend says astronomers found moons around another planet, you can answer: maybe, and here is the exact test that would prove it. The best moment is still ahead. Here is a simple checklist. One: a planet with a glow of its own, so the shadows are visible. Two: several dips lasting one to two hours. Three: only one candidate seen twice. Four: a rival explanation, dust, still alive. Four boxes, and only two are firmly ticked.",
+   "queries": [
+    "James Webb Space Telescope",
+    "exoplanet",
+    "scientist",
+    "Orion Nebula"
+   ],
+   "vqueries": [
+    "space nebula",
+    "telescope",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "The ending",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So, three shadows, three possible moons, one baby planet, and a real chance for a first in astronomy. If those dips come back on schedule, we will have seen the first moons outside our solar system, and we will have seen them as newborns. If they do not, we will still have learned something about the dusty nursery around young giants. Either way, the universe is more crowded than it looks. If you want another story about something that was only just revealed, this next video goes to a spacecraft that just split in two above another world.",
+   "queries": [
+    "Orion Nebula",
+    "James Webb Space Telescope",
+    "Jupiter and its moons",
+    "stars"
+   ],
+   "vqueries": [
+    "nebula in space",
+    "space telescope",
+    "night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Despair_and_Triumph.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Three Moons Around A Newborn Giant?",
+   "text": "Astronomers may have just found the first moons outside our solar system. Three of them, around a giant planet called STORM fifty-eight, only about one million years old. Webb saw three different shadows crossing its glow. They look several times wider than Earth. But dust could fake the same shadows, and a baby planet is wrapped in dust. So the answer decides whether",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Webb sees three possible moons around a newborn giant planet.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#jwst",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Moon Eleven Times Wider Than Ours",
+   "text": "Our Moon is about a quarter of Earth's width. The candidate moons around STORM fifty-eight look three to nine times wider than Earth. So even the smallest would be around eleven times wider than our Moon. The biggest moon in our solar system, Ganymede, is only about forty percent of Earth's width. That is why astronomers say candidate, not discovery. And next to them, our own Moon would look like",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Dreamer.mp3",
+   "desc_line": "How big are the possible exomoons of STORM 58?",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#exomoon",
+    "#webb"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "This Light Left Around The Year 526",
+   "text": "The light that revealed these possible moons left its star around the year five twenty-six. That is about fifty years after the Western Roman Empire fell. It crossed fifteen hundred light-years to reach one gold mirror. To prove those shadows are moons, astronomers need Webb to catch them again on schedule. Until then, we are only looking at a very old moment from around the year",
+   "source_segs": [
+    "s09",
+    "s11"
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "desc_line": "The light from STORM 58 is about 1,500 years old.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#webb",
+    "#astronomy"
+   ]
+  }
+ ]
+}
