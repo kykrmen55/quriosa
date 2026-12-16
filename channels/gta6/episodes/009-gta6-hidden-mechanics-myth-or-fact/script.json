@@ -1,0 +1,429 @@
+{
+ "id": "009-gta6-hidden-mechanics-myth-or-fact",
+ "status": "ready",
+ "news": false,
+ "why": "Dec 2026: 'things GTA 6 doesn't tell you' and enterable-building / Focus Mode tips are heavily searched since the Nov 19 launch; guides conflict on details, so a myth-vs-fact check with confidence levels adds own value",
+ "title": "9 GTA 6 Hidden Mechanics: Myth or Fact?",
+ "title_options": [
+  "9 GTA 6 Hidden Mechanics: Myth or Fact?",
+  "GTA 6 Secrets the Game Never Explains (Checked Against Guides)",
+  "Which GTA 6 Tips Are Real? 9 Hidden Mechanics Checked"
+ ],
+ "topic": "GTA 6 hidden mechanics checked against guides: dark blue enterable buildings, Focus Mode colours, alarmed red doors, pushing vehicles, jet ski push, lung capacity, ducking in car, armour, quick swap, driving helpers",
+ "category": "secrets",
+ "loc": {
+  "cs": {
+   "title": "9 skrytých mechanik GTA 6: mýtus, nebo pravda?",
+   "hook": "Fungují v GTA 6 tmavě modré budovy, Focus Mode a červené dveře? Projdeme devět skrytých mechanik a řekneme, které potvrzuje víc zdrojů a které jen jeden návod.",
+   "shorts": {
+    "sh1": "Tmavě modré budovy v GTA 6 jdou otevřít",
+    "sh2": "Tyhle dveře v GTA 6 přivolají policii",
+    "sh3": "Neplať vlek: převrácené auto otoč sám"
+   }
+  },
+  "sk": {
+   "title": "9 skrytých mechaník GTA 6: mýtus, alebo pravda?",
+   "hook": "Fungujú v GTA 6 tmavomodré budovy, Focus Mode a červené dvere? Prejdeme deväť skrytých mechaník a povieme, ktoré potvrdzuje viac zdrojov.",
+   "shorts": {
+    "sh1": "Tmavomodré budovy v GTA 6 sa dajú otvoriť",
+    "sh2": "Tieto dvere v GTA 6 privolajú políciu",
+    "sh3": "Neplať odťah: prevrátené auto otoč sám"
+   }
+  },
+  "pl": {
+   "title": "9 ukrytych mechanik GTA 6: mit czy prawda?",
+   "hook": "Czy ciemnoniebieskie budynki, Focus Mode i czerwone drzwi w GTA 6 działają? Sprawdzamy dziewięć mechanik i mówimy, które potwierdza wiele źródeł.",
+   "shorts": {
+    "sh1": "Ciemnoniebieskie budynki w GTA 6 da się otworzyć",
+    "sh2": "Te drzwi w GTA 6 sprowadzą policję",
+    "sh3": "Nie płać za holowanie: obróć auto sam"
+   }
+  },
+  "de": {
+   "title": "9 versteckte GTA-6-Mechaniken: Mythos oder Fakt?",
+   "hook": "Funktionieren dunkelblaue Gebäude, der Focus Mode und rote Türen in GTA 6 wirklich? Wir prüfen neun Mechaniken und zeigen, welche mehrere Quellen bestätigen.",
+   "shorts": {
+    "sh1": "Dunkelblaue Gebäude in GTA 6 lassen sich öffnen",
+    "sh2": "Diese GTA-6-Tür ruft die Polizei",
+    "sh3": "Zahl nie fürs Abschleppen: Dreh dein Auto selbst"
+   }
+  },
+  "fr": {
+   "title": "9 mécaniques cachées de GTA 6 : mythe ou réalité ?",
+   "hook": "Les bâtiments bleu foncé, le Focus Mode et les portes rouges marchent-ils dans GTA 6 ? Nous passons neuf mécaniques en revue et disons lesquelles plusieurs sources confirment.",
+   "shorts": {
+    "sh1": "Les bâtiments bleu foncé de GTA 6 s'ouvrent",
+    "sh2": "Cette porte de GTA 6 attire la police",
+    "sh3": "Ne paie pas la dépanneuse : retourne ta voiture"
+   }
+  },
+  "es": {
+   "title": "9 mecánicas ocultas de GTA 6: ¿mito o verdad?",
+   "hook": "¿Funcionan los edificios azul oscuro, el Focus Mode y las puertas rojas en GTA 6? Repasamos nueve mecánicas y qué fuentes las confirman.",
+   "shorts": {
+    "sh1": "Los edificios azul oscuro de GTA 6 se abren",
+    "sh2": "Esta puerta de GTA 6 llama a la policía",
+    "sh3": "No pagues la grúa: da la vuelta a tu coche"
+   }
+  },
+  "pt": {
+   "title": "9 mecânicas ocultas do GTA 6: mito ou verdade?",
+   "hook": "Prédios azul-escuros, Focus Mode e portas vermelhas funcionam no GTA 6? Vemos nove mecânicas e quais têm várias fontes.",
+   "shorts": {
+    "sh1": "Prédios azul-escuros do GTA 6 abrem",
+    "sh2": "Esta porta do GTA 6 chama a polícia",
+    "sh3": "Não pague o guincho: desvire seu carro"
+   }
+  },
+  "it": {
+   "title": "9 meccaniche nascoste di GTA 6: mito o realtà?",
+   "hook": "Edifici blu scuro, Focus Mode e porte rosse funzionano in GTA 6? Esaminiamo nove meccaniche e quali hanno più fonti.",
+   "shorts": {
+    "sh1": "Gli edifici blu scuro di GTA 6 si aprono",
+    "sh2": "Questa porta di GTA 6 chiama la polizia",
+    "sh3": "Non pagare il carro attrezzi: gira l'auto"
+   }
+  },
+  "nl": {
+   "title": "9 verborgen GTA 6-mechanics: mythe of feit?",
+   "hook": "Werken donkerblauwe gebouwen, Focus Mode en rode deuren in GTA 6? We checken negen mechanics en welke meerdere bronnen bevestigen.",
+   "shorts": {
+    "sh1": "Donkerblauwe gebouwen in GTA 6 gaan open",
+    "sh2": "Deze GTA 6-deur roept de politie",
+    "sh3": "Betaal geen sleepdienst: duw je auto om"
+   }
+  },
+  "sv": {
+   "title": "9 dolda GTA 6-mekaniker: myt eller sanning?",
+   "hook": "Fungerar mörkblå byggnader, Focus Mode och röda dörrar i GTA 6? Vi går igenom nio mekaniker och vilka flera källor bekräftar.",
+   "shorts": {
+    "sh1": "Mörkblå byggnader i GTA 6 går att öppna",
+    "sh2": "Den här dörren i GTA 6 kallar på polisen",
+    "sh3": "Betala inte bärgning: vänd bilen själv"
+   }
+  },
+  "tr": {
+   "title": "GTA 6'nın 9 gizli mekaniği: mit mi gerçek mi?",
+   "hook": "GTA 6'da koyu mavi binalar, Focus Mode ve kırmızı kapılar çalışıyor mu? Dokuz mekaniği ve hangilerini birden çok kaynağın doğruladığını inceliyoruz.",
+   "shorts": {
+    "sh1": "GTA 6'da koyu mavi binalar açılıyor",
+    "sh2": "GTA 6'daki bu kapı polisi çağırır",
+    "sh3": "Çekici ödeme: arabayı kendin çevir"
+   }
+  },
+  "ru": {
+   "title": "9 скрытых механик GTA 6: миф или правда?",
+   "hook": "Работают ли в GTA 6 тёмно-синие здания, Focus Mode и красные двери? Разбираем девять механик и говорим, какие подтверждают несколько источников.",
+   "shorts": {
+    "sh1": "Тёмно-синие здания в GTA 6 открываются",
+    "sh2": "Эта дверь в GTA 6 вызовет полицию",
+    "sh3": "Не плати за эвакуатор: переверни машину сам"
+   }
+  },
+  "uk": {
+   "title": "9 прихованих механік GTA 6: міф чи правда?",
+   "hook": "Чи працюють у GTA 6 темно-сині будівлі, Focus Mode та червоні двері? Розбираємо дев'ять механік і кажемо, які підтверджують кілька джерел.",
+   "shorts": {
+    "sh1": "Темно-сині будівлі в GTA 6 відчиняються",
+    "sh2": "Ці двері в GTA 6 викличуть поліцію",
+    "sh3": "Не плати за евакуатор: переверни авто сам"
+   }
+  },
+  "ar": {
+   "title": "9 ميكانيكيات مخفية في GTA 6: خرافة أم حقيقة؟",
+   "hook": "هل تعمل المباني الزرقاء الداكنة وFocus Mode والأبواب الحمراء في GTA 6؟ نراجع تسع ميكانيكيات ونقول أيها تؤكده مصادر عدة.",
+   "shorts": {
+    "sh1": "مباني GTA 6 الزرقاء الداكنة تُفتح",
+    "sh2": "هذا الباب في GTA 6 يستدعي الشرطة",
+    "sh3": "لا تدفع للسحب: اقلب سيارتك بنفسك"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 की 9 छिपी मैकेनिक्स: मिथक या सच?",
+   "hook": "क्या GTA 6 में गहरी नीली इमारतें, Focus Mode और लाल दरवाज़े काम करते हैं? हम नौ मैकेनिक्स जाँचते हैं और बताते हैं कि किन्हें कई स्रोत मानते हैं।",
+   "shorts": {
+    "sh1": "GTA 6 की गहरी नीली इमारतें खुलती हैं",
+    "sh2": "GTA 6 का यह दरवाज़ा पुलिस बुलाता है",
+    "sh3": "टो पर पैसे न दो: कार खुद पलटो"
+   }
+  },
+  "id": {
+   "title": "9 mekanik tersembunyi GTA 6: mitos atau fakta?",
+   "hook": "Apakah bangunan biru tua, Focus Mode, dan pintu merah di GTA 6 berfungsi? Kami cek sembilan mekanik dan mana yang dikonfirmasi banyak sumber.",
+   "shorts": {
+    "sh1": "Bangunan biru tua GTA 6 bisa dibuka",
+    "sh2": "Pintu GTA 6 ini memanggil polisi",
+    "sh3": "Jangan bayar derek: balik mobilmu sendiri"
+   }
+  },
+  "ja": {
+   "title": "GTA 6 隠しメカニクス9選：本当？デマ？",
+   "hook": "GTA 6の濃い青の建物、Focus Mode、赤いドアは本当に使える？9つの仕組みを検証し、複数の情報源が裏付けるものを紹介します。",
+   "shorts": {
+    "sh1": "GTA 6の濃い青の建物は入れる",
+    "sh2": "GTA 6のこのドアは警察を呼ぶ",
+    "sh3": "レッカー代は不要：車は自分で戻せる"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 숨은 메커니즘 9가지: 사실일까?",
+   "hook": "GTA 6의 짙은 파란 건물, Focus Mode, 빨간 문은 정말 통할까? 아홉 가지 메커니즘을 확인하고 여러 출처가 뒷받침하는 것을 알려 드립니다.",
+   "shorts": {
+    "sh1": "GTA 6 짙은 파란 건물은 들어갈 수 있다",
+    "sh2": "GTA 6 이 문은 경찰을 부른다",
+    "sh3": "견인비 내지 마세요: 차는 직접 세우세요"
+   }
+  },
+  "vi": {
+   "title": "9 cơ chế ẩn của GTA 6: thật hay lầm tưởng?",
+   "hook": "Tòa nhà xanh đậm, Focus Mode và cửa đỏ trong GTA 6 có hoạt động không? Chúng tôi kiểm tra chín cơ chế và cái nào được nhiều nguồn xác nhận.",
+   "shorts": {
+    "sh1": "Tòa nhà xanh đậm GTA 6 vào được",
+    "sh2": "Cánh cửa GTA 6 này gọi cảnh sát",
+    "sh3": "Đừng trả tiền cẩu: tự lật xe lại"
+   }
+  },
+  "th": {
+   "title": "9 กลไกลับของ GTA 6: จริงหรือแค่เข้าใจผิด?",
+   "hook": "ตึกสีน้ำเงินเข้ม Focus Mode และประตูสีแดงใน GTA 6 ใช้ได้จริงไหม? เราตรวจเก้ากลไกและบอกว่าแหล่งข้อมูลหลายแห่งยืนยันอะไรบ้าง",
+   "shorts": {
+    "sh1": "ตึกสีน้ำเงินเข้มใน GTA 6 เข้าได้",
+    "sh2": "ประตูนี้ใน GTA 6 เรียกตำรวจ",
+    "sh3": "ไม่ต้องจ่ายค่าลาก: ดันรถกลับเอง"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Do dark blue buildings, Focus Mode and red doors really work in GTA 6? We check nine hidden mechanics against post-launch guides and tell you which ones several sources agree on, and which come from only one. Button names can differ, so confirm in-game.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 tips",
+   "GTA 6 hidden mechanics",
+   "GTA 6 secrets",
+   "GTA 6 Focus Mode",
+   "GTA 6 enterable buildings",
+   "GTA 6 things the game doesn't tell you",
+   "Leonida",
+   "GTA 6 guide"
+  ],
+  "playlist": "GTA 6 Secrets & Easter Eggs",
+  "affiliate": []
+ },
+ "format": "myth-vs-fact",
+ "style": "punch",
+ "grade": "neutral",
+ "outro_text": "TEST IT IN-GAME",
+ "next_videos": [],
+ "thumbnail": {
+  "image": "",
+  "headline": "MYTH OR FACT?",
+  "highlight": "MYTH",
+  "badge": "9 TIPS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-guide-20-things-game-doesnt-tell-you/",
+  "https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
+  "https://www.gamespot.com/articles/gta-6-all-the-secret-controls-and-gameplay-features-you-might-have-missed/",
+  "https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/",
+  "https://gta-hub.eu/en/gta6/news/gta-6-enterable-buildings-how-to-find-interiors",
+  "https://www.redbull.com/int-en/gta-6-beginners-guide"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Nine myths",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Nine things people believe about GTA six, and some of them are wrong. By the end you will know which hidden mechanics are real, which come from just one guide, and the one door that can bring the police down on you.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Myth one: every building opens",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number one: every building in Leonida has an inside. Is that true? Not quite. Guides agree on a simple map trick. Open the world map and look at the shade of blue on each building. Dark blue buildings are the ones with real interiors. Light blue buildings are generally scenery only. So before you drive across town to find a way in, check the shade first. There is a catch, though. One guide warns that some dark blue buildings are tied to the story, so dark blue is a strong hint, not a promise. Pre release talk about how many buildings you could enter was never confirmed, so ignore those numbers. The map shade is what you can actually use today. Verdict: mostly true. And the next myth is about a mode most players forget exists.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Myth two: Focus Mode is a gimmick",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number two: Focus Mode is just a visual gimmick. Is it? Guides say you switch it on by pressing both sticks in at once. That is L three and R three on PlayStation, or left stick and right stick on Xbox. Once it is on, the screen colour codes the world. Enemies show up in red. Things you can interact with show up in yellow. And cash shows up in green. Think about what that means in a real mission. You can scan a room before you walk in and see who is there and what is worth grabbing. One guide adds that a circular audio ripple means something nearby leads to a unique encounter, though that detail comes from a single source. Verdict: a real tool, not a gimmick. But the colours get even more useful at a door.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Myth three: all doors are the same",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number three: a door is a door. Why would the colour matter? Because Focus Mode also marks doors. Guides say a white door is a normal way in. A red door is alarmed. And a door that does not light up at all is probably just decoration. Now here is the part that matters. Kicking a red door alerts the police straight away. So if you are planning a quiet job, you want the white doors. If you are happy with chaos, the red ones are your fast lane to a wanted level. That is a choice the game gives you, but never explains. Verdict: true, and worth a ten second check before any break in. Stay with me, because the next three tips are about vehicles, and one of them saves you real money.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "A quick pause",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this is useful, subscribe. There is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Myth four: a flipped car needs a tow",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number four: if your car lands on its roof, you have to pay for a tow. Is that so? Several guides say no. Walk up to the car and keep pushing into it. A prompt appears. Hold the button and you push the vehicle harder. One guide says this can flip an upside down car back onto its wheels without paying anything. The same guide says the button is Square on PlayStation, but another source only says to walk up and push. So the exact button is the one detail to confirm on screen. The idea itself is repeated by more than one guide. Verdict: probably true, and it can save you cash and time. The next one works on the beach.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Myth five: a beached boat is gone",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number five: if your jet ski ends up on the sand, it is stuck forever. Guides say you can push it back into the water. Stand next to it and hold L one on PlayStation, or L B on Xbox. There are limits, and they are honest ones. The vehicle has to be fairly close to the shoreline. It fails if the vehicle is too heavy, if your stamina runs out, or if you stand on a steep slope. So do not expect to drag a big boat across a dune. But for a jet ski a few steps from the surf, it works. Verdict: true, with limits. And if you are heading into the water anyway, there is a swimming secret next.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Myth six: swimming drains stamina",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number six: you can only swim until your stamina runs out. Is that so? According to one guide, underwater the game uses lung capacity instead of stamina. The same guide says that lets you stay down about twice as long. That is a claim from one source, so treat the exact number as a guide, not a fact. What the game clearly shows is a separate breath meter under the surface. Think about why it matters. A longer dive is a longer escape. Swimming away from a chase can work when the road is blocked. Verdict: partly confirmed, with an unverified number. Next, a trick that is about hiding rather than running.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Myth seven: parked cars are safe from police",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number seven: sitting in a parked car makes you invisible to the police. No. But guides say there is a way to help your odds. Holding Circle on PlayStation, or B on Xbox, ducks your character down in the seat. The guide says this can hide you from police while you sit in a parked car. Notice the careful wording. It says can, not will. Police that already know exactly where you are will not be fooled by a lowered head. Use it as a way to break line of sight, not as a magic wall. Verdict: a real option, not a guarantee. And the next myth is about something you might already be carrying.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Myth eight: armour protects you right away",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number eight: if you buy or find body armour, you are protected right away. Guides say no. Armour you buy or find is not worn automatically, so you have to put it on yourself. Picture it: you walk into a firefight thinking you are covered, and you are not. That is a painful way to learn it. While we are on combat, there is also a quick weapon swap. Several guides say that while you are aiming, tapping Triangle on PlayStation or Y on Xbox swaps weapons without opening the wheel. Sources do not agree on whether it picks a chosen backup weapon or just the next one, so test it once in a quiet place. Verdict: armour is true, and the swap is real but described two ways.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Myth nine: driving needs both hands",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number nine: you must steer every second of every drive. Guides list three small driving helpers. One: tap left or right on the D pad to use your turn signals, and they cancel on their own after the turn. Two: double tap Triangle or Y when you leave a car, and the engine stays on. Three: hold down on the D pad, press Start for Cinematic Mode, then hold Circle or B to switch to auto drive. That last one is a favourite for long trips to a waypoint. Each of these comes from control guides, not an official Rockstar page, so check the menu in your game. Verdict: real, but follow the on screen prompts if they differ.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "How sure are we?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Time for the honest part. Out of nine myths, how many are rock solid? Here is my count from the guides. Map shades, Focus Mode colours and door colours are repeated by several sources, so three are well supported. The push and the jet ski push each come with clear limits, so two are supported with warnings. Swimming, hiding, armour, the weapon swap and the driving helpers are real but rest on fewer sources or conflicting button names. So the lesson is simple. Treat the idea as likely, and treat the exact button as something to confirm. Rockstar has not published an official controls page, and guides can mix up details. That is why a quick test in a safe spot beats trusting any list, including this one.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Your thirty second checklist",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what should you do tonight? Here is a thirty second checklist. One, open the map and find the dark blue buildings near you. Two, press both sticks in and look at the colours. Three, walk to a door and see if it glows white or red before you touch it. Four, next time your car flips, try pushing it instead of paying for a tow. Five, check your armour is actually on. That is five habits that cost nothing. Which of the nine surprised you most? And if you want to know what Rockstar has actually fixed since launch, there is another video that goes through every patch. Watch that one next.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Dark Blue Buildings Open in GTA 6",
+   "text": "Not every building in GTA six has an inside. Open your map and check the colour. Dark blue buildings have real interiors, according to guides. Light blue ones are usually just scenery. One warning though: some dark blue ones are tied to the story, so it is a strong hint, not a promise. Check the shade first. And the colours in Focus Mode hide an even bigger trap:",
+   "source_segs": [
+    "s02"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The map colour trick for finding buildings.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#tips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "One GTA 6 Door Calls the Police",
+   "text": "Press both sticks in and GTA six turns on Focus Mode. Doors glow white or red. White is a normal way in. Red is alarmed, and kicking it alerts the police straight away. A door that does not glow is just decoration. Ten seconds of checking can save you a wanted level. So which colour do you trust? And your flipped car has a free fix too:",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "White door or red door? Know the difference.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#focusmode"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Never Pay to Flip Your GTA 6 Car",
+   "text": "Flipped your car on its roof? Do not pay for a tow yet. Guides say you can walk up to it and push. Hold the prompt and you push harder, and one guide says it can flip the car back onto its wheels. Check the on screen button, because guides name it differently. What else does the game never tell you?",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Push your car back on its wheels for free.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#tips"
+   ]
+  }
+ ]
+}
