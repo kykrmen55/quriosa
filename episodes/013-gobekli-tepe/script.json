@@ -1,6 +1,6 @@
 {
  "id": "013-gobekli-tepe",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Evergreen history mystery (mystery format not used yet, violet style, ancient history category not used since 007); strong curiosity gap and verified facts from Wikipedia plus Smithsonian, National Geographic and Archaeology reporting.",
  "title": "This 11,500-Year-Old Temple Still Has No Explanation",
@@ -46,9 +46,9 @@
    "video_id": "NwTzPIkgpR4"
   },
   {
-   "thumb": "../006-kola-borehole/thumbnail.png",
-   "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
-   "video_id": "4dyZY5njCy4"
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
   }
  ],
  "thumbnail": {
@@ -98,7 +98,10 @@
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    2
+   ]
   },
   {
    "id": "s02",
@@ -118,14 +121,25 @@
     "hill steppe landscape",
     "excavation site"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    4
+   ]
   },
   {
    "id": "s03",
@@ -152,7 +166,10 @@
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s04",
@@ -179,7 +196,11 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    1,
+    2
+   ]
   },
   {
    "id": "s05",
@@ -204,7 +225,10 @@
     ]
    ],
    "music": "Dreamer.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    4
+   ]
   },
   {
    "id": "s06",
@@ -224,14 +248,25 @@
     "stone carving hands",
     "ancient sculpture"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    3,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Hiding_Your_Reality.mp3"
+   "music": "Hiding_Your_Reality.mp3",
+   "bad_v": [
+    0,
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "s07",
@@ -259,7 +294,10 @@
      "end"
     ]
    ],
-   "music": "Unseen_Horrors.mp3"
+   "music": "Unseen_Horrors.mp3",
+   "bad_v": [
+    4
+   ]
   },
   {
    "id": "s08",
@@ -286,7 +324,15 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    9
+   ]
   },
   {
    "id": "s09",
@@ -306,14 +352,22 @@
     "wheat field wind",
     "wild grass steppe"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Inspired.mp3"
+   "music": "Inspired.mp3",
+   "bad_v": [
+    2,
+    4,
+    8
+   ]
   },
   {
    "id": "s10",
@@ -367,7 +421,15 @@
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    8
+   ]
   },
   {
    "id": "s12",
@@ -394,7 +456,14 @@
      "end"
     ]
    ],
-   "music": "Despair_and_Triumph.mp3"
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    1,
+    4,
+    5,
+    6,
+    8
+   ]
   },
   {
    "id": "s13",
@@ -421,7 +490,10 @@
      "end"
     ]
    ],
-   "music": "Dreams_Become_Real.mp3"
+   "music": "Dreams_Become_Real.mp3",
+   "bad_v": [
+    2
+   ]
   },
   {
    "id": "s14",
@@ -448,7 +520,11 @@
      "end"
     ]
    ],
-   "music": "Despair_and_Triumph.mp3"
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    2,
+    7
+   ]
   }
  ],
  "shorts": [

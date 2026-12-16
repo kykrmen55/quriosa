@@ -1,13 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **út 15. 12. 18:00** – The First Airplane Flight Was Shorter Than a 747's Wingspan
-Připravených scénářů ve frontě: **6**
+Další video vyjde: **st 16. 12. 16:00** – Arctic vs Antarctica: Which Pole Is Really in Trouble?
+Připravených scénářů ve frontě: **5**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| út 8. 12. 23:10 | Video | Let's Go to the Bottom of the Ocean (It Gets Terrifying) | https://youtu.be/JYzb9cdZnIk |
-| st 9. 12. 01:00 | Short | The Anglerfish Male Literally Melts Into the Female | https://youtu.be/lozmCEPc1Fc |
-| st 9. 12. 12:00 | Short | The Ocean Made a Sound Nobody Could Explain | https://youtu.be/_srqfGJs84I |
 | st 9. 12. 15:00 | Short | Voyager 1 Is So Far Away, Messages Take a Day to Arrive | https://youtu.be/qUuQ9qKCOtE |
 | st 9. 12. 18:00 | Short | Earth Was Less Than One Pixel in This Photo | https://youtu.be/GD6QCzvM_dI |
 | st 9. 12. 20:00 | Video | Voyager 1 Is Now One Light-Day Away (What It Found) | https://youtu.be/_2L8AOcb788 |
@@ -63,3 +60,9 @@ Připravených scénářů ve frontě: **6**
 | st 16. 12. 23:00 | Short | The Moon Is Escaping Earth | https://youtu.be/bO55uO986bQ |
 | čt 17. 12. 01:00 | Short | If the Moon Vanished, Tides Would Shrink | https://youtu.be/NDr1dBb0eUo |
 | čt 17. 12. 03:00 | Short | Corals Spawn by Moonlight | https://youtu.be/uc1dMM-OJ6o |
+| čt 17. 12. 13:00 | Short | A Month of Work in Nine Hours | https://youtu.be/z0wR9eaL70A |
+| čt 17. 12. 19:00 | Video | This New Telescope Did a Month of Work in 9 Hours | https://youtu.be/_HA-qfzXy4s |
+| čt 17. 12. 21:00 | Short | A Temple Older Than Pottery | https://youtu.be/nOXJtdRh2M0 |
+| pá 18. 12. 00:00 | Short | Carved Predators, Eaten Gazelle | https://youtu.be/-Hs-pAsPaWI |
+| pá 18. 12. 01:00 | Video | This 11,500-Year-Old Temple Still Has No Explanation | https://youtu.be/sbWGtWYTLy0 |
+| pá 18. 12. 04:00 | Short | Ninety Percent Is Still Buried | https://youtu.be/7qMNGtBVKEY |

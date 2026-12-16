@@ -1,6 +1,6 @@
 {
  "id": "022-roman-first-images",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical: NASA released Roman Space Telescope's first images on Dec 7, 2026 (AGU); how-it-works explainer, space category, strong numbers (9 hours vs a month, 300 million stars).",
  "title": "This New Telescope Did a Month of Work in 9 Hours",
@@ -224,14 +224,14 @@
  "outro_text": "A MAP OF THE UNIVERSE",
  "next_videos": [
   {
-   "thumb": "../010-moon-vanishes/thumbnail.png",
-   "title": "What Happens to Earth If the Moon Disappears Tonight?",
-   "video_id": "Ygd50xnJtjY"
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
   },
   {
-   "thumb": "../008-apollo17/thumbnail.png",
-   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
-   "video_id": "VxcHjDQ636Q"
+   "thumb": "../003-geminids/thumbnail.png",
+   "title": "The Geminids Peak Soon (And They Come From a Rock)",
+   "video_id": "h2FC6GHnnPk"
   }
  ],
  "thumbnail": {
@@ -277,7 +277,10 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    8
+   ]
   },
   {
    "id": "s02",
@@ -297,12 +300,18 @@
     "rocket engines fire",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
+   ],
+   "bad_v": [
+    1,
+    3
    ]
   },
   {
@@ -349,7 +358,10 @@
     "stars space",
     "galaxy"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -375,7 +387,13 @@
     "night sky stars",
     "star forming nebula"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -424,7 +442,9 @@
     "spiral galaxy",
     "deep space galaxy"
    ],
-   "bad": [],
+   "bad": [
+    2
+   ],
    "sfx": [
     [
      "whoosh",
@@ -450,7 +470,11 @@
     "stars night sky",
     "galaxy rotating"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    5,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
@@ -476,7 +500,12 @@
     "galaxy stars",
     "data center servers"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
@@ -502,7 +531,11 @@
     "universe deep field",
     "space"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
@@ -528,7 +561,12 @@
     "exoplanet",
     "telescope mirror"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
@@ -554,7 +592,9 @@
     "stars night sky",
     "computer screen data"
    ],
-   "bad": [],
+   "bad": [
+    10
+   ],
    "sfx": [
     [
      "whoosh",
@@ -580,7 +620,9 @@
     "control room mission",
     "stars night sky"
    ],
-   "bad": [],
+   "bad": [
+    5
+   ],
    "sfx": [
     [
      "whoosh",

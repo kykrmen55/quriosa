@@ -219,5 +219,33 @@
    "sh3": "uc1dMM-OJ6o"
   },
   "why": "Evergreen what-if (format not used yet), high search interest, space/Earth category with real science; fills the queue after two topical episodes."
+ },
+ {
+  "episode": "022-roman-first-images",
+  "date": "2026-12-16",
+  "topic": "First images from NASA's Nancy Grace Roman Space Telescope: Carina and Orion nebulas, Fornax A, galactic core, Magellanic Cloud, coronagraph test",
+  "category": "space",
+  "format": "how-it-works",
+  "title": "This New Telescope Did a Month of Work in 9 Hours",
+  "video_ids": {
+   "main": "_HA-qfzXy4s",
+   "sh1": "z0wR9eaL70A"
+  },
+  "why": "Topical: NASA released Roman Space Telescope's first images on Dec 7, 2026 (AGU); how-it-works explainer, space category, strong numbers (9 hours vs a month, 300 million stars)."
+ },
+ {
+  "episode": "013-gobekli-tepe",
+  "date": "2026-12-16",
+  "topic": "Göbekli Tepe mystery: who built it, how, what for, why it was buried (Pre-Pottery Neolithic, Turkey)",
+  "category": "ancient history & lost civilizations",
+  "format": "mystery",
+  "title": "This 11,500-Year-Old Temple Still Has No Explanation",
+  "video_ids": {
+   "main": "sbWGtWYTLy0",
+   "sh1": "nOXJtdRh2M0",
+   "sh2": "-Hs-pAsPaWI",
+   "sh3": "7qMNGtBVKEY"
+  },
+  "why": "Evergreen history mystery (mystery format not used yet, violet style, ancient history category not used since 007); strong curiosity gap and verified facts from Wikipedia plus Smithsonian, National Geographic and Archaeology reporting."
  }
 ]
