@@ -1,0 +1,670 @@
+{
+ "id": "022-roman-first-images",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: NASA released Roman Space Telescope's first images on Dec 7, 2026 (AGU); how-it-works explainer, space category, strong numbers (9 hours vs a month, 300 million stars).",
+ "title": "This New Telescope Did a Month of Work in 9 Hours",
+ "title_options": [
+  "This New Telescope Did a Month of Work in 9 Hours",
+  "NASA's New Telescope Just Showed Its First Photos",
+  "300 Million Stars in One Photo: Roman's First Images"
+ ],
+ "topic": "First images from NASA's Nancy Grace Roman Space Telescope: Carina and Orion nebulas, Fornax A, galactic core, Magellanic Cloud, coronagraph test",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Nový teleskop za 9 hodin zvládl práci na měsíc",
+   "hook": "Nový vesmírný teleskop NASA Roman právě ukázal první snímky: mlhovinu nafotil za devět hodin místo měsíce a viděl 300 milionů hvězd. Podívejte se, co umí.",
+   "shorts": {
+    "sh1": "Za 9 hodin práce na měsíc",
+    "sh2": "300 milionů hvězd na jedné fotce",
+    "sh3": "Teleskop, který zhasne hvězdu"
+   }
+  },
+  "sk": {
+   "title": "Nový teleskop zvládol mesačnú prácu za 9 hodín",
+   "hook": "Nový vesmírny teleskop NASA Roman práve ukázal prvé snímky: hmlovinu nafotil za deväť hodín namiesto mesiaca a videl 300 miliónov hviezd.",
+   "shorts": {
+    "sh1": "Mesiac práce za 9 hodín",
+    "sh2": "300 miliónov hviezd na jednej fotke",
+    "sh3": "Teleskop, ktorý zhasne hviezdu"
+   }
+  },
+  "pl": {
+   "title": "Nowy teleskop zrobił miesiąc pracy w 9 godzin",
+   "hook": "Nowy kosmiczny teleskop NASA Roman pokazał pierwsze zdjęcia: mgławicę uchwycił w dziewięć godzin zamiast miesiąca i zobaczył 300 milionów gwiazd.",
+   "shorts": {
+    "sh1": "Miesiąc pracy w 9 godzin",
+    "sh2": "300 milionów gwiazd na jednym zdjęciu",
+    "sh3": "Teleskop, który gasi gwiazdy"
+   }
+  },
+  "de": {
+   "title": "Dieses Teleskop schafft einen Monat Arbeit in 9 Stunden",
+   "hook": "Das neue NASA-Weltraumteleskop Roman zeigt seine ersten Bilder: ein Nebel in neun Stunden statt einem Monat und 300 Millionen Sterne in einem Foto.",
+   "shorts": {
+    "sh1": "Ein Monat Arbeit in 9 Stunden",
+    "sh2": "300 Millionen Sterne auf einem Foto",
+    "sh3": "Das Teleskop, das Sterne ausknipst"
+   }
+  },
+  "fr": {
+   "title": "Ce télescope fait un mois de travail en 9 heures",
+   "hook": "Le nouveau télescope spatial Roman de la NASA dévoile ses premières images : une nébuleuse en neuf heures au lieu d'un mois, et 300 millions d'étoiles.",
+   "shorts": {
+    "sh1": "Un mois de travail en 9 heures",
+    "sh2": "300 millions d'étoiles sur une photo",
+    "sh3": "Le télescope qui éteint les étoiles"
+   }
+  },
+  "es": {
+   "title": "Este telescopio hace un mes de trabajo en 9 horas",
+   "hook": "El nuevo telescopio espacial Roman de la NASA muestra sus primeras imágenes: una nebulosa en nueve horas en vez de un mes y 300 millones de estrellas.",
+   "shorts": {
+    "sh1": "Un mes de trabajo en 9 horas",
+    "sh2": "300 millones de estrellas en una foto",
+    "sh3": "El telescopio que apaga estrellas"
+   }
+  },
+  "pt": {
+   "title": "Este telescópio faz um mês de trabalho em 9 horas",
+   "hook": "O novo telescópio espacial Roman da NASA mostrou as primeiras imagens: uma nebulosa em nove horas em vez de um mês e 300 milhões de estrelas.",
+   "shorts": {
+    "sh1": "Um mês de trabalho em 9 horas",
+    "sh2": "300 milhões de estrelas numa foto",
+    "sh3": "O telescópio que apaga estrelas"
+   }
+  },
+  "it": {
+   "title": "Questo telescopio fa un mese di lavoro in 9 ore",
+   "hook": "Il nuovo telescopio spaziale Roman della NASA mostra le prime immagini: una nebulosa in nove ore invece di un mese e 300 milioni di stelle.",
+   "shorts": {
+    "sh1": "Un mese di lavoro in 9 ore",
+    "sh2": "300 milioni di stelle in una foto",
+    "sh3": "Il telescopio che spegne le stelle"
+   }
+  },
+  "nl": {
+   "title": "Deze telescoop doet een maand werk in 9 uur",
+   "hook": "De nieuwe ruimtetelescoop Roman van NASA toont de eerste beelden: een nevel in negen uur in plaats van een maand en 300 miljoen sterren.",
+   "shorts": {
+    "sh1": "Een maand werk in 9 uur",
+    "sh2": "300 miljoen sterren op één foto",
+    "sh3": "De telescoop die sterren uitzet"
+   }
+  },
+  "sv": {
+   "title": "Teleskopet som gör en månads jobb på 9 timmar",
+   "hook": "NASA:s nya rymdteleskop Roman visar sina första bilder: en nebulosa på nio timmar i stället för en månad och 300 miljoner stjärnor.",
+   "shorts": {
+    "sh1": "En månads jobb på 9 timmar",
+    "sh2": "300 miljoner stjärnor på ett foto",
+    "sh3": "Teleskopet som släcker stjärnor"
+   }
+  },
+  "tr": {
+   "title": "Bu teleskop bir aylık işi 9 saatte yaptı",
+   "hook": "NASA'nın yeni uzay teleskobu Roman ilk görüntülerini paylaştı: bir ay yerine dokuz saatte bir bulutsu ve 300 milyon yıldız.",
+   "shorts": {
+    "sh1": "Bir aylık iş 9 saatte",
+    "sh2": "Tek fotoğrafta 300 milyon yıldız",
+    "sh3": "Yıldızları söndüren teleskop"
+   }
+  },
+  "ru": {
+   "title": "Этот телескоп сделал работу месяца за 9 часов",
+   "hook": "Новый космический телескоп NASA «Роман» показал первые снимки: туманность за девять часов вместо месяца и 300 миллионов звёзд.",
+   "shorts": {
+    "sh1": "Месяц работы за 9 часов",
+    "sh2": "300 миллионов звёзд на одном фото",
+    "sh3": "Телескоп, гасящий звёзды"
+   }
+  },
+  "uk": {
+   "title": "Цей телескоп виконав місяць роботи за 9 годин",
+   "hook": "Новий космічний телескоп NASA «Роман» показав перші знімки: туманність за дев'ять годин замість місяця і 300 мільйонів зірок.",
+   "shorts": {
+    "sh1": "Місяць роботи за 9 годин",
+    "sh2": "300 мільйонів зірок на одному фото",
+    "sh3": "Телескоп, що гасить зірки"
+   }
+  },
+  "ar": {
+   "title": "هذا التلسكوب أنجز عمل شهر في 9 ساعات",
+   "hook": "كشف تلسكوب ناسا الفضائي الجديد رومان عن أولى صوره: سديم في تسع ساعات بدل شهر، و300 مليون نجمة.",
+   "shorts": {
+    "sh1": "عمل شهر في 9 ساعات",
+    "sh2": "300 مليون نجمة في صورة واحدة",
+    "sh3": "التلسكوب الذي يطفئ النجوم"
+   }
+  },
+  "hi": {
+   "title": "इस टेलीस्कोप ने महीने भर का काम 9 घंटे में किया",
+   "hook": "नासा के नए रोमन स्पेस टेलीस्कोप की पहली तस्वीरें: महीने की जगह नौ घंटे में एक नेबुला और 30 करोड़ तारे।",
+   "shorts": {
+    "sh1": "महीने का काम 9 घंटे में",
+    "sh2": "एक फोटो में 30 करोड़ तारे",
+    "sh3": "तारे बुझाने वाला टेलीस्कोप"
+   }
+  },
+  "id": {
+   "title": "Teleskop ini kerja sebulan hanya dalam 9 jam",
+   "hook": "Teleskop luar angkasa baru NASA, Roman, merilis gambar pertamanya: satu nebula dalam sembilan jam, bukan sebulan, dan 300 juta bintang.",
+   "shorts": {
+    "sh1": "Kerja sebulan dalam 9 jam",
+    "sh2": "300 juta bintang dalam satu foto",
+    "sh3": "Teleskop yang memadamkan bintang"
+   }
+  },
+  "ja": {
+   "title": "この望遠鏡は1か月分の仕事を9時間で終えた",
+   "hook": "NASAの新型宇宙望遠鏡ローマンが初画像を公開。星雲を1か月ではなく9時間で撮影し、3億個の星を捉えました。",
+   "shorts": {
+    "sh1": "1か月分の仕事が9時間で",
+    "sh2": "1枚に3億個の星",
+    "sh3": "星を消す望遠鏡"
+   }
+  },
+  "ko": {
+   "title": "이 망원경은 한 달 치 일을 9시간에 끝냈다",
+   "hook": "NASA의 새 우주망원경 로만이 첫 영상을 공개했습니다. 한 달 대신 9시간 만에 성운을, 3억 개의 별을 담았습니다.",
+   "shorts": {
+    "sh1": "한 달 일이 9시간 만에",
+    "sh2": "사진 한 장에 별 3억 개",
+    "sh3": "별을 지우는 망원경"
+   }
+  },
+  "vi": {
+   "title": "Kính thiên văn này làm việc một tháng trong 9 giờ",
+   "hook": "Kính viễn vọng Roman mới của NASA công bố ảnh đầu tiên: một tinh vân trong chín giờ thay vì một tháng và 300 triệu ngôi sao.",
+   "shorts": {
+    "sh1": "Việc một tháng xong trong 9 giờ",
+    "sh2": "300 triệu ngôi sao trong một ảnh",
+    "sh3": "Kính thiên văn tắt được ngôi sao"
+   }
+  },
+  "th": {
+   "title": "กล้องโทรทรรศน์นี้ทำงานหนึ่งเดือนใน 9 ชั่วโมง",
+   "hook": "กล้องอวกาศโรมันของ NASA เปิดภาพแรก: เนบิวลาใน 9 ชั่วโมงแทนหนึ่งเดือน และดาว 300 ล้านดวง",
+   "shorts": {
+    "sh1": "งานหนึ่งเดือนเสร็จใน 9 ชั่วโมง",
+    "sh2": "ดาว 300 ล้านดวงในภาพเดียว",
+    "sh3": "กล้องที่ดับแสงดาวได้"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "NASA's new Roman Space Telescope just released its first images: a nebula mapped in nine hours instead of a month, 300 million stars in one mosaic, and a test that switched off a star's light. Here is how it works and why it matters.",
+  "tags": [
+   "Roman Space Telescope",
+   "NASA",
+   "space telescope",
+   "Carina Nebula",
+   "Orion Nebula",
+   "Milky Way",
+   "Hubble",
+   "exoplanets",
+   "space facts"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   },
+   {
+    "label": "Space atlas book",
+    "q": "astronomy atlas book"
+   }
+  ]
+ },
+ "format": "how-it-works",
+ "style": "classic",
+ "grade": "space",
+ "outro_text": "A MAP OF THE UNIVERSE",
+ "next_videos": [
+  {
+   "thumb": "../010-moon-vanishes/thumbnail.png",
+   "title": "What Happens to Earth If the Moon Disappears Tonight?",
+   "video_id": "Ygd50xnJtjY"
+  },
+  {
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s04/01.jpg",
+  "headline": "9 HOURS NOT A MONTH",
+  "highlight": "9 HOURS",
+  "badge": "NEW",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+  "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+  "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/",
+  "https://science.nasa.gov/mission/roman-space-telescope/",
+  "https://www.cbsnews.com/news/nasa-first-images-roman-space-telescope/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A telescope just photographed an entire nebula in nine hours. Older telescopes would have needed more than a month. By the end of this video you'll know how this new eye in space works, what it just saw, and the one test that could someday reveal a second Earth. Welcome to the first pictures from the Roman Space Telescope.",
+   "queries": [
+    "Carina Nebula",
+    "Nancy Grace Roman Space Telescope",
+    "Roman Space Telescope"
+   ],
+   "vqueries": [
+    "nebula space",
+    "telescope observatory",
+    "rocket launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "A million miles away",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On August thirtieth, a Falcon Heavy rocket lifted off from Florida. Its twenty-seven engines pushed with more than five million pounds of thrust. Why does that matter? Because the payload was a telescope that had once been nearly cancelled. It flew eight months ahead of schedule. Then it traveled for about three months to a spot called L2, roughly one million miles from Earth, always keeping the Sun behind it. Think of it as parking a telescope four times farther away than the Moon, in a place where nothing blocks its view. That is where the pictures you are about to see were taken. Out there it is cold, dark and quiet, which is exactly what an infrared telescope needs, because heat from its own body would blur the view.",
+   "queries": [
+    "Falcon Heavy",
+    "Kennedy Space Center Launch Complex 39A",
+    "Falcon Heavy launch",
+    "Roman Space Telescope"
+   ],
+   "vqueries": [
+    "rocket launch night",
+    "rocket engines fire",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "chapter": "What makes it special",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what is this machine, exactly? It is named after Nancy Grace Roman, NASA's first chief astronomer, often called the mother of the Hubble Space Telescope. And here is the part that sounds like a typo. Its field of view is at least one hundred times larger than Hubble's. Hubble is like looking at the sky through a drinking straw. Roman is like stepping back and seeing the whole room at once, in the same sharp detail. It sees infrared light, which slips through clouds of dust that block ordinary cameras. Now, how fast is that in real life?",
+   "queries": [
+    "Nancy Grace Roman",
+    "Hubble Space Telescope",
+    "Infrared telescope",
+    "Roman Space Telescope"
+   ],
+   "vqueries": [
+    "telescope",
+    "hubble telescope",
+    "galaxy space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "chapter": "Test one: the Carina Nebula",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The first test was a nebula called Carina. NASA says Roman covered about nineteen thousand square light-years of it in a single mosaic that holds a billion pixels. It took nine hours. Previous telescopes would have needed more than a month. Let's do the math. A month is about seven hundred twenty hours. Nine into seven hundred twenty is eighty. So this is at least eighty times faster, and the real gap may be larger, because NASA only says more than a month. Why does speed matter? Because the sky is huge, and time on a telescope is the scarcest thing in astronomy.",
+   "queries": [
+    "Carina Nebula",
+    "Carina Nebula Complex",
+    "Nebula infrared",
+    "Eta Carinae"
+   ],
+   "vqueries": [
+    "nebula",
+    "stars space",
+    "galaxy"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "chapter": "Test two: the Orion Nebula",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Test two was a nebula you can find with your own eyes. Orion's sword, about fifteen hundred light-years away, has been photographed since eighteen eighty. That is almost a hundred and fifty years of pictures. And Roman still found something new. It stitched eight fields of view together in ten hours, where older telescopes needed up to a few weeks. Zoom in on that image, and you can see disks of gas and dust around very young stars, the kind of disks that may turn into planets. So what happens when you do the same thing to a whole galaxy?",
+   "queries": [
+    "Orion Nebula",
+    "Orion Nebula Hubble",
+    "Protoplanetary disk",
+    "Orion constellation"
+   ],
+   "vqueries": [
+    "orion nebula",
+    "night sky stars",
+    "star forming nebula"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "chapter": "SUBSCRIBE",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this telescope is blowing your mind, subscribe. There is a new fact-packed video here every single day. And the next test is about two galaxies that crashed.",
+   "queries": [
+    "Subscribe button"
+   ],
+   "vqueries": [
+    "galaxy space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s07",
+   "chapter": "Test three: a galactic crash",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The third picture shows Fornax A, a galaxy about sixty-five million light-years away. Its shape is a mess, because it swallowed smaller galaxies, with a merger history that goes back about three billion years. NASA says Roman captured the whole scene in one frame in nine hours. Other telescopes would need more than a hundred images and over a month. A hundred pictures glued together always have seams. One picture does not. So what looks like a crash scene from far away becomes a clean photograph, with faint trails of stars from the collision still visible.",
+   "queries": [
+    "Fornax A",
+    "NGC 1316",
+    "Galaxy merger",
+    "Galaxy collision"
+   ],
+   "vqueries": [
+    "galaxy collision",
+    "spiral galaxy",
+    "deep space galaxy"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "chapter": "Test four: the Milky Way core",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the crowded one. Roman pointed at the center of our own galaxy. It took twenty-eight fields of view and stitched them into a mosaic that holds three hundred million stars. Three hundred million. If you tried to count them one per second, without sleeping, it would take almost ten years. And this is only one small patch of the sky. Why is the center so hard for other telescopes? Because stars are packed so tightly and dust is so thick that most cameras see only a blur. Infrared and sharp pixels change that.",
+   "queries": [
+    "Galactic Center",
+    "Milky Way core",
+    "Sagittarius A",
+    "Milky Way center infrared"
+   ],
+   "vqueries": [
+    "milky way",
+    "stars night sky",
+    "galaxy rotating"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "chapter": "Test five: a galaxy next door",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Next is the Large Magellanic Cloud, a small neighbor galaxy, about a tenth the size of the Milky Way. Roman looked at its core for about twenty-eight hours using all eight of its filters. The result is two and a half terabytes of data and between ten and fifteen million stars. That sounds huge. But here's the thing: it is just one test target. And the data keeps coming. Roman sends home about one point four terabytes every single day. Do the math. That is more than five hundred terabytes in a year, from one telescope.",
+   "queries": [
+    "Large Magellanic Cloud",
+    "Magellanic Clouds",
+    "Small Magellanic Cloud",
+    "Star cluster"
+   ],
+   "vqueries": [
+    "magellanic cloud",
+    "galaxy stars",
+    "data center servers"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "chapter": "The cluster test",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The sixth picture goes far away. A galaxy cluster called Abell thirty-one twenty-eight, about eight hundred million light-years away. It has a few hundred member galaxies, and behind it sit hundreds of thousands more. It is the only first image that also includes spectra, which is a way to split light into colors and learn what things are made of and how fast they are moving. Why does this matter? Because mapping where galaxies sit, and how they move, is how astronomers study dark energy, the mystery pushing the universe to expand faster.",
+   "queries": [
+    "Abell 3128",
+    "Galaxy cluster",
+    "Galaxy cluster Hubble",
+    "Dark energy"
+   ],
+   "vqueries": [
+    "galaxy cluster",
+    "universe deep field",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "chapter": "The star that vanished",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is my favorite test, and it has no pretty picture. It is a movie. Roman carries a second instrument, a coronagraph, built and managed by NASA's Jet Propulsion Laboratory. Its job is to cancel out the light of a star, so that faint planets next to it can show up. In the test, it pointed at a star about one hundred thirteen light-years away. And it canceled the starlight. Why is that so hard? Because a star can be billions of times brighter than a planet beside it, like trying to see a firefly next to a stadium floodlight.",
+   "queries": [
+    "Coronagraph",
+    "Exoplanet direct imaging",
+    "Star light",
+    "Beta Carinae"
+   ],
+   "vqueries": [
+    "star bright",
+    "exoplanet",
+    "telescope mirror"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "chapter": "How a mosaic is built",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How do you make a picture a billion pixels wide? You don't take one photo. Roman takes many overlapping frames, each one already wide, and software stitches them into a single image. Because each frame covers so much sky, you need far fewer of them. That is the secret behind the speed. Think of painting a wall with a tiny brush versus a roller. Both make the same wall, but one finishes before lunch. And the largest image in this release holds more than ten billion pixels, so big that you could zoom in again and again and keep finding new detail. What would you look at first?",
+   "queries": [
+    "Mosaic image stitching",
+    "Carina Nebula",
+    "Orion Nebula",
+    "Roman Space Telescope"
+   ],
+   "vqueries": [
+    "nebula space",
+    "stars night sky",
+    "computer screen data"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s13",
+   "chapter": "Why it matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what does all this mean for you? First, it means space pictures are about to get cheaper in time, not just in money. Where an old telescope needed weeks to map a region, Roman needs hours, so astronomers can survey far more sky. Second, full science operations are expected to begin by January first, twenty twenty-seven. Third, the honest open question: nobody knows yet what the surveys will find. The coronagraph was a technology test, and it worked, but finding and photographing a real planet is a later step. Scientists still disagree on how many Earth-like worlds are out there.",
+   "queries": [
+    "Roman Space Telescope",
+    "Galaxy survey",
+    "Exoplanet",
+    "Dark energy survey"
+   ],
+   "vqueries": [
+    "scientist telescope",
+    "control room mission",
+    "stars night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the payoff. A telescope that was nearly cancelled launched early, parked itself a million miles away, and in its first months it photographed a nebula in nine hours, a galaxy crash in one frame, and three hundred million stars at the heart of our galaxy. Every one of those pictures is a map, not just a wallpaper, and astronomers will mine them for years, looking for dying stars, hidden planets and the faint fingerprints of dark energy. Remember the Moon, only a quarter of a million miles away? We already left footprints there. If you want to go even further, watch this one next.",
+   "queries": [
+    "Roman Space Telescope",
+    "Carina Nebula",
+    "Orion Nebula",
+    "Milky Way"
+   ],
+   "vqueries": [
+    "nebula space",
+    "galaxy space",
+    "stars night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Month of Work in Nine Hours",
+   "text": "This telescope did a month of work in nine hours. NASA's new Roman Space Telescope photographed a huge piece of the Carina Nebula in a single mosaic with a billion pixels. Older telescopes would have needed more than a month. That's at least eighty times faster. And Roman's view is at least one hundred times wider than Hubble's. Time on a telescope is the scarcest thing in astronomy, and this telescope did a month of work in nine hours",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "desc_line": "NASA's Roman telescope mapped part of the Carina Nebula in 9 hours; older telescopes needed over a month.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Three Hundred Million Stars, One Photo",
+   "text": "Three hundred million stars are in this one photo. It shows the center of our own galaxy, and NASA's Roman telescope built it from twenty-eight fields of view. Count one star a second and you'd need almost ten years. Other cameras see a blur there, because dust and crowding hide the stars. Roman sees through it with infrared light. And it's only a small patch, because there are three hundred million stars in this one photo",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Roman's mosaic of the Milky Way's core holds about 300 million stars.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#milkyway",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The Telescope That Deletes Stars",
+   "text": "This telescope can switch off a star. Roman's coronagraph canceled the light of a star about one hundred thirteen light-years away in a test. Why? A star can be billions of times brighter than a planet next to it. It's like spotting a firefly beside a stadium floodlight. Hide the star and the planet might finally show. It's a test, not a discovery yet, but this telescope can switch off a star",
+   "source_segs": [
+    "s11"
+   ],
+   "music": "Dreamer.mp3",
+   "desc_line": "Roman's coronagraph canceled a star's light in a test, a step toward photographing planets.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#exoplanets",
+    "#facts"
+   ]
+  }
+ ]
+}

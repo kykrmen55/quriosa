@@ -1,19 +1,19 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "days": 28,
  "channel": {
-  "viewCount": "11985",
+  "viewCount": "12358",
   "subscriberCount": "12",
   "hiddenSubscriberCount": false,
-  "videoCount": "40"
+  "videoCount": "48"
  },
  "videos": [
   {
    "video": "_srqfGJs84I",
-   "views": 1397,
-   "estimatedMinutesWatched": 312,
+   "views": 1409,
+   "estimatedMinutesWatched": 316,
    "averageViewDuration": 23,
-   "averageViewPercentage": 59.01,
+   "averageViewPercentage": 59.099999999999994,
    "subscribersGained": 1,
    "likes": 15,
    "shares": 0,
@@ -21,14 +21,29 @@
    "privacy": "public",
    "published": "2026-12-09T11:00:36Z",
    "duration": "PT39S",
-   "total_views": 1409
+   "total_views": 1408
+  },
+  {
+   "video": "u5NeCjJtCXI",
+   "views": 1361,
+   "estimatedMinutesWatched": 290,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 105.06,
+   "subscribersGained": 0,
+   "likes": 7,
+   "shares": 0,
+   "title": "Sponge Divers Found a 2,000-Year-Old Machine #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T20:00:39Z",
+   "duration": "PT22S",
+   "total_views": 1479
   },
   {
    "video": "O9qx0-cp_cE",
    "views": 1250,
    "estimatedMinutesWatched": 398,
    "averageViewDuration": 32,
-   "averageViewPercentage": 87.29,
+   "averageViewPercentage": 87.31,
    "subscribersGained": 3,
    "likes": 25,
    "shares": 1,
@@ -55,10 +70,10 @@
   },
   {
    "video": "7U3FrHte9Tc",
-   "views": 928,
-   "estimatedMinutesWatched": 100,
+   "views": 985,
+   "estimatedMinutesWatched": 108,
    "averageViewDuration": 14,
-   "averageViewPercentage": 58.60999999999999,
+   "averageViewPercentage": 58.71999999999999,
    "subscribersGained": 1,
    "likes": 5,
    "shares": 0,
@@ -66,29 +81,29 @@
    "privacy": "public",
    "published": "2026-12-13T02:00:00Z",
    "duration": "PT25S",
-   "total_views": 965
+   "total_views": 964
   },
   {
    "video": "hM3qrDdJ9PA",
-   "views": 849,
-   "estimatedMinutesWatched": 89,
+   "views": 979,
+   "estimatedMinutesWatched": 105,
    "averageViewDuration": 13,
-   "averageViewPercentage": 50.83,
+   "averageViewPercentage": 51,
    "subscribersGained": 0,
-   "likes": 20,
+   "likes": 24,
    "shares": 0,
    "title": "The Shortest Day Is Not the Earliest Sunset #shorts",
    "privacy": "public",
    "published": "2026-12-13T00:00:16Z",
    "duration": "PT27S",
-   "total_views": 998
+   "total_views": 996
   },
   {
    "video": "EpY-YBuMs2c",
-   "views": 690,
-   "estimatedMinutesWatched": 94,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 66.49,
+   "views": 708,
+   "estimatedMinutesWatched": 97,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 66.86,
    "subscribersGained": 0,
    "likes": 5,
    "shares": 0,
@@ -115,7 +130,7 @@
   },
   {
    "video": "3fcuBH7sFvY",
-   "views": 620,
+   "views": 621,
    "estimatedMinutesWatched": 67,
    "averageViewDuration": 15,
    "averageViewPercentage": 68.32,
@@ -129,9 +144,54 @@
    "total_views": 621
   },
   {
+   "video": "hPBcMT5wR1c",
+   "views": 459,
+   "estimatedMinutesWatched": 90,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 88.57,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "They Found Tiny Fossils Six Kilometers Underground #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T17:00:20Z",
+   "duration": "PT25S",
+   "total_views": 505
+  },
+  {
+   "video": "4rUG_OwKAmQ",
+   "views": 447,
+   "estimatedMinutesWatched": 56,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 62.75999999999999,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Nothing This Complex Appeared for 1,000 Years #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T03:00:11Z",
+   "duration": "PT25S",
+   "total_views": 452
+  },
+  {
+   "video": "wfiGfz6rBB4",
+   "views": 364,
+   "estimatedMinutesWatched": 37,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 44.98,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "This Ancient Machine Predicted Eclipses #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T23:00:10Z",
+   "duration": "PT27S",
+   "total_views": 692
+  },
+  {
    "video": "BFtbFrSzBQM",
-   "views": 320,
-   "estimatedMinutesWatched": 34,
+   "views": 319,
+   "estimatedMinutesWatched": 33,
    "averageViewDuration": 15,
    "averageViewPercentage": 58.709999999999994,
    "subscribersGained": 0,
@@ -160,12 +220,12 @@
   },
   {
    "video": "T2wLjshQMig",
-   "views": 72,
-   "estimatedMinutesWatched": 8,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 58.48,
+   "views": 120,
+   "estimatedMinutesWatched": 14,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 55.059999999999995,
    "subscribersGained": 0,
-   "likes": 1,
+   "likes": 2,
    "shares": 0,
    "title": "Earth Is Closest to the Sun in Winter #shorts",
    "privacy": "public",
@@ -175,10 +235,10 @@
   },
   {
    "video": "w7QbOZwYtxw",
-   "views": 46,
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 65.59,
+   "views": 73,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 78.86,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 0,
@@ -186,7 +246,37 @@
    "privacy": "public",
    "published": "2026-12-12T18:00:42Z",
    "duration": "PT25S",
-   "total_views": 73
+   "total_views": 74
+  },
+  {
+   "video": "HKBsIh9hTio",
+   "views": 54,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 67.42,
+   "subscribersGained": 1,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Rock at the Bottom Was Far Hotter Than Expected #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T15:00:19Z",
+   "duration": "PT25S",
+   "total_views": 56
+  },
+  {
+   "video": "oSbJQUe5ifs",
+   "views": 17,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 60.78,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "The Deepest Hole Ever Dug Is Nine Inches Wide #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T12:00:26Z",
+   "duration": "PT22S",
+   "total_views": 18
   },
   {
    "video": "Ut7dVQDi16I",
@@ -205,10 +295,10 @@
   },
   {
    "video": "Xo7JoJDZoUc",
-   "views": 8,
+   "views": 9,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 8,
-   "averageViewPercentage": 37.4,
+   "averageViewPercentage": 36.01,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -220,10 +310,10 @@
   },
   {
    "video": "JYzb9cdZnIk",
-   "views": 6,
+   "views": 8,
    "estimatedMinutesWatched": 1,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 2.24,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 2.01,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -286,12 +376,7 @@
    "averageViewPercentage": 33.56,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0,
-   "title": "Earth Was Less Than One Pixel in This Photo #shorts",
-   "privacy": "public",
-   "published": "2026-12-09T17:00:12Z",
-   "duration": "PT34S",
-   "total_views": 4
+   "shares": 0
   },
   {
    "video": "VMtvPvzwagE",
@@ -369,34 +454,132 @@
    "total_views": 1
   },
   {
-   "video": "HKBsIh9hTio",
-   "views": 0,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Rock at the Bottom Was Far Hotter Than Expected #shorts",
+   "video": "MDGKwZ7TSPs",
+   "title": "Gold Was Born in Dead Stars #shorts",
    "privacy": "public",
-   "published": "2026-12-13T15:00:19Z",
-   "duration": "PT25S",
-   "total_views": 56
+   "published": "2026-12-16T03:00:06Z",
+   "duration": "PT27S",
+   "total_views": 20
   },
   {
-   "video": "hPBcMT5wR1c",
-   "views": 0,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "They Found Tiny Fossils Six Kilometers Underground #shorts",
+   "video": "e5KBq9VQzQU",
+   "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
    "privacy": "public",
-   "published": "2026-12-13T17:00:20Z",
+   "published": "2026-12-16T01:00:01Z",
+   "duration": "PT28S",
+   "total_views": 20
+  },
+  {
+   "video": "weXqT7mTq8U",
+   "title": "What If All the Gold Ever Mined Were in One Place?",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:04Z",
+   "duration": "PT8M14S",
+   "total_views": 0
+  },
+  {
+   "video": "BgSCTpPJN8M",
+   "title": "All Gold Ever Mined Fits One Cube #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T21:00:11Z",
+   "duration": "PT23S",
+   "total_views": 82
+  },
+  {
+   "video": "FLhqrc_yMmI",
+   "title": "A Piece of the First Airplane Is on Mars #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T19:00:35Z",
+   "duration": "PT32S",
+   "total_views": 8
+  },
+  {
+   "video": "vgd9szoXQbw",
+   "title": "The First Airplane Flight Was Shorter Than a 747's Wingspan",
+   "privacy": "public",
+   "published": "2026-12-15T17:00:31Z",
+   "duration": "PT8M28S",
+   "total_views": 0
+  },
+  {
+   "video": "uc1dMM-OJ6o",
+   "title": "Corals Spawn by Moonlight #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T14:33:29Z",
    "duration": "PT25S",
-   "total_views": 505
+   "total_views": 0
+  },
+  {
+   "video": "NDr1dBb0eUo",
+   "title": "If the Moon Vanished, Tides Would Shrink #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T14:33:26Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "bO55uO986bQ",
+   "title": "The Moon Is Escaping Earth #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T14:33:23Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "Ygd50xnJtjY",
+   "title": "What Happens to Earth If the Moon Disappears Tonight?",
+   "privacy": "private",
+   "published": "2026-12-15T14:32:59Z",
+   "duration": "PT8M17S",
+   "total_views": 0
+  },
+  {
+   "video": "Li7kdpV7stM",
+   "title": "A Coin Toss Decided Who Flew First #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T14:00:26Z",
+   "duration": "PT26S",
+   "total_views": 4
+  },
+  {
+   "video": "KCkZvoqsbM4",
+   "title": "Antarctica's Ice Grows Seven Times Bigger #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T12:50:42Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "l9Ym0KPCY24",
+   "title": "Polar Bears and Penguins Never Meet #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T12:50:40Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "dKp_71Tjg6o",
+   "title": "The Coldest Place Ever Measured #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T12:50:37Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "UuANbQbX_cI",
+   "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
+   "privacy": "private",
+   "published": "2026-12-15T12:50:12Z",
+   "duration": "PT9M46S",
+   "total_views": 0
+  },
+  {
+   "video": "WABwwOcEyU8",
+   "title": "The First Flight Was Shorter Than a 747's Wings #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T12:00:21Z",
+   "duration": "PT30S",
+   "total_views": 6
   },
   {
    "video": "VV1emOmbd3k",
@@ -404,7 +587,7 @@
    "privacy": "public",
    "published": "2026-12-15T02:00:19Z",
    "duration": "PT26S",
-   "total_views": 68
+   "total_views": 66
   },
   {
    "video": "F0keFryf1zo",
@@ -412,7 +595,7 @@
    "privacy": "public",
    "published": "2026-12-15T00:00:08Z",
    "duration": "PT26S",
-   "total_views": 25
+   "total_views": 29
   },
   {
    "video": "cH4zPHKwUB4",
@@ -436,7 +619,7 @@
    "privacy": "public",
    "published": "2026-12-14T18:00:19Z",
    "duration": "PT25S",
-   "total_views": 80
+   "total_views": 87
   },
   {
    "video": "DjWhh2xefwI",
@@ -452,39 +635,7 @@
    "privacy": "public",
    "published": "2026-12-14T15:00:12Z",
    "duration": "PT28S",
-   "total_views": 159
-  },
-  {
-   "video": "MDGKwZ7TSPs",
-   "title": "Gold Was Born in Dead Stars #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T13:25:43Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "e5KBq9VQzQU",
-   "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T13:25:41Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "BgSCTpPJN8M",
-   "title": "All Gold Ever Mined Fits One Cube #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T13:25:38Z",
-   "duration": "PT23S",
-   "total_views": 1
-  },
-  {
-   "video": "weXqT7mTq8U",
-   "title": "What If All the Gold Ever Mined Were in One Place?",
-   "privacy": "private",
-   "published": "2026-12-14T13:25:25Z",
-   "duration": "PT8M14S",
-   "total_views": 0
+   "total_views": 161
   },
   {
    "video": "WRV6w9cR4K8",
@@ -492,47 +643,7 @@
    "privacy": "public",
    "published": "2026-12-14T13:00:31Z",
    "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "FLhqrc_yMmI",
-   "title": "A Piece of the First Airplane Is on Mars #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T12:25:02Z",
-   "duration": "PT32S",
-   "total_views": 0
-  },
-  {
-   "video": "Li7kdpV7stM",
-   "title": "A Coin Toss Decided Who Flew First #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T12:24:59Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "WABwwOcEyU8",
-   "title": "The First Flight Was Shorter Than a 747's Wings #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T12:24:57Z",
-   "duration": "PT30S",
-   "total_views": 0
-  },
-  {
-   "video": "vgd9szoXQbw",
-   "title": "The First Airplane Flight Was Shorter Than a 747's Wingspan",
-   "privacy": "private",
-   "published": "2026-12-14T12:24:45Z",
-   "duration": "PT8M28S",
-   "total_views": 0
-  },
-  {
-   "video": "4rUG_OwKAmQ",
-   "title": "Nothing This Complex Appeared for 1,000 Years #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T03:00:11Z",
-   "duration": "PT25S",
-   "total_views": 452
+   "total_views": 2
   },
   {
    "video": "NwTzPIkgpR4",
@@ -543,36 +654,12 @@
    "total_views": 0
   },
   {
-   "video": "wfiGfz6rBB4",
-   "title": "This Ancient Machine Predicted Eclipses #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T23:00:10Z",
-   "duration": "PT27S",
-   "total_views": 673
-  },
-  {
-   "video": "u5NeCjJtCXI",
-   "title": "Sponge Divers Found a 2,000-Year-Old Machine #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T20:00:39Z",
-   "duration": "PT22S",
-   "total_views": 1471
-  },
-  {
    "video": "4dyZY5njCy4",
    "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
    "privacy": "public",
    "published": "2026-12-13T18:00:06Z",
    "duration": "PT10M23S",
    "total_views": 0
-  },
-  {
-   "video": "oSbJQUe5ifs",
-   "title": "The Deepest Hole Ever Dug Is Nine Inches Wide #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T12:00:26Z",
-   "duration": "PT22S",
-   "total_views": 18
   }
  ]
 }
