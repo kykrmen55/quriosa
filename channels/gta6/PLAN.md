@@ -1,7 +1,7 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **st 16. 12. 16:00** – 5 GTA 6 Headlines: Confirmed, Reported or Guess?
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **st 16. 12. 22:00** – Leonida vs Real Florida: Where Did the Rest of the State Go?
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -31,3 +31,7 @@ Připravených scénářů ve frontě: **3**
 | čt 17. 12. 16:00 | Short | No GTA 6 Patch Added New Content | https://youtu.be/Wcso95lXZPA |
 | čt 17. 12. 18:00 | Short | Rockstar's GTA 6 Patch Notes Skip Things | https://youtu.be/30LBVMTh8Sc |
 | čt 17. 12. 19:00 | Video | Every GTA 6 Patch So Far: What Rockstar Actually Fixed | https://youtu.be/VUVrCkYHX7o |
+| čt 17. 12. 21:00 | Short | A Portal to Tommy Vercetti's Era | https://youtu.be/QEhuFZ3HlTQ |
+| pá 18. 12. 00:00 | Short | Bigfoot Lives in Leonida | https://youtu.be/MGWm8gMBbwY |
+| pá 18. 12. 01:00 | Video | GTA 6 Easter Eggs: 7 Secrets Players Found (Real or Rumor?) | https://youtu.be/oSvIwGoGn7c |
+| pá 18. 12. 04:00 | Short | A Nest on the Tallest Tower | https://youtu.be/mrSpOKWEYmg |
