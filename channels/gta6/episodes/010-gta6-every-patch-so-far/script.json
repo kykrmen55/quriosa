@@ -1,6 +1,6 @@
 {
  "id": "010-gta6-every-patch-so-far",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Dec 2026: three post-launch patches in 19 days (Nov 23, Nov 30, Dec 8) and conflicting version numbers/fix counts make 'GTA 6 patch notes' a top search; a sorted timeline with the gaps worked out adds own value",
  "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
@@ -225,9 +225,9 @@
  "outro_text": "UPDATE AND RESTART",
  "next_videos": [
   {
-   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
-   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
-   "video_id": "w357OUKYObA"
+   "thumb": "../006-gta6-pc-confirmed-vs-fake/thumbnail.png",
+   "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
+   "video_id": "cpnGQo8cVvU"
   },
   {
    "thumb": "../008-gta6-headlines-confirmed-vs-reported/thumbnail.png",

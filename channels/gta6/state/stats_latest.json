@@ -1,13 +1,73 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "days": 28,
  "channel": {
-  "viewCount": "1843",
+  "viewCount": "2346",
   "subscriberCount": "3",
   "hiddenSubscriberCount": false,
-  "videoCount": "6"
+  "videoCount": "14"
  },
  "videos": [
+  {
+   "video": "dJOKHb9QG5A",
+   "views": 1074,
+   "estimatedMinutesWatched": 142,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 50.35000000000001,
+   "subscribersGained": 2,
+   "likes": 17,
+   "shares": 0,
+   "title": "GTA 6 Earned $43,000+ Every Second #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T12:00:18Z",
+   "duration": "PT28S",
+   "total_views": 1069
+  },
+  {
+   "video": "YVV-lAEhZLQ",
+   "views": 630,
+   "estimatedMinutesWatched": 44,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 42.3,
+   "subscribersGained": 1,
+   "likes": 12,
+   "shares": 0,
+   "title": "GTA 6 Swept The Game Awards #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T15:00:28Z",
+   "duration": "PT26S",
+   "total_views": 636
+  },
+  {
+   "video": "lW6wAoGdYCc",
+   "views": 130,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 45.08,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The 53 Million Number Nobody Confirmed #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T17:00:16Z",
+   "duration": "PT27S",
+   "total_views": 133
+  },
+  {
+   "video": "XjVjJQCjwtM",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 2.73,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "privacy": "public",
+   "published": "2026-12-14T00:00:21Z",
+   "duration": "PT8M49S",
+   "total_views": 11
+  },
   {
    "video": "MJu3RVqQxJk",
    "views": 2,
@@ -71,74 +131,130 @@
   {
    "video": "_SaLco7hEJ4",
    "title": "No GTA 6 PC Download Is Real #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T13:20:19Z",
+   "privacy": "public",
+   "published": "2026-12-16T03:00:22Z",
    "duration": "PT28S",
-   "total_views": 0
+   "total_views": 4
   },
   {
    "video": "uT_Q9hn-mvo",
    "title": "A 72 MB Game That Was 796 KB #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T13:20:18Z",
+   "privacy": "public",
+   "published": "2026-12-16T01:00:15Z",
    "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "DcGw3ck_dVk",
-   "title": "Take-Two Never Announced a PC Version #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T13:20:16Z",
-   "duration": "PT28S",
-   "total_views": 0
+   "total_views": 1235
   },
   {
    "video": "cpnGQo8cVvU",
    "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
-   "privacy": "private",
-   "published": "2026-12-14T13:20:07Z",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:02Z",
    "duration": "PT8M59S",
-   "total_views": 0
+   "total_views": 2
+  },
+  {
+   "video": "DcGw3ck_dVk",
+   "title": "Take-Two Never Announced a PC Version #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T21:00:04Z",
+   "duration": "PT28S",
+   "total_views": 172
   },
   {
    "video": "XW5otf2zu78",
    "title": "Escape The Cops In Four Moves #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T12:28:37Z",
+   "privacy": "public",
+   "published": "2026-12-15T19:00:32Z",
    "duration": "PT19S",
-   "total_views": 0
+   "total_views": 250
+  },
+  {
+   "video": "K1s7NJhE5AU",
+   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
+   "privacy": "public",
+   "published": "2026-12-15T17:00:31Z",
+   "duration": "PT8M8S",
+   "total_views": 5
   },
   {
    "video": "A7dFJYFIKZs",
    "title": "Why Red Stars Are A Trap #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T12:28:35Z",
+   "privacy": "public",
+   "published": "2026-12-15T14:00:07Z",
    "duration": "PT20S",
+   "total_views": 227
+  },
+  {
+   "video": "EHNMM__shLw",
+   "title": "GTA 6 Online: Fact vs Report #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T12:59:45Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "_W03gY1uFJE",
+   "title": "Xbox Banned Players For an Achievement #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T12:59:43Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "KoLiS3LQlU4",
+   "title": "Grassrivers Is Really The Everglades #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T12:59:36Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "HA0V7J8-9KU",
+   "title": "Rockstar Put A Mountain In Florida #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T12:59:34Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "RnW_o4nnlEA",
+   "title": "Leonida Is Tiny Compared To Florida #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T12:59:33Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "SxmdEt6LoDQ",
+   "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
+   "privacy": "private",
+   "published": "2026-12-15T12:59:22Z",
+   "duration": "PT8M38S",
+   "total_views": 0
+  },
+  {
+   "video": "y_0_ctWoSnQ",
+   "title": "GTA 6 Critics Say 99, Users Say 6 #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T12:10:27Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "n1P4j6qZiXM",
+   "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
+   "privacy": "private",
+   "published": "2026-12-15T12:10:16Z",
+   "duration": "PT8M56S",
    "total_views": 0
   },
   {
    "video": "h7puvstskKI",
    "title": "The Police Keep a File On You #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T12:28:34Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "K1s7NJhE5AU",
-   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
-   "privacy": "private",
-   "published": "2026-12-14T12:28:24Z",
-   "duration": "PT8M8S",
-   "total_views": 0
-  },
-  {
-   "video": "XjVjJQCjwtM",
-   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
    "privacy": "public",
-   "published": "2026-12-14T00:00:21Z",
-   "duration": "PT8M49S",
-   "total_views": 9
+   "published": "2026-12-15T12:00:39Z",
+   "duration": "PT24S",
+   "total_views": 238
   },
   {
    "video": "KLrOFQLUEFk",
@@ -146,7 +262,7 @@
    "privacy": "public",
    "published": "2026-12-13T20:00:38Z",
    "duration": "PT25S",
-   "total_views": 10
+   "total_views": 26
   },
   {
    "video": "w357OUKYObA",
@@ -154,31 +270,7 @@
    "privacy": "public",
    "published": "2026-12-13T18:00:08Z",
    "duration": "PT10M33S",
-   "total_views": 8
-  },
-  {
-   "video": "lW6wAoGdYCc",
-   "title": "The 53 Million Number Nobody Confirmed #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T17:00:16Z",
-   "duration": "PT27S",
-   "total_views": 133
-  },
-  {
-   "video": "YVV-lAEhZLQ",
-   "title": "GTA 6 Swept The Game Awards #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T15:00:28Z",
-   "duration": "PT26S",
-   "total_views": 635
-  },
-  {
-   "video": "dJOKHb9QG5A",
-   "title": "GTA 6 Earned $43,000+ Every Second #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T12:00:18Z",
-   "duration": "PT28S",
-   "total_views": 1069
+   "total_views": 9
   }
  ]
 }
