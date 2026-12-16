@@ -1,0 +1,439 @@
+{
+ "id": "010-gta6-every-patch-so-far",
+ "status": "ready",
+ "news": true,
+ "why": "Dec 2026: three post-launch patches in 19 days (Nov 23, Nov 30, Dec 8) and conflicting version numbers/fix counts make 'GTA 6 patch notes' a top search; a sorted timeline with the gaps worked out adds own value",
+ "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+ "title_options": [
+  "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+  "GTA 6 Got 3 Patches in 19 Days: What Changed?",
+  "GTA 6 Patch Notes Explained (And What They Skip)"
+ ],
+ "topic": "GTA 6 post-launch patch timeline: 01.002.002 (Nov 23, seven fixes), 1.003.000 (Nov 30, 100+ fixes), 1.003.001 (Dec 8, three missions, autosave); version-number confusion; unlisted changes",
+ "category": "news",
+ "loc": {
+  "cs": {
+   "title": "Všechny záplaty GTA 6: co Rockstar opravdu opravil",
+   "hook": "Za 19 dní vyšly tři záplaty GTA 6. Podíváme se, co každá opravila, co žádná nepřidala a proč čísla verzí všechny matou.",
+   "shorts": {
+    "sh1": "Tři záplaty GTA 6 za 19 dní",
+    "sh2": "Žádná záplata GTA 6 nepřidala nový obsah",
+    "sh3": "Poznámky k záplatám GTA 6 něco vynechávají"
+   }
+  },
+  "sk": {
+   "title": "Všetky záplaty GTA 6: čo Rockstar naozaj opravil",
+   "hook": "Za 19 dní vyšli tri záplaty GTA 6. Pozrieme sa, čo každá opravila, čo žiadna nepridala a prečo čísla verzií všetkých mätú.",
+   "shorts": {
+    "sh1": "Tri záplaty GTA 6 za 19 dní",
+    "sh2": "Žiadna záplata GTA 6 nepridala nový obsah",
+    "sh3": "Poznámky k záplatám GTA 6 niečo vynechávajú"
+   }
+  },
+  "pl": {
+   "title": "Wszystkie łatki GTA 6: co Rockstar naprawdę poprawił",
+   "hook": "W 19 dni wyszły trzy łatki GTA 6. Sprawdzamy, co każda naprawiła, czego żadna nie dodała i czemu numery wersji wszystkich mylą.",
+   "shorts": {
+    "sh1": "Trzy łatki GTA 6 w 19 dni",
+    "sh2": "Żadna łatka GTA 6 nie dodała nowej treści",
+    "sh3": "Notatki do łatek GTA 6 coś pomijają"
+   }
+  },
+  "de": {
+   "title": "Alle GTA-6-Patches bisher: Was Rockstar wirklich repariert hat",
+   "hook": "Drei Patches in 19 Tagen. Wir zeigen, was jeder behoben hat, was keiner hinzugefügt hat und warum die Versionsnummern alle verwirren.",
+   "shorts": {
+    "sh1": "Drei GTA-6-Patches in 19 Tagen",
+    "sh2": "Kein GTA-6-Patch brachte neue Inhalte",
+    "sh3": "GTA-6-Patchnotes lassen manches aus"
+   }
+  },
+  "fr": {
+   "title": "Tous les patchs de GTA 6 : ce que Rockstar a vraiment corrigé",
+   "hook": "Trois patchs en 19 jours. Nous voyons ce que chacun a corrigé, ce qu'aucun n'a ajouté et pourquoi les numéros de version embrouillent tout le monde.",
+   "shorts": {
+    "sh1": "Trois patchs de GTA 6 en 19 jours",
+    "sh2": "Aucun patch de GTA 6 n'a ajouté de contenu",
+    "sh3": "Les notes de patch de GTA 6 omettent des choses"
+   }
+  },
+  "es": {
+   "title": "Todos los parches de GTA 6: lo que Rockstar arregló de verdad",
+   "hook": "Tres parches en 19 días. Vemos qué arregló cada uno, qué no añadió ninguno y por qué los números de versión confunden a todos.",
+   "shorts": {
+    "sh1": "Tres parches de GTA 6 en 19 días",
+    "sh2": "Ningún parche de GTA 6 añadió contenido",
+    "sh3": "Las notas de parche de GTA 6 omiten cosas"
+   }
+  },
+  "pt": {
+   "title": "Todos os patches do GTA 6: o que a Rockstar realmente corrigiu",
+   "hook": "Três patches em 19 dias. Veja o que cada um corrigiu, o que nenhum adicionou e por que os números de versão confundem todo mundo.",
+   "shorts": {
+    "sh1": "Três patches do GTA 6 em 19 dias",
+    "sh2": "Nenhum patch do GTA 6 trouxe conteúdo novo",
+    "sh3": "As notas de patch do GTA 6 omitem coisas"
+   }
+  },
+  "it": {
+   "title": "Tutte le patch di GTA 6: cosa ha davvero corretto Rockstar",
+   "hook": "Tre patch in 19 giorni. Vediamo cosa ha corretto ciascuna, cosa non ha aggiunto nessuna e perché i numeri di versione confondono tutti.",
+   "shorts": {
+    "sh1": "Tre patch di GTA 6 in 19 giorni",
+    "sh2": "Nessuna patch di GTA 6 ha aggiunto contenuti",
+    "sh3": "Le note delle patch di GTA 6 omettono cose"
+   }
+  },
+  "nl": {
+   "title": "Alle GTA 6-patches tot nu toe: wat Rockstar echt heeft gefixt",
+   "hook": "Drie patches in 19 dagen. We bekijken wat elke patch repareerde, wat geen enkele toevoegde en waarom de versienummers iedereen verwarren.",
+   "shorts": {
+    "sh1": "Drie GTA 6-patches in 19 dagen",
+    "sh2": "Geen enkele GTA 6-patch voegde content toe",
+    "sh3": "GTA 6-patchnotes laten dingen weg"
+   }
+  },
+  "sv": {
+   "title": "Alla GTA 6-patchar hittills: vad Rockstar verkligen fixade",
+   "hook": "Tre patchar på 19 dagar. Vi går igenom vad varje patch fixade, vad ingen la till och varför versionsnumren förvirrar alla.",
+   "shorts": {
+    "sh1": "Tre GTA 6-patchar på 19 dagar",
+    "sh2": "Ingen GTA 6-patch la till nytt innehåll",
+    "sh3": "GTA 6:s patchnoter utelämnar saker"
+   }
+  },
+  "tr": {
+   "title": "GTA 6'nın tüm yamaları: Rockstar gerçekte neyi düzeltti",
+   "hook": "19 günde üç yama. Her birinin neyi düzelttiğini, hiçbirinin neyi eklemediğini ve sürüm numaralarının neden kafa karıştırdığını inceliyoruz.",
+   "shorts": {
+    "sh1": "GTA 6'ya 19 günde üç yama",
+    "sh2": "Hiçbir GTA 6 yaması yeni içerik eklemedi",
+    "sh3": "GTA 6 yama notları bazı şeyleri atlıyor"
+   }
+  },
+  "ru": {
+   "title": "Все патчи GTA 6: что Rockstar действительно исправила",
+   "hook": "Три патча за 19 дней. Разбираем, что исправил каждый, чего не добавил ни один и почему номера версий всех путают.",
+   "shorts": {
+    "sh1": "Три патча GTA 6 за 19 дней",
+    "sh2": "Ни один патч GTA 6 не добавил контент",
+    "sh3": "В заметках к патчам GTA 6 есть пропуски"
+   }
+  },
+  "uk": {
+   "title": "Усі патчі GTA 6: що Rockstar справді виправила",
+   "hook": "Три патчі за 19 днів. Розбираємо, що виправив кожен, чого не додав жоден і чому номери версій усіх плутають.",
+   "shorts": {
+    "sh1": "Три патчі GTA 6 за 19 днів",
+    "sh2": "Жоден патч GTA 6 не додав контент",
+    "sh3": "У нотатках до патчів GTA 6 є пропуски"
+   }
+  },
+  "ar": {
+   "title": "كل تحديثات GTA 6 حتى الآن: ما الذي أصلحته Rockstar فعلاً",
+   "hook": "ثلاثة تحديثات في 19 يوماً. نرى ما أصلحه كل تحديث وما لم يضفه أي منها ولماذا تربك أرقام الإصدارات الجميع.",
+   "shorts": {
+    "sh1": "ثلاثة تحديثات لـ GTA 6 في 19 يوماً",
+    "sh2": "لا تحديث أضاف محتوى جديداً إلى GTA 6",
+    "sh3": "ملاحظات تحديثات GTA 6 تتجاهل أشياء"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 के सभी पैच: Rockstar ने असल में क्या ठीक किया",
+   "hook": "19 दिनों में तीन पैच। हर पैच ने क्या ठीक किया, किसी ने क्या नहीं जोड़ा और वर्ज़न नंबर सबको क्यों उलझाते हैं।",
+   "shorts": {
+    "sh1": "GTA 6 के 19 दिनों में तीन पैच",
+    "sh2": "किसी भी GTA 6 पैच ने नया कंटेंट नहीं जोड़ा",
+    "sh3": "GTA 6 पैच नोट्स कुछ बातें छोड़ देते हैं"
+   }
+  },
+  "id": {
+   "title": "Semua patch GTA 6 sejauh ini: apa yang benar-benar diperbaiki Rockstar",
+   "hook": "Tiga patch dalam 19 hari. Kita lihat apa yang diperbaiki tiap patch, apa yang tidak ditambahkan, dan mengapa nomor versi membingungkan.",
+   "shorts": {
+    "sh1": "Tiga patch GTA 6 dalam 19 hari",
+    "sh2": "Tak ada patch GTA 6 yang menambah konten",
+    "sh3": "Catatan patch GTA 6 melewatkan beberapa hal"
+   }
+  },
+  "ja": {
+   "title": "GTA 6のパッチ全まとめ：Rockstarが本当に直したこと",
+   "hook": "19日間で3回のパッチ。それぞれの修正内容、何も追加されていない点、バージョン番号がややこしい理由を解説します。",
+   "shorts": {
+    "sh1": "GTA 6は19日で3回パッチ",
+    "sh2": "GTA 6のパッチに新コンテンツはない",
+    "sh3": "GTA 6のパッチノートは全部は載せない"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 패치 총정리: 록스타가 실제로 고친 것",
+   "hook": "19일 동안 패치 3번. 각 패치가 고친 것, 아무도 추가하지 않은 것, 버전 번호가 헷갈리는 이유를 설명합니다.",
+   "shorts": {
+    "sh1": "GTA 6, 19일 동안 패치 3번",
+    "sh2": "GTA 6 패치에는 새 콘텐츠가 없다",
+    "sh3": "GTA 6 패치 노트는 일부를 빠뜨린다"
+   }
+  },
+  "vi": {
+   "title": "Tất cả bản vá GTA 6: Rockstar thật sự đã sửa gì",
+   "hook": "Ba bản vá trong 19 ngày. Xem mỗi bản sửa gì, không bản nào thêm gì và vì sao số phiên bản gây rối.",
+   "shorts": {
+    "sh1": "GTA 6 có ba bản vá trong 19 ngày",
+    "sh2": "Không bản vá GTA 6 nào thêm nội dung",
+    "sh3": "Ghi chú bản vá GTA 6 bỏ sót vài thứ"
+   }
+  },
+  "th": {
+   "title": "แพตช์ GTA 6 ทั้งหมด: Rockstar แก้อะไรไปจริง ๆ",
+   "hook": "สามแพตช์ใน 19 วัน เรามาดูว่าแต่ละแพตช์แก้อะไร ไม่มีแพตช์ไหนเพิ่มอะไร และทำไมเลขเวอร์ชันถึงสับสน",
+   "shorts": {
+    "sh1": "GTA 6 ออกสามแพตช์ใน 19 วัน",
+    "sh2": "ไม่มีแพตช์ GTA 6 ไหนเพิ่มคอนเทนต์",
+    "sh3": "บันทึกแพตช์ GTA 6 ข้ามบางอย่าง"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Three GTA 6 patches landed in 19 days. We go through what each one fixed, what none of them added, and why the version numbers and fix counts differ between outlets. Check Rockstar's support page for the official notes.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 patch notes",
+   "GTA 6 update",
+   "GTA 6 1.003.001",
+   "GTA 6 bug fixes",
+   "GTA 6 news",
+   "Rockstar Games",
+   "GTA 6 mission bug"
+  ],
+  "playlist": "GTA 6 News",
+  "affiliate": []
+ },
+ "format": "journey",
+ "style": "classic",
+ "grade": "neutral",
+ "hud": {
+  "label": "DAYS SINCE LAUNCH",
+  "unit": "days",
+  "max": 19,
+  "marks": [
+   4,
+   11,
+   19
+  ]
+ },
+ "outro_text": "UPDATE AND RESTART",
+ "next_videos": [
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
+  },
+  {
+   "thumb": "../008-gta6-headlines-confirmed-vs-reported/thumbnail.png",
+   "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
+   "video_id": "n1P4j6qZiXM"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "3 PATCHES IN 19 DAYS",
+  "highlight": "3 PATCHES",
+  "badge": "WHAT CHANGED",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/",
+  "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/",
+  "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/",
+  "https://opencritic.com/news/40570/grand-theft-auto-vi-version-1-003-000-is-now-available-with-story-fixes-xbox-frame-rate-on-resume-and-more",
+  "https://www.gfinityesports.com/article/gta-6-title-update-1003001-provides-crucial-mission-and-autosave-fixes",
+  "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-weather-bugs-go-unlisted.htm",
+  "https://tbreak.com/gta-6-update/",
+  "https://insider-gaming.com/gta-6-patch-notes/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Day zero",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Nineteen days, three patches. Since GTA six launched on November nineteenth, Rockstar has pushed update after update. By the end you will know what each one really fixed, what none of them added, and why the patch numbers confuse everyone.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Before launch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's start before day one. Did Rockstar patch the game before you could even play it? Trackers say yes. Two console updates reportedly came out on November thirteenth and November sixteenth, the second labelled zero one point zero zero two point zero zero one. And Rockstar published no notes for either of them. So the first lesson is this: the patch list you see in articles starts after launch, but the game was already being changed. Sources even disagree about the exact launch date in their write ups, but the consistent date is November nineteenth, twenty twenty six. Keep that date in mind, because everything below counts forward from it. Patch one is four days away, and it is smaller than you might expect.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Day four: seven fixes",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Day four, November twenty third. Version zero one point zero zero two point zero zero two, shown as one point zero point two point two on Xbox. This was the first post launch patch, and it contained seven fixes. What kind of fixes? Several crashes. A problem that stopped the weather from changing for long stretches. Autosave trouble. Phone calls that failed to trigger, including some needed to move the story along. A wanted level issue. A problem with the gym deadlift bar. And partners who would not hand over bags, so you could not sell them to fences. The download was about six hundred megabytes on PlayStation five and about one point six gigabytes on Xbox. Did it add anything new? No. Reports describe it as pure maintenance. So how did the next patch compare?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Day eleven: the big one",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Day eleven, November thirtieth. Version one point zero zero three point zero zero zero. This is the big one. Rockstar lists its notes in one support article split into ten categories. How many fixes? Most outlets say more than one hundred. Some say one hundred seventeen, but that exact figure did not appear in every source, so treat it as roughly one hundred plus. The main target was progression blockers across all chapters: story missions that failed to show up, and optional missions that could get stuck. Notice the scale. Even at the low end, that is more than fourteen times as many entries as the first patch. That is a lot for a game only eleven days old, and it shows how much was waiting to be fixed. What else was in it?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like clear breakdowns like this, subscribe. There is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "What else was in 1.003.000",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Back to the big patch. Reports mention a few small changes inside it. One outlet says you can now threaten a store cashier again and again during a robbery without waiting for a cooldown. Another headline mentions better Xbox frame rate when you resume the game. The notes also include one thing players have to do themselves. A mission where a catering truck appears twice needs a restart of the game to clear. That is a rare case where the notes ask you to act. But here is the catch. Another outlet argues that the update changed things without mentioning them. So an official list is a floor, not a ceiling. Does that mean the weather is fixed? Not entirely, and that is the next point.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The weather problem",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is the weather bug gone? According to coverage, only partly. The patch fixed the progression side of the problem, meaning the weather bug that blocked missions. But players still report weather effects that do not trigger. That is an important difference. A fix for a mission blocker is not the same as a fix for how the sky looks. So if you installed the patch and still see odd weather, you are not alone, and nothing says you did something wrong. When a bug is listed as fixed, ask which side of it was fixed. And now for the latest patch, which was much smaller.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Day nineteen: three missions",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Day nineteen, December eighth. Version one point zero zero three point zero zero one. This is the most recent update at the time of writing. Like the others, it adds no new content: no missions, no vehicles. It targets three missions. Fully Catered no longer shows up twice in the mission list, and the game no longer crashes when you finish it. Power Play lets you photograph the requested items again and return the whiteboard. And The Cartel Heist keeps the bags of explosives in the van if you die during the mission. Alongside that, coverage says, autosaves that were not writing reliably have been repaired. Also fixed: wanted levels not applying correctly, store page link errors and text errors in several languages. Notice the shape of the three patches.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "The numbers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's do the math. Launch to patch one is four days. Patch one to patch two is seven days. Patch two to patch three is eight days. Add them up and you get nineteen days, with three patches. The average gap is about six and a half days, because nineteen divided by three is a little over six. If that rhythm holds, you could see another update before the new year. But that is a guess from three data points, not a Rockstar promise. Also notice the sizes. Seven fixes, then over a hundred, then three named missions plus about ten more small fixes. The giant patch came early, and the follow ups are smaller and more targeted. That is a normal pattern for a huge launch. So why do the version numbers confuse people?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Why the numbers confuse everyone",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the confusing part. Patch one is labelled zero one point zero zero two point zero zero two. Patch two is one point zero zero three point zero zero zero. And Rockstar also uses a title update number, which several outlets give as nine three zero point zero eight seven point zero zero one. But one outlet wrote nine three zero point nine eight seven, and another says the third patch is the fourth. Rockstar did not even create a new article for December eighth, according to one report. It added a new section to the existing page. So when two articles disagree, what do you do? Trust the date and the content of the fix, not the label. And remember that download sizes also vary by console and by outlet.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "What is not in the notes",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the honest section. What do these patches not include? No new missions. No vehicles. No balance changes. No new online features, because Rockstar has not announced an online mode or a date. And the PC version has not been announced either. Some outlets say the December eighth patch also fixed outfit and weather bugs or a bottomless Lucia glitch, but Rockstar's notes mention neither. A related report says an exploit stopped working after the update, yet it also does not appear in the notes. I am not going to cover any exploit, because exploits can break the game's rules and hurt online play. Takeaway: when a fix is not in the official notes, call it unconfirmed.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What to do now",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what should you do with all this? Four simple steps. One, install every update, because the three patches are all fixes. Two, restart the game after updating, since at least one fix asks for it. Three, if a mission is stuck, check whether it is one of the named ones: Fully Catered, Power Play or The Cartel Heist. And four, keep an eye on Rockstar's own support page, because it is the only list that counts. Everything else is a summary. Which bug bothered you most? Tell us in the comments, because that tells us what to check next. And if you want to know how the money, the sales and the awards compare, watch the launch day math video next.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Three GTA 6 Patches in 19 Days",
+   "text": "GTA six launched on November nineteenth. Since then Rockstar has pushed three patches in nineteen days. The first came after four days, the second after seven more, the third after eight more. That is an update about every six and a half days. None of them added new content. They are all fixes. If the rhythm holds, another is due soon, but that is a guess. Which patch fixed your bug?",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "GTA 6 patch rhythm: one every 6.5 days.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#patch"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "No GTA 6 Patch Added New Content",
+   "text": "Three GTA six patches, zero new missions. Not one new vehicle. Not one balance change. Reports say the first fixed seven things, the second over one hundred, the third mostly three missions plus autosave. They are maintenance patches, not content drops. So if you are waiting for something new, check Rockstar's own support page first, because everything else is guessing. What would you add first?",
+   "source_segs": [
+    "s11"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "All GTA 6 patches so far are fixes only.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#update"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Rockstar's GTA 6 Patch Notes Skip Things",
+   "text": "A GTA six patch notes list is a floor, not a ceiling. Some outlets say the December patch also changed outfit and weather bugs, but Rockstar never listed them. One outlet said the earlier patch changed things without mentioning them. So when a fix is not in the official notes, call it unconfirmed. Trust the date and the named fix, not the version label. Which fix do you trust?",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Unlisted changes? Treat them as unconfirmed.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#patchnotes"
+   ]
+  }
+ ]
+}
