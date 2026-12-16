@@ -3,9 +3,9 @@
  "days": 28,
  "channel": {
   "viewCount": "8057",
-  "subscriberCount": "13",
+  "subscriberCount": "15",
   "hiddenSubscriberCount": false,
-  "videoCount": "35"
+  "videoCount": "36"
  },
  "videos": [
   {
@@ -81,7 +81,7 @@
    "privacy": "public",
    "published": "2026-12-13T02:00:00Z",
    "duration": "PT29S",
-   "total_views": 479
+   "total_views": 480
   },
   {
    "video": "H9m2XaxJU4M",
@@ -324,12 +324,52 @@
    "total_views": 0
   },
   {
+   "video": "Gjkmi7O2wX0",
+   "title": "Google AI Now Edits Just One Object #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T13:00:38Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "vSTQmoEcVO4",
+   "title": "OpenAI Posted Twelve Math Papers At Once #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T09:57:35Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "4yEc-Vm2JzA",
+   "title": "A Proof Nobody Can Read #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T09:57:33Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "XnBoGTlm3KM",
+   "title": "AI Says It Solved Math's Biggest Puzzle #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T09:57:31Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "UMYfQ4Pm9s4",
+   "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
+   "privacy": "private",
+   "published": "2026-12-16T09:57:21Z",
+   "duration": "PT9M40S",
+   "total_views": 0
+  },
+  {
    "video": "Y6ktMOp3hO8",
    "title": "Nobody Can Steer a Balloon House #shorts",
    "privacy": "public",
    "published": "2026-12-16T03:00:31Z",
    "duration": "PT24S",
-   "total_views": 68
+   "total_views": 123
   },
   {
    "video": "m2ciyrkIkks",
@@ -433,15 +473,7 @@
    "privacy": "public",
    "published": "2026-12-15T12:00:23Z",
    "duration": "PT26S",
-   "total_views": 160
-  },
-  {
-   "video": "Gjkmi7O2wX0",
-   "title": "Google AI Now Edits Just One Object #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T11:19:08Z",
-   "duration": "PT24S",
-   "total_views": 0
+   "total_views": 161
   },
   {
    "video": "7jFAgkRM5L8",
@@ -465,7 +497,7 @@
    "privacy": "public",
    "published": "2026-12-14T20:00:10Z",
    "duration": "PT28S",
-   "total_views": 842
+   "total_views": 852
   },
   {
    "video": "l6vPIQmUZd0",
@@ -489,7 +521,7 @@
    "privacy": "public",
    "published": "2026-12-14T15:00:21Z",
    "duration": "PT27S",
-   "total_views": 269
+   "total_views": 271
   },
   {
    "video": "xgkQ0vC0s8o",
@@ -497,7 +529,7 @@
    "privacy": "public",
    "published": "2026-12-14T13:00:28Z",
    "duration": "PT28S",
-   "total_views": 824
+   "total_views": 851
   }
  ]
 }

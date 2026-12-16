@@ -1,7 +1,7 @@
 # Plán vydávání – Buzzwise
 
 Další video vyjde: **st 16. 12. 16:00** – Google's AI Can Now Split Any Image Into Layers
-Připravených scénářů ve frontě: **3**
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -55,3 +55,7 @@ Připravených scénářů ve frontě: **3**
 | čt 17. 12. 16:00 | Short | A Proof Nobody Can Read | https://youtu.be/4yEc-Vm2JzA |
 | čt 17. 12. 18:00 | Short | OpenAI Posted Twelve Math Papers At Once | https://youtu.be/vSTQmoEcVO4 |
 | čt 17. 12. 19:00 | Video | AI Says It Solved Math's $1 Million Mystery. Is It True? | https://youtu.be/UMYfQ4Pm9s4 |
+| čt 17. 12. 21:00 | Short | Asteroid Dust Holds A Piece Of Life's Recipe | https://youtu.be/CCGLK35m7OM |
+| pá 18. 12. 00:00 | Short | Twenty Milligrams Held The Clue | https://youtu.be/Ba6KIVTRvzc |
+| pá 18. 12. 01:00 | Video | Asteroid Samples Just Revealed a Piece of Life's Recipe | https://youtu.be/3ViCzBGnVgY |
+| pá 18. 12. 04:00 | Short | No, They Did Not Find Alien Life | https://youtu.be/oBDJEhJ2R-8 |
