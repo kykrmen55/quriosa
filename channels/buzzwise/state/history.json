@@ -202,5 +202,20 @@
    "sh3": "tthahko_1ns"
   },
   "why": "Space story of Dec 9-11, 2026: BepiColombo's MPO and Mio orbiters separated in orbit around Mercury on Dec 9 after a shortened orbit-insertion burn on Nov 21; verified via ESA, Nature, Eos, Phys.org"
+ },
+ {
+  "episode": "013-ai-riemann-hypothesis-claim",
+  "date": "2026-12-16",
+  "topic": "AI-assisted claimed proof of the Riemann hypothesis (Nov 20, 2026) and OpenAI's twelve math manuscripts (Dec 12, 2026): what is checked and what is not",
+  "category": "ai",
+  "format": "how-it-works",
+  "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
+  "video_ids": {
+   "main": "UMYfQ4Pm9s4",
+   "sh1": "XnBoGTlm3KM",
+   "sh2": "4yEc-Vm2JzA",
+   "sh3": "vSTQmoEcVO4"
+  },
+  "why": "Biggest AI/science story of Nov 20 - Dec 12, 2026: AI-assisted Riemann hypothesis proof claim and OpenAI's Dec 12 manuscripts; verified via Scientific American, Science, Washington Post, TechCrunch, Rubinstein's page"
  }
 ]

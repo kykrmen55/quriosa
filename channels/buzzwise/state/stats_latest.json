@@ -1,27 +1,87 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "days": 28,
  "channel": {
-  "viewCount": "6609",
+  "viewCount": "8057",
   "subscriberCount": "13",
   "hiddenSubscriberCount": false,
-  "videoCount": "27"
+  "videoCount": "35"
  },
  "videos": [
   {
+   "video": "FQCGZNl-uBU",
+   "views": 1084,
+   "estimatedMinutesWatched": 159,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 59.48,
+   "subscribersGained": 1,
+   "likes": 15,
+   "shares": 0,
+   "title": "They Will Merge in Two Billion Years #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T17:00:35Z",
+   "duration": "PT27S",
+   "total_views": 1087
+  },
+  {
+   "video": "YPi3DYYcGgs",
+   "views": 925,
+   "estimatedMinutesWatched": 170,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 78.23,
+   "subscribersGained": 3,
+   "likes": 19,
+   "shares": 0,
+   "title": "Each One Outweighs Our Black Hole #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T15:00:20Z",
+   "duration": "PT26S",
+   "total_views": 1001
+  },
+  {
    "video": "EYCuyg1sdOY",
-   "views": 614,
-   "estimatedMinutesWatched": 94,
+   "views": 907,
+   "estimatedMinutesWatched": 140,
    "averageViewDuration": 17,
-   "averageViewPercentage": 61.19,
+   "averageViewPercentage": 60.96,
    "subscribersGained": 0,
-   "likes": 9,
+   "likes": 12,
    "shares": 0,
    "title": "They Photographed the Spacecraft Itself #shorts",
    "privacy": "public",
    "published": "2026-12-13T00:00:39Z",
    "duration": "PT29S",
-   "total_views": 958
+   "total_views": 959
+  },
+  {
+   "video": "9wzqcs6ynWo",
+   "views": 596,
+   "estimatedMinutesWatched": 98,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 68.6,
+   "subscribersGained": 2,
+   "likes": 15,
+   "shares": 0,
+   "title": "Two Black Holes, One Cosmic Lens #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T12:00:10Z",
+   "duration": "PT28S",
+   "total_views": 775
+  },
+  {
+   "video": "M0D0K0DNgEI",
+   "views": 420,
+   "estimatedMinutesWatched": 50,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 52.239999999999995,
+   "subscribersGained": 1,
+   "likes": 7,
+   "shares": 0,
+   "title": "A Navigation Camera Took This Photo #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T02:00:00Z",
+   "duration": "PT29S",
+   "total_views": 479
   },
   {
    "video": "H9m2XaxJU4M",
@@ -39,28 +99,13 @@
    "total_views": 345
   },
   {
-   "video": "M0D0K0DNgEI",
-   "views": 297,
-   "estimatedMinutesWatched": 34,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 53.49,
-   "subscribersGained": 1,
-   "likes": 4,
-   "shares": 0,
-   "title": "A Navigation Camera Took This Photo #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T02:00:00Z",
-   "duration": "PT29S",
-   "total_views": 484
-  },
-  {
    "video": "ccL1yT9PRMw",
-   "views": 289,
-   "estimatedMinutesWatched": 27,
+   "views": 325,
+   "estimatedMinutesWatched": 31,
    "averageViewDuration": 12,
-   "averageViewPercentage": 49.26,
+   "averageViewPercentage": 49.62,
    "subscribersGained": 0,
-   "likes": 8,
+   "likes": 9,
    "shares": 0,
    "title": "A Six-Year Satellite Lasted Twenty-Seven #shorts",
    "privacy": "public",
@@ -70,12 +115,12 @@
   },
   {
    "video": "amukTVGH13U",
-   "views": 227,
-   "estimatedMinutesWatched": 17,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 42.24,
+   "views": 281,
+   "estimatedMinutesWatched": 22,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 43.98,
    "subscribersGained": 1,
-   "likes": 7,
+   "likes": 8,
    "shares": 0,
    "title": "Twenty-Seven Years of Earth, Free #shorts",
    "privacy": "public",
@@ -85,7 +130,7 @@
   },
   {
    "video": "Ej806rWva4w",
-   "views": 209,
+   "views": 202,
    "estimatedMinutesWatched": 16,
    "averageViewDuration": 13,
    "averageViewPercentage": 45.32,
@@ -100,7 +145,7 @@
   },
   {
    "video": "UIcqJVk1Xgc",
-   "views": 119,
+   "views": 118,
    "estimatedMinutesWatched": 9,
    "averageViewDuration": 13,
    "averageViewPercentage": 53.63,
@@ -112,6 +157,21 @@
    "published": "2026-12-11T14:00:05Z",
    "duration": "PT26S",
    "total_views": 117
+  },
+  {
+   "video": "WMkNP-5hUQg",
+   "views": 27,
+   "estimatedMinutesWatched": 34,
+   "averageViewDuration": 90,
+   "averageViewPercentage": 17.37,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "privacy": "public",
+   "published": "2026-12-12T21:00:23Z",
+   "duration": "PT8M41S",
+   "total_views": 54
   },
   {
    "video": "As81ueX4ORo",
@@ -129,19 +189,19 @@
    "total_views": 18
   },
   {
-   "video": "WMkNP-5hUQg",
-   "views": 15,
-   "estimatedMinutesWatched": 21,
-   "averageViewDuration": 66,
-   "averageViewPercentage": 12.73,
+   "video": "7PR1pABCFbM",
+   "views": 8,
+   "estimatedMinutesWatched": 7,
+   "averageViewDuration": 50,
+   "averageViewPercentage": 9.32,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
    "privacy": "public",
-   "published": "2026-12-12T21:00:23Z",
-   "duration": "PT8M41S",
-   "total_views": 42
+   "published": "2026-12-12T15:00:35Z",
+   "duration": "PT9M",
+   "total_views": 9
   },
   {
    "video": "emc2s9_ZZso",
@@ -157,21 +217,6 @@
    "published": "2026-12-10T13:00:02Z",
    "duration": "PT27S",
    "total_views": 8
-  },
-  {
-   "video": "7PR1pABCFbM",
-   "views": 5,
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 62,
-   "averageViewPercentage": 11.64,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
-   "privacy": "public",
-   "published": "2026-12-12T15:00:35Z",
-   "duration": "PT9M",
-   "total_views": 9
   },
   {
    "video": "PoRJVX4EYMk",
@@ -202,6 +247,21 @@
    "published": "2026-12-10T15:00:34Z",
    "duration": "PT25S",
    "total_views": 5
+  },
+  {
+   "video": "B1gFYpyOUgA",
+   "views": 4,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 7.06,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "privacy": "public",
+   "published": "2026-12-13T18:00:18Z",
+   "duration": "PT9M5S",
+   "total_views": 45
   },
   {
    "video": "rY-BVYSkw14",
@@ -264,6 +324,134 @@
    "total_views": 0
   },
   {
+   "video": "Y6ktMOp3hO8",
+   "title": "Nobody Can Steer a Balloon House #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T03:00:31Z",
+   "duration": "PT24S",
+   "total_views": 68
+  },
+  {
+   "video": "m2ciyrkIkks",
+   "title": "Ten Times More Balloons Than His Record #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T01:00:23Z",
+   "duration": "PT27S",
+   "total_views": 61
+  },
+  {
+   "video": "v2aUvZKjEwY",
+   "title": "How 600 Balloons Lifted a House Into the Sky",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:30Z",
+   "duration": "PT8M44S",
+   "total_views": 0
+  },
+  {
+   "video": "Mg9sBaSNY1s",
+   "title": "Six Hundred Balloons Lifted a House #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T21:00:20Z",
+   "duration": "PT26S",
+   "total_views": 27
+  },
+  {
+   "video": "jVoFy0MFOOs",
+   "title": "Coast to Coast in Two Minutes #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T19:00:12Z",
+   "duration": "PT26S",
+   "total_views": 27
+  },
+  {
+   "video": "_E1u0caxkHw",
+   "title": "Why You Won't See 150 Meteors an Hour (Geminids)",
+   "privacy": "public",
+   "published": "2026-12-15T17:00:17Z",
+   "duration": "PT8M47S",
+   "total_views": 0
+  },
+  {
+   "video": "ryCSomXu5L0",
+   "title": "The Asteroid That Sheds Dust #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T14:00:40Z",
+   "duration": "PT27S",
+   "total_views": 172
+  },
+  {
+   "video": "C6jPb9Z_8vw",
+   "title": "AI Images Now Carry A Hidden Label #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T13:02:44Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "8g-_lMZlM5A",
+   "title": "Eight K Costs Ten Times, Gives Thirty-Two #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T13:02:41Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "tthahko_1ns",
+   "title": "Why It Took Nine Flybys To Reach Mercury #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T13:02:34Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "T1_i3DWXMDM",
+   "title": "A Glitch Almost Ruined an Eight-Year Trip #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T13:02:32Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "Zq8wfdoy4Cs",
+   "title": "Two Spacecraft Just Split Above Mercury #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T13:02:28Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "3T9BODp_yJU",
+   "title": "Two Spacecraft Just Split Apart Above Mercury",
+   "privacy": "private",
+   "published": "2026-12-15T13:02:13Z",
+   "duration": "PT9M39S",
+   "total_views": 0
+  },
+  {
+   "video": "cLPMasarqF4",
+   "title": "You Won't See 150 Meteors an Hour #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T12:00:23Z",
+   "duration": "PT26S",
+   "total_views": 160
+  },
+  {
+   "video": "Gjkmi7O2wX0",
+   "title": "Google AI Now Edits Just One Object #shorts",
+   "privacy": "private",
+   "published": "2026-12-15T11:19:08Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "7jFAgkRM5L8",
+   "title": "Google's AI Can Now Split Any Image Into Layers",
+   "privacy": "private",
+   "published": "2026-12-15T11:18:48Z",
+   "duration": "PT9M37S",
+   "total_views": 0
+  },
+  {
    "video": "bBTB26GLOV8",
    "title": "He Built a 4,784-Piece Star Destroyer in Five Hours",
    "privacy": "public",
@@ -277,7 +465,7 @@
    "privacy": "public",
    "published": "2026-12-14T20:00:10Z",
    "duration": "PT28S",
-   "total_views": 565
+   "total_views": 842
   },
   {
    "video": "l6vPIQmUZd0",
@@ -285,7 +473,7 @@
    "privacy": "public",
    "published": "2026-12-14T18:00:28Z",
    "duration": "PT23S",
-   "total_views": 114
+   "total_views": 164
   },
   {
    "video": "HLP3yFfF5BA",
@@ -293,7 +481,7 @@
    "privacy": "public",
    "published": "2026-12-14T16:00:28Z",
    "duration": "PT9M22S",
-   "total_views": 6
+   "total_views": 7
   },
   {
    "video": "Zp-MD2z4p2M",
@@ -301,39 +489,7 @@
    "privacy": "public",
    "published": "2026-12-14T15:00:21Z",
    "duration": "PT27S",
-   "total_views": 227
-  },
-  {
-   "video": "Y6ktMOp3hO8",
-   "title": "Nobody Can Steer a Balloon House #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T13:10:43Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "m2ciyrkIkks",
-   "title": "Ten Times More Balloons Than His Record #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T13:10:40Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "Mg9sBaSNY1s",
-   "title": "Six Hundred Balloons Lifted a House #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T13:10:37Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "v2aUvZKjEwY",
-   "title": "How 600 Balloons Lifted a House Into the Sky",
-   "privacy": "private",
-   "published": "2026-12-14T13:10:21Z",
-   "duration": "PT8M44S",
-   "total_views": 0
+   "total_views": 269
   },
   {
    "video": "xgkQ0vC0s8o",
@@ -341,71 +497,7 @@
    "privacy": "public",
    "published": "2026-12-14T13:00:28Z",
    "duration": "PT28S",
-   "total_views": 814
-  },
-  {
-   "video": "jVoFy0MFOOs",
-   "title": "Coast to Coast in Two Minutes #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T12:01:05Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "ryCSomXu5L0",
-   "title": "The Asteroid That Sheds Dust #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T12:01:02Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "cLPMasarqF4",
-   "title": "You Won't See 150 Meteors an Hour #shorts",
-   "privacy": "private",
-   "published": "2026-12-14T12:00:59Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "_E1u0caxkHw",
-   "title": "Why You Won't See 150 Meteors an Hour (Geminids)",
-   "privacy": "private",
-   "published": "2026-12-14T12:00:45Z",
-   "duration": "PT8M47S",
-   "total_views": 0
-  },
-  {
-   "video": "B1gFYpyOUgA",
-   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
-   "privacy": "public",
-   "published": "2026-12-13T18:00:18Z",
-   "duration": "PT9M5S",
-   "total_views": 26
-  },
-  {
-   "video": "FQCGZNl-uBU",
-   "title": "They Will Merge in Two Billion Years #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T17:00:35Z",
-   "duration": "PT27S",
-   "total_views": 1087
-  },
-  {
-   "video": "YPi3DYYcGgs",
-   "title": "Each One Outweighs Our Black Hole #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T15:00:20Z",
-   "duration": "PT26S",
-   "total_views": 997
-  },
-  {
-   "video": "9wzqcs6ynWo",
-   "title": "Two Black Holes, One Cosmic Lens #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T12:00:10Z",
-   "duration": "PT28S",
-   "total_views": 752
+   "total_views": 824
   }
  ]
 }

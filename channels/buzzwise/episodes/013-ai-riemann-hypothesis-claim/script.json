@@ -1,6 +1,6 @@
 {
  "id": "013-ai-riemann-hypothesis-claim",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Biggest AI/science story of Nov 20 - Dec 12, 2026: AI-assisted Riemann hypothesis proof claim and OpenAI's Dec 12 manuscripts; verified via Scientific American, Science, Washington Post, TechCrunch, Rubinstein's page",
  "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
@@ -215,14 +215,14 @@
  "outro_text": "CHECKED, NOT YET UNDERSTOOD",
  "next_videos": [
   {
-   "thumb": "../001-ai-dwarf-planet/thumbnail.png",
-   "title": "AI Found a Hidden Dwarf Planet in Five Hours",
-   "video_id": "X8VRATv8qFQ"
+   "thumb": "../011-nano-banana-3-layers/thumbnail.png",
+   "title": "Google's AI Can Now Split Any Image Into Layers",
+   "video_id": "7jFAgkRM5L8"
   },
   {
-   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
-   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
-   "video_id": "PoRJVX4EYMk"
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
   }
  ],
  "thumbnail": {
@@ -263,8 +263,21 @@
     "typing on laptop"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Fog.mp3"
+   "bad": [
+    0,
+    3
+   ],
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -286,7 +299,17 @@
     "university library"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -308,7 +331,17 @@
     "abstract mathematics"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -330,7 +363,16 @@
     "numbers on screen"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s05",
@@ -347,7 +389,12 @@
     "notification bell"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    2,
+    3
+   ]
   },
   {
    "id": "s06",
@@ -370,7 +417,18 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -392,7 +450,22 @@
     "university campus"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    5,
+    6
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s08",
@@ -414,7 +487,21 @@
     "laptop screen"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s09",
@@ -436,8 +523,22 @@
     "server room"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Hidden_Agenda.mp3"
+   "bad": [
+    2,
+    3
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s10",
@@ -459,7 +560,21 @@
     "writing notes"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    2,
+    4
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s11",
@@ -481,7 +596,10 @@
     "typing on laptop"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    3,
+    6
+   ]
   },
   {
    "id": "s12",
@@ -503,8 +621,22 @@
     "university hallway"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Despair_and_Triumph.mp3"
+   "bad": [
+    2,
+    3
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+   ]
   },
   {
    "id": "s13",
@@ -526,7 +658,20 @@
     "night city timelapse"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    3
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9
+   ]
   }
  ],
  "shorts": [

@@ -1,7 +1,7 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **út 15. 12. 18:00** – Why You Won't See 150 Meteors an Hour (Geminids)
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **st 16. 12. 16:00** – Google's AI Can Now Split Any Image Into Layers
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -45,7 +45,13 @@ Připravených scénářů ve frontě: **2**
 | st 16. 12. 04:00 | Short | Nobody Can Steer a Balloon House | https://youtu.be/Y6ktMOp3hO8 |
 | st 16. 12. 14:00 | Short | Google AI Now Edits Just One Object | https://youtu.be/Gjkmi7O2wX0 |
 | st 16. 12. 16:00 | Video | Google's AI Can Now Split Any Image Into Layers | https://youtu.be/7jFAgkRM5L8 |
+| st 16. 12. 17:00 | Short | Eight K Costs Ten Times, Gives Thirty-Two | https://youtu.be/8g-_lMZlM5A |
+| st 16. 12. 19:00 | Short | AI Images Now Carry A Hidden Label | https://youtu.be/C6jPb9Z_8vw |
 | st 16. 12. 22:00 | Video | Two Spacecraft Just Split Apart Above Mercury | https://youtu.be/3T9BODp_yJU |
 | st 16. 12. 23:00 | Short | Two Spacecraft Just Split Above Mercury | https://youtu.be/Zq8wfdoy4Cs |
 | čt 17. 12. 01:00 | Short | A Glitch Almost Ruined an Eight-Year Trip | https://youtu.be/T1_i3DWXMDM |
 | čt 17. 12. 03:00 | Short | Why It Took Nine Flybys To Reach Mercury | https://youtu.be/tthahko_1ns |
+| čt 17. 12. 13:00 | Short | AI Says It Solved Math's Biggest Puzzle | https://youtu.be/XnBoGTlm3KM |
+| čt 17. 12. 16:00 | Short | A Proof Nobody Can Read | https://youtu.be/4yEc-Vm2JzA |
+| čt 17. 12. 18:00 | Short | OpenAI Posted Twelve Math Papers At Once | https://youtu.be/vSTQmoEcVO4 |
+| čt 17. 12. 19:00 | Video | AI Says It Solved Math's $1 Million Mystery. Is It True? | https://youtu.be/UMYfQ4Pm9s4 |

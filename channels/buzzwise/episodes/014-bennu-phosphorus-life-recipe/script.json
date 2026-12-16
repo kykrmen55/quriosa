@@ -215,14 +215,14 @@
  "outro_text": "INGREDIENTS, NOT LIFE",
  "next_videos": [
   {
-   "thumb": "../003-roman-first-images/thumbnail.png",
-   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
-   "video_id": "rY-BVYSkw14"
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
   },
   {
-   "thumb": "../007-disappearing-planet/thumbnail.png",
-   "title": "A Giant Planet Vanished From View. It's Still Out There",
-   "video_id": "HLP3yFfF5BA"
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
   }
  ],
  "thumbnail": {
@@ -263,7 +263,15 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -285,7 +293,12 @@
     "desert landscape"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -307,7 +320,22 @@
     "chemistry laboratory"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    2,
+    3,
+    5,
+    6
+   ],
+   "bad_v": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -391,7 +419,9 @@
     "laboratory flask"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1
+   ]
   },
   {
    "id": "s08",
@@ -458,7 +488,12 @@
     "laboratory microscope"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "s11",
@@ -480,7 +515,11 @@
     "asteroid impact animation"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    5
+   ],
    "music": "Despair_and_Triumph.mp3"
   },
   {
@@ -525,7 +564,15 @@
     "laboratory microscope"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    6,
+    7,
+    9,
+    11,
+    12,
+    13,
+    17
+   ]
   }
  ],
  "shorts": [
