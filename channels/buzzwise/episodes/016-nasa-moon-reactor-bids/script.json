@@ -1,0 +1,590 @@
+{
+ "id": "016-nasa-moon-reactor-bids",
+ "status": "ready",
+ "news": true,
+ "why": "Tech/space story of Nov 23-Dec 21, 2026: NASA Lunar Reactor-1 request for proposals, bids due Dec 21; verified via ANS Nuclear Newswire, NEI Magazine, Orrick, JSpaceNews, TechTimes",
+ "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
+ "title_options": [
+  "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
+  "Sun vs Atom: How NASA Plans to Power the Moon at Night",
+  "NASA Is Taking Bids for a Reactor on the Moon"
+ ],
+ "topic": "NASA Lunar Reactor-1 (LR-1) request for proposals issued Nov 23, 2026: 20 kWe fission power system for the lunar south pole, launch-ready by Dec 2030, bids due Dec 21, 2026",
+ "category": "tech",
+ "loc": {
+  "cs": {
+   "title": "NASA chce na Měsíci jaderný reaktor. Co víme?",
+   "hook": "Do 21. prosince 2026 mají firmy poslat NASA nabídky na první jaderný reaktor na Měsíci. Kolik dá energie, proč noc potíží solárům a kdo vyhraje: slunce, nebo atom?",
+   "shorts": {
+    "sh1": "NASA chce na Měsíci jaderný reaktor",
+    "sh2": "Měsíc má dvoutýdenní noc",
+    "sh3": "Slunce proti atomu na Měsíci"
+   }
+  },
+  "sk": {
+   "title": "NASA chce na Mesiaci jadrový reaktor. Čo vieme?",
+   "hook": "Do 21. decembra 2026 majú firmy poslať NASA ponuky na prvý jadrový reaktor na Mesiaci. Koľko dá energie, prečo noc trápi solárne panely a kto vyhrá: slnko, alebo atóm?",
+   "shorts": {
+    "sh1": "NASA chce na Mesiaci jadrový reaktor",
+    "sh2": "Mesiac má dvojtýždňovú noc",
+    "sh3": "Slnko proti atómu na Mesiaci"
+   }
+  },
+  "pl": {
+   "title": "NASA chce reaktora jądrowego na Księżycu. Co wiemy?",
+   "hook": "Do 21 grudnia 2026 firmy mają złożyć NASA oferty na pierwszy reaktor jądrowy na Księżycu. Ile mocy da, dlaczego noc dręczy panele słoneczne i kto wygra: słońce czy atom?",
+   "shorts": {
+    "sh1": "NASA chce reaktora jądrowego na Księżycu",
+    "sh2": "Księżyc ma dwutygodniową noc",
+    "sh3": "Słońce kontra atom na Księżycu"
+   }
+  },
+  "de": {
+   "title": "NASA will einen Atomreaktor auf dem Mond. Was wir wissen",
+   "hook": "Bis zum 21. Dezember 2026 sollen Firmen der NASA Angebote für den ersten Kernreaktor auf dem Mond schicken. Wie viel Strom, warum die Nacht Solarzellen quält – und wer gewinnt: Sonne oder Atom?",
+   "shorts": {
+    "sh1": "NASA will einen Atomreaktor auf dem Mond",
+    "sh2": "Der Mond hat eine zweiwöchige Nacht",
+    "sh3": "Sonne gegen Atom auf dem Mond"
+   }
+  },
+  "fr": {
+   "title": "La NASA veut un réacteur nucléaire sur la Lune",
+   "hook": "D'ici le 21 décembre 2026, des entreprises doivent proposer à la NASA le premier réacteur nucléaire lunaire. Quelle puissance, pourquoi la nuit gêne le solaire, et qui gagne : soleil ou atome ?",
+   "shorts": {
+    "sh1": "La NASA veut un réacteur nucléaire sur la Lune",
+    "sh2": "La Lune a une nuit de deux semaines",
+    "sh3": "Soleil contre atome sur la Lune"
+   }
+  },
+  "es": {
+   "title": "La NASA quiere un reactor nuclear en la Luna",
+   "hook": "Antes del 21 de diciembre de 2026, las empresas deben presentar ofertas a la NASA para el primer reactor nuclear lunar. Cuánta energía da, por qué la noche complica la solar y quién gana: ¿sol o átomo?",
+   "shorts": {
+    "sh1": "La NASA quiere un reactor nuclear en la Luna",
+    "sh2": "La Luna tiene una noche de dos semanas",
+    "sh3": "Sol contra átomo en la Luna"
+   }
+  },
+  "pt": {
+   "title": "A NASA quer um reator nuclear na Lua. O que se sabe?",
+   "hook": "Até 21 de dezembro de 2026, empresas devem enviar à NASA propostas para o primeiro reator nuclear lunar. Quanta energia, por que a noite atrapalha a solar e quem vence: sol ou átomo?",
+   "shorts": {
+    "sh1": "A NASA quer um reator nuclear na Lua",
+    "sh2": "A Lua tem uma noite de duas semanas",
+    "sh3": "Sol contra átomo na Lua"
+   }
+  },
+  "it": {
+   "title": "La NASA vuole un reattore nucleare sulla Luna",
+   "hook": "Entro il 21 dicembre 2026 le aziende devono presentare alla NASA le offerte per il primo reattore nucleare lunare. Quanta energia, perché la notte penalizza il solare e chi vince: sole o atomo?",
+   "shorts": {
+    "sh1": "La NASA vuole un reattore nucleare sulla Luna",
+    "sh2": "La Luna ha una notte di due settimane",
+    "sh3": "Sole contro atomo sulla Luna"
+   }
+  },
+  "nl": {
+   "title": "NASA wil een kernreactor op de Maan. Wat weten we?",
+   "hook": "Uiterlijk 21 december 2026 moeten bedrijven NASA hun plannen voor de eerste kernreactor op de Maan sturen. Hoeveel stroom, waarom de nacht zonnepanelen dwarszit en wie wint: zon of atoom?",
+   "shorts": {
+    "sh1": "NASA wil een kernreactor op de Maan",
+    "sh2": "De Maan heeft een nacht van twee weken",
+    "sh3": "Zon tegen atoom op de Maan"
+   }
+  },
+  "sv": {
+   "title": "NASA vill ha en kärnreaktor på månen. Vad vet vi?",
+   "hook": "Senast den 21 december 2026 ska företag skicka in bud till NASA på den första kärnreaktorn på månen. Hur mycket el, varför natten plågar solceller och vem vinner: solen eller atomen?",
+   "shorts": {
+    "sh1": "NASA vill ha en kärnreaktor på månen",
+    "sh2": "Månen har en natt på två veckor",
+    "sh3": "Solen mot atomen på månen"
+   }
+  },
+  "tr": {
+   "title": "NASA Ay'a nükleer reaktör istiyor. Ne biliyoruz?",
+   "hook": "Şirketlerin 21 Aralık 2026'ya kadar NASA'ya Ay'daki ilk nükleer reaktör için teklif vermesi gerekiyor. Ne kadar güç, gece güneş panellerini neden zorlar ve kim kazanır: güneş mi atom mu?",
+   "shorts": {
+    "sh1": "NASA Ay'a nükleer reaktör istiyor",
+    "sh2": "Ay'ın iki haftalık bir gecesi var",
+    "sh3": "Ay'da güneşe karşı atom"
+   }
+  },
+  "ru": {
+   "title": "NASA хочет ядерный реактор на Луне. Что известно?",
+   "hook": "До 21 декабря 2026 года компании должны подать в NASA заявки на первый ядерный реактор на Луне. Сколько энергии, почему ночь мешает солнечным панелям и кто победит: солнце или атом?",
+   "shorts": {
+    "sh1": "NASA хочет ядерный реактор на Луне",
+    "sh2": "У Луны двухнедельная ночь",
+    "sh3": "Солнце против атома на Луне"
+   }
+  },
+  "uk": {
+   "title": "NASA хоче ядерний реактор на Місяці. Що відомо?",
+   "hook": "До 21 грудня 2026 року компанії мають подати до NASA заявки на перший ядерний реактор на Місяці. Скільки енергії, чому ніч заважає сонячним панелям і хто переможе: сонце чи атом?",
+   "shorts": {
+    "sh1": "NASA хоче ядерний реактор на Місяці",
+    "sh2": "Місяць має двотижневу ніч",
+    "sh3": "Сонце проти атома на Місяці"
+   }
+  },
+  "ar": {
+   "title": "ناسا تريد مفاعلاً نووياً على القمر. ماذا نعرف؟",
+   "hook": "حتى 21 ديسمبر 2026 على الشركات تقديم عروضها إلى ناسا لأول مفاعل نووي على القمر. كم من الطاقة، ولماذا يرهق الليل الألواح الشمسية، ومن يفوز: الشمس أم الذرة؟",
+   "shorts": {
+    "sh1": "ناسا تريد مفاعلاً نووياً على القمر",
+    "sh2": "للقمر ليل يدوم أسبوعين",
+    "sh3": "الشمس ضد الذرة على القمر"
+   }
+  },
+  "hi": {
+   "title": "NASA चाँद पर परमाणु रिएक्टर चाहती है। क्या पता है?",
+   "hook": "21 दिसंबर 2026 तक कंपनियों को चाँद पर पहले परमाणु रिएक्टर के लिए NASA को प्रस्ताव भेजने हैं। कितनी बिजली, रात सोलर को क्यों मुश्किल करती है और कौन जीतेगा: सूरज या परमाणु?",
+   "shorts": {
+    "sh1": "NASA चाँद पर परमाणु रिएक्टर चाहती है",
+    "sh2": "चाँद की रात दो हफ्ते लंबी होती है",
+    "sh3": "चाँद पर सूरज बनाम परमाणु"
+   }
+  },
+  "id": {
+   "title": "NASA ingin reaktor nuklir di Bulan. Apa yang kita tahu?",
+   "hook": "Hingga 21 Desember 2026, perusahaan harus mengirim penawaran ke NASA untuk reaktor nuklir pertama di Bulan. Berapa dayanya, mengapa malam menyulitkan panel surya, dan siapa menang: matahari atau atom?",
+   "shorts": {
+    "sh1": "NASA ingin reaktor nuklir di Bulan",
+    "sh2": "Bulan punya malam dua minggu",
+    "sh3": "Matahari lawan atom di Bulan"
+   }
+  },
+  "ja": {
+   "title": "NASAが月に原子炉を?わかっていること",
+   "hook": "2026年12月21日までに、企業はNASAへ月面初の原子炉の提案を出します。出力は?夜が太陽光を苦しめる理由は?勝つのは太陽か原子力か?",
+   "shorts": {
+    "sh1": "NASAが月に原子炉を欲しがっている",
+    "sh2": "月には2週間続く夜がある",
+    "sh3": "月で太陽対原子力"
+   }
+  },
+  "ko": {
+   "title": "NASA가 달에 원자로를 원한다. 무엇이 알려졌나",
+   "hook": "2026년 12월 21일까지 기업들은 NASA에 달 최초의 원자로 제안서를 내야 합니다. 출력은? 밤이 태양광을 힘들게 하는 이유는? 태양과 원자 중 누가 이길까?",
+   "shorts": {
+    "sh1": "NASA가 달에 원자로를 원한다",
+    "sh2": "달에는 2주짜리 밤이 있다",
+    "sh3": "달에서 태양 대 원자"
+   }
+  },
+  "vi": {
+   "title": "NASA muốn có lò phản ứng hạt nhân trên Mặt Trăng",
+   "hook": "Đến 21/12/2026, các công ty phải gửi NASA đề xuất cho lò phản ứng hạt nhân đầu tiên trên Mặt Trăng. Bao nhiêu điện, vì sao ban đêm làm khó pin mặt trời và ai thắng: mặt trời hay nguyên tử?",
+   "shorts": {
+    "sh1": "NASA muốn lò phản ứng hạt nhân trên Mặt Trăng",
+    "sh2": "Mặt Trăng có đêm dài hai tuần",
+    "sh3": "Mặt trời đấu nguyên tử trên Mặt Trăng"
+   }
+  },
+  "th": {
+   "title": "NASA อยากได้เตาปฏิกรณ์นิวเคลียร์บนดวงจันทร์",
+   "hook": "ภายในวันที่ 21 ธันวาคม 2026 บริษัทต่าง ๆ ต้องส่งข้อเสนอให้ NASA สำหรับเตาปฏิกรณ์ตัวแรกบนดวงจันทร์ ให้พลังงานเท่าไร ทำไมกลางคืนทำให้โซลาร์เซลล์ลำบาก และใครชนะ: ดวงอาทิตย์หรืออะตอม",
+   "shorts": {
+    "sh1": "NASA อยากได้เตาปฏิกรณ์บนดวงจันทร์",
+    "sh2": "ดวงจันทร์มีกลางคืนยาวสองสัปดาห์",
+    "sh3": "ดวงอาทิตย์สู้อะตอมบนดวงจันทร์"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "NASA has asked companies to bid on Lunar Reactor-1, a 20-kilowatt fission power system for the Moon. Bids are due December 21, 2026. Here is why solar panels struggle through the two-week lunar night, what NASA actually asked for, and what happens next.",
+  "tags": [
+   "NASA",
+   "Moon",
+   "nuclear reactor",
+   "Lunar Reactor-1",
+   "Artemis",
+   "lunar night",
+   "space news",
+   "fission",
+   "science explained"
+  ],
+  "playlist": "Tech & AI"
+ },
+ "format": "versus",
+ "style": "box",
+ "grade": "space",
+ "outro_text": "SUN OR ATOM?",
+ "next_videos": [
+  {
+   "thumb": "../003-roman-first-images/thumbnail.png",
+   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
+   "video_id": "rY-BVYSkw14"
+  },
+  {
+   "thumb": "../012-bepicolombo-splits-at-mercury/thumbnail.png",
+   "title": "Two Spacecraft Just Split Apart Above Mercury",
+   "video_id": "3T9BODp_yJU"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s06/01.jpg",
+  "headline": "REACTOR ON THE MOON",
+  "highlight": "REACTOR",
+  "badge": "20 kW",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/",
+  "https://www.neimagazine.com/news/nasa-seeks-industry-support-for-lr-1/",
+  "https://www.orrick.com/en/Insights/2026/12/NASA-Seeks-Proposals-to-Develop-the-First-Nuclear-Reactor-for-the-Moon",
+  "https://jspacenews.com/missions/nasa-lunar-reactor-1-request-for-proposals-november-2026/",
+  "https://www.techtimes.com/articles/331463/20261124/nasa-lunar-nuclear-reactor-bids-due-december-21-first-phase-tests-electric-heaters-not-fission.htm"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The promise",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On Monday, December twenty-first, companies have to hand NASA their plans for the first nuclear reactor on the Moon. Not a drawing on a napkin, a real bid. By the end you will know how much power it makes, why the Moon's night makes solar panels struggle, and which one wins, sun or atom.",
+   "queries": [
+    "Moon south pole",
+    "lunar surface",
+    "nuclear reactor",
+    "Artemis base camp"
+   ],
+   "vqueries": [
+    "moon surface",
+    "nuclear power plant",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What NASA asked for",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On November twenty-third, twenty twenty-six, NASA put out a request for proposals for something called Lunar Reactor One, or L R one. It is a small fission power system, built to run on the Moon. Companies have until December twenty-first to send their bids. NASA wants a system rated at twenty kilowatts of electricity, ready to launch by December twenty thirty, and able to run on the lunar surface for at least five years. So why does the Moon need a reactor at all? And why twenty kilowatts? The request builds on earlier steps. NASA says it incorporated feedback from an August draft and a September industry day in Cleveland, Ohio. In other words, this has been moving for months, and now it reaches the stage where real companies must commit real designs.",
+   "queries": [
+    "NASA headquarters",
+    "NASA logo",
+    "Moon base concept",
+    "lunar south pole"
+   ],
+   "vqueries": [
+    "nasa",
+    "moon surface",
+    "space station"
+   ],
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Twenty kilowatts",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Twenty kilowatts sounds small. It is roughly what about fifteen average American homes use, going by typical yearly household electricity. That is my own rough calculation, based on the usual figure of around thirty kilowatt-hours a day per home, so treat it as a comparison, not a spec. But on the Moon, that is a lot. It could run habitats, communications, rovers and science instruments, which is the list NASA gives for its planned Moon base. And it has to do it where there is no grid, no repair truck, and no air. So how would the other option, solar power, compare?",
+   "queries": [
+    "electric power lines",
+    "suburban houses",
+    "Moon base concept",
+    "lunar rover"
+   ],
+   "vqueries": [
+    "electric power lines",
+    "suburban neighborhood",
+    "moon rover"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Round one: the sun",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round one goes to solar. Sunlight on the Moon is strong and free, there is no weather, and solar panels have no moving parts. Spacecraft have used them for decades. In bright, sunlit spots, they work great. If the Moon had constant daylight at the places we want to build, nobody would be asking for a reactor. But there is a catch, and it is a big one. Where on the Moon is the sun reliable? And how long is a lunar night? Think of a solar panel like a bucket in the rain. When it rains, the bucket fills fast. When the rain stops, you are left with whatever you stored. On the Moon, the rain stops for two weeks.",
+   "queries": [
+    "solar panels in space",
+    "International Space Station solar array",
+    "Moon sunlight",
+    "solar farm"
+   ],
+   "vqueries": [
+    "solar panels",
+    "space station orbit",
+    "sun timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "A quick ask",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like space and tech news explained clearly, subscribe. There is a new story every day. Now, let us look at the night.",
+   "queries": [
+    "subscribe button",
+    "Moon night",
+    "Earth rise from Moon"
+   ],
+   "vqueries": [
+    "moon night sky",
+    "stars timelapse"
+   ],
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "The lunar night",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A full day-and-night cycle on the Moon lasts about twenty-nine and a half Earth days. In many places, that means roughly two weeks of sunlight and two weeks of darkness. NASA's requirement is blunt: the reactor must survive at least fourteen point seven five days of continuous darkness at the south pole. Now do the math. Twenty kilowatts for fourteen point seven five days is about seven thousand kilowatt-hours. Divide that by the size of a typical home battery, around thirteen and a half kilowatt-hours, and you get roughly five hundred of them. That is my own estimate, but it shows the problem. So can batteries really bridge a two-week night?",
+   "queries": [
+    "lunar night",
+    "Moon south pole shadow",
+    "home battery",
+    "solar panels night"
+   ],
+   "vqueries": [
+    "moon night",
+    "battery storage",
+    "dark crater moon"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Round two: the atom",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Round two goes to fission. A reactor does not care whether it is day or night. It makes heat from splitting atoms, and that heat becomes electricity, around the clock, in sunlit places and in permanent shadow alike. That matters because some of the most interesting spots near the south pole include craters that may never see sunlight. The long-term draw is water ice. Whoever wants to mine or study it needs steady power in the dark. It also matters that a reactor is compact. But compact comes with homework. What does NASA actually ask to be built first? Picture a camp at the bottom of a crater that may not have seen sunlight in a very long time. A solar panel there is just a flat piece of glass. A reactor, on the other hand, would keep the lights on and the water warm, even if the Sun never rises.",
+   "queries": [
+    "Moon south pole craters",
+    "ice on the Moon",
+    "nuclear fission diagram",
+    "reactor core"
+   ],
+   "vqueries": [
+    "nuclear power plant",
+    "moon crater",
+    "science laboratory"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The fine print",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the detail most headlines skip. According to reporting on the solicitation, the first contract phase is about preliminary design and a test unit heated electrically, not a working fission reactor. Companies have to reach a preliminary design review within eighteen months. So the bids due on December twenty-first are the start of a long process, not the launch of a reactor. The idea has a paper trail, too. A December twenty twenty-five executive order called for a lunar reactor ready to launch by twenty thirty, and NASA and the Department of Energy reaffirmed that deadline in a January twenty twenty-six agreement. So what is new here? The bidding.",
+   "queries": [
+    "Department of Energy",
+    "executive order",
+    "NASA Department of Energy",
+    "engineering design review"
+   ],
+   "vqueries": [
+    "engineers meeting",
+    "laboratory",
+    "blueprints"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Not a new idea",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This is not the first time NASA has tried to imagine a small reactor for space. Before this, a design called Kilopower was tested on the ground in twenty eighteen. That test showed a small fission system could work as a power source, and it helped shape the thinking behind today's request. It also shows how long space nuclear power takes. From a ground test in twenty eighteen to a launch-ready system by twenty thirty is twelve years. That is one of the reasons the deadline raises eyebrows. Is it realistic? The ground test showed the idea. The next big step is turning it into a machine that survives launch, landing, radiation and a lunar winter, all without a human to fix it. That is much harder than it sounds.",
+   "queries": [
+    "Kilopower reactor",
+    "nuclear test",
+    "Nevada National Security Site",
+    "Idaho National Laboratory"
+   ],
+   "vqueries": [
+    "laboratory test",
+    "engineering",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The risks and questions",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here are the open questions. Can a company build, test and qualify a flight reactor in four years? How will it be launched safely? How will heat be shed on a world with no air, so the reactor does not overheat? And who pays if the schedule slips? NASA says it may also issue more task orders to support other space nuclear power systems, which suggests the agency expects more than one path. There is also a safety question people ask about any space reactor. The solicitation reportedly applies certain Department of Energy operating and reporting requirements to lunar operations, which suggests the rules are being thought through.",
+   "queries": [
+    "rocket launch pad",
+    "spacecraft radiator",
+    "nuclear safety",
+    "NASA engineers"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "engineers working",
+    "nuclear power plant"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Why you should care",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why should anyone on Earth care about a reactor on the Moon? Because power is the thing that decides whether a base is a visit or a home. With reliable electricity, you can melt ice for water, make air, run labs and keep warm through the night. It also teaches engineers how to make small, tough reactors that need almost no maintenance, which is a hard engineering problem. And it shows what NASA's Moon base plans really depend on: not just rockets, but the dull, vital stuff like power. Here is what that could mean for an ordinary person. Technology made for the Moon often finds its way back to Earth, in remote communities, disaster relief, and places where wires do not reach. That is a hope, not a promise, but it has happened before with space technology.",
+   "queries": [
+    "Moon base concept",
+    "astronaut on Moon",
+    "lunar habitat",
+    "Artemis astronaut"
+   ],
+   "vqueries": [
+    "astronaut moon",
+    "moon base",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The verdict",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So who wins, sun or atom? Honestly, probably both. Solar is cheap, proven and perfect where the sun shines. Fission is the answer where it does not, at the poles, in the shadows, and through the two-week night. The fight is not sun versus atom. It is where each one belongs. NASA's request is the first formal step toward the atom half. What happens next: bids close on December twenty-first, NASA will evaluate them, and there is no winner announced yet. We will know who is building it only after that. So here is my verdict in one line: if the Moon were a city, solar would be the daytime shift and the reactor would be the night shift.",
+   "queries": [
+    "Moon south pole",
+    "solar panels and reactor",
+    "lunar surface",
+    "Artemis base camp"
+   ],
+   "vqueries": [
+    "moon surface",
+    "solar panels",
+    "nuclear power plant"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The ending",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Two weeks of darkness. Twenty kilowatts. A launch date set for December twenty thirty. And a bidding deadline on Monday, December twenty-first. A reactor on the Moon sounds like science fiction, but on paper it is already a form with a due date. If you want to see how fast things move in space right now, this next video is about a telescope that just returned its first pictures.",
+   "queries": [
+    "Moon",
+    "lunar base",
+    "NASA",
+    "stars"
+   ],
+   "vqueries": [
+    "moon surface",
+    "moon night sky",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "NASA Wants A Nuclear Reactor On The Moon",
+   "text": "NASA wants a nuclear reactor on the Moon, and bids are due December twenty-first. It would make twenty kilowatts, about what fifteen American homes use. It must be launch-ready by December twenty thirty. The first step is a design review, not a launch. So why does the Moon need a reactor at all? Because of the night. And NASA wants a nuclear reactor on the Moon",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "NASA asks companies to bid on a Moon fission reactor.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#moon"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Moon Has A Two-Week Night",
+   "text": "The lunar night is brutal. NASA says its reactor must survive fourteen point seven five days of continuous darkness at the south pole. Twenty kilowatts for that long is about seven thousand kilowatt-hours. That is roughly five hundred home batteries. Solar panels go silent in the dark. That is why a reactor makes sense. And that is why the lunar night is brutal",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Why solar power struggles through the Moon's two-week night.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#moon",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Sun Versus Atom On The Moon",
+   "text": "Sun or atom, which powers a Moon base? Solar is cheap, proven and perfect where it is bright. A reactor works day and night, even in craters that may never see sunlight. Those craters may hold water ice. So the real answer is both. And the bidding for the atom half closes soon. Sun or atom, which powers a Moon base",
+   "source_segs": [
+    "s07",
+    "s12"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "Solar versus fission for a Moon base.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#energy",
+    "#moon"
+   ]
+  }
+ ]
+}
