@@ -1,0 +1,631 @@
+{
+ "news": false,
+ "why": "Evergreen: tardigrades are a perennial high-curiosity animals/weird-science topic; myth-vs-fact format corrects the 'indestructible' myth; follows the animals hit (fastest animals) and varies format from the last news episodes.",
+ "title": "Tardigrades Are Not Indestructible. Here's What Actually Kills Them",
+ "title_options": [
+  "Tardigrades Are Not Indestructible. Here's What Actually Kills Them",
+  "The Truth About the Animal That Survived Space",
+  "6 Things Everyone Gets Wrong About Water Bears"
+ ],
+ "topic": "Tardigrades (water bears): the tun state, the 2007 space experiment, the limits of their toughness, and where they really live",
+ "category": "animals",
+ "publish": {
+  "description_hook": "Tardigrades survived the vacuum of space, but they are not indestructible. We sort the myths from the facts about water bears: what the 2007 space experiment really showed, what the tun state is, and where you can find them today.",
+  "tags": [
+   "tardigrade",
+   "water bear",
+   "animals",
+   "space",
+   "survival",
+   "weird science",
+   "extremophile",
+   "biology facts",
+   "myth vs fact"
+  ],
+  "playlist": "Animals & Nature",
+  "affiliate": [
+   {
+    "label": "Beginner microscope",
+    "q": "beginner microscope"
+   },
+   {
+    "label": "Animal facts book",
+    "q": "animal facts book"
+   }
+  ]
+ },
+ "format": "myth-vs-fact",
+ "style": "clean",
+ "grade": "warm",
+ "outro_text": "SMALL BUT NOT INVINCIBLE",
+ "next_videos": [
+  {
+   "thumb": "../004-blue-sucker/thumbnail.png",
+   "title": "Fish Alive Since the 1890s Found in a Montana River",
+   "video_id": "kMIZYn8SIuw"
+  },
+  {
+   "thumb": "../005-gorilla-ladder/thumbnail.png",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "video_id": "VMtvPvzwagE"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s06/01.jpg",
+  "headline": "NOT INDESTRUCTIBLE",
+  "highlight": "NOT",
+  "badge": "MYTH VS FACT",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tardigrade",
+  "https://cordis.europa.eu/article/id/29839-water-bears-survive-space-environment-study-shows",
+  "https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space",
+  "https://phys.org/news140092992.html"
+ ],
+ "id": "025-tardigrade-myths",
+ "status": "ready",
+ "loc": {
+  "cs": {
+   "title": "Tardigradi nejsou nezničitelní. Co je opravdu zabíjí",
+   "hook": "Tardigrad přežil vakuum vesmíru, ale nezničitelný není. Rozebíráme mýty a fakta: co ukázal pokus z roku 2007, co je stav tun a kde je najdete.",
+   "shorts": {
+    "sh1": "Tardigradi nejsou nezničitelní",
+    "sh2": "V hrstce mechu jsou miliony",
+    "sh3": "Zvíře, které se vrátí z prachu"
+   }
+  },
+  "sk": {
+   "title": "Tardigrady nie sú nezničiteľné. Čo ich naozaj zabíja",
+   "hook": "Tardigrad prežil vákuum vesmíru, ale nezničiteľný nie je. Mýty a fakty: čo ukázal pokus z roku 2007, čo je stav tun a kde ich nájdete.",
+   "shorts": {
+    "sh1": "Tardigrady nie sú nezničiteľné",
+    "sh2": "V hrsti machu sú milióny",
+    "sh3": "Zviera, ktoré sa vráti z prachu"
+   }
+  },
+  "pl": {
+   "title": "Niesporczaki nie są niezniszczalne. Co je naprawdę zabija",
+   "hook": "Niesporczak przetrwał próżnię kosmosu, ale nie jest niezniszczalny. Mity i fakty: co pokazał eksperyment z 2007 roku, czym jest stan tun i gdzie ich znaleźć.",
+   "shorts": {
+    "sh1": "Niesporczaki nie są niezniszczalne",
+    "sh2": "W garści mchu są miliony",
+    "sh3": "Zwierzę, które wraca z pyłu"
+   }
+  },
+  "de": {
+   "title": "Bärtierchen sind nicht unzerstörbar. Was sie wirklich tötet",
+   "hook": "Bärtierchen überlebten das Vakuum im All, sind aber nicht unzerstörbar. Mythen und Fakten: das Experiment von 2007, der Tun-Zustand und wo man sie findet.",
+   "shorts": {
+    "sh1": "Bärtierchen sind nicht unzerstörbar",
+    "sh2": "Millionen in einer Handvoll Moos",
+    "sh3": "Das Tier, das aus Staub zurückkehrt"
+   }
+  },
+  "fr": {
+   "title": "Les tardigrades ne sont pas indestructibles. Ce qui les tue vraiment",
+   "hook": "Les tardigrades ont survécu au vide spatial, mais ne sont pas indestructibles. Mythes et faits : l'expérience de 2007, l'état de tun et où les trouver.",
+   "shorts": {
+    "sh1": "Les tardigrades ne sont pas indestructibles",
+    "sh2": "Des millions dans une poignée de mousse",
+    "sh3": "L'animal qui revient de la poussière"
+   }
+  },
+  "es": {
+   "title": "Los tardígrados no son indestructibles. Esto es lo que los mata",
+   "hook": "Los tardígrados sobrevivieron al vacío espacial, pero no son indestructibles. Mitos y hechos: el experimento de 2007, el estado de tun y dónde encontrarlos.",
+   "shorts": {
+    "sh1": "Los tardígrados no son indestructibles",
+    "sh2": "Millones en un puñado de musgo",
+    "sh3": "El animal que vuelve del polvo"
+   }
+  },
+  "pt": {
+   "title": "Tardígrados não são indestrutíveis. O que realmente os mata",
+   "hook": "Tardígrados sobreviveram ao vácuo do espaço, mas não são indestrutíveis. Mitos e fatos: o experimento de 2007, o estado tun e onde encontrá-los.",
+   "shorts": {
+    "sh1": "Tardígrados não são indestrutíveis",
+    "sh2": "Milhões em um punhado de musgo",
+    "sh3": "O animal que volta da poeira"
+   }
+  },
+  "it": {
+   "title": "I tardigradi non sono indistruttibili. Cosa li uccide davvero",
+   "hook": "I tardigradi sono sopravvissuti al vuoto dello spazio, ma non sono indistruttibili. Miti e fatti: l'esperimento del 2007, lo stato di tun e dove trovarli.",
+   "shorts": {
+    "sh1": "I tardigradi non sono indistruttibili",
+    "sh2": "Milioni in una manciata di muschio",
+    "sh3": "L'animale che torna dalla polvere"
+   }
+  },
+  "nl": {
+   "title": "Beerdiertjes zijn niet onverwoestbaar. Dit doodt ze echt",
+   "hook": "Beerdiertjes overleefden het vacuüm van de ruimte, maar zijn niet onverwoestbaar. Mythes en feiten: het experiment van 2007, de tun-toestand en waar je ze vindt.",
+   "shorts": {
+    "sh1": "Beerdiertjes zijn niet onverwoestbaar",
+    "sh2": "Miljoenen in een handvol mos",
+    "sh3": "Het dier dat terugkeert uit stof"
+   }
+  },
+  "sv": {
+   "title": "Trögkrypare är inte oförstörbara. Det här dödar dem på riktigt",
+   "hook": "Trögkrypare överlevde rymdens vakuum men är inte oförstörbara. Myter och fakta: experimentet 2007, tun-tillståndet och var du hittar dem.",
+   "shorts": {
+    "sh1": "Trögkrypare är inte oförstörbara",
+    "sh2": "Miljoner i en handfull mossa",
+    "sh3": "Djuret som kommer tillbaka från damm"
+   }
+  },
+  "tr": {
+   "title": "Su Ayıları Yok Edilemez Değil. Onları Gerçekte Ne Öldürür",
+   "hook": "Su ayıları uzay boşluğunda hayatta kaldı ama yok edilemez değiller. Mitler ve gerçekler: 2007 deneyi, tun hâli ve onları nerede bulursunuz.",
+   "shorts": {
+    "sh1": "Su ayıları yok edilemez değil",
+    "sh2": "Bir avuç yosunda milyonlar var",
+    "sh3": "Tozdan geri dönen hayvan"
+   }
+  },
+  "ru": {
+   "title": "Тихоходки не неуязвимы. Что на самом деле их убивает",
+   "hook": "Тихоходки пережили вакуум космоса, но неуязвимыми не являются. Мифы и факты: эксперимент 2007 года, состояние тун и где их найти.",
+   "shorts": {
+    "sh1": "Тихоходки не неуязвимы",
+    "sh2": "Миллионы в горсти мха",
+    "sh3": "Животное, которое возвращается из пыли"
+   }
+  },
+  "uk": {
+   "title": "Тихоходки не невразливі. Що їх справді вбиває",
+   "hook": "Тихоходки пережили вакуум космосу, але невразливими не є. Міфи та факти: експеримент 2007 року, стан тун і де їх знайти.",
+   "shorts": {
+    "sh1": "Тихоходки не невразливі",
+    "sh2": "Мільйони в жмені моху",
+    "sh3": "Тварина, що повертається з пилу"
+   }
+  },
+  "ar": {
+   "title": "الدببة المائية ليست غير قابلة للتدمير. هذا ما يقتلها فعلا",
+   "hook": "نجت الدببة المائية من فراغ الفضاء لكنها ليست خارقة. خرافات وحقائق: تجربة 2007 وحالة التون وأين تجدها.",
+   "shorts": {
+    "sh1": "الدببة المائية ليست خارقة",
+    "sh2": "ملايين في حفنة طحلب",
+    "sh3": "الحيوان الذي يعود من الغبار"
+   }
+  },
+  "hi": {
+   "title": "टार्डिग्रेड अविनाशी नहीं हैं। असल में उन्हें क्या मारता है",
+   "hook": "टार्डिग्रेड अंतरिक्ष के निर्वात में बचे, पर अविनाशी नहीं हैं। मिथक और तथ्य: 2007 का प्रयोग, टुन अवस्था और इन्हें कहाँ पाएँ।",
+   "shorts": {
+    "sh1": "टार्डिग्रेड अविनाशी नहीं हैं",
+    "sh2": "मुट्ठी भर काई में लाखों",
+    "sh3": "धूल से लौट आने वाला जीव"
+   }
+  },
+  "id": {
+   "title": "Tardigrade Tidak Kebal Segalanya. Ini yang Benar-Benar Membunuhnya",
+   "hook": "Tardigrade selamat di ruang hampa angkasa, tapi tidak kebal segalanya. Mitos dan fakta: eksperimen 2007, keadaan tun, dan di mana menemukannya.",
+   "shorts": {
+    "sh1": "Tardigrade Tidak Kebal Segalanya",
+    "sh2": "Jutaan di Segenggam Lumut",
+    "sh3": "Hewan yang Kembali dari Debu"
+   }
+  },
+  "ja": {
+   "title": "クマムシは不死身じゃない。本当に彼らを倒すもの",
+   "hook": "クマムシは宇宙の真空を生き延びましたが、不死身ではありません。2007年の実験、乾眠(tun)、どこにいるのか。神話と事実を整理。",
+   "shorts": {
+    "sh1": "クマムシは不死身ではない",
+    "sh2": "ひとつかみのコケに何百万も",
+    "sh3": "ほこりから戻ってくる動物"
+   }
+  },
+  "ko": {
+   "title": "물곰은 불사신이 아니다. 진짜 물곰을 죽이는 것",
+   "hook": "물곰은 우주의 진공에서 살아남았지만 불사신은 아닙니다. 2007년 실험, 툰 상태, 어디서 찾을 수 있는지 신화와 사실을 가려봅니다.",
+   "shorts": {
+    "sh1": "물곰은 불사신이 아니다",
+    "sh2": "한 줌의 이끼에 수백만 마리",
+    "sh3": "먼지에서 돌아오는 동물"
+   }
+  },
+  "vi": {
+   "title": "Gấu Nước Không Bất Tử. Điều Thực Sự Giết Chúng",
+   "hook": "Gấu nước sống sót trong chân không vũ trụ nhưng không bất tử. Huyền thoại và sự thật: thí nghiệm 2007, trạng thái tun và nơi tìm thấy chúng.",
+   "shorts": {
+    "sh1": "Gấu nước không hề bất tử",
+    "sh2": "Hàng triệu con trong một nắm rêu",
+    "sh3": "Con vật sống lại từ bụi"
+   }
+  },
+  "th": {
+   "title": "หมีน้ำไม่ได้อมตะ สิ่งที่ฆ่ามันได้จริง",
+   "hook": "หมีน้ำรอดจากสุญญากาศในอวกาศ แต่ไม่ได้อมตะ ตำนานและข้อเท็จจริง: การทดลองปี 2007 สภาวะ tun และที่ที่พบมัน",
+   "shorts": {
+    "sh1": "หมีน้ำไม่ได้อมตะ",
+    "sh2": "หลายล้านตัวในตะไคร่กำมือเดียว",
+    "sh3": "สัตว์ที่กลับมาจากฝุ่น"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Everybody knows tardigrades are indestructible. You have probably heard it a hundred times. Boil them, freeze them, shoot them into space, they just keep going. There is only one problem: that is not quite true. Today we test six popular claims about water bears, and for each one we ask the same question: myth or fact? Some of the answers are even weirder than the legend.",
+   "queries": [
+    "Tardigrade",
+    "Water bear",
+    "Microscope",
+    "Moss"
+   ],
+   "vqueries": [
+    "microscope",
+    "moss macro",
+    "nature macro"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Claim one: they are tiny",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Claim number one: tardigrades are microscopic. Fact, mostly. Most of them are between five hundredths and half a millimetre long. The biggest species reach about one and a third millimetres. How big is that, really? So the largest ones are just visible to a sharp eye as a speck, about the size of a grain of fine sand. They have eight legs with little claws, a plump body and a face that looks like a vacuum cleaner, which is where the nickname water bear comes from. A German pastor and zoologist, Johann Goeze, first described them in 1773 and called them little water bears. A few years later, in 1776, the Italian scientist Lazzaro Spallanzani gave the group its scientific name, Tardigrada, which means slow walkers.",
+   "queries": [
+    "Tardigrade",
+    "Johann August Ephraim Goeze",
+    "Lazzaro Spallanzani",
+    "Microscope"
+   ],
+   "vqueries": [
+    "microscope",
+    "moss macro",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Claim two: they live only in weird places",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Claim number two: tardigrades live only in extreme places. Myth. They do live in extreme places, such as mountaintops, Antarctica and the deep sea. But they also live in tropical rainforests and in ordinary soil and moss. In fact, reference sources report up to three hundred thousand per square metre of soil, and in moss, more than two million per square metre. Do the picture in your head: that is a patch of moss the size of a bath towel holding millions of them. Surprised? Chances are, there is a colony of water bears within a few steps of wherever you are right now, quietly waiting for rain.",
+   "queries": [
+    "Moss",
+    "Tardigrade",
+    "Rainforest",
+    "Antarctica"
+   ],
+   "vqueries": [
+    "moss macro",
+    "forest rain",
+    "mountain landscape"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Claim three: they never die when dried",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Claim number three: when they dry out, they stop living. Half myth, half fact, and it is the most interesting one. When water disappears, a tardigrade curls into a shrivelled ball called a tun. Its metabolism slows to a crawl. It can stay in that state for years, then rehydrate and walk off like nothing happened. In that dry state, reference sources say it can tolerate temperatures from about minus two hundred seventy-two degrees Celsius, nearly absolute zero, up to about one hundred forty-nine degrees, although the hot end is only for short periods. So how do they do it? It is not that they cannot be harmed, it is that they have a very clever way to wait.",
+   "queries": [
+    "Tardigrade",
+    "Cryptobiosis",
+    "Absolute zero",
+    "Desiccation"
+   ],
+   "vqueries": [
+    "desert dry",
+    "frozen ice",
+    "microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Claim four: they survived in space",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Claim number four: tardigrades survived the vacuum of space. Fact, and it is the one that made them famous. In September 2007, a European Space Agency mission called FOTON-M3 carried dried tardigrades of two species, plus their eggs, into low orbit. They were exposed to open space for ten days, about two hundred sixty kilometres up. Researchers reported that many survived the vacuum and the cosmic radiation, and some even laid eggs that hatched normally after the animals were rehydrated. The study was published in the journal Current Biology and is usually described as the first time that animals were tested in open space. Why was that so surprising? It was a surprising result. Nobody expected a creature the size of a sand grain to shrug off the vacuum.",
+   "queries": [
+    "FOTON-M3",
+    "European Space Agency",
+    "Earth orbit",
+    "Tardigrade"
+   ],
+   "vqueries": [
+    "earth from space",
+    "rocket launch",
+    "satellite orbit"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Claim five: space can not hurt them",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Claim number five: nothing in space can hurt them. Myth, and this is the part the legend leaves out. The same experiment had a second group that was exposed to the full ultraviolet light of the Sun. Compared with the vacuum, that was far more deadly. Reference sources say only a small handful of animals survived it. Reports differ on how much the vacuum alone affected survival, but they agree on this: the animals were most vulnerable to unfiltered solar UV. So what does that mean? Think about it like a sunny day without sunscreen. The vacuum was not the enemy. The Sun was. And that single detail changes the headline from indestructible to impressive.",
+   "queries": [
+    "Ultraviolet",
+    "Sun",
+    "Space",
+    "Tardigrade"
+   ],
+   "vqueries": [
+    "sun solar",
+    "earth from space",
+    "microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Claim six: they can survive anything on Earth",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Claim number six: tardigrades can survive anything on Earth. Myth again, with some fascinating exceptions. As active animals, researchers have shown that they can survive impacts up to about nine hundred metres per second, and brief shock pressures around one point one four gigapascals. For comparison, nine hundred metres per second is faster than the speed of sound in air. Impressive? That sounds like a record, but note that active animals, not dried ones, were tested, and the survival was not total. In nature, what really kills tardigrades is mundane: heat that is too high for too long, being eaten, or drying out too fast, without time to prepare. The tun state is a skill, not a superpower.",
+   "queries": [
+    "Tardigrade",
+    "Shock wave",
+    "Impact",
+    "Speed of sound"
+   ],
+   "vqueries": [
+    "laboratory",
+    "microscope",
+    "nature macro"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreamer.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "How old is the family",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a fun bonus fact. How long have tardigrades been around? The earliest known fossil is from the Cambrian, roughly five hundred million years ago. And the oldest remains of the modern kind are about ninety million years old, preserved in amber from the Late Cretaceous, when dinosaurs still walked the Earth. Do the maths: the oldest amber tardigrades lived about twenty-four million years before the asteroid that ended the dinosaurs, and they are still here. There are roughly fifteen hundred known species today. The group has seen multiple mass extinctions come and go. Surviving them does not need superpowers, just a very good plan for bad days.",
+   "queries": [
+    "Cambrian",
+    "Amber",
+    "Late Cretaceous",
+    "Tardigrade"
+   ],
+   "vqueries": [
+    "amber fossil",
+    "dinosaur museum",
+    "microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The second trip",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Tardigrades have flown more than once. In 2011, they were also carried to the International Space Station during the space shuttle mission STS-134. Researchers use them as test subjects for questions like, how does radiation damage cells, and how do living things survive dryness and cold? Why would that matter on Earth? Because the tricks tardigrades use to protect their cells might inspire new ways to store delicate biological material without refrigeration. That is a hope, not a promise, and researchers are still working it out. But it shows why a tiny animal in a puddle of moss is more than a curiosity: it is a free lesson in survival engineering.",
+   "queries": [
+    "Space Shuttle Endeavour",
+    "International Space Station",
+    "STS-134",
+    "Tardigrade"
+   ],
+   "vqueries": [
+    "space station",
+    "rocket launch",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "What scientists still ask",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what is still unanswered? Researchers are still working on how exactly the tun protects the animal's cells, and which molecules do the most work. They also debate how much of the toughness is special to tardigrades and how much is shared with other tiny animals. The researchers behind the 2007 space study suggested that other small creatures, for example rotifers, nematodes and brine shrimp, might also be able to survive unprotected spaceflight, since they share the same tolerance for dryness. That is a very honest line to end on: the story is not that tardigrades are alone in being tough, it is that we only recently thought to ask the question.",
+   "queries": [
+    "Rotifer",
+    "Nematode",
+    "Brine shrimp",
+    "Tardigrade"
+   ],
+   "vqueries": [
+    "microscope",
+    "laboratory",
+    "nature macro"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Scorecard",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's score the claims. Tiny: fact. Only live in extreme places: myth. Dried tardigrades stop living: half and half, they pause. Survived space: fact. Space can not hurt them: myth, sunlight did most of the damage. Survive anything on Earth: myth. That is three myths, two facts and one in between. And the true story is better than the legend, because it is about a method, not magic: when life is hard, shrink, dry out, and wait. A lot of other organisms use that strategy, but none of them is as cute under a microscope.",
+   "queries": [
+    "Tardigrade",
+    "Moss",
+    "Microscope",
+    "Water"
+   ],
+   "vqueries": [
+    "microscope",
+    "moss macro",
+    "rain drops"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Takeaway",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So next time someone tells you tardigrades are indestructible, you now have a better line: they are not indestructible, they are patient. They can wait for years, in a dried-out ball, until the rain comes back. They can survive the vacuum of space for ten days, but not the full ultraviolet of the Sun. And they probably live in a patch of moss within walking distance of you right now. If you have a cheap microscope, a bit of wet moss and some patience, you can go meet one. The real surprise of this animal is not that it is a superhero. It is that it is ordinary, everywhere, and so good at waiting.",
+   "queries": [
+    "Tardigrade",
+    "Moss",
+    "Microscope",
+    "Rain"
+   ],
+   "vqueries": [
+    "moss macro",
+    "microscope",
+    "forest rain"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Tardigrades Are Not Indestructible",
+   "text": "Everyone says tardigrades are indestructible. Here is what the 2007 space experiment really showed. Dried tardigrades spent ten days in open space. Many survived the vacuum and the cosmic radiation. But when they were exposed to the full ultraviolet light of the Sun, only a few made it. So the vacuum was not the enemy. The Sun was. Tardigrades are not invincible. They are just very good at waiting.",
+   "source_segs": [
+    "s05",
+    "s06"
+   ],
+   "music": "Dreamer.mp3",
+   "desc_line": "The truth about the tardigrade space experiment: the Sun, not the vacuum, was the danger.",
+   "hashtags": [
+    "#shorts",
+    "#animals",
+    "#space",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "There Are Millions in a Patch of Moss",
+   "text": "Where do tardigrades live? Not just in extreme places. They live in ordinary soil and moss. Reference sources report up to three hundred thousand per square metre of soil. In moss, more than two million per square metre. That is millions of tiny eight-legged animals in a patch of moss the size of a bath towel. There is probably a colony within walking distance of you right now, just waiting for rain.",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Heartwarming.mp3",
+   "desc_line": "Millions of tardigrades can live in one square metre of moss.",
+   "hashtags": [
+    "#shorts",
+    "#nature",
+    "#animals",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The Animal That Came Back From Dust",
+   "text": "When water disappears, a tardigrade curls into a shrivelled ball called a tun. Its metabolism slows to a crawl, and it can wait for years. Then you add water, and it walks off like nothing happened. In this state it can tolerate temperatures from about minus two hundred seventy-two degrees Celsius up to about one hundred forty-nine. It is not magic. It is a very clever way to wait for better days.",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "How the tardigrade's dried tun state lets it wait for years.",
+   "hashtags": [
+    "#shorts",
+    "#biology",
+    "#animals",
+    "#science"
+   ]
+  }
+ ]
+}
