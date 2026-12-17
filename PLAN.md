@@ -1,15 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **st 16. 12. 16:00** – Arctic vs Antarctica: Which Pole Is Really in Trouble?
-Připravených scénářů ve frontě: **5**
+Další video vyjde: **čt 17. 12. 19:00** – This New Telescope Did a Month of Work in 9 Hours
+Připravených scénářů ve frontě: **6**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| st 9. 12. 15:00 | Short | Voyager 1 Is So Far Away, Messages Take a Day to Arrive | https://youtu.be/qUuQ9qKCOtE |
-| st 9. 12. 18:00 | Short | Earth Was Less Than One Pixel in This Photo | https://youtu.be/GD6QCzvM_dI |
-| st 9. 12. 20:00 | Video | Voyager 1 Is Now One Light-Day Away (What It Found) | https://youtu.be/_2L8AOcb788 |
-| st 9. 12. 22:00 | Short | What They Found at the Bottom of the Mariana Trench | https://youtu.be/Ut7dVQDi16I |
-| čt 10. 12. 01:00 | Short | NASA Fixed Voyager 1 From 15 Billion Miles Away | https://youtu.be/O9qx0-cp_cE |
 | čt 10. 12. 14:00 | Short | The Strangest Shooting Stars of the Year | https://youtu.be/3fcuBH7sFvY |
 | čt 10. 12. 16:00 | Short | This Space Rock Gets Hotter Than Molten Lead | https://youtu.be/Xo7JoJDZoUc |
 | čt 10. 12. 17:00 | Video | The Geminids Peak Soon (And They Come From a Rock) | https://youtu.be/h2FC6GHnnPk |
@@ -61,8 +56,18 @@ Připravených scénářů ve frontě: **5**
 | čt 17. 12. 01:00 | Short | If the Moon Vanished, Tides Would Shrink | https://youtu.be/NDr1dBb0eUo |
 | čt 17. 12. 03:00 | Short | Corals Spawn by Moonlight | https://youtu.be/uc1dMM-OJ6o |
 | čt 17. 12. 13:00 | Short | A Month of Work in Nine Hours | https://youtu.be/z0wR9eaL70A |
+| čt 17. 12. 16:00 | Short | Three Hundred Million Stars, One Photo | https://youtu.be/YNXt4gWEWbM |
+| čt 17. 12. 18:00 | Short | The Telescope That Deletes Stars | https://youtu.be/m_Y1F8lp2mg |
 | čt 17. 12. 19:00 | Video | This New Telescope Did a Month of Work in 9 Hours | https://youtu.be/_HA-qfzXy4s |
 | čt 17. 12. 21:00 | Short | A Temple Older Than Pottery | https://youtu.be/nOXJtdRh2M0 |
 | pá 18. 12. 00:00 | Short | Carved Predators, Eaten Gazelle | https://youtu.be/-Hs-pAsPaWI |
 | pá 18. 12. 01:00 | Video | This 11,500-Year-Old Temple Still Has No Explanation | https://youtu.be/sbWGtWYTLy0 |
 | pá 18. 12. 04:00 | Short | Ninety Percent Is Still Buried | https://youtu.be/7qMNGtBVKEY |
+| pá 18. 12. 14:00 | Short | The Sun Has an Invisible Shield | https://youtu.be/k7qyq3Ac7bI |
+| pá 18. 12. 16:00 | Short | A Belt That Was Never a Belt | https://youtu.be/sDKpQOfvTAs |
+| pá 18. 12. 17:00 | Video | Something Strange Was Just Found at the Edge of Our Solar System | https://youtu.be/CFpXSGE-4lI |
+| pá 18. 12. 19:00 | Short | We Live Where Two Clouds Overlap | https://youtu.be/6cMvZ5l3yUk |
+| pá 18. 12. 21:00 | Short | A Supersonic Jet That Does Not Boom | https://youtu.be/aGqh2p_zYzk |
+| pá 18. 12. 23:00 | Video | NASA Built a Supersonic Jet That Does Not Boom | https://youtu.be/dLbuqoWAvMQ |
+| so 19. 12. 01:00 | Short | Why Does an F-15 Fly Next to It? | https://youtu.be/ykVaRB1eTlY |
+| so 19. 12. 03:00 | Short | Math Check: Mach 1.4 Is 924 mph | https://youtu.be/L8HNxgxvNDc |

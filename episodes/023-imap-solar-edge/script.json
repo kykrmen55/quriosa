@@ -45,9 +45,9 @@
    "video_id": "_2L8AOcb788"
   },
   {
-   "thumb": "../022-roman-first-images/thumbnail.png",
-   "title": "This New Telescope Did a Month of Work in 9 Hours",
-   "video_id": "_HA-qfzXy4s"
+   "thumb": "../003-geminids/thumbnail.png",
+   "title": "The Geminids Peak Soon (And They Come From a Rock)",
+   "video_id": "h2FC6GHnnPk"
   }
  ],
  "thumbnail": {
@@ -64,7 +64,7 @@
   "https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere"
  ],
  "id": "023-imap-solar-edge",
- "status": "ready",
+ "status": "uploaded",
  "loc": {
   "cs": {
    "title": "Na okraji sluneční soustavy našli něco divného",
@@ -297,14 +297,30 @@
     "space stars",
     "aurora"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Floating_Cities.mp3"
+   "music": "Floating_Cities.mp3",
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s03",
@@ -358,7 +374,11 @@
      "end"
     ]
    ],
-   "music": "Dreams_Become_Real.mp3"
+   "music": "Dreams_Become_Real.mp3",
+   "bad_v": [
+    0,
+    2
+   ]
   },
   {
    "id": "s05",
@@ -378,14 +398,27 @@
     "fire plasma",
     "space stars"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    3,
+    5
+   ]
   },
   {
    "id": "s06",
@@ -405,7 +438,18 @@
     "galaxy space",
     "nebula space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
@@ -432,7 +476,13 @@
     "space stars",
     "telescope"
    ],
-   "bad": [],
+   "bad": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
@@ -459,7 +509,15 @@
     "space stars",
     "galaxy space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
    "sfx": [
     [
      "whoosh",
@@ -486,7 +544,10 @@
     "galaxy space",
     "nebula"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
@@ -513,7 +574,10 @@
     "aurora",
     "space stars"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
@@ -540,7 +604,17 @@
     "spacecraft space",
     "stars space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    11
+   ],
    "sfx": [
     [
      "whoosh",
@@ -567,7 +641,14 @@
     "space stars",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
    "sfx": [
     [
      "whoosh",

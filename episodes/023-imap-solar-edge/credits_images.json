@@ -1,0 +1,1115 @@
+{
+ "s01": [
+  {
+   "title": "File:IBEX spacecraft model.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/IBEX_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_spacecraft_model.png",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s01/00.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:IBEX spacecraft.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/IBEX_spacecraft.jpg/1920px-IBEX_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_spacecraft.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard Conceptual Image Lab",
+   "file": "img/s01/01.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.282
+  },
+  {
+   "title": "File:IBEX Artist Impression.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/IBEX_Artist_Impression.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_Artist_Impression.jpg",
+   "license": "Public domain",
+   "artist": "NASA GSFC (Goddard Space Flight Center)",
+   "file": "img/s01/02.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.281
+  },
+  {
+   "title": "File:IBEX Lo sensor.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/IBEX_Lo_sensor.jpg/1920px-IBEX_Lo_sensor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_Lo_sensor.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s01/03.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.271
+  },
+  {
+   "title": "File:IBEX spin balance testing.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/IBEX_spin_balance_testing.jpg/1920px-IBEX_spin_balance_testing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_spin_balance_testing.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Vandenberg Air Force Base",
+   "file": "img/s01/04.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.274
+  },
+  {
+   "title": "File:IBEX and Star-27.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/IBEX_and_Star-27.jpg/1920px-IBEX_and_Star-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_and_Star-27.jpg",
+   "license": "Public domain",
+   "artist": "NASA (John F. Kennedy Space Center)",
+   "file": "img/s01/05.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.273
+  }
+ ],
+ "s02": [
+  {
+   "title": "File:Ibexheliosphererevised.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ibexheliosphererevised.jpg/1920px-Ibexheliosphererevised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibexheliosphererevised.jpg",
+   "license": "Public domain",
+   "artist": "Credits: NASA/IBEX/Adler Planetarium",
+   "file": "img/s02/00.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:Heliosphere sv.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Heliosphere_sv.jpg/1920px-Heliosphere_sv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Heliosphere_sv.jpg",
+   "license": "Public domain",
+   "artist": "NASA/me",
+   "file": "img/s02/01.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:NASA Heliosphere Mod.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Heliosphere_Mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Heliosphere_Mod.jpg",
+   "license": "CC0",
+   "artist": "Judith Nabb",
+   "file": "img/s02/02.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.249
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1920px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s02/03.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.355
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region CAT.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Voyager_1_entering_heliosheath_region_CAT.jpg/1920px-Voyager_1_entering_heliosheath_region_CAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_CAT.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s02/04.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:The Heliosphere Within The Milky Way Galaxy (SVS20406 - X24 BigText Print).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png/1920px-The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_X24_BigText_Print).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/Jonathan North",
+   "file": "img/s02/05.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:The Day the Solar Wind Disappeared from Mars (SVS14477 - MAVEN Solar Wind Disappear V4).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/The_Day_the_Solar_Wind_Disappeared_from_Mars_%28SVS14477_-_MAVEN_Solar_Wind_Disappear_V4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Day_the_Solar_Wind_Disappeared_from_Mars_(SVS14477_-_MAVEN_Solar_Wind_Disappear_V4).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Dan Gallagher, ADNET Systems, Inc./Aaron E. Lepsch, USRA",
+   "file": "img/s02/06.jpg",
+   "query": "Solar wind",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region-ar.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voyager_1_entering_heliosheath_region-ar.jpg/1920px-Voyager_1_entering_heliosheath_region-ar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region-ar.jpg",
+   "license": "Public domain",
+   "artist": "Original: NASA/Walt Feimer\nDerivative: باسم",
+   "file": "img/s02/07.jpg",
+   "query": "Heliosheath",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region sv.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Voyager_1_entering_heliosheath_region_sv.jpg/1920px-Voyager_1_entering_heliosheath_region_sv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_sv.jpg",
+   "license": "Public domain",
+   "artist": "Original work by NASA, translation to Swedish by Njaelkies Lea",
+   "file": "img/s02/08.jpg",
+   "query": "Heliosheath",
+   "clip_score": 0.329
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region fr.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Voyager_1_entering_heliosheath_region_fr.jpg/1920px-Voyager_1_entering_heliosheath_region_fr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_fr.jpg",
+   "license": "Public domain",
+   "artist": "The original uploader was Yapa at French Wikipedia.",
+   "file": "img/s02/09.jpg",
+   "query": "Heliosheath",
+   "clip_score": 0.359
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region-no.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Voyager_1_entering_heliosheath_region-no.jpg/1920px-Voyager_1_entering_heliosheath_region-no.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region-no.jpg",
+   "license": "Public domain",
+   "artist": "Original work by NASA, translation to Norwegian by Cocu",
+   "file": "img/s02/10.jpg",
+   "query": "Heliosheath",
+   "clip_score": 0.326
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region2 czech.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Voyager_1_entering_heliosheath_region2_czech.jpg/1920px-Voyager_1_entering_heliosheath_region2_czech.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region2_czech.jpg",
+   "license": "Public domain",
+   "artist": "en:NASA, User:Harold17",
+   "file": "img/s02/11.jpg",
+   "query": "Heliosheath",
+   "clip_score": 0.309
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region-ja.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Voyager_1_entering_heliosheath_region-ja.jpg/1920px-Voyager_1_entering_heliosheath_region-ja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region-ja.jpg",
+   "license": "Public domain",
+   "artist": "Voyager_1_entering_heliosheath_region.jpg: created by NASA\nderivative work: Nesnad (talk)",
+   "file": "img/s02/12.jpg",
+   "query": "Heliosheath",
+   "clip_score": 0.294
+  },
+  {
+   "title": "File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg/1920px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+   "license": "Public domain",
+   "artist": "NASA/SDO (AIA)",
+   "file": "img/s02/13.jpg",
+   "query": "Sun",
+   "clip_score": 0.316
+  },
+  {
+   "title": "File:Sun in H-alpha – Solar Activity from Prishtina Observatory.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg/1920px-Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg",
+   "license": "CC0",
+   "artist": "Astroclubkosova",
+   "file": "img/s02/14.jpg",
+   "query": "Sun",
+   "clip_score": 0.313
+  }
+ ],
+ "s03": [
+  {
+   "title": "File:IBEX spacecraft model.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/IBEX_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_spacecraft_model.png",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s03/00.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:IBEX spacecraft.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/IBEX_spacecraft.jpg/1920px-IBEX_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_spacecraft.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard Conceptual Image Lab",
+   "file": "img/s03/01.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.3
+  },
+  {
+   "title": "File:IBEX Artist Impression.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/IBEX_Artist_Impression.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_Artist_Impression.jpg",
+   "license": "Public domain",
+   "artist": "NASA GSFC (Goddard Space Flight Center)",
+   "file": "img/s03/02.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.293
+  },
+  {
+   "title": "File:IBEX Lo sensor.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/IBEX_Lo_sensor.jpg/1920px-IBEX_Lo_sensor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_Lo_sensor.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s03/03.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.338
+  },
+  {
+   "title": "File:IBEX spin balance testing.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/IBEX_spin_balance_testing.jpg/1920px-IBEX_spin_balance_testing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_spin_balance_testing.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Vandenberg Air Force Base",
+   "file": "img/s03/04.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:IBEX and Star-27.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/IBEX_and_Star-27.jpg/1920px-IBEX_and_Star-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IBEX_and_Star-27.jpg",
+   "license": "Public domain",
+   "artist": "NASA (John F. Kennedy Space Center)",
+   "file": "img/s03/05.jpg",
+   "query": "Interstellar Boundary Explorer",
+   "clip_score": 0.291
+  },
+  {
+   "title": "File:Ibexheliosphererevised.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ibexheliosphererevised.jpg/1920px-Ibexheliosphererevised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibexheliosphererevised.jpg",
+   "license": "Public domain",
+   "artist": "Credits: NASA/IBEX/Adler Planetarium",
+   "file": "img/s03/06.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.271
+  },
+  {
+   "title": "File:Heliosphere sv.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Heliosphere_sv.jpg/1920px-Heliosphere_sv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Heliosphere_sv.jpg",
+   "license": "Public domain",
+   "artist": "NASA/me",
+   "file": "img/s03/07.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.282
+  },
+  {
+   "title": "File:NASA Heliosphere Mod.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Heliosphere_Mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Heliosphere_Mod.jpg",
+   "license": "CC0",
+   "artist": "Judith Nabb",
+   "file": "img/s03/08.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.277
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1920px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s03/09.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.355
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region CAT.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Voyager_1_entering_heliosheath_region_CAT.jpg/1920px-Voyager_1_entering_heliosheath_region_CAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_CAT.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s03/10.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:The Heliosphere Within The Milky Way Galaxy (SVS20406 - X24 BigText Print).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png/1920px-The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_X24_BigText_Print).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/Jonathan North",
+   "file": "img/s03/11.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.305
+  }
+ ],
+ "s04": [],
+ "s05": [
+  {
+   "title": "File:Solar Cycle 25 prediction and progression.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Solar_Cycle_25_prediction_and_progression.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Solar_Cycle_25_prediction_and_progression.png",
+   "license": "Public domain",
+   "artist": "NOAA",
+   "file": "img/s05/00.jpg",
+   "query": "Solar cycle",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:The Solar Cycle XRay hi.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/The_Solar_Cycle_XRay_hi.jpg/1920px-The_Solar_Cycle_XRay_hi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Solar_Cycle_XRay_hi.jpg",
+   "license": "CC0",
+   "artist": "David Chenette, Joseph B. Gurman, Loren W. Acton",
+   "file": "img/s05/01.jpg",
+   "query": "Solar cycle",
+   "clip_score": 0.309
+  },
+  {
+   "title": "File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg/1920px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+   "license": "Public domain",
+   "artist": "NASA/SDO (AIA)",
+   "file": "img/s05/02.jpg",
+   "query": "Sun",
+   "clip_score": 0.316
+  },
+  {
+   "title": "File:Sun in H-alpha – Solar Activity from Prishtina Observatory.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg/1920px-Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg",
+   "license": "CC0",
+   "artist": "Astroclubkosova",
+   "file": "img/s05/03.jpg",
+   "query": "Sun",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Ibexheliosphererevised.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ibexheliosphererevised.jpg/1920px-Ibexheliosphererevised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibexheliosphererevised.jpg",
+   "license": "Public domain",
+   "artist": "Credits: NASA/IBEX/Adler Planetarium",
+   "file": "img/s05/04.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:Heliosphere sv.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Heliosphere_sv.jpg/1920px-Heliosphere_sv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Heliosphere_sv.jpg",
+   "license": "Public domain",
+   "artist": "NASA/me",
+   "file": "img/s05/05.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.268
+  },
+  {
+   "title": "File:NASA Heliosphere Mod.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Heliosphere_Mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Heliosphere_Mod.jpg",
+   "license": "CC0",
+   "artist": "Judith Nabb",
+   "file": "img/s05/06.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.243
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1920px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s05/07.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.355
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region CAT.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Voyager_1_entering_heliosheath_region_CAT.jpg/1920px-Voyager_1_entering_heliosheath_region_CAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_CAT.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s05/08.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:The Heliosphere Within The Milky Way Galaxy (SVS20406 - X24 BigText Print).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png/1920px-The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_X24_BigText_Print).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/Jonathan North",
+   "file": "img/s05/09.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:Airplane vortex edit.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Airplane_vortex_edit.jpg/1920px-Airplane_vortex_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Airplane_vortex_edit.jpg",
+   "license": "Public domain",
+   "artist": "NASA Langley Research Center (NASA-LaRC), Edited by Fir0002",
+   "file": "img/s05/10.jpg",
+   "query": "Vortex",
+   "clip_score": 0.273
+  }
+ ],
+ "s06": [
+  {
+   "title": "File:Neutron star magnetic fields simulation.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Neutron_star_magnetic_fields_simulation.jpg/1920px-Neutron_star_magnetic_fields_simulation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neutron_star_magnetic_fields_simulation.jpg",
+   "license": "Public domain",
+   "artist": "NASA Jet propulsion laboratory",
+   "file": "img/s06/00.jpg",
+   "query": "Magnetic field",
+   "clip_score": 0.235
+  },
+  {
+   "title": "File:Solar Magnetic Field - from Solar Minimum to Solar Maximum (SVS5543 - PFSSbasicView inertial HD1080i 0344).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Solar_Magnetic_Field_-_from_Solar_Minimum_to_Solar_Maximum_%28SVS5543_-_PFSSbasicView_inertial_HD1080i_0344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Solar_Magnetic_Field_-_from_Solar_Minimum_to_Solar_Maximum_(SVS5543_-_PFSSbasicView_inertial_HD1080i_0344).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Global Science and Technology, Inc./Tom Bridgman, eMITS/Joy Ng, ADNET Systems, ",
+   "file": "img/s06/01.jpg",
+   "query": "Magnetic field",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:Solar Magnetic Field - from Solar Minimum to Solar Maximum (SVS5543 - PFSSSDOView school inertial HD1080i 0344).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Solar_Magnetic_Field_-_from_Solar_Minimum_to_Solar_Maximum_%28SVS5543_-_PFSSSDOView_school_inertial_HD1080i_0344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Solar_Magnetic_Field_-_from_Solar_Minimum_to_Solar_Maximum_(SVS5543_-_PFSSSDOView_school_inertial_HD1080i_0344).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Global Science and Technology, Inc./Tom Bridgman, eMITS/Joy Ng, ADNET Systems, ",
+   "file": "img/s06/02.jpg",
+   "query": "Magnetic field",
+   "clip_score": 0.322
+  },
+  {
+   "title": "File:Solar Magnetic Field - from Solar Minimum to Solar Maximum (SVS5543 - PFSSSDOView inertial HD1080i 0344).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Solar_Magnetic_Field_-_from_Solar_Minimum_to_Solar_Maximum_%28SVS5543_-_PFSSSDOView_inertial_HD1080i_0344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Solar_Magnetic_Field_-_from_Solar_Minimum_to_Solar_Maximum_(SVS5543_-_PFSSSDOView_inertial_HD1080i_0344).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Global Science and Technology, Inc./Tom Bridgman, eMITS/Joy Ng, ADNET Systems, ",
+   "file": "img/s06/03.jpg",
+   "query": "Magnetic field",
+   "clip_score": 0.324
+  },
+  {
+   "title": "File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg/1920px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+   "license": "Public domain",
+   "artist": "NASA/SDO (AIA)",
+   "file": "img/s06/04.jpg",
+   "query": "Sun",
+   "clip_score": 0.316
+  },
+  {
+   "title": "File:Sun in H-alpha – Solar Activity from Prishtina Observatory.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg/1920px-Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg",
+   "license": "CC0",
+   "artist": "Astroclubkosova",
+   "file": "img/s06/05.jpg",
+   "query": "Sun",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Ibexheliosphererevised.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ibexheliosphererevised.jpg/1920px-Ibexheliosphererevised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibexheliosphererevised.jpg",
+   "license": "Public domain",
+   "artist": "Credits: NASA/IBEX/Adler Planetarium",
+   "file": "img/s06/06.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.27
+  },
+  {
+   "title": "File:Heliosphere sv.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Heliosphere_sv.jpg/1920px-Heliosphere_sv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Heliosphere_sv.jpg",
+   "license": "Public domain",
+   "artist": "NASA/me",
+   "file": "img/s06/07.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.268
+  },
+  {
+   "title": "File:NASA Heliosphere Mod.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Heliosphere_Mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Heliosphere_Mod.jpg",
+   "license": "CC0",
+   "artist": "Judith Nabb",
+   "file": "img/s06/08.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.261
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1920px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s06/09.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.355
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region CAT.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Voyager_1_entering_heliosheath_region_CAT.jpg/1920px-Voyager_1_entering_heliosheath_region_CAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_CAT.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s06/10.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:The Heliosphere Within The Milky Way Galaxy (SVS20406 - X24 BigText Print).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png/1920px-The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_X24_BigText_Print).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/Jonathan North",
+   "file": "img/s06/11.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.305
+  }
+ ],
+ "s07": [
+  {
+   "title": "File:Iapetus as seen by the Cassini probe - 20071008.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Iapetus_as_seen_by_the_Cassini_probe_-_20071008.jpg/1920px-Iapetus_as_seen_by_the_Cassini_probe_-_20071008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Iapetus_as_seen_by_the_Cassini_probe_-_20071008.jpg",
+   "license": "Public domain",
+   "artist": "NASA / JPL / Space Science Institute",
+   "file": "img/s07/00.jpg",
+   "query": "Cassini",
+   "clip_score": 0.272
+  },
+  {
+   "title": "File:Top view of the rings of Saturn by Cassini - October 10, 2013.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg/1920px-Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech/SSI/Cornell",
+   "file": "img/s07/01.jpg",
+   "query": "Cassini",
+   "clip_score": 0.309
+  },
+  {
+   "title": "File:Saturn from Cassini Orbiter (2004-10-06).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Saturn_from_Cassini_Orbiter_%282004-10-06%29.jpg/1920px-Saturn_from_Cassini_Orbiter_%282004-10-06%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Saturn_from_Cassini_Orbiter_(2004-10-06).jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL/Space Science Institute",
+   "file": "img/s07/02.jpg",
+   "query": "Cassini",
+   "clip_score": 0.323
+  },
+  {
+   "title": "File:PIA17218 – A Farewell to Saturn, Brightened Version.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/PIA17218_%E2%80%93_A_Farewell_to_Saturn%2C_Brightened_Version.jpg/1920px-PIA17218_%E2%80%93_A_Farewell_to_Saturn%2C_Brightened_Version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PIA17218_%E2%80%93_A_Farewell_to_Saturn,_Brightened_Version.jpg",
+   "license": "Public domain",
+   "artist": "NASA / JPL-Caltech / Space Science Institute",
+   "file": "img/s07/03.jpg",
+   "query": "Cassini",
+   "clip_score": 0.353
+  },
+  {
+   "title": "File:Saturn global view from Cassini, rings open Better Colour.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png/1920px-Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+   "license": "Public domain",
+   "artist": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+   "file": "img/s07/04.jpg",
+   "query": "Cassini",
+   "clip_score": 0.323
+  },
+  {
+   "title": "File:Mimas Cassini.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mimas_Cassini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Mimas_Cassini.jpg",
+   "license": "Public domain",
+   "artist": "NASA / JPL-Caltech / Space Science Institute",
+   "file": "img/s07/05.jpg",
+   "query": "Cassini",
+   "clip_score": 0.281
+  },
+  {
+   "title": "File:Ibexheliosphererevised.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ibexheliosphererevised.jpg/1920px-Ibexheliosphererevised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibexheliosphererevised.jpg",
+   "license": "Public domain",
+   "artist": "Credits: NASA/IBEX/Adler Planetarium",
+   "file": "img/s07/06.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.26
+  },
+  {
+   "title": "File:Heliosphere sv.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Heliosphere_sv.jpg/1920px-Heliosphere_sv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Heliosphere_sv.jpg",
+   "license": "Public domain",
+   "artist": "NASA/me",
+   "file": "img/s07/07.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.268
+  },
+  {
+   "title": "File:NASA Heliosphere Mod.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Heliosphere_Mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Heliosphere_Mod.jpg",
+   "license": "CC0",
+   "artist": "Judith Nabb",
+   "file": "img/s07/08.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.243
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1920px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s07/09.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.355
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region CAT.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Voyager_1_entering_heliosheath_region_CAT.jpg/1920px-Voyager_1_entering_heliosheath_region_CAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_CAT.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s07/10.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:The Heliosphere Within The Milky Way Galaxy (SVS20406 - X24 BigText Print).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png/1920px-The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_X24_BigText_Print).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/Jonathan North",
+   "file": "img/s07/11.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.305
+  }
+ ],
+ "s08": [
+  {
+   "title": "File:Ibexheliosphererevised.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ibexheliosphererevised.jpg/1920px-Ibexheliosphererevised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibexheliosphererevised.jpg",
+   "license": "Public domain",
+   "artist": "Credits: NASA/IBEX/Adler Planetarium",
+   "file": "img/s08/00.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:Heliosphere sv.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Heliosphere_sv.jpg/1920px-Heliosphere_sv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Heliosphere_sv.jpg",
+   "license": "Public domain",
+   "artist": "NASA/me",
+   "file": "img/s08/01.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:NASA Heliosphere Mod.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Heliosphere_Mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Heliosphere_Mod.jpg",
+   "license": "CC0",
+   "artist": "Judith Nabb",
+   "file": "img/s08/02.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.268
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1920px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s08/03.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.355
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region CAT.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Voyager_1_entering_heliosheath_region_CAT.jpg/1920px-Voyager_1_entering_heliosheath_region_CAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_CAT.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s08/04.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:The Heliosphere Within The Milky Way Galaxy (SVS20406 - X24 BigText Print).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png/1920px-The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_X24_BigText_Print).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/Jonathan North",
+   "file": "img/s08/05.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:Neutron star magnetic fields simulation.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Neutron_star_magnetic_fields_simulation.jpg/1920px-Neutron_star_magnetic_fields_simulation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neutron_star_magnetic_fields_simulation.jpg",
+   "license": "Public domain",
+   "artist": "NASA Jet propulsion laboratory",
+   "file": "img/s08/06.jpg",
+   "query": "Magnetic field",
+   "clip_score": 0.271
+  },
+  {
+   "title": "File:Solar Magnetic Field - from Solar Minimum to Solar Maximum (SVS5543 - PFSSSDOView school inertial HD1080i 0344).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Solar_Magnetic_Field_-_from_Solar_Minimum_to_Solar_Maximum_%28SVS5543_-_PFSSSDOView_school_inertial_HD1080i_0344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Solar_Magnetic_Field_-_from_Solar_Minimum_to_Solar_Maximum_(SVS5543_-_PFSSSDOView_school_inertial_HD1080i_0344).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Global Science and Technology, Inc./Tom Bridgman, eMITS/Joy Ng, ADNET Systems, ",
+   "file": "img/s08/07.jpg",
+   "query": "Magnetic field",
+   "clip_score": 0.331
+  }
+ ],
+ "s09": [
+  {
+   "title": "File:Interstellar medium annotated.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Interstellar_medium_annotated.jpg/1920px-Interstellar_medium_annotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Interstellar_medium_annotated.jpg",
+   "license": "Public domain",
+   "artist": "Charles Carter/Keck Institute for Space Studies",
+   "file": "img/s09/00.jpg",
+   "query": "Interstellar medium",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg/1920px-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+   "file": "img/s09/01.jpg",
+   "query": "Interstellar medium",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:ISM University Vilnius.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/ISM_University_Vilnius.jpg/1920px-ISM_University_Vilnius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ISM_University_Vilnius.jpg",
+   "license": "Public domain",
+   "artist": "Meier at en.wikipedia",
+   "file": "img/s09/02.jpg",
+   "query": "Interstellar medium",
+   "clip_score": 0.216
+  },
+  {
+   "title": "File:Milky Way IR Spitzer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Milky_Way_IR_Spitzer.jpg/1920px-Milky_Way_IR_Spitzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Milky_Way_IR_Spitzer.jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA/JPL-Caltech/S. Stolovy (Spitzer Science Center/Caltech)",
+   "file": "img/s09/03.jpg",
+   "query": "Milky Way",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Center of the Milky Way Galaxy IV – Composite.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1920px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech/ESA/CXC/STScI",
+   "file": "img/s09/04.jpg",
+   "query": "Milky Way",
+   "clip_score": 0.31
+  }
+ ],
+ "s10": [
+  {
+   "title": "File:The Earth seen from Apollo 17.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1920px-The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+   "license": "Public domain",
+   "artist": "\nNASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+   "file": "img/s10/00.jpg",
+   "query": "Earth",
+   "clip_score": 0.32
+  },
+  {
+   "title": "File:Earth's City Lights by DMSP, 1994-1995 (large).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Earth%27s_City_Lights_by_DMSP%2C_1994-1995_%28large%29.jpg/1920px-Earth%27s_City_Lights_by_DMSP%2C_1994-1995_%28large%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg",
+   "license": "Public domain",
+   "artist": "Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC",
+   "file": "img/s10/01.jpg",
+   "query": "Earth",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:North America from low orbiting satellite Suomi NPP.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/1920px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg",
+   "license": "Public domain",
+   "artist": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
+   "file": "img/s10/02.jpg",
+   "query": "Earth",
+   "clip_score": 0.31
+  },
+  {
+   "title": "File:STS-135 final flyaround of ISS 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/STS-135_final_flyaround_of_ISS_1.jpg/1920px-STS-135_final_flyaround_of_ISS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s10/03.jpg",
+   "query": "Earth",
+   "clip_score": 0.262
+  },
+  {
+   "title": "File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/1920px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "license": "Public domain",
+   "artist": "\nNASA/Bill Anders",
+   "file": "img/s10/04.jpg",
+   "query": "Earth",
+   "clip_score": 0.316
+  },
+  {
+   "title": "File:Earth, Moon and Lunar Module, AS11-44-6643.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg/1920px-Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Earth,_Moon_and_Lunar_Module,_AS11-44-6643.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Apollo 11",
+   "file": "img/s10/05.jpg",
+   "query": "Earth",
+   "clip_score": 0.259
+  }
+ ],
+ "s11": [
+  {
+   "title": "File:Voyager 1 entering heliosheath region.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1920px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s11/00.jpg",
+   "query": "Voyager 1",
+   "clip_score": 0.355
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region CAT.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Voyager_1_entering_heliosheath_region_CAT.jpg/1920px-Voyager_1_entering_heliosheath_region_CAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_CAT.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s11/01.jpg",
+   "query": "Voyager 1",
+   "clip_score": 0.306
+  },
+  {
+   "title": "File:The Sounds of Earth Record Cover - GPN-2000-001978.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/1920px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL",
+   "file": "img/s11/02.jpg",
+   "query": "Voyager 1",
+   "clip_score": 0.317
+  },
+  {
+   "title": "File:Voyager spacecraft.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voyager_spacecraft.jpg/1920px-Voyager_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL",
+   "file": "img/s11/03.jpg",
+   "query": "Voyager 1",
+   "clip_score": 0.358
+  },
+  {
+   "title": "File:Jupiter from Voyager 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jupiter_from_Voyager_1.jpg/1920px-Jupiter_from_Voyager_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Jupiter_from_Voyager_1.jpg",
+   "license": "Public domain",
+   "artist": "NASA, Caltech/JPL",
+   "file": "img/s11/04.jpg",
+   "query": "Voyager 1",
+   "clip_score": 0.254
+  },
+  {
+   "title": "File:Voyager spacecraft model.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Voyager_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration (NASA)",
+   "file": "img/s11/05.jpg",
+   "query": "Voyager 1",
+   "clip_score": 0.331
+  },
+  {
+   "title": "File:Ibexheliosphererevised.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ibexheliosphererevised.jpg/1920px-Ibexheliosphererevised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibexheliosphererevised.jpg",
+   "license": "Public domain",
+   "artist": "Credits: NASA/IBEX/Adler Planetarium",
+   "file": "img/s11/06.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.266
+  },
+  {
+   "title": "File:Heliosphere sv.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Heliosphere_sv.jpg/1920px-Heliosphere_sv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Heliosphere_sv.jpg",
+   "license": "Public domain",
+   "artist": "NASA/me",
+   "file": "img/s11/07.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.284
+  },
+  {
+   "title": "File:NASA Heliosphere Mod.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Heliosphere_Mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Heliosphere_Mod.jpg",
+   "license": "CC0",
+   "artist": "Judith Nabb",
+   "file": "img/s11/08.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.272
+  },
+  {
+   "title": "File:The Heliosphere Within The Milky Way Galaxy (SVS20406 - X24 BigText Print).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png/1920px-The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_X24_BigText_Print).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/Jonathan North",
+   "file": "img/s11/09.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:The Heliosphere Within The Milky Way Galaxy (SVS20406 - x24 Print nolabels).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_x24_Print_nolabels%29.png/1920px-The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_x24_Print_nolabels%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_x24_Print_nolabels).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/Jonathan North",
+   "file": "img/s11/10.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.263
+  },
+  {
+   "title": "File:The Heliosphere is Tilted and the Bow Shock Really Exists (heic9911a).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/The_Heliosphere_is_Tilted_and_the_Bow_Shock_Really_Exists_%28heic9911a%29.jpg/1920px-The_Heliosphere_is_Tilted_and_the_Bow_Shock_Really_Exists_%28heic9911a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_is_Tilted_and_the_Bow_Shock_Really_Exists_(heic9911a).jpg",
+   "license": "Public domain",
+   "artist": "ESA &amp; Lotfi Ben Jaffel (Institut d'Astrophysique de Paris (CNRS-INSU)), Martin Kornmesser, Lars Lindberg Christensen",
+   "file": "img/s11/11.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.318
+  }
+ ],
+ "s12": [
+  {
+   "title": "File:Ibexheliosphererevised.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ibexheliosphererevised.jpg/1920px-Ibexheliosphererevised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibexheliosphererevised.jpg",
+   "license": "Public domain",
+   "artist": "Credits: NASA/IBEX/Adler Planetarium",
+   "file": "img/s12/00.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.26
+  },
+  {
+   "title": "File:Heliosphere sv.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Heliosphere_sv.jpg/1920px-Heliosphere_sv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Heliosphere_sv.jpg",
+   "license": "Public domain",
+   "artist": "NASA/me",
+   "file": "img/s12/01.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.268
+  },
+  {
+   "title": "File:NASA Heliosphere Mod.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Heliosphere_Mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Heliosphere_Mod.jpg",
+   "license": "CC0",
+   "artist": "Judith Nabb",
+   "file": "img/s12/02.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.243
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1920px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s12/03.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.355
+  },
+  {
+   "title": "File:Voyager 1 entering heliosheath region CAT.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Voyager_1_entering_heliosheath_region_CAT.jpg/1920px-Voyager_1_entering_heliosheath_region_CAT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region_CAT.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Walt Feimer",
+   "file": "img/s12/04.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:The Heliosphere Within The Milky Way Galaxy (SVS20406 - X24 BigText Print).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png/1920px-The_Heliosphere_Within_The_Milky_Way_Galaxy_%28SVS20406_-_X24_BigText_Print%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_X24_BigText_Print).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/Jonathan North",
+   "file": "img/s12/05.jpg",
+   "query": "Heliosphere",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg/1920px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+   "license": "Public domain",
+   "artist": "NASA/SDO (AIA)",
+   "file": "img/s12/06.jpg",
+   "query": "Sun",
+   "clip_score": 0.316
+  },
+  {
+   "title": "File:Sun in H-alpha – Solar Activity from Prishtina Observatory.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg/1920px-Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sun_in_H-alpha_%E2%80%93_Solar_Activity_from_Prishtina_Observatory.jpg",
+   "license": "CC0",
+   "artist": "Astroclubkosova",
+   "file": "img/s12/07.jpg",
+   "query": "Sun",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Milky Way IR Spitzer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Milky_Way_IR_Spitzer.jpg/1920px-Milky_Way_IR_Spitzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Milky_Way_IR_Spitzer.jpg",
+   "license": "Public domain",
+   "artist": "Credit: NASA/JPL-Caltech/S. Stolovy (Spitzer Science Center/Caltech)",
+   "file": "img/s12/08.jpg",
+   "query": "Milky Way",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:Center of the Milky Way Galaxy IV – Composite.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1920px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech/ESA/CXC/STScI",
+   "file": "img/s12/09.jpg",
+   "query": "Milky Way",
+   "clip_score": 0.294
+  }
+ ]
+}

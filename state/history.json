@@ -247,5 +247,35 @@
    "sh3": "7qMNGtBVKEY"
   },
   "why": "Evergreen history mystery (mystery format not used yet, violet style, ancient history category not used since 007); strong curiosity gap and verified facts from Wikipedia plus Smithsonian, National Geographic and Archaeology reporting."
+ },
+ {
+  "episode": "023-imap-solar-edge",
+  "date": "2026-12-17",
+  "topic": "NASA IMAP first six months: filament vortex, new heliotail structure, the belt that is not a belt, a thinner ribbon, and the solar system sitting where two interstellar clouds overlap",
+  "category": "space",
+  "format": "mystery",
+  "title": "Something Strange Was Just Found at the Edge of Our Solar System",
+  "video_ids": {
+   "main": "CFpXSGE-4lI",
+   "sh1": "k7qyq3Ac7bI",
+   "sh2": "sDKpQOfvTAs",
+   "sh3": "6cMvZ5l3yUk"
+  },
+  "why": "Topical: NASA's IMAP first six months of data presented at AGU on Dec 7-8, 2026 – new structures at the edge of the solar system; mystery format, space category, follow-up to the Voyager winner."
+ },
+ {
+  "episode": "024-nasa-quiet-supersonic",
+  "date": "2026-12-17",
+  "topic": "NASA X-59 quiet supersonic experimental aircraft: first supersonic flight, Mach 1.4 at 55,000 feet, F-15 chase plane, community overflight tests",
+  "category": "engineering & megaprojects",
+  "format": "story",
+  "title": "NASA Built a Supersonic Jet That Does Not Boom",
+  "video_ids": {
+   "main": "dLbuqoWAvMQ",
+   "sh1": "aGqh2p_zYzk",
+   "sh2": "ykVaRB1eTlY",
+   "sh3": "L8HNxgxvNDc"
+  },
+  "why": "Topical: NASA's X-59 quiet supersonic jet is still in flight testing (NASA Quesst updates through Dec 2026) after first supersonic flight on June 5 and Mach 1.4 on June 12; story format, aviation/engineering category."
  }
 ]
