@@ -1,0 +1,441 @@
+{
+ "id": "011-gta6-game-awards-by-the-numbers",
+ "status": "ready",
+ "news": true,
+ "why": "Dec 2026: GTA 6 won 8 of 9 nominations and Game of the Year at The Game Awards (Dec 10) and Alinea's 61.4M-copy estimate (Dec 15) trend; headlines mix 'record' claims, so a clear career vs single-night breakdown plus own per-day/per-second math adds value",
+ "title": "GTA 6 Won 8 Game Awards: What the Numbers Really Mean",
+ "title_options": [
+  "GTA 6 Won 8 Game Awards: What the Numbers Really Mean",
+  "GTA 6 Broke One Game Awards Record, Missed Another",
+  "GTA 6 Sales Per Second: The Math Behind the Hype"
+ ],
+ "topic": "GTA 6 at The Game Awards 2026 (8 of 9 wins, Game of the Year, 10 career awards vs Clair Obscur's 9, single-night record unbroken) and the Alinea 61.4M copies / $5.4B estimate worked out per day and per second",
+ "category": "records",
+ "loc": {
+  "cs": {
+   "title": "GTA 6 vyhrálo 8 cen Game Awards: co čísla znamenají",
+   "hook": "GTA 6 vyhrálo osm z devíti nominací na Game Awards. Spočítali jsme, který rekord opravdu padl, který ne, a co o prodejích víme jistě.",
+   "shorts": {
+    "sh1": "GTA 6 vyhrálo osm z devíti cen",
+    "sh2": "GTA 6: jeden rekord ano, druhý ne",
+    "sh3": "GTA 6 vydělalo 2 500 dolarů za sekundu"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 vyhralo 8 cien Game Awards: čo čísla znamenajú",
+   "hook": "GTA 6 vyhralo osem z deviatich nominácií na Game Awards. Prepočítali sme, ktorý rekord naozaj padol, ktorý nie, a čo o predajoch vieme isto.",
+   "shorts": {
+    "sh1": "GTA 6 vyhralo osem z deviatich cien",
+    "sh2": "GTA 6: jeden rekord áno, druhý nie",
+    "sh3": "GTA 6 zarobilo 2 500 dolárov za sekundu"
+   }
+  },
+  "pl": {
+   "title": "GTA 6 wygrało 8 nagród Game Awards: co znaczą liczby",
+   "hook": "GTA 6 wygrało osiem z dziewięciu nominacji na Game Awards. Sprawdzamy, który rekord naprawdę padł, który nie, i co o sprzedaży wiemy na pewno.",
+   "shorts": {
+    "sh1": "GTA 6 wygrało osiem z dziewięciu nagród",
+    "sh2": "GTA 6: jeden rekord tak, drugi nie",
+    "sh3": "GTA 6 zarabia 2500 dolarów na sekundę"
+   }
+  },
+  "de": {
+   "title": "GTA 6 gewann 8 Game Awards: Was die Zahlen bedeuten",
+   "hook": "GTA 6 gewann acht von neun Nominierungen bei den Game Awards. Wir rechnen nach, welcher Rekord wirklich fiel, welcher nicht, und was bei den Verkäufen sicher ist.",
+   "shorts": {
+    "sh1": "GTA 6 gewann acht von neun Preisen",
+    "sh2": "GTA 6: ein Rekord ja, einer nein",
+    "sh3": "GTA 6 macht 2.500 Dollar pro Sekunde"
+   }
+  },
+  "fr": {
+   "title": "GTA 6 rafle 8 Game Awards : ce que disent les chiffres",
+   "hook": "GTA 6 a remporté huit nominations sur neuf aux Game Awards. On vérifie quel record est tombé, lequel non, et ce que l'on sait vraiment des ventes.",
+   "shorts": {
+    "sh1": "GTA 6 gagne huit prix sur neuf",
+    "sh2": "GTA 6 : un record oui, l'autre non",
+    "sh3": "GTA 6 : 2 500 dollars par seconde"
+   }
+  },
+  "es": {
+   "title": "GTA 6 ganó 8 Game Awards: qué significan los números",
+   "hook": "GTA 6 ganó ocho de nueve nominaciones en los Game Awards. Calculamos qué récord se rompió de verdad, cuál no, y qué se sabe con certeza de las ventas.",
+   "shorts": {
+    "sh1": "GTA 6 ganó ocho de nueve premios",
+    "sh2": "GTA 6: un récord sí, otro no",
+    "sh3": "GTA 6 gana 2.500 dólares por segundo"
+   }
+  },
+  "pt": {
+   "title": "GTA 6 levou 8 Game Awards: o que os números significam",
+   "hook": "GTA 6 venceu oito de nove indicações no Game Awards. Calculamos qual recorde caiu de verdade, qual não, e o que se sabe com certeza sobre as vendas.",
+   "shorts": {
+    "sh1": "GTA 6 venceu oito de nove prêmios",
+    "sh2": "GTA 6: um recorde sim, outro não",
+    "sh3": "GTA 6 fatura 2.500 dólares por segundo"
+   }
+  },
+  "it": {
+   "title": "GTA 6 vince 8 Game Awards: cosa dicono i numeri",
+   "hook": "GTA 6 ha vinto otto nomination su nove ai Game Awards. Facciamo i conti: quale record è caduto davvero, quale no, e cosa sappiamo con certezza sulle vendite.",
+   "shorts": {
+    "sh1": "GTA 6 vince otto premi su nove",
+    "sh2": "GTA 6: un record sì, l'altro no",
+    "sh3": "GTA 6 incassa 2.500 dollari al secondo"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 won 8 Game Awards: wat de cijfers betekenen",
+   "hook": "GTA 6 won acht van de negen nominaties bij de Game Awards. We rekenen na welk record echt viel, welk niet, en wat we zeker weten over de verkoop.",
+   "shorts": {
+    "sh1": "GTA 6 won acht van de negen prijzen",
+    "sh2": "GTA 6: één record wel, één niet",
+    "sh3": "GTA 6 verdient 2.500 dollar per seconde"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 vann 8 Game Awards: vad siffrorna betyder",
+   "hook": "GTA 6 vann åtta av nio nomineringar på Game Awards. Vi räknar ut vilket rekord som verkligen föll, vilket som inte gjorde det, och vad som är säkert om försäljningen.",
+   "shorts": {
+    "sh1": "GTA 6 vann åtta av nio priser",
+    "sh2": "GTA 6: ett rekord ja, ett nej",
+    "sh3": "GTA 6 tjänar 2 500 dollar per sekund"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 8 Game Awards ödülü kazandı: Rakamlar ne anlatıyor",
+   "hook": "GTA 6, Game Awards'ta dokuz adaylıktan sekizini kazandı. Hangi rekorun gerçekten kırıldığını, hangisinin kırılmadığını ve satışlar hakkında kesin bilinenleri hesapladık.",
+   "shorts": {
+    "sh1": "GTA 6 dokuz ödülün sekizini aldı",
+    "sh2": "GTA 6: bir rekor evet, biri hayır",
+    "sh3": "GTA 6 saniyede 2.500 dolar kazanıyor"
+   }
+  },
+  "ru": {
+   "title": "GTA 6 выиграла 8 наград Game Awards: что значат цифры",
+   "hook": "GTA 6 выиграла восемь из девяти номинаций на Game Awards. Разбираем, какой рекорд действительно побит, какой нет и что точно известно о продажах.",
+   "shorts": {
+    "sh1": "GTA 6 выиграла восемь из девяти наград",
+    "sh2": "GTA 6: один рекорд да, другой нет",
+    "sh3": "GTA 6 зарабатывает 2500 долларов в секунду"
+   }
+  },
+  "uk": {
+   "title": "GTA 6 виграла 8 нагород Game Awards: що означають цифри",
+   "hook": "GTA 6 виграла вісім із дев'яти номінацій на Game Awards. Розбираємо, який рекорд справді побито, який ні, і що точно відомо про продажі.",
+   "shorts": {
+    "sh1": "GTA 6 виграла вісім із дев'яти нагород",
+    "sh2": "GTA 6: один рекорд так, інший ні",
+    "sh3": "GTA 6 заробляє 2500 доларів за секунду"
+   }
+  },
+  "ar": {
+   "title": "فازت GTA 6 بـ 8 جوائز في Game Awards: ماذا تعني الأرقام",
+   "hook": "فازت GTA 6 بثماني جوائز من أصل تسعة ترشيحات في Game Awards. نحسب أي رقم قياسي سقط فعلاً وأيها لم يسقط، وما الذي نعرفه بيقين عن المبيعات.",
+   "shorts": {
+    "sh1": "GTA 6 تفوز بثماني جوائز من تسع",
+    "sh2": "GTA 6: رقم قياسي نعم وآخر لا",
+    "sh3": "GTA 6 تربح 2500 دولار في الثانية"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 ने जीते 8 Game Awards: आंकड़ों का असली मतलब",
+   "hook": "GTA 6 ने Game Awards में नौ में से आठ नामांकन जीते। हमने गिना कि कौन सा रिकॉर्ड सच में टूटा, कौन सा नहीं, और बिक्री के बारे में क्या पक्का है।",
+   "shorts": {
+    "sh1": "GTA 6 ने नौ में से आठ अवॉर्ड जीते",
+    "sh2": "GTA 6: एक रिकॉर्ड हां, दूसरा नहीं",
+    "sh3": "GTA 6 हर सेकंड 2,500 डॉलर कमाता है"
+   }
+  },
+  "id": {
+   "title": "GTA 6 Menang 8 Game Awards: Arti Angkanya",
+   "hook": "GTA 6 memenangkan delapan dari sembilan nominasi Game Awards. Kami hitung rekor mana yang benar-benar pecah, mana yang tidak, dan apa yang pasti soal penjualan.",
+   "shorts": {
+    "sh1": "GTA 6 menang delapan dari sembilan",
+    "sh2": "GTA 6: satu rekor ya, satu tidak",
+    "sh3": "GTA 6 raup 2.500 dolar per detik"
+   }
+  },
+  "ja": {
+   "title": "GTA 6がGame Awards 8冠：数字の本当の意味",
+   "hook": "GTA 6はGame Awardsで9部門中8部門を受賞。どの記録が本当に破られ、どれが破られていないのか、売上で確かなことは何かを計算します。",
+   "shorts": {
+    "sh1": "GTA 6が9部門中8部門を受賞",
+    "sh2": "GTA 6：破った記録と破れなかった記録",
+    "sh3": "GTA 6は1秒で2,500ドルを稼ぐ計算"
+   }
+  },
+  "ko": {
+   "title": "GTA 6, Game Awards 8관왕: 숫자의 진짜 의미",
+   "hook": "GTA 6가 Game Awards에서 9개 후보 중 8개를 수상했습니다. 어떤 기록이 실제로 깨졌고 어떤 기록은 아닌지, 판매에 대해 확실한 것은 무엇인지 계산해 봅니다.",
+   "shorts": {
+    "sh1": "GTA 6, 9개 중 8개 수상",
+    "sh2": "GTA 6: 깬 기록과 못 깬 기록",
+    "sh3": "GTA 6는 초당 2,500달러를 번다"
+   }
+  },
+  "vi": {
+   "title": "GTA 6 thắng 8 giải Game Awards: Con số nói gì",
+   "hook": "GTA 6 thắng tám trong chín đề cử tại Game Awards. Chúng tôi tính xem kỷ lục nào thực sự bị phá, kỷ lục nào không, và điều gì chắc chắn về doanh số.",
+   "shorts": {
+    "sh1": "GTA 6 thắng tám trên chín giải",
+    "sh2": "GTA 6: một kỷ lục có, một kỷ lục không",
+    "sh3": "GTA 6 kiếm 2.500 đô mỗi giây"
+   }
+  },
+  "th": {
+   "title": "GTA 6 ชนะ 8 รางวัล Game Awards: ตัวเลขบอกอะไร",
+   "hook": "GTA 6 ชนะแปดจากเก้าสาขาที่เข้าชิงใน Game Awards เราคำนวณว่าสถิติไหนถูกทำลายจริง สถิติไหนไม่ใช่ และเรื่องยอดขายอะไรที่แน่นอน",
+   "shorts": {
+    "sh1": "GTA 6 ชนะแปดจากเก้ารางวัล",
+    "sh2": "GTA 6: ทำลายสถิติหนึ่ง อีกอันไม่",
+    "sh3": "GTA 6 ทำเงิน 2,500 ดอลลาร์ต่อวินาที"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "GTA 6 won eight of nine Game Awards nominations and now has ten career trophies. We separate the record it broke from the one it did not, then work out what the unofficial sales estimate means per day and per second.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 Game Awards",
+   "Game of the Year",
+   "The Game Awards 2026",
+   "GTA 6 sales",
+   "GTA 6 record",
+   "Rockstar Games",
+   "GTA 6 news"
+  ],
+  "playlist": "GTA 6 Top Lists",
+  "affiliate": []
+ },
+ "format": "scale",
+ "style": "box",
+ "grade": "neutral",
+ "outro_text": "EIGHT OF NINE",
+ "next_videos": [
+  {
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
+  },
+  {
+   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
+   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+   "video_id": "VUVrCkYHX7o"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "8 OF 9 WINS",
+  "highlight": "8 OF 9",
+  "badge": "RECORD?",
+  "side": "left"
+ },
+ "sources": [
+  "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
+  "https://wccftech.com/grand-theft-auto-vi-wins-goty-tga-2026-most-awarded-game/",
+  "https://thenextweb.com/news/gta-vi-game-of-the-year-game-awards-2026-winners",
+  "https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees",
+  "https://boingboing.net/2026/12/11/gta-6-wins-8-of-9-game-awards-nominations-including-game-of-the-year.html",
+  "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/",
+  "https://centralxbox.com.br/2026/12/16/gta-6-ja-vendeu-614-milhoes-de-copias-e-arrecadou-us-54-bilhoes-estima-analise/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Eight of nine",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Eight wins out of nine nominations, in a single night. By the end you will know what that really means, which record GTA six broke, which one it did not, and how big its sales numbers really are.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "The night",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Game Awards took place on Thursday, December tenth, at the Peacock Theater in Los Angeles. GTA six walked in with nine nominations. How many did it leave with? Eight. That includes the biggest prize of the night, Game of the Year. Only one category slipped away: Best Art Direction. Now, you have probably seen headlines saying GTA six smashed every record. Some of that is true. Some of it needs a footnote. Stay with me, because the footnote is where the interesting math lives. First, let us line up the eight trophies, because the list says more about this game than any single headline.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The eight trophies",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the full list. Game of the Year. Best Game Direction. Best Narrative. Best Score and Music. Best Audio Design. Best Action Adventure. Best Performance, which went to Manni L. Perez for playing Lucia. And the Players' Voice award, the one decided by fan votes. Count them and you get eight. Notice the spread. Two awards are about sound, one about story, one about acting, one about direction, and one is chosen by the public. Which one is the odd one out? The fan vote, because every other trophy is picked by judges. That tells you something: critics and players agreed this time, and that does not happen every year.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The simple math",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Time for our own math. Eight wins out of nine nominations is a win rate of about eighty nine percent. Put another way, if you had walked into that room and bet on GTA six in every category, you would have been right almost nine times out of ten. Which category cost it a perfect night? Best Art Direction. That is the one trophy in a long list of wins that went elsewhere. So is that the record? Not exactly, and this is where most headlines get slippery. To understand it, we need to look at how awards are counted, and what happened to a different game just one year earlier.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like numbers explained without the hype, subscribe. There is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "The record that is true",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the claim that holds up. Counting all its Game Awards trophies over the years, GTA six now has ten. Eight came this year. Two more came earlier, when it won Most Anticipated Game in twenty twenty four and again in twenty twenty five, long before anyone could play it. The previous all time record was nine, set just last year by Clair Obscur, Expedition thirty three. So ten beats nine by exactly one trophy. Variety and other outlets describe GTA six as the most awarded game in the history of the show. Is that fair? Yes, as long as you count the early awards. And that brings us to the record GTA six did not break.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The record it missed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Most wins in a single night still belongs to Clair Obscur, Expedition thirty three, with nine. GTA six took eight, which is the second highest single night total ever. The old runner up was The Last of Us Part Two, with seven wins in twenty twenty. So the honest version is simple. All time total: record. Single night: close, but second. Does that make the headlines wrong? Not wrong, just incomplete. A headline that says record is true if you add the word career. A headline that says most wins in one night is false. Keep that difference in mind, because the same trick shows up with sales numbers in a minute.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "A first for Rockstar",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a fact that gets lost in the numbers. Game of the Year is a first for Rockstar at this show, which began in twenty fourteen. For a studio with that history, the award has never gone its way until now. There is also a pattern worth noticing. GTA six is only the second game to win Most Anticipated Game twice before release, after Elden Ring, and Elden Ring also went on to win Game of the Year. Does that pattern mean anything? Probably not. Two examples are a coincidence, not a rule. But it is a fun detail, and it shows how unusual this run really is. Now let us turn from trophies to money.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "The sales claim",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "GTA six launched on November nineteenth. Take-Two has confirmed one big number: thirty two point five million pre release sales. After that, the official numbers stop, and the estimates begin. Alinea Analytics, a market tracking firm, estimates about sixty one point four million copies and about five point four billion dollars in gross revenue as of December fourteenth. Take-Two has not confirmed those figures. Alinea also says its count only includes copies bought by players, not unsold boxes on shelves. So how should you treat these numbers? As a well informed estimate, not a receipt. Useful, but not official. Let us see what they look like when you stretch them out.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Scale it down",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Time for some scale math, using the estimate. From launch to December fourteenth is about twenty five days. Sixty one point four million copies divided by twenty five is roughly two and a half million copies every single day. That is about one hundred thousand copies every hour, or around twenty eight every second, nonstop. The revenue estimate works out to about twenty five hundred dollars every second, averaged over those days. And sixty one million copies is more than the entire population of Italy. Divide the revenue by the copies and you get roughly eighty eight dollars each, but that is a blended average, not a price tag. So who is buying all these copies?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Where the copies went",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Alinea's estimate splits the copies by console. About forty six point eight million on PlayStation five, which is about seventy six percent. About fourteen point six million on Xbox Series, which is about twenty four percent. Our own math: for every Xbox copy, there are roughly three PlayStation copies. And there is a catch hiding in plain sight. This game has only launched on those two platforms so far. Rockstar has not announced a PC version, and there is no online mode yet. So if these estimates hold, is the climb finished? Nobody can say. That is the honest open question, and any article that claims to know is guessing.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Official or guess",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us build a simple trust ladder for sales news. Top rung: numbers Take-Two or Rockstar publish themselves, like the thirty two point five million pre release sales. Middle rung: tracking firms such as Alinea, which model sales from data but can be off. Bottom rung: screenshots, posts and headlines with no named source. Here is a connection the articles do not make. The estimate of sixty one point four million is almost double the official pre release figure, which means roughly twenty nine million more copies than that official mark, if the estimate is close. Does that sound plausible? It could be, but only Take-Two's own report can settle it. Until then, say estimated, and you will never be wrong.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "What it means",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what does all of this mean for you? Awards do not change how the game plays, and sales estimates do not fix a single bug. What they do show is that critics, fans and buyers all pointed the same direction for once. If you were waiting to see whether the hype was real, there is your answer: the early reviews, the trophies and the sales estimates all line up. The caveat is the word estimate. Treat every sales figure that is not from Take-Two as a guess with good tools. Eight of nine nominations, ten career awards, and one record that is true only if you count correctly. If you want to know what is still missing from the game, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6 Won Eight of Nine Awards",
+   "text": "GTA six won eight of its nine Game Awards nominations. That is about eighty nine percent. It took Game of the Year, direction, narrative, score, audio, best performance and the fan vote. It only lost Best Art Direction. Still, it is not the biggest single night ever, because another game won nine the year before. Which game did that? Eight of nine nominations, and the one fact most headlines skip.",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "GTA 6 won 8 of 9 Game Awards nominations.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gameawards"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "GTA 6 Broke One Record, Missed Another",
+   "text": "One record, one miss. GTA six now has ten Game Awards trophies in total, passing the old all time record of nine. But most wins in a single night still belongs to Clair Obscur, Expedition thirty three, with nine. GTA six took eight, the second best night ever. Only one of those headlines is fully true. Which did you see? One record, one miss, and the difference is a single word.",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "GTA 6: all-time Game Awards record, but not the single-night one.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#records"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "GTA 6 Sales Per Second, Estimated",
+   "text": "If the estimate holds, GTA six has made about twenty five hundred dollars every second since launch. That is averaged over twenty five days, from sixty one point four million copies and five point four billion dollars, estimated by Alinea Analytics as of December fourteenth. Take-Two has not confirmed it, so it is a guess with good tools. Twenty five hundred dollars every second, nonstop.",
+   "source_segs": [
+    "s09",
+    "s10"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "GTA 6 sales estimate, worked out per second.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#sales"
+   ]
+  }
+ ]
+}
