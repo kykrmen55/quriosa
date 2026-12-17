@@ -1,6 +1,6 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **st 16. 12. 16:00** – Google's AI Can Now Split Any Image Into Layers
+Další video vyjde: **čt 17. 12. 19:00** – AI Says It Solved Math's $1 Million Mystery. Is It True?
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
@@ -59,3 +59,9 @@ Připravených scénářů ve frontě: **2**
 | pá 18. 12. 00:00 | Short | Twenty Milligrams Held The Clue | https://youtu.be/Ba6KIVTRvzc |
 | pá 18. 12. 01:00 | Video | Asteroid Samples Just Revealed a Piece of Life's Recipe | https://youtu.be/3ViCzBGnVgY |
 | pá 18. 12. 04:00 | Short | No, They Did Not Find Alien Life | https://youtu.be/oBDJEhJ2R-8 |
+| pá 18. 12. 14:00 | Short | Three Moons Around A Newborn Giant? | https://youtu.be/lDM6i5wqmZc |
+| pá 18. 12. 16:00 | Short | A Moon Eleven Times Wider Than Ours | https://youtu.be/5TnnY0nj6eo |
+| pá 18. 12. 17:00 | Video | Webb May Have Found the First Moons Beyond Our Solar System | https://youtu.be/F-2rAUvBJBQ |
+| pá 18. 12. 19:00 | Short | This Light Left Around The Year 526 | https://youtu.be/HQgmJtHSalo |
+| pá 18. 12. 21:00 | Short | NASA Wants A Nuclear Reactor On The Moon | https://youtu.be/14TsVV4CbZE |
+| pá 18. 12. 23:00 | Video | NASA Wants a Nuclear Reactor on the Moon. Here's Why | https://youtu.be/QgeXlSQSSgg |

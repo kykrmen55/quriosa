@@ -1,6 +1,6 @@
 {
  "id": "015-storm58-exomoon-candidates",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Science story of Dec 9-12, 2026: JWST candidate exomoons around young planet STORM 58 (ApJ Letters, arXiv); verified via Sky at Night, EarthSky, ScienceAlert, Science Times, arXiv",
  "title": "Webb May Have Found the First Moons Beyond Our Solar System",
@@ -214,14 +214,14 @@
  "outro_text": "MOONS OR DUST?",
  "next_videos": [
   {
-   "thumb": "../012-bepicolombo-splits-at-mercury/thumbnail.png",
-   "title": "Two Spacecraft Just Split Apart Above Mercury",
-   "video_id": "3T9BODp_yJU"
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
   },
   {
-   "thumb": "../007-disappearing-planet/thumbnail.png",
-   "title": "A Giant Planet Vanished From View. It's Still Out There",
-   "video_id": "HLP3yFfF5BA"
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
   }
  ],
  "thumbnail": {
@@ -260,7 +260,11 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    1,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -282,7 +286,22 @@
     "stars night sky"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -304,7 +323,15 @@
     "stars time lapse"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -347,7 +374,20 @@
     "telescope in space"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ],
+   "bad_v": [
+    1,
+    3,
+    4
+   ]
   },
   {
    "id": "s06",
@@ -392,7 +432,11 @@
     "stars night sky"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "id": "s08",
@@ -414,7 +458,16 @@
     "stars night sky"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    10,
+    11
+   ],
    "music": "Despair_and_Triumph.mp3"
   },
   {
@@ -437,7 +490,10 @@
     "space nebula"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s10",
@@ -459,7 +515,13 @@
     "moon surface"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    5
+   ],
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s11",
@@ -481,8 +543,13 @@
     "stars night sky"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Lightless_Dawn.mp3"
+   "bad": [
+    9
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0
+   ]
   },
   {
    "id": "s12",
@@ -504,7 +571,16 @@
     "stars timelapse"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    8,
+    11,
+    12,
+    14,
+    18
+   ],
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s13",
@@ -526,8 +602,20 @@
     "night sky"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Despair_and_Triumph.mp3"
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    8,
+    9
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    1,
+    7
+   ]
   }
  ],
  "shorts": [

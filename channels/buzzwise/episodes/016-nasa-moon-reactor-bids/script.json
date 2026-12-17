@@ -1,6 +1,6 @@
 {
  "id": "016-nasa-moon-reactor-bids",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Tech/space story of Nov 23-Dec 21, 2026: NASA Lunar Reactor-1 request for proposals, bids due Dec 21; verified via ANS Nuclear Newswire, NEI Magazine, Orrick, JSpaceNews, TechTimes",
  "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
@@ -214,14 +214,14 @@
  "outro_text": "SUN OR ATOM?",
  "next_videos": [
   {
-   "thumb": "../003-roman-first-images/thumbnail.png",
-   "title": "NASA's New Telescope Just Took a 10-Billion-Pixel Photo",
-   "video_id": "rY-BVYSkw14"
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
   },
   {
-   "thumb": "../012-bepicolombo-splits-at-mercury/thumbnail.png",
-   "title": "Two Spacecraft Just Split Apart Above Mercury",
-   "video_id": "3T9BODp_yJU"
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
   }
  ],
  "thumbnail": {
@@ -259,8 +259,22 @@
     "rocket launch"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Walk.mp3"
+   "bad": [
+    7,
+    9,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s02",
@@ -282,7 +296,17 @@
     "space station"
    ],
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    2,
+    3
+   ],
+   "bad_v": [
+    0,
+    3,
+    8,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -304,8 +328,20 @@
     "moon rover"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Inspired.mp3"
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    7,
+    10
+   ],
+   "music": "Inspired.mp3",
+   "bad_v": [
+    0,
+    6
+   ]
   },
   {
    "id": "s04",
@@ -327,7 +363,10 @@
     "sun timelapse"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    2
+   ],
    "music": "Clean_Soul.mp3"
   },
   {
@@ -348,7 +387,10 @@
     "stars timelapse"
    ],
    "subscribe": true,
-   "bad": []
+   "bad": [
+    0,
+    5
+   ]
   },
   {
    "id": "s06",
@@ -416,7 +458,18 @@
     "blueprints"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
    "music": "Investigations.mp3"
   },
   {
@@ -462,7 +515,11 @@
     "nuclear power plant"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    3
+   ],
    "music": "Unseen_Horrors.mp3"
   },
   {
@@ -485,7 +542,10 @@
     "rocket launch"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    2
+   ],
    "music": "Inspired.mp3"
   },
   {
@@ -508,7 +568,15 @@
     "nuclear power plant"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    7,
+    9,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
    "music": "Despair_and_Triumph.mp3"
   },
   {

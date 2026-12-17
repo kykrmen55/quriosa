@@ -232,5 +232,33 @@
    "sh3": "oBDJEhJ2R-8"
   },
   "why": "Science story of Dec 2-12, 2026: phosphorus compounds in NASA's Bennu samples (Nature, Nature Astronomy); verified via NASA, University of Arizona, Phys.org, Nature"
+ },
+ {
+  "episode": "015-storm58-exomoon-candidates",
+  "date": "2026-12-17",
+  "topic": "JWST reports three candidate exomoons around the young super-Jupiter STORM 58 in the Orion Nebula Cluster, papers released December 9-10, 2026",
+  "category": "space",
+  "format": "scale",
+  "title": "Webb May Have Found the First Moons Beyond Our Solar System",
+  "video_ids": {
+   "main": "F-2rAUvBJBQ",
+   "sh1": "lDM6i5wqmZc",
+   "sh2": "5TnnY0nj6eo",
+   "sh3": "HQgmJtHSalo"
+  },
+  "why": "Science story of Dec 9-12, 2026: JWST candidate exomoons around young planet STORM 58 (ApJ Letters, arXiv); verified via Sky at Night, EarthSky, ScienceAlert, Science Times, arXiv"
+ },
+ {
+  "episode": "016-nasa-moon-reactor-bids",
+  "date": "2026-12-17",
+  "topic": "NASA Lunar Reactor-1 (LR-1) request for proposals issued Nov 23, 2026: 20 kWe fission power system for the lunar south pole, launch-ready by Dec 2030, bids due Dec 21, 2026",
+  "category": "tech",
+  "format": "versus",
+  "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
+  "video_ids": {
+   "main": "QgeXlSQSSgg",
+   "sh1": "14TsVV4CbZE"
+  },
+  "why": "Tech/space story of Nov 23-Dec 21, 2026: NASA Lunar Reactor-1 request for proposals, bids due Dec 21; verified via ANS Nuclear Newswire, NEI Magazine, Orrick, JSpaceNews, TechTimes"
  }
 ]

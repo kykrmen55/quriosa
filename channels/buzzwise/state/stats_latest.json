@@ -1,19 +1,19 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "days": 28,
  "channel": {
-  "viewCount": "8057",
+  "viewCount": "8449",
   "subscriberCount": "15",
   "hiddenSubscriberCount": false,
-  "videoCount": "36"
+  "videoCount": "43"
  },
  "videos": [
   {
    "video": "FQCGZNl-uBU",
-   "views": 1084,
-   "estimatedMinutesWatched": 159,
+   "views": 1089,
+   "estimatedMinutesWatched": 161,
    "averageViewDuration": 16,
-   "averageViewPercentage": 59.48,
+   "averageViewPercentage": 59.589999999999996,
    "subscribersGained": 1,
    "likes": 15,
    "shares": 0,
@@ -25,63 +25,93 @@
   },
   {
    "video": "YPi3DYYcGgs",
-   "views": 925,
-   "estimatedMinutesWatched": 170,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 78.23,
+   "views": 1002,
+   "estimatedMinutesWatched": 182,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 76.71,
    "subscribersGained": 3,
-   "likes": 19,
+   "likes": 22,
    "shares": 0,
    "title": "Each One Outweighs Our Black Hole #shorts",
    "privacy": "public",
    "published": "2026-12-13T15:00:20Z",
    "duration": "PT26S",
-   "total_views": 1001
+   "total_views": 1002
   },
   {
    "video": "EYCuyg1sdOY",
-   "views": 907,
-   "estimatedMinutesWatched": 140,
+   "views": 960,
+   "estimatedMinutesWatched": 149,
    "averageViewDuration": 17,
-   "averageViewPercentage": 60.96,
+   "averageViewPercentage": 60.88,
    "subscribersGained": 0,
-   "likes": 12,
+   "likes": 15,
    "shares": 0,
    "title": "They Photographed the Spacecraft Itself #shorts",
    "privacy": "public",
    "published": "2026-12-13T00:00:39Z",
    "duration": "PT29S",
-   "total_views": 959
+   "total_views": 960
+  },
+  {
+   "video": "xgkQ0vC0s8o",
+   "views": 813,
+   "estimatedMinutesWatched": 105,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 60.699999999999996,
+   "subscribersGained": 3,
+   "likes": 25,
+   "shares": 0,
+   "title": "A Jupiter-Sized Planet Just Vanished #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T13:00:28Z",
+   "duration": "PT28S",
+   "total_views": 852
   },
   {
    "video": "9wzqcs6ynWo",
-   "views": 596,
-   "estimatedMinutesWatched": 98,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 68.6,
+   "views": 756,
+   "estimatedMinutesWatched": 133,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 74.06,
    "subscribersGained": 2,
-   "likes": 15,
+   "likes": 18,
    "shares": 0,
    "title": "Two Black Holes, One Cosmic Lens #shorts",
    "privacy": "public",
    "published": "2026-12-13T12:00:10Z",
    "duration": "PT28S",
-   "total_views": 775
+   "total_views": 776
+  },
+  {
+   "video": "pwINA-ugrLw",
+   "views": 562,
+   "estimatedMinutesWatched": 37,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 47.34,
+   "subscribersGained": 1,
+   "likes": 13,
+   "shares": 0,
+   "title": "One Brick Every Four Seconds #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T20:00:10Z",
+   "duration": "PT28S",
+   "total_views": 853
   },
   {
    "video": "M0D0K0DNgEI",
-   "views": 420,
-   "estimatedMinutesWatched": 50,
+   "views": 479,
+   "estimatedMinutesWatched": 64,
    "averageViewDuration": 15,
-   "averageViewPercentage": 52.239999999999995,
+   "averageViewPercentage": 54.33,
    "subscribersGained": 1,
-   "likes": 7,
+   "likes": 10,
    "shares": 0,
    "title": "A Navigation Camera Took This Photo #shorts",
    "privacy": "public",
    "published": "2026-12-13T02:00:00Z",
    "duration": "PT29S",
-   "total_views": 480
+   "total_views": 481
   },
   {
    "video": "H9m2XaxJU4M",
@@ -100,10 +130,10 @@
   },
   {
    "video": "ccL1yT9PRMw",
-   "views": 325,
+   "views": 327,
    "estimatedMinutesWatched": 31,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 49.62,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 50.1,
    "subscribersGained": 0,
    "likes": 9,
    "shares": 0,
@@ -115,18 +145,33 @@
   },
   {
    "video": "amukTVGH13U",
-   "views": 281,
-   "estimatedMinutesWatched": 22,
+   "views": 289,
+   "estimatedMinutesWatched": 23,
    "averageViewDuration": 11,
-   "averageViewPercentage": 43.98,
+   "averageViewPercentage": 42.97,
    "subscribersGained": 1,
-   "likes": 8,
+   "likes": 9,
    "shares": 0,
    "title": "Twenty-Seven Years of Earth, Free #shorts",
    "privacy": "public",
    "published": "2026-12-12T18:00:07Z",
    "duration": "PT26S",
    "total_views": 288
+  },
+  {
+   "video": "Zp-MD2z4p2M",
+   "views": 225,
+   "estimatedMinutesWatched": 33,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 68.17,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "Eight Days Around Its Star #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T15:00:21Z",
+   "duration": "PT27S",
+   "total_views": 271
   },
   {
    "video": "Ej806rWva4w",
@@ -145,10 +190,10 @@
   },
   {
    "video": "UIcqJVk1Xgc",
-   "views": 118,
+   "views": 117,
    "estimatedMinutesWatched": 9,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 53.63,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 54.86,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 0,
@@ -159,11 +204,26 @@
    "total_views": 117
   },
   {
+   "video": "l6vPIQmUZd0",
+   "views": 114,
+   "estimatedMinutesWatched": 13,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 70.61,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "What If the Moon Were Not Tilted? #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T18:00:28Z",
+   "duration": "PT23S",
+   "total_views": 164
+  },
+  {
    "video": "WMkNP-5hUQg",
-   "views": 27,
-   "estimatedMinutesWatched": 34,
-   "averageViewDuration": 90,
-   "averageViewPercentage": 17.37,
+   "views": 42,
+   "estimatedMinutesWatched": 35,
+   "averageViewDuration": 80,
+   "averageViewPercentage": 15.410000000000002,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -171,7 +231,22 @@
    "privacy": "public",
    "published": "2026-12-12T21:00:23Z",
    "duration": "PT8M41S",
-   "total_views": 54
+   "total_views": 55
+  },
+  {
+   "video": "B1gFYpyOUgA",
+   "views": 28,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 7.249999999999999,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "privacy": "public",
+   "published": "2026-12-13T18:00:18Z",
+   "duration": "PT9M5S",
+   "total_views": 47
   },
   {
    "video": "As81ueX4ORo",
@@ -190,10 +265,10 @@
   },
   {
    "video": "7PR1pABCFbM",
-   "views": 8,
+   "views": 9,
    "estimatedMinutesWatched": 7,
-   "averageViewDuration": 50,
-   "averageViewPercentage": 9.32,
+   "averageViewDuration": 47,
+   "averageViewPercentage": 8.78,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -211,11 +286,21 @@
    "averageViewPercentage": 187.86,
    "subscribersGained": 0,
    "likes": 0,
+   "shares": 0
+  },
+  {
+   "video": "HLP3yFfF5BA",
+   "views": 6,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 118,
+   "averageViewPercentage": 21.08,
+   "subscribersGained": 0,
+   "likes": 0,
    "shares": 0,
-   "title": "Robot With Legs and Wheels Delivers Packages #shorts",
+   "title": "A Giant Planet Vanished From View. It's Still Out There",
    "privacy": "public",
-   "published": "2026-12-10T13:00:02Z",
-   "duration": "PT27S",
+   "published": "2026-12-14T16:00:28Z",
+   "duration": "PT9M22S",
    "total_views": 8
   },
   {
@@ -247,21 +332,6 @@
    "published": "2026-12-10T15:00:34Z",
    "duration": "PT25S",
    "total_views": 5
-  },
-  {
-   "video": "B1gFYpyOUgA",
-   "views": 4,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 38,
-   "averageViewPercentage": 7.06,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
-   "privacy": "public",
-   "published": "2026-12-13T18:00:18Z",
-   "duration": "PT9M5S",
-   "total_views": 45
   },
   {
    "video": "rY-BVYSkw14",
@@ -324,12 +394,100 @@
    "total_views": 0
   },
   {
+   "video": "tthahko_1ns",
+   "title": "Why It Took Nine Flybys To Reach Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T02:00:33Z",
+   "duration": "PT24S",
+   "total_views": 4
+  },
+  {
+   "video": "T1_i3DWXMDM",
+   "title": "A Glitch Almost Ruined an Eight-Year Trip #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T00:00:04Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "Zq8wfdoy4Cs",
+   "title": "Two Spacecraft Just Split Above Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T22:00:16Z",
+   "duration": "PT28S",
+   "total_views": 10
+  },
+  {
+   "video": "3T9BODp_yJU",
+   "title": "Two Spacecraft Just Split Apart Above Mercury",
+   "privacy": "public",
+   "published": "2026-12-16T21:00:04Z",
+   "duration": "PT9M39S",
+   "total_views": 0
+  },
+  {
+   "video": "C6jPb9Z_8vw",
+   "title": "AI Images Now Carry A Hidden Label #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:37Z",
+   "duration": "PT27S",
+   "total_views": 1
+  },
+  {
+   "video": "8g-_lMZlM5A",
+   "title": "Eight K Costs Ten Times, Gives Thirty-Two #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T16:00:09Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "7jFAgkRM5L8",
+   "title": "Google's AI Can Now Split Any Image Into Layers",
+   "privacy": "public",
+   "published": "2026-12-16T15:00:21Z",
+   "duration": "PT9M37S",
+   "total_views": 0
+  },
+  {
+   "video": "oBDJEhJ2R-8",
+   "title": "No, They Did Not Find Alien Life #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T14:56:42Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "Ba6KIVTRvzc",
+   "title": "Twenty Milligrams Held The Clue #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T14:56:40Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "CCGLK35m7OM",
+   "title": "Asteroid Dust Holds A Piece Of Life's Recipe #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T14:56:38Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "3ViCzBGnVgY",
+   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
+   "privacy": "private",
+   "published": "2026-12-16T14:56:26Z",
+   "duration": "PT9M42S",
+   "total_views": 0
+  },
+  {
    "video": "Gjkmi7O2wX0",
    "title": "Google AI Now Edits Just One Object #shorts",
    "privacy": "public",
    "published": "2026-12-16T13:00:38Z",
    "duration": "PT24S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "vSTQmoEcVO4",
@@ -369,7 +527,7 @@
    "privacy": "public",
    "published": "2026-12-16T03:00:31Z",
    "duration": "PT24S",
-   "total_views": 123
+   "total_views": 124
   },
   {
    "video": "m2ciyrkIkks",
@@ -377,7 +535,7 @@
    "privacy": "public",
    "published": "2026-12-16T01:00:23Z",
    "duration": "PT27S",
-   "total_views": 61
+   "total_views": 54
   },
   {
    "video": "v2aUvZKjEwY",
@@ -393,7 +551,7 @@
    "privacy": "public",
    "published": "2026-12-15T21:00:20Z",
    "duration": "PT26S",
-   "total_views": 27
+   "total_views": 25
   },
   {
    "video": "jVoFy0MFOOs",
@@ -401,7 +559,7 @@
    "privacy": "public",
    "published": "2026-12-15T19:00:12Z",
    "duration": "PT26S",
-   "total_views": 27
+   "total_views": 29
   },
   {
    "video": "_E1u0caxkHw",
@@ -417,55 +575,7 @@
    "privacy": "public",
    "published": "2026-12-15T14:00:40Z",
    "duration": "PT27S",
-   "total_views": 172
-  },
-  {
-   "video": "C6jPb9Z_8vw",
-   "title": "AI Images Now Carry A Hidden Label #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T13:02:44Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "8g-_lMZlM5A",
-   "title": "Eight K Costs Ten Times, Gives Thirty-Two #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T13:02:41Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "tthahko_1ns",
-   "title": "Why It Took Nine Flybys To Reach Mercury #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T13:02:34Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "T1_i3DWXMDM",
-   "title": "A Glitch Almost Ruined an Eight-Year Trip #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T13:02:32Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "Zq8wfdoy4Cs",
-   "title": "Two Spacecraft Just Split Above Mercury #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T13:02:28Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "3T9BODp_yJU",
-   "title": "Two Spacecraft Just Split Apart Above Mercury",
-   "privacy": "private",
-   "published": "2026-12-15T13:02:13Z",
-   "duration": "PT9M39S",
-   "total_views": 0
+   "total_views": 176
   },
   {
    "video": "cLPMasarqF4",
@@ -476,60 +586,12 @@
    "total_views": 161
   },
   {
-   "video": "7jFAgkRM5L8",
-   "title": "Google's AI Can Now Split Any Image Into Layers",
-   "privacy": "private",
-   "published": "2026-12-15T11:18:48Z",
-   "duration": "PT9M37S",
-   "total_views": 0
-  },
-  {
    "video": "bBTB26GLOV8",
    "title": "He Built a 4,784-Piece Star Destroyer in Five Hours",
    "privacy": "public",
    "published": "2026-12-14T22:00:32Z",
    "duration": "PT8M30S",
    "total_views": 0
-  },
-  {
-   "video": "pwINA-ugrLw",
-   "title": "One Brick Every Four Seconds #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T20:00:10Z",
-   "duration": "PT28S",
-   "total_views": 852
-  },
-  {
-   "video": "l6vPIQmUZd0",
-   "title": "What If the Moon Were Not Tilted? #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T18:00:28Z",
-   "duration": "PT23S",
-   "total_views": 164
-  },
-  {
-   "video": "HLP3yFfF5BA",
-   "title": "A Giant Planet Vanished From View. It's Still Out There",
-   "privacy": "public",
-   "published": "2026-12-14T16:00:28Z",
-   "duration": "PT9M22S",
-   "total_views": 7
-  },
-  {
-   "video": "Zp-MD2z4p2M",
-   "title": "Eight Days Around Its Star #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T15:00:21Z",
-   "duration": "PT27S",
-   "total_views": 271
-  },
-  {
-   "video": "xgkQ0vC0s8o",
-   "title": "A Jupiter-Sized Planet Just Vanished #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T13:00:28Z",
-   "duration": "PT28S",
-   "total_views": 851
   }
  ]
 }
