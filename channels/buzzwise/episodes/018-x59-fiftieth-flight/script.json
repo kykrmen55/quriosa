@@ -1,0 +1,553 @@
+{
+ "id": "018-x59-fiftieth-flight",
+ "status": "draft",
+ "news": true,
+ "why": "Tech/aviation story of Dec 15-16, 2026: NASA's X-59 quiet supersonic aircraft completed its 50th flight on Dec 15; verified via NASA Quesst blog (Dec 16), NASA X-59 explainer (Dec 3) and NASA Armstrong",
+ "title": "NASA's Quiet Supersonic Jet Just Flew Fifty Times",
+ "title_options": [
+  "NASA's Quiet Supersonic Jet Just Flew Fifty Times",
+  "How NASA Built a Jet With No Sonic Boom",
+  "This Jet Has No Front Window. Here's Why"
+ ],
+ "topic": "NASA X-59 quiet supersonic research aircraft completes 50th flight on Dec 15, 2026 from Edwards, California; how its shape reduces the sonic boom and what comes next",
+ "category": "tech",
+ "publish": {
+  "description_hook": "On December 15, 2026, NASA's X-59 completed its 50th flight. Here is how its long nose, top-mounted engine and smooth shape are designed to turn a sonic boom into a quiet thump, how fast it has flown, and what NASA tests next.",
+  "tags": [
+   "NASA",
+   "X-59",
+   "supersonic",
+   "sonic boom",
+   "Quesst",
+   "Lockheed Martin",
+   "aviation",
+   "tech news",
+   "explained"
+  ],
+  "playlist": "Tech & AI"
+ },
+ "format": "how-it-works",
+ "style": "punch",
+ "grade": "neutral",
+ "outro_text": "BOOM OR THUMP?",
+ "next_videos": [],
+ "thumbnail": {
+  "image": "img/s03/01.jpg",
+  "headline": "NO SONIC BOOM?",
+  "highlight": "BOOM",
+  "badge": "50 FLIGHTS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
+  "https://www.nasa.gov/blogs/quesst/2026/12/03/nasa-x-59-explainer-science-behind-x-59s-quiet-supersonic-shape/",
+  "https://www.nasa.gov/centers-and-facilities/armstrong/nasas-x-59-completes-first-flight-prepares-for-more-flight-testing/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The milestone",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What if a jet could fly faster than sound without a loud boom? By the end, you'll know how this one tries. On December fifteen, twenty twenty-six, NASA's X-59 completed its fiftieth flight, taking off from the Armstrong Flight Research Center in Edwards, California. So why does a plane need fifty flights to prove a point?",
+   "queries": [
+    "NASA X-59 aircraft",
+    "Edwards California desert",
+    "supersonic jet"
+   ],
+   "vqueries": [
+    "supersonic jet flying",
+    "airplane takeoff desert"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What a sonic boom is",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with the problem. When an aircraft flies faster than sound, the air cannot get out of the way smoothly. Pressure waves pile up into strong jumps called shock waves. Normally those shock waves merge into two big ones, and people on the ground hear them as a sonic boom, like a thunderclap. That boom is the reason supersonic flight over land has been such a problem for decades. Concorde, the famous supersonic airliner, retired in two thousand three, and its boom kept it mostly over oceans. So here is the question NASA is asking: can you change the shape of the boom? And how would a plane even do that?",
+   "queries": [
+    "sonic boom shock wave",
+    "Concorde aircraft",
+    "thunderclap lightning"
+   ],
+   "vqueries": [
+    "jet breaking sound barrier",
+    "thunderstorm clouds"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Step one: the nose",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step one is the nose, and it is huge. On the X-59, the nose takes up nearly a third of the whole aircraft length. The plane is about one hundred feet long, so that is roughly thirty feet of pointed nose, by my own quick math. It is not just for looks. A long, slim nose breaks the strong shock at the very front into several smaller shocks. They are evenly spaced, so they do not merge on the way down. Think of a single loud slap turning into several soft taps. Same total energy, spread out. Now, if the nose is that long, what happens to the pilot's view?",
+   "queries": [
+    "airplane nose close up",
+    "X-59 nose",
+    "dart shape aircraft"
+   ],
+   "vqueries": [
+    "aircraft nose",
+    "airplane cockpit"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Step two: no window",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the weirdest part. The X-59 has no forward-facing window and no bubble canopy. The cockpit sits farther back because of the long nose, and a normal windshield would ruin the smooth shape. Instead, the pilot uses the eXternal Vision System. Cameras on the outside feed a display in the cockpit, giving a view forward and around the nose, even for taxiing and landing. So the pilot flies a plane they cannot look out the front of. Would you trust a screen to land a jet? NASA clearly does, and that is only the second trick. The next one is hiding in the tail.",
+   "queries": [
+    "airplane cockpit screen",
+    "pilot cockpit",
+    "camera display"
+   ],
+   "vqueries": [
+    "cockpit pilot",
+    "aircraft cockpit screens"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Quick favor",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like seeing how clever engineering solves an ordinary problem, subscribe. There is a new explainer here every day. Now, back to the quiet jet, because the engine is in a very strange place.",
+   "queries": [
+    "subscribe button",
+    "aircraft engineering",
+    "jet engine"
+   ],
+   "vqueries": [
+    "jet engine closeup"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Step three: the engine on top",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Normal supersonic jets put the engine inlet on the sides, the bottom, or the wings. The air hitting those inlets creates strong shock waves that reach the ground. On the X-59, the engine is mounted on top of the aircraft. NASA says the wings then block the inlet's shock waves from heading down to people below. Add smooth underside surfaces, with anything that would disturb the airflow removed. Add a small T-tail, a little triangular stabilizer high on the tail, which helps tune the pressure changes near the back. Each piece is a small trick. Together they keep the shock waves from piling up. So does it work? We will not know the full answer until the sound is measured.",
+   "queries": [
+    "jet engine on aircraft top",
+    "wing airflow",
+    "tail of aircraft"
+   ],
+   "vqueries": [
+    "airplane wing",
+    "jet engine"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Step four: canards",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One more piece of the puzzle: the canards. These are a pair of fixed winglet-like surfaces just behind the nose, on the sides. They help keep the aircraft stable at the speeds and altitudes needed for quiet supersonic cruising. Think of them as balance helpers. Flying a very long, thin dart at high speed is not easy, and stability matters just as much as quietness. If the plane wobbled, the shock waves would no longer line up. So what has the X-59 actually done in the air so far?",
+   "queries": [
+    "aircraft wings small",
+    "aerodynamics",
+    "wind tunnel"
+   ],
+   "vqueries": [
+    "wind tunnel smoke",
+    "airplane flying"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The 2026 flight log",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what NASA reports. In June, the X-59 flew faster than the speed of sound for the first time. Soon after, it reached its performance targets: Mach one point four, about nine hundred twenty-four miles per hour, at fifty-five thousand feet. Do the math, and that is about fifteen miles every minute. In October, it hit a top speed of Mach one point five three, and set a record of six test flights in a single week. On December tenth, it flew its first flight led by NASA's own test team, after Lockheed Martin Skunk Works handed ownership of the aircraft to NASA. Five days later came flight number fifty. Why fifty flights?",
+   "queries": [
+    "jet high altitude",
+    "speedometer",
+    "Mach number"
+   ],
+   "vqueries": [
+    "jet high altitude clouds",
+    "airplane contrail sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Why fifty flights",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Because this is an experimental airplane, and every flight widens what scientists call the flight envelope: the combinations of speed, altitude, and conditions where the aircraft is proven safe and predictable. Engineers do not jump to the end. They test a little faster, a little higher, and compare the data with their predictions each time. Think of it like learning to drive on a new road: you do not start at the speed limit, you earn it one careful trip at a time. Every flight also gives the team real numbers to compare with their computer models. If the plane behaves differently from the prediction, they stop, study it, and adjust. Fifty flights is progress, but it is not the finish line. The real goal has never been to set a speed record. It is to answer a different question: what does the ground actually hear? And that part has not happened yet.",
+   "queries": [
+    "flight test engineers",
+    "airplane data screen",
+    "test pilot"
+   ],
+   "vqueries": [
+    "engineers monitor screen",
+    "aircraft hangar"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "What comes next: the sound test",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "NASA says the next step is acoustic validation. In the coming months, the team will keep expanding the envelope and move toward measuring the X-59's shock waves with airborne and ground-based tools. They want to know exactly what sound reaches the ground. After that comes the part that matters to ordinary people. The X-59 will fly over a set of American communities, and NASA will survey residents about what they hear. Not what engineers predict. What real neighbors report. Would you notice a quiet thump over your house? Would it bother you?",
+   "queries": [
+    "suburban neighborhood aerial",
+    "microphone recording",
+    "survey people"
+   ],
+   "vqueries": [
+    "suburban neighborhood",
+    "people outdoors"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Why this matters to you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This is a science project with a rule-making goal. NASA's Quesst mission aims to show that aircraft can fly supersonic without loud sonic booms. The survey results will help regulators set data-driven noise thresholds for supersonic commercial flight over land. In plain words: the numbers collected from real people could someday decide whether faster flights over land are allowed. I am not promising anything faster. That depends on rules, on airlines, and on engineering that does not exist yet. The X-59 is a test, not an airliner. But what is the honest open question?",
+   "queries": [
+    "airport airplane",
+    "passenger jet",
+    "map of United States"
+   ],
+   "vqueries": [
+    "passenger plane sky",
+    "airport runway"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The honest open question",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The open question is simple. Is a thump quiet enough? The explainer from NASA describes the goal as a quiet thump instead of a boom, but it gives no decibel numbers, and neither will we. Those numbers are exactly what the tests will produce. And there are limits: the X-59 is a research aircraft, not a passenger plane, and a lot separates a demonstrator from a real airline service. Still, there is something remarkable here. A plane designed around sound, built to be heard as little as possible, has now flown fifty times. And that is my own favorite detail: the most important measurement is not speed, but silence. Engineers usually brag about going faster. Here, success is measured by how little you notice.",
+   "queries": [
+    "silent sky",
+    "clouds sky",
+    "aircraft in flight"
+   ],
+   "vqueries": [
+    "clouds timelapse",
+    "airplane flying clouds"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The payoff",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the payoff I promised. How does its shape tame a boom? A long nose splits the front shock into many small ones. The top-mounted engine and wings keep inlet shocks away from the ground. A smooth underside and a T-tail keep the rest from stacking up. How fast has it flown? Up to Mach one point five three. What happens next? Acoustic tests and community flights. Fifty flights in, the question is no longer whether this plane can fly. It is whether people will want to hear it. If you want to see another story about the edge of what we can build, watch this one next.",
+   "queries": [
+    "X-59 flying",
+    "sunset aircraft",
+    "desert runway"
+   ],
+   "vqueries": [
+    "sunset airplane",
+    "desert runway"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "This Jet Has No Front Window",
+   "text": "This NASA jet has no front window. None. The X-59 has such a long nose that the cockpit sits far back, and a windshield would ruin the smooth shape. So the pilot flies using cameras and a screen, a system NASA calls the eXternal Vision System. Fifty flights so far. Would you land a jet looking at a screen? This NASA jet has no front window.",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "NASA's X-59 flies without a front window.",
+   "hashtags": [
+    "#shorts",
+    "#nasa",
+    "#aviation",
+    "#tech"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Engine Is on Top of This Jet",
+   "text": "Why is this jet's engine on top? Normal supersonic jets have air inlets on the sides or the bottom, and their shock waves hit the ground. On NASA's X-59, the engine sits on top, and the wings block those shock waves from heading down. Add a long nose and a smooth belly, and a boom becomes a quiet thump. Why is this jet's engine on top?",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "X-59's top-mounted engine, explained.",
+   "hashtags": [
+    "#shorts",
+    "#nasa",
+    "#engineering",
+    "#supersonic"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Fifteen Miles a Minute, Almost Silent",
+   "text": "Nine hundred twenty-four miles per hour. That is Mach one point four, the speed NASA's X-59 reached at fifty-five thousand feet. Do the math and it covers about fifteen miles every minute. But speed is not the goal. The goal is silence: turning a sonic boom into a thump. Fifty flights are done, and next, NASA asks real communities what they hear. Fifteen miles a minute, almost silent.",
+   "source_segs": [
+    "s08",
+    "s10"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "X-59 hit Mach 1.4; the goal is a quiet thump.",
+   "hashtags": [
+    "#shorts",
+    "#nasa",
+    "#speed",
+    "#tech"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Tichý nadzvukový letoun NASA má za sebou 50 letů",
+   "hook": "NASA X-59 dokončil 15. prosince 2026 svůj 50. let. Jak jeho tvar mění třesk na tichý úder a co bude dál?",
+   "shorts": {
+    "sh1": "Tento letoun nemá přední okno",
+    "sh2": "Motor je nahoře na letadle",
+    "sh3": "Patnáct mil za minutu, skoro ticho"
+   }
+  },
+  "sk": {
+   "title": "Tiché nadzvukové lietadlo NASA má za sebou 50 letov",
+   "hook": "NASA X-59 dokončil 15. decembra 2026 svoj 50. let. Ako jeho tvar mení tresk na tichý úder a čo bude ďalej?",
+   "shorts": {
+    "sh1": "Toto lietadlo nemá predné okno",
+    "sh2": "Motor je hore na lietadle",
+    "sh3": "Pätnásť míľ za minútu, takmer ticho"
+   }
+  },
+  "pl": {
+   "title": "Cichy naddźwiękowy samolot NASA ma za sobą 50 lotów",
+   "hook": "NASA X-59 wykonał 15 grudnia 2026 swój 50. lot. Jak jego kształt zamienia huk w ciche stuknięcie i co dalej?",
+   "shorts": {
+    "sh1": "Ten samolot nie ma przedniej szyby",
+    "sh2": "Silnik jest na górze samolotu",
+    "sh3": "Piętnaście mil na minutę, prawie cicho"
+   }
+  },
+  "de": {
+   "title": "NASAs leiser Überschalljet hat 50 Flüge hinter sich",
+   "hook": "Die NASA X-59 absolvierte am 15. Dezember 2026 ihren 50. Flug. Wie verwandelt ihre Form den Knall in ein leises Wummern – und was kommt als Nächstes?",
+   "shorts": {
+    "sh1": "Dieser Jet hat kein Frontfenster",
+    "sh2": "Das Triebwerk sitzt oben auf dem Jet",
+    "sh3": "Fünfzehn Meilen pro Minute, fast lautlos"
+   }
+  },
+  "fr": {
+   "title": "L'avion supersonique silencieux de la NASA a effectué 50 vols",
+   "hook": "Le X-59 de la NASA a fait son 50e vol le 15 décembre 2026. Comment sa forme transforme-t-elle le bang en simple bruit sourd, et que se passe-t-il ensuite ?",
+   "shorts": {
+    "sh1": "Cet avion n'a pas de vitre à l'avant",
+    "sh2": "Le moteur est sur le dessus",
+    "sh3": "Quinze miles par minute, presque en silence"
+   }
+  },
+  "es": {
+   "title": "El avión supersónico silencioso de la NASA ya suma 50 vuelos",
+   "hook": "El X-59 de la NASA completó su vuelo número 50 el 15 de diciembre de 2026. ¿Cómo su forma convierte el estampido en un golpe suave y qué viene después?",
+   "shorts": {
+    "sh1": "Este avión no tiene ventana delantera",
+    "sh2": "El motor está encima del avión",
+    "sh3": "Quince millas por minuto, casi en silencio"
+   }
+  },
+  "pt": {
+   "title": "O jato supersônico silencioso da NASA já fez 50 voos",
+   "hook": "O X-59 da NASA completou seu 50º voo em 15 de dezembro de 2026. Como o formato transforma o estrondo em um som suave e o que vem agora?",
+   "shorts": {
+    "sh1": "Este jato não tem janela na frente",
+    "sh2": "O motor fica em cima do jato",
+    "sh3": "Quinze milhas por minuto, quase em silêncio"
+   }
+  },
+  "it": {
+   "title": "Il jet supersonico silenzioso della NASA ha fatto 50 voli",
+   "hook": "L'X-59 della NASA ha completato il suo 50º volo il 15 dicembre 2026. Come la forma trasforma il boom in un tonfo leggero, e cosa succede ora?",
+   "shorts": {
+    "sh1": "Questo jet non ha il finestrino davanti",
+    "sh2": "Il motore è sopra il jet",
+    "sh3": "Quindici miglia al minuto, quasi in silenzio"
+   }
+  },
+  "nl": {
+   "title": "NASA's stille supersonische straaljager vloog al 50 keer",
+   "hook": "De X-59 van NASA voltooide op 15 december 2026 zijn 50e vlucht. Hoe maakt de vorm van een knal een zachte bonk, en wat komt er nu?",
+   "shorts": {
+    "sh1": "Deze straaljager heeft geen voorruit",
+    "sh2": "De motor zit bovenop de straaljager",
+    "sh3": "Vijftien mijl per minuut, bijna stil"
+   }
+  },
+  "sv": {
+   "title": "NASA:s tysta överljudsplan har flugit 50 gånger",
+   "hook": "NASA:s X-59 genomförde sin 50:e flygning den 15 december 2026. Hur förvandlar formen smällen till en mjuk duns, och vad händer nu?",
+   "shorts": {
+    "sh1": "Det här planet saknar frontruta",
+    "sh2": "Motorn sitter ovanpå planet",
+    "sh3": "Femton mil i minuten, nästan tyst"
+   }
+  },
+  "tr": {
+   "title": "NASA'nın sessiz süpersonik jeti 50 uçuşu tamamladı",
+   "hook": "NASA'nın X-59'u 15 Aralık 2026'da 50. uçuşunu yaptı. Şekli sonik patlamayı nasıl yumuşak bir tıkırtıya çeviriyor ve sırada ne var?",
+   "shorts": {
+    "sh1": "Bu jetin ön camı yok",
+    "sh2": "Motor jetin üstünde",
+    "sh3": "Dakikada on beş mil, neredeyse sessiz"
+   }
+  },
+  "ru": {
+   "title": "Тихий сверхзвуковой самолёт NASA совершил 50 полётов",
+   "hook": "X-59 от NASA 15 декабря 2026 года выполнил 50-й полёт. Как его форма превращает хлопок в тихий стук и что дальше?",
+   "shorts": {
+    "sh1": "У этого самолёта нет переднего окна",
+    "sh2": "Двигатель у самолёта сверху",
+    "sh3": "Пятнадцать миль в минуту, почти бесшумно"
+   }
+  },
+  "uk": {
+   "title": "Тихий надзвуковий літак NASA здійснив 50 польотів",
+   "hook": "X-59 від NASA 15 грудня 2026 року виконав 50-й політ. Як його форма перетворює гуркіт на тихий стук і що далі?",
+   "shorts": {
+    "sh1": "У цього літака немає переднього вікна",
+    "sh2": "Двигун у літака зверху",
+    "sh3": "П'ятнадцять миль за хвилину, майже безшумно"
+   }
+  },
+  "ar": {
+   "title": "طائرة ناسا الأسرع من الصوت والهادئة أتمّت 50 رحلة",
+   "hook": "أكملت طائرة إكس-59 التابعة لناسا رحلتها الخمسين في 15 ديسمبر 2026. كيف يحوّل شكلها الدويّ إلى نقرة هادئة وما الخطوة التالية؟",
+   "shorts": {
+    "sh1": "هذه الطائرة بلا نافذة أمامية",
+    "sh2": "المحرك فوق الطائرة",
+    "sh3": "خمسة عشر ميلًا في الدقيقة بهدوء شبه تام"
+   }
+  },
+  "hi": {
+   "title": "नासा का शांत सुपरसोनिक जेट 50 उड़ानें पूरी कर चुका",
+   "hook": "नासा के X-59 ने 15 दिसंबर 2026 को अपनी 50वीं उड़ान पूरी की। इसका आकार धमाके को हल्की थपक में कैसे बदलता है, और आगे क्या होगा?",
+   "shorts": {
+    "sh1": "इस जेट में आगे खिड़की नहीं है",
+    "sh2": "इंजन जेट के ऊपर लगा है",
+    "sh3": "एक मिनट में पंद्रह मील, लगभग खामोश"
+   }
+  },
+  "id": {
+   "title": "Jet Supersonik Senyap NASA Sudah Terbang 50 Kali",
+   "hook": "X-59 milik NASA menyelesaikan penerbangan ke-50 pada 15 Desember 2026. Bagaimana bentuknya mengubah dentuman jadi bunyi pelan, dan apa selanjutnya?",
+   "shorts": {
+    "sh1": "Jet ini tidak punya jendela depan",
+    "sh2": "Mesinnya ada di atas jet",
+    "sh3": "Lima belas mil per menit, nyaris senyap"
+   }
+  },
+  "ja": {
+   "title": "NASAの静かな超音速機、ついに50回目の飛行",
+   "hook": "NASAのX-59が2026年12月15日に50回目の飛行を完了。形でソニックブームを静かな音に変える仕組みと、次の計画は?",
+   "shorts": {
+    "sh1": "このジェットには前の窓がない",
+    "sh2": "エンジンは機体の上にある",
+    "sh3": "1分で15マイル、ほぼ無音"
+   }
+  },
+  "ko": {
+   "title": "NASA의 조용한 초음속기, 50번째 비행 완료",
+   "hook": "NASA의 X-59가 2026년 12월 15일 50번째 비행을 마쳤습니다. 기체 모양이 소닉붐을 어떻게 조용한 소리로 바꾸는지, 다음은 무엇일까요?",
+   "shorts": {
+    "sh1": "이 비행기에는 앞 유리창이 없다",
+    "sh2": "엔진이 비행기 위에 있다",
+    "sh3": "1분에 15마일, 거의 무음"
+   }
+  },
+  "vi": {
+   "title": "Máy bay siêu thanh êm của NASA đã bay 50 chuyến",
+   "hook": "X-59 của NASA hoàn thành chuyến bay thứ 50 vào ngày 15/12/2026. Hình dáng của nó biến tiếng nổ thành tiếng thịch nhẹ thế nào và tiếp theo là gì?",
+   "shorts": {
+    "sh1": "Chiếc máy bay này không có cửa sổ phía trước",
+    "sh2": "Động cơ nằm trên đỉnh máy bay",
+    "sh3": "Mười lăm dặm mỗi phút, gần như im lặng"
+   }
+  },
+  "th": {
+   "title": "เครื่องบินเหนือเสียงเงียบของ NASA บินครบ 50 เที่ยว",
+   "hook": "X-59 ของ NASA บินเที่ยวที่ 50 เมื่อ 15 ธันวาคม 2026 รูปทรงเปลี่ยนเสียงโซนิคบูมให้เป็นเสียงเบา ๆ ได้อย่างไร และต่อไปคืออะไร",
+   "shorts": {
+    "sh1": "เครื่องบินนี้ไม่มีหน้าต่างด้านหน้า",
+    "sh2": "เครื่องยนต์อยู่บนหลังเครื่องบิน",
+    "sh3": "สิบห้าไมล์ต่อนาที เกือบไร้เสียง"
+   }
+  }
+ }
+}

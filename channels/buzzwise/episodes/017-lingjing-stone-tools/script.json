@@ -1,0 +1,558 @@
+{
+ "id": "017-lingjing-stone-tools",
+ "status": "ready",
+ "news": true,
+ "why": "Science/archaeology story of Dec 16, 2026: Lingjing (Henan, China) stone cores redated to about 146,000 years ago (Journal of Human Evolution, Field Museum); verified via ScienceDaily/Field Museum release and independent coverage",
+ "title": "Ice Age Tools in China Are Older Than Anyone Thought",
+ "title_options": [
+  "Ice Age Tools in China Are Older Than Anyone Thought",
+  "Ancient Stone Tools Just Got 20,000 Years Older",
+  "Were Ice Age Humans Smarter Than We Thought?"
+ ],
+ "topic": "Stone cores from Lingjing, Henan, China redated by uranium-thorium dating to about 146,000 years (previously max 126,000), Journal of Human Evolution, announced Dec 16, 2026",
+ "category": "science",
+ "publish": {
+  "description_hook": "On December 16, 2026, researchers reported that some stone tools from Lingjing in central China are about 146,000 years old, roughly 20,000 years older than thought. Here is how they were dated, what the tools show, and what the study does not prove.",
+  "tags": [
+   "archaeology",
+   "stone tools",
+   "China",
+   "ice age",
+   "human evolution",
+   "Homo juluensis",
+   "Lingjing",
+   "science news",
+   "explained"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "myth-vs-fact",
+ "style": "classic",
+ "grade": "warm",
+ "outro_text": "HARD TIMES, SHARP IDEAS",
+ "next_videos": [
+  {
+   "thumb": "../014-bennu-phosphorus-life-recipe/thumbnail.png",
+   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
+   "video_id": "3ViCzBGnVgY"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s03/01.jpg",
+  "headline": "146,000 YEARS OLD",
+  "highlight": "146,000",
+  "badge": "ICE AGE",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+  "https://esovitae.com/china-146-000-year-old-advanced-stone-tools-re-dating-ice-age-human-cognition/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The claim",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Everyone thinks ice age people were simple. A stone tool in China just argued otherwise. By the end you'll know what was found, how it was dated, and why twenty thousand years can change the whole story. On December sixteen, twenty twenty-six, researchers announced that stone tools from a site called Lingjing in central China are older than anyone thought. Some are about one hundred forty-six thousand years old. So what do these tools prove, and what do they not prove?",
+   "queries": [
+    "ancient stone tools",
+    "archaeology dig site",
+    "stone core tool"
+   ],
+   "vqueries": [
+    "archaeological excavation",
+    "stone tools close up"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The site",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Lingjing is an archaeological site in Henan Province, in central China. Archaeologists have dug there for more than a decade, and they keep finding two things together: animal bones with butchery marks, and stone tools. The new study comes from a team led by Yuchao Zhao, a curator of East Asian archaeology at the Field Museum in Chicago, with Zhangyang Li of Shandong University as senior author. It was published in the Journal of Human Evolution. Here is the question that drives the whole story. How do you put a date on a rock that was shaped by hand so long ago? The answer is not the rock itself, and that is where the detective work begins.",
+   "queries": [
+    "Henan China landscape",
+    "Field Museum Chicago",
+    "archaeologist excavating"
+   ],
+   "vqueries": [
+    "china countryside",
+    "archaeology excavation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Myth one: just bashed rocks",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's treat this like a myth versus fact video. Myth number one: old stone tools are all just rocks bashed together. Fact: these were not random. The tools are called cores, roughly disc-shaped lumps of stone. A maker struck them with a smaller hammerstone again and again, to knock off thin, sharp flakes. Those flakes were then used for cutting or scraping. Some cores are shaped evenly on both sides. Others are lopsided on purpose, with one face used as a platform to strike from, and the other shaped to produce good flakes. The researchers call this planned, geometry-aware production. Would you plan the shape of a rock before you hit it?",
+   "queries": [
+    "stone flakes tools",
+    "hammerstone knapping",
+    "flint knapping hands"
+   ],
+   "vqueries": [
+    "flint knapping",
+    "stone tool making"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "How you date a rock",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the dating. You cannot use radiocarbon here, because that method only works for fairly young material, not for something this old. So the team used uranium-thorium dating. Here is how it works. Calcite crystals formed inside a deer-like rib bone found at the site. As they formed, they took in tiny amounts of uranium. Uranium decays into thorium at a predictable rate. So if you measure the ratio of the two, you can work out when the crystals formed. It is a bit like reading an hourglass: count the sand at the bottom, and you know how long it has been running. Which raises the next question. Why did this change the date so much?",
+   "queries": [
+    "calcite crystals",
+    "laboratory analysis",
+    "bone fossil"
+   ],
+   "vqueries": [
+    "laboratory microscope",
+    "mass spectrometer"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Quick favor",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like stories where one small measurement flips a big idea, subscribe. There is a new explainer here every day. Now, back to the stone tools, because the dates are only half of the surprise.",
+   "queries": [
+    "subscribe button",
+    "ancient tools",
+    "archaeology"
+   ],
+   "vqueries": [
+    "archaeology museum"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Old date versus new date",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Before this study, the tools were thought to be no more than about one hundred twenty-six thousand years old. The new work says some of them are about one hundred forty-six thousand. Do the subtraction, and the gap is twenty thousand years. That sounds small, and the team itself calls it modest in human evolution terms. But look at it differently. The Great Pyramid of Giza is roughly forty-five hundred years old. One hundred forty-six thousand years is about thirty times longer than that. That is my own back-of-the-envelope comparison, but it shows the scale. Important caveat: only some of the artifacts were dated to one hundred forty-six thousand years, not every tool at the site. So why does a twenty-thousand-year shift matter at all?",
+   "queries": [
+    "pyramids of Giza",
+    "timeline ancient history",
+    "hourglass sand"
+   ],
+   "vqueries": [
+    "pyramids giza",
+    "hourglass timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Myth two: it was a warm, easy time",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number two: new ideas come from comfortable times. The old date placed these tools in a warm interglacial period. The new date puts some of them in a harsh glacial period, an ice age. That flips the story. Zhao put it this way: hard times can force us to adapt. And she said the whole story is changed, even though the tools are only slightly older. Picture central China in a cold, dry spell. Food is harder to find. Animals move. You need sharp, reliable tools, fast, from whatever stone you can find. The finding fits a simple idea: pressure can push people to invent. But should we take that too far?",
+   "queries": [
+    "ice age landscape",
+    "glacier snow",
+    "cold steppe"
+   ],
+   "vqueries": [
+    "ice age landscape",
+    "snow storm"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The honest caveat",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "No. And the researchers say so themselves. The study does not prove that the cold directly caused these advances. It only shows that sophisticated innovation could happen under environmental stress, not just in easy times. That is a smaller claim than a headline might suggest, and it is the honest one. Think of it like this: finding a fire in a snowstorm tells you people can make fire in a snowstorm. It does not prove the snowstorm invented fire. So keep that in mind whenever you see a bold headline about ancient genius. What does the study actually name as the toolmaker?",
+   "queries": [
+    "scientist notebook",
+    "research paper",
+    "magnifying glass"
+   ],
+   "vqueries": [
+    "scientist reading paper",
+    "laboratory"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Unseen_Horrors.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Who made them",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The researchers link the tools to Homo juluensis. That is a name for an extinct group of archaic humans with very large brains. Their physical traits overlapped with East Asian populations and with European Neanderthals, and they may have lived at the same time as the ancestors of modern people. Be careful here. Not every outlet repeats this species label with the same confidence, so treat it as the team's interpretation rather than settled fact. Homo sapiens, our own species, is generally thought to be around three hundred thousand years old, so the world of these toolmakers was crowded with different kinds of humans. Did they invent this method alone, or did ideas travel?",
+   "queries": [
+    "skull ancient human",
+    "Neanderthal reconstruction",
+    "human evolution"
+   ],
+   "vqueries": [
+    "human evolution museum",
+    "skull close up"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Same idea, different continents",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This is the next big question, and it is a good one. The paper title mentions the earliest centripetal flaking system in eastern Eurasia. Centripetal just means flakes are knocked off all the way around the edge, toward the center. The study compares the logic behind these tools to Middle Paleolithic technologies linked with Neanderthals in Europe and early humans in Africa. In plain words: similar thinking, far apart. Two explanations are possible. Either people carried the idea across continents, or different groups found the same clever solution on their own. The tools alone cannot tell us which. Scientists still disagree on how often that happens.",
+   "queries": [
+    "world map ancient migration",
+    "Africa landscape",
+    "Europe cave"
+   ],
+   "vqueries": [
+    "world map animation",
+    "cave interior"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Why this matters to you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why should an ordinary person care about stone tools from Henan Province? Because it changes a habit of thinking. We tend to imagine progress as a straight line: simple, then smarter, then modern. This find says the line is messier. Smart methods may appear earlier than we expect, in tougher places than we expect, and in parts of the world that popular stories often skip. It is also a reminder of how science works. One new date, from calcite in a single bone, can force researchers to rewrite a whole chapter. And the answer might change again with the next dig. What should you watch for next?",
+   "queries": [
+    "museum exhibit ancient",
+    "globe Asia",
+    "library books"
+   ],
+   "vqueries": [
+    "museum exhibit",
+    "library"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What happens next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Watch for three things. First, other teams will try to date more artifacts and layers at Lingjing and similar sites, to see whether the one hundred forty-six thousand year date holds for more than some of the tools. Second, researchers will compare these cores with tools from other regions, to test the idea of independent invention versus shared knowledge. Third, expect arguments about the toolmaker, because naming a species from stones alone is hard. None of this is a quick answer. Archaeology moves slowly, one layer at a time. But every layer is a conversation across more than a hundred thousand years.",
+   "queries": [
+    "archaeology dig layers",
+    "laboratory scientists",
+    "research team"
+   ],
+   "vqueries": [
+    "archaeological excavation",
+    "scientists laboratory"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The payoff",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the promised payoff. What was found: carefully shaped stone cores at Lingjing in central China. How it was dated: uranium and thorium inside calcite crystals on a bone. Why it matters: some tools are about twenty thousand years older than thought, and they fall in an ice age, not a warm spell. And the lesson: hard times can push people to invent, but the study does not prove it did. One hundred forty-six thousand years ago, somebody looked at a rock and planned the next strike. That is still a very human thing to do. If you want another story where a date changes everything, watch this one next.",
+   "queries": [
+    "ancient hand stone",
+    "sunrise landscape",
+    "stone tools"
+   ],
+   "vqueries": [
+    "sunrise timelapse",
+    "stone tools close up"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Stone Tools Just Got 20,000 Years Older",
+   "text": "These stone tools in China just got twenty thousand years older. Scientists used to say they were at most about one hundred twenty-six thousand years old. A new study says some are about one hundred forty-six thousand. That is roughly thirty times older than the Great Pyramid. And the new date puts them in an ice age. So who was making them? Stone tools in China just got twenty thousand years older.",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Lingjing stone tools redated to about 146,000 years.",
+   "hashtags": [
+    "#shorts",
+    "#science",
+    "#archaeology",
+    "#history"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "How Do You Date a Rock?",
+   "text": "How do you date a rock? You don't. You date the crystals next to it. At Lingjing in China, calcite formed inside an animal rib bone and took in uranium. Uranium decays into thorium at a steady rate, so the ratio works like an hourglass. That is how scientists found these tools are about one hundred forty-six thousand years old. How do you date a rock? You date the crystals.",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Uranium-thorium dating explained in 30 seconds.",
+   "hashtags": [
+    "#shorts",
+    "#science",
+    "#archaeology",
+    "#explained"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Did an Ice Age Spark Invention?",
+   "text": "Did an ice age make people more inventive? These tools were made in a harsh glacial period, not a warm one. The lead researcher says hard times can force us to adapt. But the study does not prove the cold caused it. It only shows smart methods could appear under stress. Planned, geometry-aware stone cores, one hundred forty-six thousand years ago. Did an ice age make people more inventive?",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "Ice age toolmakers planned every strike.",
+   "hashtags": [
+    "#shorts",
+    "#iceage",
+    "#history",
+    "#science"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Starověké nástroje v Číně jsou starší, než si vědci mysleli",
+   "hook": "Kamenné nástroje z lokality Lingjing jsou podle nové studie z 16. prosince 2026 staré kolem 146 000 let. Jak se datují a co studie neříká?",
+   "shorts": {
+    "sh1": "Kamenné nástroje jsou o 20 000 let starší",
+    "sh2": "Jak se datuje kámen?",
+    "sh3": "Podnítila doba ledová vynálezy?"
+   }
+  },
+  "sk": {
+   "title": "Staroveké nástroje v Číne sú staršie, než si vedci mysleli",
+   "hook": "Kamenné nástroje z lokality Lingjing sú podľa novej štúdie z 16. decembra 2026 staré okolo 146 000 rokov. Ako sa datujú a čo štúdia nehovorí?",
+   "shorts": {
+    "sh1": "Kamenné nástroje sú o 20 000 rokov staršie",
+    "sh2": "Ako sa datuje kameň?",
+    "sh3": "Podnietila doba ľadová vynálezy?"
+   }
+  },
+  "pl": {
+   "title": "Narzędzia z epoki lodowcowej w Chinach są starsze, niż sądzono",
+   "hook": "Według nowego badania z 16 grudnia 2026 kamienne narzędzia z Lingjing mają ok. 146 000 lat. Jak je datowano i czego badanie nie dowodzi?",
+   "shorts": {
+    "sh1": "Kamienne narzędzia o 20 000 lat starsze",
+    "sh2": "Jak datuje się kamień?",
+    "sh3": "Czy epoka lodowa zrodziła wynalazki?"
+   }
+  },
+  "de": {
+   "title": "Eiszeit-Werkzeuge in China sind älter als gedacht",
+   "hook": "Laut einer neuen Studie vom 16. Dezember 2026 sind Steinwerkzeuge aus Lingjing etwa 146.000 Jahre alt. Wie wurden sie datiert – und was beweist die Studie nicht?",
+   "shorts": {
+    "sh1": "Steinwerkzeuge sind 20.000 Jahre älter",
+    "sh2": "Wie datiert man einen Stein?",
+    "sh3": "Löste die Eiszeit Erfindungen aus?"
+   }
+  },
+  "fr": {
+   "title": "Les outils de l'ère glaciaire en Chine sont plus vieux que prévu",
+   "hook": "Selon une étude du 16 décembre 2026, des outils en pierre de Lingjing ont environ 146 000 ans. Comment les a-t-on datés, et que ne prouve pas l'étude ?",
+   "shorts": {
+    "sh1": "Ces outils ont 20 000 ans de plus",
+    "sh2": "Comment date-t-on une pierre ?",
+    "sh3": "L'ère glaciaire a-t-elle fait inventer ?"
+   }
+  },
+  "es": {
+   "title": "Las herramientas de la Edad de Hielo en China son más antiguas de lo que se creía",
+   "hook": "Según un estudio del 16 de diciembre de 2026, algunas herramientas de piedra de Lingjing tienen unos 146.000 años. ¿Cómo se fechan y qué no demuestra el estudio?",
+   "shorts": {
+    "sh1": "Estas herramientas son 20.000 años más viejas",
+    "sh2": "¿Cómo se data una piedra?",
+    "sh3": "¿La Edad de Hielo impulsó inventos?"
+   }
+  },
+  "pt": {
+   "title": "Ferramentas da Era do Gelo na China são mais antigas do que se pensava",
+   "hook": "Segundo um estudo de 16 de dezembro de 2026, ferramentas de pedra de Lingjing têm cerca de 146.000 anos. Como foram datadas e o que o estudo não prova?",
+   "shorts": {
+    "sh1": "Ferramentas 20.000 anos mais antigas",
+    "sh2": "Como se data uma pedra?",
+    "sh3": "A Era do Gelo estimulou invenções?"
+   }
+  },
+  "it": {
+   "title": "Gli strumenti dell'era glaciale in Cina sono più antichi del previsto",
+   "hook": "Secondo uno studio del 16 dicembre 2026, alcuni strumenti di pietra di Lingjing hanno circa 146.000 anni. Come sono stati datati e cosa non dimostra lo studio?",
+   "shorts": {
+    "sh1": "Strumenti più vecchi di 20.000 anni",
+    "sh2": "Come si data una pietra?",
+    "sh3": "L'era glaciale ha stimolato l'invenzione?"
+   }
+  },
+  "nl": {
+   "title": "IJstijdgereedschap in China is ouder dan gedacht",
+   "hook": "Volgens een nieuwe studie van 16 december 2026 zijn stenen werktuigen uit Lingjing zo'n 146.000 jaar oud. Hoe dateer je ze en wat bewijst de studie niet?",
+   "shorts": {
+    "sh1": "Stenen werktuigen zijn 20.000 jaar ouder",
+    "sh2": "Hoe dateer je een steen?",
+    "sh3": "Zette de ijstijd tot uitvinden aan?"
+   }
+  },
+  "sv": {
+   "title": "Istidsverktyg i Kina är äldre än man trott",
+   "hook": "Enligt en ny studie från 16 december 2026 är stenverktyg från Lingjing ungefär 146 000 år gamla. Hur dateras de, och vad bevisar studien inte?",
+   "shorts": {
+    "sh1": "Stenverktygen är 20 000 år äldre",
+    "sh2": "Hur dateras en sten?",
+    "sh3": "Väckte istiden uppfinningar?"
+   }
+  },
+  "tr": {
+   "title": "Çin'deki Buz Çağı aletleri sanılandan daha eski",
+   "hook": "16 Aralık 2026 tarihli yeni bir çalışmaya göre Lingjing'deki taş aletlerin bir kısmı yaklaşık 146.000 yıllık. Nasıl tarihlendi ve çalışma neyi kanıtlamıyor?",
+   "shorts": {
+    "sh1": "Taş aletler 20.000 yıl daha eski",
+    "sh2": "Bir taş nasıl tarihlenir?",
+    "sh3": "Buz Çağı icatları tetikledi mi?"
+   }
+  },
+  "ru": {
+   "title": "Орудия ледникового периода в Китае древнее, чем думали",
+   "hook": "По новому исследованию от 16 декабря 2026 года, каменные орудия из Линцзина имеют возраст около 146 000 лет. Как их датировали и чего исследование не доказывает?",
+   "shorts": {
+    "sh1": "Каменные орудия старше на 20 000 лет",
+    "sh2": "Как датируют камень?",
+    "sh3": "Ледниковый период породил изобретения?"
+   }
+  },
+  "uk": {
+   "title": "Знаряддя льодовикового періоду в Китаї давніші, ніж думали",
+   "hook": "За новим дослідженням від 16 грудня 2026 року кам'яні знаряддя з Лінцзін мають вік близько 146 000 років. Як їх датували і чого дослідження не доводить?",
+   "shorts": {
+    "sh1": "Кам'яні знаряддя старші на 20 000 років",
+    "sh2": "Як датують камінь?",
+    "sh3": "Льодовиковий період породив винаходи?"
+   }
+  },
+  "ar": {
+   "title": "أدوات العصر الجليدي في الصين أقدم مما ظن العلماء",
+   "hook": "وفق دراسة جديدة في 16 ديسمبر 2026، يبلغ عمر بعض الأدوات الحجرية من لينغجينغ نحو 146 ألف سنة. كيف تم تأريخها وماذا لا تثبته الدراسة؟",
+   "shorts": {
+    "sh1": "أدوات حجرية أقدم بعشرين ألف سنة",
+    "sh2": "كيف تؤرّخ حجرًا؟",
+    "sh3": "هل أشعل العصر الجليدي الاختراع؟"
+   }
+  },
+  "hi": {
+   "title": "चीन के हिमयुग के औज़ार सोच से भी पुराने निकले",
+   "hook": "16 दिसंबर 2026 के नए अध्ययन के अनुसार लिंगजिंग के कुछ पत्थर के औज़ार लगभग 1,46,000 साल पुराने हैं। इनकी तारीख कैसे तय हुई और अध्ययन क्या साबित नहीं करता?",
+   "shorts": {
+    "sh1": "पत्थर के औज़ार 20,000 साल पुराने निकले",
+    "sh2": "पत्थर की उम्र कैसे पता चलती है?",
+    "sh3": "क्या हिमयुग ने आविष्कार जगाए?"
+   }
+  },
+  "id": {
+   "title": "Alat Zaman Es di Tiongkok Lebih Tua dari Dugaan",
+   "hook": "Menurut studi baru 16 Desember 2026, sebagian alat batu dari Lingjing berusia sekitar 146.000 tahun. Bagaimana cara menanggalkannya dan apa yang tidak dibuktikan studi ini?",
+   "shorts": {
+    "sh1": "Alat batu 20.000 tahun lebih tua",
+    "sh2": "Bagaimana menanggali batu?",
+    "sh3": "Apakah Zaman Es memicu penemuan?"
+   }
+  },
+  "ja": {
+   "title": "中国の氷河期の石器、思ったより古かった",
+   "hook": "2026年12月16日の新研究によると、霊井遺跡の石器の一部は約14万6000年前のもの。年代測定の方法と、研究が証明していないことは?",
+   "shorts": {
+    "sh1": "石器が2万年さかのぼった",
+    "sh2": "石の年代はどう測る?",
+    "sh3": "氷河期が発明を生んだ?"
+   }
+  },
+  "ko": {
+   "title": "중국 빙하기 석기, 생각보다 훨씬 오래됐다",
+   "hook": "2026년 12월 16일 새 연구에 따르면 링징 유적의 일부 석기는 약 14만 6천 년 전 것입니다. 어떻게 연대를 측정했고, 이 연구가 증명하지 못하는 것은?",
+   "shorts": {
+    "sh1": "석기가 2만 년 더 오래됐다",
+    "sh2": "돌의 나이는 어떻게 잴까?",
+    "sh3": "빙하기가 발명을 낳았을까?"
+   }
+  },
+  "vi": {
+   "title": "Công cụ thời kỳ băng hà ở Trung Quốc cổ hơn người ta nghĩ",
+   "hook": "Theo nghiên cứu ngày 16/12/2026, một số công cụ đá ở Lingjing có tuổi khoảng 146.000 năm. Chúng được xác định niên đại thế nào và nghiên cứu không chứng minh điều gì?",
+   "shorts": {
+    "sh1": "Công cụ đá cổ hơn 20.000 năm",
+    "sh2": "Làm sao biết tuổi của hòn đá?",
+    "sh3": "Kỷ băng hà có thúc đẩy phát minh?"
+   }
+  },
+  "th": {
+   "title": "เครื่องมือหินยุคน้ำแข็งในจีน เก่ากว่าที่คิด",
+   "hook": "ตามการศึกษาเมื่อ 16 ธันวาคม 2026 เครื่องมือหินบางชิ้นจากหลิงจิ่งมีอายุราว 146,000 ปี หาอายุอย่างไร และงานวิจัยไม่ได้พิสูจน์อะไร",
+   "shorts": {
+    "sh1": "เครื่องมือหินเก่ากว่าเดิม 20,000 ปี",
+    "sh2": "หาอายุก้อนหินได้อย่างไร",
+    "sh3": "ยุคน้ำแข็งจุดประกายการประดิษฐ์?"
+   }
+  }
+ }
+}
