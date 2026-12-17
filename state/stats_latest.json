@@ -1,16 +1,31 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "days": 28,
  "channel": {
-  "viewCount": "12358",
+  "viewCount": "12558",
   "subscriberCount": "12",
   "hiddenSubscriberCount": false,
-  "videoCount": "48"
+  "videoCount": "56"
  },
  "videos": [
   {
+   "video": "u5NeCjJtCXI",
+   "views": 1478,
+   "estimatedMinutesWatched": 308,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 102.36000000000001,
+   "subscribersGained": 0,
+   "likes": 7,
+   "shares": 0,
+   "title": "Sponge Divers Found a 2,000-Year-Old Machine #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T20:00:39Z",
+   "duration": "PT22S",
+   "total_views": 1489
+  },
+  {
    "video": "_srqfGJs84I",
-   "views": 1409,
+   "views": 1408,
    "estimatedMinutesWatched": 316,
    "averageViewDuration": 23,
    "averageViewPercentage": 59.099999999999994,
@@ -21,29 +36,14 @@
    "privacy": "public",
    "published": "2026-12-09T11:00:36Z",
    "duration": "PT39S",
-   "total_views": 1408
-  },
-  {
-   "video": "u5NeCjJtCXI",
-   "views": 1361,
-   "estimatedMinutesWatched": 290,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 105.06,
-   "subscribersGained": 0,
-   "likes": 7,
-   "shares": 0,
-   "title": "Sponge Divers Found a 2,000-Year-Old Machine #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T20:00:39Z",
-   "duration": "PT22S",
-   "total_views": 1480
+   "total_views": 1409
   },
   {
    "video": "O9qx0-cp_cE",
    "views": 1250,
    "estimatedMinutesWatched": 398,
    "averageViewDuration": 32,
-   "averageViewPercentage": 87.31,
+   "averageViewPercentage": 87.42,
    "subscribersGained": 3,
    "likes": 25,
    "shares": 1,
@@ -69,28 +69,13 @@
    "total_views": 1176
   },
   {
-   "video": "7U3FrHte9Tc",
-   "views": 985,
-   "estimatedMinutesWatched": 108,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 58.71999999999999,
-   "subscribersGained": 1,
-   "likes": 5,
-   "shares": 0,
-   "title": "This Tomb Is Lit Once a Year #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T02:00:00Z",
-   "duration": "PT25S",
-   "total_views": 965
-  },
-  {
    "video": "hM3qrDdJ9PA",
-   "views": 979,
-   "estimatedMinutesWatched": 105,
+   "views": 1002,
+   "estimatedMinutesWatched": 110,
    "averageViewDuration": 13,
-   "averageViewPercentage": 51,
-   "subscribersGained": 0,
-   "likes": 24,
+   "averageViewPercentage": 51.61,
+   "subscribersGained": 2,
+   "likes": 25,
    "shares": 0,
    "title": "The Shortest Day Is Not the Earliest Sunset #shorts",
    "privacy": "public",
@@ -99,11 +84,26 @@
    "total_views": 996
   },
   {
+   "video": "7U3FrHte9Tc",
+   "views": 963,
+   "estimatedMinutesWatched": 107,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 58.57,
+   "subscribersGained": 1,
+   "likes": 6,
+   "shares": 0,
+   "title": "This Tomb Is Lit Once a Year #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T02:00:00Z",
+   "duration": "PT25S",
+   "total_views": 965
+  },
+  {
    "video": "EpY-YBuMs2c",
-   "views": 708,
-   "estimatedMinutesWatched": 97,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 66.86,
+   "views": 709,
+   "estimatedMinutesWatched": 98,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 66.65,
    "subscribersGained": 0,
    "likes": 5,
    "shares": 0,
@@ -129,6 +129,21 @@
    "total_views": 682
   },
   {
+   "video": "wfiGfz6rBB4",
+   "views": 671,
+   "estimatedMinutesWatched": 68,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 45.39,
+   "subscribersGained": 0,
+   "likes": 3,
+   "shares": 0,
+   "title": "This Ancient Machine Predicted Eclipses #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T23:00:10Z",
+   "duration": "PT27S",
+   "total_views": 692
+  },
+  {
    "video": "3fcuBH7sFvY",
    "views": 621,
    "estimatedMinutesWatched": 67,
@@ -145,48 +160,33 @@
   },
   {
    "video": "hPBcMT5wR1c",
-   "views": 459,
-   "estimatedMinutesWatched": 90,
+   "views": 507,
+   "estimatedMinutesWatched": 101,
    "averageViewDuration": 22,
-   "averageViewPercentage": 88.57,
+   "averageViewPercentage": 90.74,
    "subscribersGained": 0,
-   "likes": 4,
+   "likes": 6,
    "shares": 0,
    "title": "They Found Tiny Fossils Six Kilometers Underground #shorts",
    "privacy": "public",
    "published": "2026-12-13T17:00:20Z",
    "duration": "PT25S",
-   "total_views": 505
+   "total_views": 506
   },
   {
    "video": "4rUG_OwKAmQ",
-   "views": 447,
-   "estimatedMinutesWatched": 56,
+   "views": 458,
+   "estimatedMinutesWatched": 57,
    "averageViewDuration": 15,
-   "averageViewPercentage": 62.75999999999999,
+   "averageViewPercentage": 62.68,
    "subscribersGained": 0,
-   "likes": 1,
+   "likes": 2,
    "shares": 0,
    "title": "Nothing This Complex Appeared for 1,000 Years #shorts",
    "privacy": "public",
    "published": "2026-12-14T03:00:11Z",
    "duration": "PT25S",
    "total_views": 452
-  },
-  {
-   "video": "wfiGfz6rBB4",
-   "views": 364,
-   "estimatedMinutesWatched": 37,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 44.98,
-   "subscribersGained": 0,
-   "likes": 2,
-   "shares": 0,
-   "title": "This Ancient Machine Predicted Eclipses #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T23:00:10Z",
-   "duration": "PT27S",
-   "total_views": 692
   },
   {
    "video": "BFtbFrSzBQM",
@@ -219,6 +219,36 @@
    "total_views": 275
   },
   {
+   "video": "peO1AXWcuT4",
+   "views": 159,
+   "estimatedMinutesWatched": 27,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 74.3,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 1,
+   "title": "Sixty Stars Every Second #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T15:00:12Z",
+   "duration": "PT28S",
+   "total_views": 161
+  },
+  {
+   "video": "pEBowLZ8pnM",
+   "views": 144,
+   "estimatedMinutesWatched": 16,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 66.27,
+   "subscribersGained": 1,
+   "likes": 1,
+   "shares": 0,
+   "title": "The Insect Heavier Than a Sparrow #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T20:00:09Z",
+   "duration": "PT28S",
+   "total_views": 143
+  },
+  {
    "video": "T2wLjshQMig",
    "views": 120,
    "estimatedMinutesWatched": 14,
@@ -232,6 +262,21 @@
    "published": "2026-12-12T22:00:11Z",
    "duration": "PT26S",
    "total_views": 120
+  },
+  {
+   "video": "79w-97Pc4x8",
+   "views": 80,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 59.84,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "The Sun Makes Sound #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T18:00:19Z",
+   "duration": "PT25S",
+   "total_views": 88
   },
   {
    "video": "w7QbOZwYtxw",
@@ -249,11 +294,26 @@
    "total_views": 74
   },
   {
+   "video": "VV1emOmbd3k",
+   "views": 68,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 43.34,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Success Means Grandchildren #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T02:00:19Z",
+   "duration": "PT26S",
+   "total_views": 66
+  },
+  {
    "video": "HKBsIh9hTio",
-   "views": 54,
+   "views": 56,
    "estimatedMinutesWatched": 4,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 67.42,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 74.02,
    "subscribersGained": 1,
    "likes": 0,
    "shares": 0,
@@ -264,11 +324,26 @@
    "total_views": 56
   },
   {
+   "video": "F0keFryf1zo",
+   "views": 25,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 59.58,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Twelve Insects Saved a Species #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T00:00:08Z",
+   "duration": "PT26S",
+   "total_views": 39
+  },
+  {
    "video": "oSbJQUe5ifs",
-   "views": 17,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 60.78,
+   "views": 18,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 64.74,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 0,
@@ -277,6 +352,21 @@
    "published": "2026-12-13T12:00:26Z",
    "duration": "PT22S",
    "total_views": 18
+  },
+  {
+   "video": "JYzb9cdZnIk",
+   "views": 12,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 4.75,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "privacy": "public",
+   "published": "2026-12-08T22:10:38Z",
+   "duration": "PT8M2S",
+   "total_views": 12
   },
   {
    "video": "Ut7dVQDi16I",
@@ -307,21 +397,6 @@
    "published": "2026-12-10T15:00:12Z",
    "duration": "PT23S",
    "total_views": 9
-  },
-  {
-   "video": "JYzb9cdZnIk",
-   "views": 8,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 2.01,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
-   "privacy": "public",
-   "published": "2026-12-08T22:10:38Z",
-   "duration": "PT8M2S",
-   "total_views": 12
   },
   {
    "video": "_2L8AOcb788",
@@ -376,7 +451,12 @@
    "averageViewPercentage": 33.56,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0
+   "shares": 0,
+   "title": "Earth Was Less Than One Pixel in This Photo #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T17:00:12Z",
+   "duration": "PT34S",
+   "total_views": 4
   },
   {
    "video": "VMtvPvzwagE",
@@ -391,7 +471,7 @@
    "privacy": "public",
    "published": "2026-12-11T17:00:35Z",
    "duration": "PT10M1S",
-   "total_views": 2
+   "total_views": 6
   },
   {
    "video": "h2FC6GHnnPk",
@@ -439,6 +519,21 @@
    "total_views": 1
   },
   {
+   "video": "BgSCTpPJN8M",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 94.13,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "All Gold Ever Mined Fits One Cube #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T21:00:11Z",
+   "duration": "PT23S",
+   "total_views": 96
+  },
+  {
    "video": "VxcHjDQ636Q",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -454,6 +549,134 @@
    "total_views": 1
   },
   {
+   "video": "uc1dMM-OJ6o",
+   "title": "Corals Spawn by Moonlight #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T02:00:19Z",
+   "duration": "PT25S",
+   "total_views": 1
+  },
+  {
+   "video": "NDr1dBb0eUo",
+   "title": "If the Moon Vanished, Tides Would Shrink #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T00:00:12Z",
+   "duration": "PT26S",
+   "total_views": 2
+  },
+  {
+   "video": "bO55uO986bQ",
+   "title": "The Moon Is Escaping Earth #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T22:00:09Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "Ygd50xnJtjY",
+   "title": "What Happens to Earth If the Moon Disappears Tonight?",
+   "privacy": "public",
+   "published": "2026-12-16T21:00:14Z",
+   "duration": "PT8M17S",
+   "total_views": 0
+  },
+  {
+   "video": "KCkZvoqsbM4",
+   "title": "Antarctica's Ice Grows Seven Times Bigger #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:36Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "l9Ym0KPCY24",
+   "title": "Polar Bears and Penguins Never Meet #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T16:00:24Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "UuANbQbX_cI",
+   "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
+   "privacy": "public",
+   "published": "2026-12-16T15:00:11Z",
+   "duration": "PT9M46S",
+   "total_views": 0
+  },
+  {
+   "video": "dKp_71Tjg6o",
+   "title": "The Coldest Place Ever Measured #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T13:00:34Z",
+   "duration": "PT28S",
+   "total_views": 11
+  },
+  {
+   "video": "m_Y1F8lp2mg",
+   "title": "The Telescope That Deletes Stars #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T12:09:26Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "YNXt4gWEWbM",
+   "title": "Three Hundred Million Stars, One Photo #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T12:09:24Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "7qMNGtBVKEY",
+   "title": "Ninety Percent Is Still Buried #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T12:09:18Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "-Hs-pAsPaWI",
+   "title": "Carved Predators, Eaten Gazelle #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T12:09:16Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "nOXJtdRh2M0",
+   "title": "A Temple Older Than Pottery #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T12:09:14Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "sbWGtWYTLy0",
+   "title": "This 11,500-Year-Old Temple Still Has No Explanation",
+   "privacy": "private",
+   "published": "2026-12-16T12:08:57Z",
+   "duration": "PT9M6S",
+   "total_views": 0
+  },
+  {
+   "video": "z0wR9eaL70A",
+   "title": "A Month of Work in Nine Hours #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T11:22:34Z",
+   "duration": "PT30S",
+   "total_views": 0
+  },
+  {
+   "video": "_HA-qfzXy4s",
+   "title": "This New Telescope Did a Month of Work in 9 Hours",
+   "privacy": "private",
+   "published": "2026-12-16T11:22:22Z",
+   "duration": "PT8M34S",
+   "total_views": 0
+  },
+  {
    "video": "MDGKwZ7TSPs",
    "title": "Gold Was Born in Dead Stars #shorts",
    "privacy": "public",
@@ -467,7 +690,7 @@
    "privacy": "public",
    "published": "2026-12-16T01:00:01Z",
    "duration": "PT28S",
-   "total_views": 46
+   "total_views": 57
   },
   {
    "video": "weXqT7mTq8U",
@@ -478,20 +701,12 @@
    "total_views": 0
   },
   {
-   "video": "BgSCTpPJN8M",
-   "title": "All Gold Ever Mined Fits One Cube #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T21:00:11Z",
-   "duration": "PT23S",
-   "total_views": 97
-  },
-  {
    "video": "FLhqrc_yMmI",
    "title": "A Piece of the First Airplane Is on Mars #shorts",
    "privacy": "public",
    "published": "2026-12-15T19:00:35Z",
    "duration": "PT32S",
-   "total_views": 9
+   "total_views": 10
   },
   {
    "video": "vgd9szoXQbw",
@@ -502,76 +717,12 @@
    "total_views": 0
   },
   {
-   "video": "uc1dMM-OJ6o",
-   "title": "Corals Spawn by Moonlight #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T14:33:29Z",
-   "duration": "PT25S",
-   "total_views": 1
-  },
-  {
-   "video": "NDr1dBb0eUo",
-   "title": "If the Moon Vanished, Tides Would Shrink #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T14:33:26Z",
-   "duration": "PT26S",
-   "total_views": 1
-  },
-  {
-   "video": "bO55uO986bQ",
-   "title": "The Moon Is Escaping Earth #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T14:33:23Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "Ygd50xnJtjY",
-   "title": "What Happens to Earth If the Moon Disappears Tonight?",
-   "privacy": "private",
-   "published": "2026-12-15T14:32:59Z",
-   "duration": "PT8M17S",
-   "total_views": 0
-  },
-  {
    "video": "Li7kdpV7stM",
    "title": "A Coin Toss Decided Who Flew First #shorts",
    "privacy": "public",
    "published": "2026-12-15T14:00:26Z",
    "duration": "PT26S",
-   "total_views": 4
-  },
-  {
-   "video": "KCkZvoqsbM4",
-   "title": "Antarctica's Ice Grows Seven Times Bigger #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T12:50:42Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "l9Ym0KPCY24",
-   "title": "Polar Bears and Penguins Never Meet #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T12:50:40Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "dKp_71Tjg6o",
-   "title": "The Coldest Place Ever Measured #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T12:50:37Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "UuANbQbX_cI",
-   "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
-   "privacy": "private",
-   "published": "2026-12-15T12:50:12Z",
-   "duration": "PT9M46S",
-   "total_views": 0
+   "total_views": 3
   },
   {
    "video": "WABwwOcEyU8",
@@ -579,23 +730,7 @@
    "privacy": "public",
    "published": "2026-12-15T12:00:21Z",
    "duration": "PT30S",
-   "total_views": 6
-  },
-  {
-   "video": "VV1emOmbd3k",
-   "title": "Success Means Grandchildren #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T02:00:19Z",
-   "duration": "PT26S",
-   "total_views": 66
-  },
-  {
-   "video": "F0keFryf1zo",
-   "title": "Twelve Insects Saved a Species #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T00:00:08Z",
-   "duration": "PT26S",
-   "total_views": 33
+   "total_views": 7
   },
   {
    "video": "cH4zPHKwUB4",
@@ -606,36 +741,12 @@
    "total_views": 0
   },
   {
-   "video": "pEBowLZ8pnM",
-   "title": "The Insect Heavier Than a Sparrow #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T20:00:09Z",
-   "duration": "PT28S",
-   "total_views": 144
-  },
-  {
-   "video": "79w-97Pc4x8",
-   "title": "The Sun Makes Sound #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T18:00:19Z",
-   "duration": "PT25S",
-   "total_views": 88
-  },
-  {
    "video": "DjWhh2xefwI",
    "title": "6 Space Stories This Week That Sound Made Up",
    "privacy": "public",
    "published": "2026-12-14T16:00:21Z",
    "duration": "PT11M37S",
    "total_views": 0
-  },
-  {
-   "video": "peO1AXWcuT4",
-   "title": "Sixty Stars Every Second #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T15:00:12Z",
-   "duration": "PT28S",
-   "total_views": 161
   },
   {
    "video": "WRV6w9cR4K8",

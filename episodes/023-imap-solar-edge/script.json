@@ -1,0 +1,631 @@
+{
+ "news": true,
+ "why": "Topical: NASA's IMAP first six months of data presented at AGU on Dec 7-8, 2026 – new structures at the edge of the solar system; mystery format, space category, follow-up to the Voyager winner.",
+ "title": "Something Strange Was Just Found at the Edge of Our Solar System",
+ "title_options": [
+  "Something Strange Was Just Found at the Edge of Our Solar System",
+  "NASA Just Mapped the Invisible Bubble Around Our Sun",
+  "The Sun's Shield Has a Tail, and It Just Got Weirder"
+ ],
+ "topic": "NASA IMAP first six months: filament vortex, new heliotail structure, the belt that is not a belt, a thinner ribbon, and the solar system sitting where two interstellar clouds overlap",
+ "category": "space",
+ "publish": {
+  "description_hook": "NASA's new IMAP spacecraft has spent six months mapping the invisible bubble that shields us from deep space. It found a wispy filament, a mystery structure in the bubble's tail, and a sign that the solar system sits where two interstellar clouds overlap. Here is what is solid, and what is still a guess.",
+  "tags": [
+   "IMAP",
+   "NASA",
+   "heliosphere",
+   "edge of the solar system",
+   "interstellar space",
+   "Voyager",
+   "IBEX",
+   "space facts",
+   "solar wind"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   },
+   {
+    "label": "Space atlas book",
+    "q": "astronomy atlas book"
+   }
+  ]
+ },
+ "format": "mystery",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "THE BUBBLE AROUND US",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../022-roman-first-images/thumbnail.png",
+   "title": "This New Telescope Did a Month of Work in 9 Hours",
+   "video_id": "_HA-qfzXy4s"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s05/01.jpg",
+  "headline": "THE EDGE JUST CHANGED",
+  "highlight": "EDGE",
+  "badge": "NEW MAP",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+  "https://svs.gsfc.nasa.gov/15125",
+  "https://skyatnightmagazine.com/news/imap-heliosphere-structures",
+  "https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere"
+ ],
+ "id": "023-imap-solar-edge",
+ "status": "ready",
+ "loc": {
+  "cs": {
+   "title": "Na okraji sluneční soustavy našli něco divného",
+   "hook": "Nová sonda NASA IMAP půl roku mapovala neviditelnou bublinu kolem Slunce a našla vlákno, záhadnou strukturu v ocasu i náznak, že sedíme na překryvu dvou mezihvězdných mračen.",
+   "shorts": {
+    "sh1": "Slunce má neviditelný štít",
+    "sh2": "Pás, který nikdy neexistoval",
+    "sh3": "Žijeme tam, kde se dvě mračna překrývají"
+   }
+  },
+  "sk": {
+   "title": "Na okraji slnečnej sústavy našli niečo čudné",
+   "hook": "Nová sonda NASA IMAP pol roka mapovala neviditeľnú bublinu okolo Slnka a našla vlákno, záhadnú štruktúru v chvoste aj náznak dvoch prekrývajúcich sa medzihviezdnych oblakov.",
+   "shorts": {
+    "sh1": "Slnko má neviditeľný štít",
+    "sh2": "Pás, ktorý nikdy neexistoval",
+    "sh3": "Žijeme tam, kde sa dva oblaky prekrývajú"
+   }
+  },
+  "pl": {
+   "title": "Na krańcu Układu Słonecznego znaleziono coś dziwnego",
+   "hook": "Nowa sonda NASA IMAP przez pół roku mapowała niewidzialną bańkę wokół Słońca i znalazła włókno, tajemniczą strukturę w ogonie oraz ślad dwóch nakładających się obłoków międzygwiezdnych.",
+   "shorts": {
+    "sh1": "Słońce ma niewidzialną tarczę",
+    "sh2": "Pas, którego nigdy nie było",
+    "sh3": "Żyjemy tam, gdzie nakładają się dwa obłoki"
+   }
+  },
+  "de": {
+   "title": "Am Rand unseres Sonnensystems wurde etwas Seltsames entdeckt",
+   "hook": "Die NASA-Sonde IMAP hat ein halbes Jahr lang die unsichtbare Blase um die Sonne kartiert: ein Filament, eine rätselhafte Struktur im Schweif und Hinweise auf zwei überlappende interstellare Wolken.",
+   "shorts": {
+    "sh1": "Die Sonne hat einen unsichtbaren Schutzschild",
+    "sh2": "Der Gürtel, den es nie gab",
+    "sh3": "Wir leben, wo sich zwei Wolken überlappen"
+   }
+  },
+  "fr": {
+   "title": "Quelque chose d'étrange vient d'être trouvé aux confins du système solaire",
+   "hook": "La sonde IMAP de la NASA a cartographié six mois durant la bulle invisible autour du Soleil : un filament, une structure mystérieuse dans la queue et deux nuages interstellaires qui se chevauchent.",
+   "shorts": {
+    "sh1": "Le Soleil a un bouclier invisible",
+    "sh2": "La ceinture qui n'a jamais existé",
+    "sh3": "Nous vivons là où deux nuages se chevauchent"
+   }
+  },
+  "es": {
+   "title": "Acaban de encontrar algo extraño en el borde del Sistema Solar",
+   "hook": "La sonda IMAP de la NASA ha cartografiado seis meses la burbuja invisible del Sol: un filamento, una estructura misteriosa en la cola y dos nubes interestelares que se solapan.",
+   "shorts": {
+    "sh1": "El Sol tiene un escudo invisible",
+    "sh2": "El cinturón que nunca existió",
+    "sh3": "Vivimos donde se solapan dos nubes"
+   }
+  },
+  "pt": {
+   "title": "Algo estranho acabou de ser achado na borda do Sistema Solar",
+   "hook": "A sonda IMAP da NASA passou seis meses mapeando a bolha invisível do Sol: um filamento, uma estrutura misteriosa na cauda e duas nuvens interestelares que se sobrepõem.",
+   "shorts": {
+    "sh1": "O Sol tem um escudo invisível",
+    "sh2": "O cinturão que nunca existiu",
+    "sh3": "Vivemos onde duas nuvens se sobrepõem"
+   }
+  },
+  "it": {
+   "title": "Hanno trovato qualcosa di strano ai confini del Sistema Solare",
+   "hook": "La sonda IMAP della NASA ha mappato per sei mesi la bolla invisibile attorno al Sole: un filamento, una struttura misteriosa nella coda e due nubi interstellari che si sovrappongono.",
+   "shorts": {
+    "sh1": "Il Sole ha uno scudo invisibile",
+    "sh2": "La cintura che non è mai esistita",
+    "sh3": "Viviamo dove due nubi si sovrappongono"
+   }
+  },
+  "nl": {
+   "title": "Aan de rand van ons zonnestelsel is iets vreemds gevonden",
+   "hook": "NASA's IMAP bracht een half jaar de onzichtbare bubbel rond de zon in kaart: een filament, een mysterieuze structuur in de staart en twee overlappende interstellaire wolken.",
+   "shorts": {
+    "sh1": "De zon heeft een onzichtbaar schild",
+    "sh2": "De gordel die nooit bestond",
+    "sh3": "We leven waar twee wolken overlappen"
+   }
+  },
+  "sv": {
+   "title": "Något märkligt har hittats i utkanten av vårt solsystem",
+   "hook": "NASA:s IMAP har i sex månader kartlagt den osynliga bubblan kring solen: ett filament, en mystisk struktur i svansen och två interstellära moln som överlappar.",
+   "shorts": {
+    "sh1": "Solen har en osynlig sköld",
+    "sh2": "Bältet som aldrig fanns",
+    "sh3": "Vi lever där två moln överlappar"
+   }
+  },
+  "tr": {
+   "title": "Güneş Sistemimizin Kenarında Garip Bir Şey Bulundu",
+   "hook": "NASA'nın IMAP sondası altı ay boyunca Güneş'in etrafındaki görünmez balonu haritaladı: bir filament, kuyrukta gizemli bir yapı ve üst üste binen iki yıldızlararası bulut.",
+   "shorts": {
+    "sh1": "Güneş'in görünmez bir kalkanı var",
+    "sh2": "Hiç var olmayan kuşak",
+    "sh3": "İki bulutun üst üste bindiği yerde yaşıyoruz"
+   }
+  },
+  "ru": {
+   "title": "На краю Солнечной системы нашли что-то странное",
+   "hook": "Зонд NASA IMAP полгода картографировал невидимый пузырь вокруг Солнца: нашёл волокно, загадочную структуру в хвосте и два перекрывающихся межзвёздных облака.",
+   "shorts": {
+    "sh1": "У Солнца есть невидимый щит",
+    "sh2": "Пояс, которого никогда не было",
+    "sh3": "Мы живём там, где пересекаются два облака"
+   }
+  },
+  "uk": {
+   "title": "На краю Сонячної системи знайшли щось дивне",
+   "hook": "Зонд NASA IMAP пів року картографував невидимий міхур навколо Сонця: знайшов волокно, загадкову структуру в хвості та дві межзоряні хмари, що перекриваються.",
+   "shorts": {
+    "sh1": "У Сонця є невидимий щит",
+    "sh2": "Пояс, якого ніколи не було",
+    "sh3": "Ми живемо там, де перетинаються дві хмари"
+   }
+  },
+  "ar": {
+   "title": "اكتشاف شيء غريب عند حافة نظامنا الشمسي",
+   "hook": "رسم مسبار IMAP التابع لناسا لستة أشهر خريطة الفقاعة غير المرئية حول الشمس: خيط غامض وبنية لغزية في الذيل وسحابتان بين نجميتان متداخلتان.",
+   "shorts": {
+    "sh1": "للشمس درع غير مرئي",
+    "sh2": "الحزام الذي لم يوجد أبدا",
+    "sh3": "نعيش حيث تتداخل سحابتان"
+   }
+  },
+  "hi": {
+   "title": "हमारे सौरमंडल के किनारे पर कुछ अजीब मिला",
+   "hook": "नासा के IMAP यान ने छह महीने सूरज के चारों ओर के अदृश्य बुलबुले का नक्शा बनाया: एक धागा-सा ढाँचा, पूँछ में रहस्यमय संरचना और दो आपस में मिलते तारों-बीच के बादल।",
+   "shorts": {
+    "sh1": "सूरज की अदृश्य ढाल",
+    "sh2": "वह पट्टी जो कभी थी ही नहीं",
+    "sh3": "हम वहाँ रहते हैं जहाँ दो बादल मिलते हैं"
+   }
+  },
+  "id": {
+   "title": "Sesuatu yang Aneh Baru Ditemukan di Tepi Tata Surya",
+   "hook": "Wahana IMAP NASA memetakan gelembung tak kasatmata di sekitar Matahari selama enam bulan: sebuah filamen, struktur misterius di ekor, dan dua awan antarbintang yang saling tumpang tindih.",
+   "shorts": {
+    "sh1": "Matahari Punya Perisai Tak Terlihat",
+    "sh2": "Sabuk yang Ternyata Tidak Ada",
+    "sh3": "Kita Hidup di Tempat Dua Awan Bertumpuk"
+   }
+  },
+  "ja": {
+   "title": "太陽系の果てで奇妙なものが見つかった",
+   "hook": "NASAの探査機IMAPが半年かけて太陽を包む見えない泡を地図化。フィラメント、尾の謎の構造、重なり合う2つの星間雲が見えてきました。",
+   "shorts": {
+    "sh1": "太陽には見えないバリアがある",
+    "sh2": "存在しなかった「帯」",
+    "sh3": "私たちは2つの雲が重なる場所にいる"
+   }
+  },
+  "ko": {
+   "title": "태양계 끝에서 이상한 것이 발견됐다",
+   "hook": "NASA의 IMAP 탐사선이 반년간 태양을 둘러싼 보이지 않는 거품을 지도로 만들었습니다. 필라멘트, 꼬리의 수수께끼 구조, 겹쳐진 두 성간 구름이 드러났죠.",
+   "shorts": {
+    "sh1": "태양에겐 보이지 않는 방패가 있다",
+    "sh2": "처음부터 없던 띠",
+    "sh3": "우리는 두 구름이 겹친 곳에 산다"
+   }
+  },
+  "vi": {
+   "title": "Vừa Tìm Thấy Điều Lạ Ở Rìa Hệ Mặt Trời",
+   "hook": "Tàu IMAP của NASA đã lập bản đồ sáu tháng về bong bóng vô hình quanh Mặt Trời: một sợi mảnh, một cấu trúc bí ẩn ở đuôi và hai đám mây liên sao chồng lên nhau.",
+   "shorts": {
+    "sh1": "Mặt Trời có lá chắn vô hình",
+    "sh2": "Vành đai chưa từng tồn tại",
+    "sh3": "Ta sống nơi hai đám mây chồng lên nhau"
+   }
+  },
+  "th": {
+   "title": "เพิ่งพบสิ่งแปลกที่ขอบระบบสุริยะของเรา",
+   "hook": "ยาน IMAP ของ NASA ทำแผนที่ฟองอากาศล่องหนรอบดวงอาทิตย์นาน 6 เดือน พบเส้นใยลึกลับ โครงสร้างปริศนาในหาง และเมฆระหว่างดาวสองก้อนที่ซ้อนกัน",
+   "shorts": {
+    "sh1": "ดวงอาทิตย์มีโล่ที่มองไม่เห็น",
+    "sh2": "แถบที่ไม่เคยมีอยู่จริง",
+    "sh3": "เราอยู่ตรงที่เมฆสองก้อนซ้อนกัน"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Nobody has ever seen the edge of our solar system from the outside. Yet this month, scientists showed a new map of it, and the map has features nobody expected. A wispy filament. A structure in a place that was supposed to be empty. And a hint that our whole neighbourhood sits in a spot we misjudged. By the end of this video you will know what is solid, what is still a guess, and why a spacecraft parked a million miles from home is the one drawing the picture.",
+   "queries": [
+    "Heliosphere",
+    "Interstellar Boundary Explorer",
+    "Solar wind",
+    "Sun"
+   ],
+   "vqueries": [
+    "nebula space",
+    "galaxy space",
+    "sun solar"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The invisible bubble",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with something that sounds like science fiction but is plain physics. The Sun does not only give off light. It blows a constant stream of charged particles, the solar wind, in every direction. Out beyond the planets, that wind runs into the thin gas between the stars and cannot push any further. The result is a giant bubble, called the heliosphere, shaped a bit like a windsock because the Sun is moving through space. NASA describes it as a shield, because it helps protect the solar system from radiation and particles that can damage DNA. So when you ask where our solar system ends, the honest answer is: where this bubble ends.",
+   "queries": [
+    "Heliosphere",
+    "Solar wind",
+    "Heliosheath",
+    "Sun"
+   ],
+   "vqueries": [
+    "sun solar",
+    "space stars",
+    "aurora"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Floating_Cities.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Why you can not just look",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the problem. You cannot photograph the edge of the bubble with a normal camera, because there is nothing glowing there. So how do you map something you can not see? Scientists use a trick. Near the boundary, solar wind particles pick up electrons and turn into neutral atoms. Neutral atoms ignore magnetic fields, so they fly in a straight line. Some of them head back toward us. A detector at our end can catch them, note the direction they came from, and slowly paint a map, pixel by pixel, the way a camera builds a picture from light. NASA calls them energetic neutral atoms.",
+   "queries": [
+    "Energetic neutral atom",
+    "Particle detector",
+    "Interstellar Boundary Explorer",
+    "Heliosphere"
+   ],
+   "vqueries": [
+    "space probe",
+    "telescope",
+    "stars space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Meet IMAP",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The spacecraft doing this job is called IMAP, short for Interstellar Mapping and Acceleration Probe. It launched in 2025 and sits at a point called Lagrange point one, about one million miles from Earth, toward the Sun. That is roughly four times farther away than the Moon. It has a predecessor, a NASA mission called IBEX, which produced the first maps of the heliosphere starting in 2009. According to NASA, IMAP covers an energy range fifteen times wider and has up to a hundred times better sensitivity and resolution. Princeton University leads the mission, and more than twenty-five institutions helped build its instruments.",
+   "queries": [
+    "Interstellar Mapping and Acceleration Probe",
+    "Lagrange point",
+    "Princeton University",
+    "Space probe"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "satellite orbit",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Clue one: the filament",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now to the results. These come from the first six months of data, presented at a big science meeting in San Francisco on December seventh and eighth. Clue number one is a wispy filament along the edge of the bubble. Scientists had predicted something like it, but older instruments could not resolve it. Why does it matter? Because it may be the first evidence of a vortex, a giant swirl, curling around the boundary. NASA explains that this likely happens as the Sun moves from a quiet stretch to a more active one in its eleven-year cycle. Swirls like this could scallop the bubble's edge, like waves nibbling at a shoreline. But notice the word may. The origin is not confirmed, and the team plans to track the filament over time to test the idea.",
+   "queries": [
+    "Solar cycle",
+    "Sun",
+    "Heliosphere",
+    "Vortex"
+   ],
+   "vqueries": [
+    "sun solar",
+    "fire plasma",
+    "space stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Clue two: a tail with a surprise",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Clue number two is in the tail. Remember the windsock. The bubble streams out behind the Sun, and IBEX had shown, back in 2013, four lobes in that tail. Their orientation tells researchers which way the magnetic field of interstellar space points. IMAP now sees something new in the middle of that tail, between the four lobes. And here comes the honest part: nobody knows yet what it is. NASA says the cause of this structure is unclear. That is exactly the kind of sentence I like to hear in science news. It means the map got sharp enough to show us a question, not just an answer.",
+   "queries": [
+    "Heliotail",
+    "Magnetic field",
+    "Sun",
+    "Heliosphere"
+   ],
+   "vqueries": [
+    "space stars",
+    "galaxy space",
+    "nebula space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Clue three: the belt that is not a belt",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Clue three is a correction. An earlier mission called Cassini, better known for studying Saturn, produced maps that seemed to show a wide band across the sky, called the belt. IBEX did not see it. So was it real? IMAP gives the answer: it is not one band at all. It is a collection of separate structures that older instruments simply smeared together. This also supports the windsock picture of the bubble, an elongated shape, over the older idea of a round, raindrop-like one. Think of it like a blurry photo of a crowd that looks like one big blob until the camera improves and you can count the people.",
+   "queries": [
+    "Cassini",
+    "Saturn",
+    "Heliosphere",
+    "Space probe"
+   ],
+   "vqueries": [
+    "saturn planet",
+    "space stars",
+    "telescope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Clue four: a thinner ribbon",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Clue number four concerns the ribbon, a bright strip on the map. It forms where the magnetic field of interstellar space bends around our bubble and traps charged particles in a narrow band. IMAP shows that the ribbon is much narrower than scientists thought. That might sound like a small detail, but it is a measuring stick. The shape of the ribbon constrains the models of the magnetic field outside, the field we can not visit with a probe in any reasonable time. A narrower ribbon means some models fit better, and some will have to be thrown away. This is how science moves: not by one big flash, but by crossing out wrong answers.",
+   "queries": [
+    "Interstellar magnetic field",
+    "Heliosphere",
+    "Space probe",
+    "Magnetic field"
+   ],
+   "vqueries": [
+    "magnet field",
+    "space stars",
+    "galaxy space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Floating_Cities.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "A surprise about our address",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the part that surprised me most. NASA reports that the solar system sits in a spot where two interstellar clouds overlap, the Local Interstellar Cloud and another one called the G-cloud. For years, scientists thought we were inside only the first. Both the clouds and our bubble are moving, and at different speeds. So our overlap is temporary. NASA says that over the next few thousand years, the solar system will drift out of it. A few thousand years sounds long. But compare it: that is about the time since the pyramids of Egypt were new. In cosmic terms, our current address is a short stay.",
+   "queries": [
+    "Local Interstellar Cloud",
+    "Interstellar medium",
+    "Milky Way",
+    "Pyramids of Giza"
+   ],
+   "vqueries": [
+    "milky way",
+    "galaxy space",
+    "nebula"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Why this matters for you",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why should anyone outside astronomy care? Because the bubble is part of why Earth is a comfortable place for life. If the shield gets bigger, smaller, or leakier, more or fewer particles from deep space reach the planets. NASA says the new results help explain how the heliosphere changes over timescales from hundreds of years to hundreds of millions of years, which feeds into studies of how habitable Earth and other planets are. Let's do a quick bit of arithmetic from the dates we know. IBEX started mapping in 2009. This is 2026. That is seventeen years between the first draft of the map and the sharper one. A map of the edge of home takes a generation to improve.",
+   "queries": [
+    "Earth",
+    "Cosmic ray",
+    "Habitable zone",
+    "Solar System"
+   ],
+   "vqueries": [
+    "earth from space",
+    "aurora",
+    "space stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "What scientists still disagree on",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what is solid, and what is not? Solid: IMAP sees finer structure than IBEX did, the ribbon is narrower, and the belt is a set of separate structures. Not solid: the filament as a vortex is a hypothesis, and the mystery structure in the tail has no explanation yet. Also worth knowing: reports differ slightly on exact dates, and some outlets hype the filament as a big discovery. NASA itself stays careful, and that is the tone I would trust. Another honest limit: nobody has flown outside the bubble and looked back. Only the two Voyager probes have crossed it, and they sample just one narrow line through it.",
+   "queries": [
+    "Voyager 1",
+    "Voyager 2",
+    "Heliosphere",
+    "Space probe"
+   ],
+   "vqueries": [
+    "space probe",
+    "spacecraft space",
+    "stars space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What comes next",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The mission is still young. IMAP will keep watching, and one thing to look for is whether the filament moves or fades as the Sun's activity changes. If it moves in the way the vortex idea predicts, that is a point for the theory. If not, back to the drawing board. Meanwhile the maps keep accumulating, and each new layer will probably raise new questions. So here is the thought to take with you. Every night you live inside a structure you have never seen, shaped by a star that is also moving through a cloud we are only now measuring. Our home has an edge, the edge has weather, and the weather has just been photographed for the first time in detail.",
+   "queries": [
+    "Heliosphere",
+    "Sun",
+    "Milky Way",
+    "Space probe"
+   ],
+   "vqueries": [
+    "milky way",
+    "space stars",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Sun Has an Invisible Shield",
+   "text": "You live inside a bubble you can not see. The Sun blows a stream of particles in every direction, and far beyond the planets it hits the gas between the stars. The result is a giant windsock-shaped shield called the heliosphere. NASA says it helps protect the solar system from radiation that can damage DNA. And a spacecraft one million miles from Earth just drew a sharper map of its edge than ever before. Our home has an edge, and it has weather.",
+   "source_segs": [
+    "s02",
+    "s04"
+   ],
+   "music": "Floating_Cities.mp3",
+   "desc_line": "The Sun's invisible shield, mapped in new detail by NASA's IMAP.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Belt That Was Never a Belt",
+   "text": "For years, space maps seemed to show a giant belt around the edge of our solar system. Then a better instrument looked. NASA says the belt is not one band at all. It is a collection of separate structures that older detectors smeared together. It is like a blurry crowd photo that looks like one blob until the camera improves. Science often moves like this: not by a big flash, but by a sharper picture.",
+   "source_segs": [
+    "s07"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "The 'belt' at the edge of the solar system turned out to be many structures.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#science",
+    "#mystery"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "We Live Where Two Clouds Overlap",
+   "text": "Where is our address in the Milky Way? According to NASA's new IMAP results, the solar system sits where two interstellar clouds overlap. Scientists used to think only one. But the clouds and our bubble move at different speeds, so we will drift out of the overlap in a few thousand years. That is about the time since the pyramids were new. In cosmic terms, our current address is a short stay.",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "desc_line": "Our solar system sits in an overlap of two interstellar clouds, NASA says.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#universe",
+    "#facts"
+   ]
+  }
+ ]
+}
