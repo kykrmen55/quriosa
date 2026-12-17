@@ -1,6 +1,6 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **st 16. 12. 22:00** – Leonida vs Real Florida: Where Did the Rest of the State Go?
+Další video vyjde: **čt 17. 12. 19:00** – Every GTA 6 Patch So Far: What Rockstar Actually Fixed
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
@@ -35,3 +35,9 @@ Připravených scénářů ve frontě: **2**
 | pá 18. 12. 00:00 | Short | Bigfoot Lives in Leonida | https://youtu.be/MGWm8gMBbwY |
 | pá 18. 12. 01:00 | Video | GTA 6 Easter Eggs: 7 Secrets Players Found (Real or Rumor?) | https://youtu.be/oSvIwGoGn7c |
 | pá 18. 12. 04:00 | Short | A Nest on the Tallest Tower | https://youtu.be/mrSpOKWEYmg |
+| pá 18. 12. 14:00 | Short | GTA 6 Won Eight of Nine Awards | https://youtu.be/qAuLdfimgXw |
+| pá 18. 12. 16:00 | Short | GTA 6 Broke One Record, Missed Another | https://youtu.be/QnffNzhla5I |
+| pá 18. 12. 17:00 | Video | GTA 6 Won 8 Game Awards: What the Numbers Really Mean | https://youtu.be/ZXQkYKWDGh0 |
+| pá 18. 12. 19:00 | Short | GTA 6 Sales Per Second, Estimated | https://youtu.be/jgEUqhN9Dok |
+| pá 18. 12. 21:00 | Short | GTA 6 Online Has No Release Date | https://youtu.be/syUNfQcFxH8 |
+| pá 18. 12. 23:00 | Video | Where Is GTA 6 Online? What We Actually Know | https://youtu.be/FPH8lvdyB-o |

@@ -1,11 +1,11 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "days": 28,
  "channel": {
-  "viewCount": "4075",
-  "subscriberCount": "3",
+  "viewCount": "5119",
+  "subscriberCount": "5",
   "hiddenSubscriberCount": false,
-  "videoCount": "17"
+  "videoCount": "22"
  },
  "videos": [
   {
@@ -21,16 +21,16 @@
    "privacy": "public",
    "published": "2026-12-13T12:00:18Z",
    "duration": "PT28S",
-   "total_views": 1069
+   "total_views": 1071
   },
   {
    "video": "YVV-lAEhZLQ",
-   "views": 630,
-   "estimatedMinutesWatched": 44,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 42.3,
+   "views": 641,
+   "estimatedMinutesWatched": 45,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 42.64,
    "subscribersGained": 1,
-   "likes": 12,
+   "likes": 13,
    "shares": 0,
    "title": "GTA 6 Swept The Game Awards #shorts",
    "privacy": "public",
@@ -40,10 +40,10 @@
   },
   {
    "video": "lW6wAoGdYCc",
-   "views": 130,
+   "views": 134,
    "estimatedMinutesWatched": 9,
    "averageViewDuration": 12,
-   "averageViewPercentage": 45.08,
+   "averageViewPercentage": 45.25,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -55,10 +55,10 @@
   },
   {
    "video": "XjVjJQCjwtM",
-   "views": 3,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 2.73,
+   "views": 9,
+   "estimatedMinutesWatched": 18,
+   "averageViewDuration": 105,
+   "averageViewPercentage": 19.94,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -67,6 +67,21 @@
    "published": "2026-12-14T00:00:21Z",
    "duration": "PT8M49S",
    "total_views": 11
+  },
+  {
+   "video": "w357OUKYObA",
+   "views": 8,
+   "estimatedMinutesWatched": 30,
+   "averageViewDuration": 179,
+   "averageViewPercentage": 28.360000000000003,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "privacy": "public",
+   "published": "2026-12-13T18:00:08Z",
+   "duration": "PT10M33S",
+   "total_views": 9
   },
   {
    "video": "MJu3RVqQxJk",
@@ -129,12 +144,84 @@
    "total_views": 0
   },
   {
+   "video": "KoLiS3LQlU4",
+   "title": "Grassrivers Is Really The Everglades #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T02:00:33Z",
+   "duration": "PT21S",
+   "total_views": 18
+  },
+  {
+   "video": "HA0V7J8-9KU",
+   "title": "Rockstar Put A Mountain In Florida #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T00:00:10Z",
+   "duration": "PT25S",
+   "total_views": 59
+  },
+  {
+   "video": "RnW_o4nnlEA",
+   "title": "Leonida Is Tiny Compared To Florida #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T22:00:27Z",
+   "duration": "PT24S",
+   "total_views": 403
+  },
+  {
+   "video": "SxmdEt6LoDQ",
+   "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
+   "privacy": "public",
+   "published": "2026-12-16T21:00:03Z",
+   "duration": "PT8M38S",
+   "total_views": 0
+  },
+  {
+   "video": "EHNMM__shLw",
+   "title": "GTA 6 Online: Fact vs Report #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:07Z",
+   "duration": "PT25S",
+   "total_views": 89
+  },
+  {
+   "video": "mrSpOKWEYmg",
+   "title": "A Nest on the Tallest Tower #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T16:50:41Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "MGWm8gMBbwY",
+   "title": "Bigfoot Lives in Leonida #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T16:50:37Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "QEhuFZ3HlTQ",
+   "title": "A Portal to Tommy Vercetti's Era #shorts",
+   "privacy": "private",
+   "published": "2026-12-16T16:50:34Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "oSvIwGoGn7c",
+   "title": "GTA 6 Easter Eggs: 7 Secrets Players Found (Real or Rumor?)",
+   "privacy": "private",
+   "published": "2026-12-16T16:49:58Z",
+   "duration": "PT8M51S",
+   "total_views": 0
+  },
+  {
    "video": "_W03gY1uFJE",
    "title": "Xbox Banned Players For an Achievement #shorts",
    "privacy": "public",
    "published": "2026-12-16T16:00:12Z",
    "duration": "PT26S",
-   "total_views": 6
+   "total_views": 499
   },
   {
    "video": "n1P4j6qZiXM",
@@ -150,7 +237,7 @@
    "privacy": "public",
    "published": "2026-12-16T13:00:31Z",
    "duration": "PT27S",
-   "total_views": 193
+   "total_views": 373
   },
   {
    "video": "30LBVMTh8Sc",
@@ -190,7 +277,7 @@
    "privacy": "public",
    "published": "2026-12-16T03:00:22Z",
    "duration": "PT28S",
-   "total_views": 6
+   "total_views": 10
   },
   {
    "video": "uT_Q9hn-mvo",
@@ -198,7 +285,7 @@
    "privacy": "public",
    "published": "2026-12-16T01:00:15Z",
    "duration": "PT27S",
-   "total_views": 1274
+   "total_views": 1279
   },
   {
    "video": "cpnGQo8cVvU",
@@ -222,7 +309,7 @@
    "privacy": "public",
    "published": "2026-12-15T19:00:32Z",
    "duration": "PT19S",
-   "total_views": 255
+   "total_views": 257
   },
   {
    "video": "K1s7NJhE5AU",
@@ -230,7 +317,7 @@
    "privacy": "public",
    "published": "2026-12-15T17:00:31Z",
    "duration": "PT8M8S",
-   "total_views": 5
+   "total_views": 8
   },
   {
    "video": "A7dFJYFIKZs",
@@ -238,47 +325,7 @@
    "privacy": "public",
    "published": "2026-12-15T14:00:07Z",
    "duration": "PT20S",
-   "total_views": 249
-  },
-  {
-   "video": "EHNMM__shLw",
-   "title": "GTA 6 Online: Fact vs Report #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T12:59:45Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "KoLiS3LQlU4",
-   "title": "Grassrivers Is Really The Everglades #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T12:59:36Z",
-   "duration": "PT21S",
-   "total_views": 0
-  },
-  {
-   "video": "HA0V7J8-9KU",
-   "title": "Rockstar Put A Mountain In Florida #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T12:59:34Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "RnW_o4nnlEA",
-   "title": "Leonida Is Tiny Compared To Florida #shorts",
-   "privacy": "private",
-   "published": "2026-12-15T12:59:33Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "SxmdEt6LoDQ",
-   "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
-   "privacy": "private",
-   "published": "2026-12-15T12:59:22Z",
-   "duration": "PT8M38S",
-   "total_views": 0
+   "total_views": 291
   },
   {
    "video": "h7puvstskKI",
@@ -286,7 +333,7 @@
    "privacy": "public",
    "published": "2026-12-15T12:00:39Z",
    "duration": "PT24S",
-   "total_views": 319
+   "total_views": 504
   },
   {
    "video": "KLrOFQLUEFk",
@@ -295,14 +342,6 @@
    "published": "2026-12-13T20:00:38Z",
    "duration": "PT25S",
    "total_views": 26
-  },
-  {
-   "video": "w357OUKYObA",
-   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
-   "privacy": "public",
-   "published": "2026-12-13T18:00:08Z",
-   "duration": "PT10M33S",
-   "total_views": 9
   }
  ]
 }

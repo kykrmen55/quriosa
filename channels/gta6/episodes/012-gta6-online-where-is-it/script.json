@@ -1,6 +1,6 @@
 {
  "id": "012-gta6-online-where-is-it",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Dec 2026: Kotaku's Dec 9 report (GTA 6 Online summer 2027 at earliest, possibly beta) is widely repeated and Rockstar is silent; fake March 2027 release date circulates; own day-count and comparison to GTA Online (2 weeks) and Red Dead Online (about a month) adds value",
  "title": "Where Is GTA 6 Online? What We Actually Know",
@@ -215,14 +215,14 @@
  "outro_text": "WAIT FOR ROCKSTAR",
  "next_videos": [
   {
-   "thumb": "../008-gta6-headlines-confirmed-vs-reported/thumbnail.png",
-   "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
-   "video_id": "n1P4j6qZiXM"
-  },
-  {
    "thumb": "../006-gta6-pc-confirmed-vs-fake/thumbnail.png",
    "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
    "video_id": "cpnGQo8cVvU"
+  },
+  {
+   "thumb": "../008-gta6-headlines-confirmed-vs-reported/thumbnail.png",
+   "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
+   "video_id": "n1P4j6qZiXM"
   }
  ],
  "thumbnail": {
