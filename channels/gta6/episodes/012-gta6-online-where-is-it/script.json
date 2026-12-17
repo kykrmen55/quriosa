@@ -1,0 +1,440 @@
+{
+ "id": "012-gta6-online-where-is-it",
+ "status": "ready",
+ "news": true,
+ "why": "Dec 2026: Kotaku's Dec 9 report (GTA 6 Online summer 2027 at earliest, possibly beta) is widely repeated and Rockstar is silent; fake March 2027 release date circulates; own day-count and comparison to GTA Online (2 weeks) and Red Dead Online (about a month) adds value",
+ "title": "Where Is GTA 6 Online? What We Actually Know",
+ "title_options": [
+  "Where Is GTA 6 Online? What We Actually Know",
+  "GTA 6 Online: Confirmed, Reported or Fake Date?",
+  "GTA 6 Online Wait: 14x Longer Than GTA 5?"
+ ],
+ "topic": "GTA 6 Online status: nothing announced by Rockstar, Kotaku Dec 9 report (about six months after launch, summer 2027 at the earliest, maybe beta), comparison with GTA Online 2013 and Red Dead Online 2018, fake March 2027 press release",
+ "category": "news",
+ "loc": {
+  "cs": {
+   "title": "Kde je GTA 6 Online? Co je jisté a co jen zpráva",
+   "hook": "GTA 6 vyšlo, ale online režim stále chybí. Rozebíráme, co Rockstar potvrdil, co tvrdí jedna zpráva o létu 2027 a proč je dobré být opatrný.",
+   "shorts": {
+    "sh1": "GTA 6 Online nemá datum vydání",
+    "sh2": "GTA Online trvalo dva týdny, GTA 6?",
+    "sh3": "Falešné datum GTA 6 Online se šířilo"
+   }
+  },
+  "sk": {
+   "title": "Kde je GTA 6 Online? Čo je isté a čo len správa",
+   "hook": "GTA 6 vyšlo, no online režim stále chýba. Rozoberáme, čo Rockstar potvrdil, čo tvrdí jedna správa o lete 2027 a prečo byť opatrný.",
+   "shorts": {
+    "sh1": "GTA 6 Online nemá dátum vydania",
+    "sh2": "GTA Online trvalo dva týždne, GTA 6?",
+    "sh3": "Falošný dátum GTA 6 Online sa šíril"
+   }
+  },
+  "pl": {
+   "title": "Gdzie jest GTA 6 Online? Co pewne, a co tylko plotka",
+   "hook": "GTA 6 jest już w grze, ale trybu online wciąż brak. Sprawdzamy, co Rockstar potwierdził, co mówi raport o lecie 2027 i dlaczego warto być ostrożnym.",
+   "shorts": {
+    "sh1": "GTA 6 Online nie ma daty premiery",
+    "sh2": "GTA Online po dwóch tygodniach, a GTA 6?",
+    "sh3": "Fałszywa data GTA 6 Online krąży w sieci"
+   }
+  },
+  "de": {
+   "title": "Wo ist GTA 6 Online? Was sicher ist und was nur gemeldet wird",
+   "hook": "GTA 6 ist da, aber der Online-Modus fehlt. Wir klären, was Rockstar bestätigt hat, was ein Bericht zum Sommer 2027 behauptet und warum Vorsicht klug ist.",
+   "shorts": {
+    "sh1": "GTA 6 Online hat kein Datum",
+    "sh2": "GTA Online kam nach zwei Wochen, GTA 6?",
+    "sh3": "Ein gefälschtes GTA 6 Online Datum kursiert"
+   }
+  },
+  "fr": {
+   "title": "Où est GTA 6 Online ? Ce qui est sûr, ce qui est rapporté",
+   "hook": "GTA 6 est sorti, mais pas de mode en ligne. On fait le point sur ce que Rockstar a confirmé, ce que dit un rapport sur l'été 2027 et pourquoi rester prudent.",
+   "shorts": {
+    "sh1": "GTA 6 Online n'a pas de date",
+    "sh2": "GTA Online en deux semaines, et GTA 6 ?",
+    "sh3": "Une fausse date de GTA 6 Online circule"
+   }
+  },
+  "es": {
+   "title": "¿Dónde está GTA 6 Online? Lo confirmado y lo reportado",
+   "hook": "GTA 6 ya salió, pero el modo online no. Repasamos qué ha confirmado Rockstar, qué dice un informe sobre el verano de 2027 y por qué conviene ser prudente.",
+   "shorts": {
+    "sh1": "GTA 6 Online no tiene fecha",
+    "sh2": "GTA Online tardó dos semanas, ¿y GTA 6?",
+    "sh3": "Circula una fecha falsa de GTA 6 Online"
+   }
+  },
+  "pt": {
+   "title": "Cadê o GTA 6 Online? O que é certo e o que é só relato",
+   "hook": "GTA 6 já saiu, mas o modo online não. Vemos o que a Rockstar confirmou, o que um relatório diz sobre o verão de 2027 e por que ter cautela.",
+   "shorts": {
+    "sh1": "GTA 6 Online não tem data",
+    "sh2": "GTA Online levou duas semanas, e o GTA 6?",
+    "sh3": "Circula uma data falsa do GTA 6 Online"
+   }
+  },
+  "it": {
+   "title": "Dov'è GTA 6 Online? Cosa è certo e cosa solo riportato",
+   "hook": "GTA 6 è uscito, ma la modalità online no. Vediamo cosa ha confermato Rockstar, cosa dice un report sull'estate 2027 e perché serve prudenza.",
+   "shorts": {
+    "sh1": "GTA 6 Online non ha una data",
+    "sh2": "GTA Online in due settimane, e GTA 6?",
+    "sh3": "Circola una falsa data di GTA 6 Online"
+   }
+  },
+  "nl": {
+   "title": "Waar is GTA 6 Online? Wat vaststaat en wat alleen gemeld is",
+   "hook": "GTA 6 is uit, maar de onlinemodus ontbreekt. We bekijken wat Rockstar bevestigde, wat een bericht over zomer 2027 zegt en waarom voorzichtigheid verstandig is.",
+   "shorts": {
+    "sh1": "GTA 6 Online heeft geen releasedatum",
+    "sh2": "GTA Online kwam na twee weken, GTA 6?",
+    "sh3": "Een valse GTA 6 Online datum doet de ronde"
+   }
+  },
+  "sv": {
+   "title": "Var är GTA 6 Online? Vad som är bekräftat och vad som rapporterats",
+   "hook": "GTA 6 är släppt men onlineläget saknas. Vi går igenom vad Rockstar bekräftat, vad en rapport om sommaren 2027 säger och varför försiktighet lönar sig.",
+   "shorts": {
+    "sh1": "GTA 6 Online har inget datum",
+    "sh2": "GTA Online tog två veckor, GTA 6?",
+    "sh3": "Ett falskt datum för GTA 6 Online sprids"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 Online nerede? Kesin olan ve sadece iddia olan",
+   "hook": "GTA 6 çıktı ama online mod yok. Rockstar'ın neyi onayladığını, 2027 yazına dair bir raporun ne dediğini ve neden temkinli olmak gerektiğini inceliyoruz.",
+   "shorts": {
+    "sh1": "GTA 6 Online'ın tarihi yok",
+    "sh2": "GTA Online iki haftada geldi, GTA 6?",
+    "sh3": "Sahte GTA 6 Online tarihi dolaşıyor"
+   }
+  },
+  "ru": {
+   "title": "Где GTA 6 Online? Что подтверждено, а что лишь слухи",
+   "hook": "GTA 6 вышла, но онлайн-режима нет. Разбираем, что подтвердила Rockstar, что говорит отчёт о лете 2027 года и почему стоит быть осторожным.",
+   "shorts": {
+    "sh1": "У GTA 6 Online нет даты выхода",
+    "sh2": "GTA Online вышла за две недели, а GTA 6?",
+    "sh3": "В сети ходит фейковая дата GTA 6 Online"
+   }
+  },
+  "uk": {
+   "title": "Де GTA 6 Online? Що підтверджено, а що лише чутки",
+   "hook": "GTA 6 вийшла, але онлайн-режиму немає. Розбираємо, що підтвердила Rockstar, що каже звіт про літо 2027 року і чому варто бути обережним.",
+   "shorts": {
+    "sh1": "У GTA 6 Online немає дати виходу",
+    "sh2": "GTA Online вийшла за два тижні, а GTA 6?",
+    "sh3": "Мережею гуляє фейкова дата GTA 6 Online"
+   }
+  },
+  "ar": {
+   "title": "أين GTA 6 Online؟ المؤكد والمُبلَّغ عنه",
+   "hook": "صدرت GTA 6 لكن الوضع الجماعي غائب. نراجع ما أكدته Rockstar وما يقوله تقرير عن صيف 2027 ولماذا يجب الحذر.",
+   "shorts": {
+    "sh1": "GTA 6 Online بلا موعد صدور",
+    "sh2": "GTA Online جاءت بعد أسبوعين فماذا عن GTA 6؟",
+    "sh3": "موعد مزيف لـ GTA 6 Online ينتشر"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 Online कहां है? क्या पक्का है और क्या सिर्फ रिपोर्ट",
+   "hook": "GTA 6 आ चुका है, पर ऑनलाइन मोड नहीं। हम देखते हैं कि Rockstar ने क्या पुष्टि की, 2027 की गर्मियों वाली रिपोर्ट क्या कहती है और सावधान क्यों रहें।",
+   "shorts": {
+    "sh1": "GTA 6 Online की कोई तारीख नहीं",
+    "sh2": "GTA Online दो हफ्ते में आया, GTA 6?",
+    "sh3": "GTA 6 Online की नकली तारीख फैल रही है"
+   }
+  },
+  "id": {
+   "title": "Mana GTA 6 Online? Yang Pasti dan Yang Baru Laporan",
+   "hook": "GTA 6 sudah rilis, tapi mode online belum ada. Kami bahas apa yang Rockstar konfirmasi, apa kata laporan musim panas 2027, dan mengapa perlu berhati-hati.",
+   "shorts": {
+    "sh1": "GTA 6 Online belum punya tanggal rilis",
+    "sh2": "GTA Online butuh dua minggu, GTA 6?",
+    "sh3": "Tanggal palsu GTA 6 Online beredar"
+   }
+  },
+  "ja": {
+   "title": "GTA 6 Onlineはどこ？確定情報と報道の違い",
+   "hook": "GTA 6は発売されましたが、オンラインモードはまだありません。Rockstarが確認したこと、2027年夏とする報道の内容、慎重であるべき理由を整理します。",
+   "shorts": {
+    "sh1": "GTA 6 Onlineに発売日はまだない",
+    "sh2": "GTA Onlineは2週間後、GTA 6は？",
+    "sh3": "偽のGTA 6 Online発売日が出回る"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 Online은 어디에? 확정된 것과 보도된 것",
+   "hook": "GTA 6는 출시됐지만 온라인 모드는 아직 없습니다. Rockstar가 확인한 것, 2027년 여름을 말하는 보도 내용, 신중해야 하는 이유를 정리합니다.",
+   "shorts": {
+    "sh1": "GTA 6 Online은 출시일이 없다",
+    "sh2": "GTA Online은 2주, GTA 6는?",
+    "sh3": "가짜 GTA 6 Online 날짜가 돈다"
+   }
+  },
+  "vi": {
+   "title": "GTA 6 Online ở đâu? Điều chắc chắn và điều mới chỉ là tin đồn",
+   "hook": "GTA 6 đã ra mắt nhưng chưa có chế độ online. Chúng tôi xem Rockstar đã xác nhận gì, báo cáo về mùa hè 2027 nói gì và vì sao nên thận trọng.",
+   "shorts": {
+    "sh1": "GTA 6 Online chưa có ngày phát hành",
+    "sh2": "GTA Online mất hai tuần, còn GTA 6?",
+    "sh3": "Ngày giả của GTA 6 Online lan truyền"
+   }
+  },
+  "th": {
+   "title": "GTA 6 Online อยู่ไหน? อะไรยืนยันแล้ว อะไรเป็นแค่รายงาน",
+   "hook": "GTA 6 วางจำหน่ายแล้วแต่ยังไม่มีโหมดออนไลน์ เราดูว่า Rockstar ยืนยันอะไร รายงานฤดูร้อน 2027 บอกอะไร และทำไมต้องระวัง",
+   "shorts": {
+    "sh1": "GTA 6 Online ยังไม่มีวันวางจำหน่าย",
+    "sh2": "GTA Online ใช้สองสัปดาห์ แล้ว GTA 6?",
+    "sh3": "วันวางจำหน่าย GTA 6 Online ปลอมกำลังแพร่"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "GTA 6 is out, but there is no online mode yet. We separate what Rockstar has confirmed from what one report claims about summer 2027, work out how long that wait really is, and show how to spot fake dates.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 Online",
+   "GTA Online",
+   "GTA 6 multiplayer",
+   "GTA 6 online release date",
+   "Rockstar Games",
+   "GTA 6 news",
+   "summer 2027"
+  ],
+  "playlist": "GTA 6 News",
+  "affiliate": []
+ },
+ "format": "mystery",
+ "style": "violet",
+ "grade": "neutral",
+ "outro_text": "WAIT FOR ROCKSTAR",
+ "next_videos": [
+  {
+   "thumb": "../008-gta6-headlines-confirmed-vs-reported/thumbnail.png",
+   "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
+   "video_id": "n1P4j6qZiXM"
+  },
+  {
+   "thumb": "../006-gta6-pc-confirmed-vs-fake/thumbnail.png",
+   "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
+   "video_id": "cpnGQo8cVvU"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "NO ONLINE YET",
+  "highlight": "NO ONLINE",
+  "badge": "SUMMER 2027?",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.digitaltrends.com/gaming/gta-6-online-could-arrive-in-summer-2027-new-report-reveals/",
+  "https://www.tweaktown.com/news/115204/report-gta-6-online-coming-summer-2027-at-earliest/index.html",
+  "https://www.forbes.com/sites/brianmazique/2026/12/15/gta-5-got-gta-online-two-weeks-after-launch-sources-say-gta-6s-online-mode-might-not-arrive-until-summer-2027/",
+  "https://www.gameshub.com/news/article/gta-6-online-summer-2027-report-2941253/",
+  "https://www.gamereactor.eu/gta-6-online-summer-2027-rumor/",
+  "https://tbreak.com/gta-6-update/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Where is it",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "GTA six launched on November nineteenth, yet there is still no GTA Online. By the end you will know what is confirmed, what one report claims, and why summer twenty twenty seven keeps coming up.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "What is confirmed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us start with the short list of things Rockstar has actually said. The single player game is out, on PlayStation five and Xbox Series. That part is real. About online play, the official list is nearly empty. Rockstar has not announced a release date or window for a multiplayer mode. It has not said whether it will be sold separately, and it has not said whether anything from the older GTA Online carries over. So where does the date everyone keeps repeating come from? It comes from one report, and it matters how much weight we give it. Let us look at what it actually says.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The report",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December ninth, Kotaku published a report based on several sources. They said Rockstar planned to launch the online mode roughly six months after the single player game. They also said it is unlikely to arrive before summer twenty twenty seven. The sources were split. Some called summer likely, while others said it could slip even later. One source said that as recently as September, a lot of work still remained. Rockstar has not commented on any of it. So this is a report from unnamed people, not an announcement. Does that make it wrong? Not necessarily. It just means we label it unconfirmed, and we keep that label for the rest of this video.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Counting the days",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now for some math the headlines skip. GTA six launched on November nineteenth. Six months later is about the middle of May. But summer starts in June, so the reported window is closer to seven to nine months. In days, that is roughly one hundred ninety to two hundred eighty five days after launch. Remember that number, because next we compare it with how Rockstar handled its last two big launches. Is summer twenty twenty seven a long wait? That depends on what you compare it with, and the comparison is bigger than most people expect.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like clear answers about GTA six, subscribe. There is a new video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "The old pattern",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the history. GTA five launched on September seventeenth, twenty thirteen. GTA Online opened on October first, just two weeks later. Red Dead Redemption two launched on October twenty sixth, twenty eighteen, and Red Dead Online started as a beta on November twenty seventh, about a month later. Now compare. Fourteen days for GTA five. About thirty two for Red Dead. And for GTA six, a reported one hundred ninety to two hundred eighty five. By our math, that is fourteen to twenty times longer than the GTA five wait. Why would Rockstar change its own pattern? The report does not say, and we will not pretend it does.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The beta idea",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One detail in the report is easy to miss. The online mode could arrive as a beta, like Red Dead Online did. What does that mean in practice? A beta is an early version that is open to players while the developers keep testing and changing it. Features can be missing and balance can shift. Rockstar already used that approach once. Still, this is a report, not a promise. If it happens, it would mean the first day of GTA six online is not the final version, and that is worth knowing before you expect everything at once. It is also one more reason to treat early online news carefully.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Fake news alert",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now a warning, because online news attracts fakes. A supposed press release pointing to a March twenty twenty seven launch turned out to be fake. And earlier this month we covered fake GTA six PC installers that spread malware. The pattern is always the same: a date that sounds exact, a source nobody can check. How do you tell real news from fake? Rule one: Rockstar's own Newswire and support pages are the only place for official announcements. Rule two: if a site wants a download, a login, or a payment to show you the news, close the tab. Rule three: wait a day. Real news gets repeated by several reliable outlets, and each one links back to the original source. A claim that only lives in one video or one post, with no link, is a guess wearing a costume. This costs you nothing, and it saves you from sharing something false.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Fan clues",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about the clues fans have found? Some commentators point to in game apartment banners that promise they will open in summer. That is fan speculation, and Rockstar has not said what those banners mean. Some outlets also mention court documents that describe developers working on a multiplayer mode for at least thirty two players. Does that prove a date? No. It suggests the mode exists, not when it ships. Here is the honest way to treat clues: they tell you something is probably being built, but never when it is ready. A date only counts when Rockstar says it. Everything else is a guess, even the smart guesses.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Three outcomes",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us turn the report into a simple scenario table, our own framing. Scenario one: it arrives earlier than reported. Nothing in the reporting supports that, so treat it as the least likely. Scenario two: it lands in summer twenty twenty seven, as some sources believe. That would put it between roughly one hundred ninety and two hundred eighty five days after launch. Scenario three: it slips later, which some sources also mentioned. Which one is right? Nobody outside Rockstar can say. But here is the useful part: in every scenario, the single player game gets months of patches first, and the earlier patches, three in nineteen days, show Rockstar is actively working on it.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Three guesses",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why might it take this long? Here are three guesses, and they are our own reading, not reports. One: it may simply need time. A source said significant work remained as recently as September. Two: Rockstar is busy with the single player game. It pushed three patches in nineteen days, and a team fixing missions may not be a team finishing multiplayer. Three: a beta lets them test with real players before locking things down. Could all three be true at once? Easily. Which one matters most? We do not know, and neither does anyone outside Rockstar. That is the honest answer, and it is better than a confident one.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What to do now",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what should you do with all this? First, enjoy the single player game, because that part is finished and available. Second, ignore any site that sells early access, codes or invites for online. Third, wait for Rockstar to speak. When it does, the announcement will appear on its own channels first, not on a random video. The open question stays open: nobody outside Rockstar knows if summer twenty twenty seven will hold, slip, or arrive earlier. A report is a clue, not a calendar. If the date changes, we will cover it, and we will tell you which part is confirmed and which part is not.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "The answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Back to the question we started with. Where is GTA Online? The confirmed answer: Rockstar has announced nothing. The reported answer: summer twenty twenty seven at the earliest, maybe as a beta, according to unnamed sources. The honest answer: we do not know. That is not satisfying, but it is accurate. Rockstar's past launches came in two weeks and a month, so this would be a big change. Keep your eyes on official news, and treat every date as a rumor until Rockstar says otherwise. Even a good report can change, and a good report is still not a release date. If you want to see how many other GTA six headlines are real, this next video sorts them out.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6 Online Has No Release Date",
+   "text": "GTA six has no online mode yet, and Rockstar has announced no date. The summer twenty twenty seven you keep seeing comes from one report, based on unnamed sources, published on December ninth. Rockstar has not commented. So it is a clue, not a calendar. Reported, not confirmed. Where did you see the date first? Because without Rockstar's word, it is only a clue.",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "GTA 6 Online: confirmed vs reported.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtaonline"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "GTA Online Took Two Weeks. GTA 6?",
+   "text": "GTA Online opened two weeks after GTA five. Red Dead Online opened as a beta about a month after Red Dead Redemption two. For GTA six, one report says summer twenty twenty seven. That is roughly one hundred ninety to two hundred eighty five days after launch, fourteen to twenty times longer than GTA five. Unconfirmed, but the gap is huge. Two weeks, a month, and now this.",
+   "source_segs": [
+    "s04",
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "GTA Online 2013 vs the reported GTA 6 Online wait.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtaonline"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Fake GTA 6 Release Date Went Around",
+   "text": "A supposed press release said GTA six online would arrive in March twenty twenty seven. It was fake. Fake dates, fake installers, fake early access. The rule is simple: official news comes from Rockstar's Newswire and support pages, and a site that demands a download or payment to show you news is a red flag. How do you check a date? Look for the source.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "How to spot fake GTA 6 Online dates.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#fakenews"
+   ]
+  }
+ ]
+}
