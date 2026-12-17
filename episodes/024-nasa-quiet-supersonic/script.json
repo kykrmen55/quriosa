@@ -1,0 +1,632 @@
+{
+ "news": true,
+ "why": "Topical: NASA's X-59 quiet supersonic jet is still in flight testing (NASA Quesst updates through Dec 2026) after first supersonic flight on June 5 and Mach 1.4 on June 12; story format, aviation/engineering category.",
+ "title": "NASA Built a Supersonic Jet That Does Not Boom",
+ "title_options": [
+  "NASA Built a Supersonic Jet That Does Not Boom",
+  "The Plane Designed to Fly Faster Than Sound Quietly",
+  "Why NASA's X-59 Could Bring Back Supersonic Flights"
+ ],
+ "topic": "NASA X-59 quiet supersonic experimental aircraft: first supersonic flight, Mach 1.4 at 55,000 feet, F-15 chase plane, community overflight tests",
+ "category": "engineering & megaprojects",
+ "publish": {
+  "description_hook": "NASA's X-59 is an experimental jet built to fly faster than sound without the loud sonic boom. Here is the story of its first supersonic flights, why a boom happens at all, and what NASA still has to prove before anyone buys a ticket.",
+  "tags": [
+   "X-59",
+   "NASA",
+   "supersonic",
+   "sonic boom",
+   "Quesst",
+   "aviation",
+   "experimental aircraft",
+   "engineering",
+   "tech facts"
+  ],
+  "playlist": "Engineering & Megaprojects",
+  "affiliate": [
+   {
+    "label": "Aviation book",
+    "q": "aviation history book"
+   },
+   {
+    "label": "Model aircraft kit",
+    "q": "model airplane kit"
+   }
+  ]
+ },
+ "format": "story",
+ "style": "punch",
+ "grade": "neutral",
+ "outro_text": "QUIET SPEED",
+ "next_videos": [
+  {
+   "thumb": "../020-wright-first-flight/thumbnail.png",
+   "title": "The First Airplane Flight Was Shorter Than a 747's Wingspan",
+   "video_id": "vgd9szoXQbw"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s05/01.jpg",
+  "headline": "SUPERSONIC, NO BOOM",
+  "highlight": "NO BOOM",
+  "badge": "NASA X-59",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nasa.gov/blogs/quesst/2026/06/12/x-59-blog-061226/",
+  "https://www.nasa.gov/aeronautics/x-59-first-supersonic-flight/",
+  "https://www.nasa.gov/blogs/quesst/2026/09/04/nasas-x-59-aircraft-builds-momentum-through-25th-flight/",
+  "https://www.scientificamerican.com/article/nasas-experimental-quiet-supersonic-plane-passes-another-critical-milestone/"
+ ],
+ "id": "024-nasa-quiet-supersonic",
+ "status": "ready",
+ "loc": {
+  "cs": {
+   "title": "NASA postavila nadzvukové letadlo, které nebouchá",
+   "hook": "Experimentální stroj NASA X-59 má létat rychleji než zvuk bez hlasitého třesku. Podívejte se na příběh jeho prvních nadzvukových letů a co ještě musí dokázat.",
+   "shorts": {
+    "sh1": "Nadzvukový letoun bez třesku",
+    "sh2": "Proč letí vedle něj F-15?",
+    "sh3": "Kontrola: Mach 1,4 je 924 mph"
+   }
+  },
+  "sk": {
+   "title": "NASA postavila nadzvukové lietadlo, ktoré netresne",
+   "hook": "Experimentálny stroj NASA X-59 má lietať rýchlejšie ako zvuk bez hlasného tresku. Príbeh jeho prvých nadzvukových letov a čo ešte musí dokázať.",
+   "shorts": {
+    "sh1": "Nadzvukový stroj bez tresku",
+    "sh2": "Prečo letí vedľa neho F-15?",
+    "sh3": "Kontrola: Mach 1,4 je 924 mph"
+   }
+  },
+  "pl": {
+   "title": "NASA zbudowała naddźwiękowy samolot, który nie huczy",
+   "hook": "Eksperymentalny X-59 ma latać szybciej niż dźwięk bez głośnego huku. Historia jego pierwszych lotów naddźwiękowych i tego, co jeszcze musi udowodnić.",
+   "shorts": {
+    "sh1": "Naddźwiękowiec bez huku",
+    "sh2": "Dlaczego obok leci F-15?",
+    "sh3": "Sprawdzian: Mach 1,4 to 924 mph"
+   }
+  },
+  "de": {
+   "title": "Die NASA baut ein Überschallflugzeug ohne Knall",
+   "hook": "Die NASA-Experimentalmaschine X-59 soll schneller als der Schall fliegen, ohne lauten Überschallknall. Die Geschichte ihrer ersten Überschallflüge und was noch bewiesen werden muss.",
+   "shorts": {
+    "sh1": "Überschalljet ohne Knall",
+    "sh2": "Warum fliegt eine F-15 daneben?",
+    "sh3": "Nachgerechnet: Mach 1,4 sind 924 mph"
+   }
+  },
+  "fr": {
+   "title": "La NASA a construit un jet supersonique sans bang",
+   "hook": "Le X-59 de la NASA doit voler plus vite que le son sans bang supersonique bruyant. L'histoire de ses premiers vols supersoniques et de ce qu'il reste à prouver.",
+   "shorts": {
+    "sh1": "Un jet supersonique sans bang",
+    "sh2": "Pourquoi un F-15 vole à côté ?",
+    "sh3": "Vérification : Mach 1,4 = 924 mph"
+   }
+  },
+  "es": {
+   "title": "La NASA construyó un jet supersónico que no hace estruendo",
+   "hook": "El X-59 de la NASA debe volar más rápido que el sonido sin estampido fuerte. La historia de sus primeros vuelos supersónicos y lo que falta por demostrar.",
+   "shorts": {
+    "sh1": "Un jet supersónico sin estruendo",
+    "sh2": "¿Por qué vuela un F-15 a su lado?",
+    "sh3": "Comprobación: Mach 1,4 son 924 mph"
+   }
+  },
+  "pt": {
+   "title": "A NASA construiu um jato supersônico que não faz estrondo",
+   "hook": "O X-59 da NASA deve voar mais rápido que o som sem o estrondo forte. A história dos primeiros voos supersônicos e o que ainda falta provar.",
+   "shorts": {
+    "sh1": "Um jato supersônico sem estrondo",
+    "sh2": "Por que um F-15 voa ao lado?",
+    "sh3": "Conferindo: Mach 1,4 é 924 mph"
+   }
+  },
+  "it": {
+   "title": "La NASA ha costruito un jet supersonico senza boom",
+   "hook": "L'X-59 della NASA deve volare più veloce del suono senza il forte boom sonico. La storia dei suoi primi voli supersonici e cosa resta da dimostrare.",
+   "shorts": {
+    "sh1": "Un jet supersonico senza boom",
+    "sh2": "Perché un F-15 vola accanto?",
+    "sh3": "Verifica: Mach 1,4 sono 924 mph"
+   }
+  },
+  "nl": {
+   "title": "NASA bouwde een supersonisch straalvliegtuig zonder knal",
+   "hook": "NASA's X-59 moet sneller dan het geluid vliegen zonder harde knal. Het verhaal van de eerste supersonische vluchten en wat nog bewezen moet worden.",
+   "shorts": {
+    "sh1": "Supersonische jet zonder knal",
+    "sh2": "Waarom vliegt een F-15 ernaast?",
+    "sh3": "Rekencheck: Mach 1,4 is 924 mph"
+   }
+  },
+  "sv": {
+   "title": "NASA byggde ett överljudsflygplan som inte smäller",
+   "hook": "NASA:s X-59 ska flyga snabbare än ljudet utan hög smäll. Berättelsen om de första överljudsflygningarna och vad som återstår att bevisa.",
+   "shorts": {
+    "sh1": "Överljudsjet utan smäll",
+    "sh2": "Varför flyger en F-15 bredvid?",
+    "sh3": "Kontroll: Mach 1,4 är 924 mph"
+   }
+  },
+  "tr": {
+   "title": "NASA Patlama Sesi Çıkarmayan Süpersonik Bir Jet Yaptı",
+   "hook": "NASA'nın X-59'u gürültülü sonik patlama olmadan sesten hızlı uçmak için tasarlandı. İlk süpersonik uçuşların hikâyesi ve hâlâ kanıtlanması gerekenler.",
+   "shorts": {
+    "sh1": "Patlamasız süpersonik jet",
+    "sh2": "Yanında neden F-15 uçuyor?",
+    "sh3": "Hesap kontrolü: Mach 1,4 = 924 mph"
+   }
+  },
+  "ru": {
+   "title": "NASA построило сверхзвуковой самолёт, который не хлопает",
+   "hook": "X-59 от NASA должен летать быстрее звука без громкого звукового удара. История его первых сверхзвуковых полётов и что ещё предстоит доказать.",
+   "shorts": {
+    "sh1": "Сверхзвуковой джет без хлопка",
+    "sh2": "Почему рядом летит F-15?",
+    "sh3": "Проверка: Мах 1,4 — это 924 миль/ч"
+   }
+  },
+  "uk": {
+   "title": "NASA збудувало надзвуковий літак, який не гримить",
+   "hook": "X-59 від NASA має літати швидше за звук без гучного звукового удару. Історія перших надзвукових польотів і що ще треба довести.",
+   "shorts": {
+    "sh1": "Надзвуковий джет без хлопка",
+    "sh2": "Чому поруч летить F-15?",
+    "sh3": "Перевірка: Мах 1,4 — це 924 милі/год"
+   }
+  },
+  "ar": {
+   "title": "ناسا بنت طائرة أسرع من الصوت دون دوي",
+   "hook": "صُممت X-59 التابعة لناسا لتطير أسرع من الصوت دون دوي عال. قصة أولى رحلاتها الأسرع من الصوت وما ينتظر إثباته.",
+   "shorts": {
+    "sh1": "طائرة أسرع من الصوت بلا دوي",
+    "sh2": "لماذا تطير F-15 بجانبها؟",
+    "sh3": "تحقق حسابي: ماخ 1.4 يساوي 924 ميلا في الساعة"
+   }
+  },
+  "hi": {
+   "title": "नासा ने ऐसा सुपरसोनिक जेट बनाया जो धमाका नहीं करता",
+   "hook": "नासा का X-59 आवाज़ से तेज़ उड़ने के लिए बना है, पर तेज़ धमाके के बिना। इसकी पहली सुपरसोनिक उड़ानों की कहानी और जो साबित होना बाकी है।",
+   "shorts": {
+    "sh1": "बिना धमाके वाला सुपरसोनिक जेट",
+    "sh2": "इसके साथ F-15 क्यों उड़ता है?",
+    "sh3": "गणित जाँच: मैक 1.4 यानी 924 मील/घंटा"
+   }
+  },
+  "id": {
+   "title": "NASA Membuat Jet Supersonik yang Tidak Menggelegar",
+   "hook": "X-59 milik NASA dirancang terbang lebih cepat dari suara tanpa dentuman keras. Kisah penerbangan supersonik pertamanya dan apa yang masih harus dibuktikan.",
+   "shorts": {
+    "sh1": "Jet Supersonik Tanpa Dentuman",
+    "sh2": "Mengapa F-15 Terbang di Sampingnya?",
+    "sh3": "Cek Hitungan: Mach 1,4 = 924 mph"
+   }
+  },
+  "ja": {
+   "title": "NASAが「ドン」と鳴らない超音速機を作った",
+   "hook": "NASAのX-59は大きなソニックブームなしで音速を超えるために設計された実験機。初の超音速飛行の物語と、まだ証明すべきこと。",
+   "shorts": {
+    "sh1": "ブームが鳴らない超音速ジェット",
+    "sh2": "なぜF-15が並んで飛ぶのか",
+    "sh3": "計算チェック:マッハ1.4は924マイル/時"
+   }
+  },
+  "ko": {
+   "title": "NASA가 '쾅' 소리 없는 초음속 제트기를 만들었다",
+   "hook": "NASA의 X-59는 큰 소닉붐 없이 음속을 넘도록 설계된 실험기입니다. 첫 초음속 비행 이야기와 아직 증명해야 할 것들.",
+   "shorts": {
+    "sh1": "소닉붐 없는 초음속 제트기",
+    "sh2": "왜 F-15가 옆에서 날까?",
+    "sh3": "계산 확인: 마하 1.4는 924mph"
+   }
+  },
+  "vi": {
+   "title": "NASA Chế Tạo Máy Bay Siêu Thanh Không Gây Nổ",
+   "hook": "X-59 của NASA được thiết kế bay nhanh hơn âm thanh mà không có tiếng nổ lớn. Câu chuyện về những chuyến bay siêu thanh đầu tiên và điều còn phải chứng minh.",
+   "shorts": {
+    "sh1": "Máy bay siêu thanh không nổ",
+    "sh2": "Vì sao F-15 bay bên cạnh?",
+    "sh3": "Kiểm tra: Mach 1,4 là 924 mph"
+   }
+  },
+  "th": {
+   "title": "NASA สร้างเครื่องบินเหนือเสียงที่ไม่ดังสนั่น",
+   "hook": "X-59 ของ NASA ออกแบบมาให้บินเร็วกว่าเสียงโดยไม่เกิดเสียงโซนิคบูมดัง เรื่องราวเที่ยวบินเหนือเสียงแรกและสิ่งที่ต้องพิสูจน์",
+   "shorts": {
+    "sh1": "เจ็ตเหนือเสียงที่ไม่ดังสนั่น",
+    "sh2": "ทำไม F-15 บินข้างๆ",
+    "sh3": "เช็กเลข: มัค 1.4 คือ 924 ไมล์/ชม."
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On Friday, June fifth, 2026, a strange-looking NASA jet crossed the speed of sound for the first time. People on the ground expected a loud bang. The whole point of this airplane is that they should not hear one. This is the story of the X-59, a plane built to answer one question: can we fly faster than sound without breaking the sky? By the end you will know why the boom happens, and what is still unproven.",
+   "queries": [
+    "X-59 QueSST",
+    "NASA X-59",
+    "Supersonic aircraft",
+    "Edwards Air Force Base"
+   ],
+   "vqueries": [
+    "airplane takeoff",
+    "jet fighter",
+    "aircraft sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "boom",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What a sonic boom really is",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's start with the thing nobody likes. A sonic boom is not a sound the plane makes once, at the moment it passes the speed of sound. It is a shock wave that trails behind a supersonic aircraft the whole time it flies fast, like the wake behind a boat. Air cannot get out of the way quickly enough, so it piles up into sharp pressure jumps. When those jumps sweep across the ground, you hear them as a bang, sometimes two. That sweep can cover a wide strip of land along the flight path, which is exactly why fast passenger jets have been kept away from populated areas.",
+   "queries": [
+    "Sonic boom",
+    "Shock wave",
+    "Supersonic speed",
+    "Mach number"
+   ],
+   "vqueries": [
+    "airplane sky",
+    "clouds sky",
+    "jet fighter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The idea",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So NASA tried something different. If the boom comes from sharp shock waves, maybe a carefully shaped airplane could spread them out, so that instead of one hard bang, the ground gets a soft thump. That is the core idea of NASA's Quesst mission. The X-59 was, in NASA's words, designed to fly supersonic without causing a loud sonic boom. Look at the shape. A very long, thin nose, a body built to keep shock waves from merging, and a design that looks more like a dart than like any airliner you have ever boarded. Every curve is there for a reason, and the pilot even sits with no big forward window, because a long nose that shapes the shock waves matters more than a clear view. Engineers use cameras and a display to make up for it. That is how far the team went to make the airplane quiet.",
+   "queries": [
+    "Quesst",
+    "X-59 QueSST",
+    "Lockheed Martin Skunk Works",
+    "NASA Armstrong Flight Research Center"
+   ],
+   "vqueries": [
+    "airplane takeoff",
+    "aircraft hangar",
+    "jet fighter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The first supersonic flight",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now to the moment itself. On June fifth, 2026, NASA says the X-59 completed its first supersonic flight. It reached Mach 1.1 and, according to NASA, performed as expected. That might sound like a modest number, only ten percent faster than sound. But for a new experimental aircraft, crossing that line is one of the biggest steps in the whole program, because everything after it depends on the plane behaving. A week later, the team pushed further. The test jets are not flown by autopilot alone. A test pilot and a team of engineers watch every number, ready to stop at the first surprise.",
+   "queries": [
+    "X-59 QueSST",
+    "Test pilot",
+    "Mach number",
+    "Mojave Desert"
+   ],
+   "vqueries": [
+    "jet fighter",
+    "airplane takeoff",
+    "desert landscape"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Mach 1.4 at 55,000 feet",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On Friday, June twelfth, the X-59 flew at Mach 1.4 at fifty-five thousand feet for the first time. NASA's display read fifty-five thousand and thirty. These are not random numbers. NASA says that is the exact condition the aircraft will fly during future flights over communities, where people will be asked how that thump sounds. Let's translate it. NASA gives about nine hundred twenty-four miles per hour. If you divide that by one point four, you get roughly six hundred sixty miles per hour, the speed of sound at that cold, high altitude. That is a nice check: the numbers agree. And fifty-five thousand feet is about ten and a half miles up, far above where a typical airliner cruises.",
+   "queries": [
+    "Mach number",
+    "Speed of sound",
+    "Altitude",
+    "Stratosphere"
+   ],
+   "vqueries": [
+    "clouds sky",
+    "airplane sky",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Ascending_the_Vale.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "The chase plane",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a detail I love. In the early supersonic flights, the X-59 does not fly alone. A NASA F-15 flies beside it. Why? Because the F-15 is a traditional supersonic jet, and its own booms would mask whatever noise the X-59 makes. That sounds backwards, like bringing a loud friend to a quiet library. But it has a purpose. NASA says upcoming flights will use a shock-sensing probe on the F-15 to measure the X-59's shock wave signature. In other words, the F-15 acts as a moving microphone, flying through the invisible structure of the air the new jet leaves behind.",
+   "queries": [
+    "McDonnell Douglas F-15 Eagle",
+    "NASA F-15",
+    "Shock wave",
+    "Armstrong Flight Research Center"
+   ],
+   "vqueries": [
+    "jet fighter",
+    "airplane sky",
+    "fighter jet flying"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The next phases",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What happens next? NASA describes a staircase. First, months of performance testing. Then envelope expansion, which means carefully stretching the limits of speed, altitude and maneuvers. Then an acoustic validation phase, in which the team measures the aircraft's real supersonic sound signature. Only after that comes the part the public will notice: flights over several U.S. communities, to study how people react. By August, NASA said the X-59 had completed twenty-five test flights and that the next phase would focus on how it sounds at supersonic cruise speeds. Each flight adds another page to the data book that regulators will eventually read.",
+   "queries": [
+    "X-59 QueSST",
+    "Quesst",
+    "Flight test",
+    "Los Angeles"
+   ],
+   "vqueries": [
+    "airplane takeoff",
+    "aircraft hangar",
+    "jet fighter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Why people on the ground matter",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Notice what the real test is. It is not a stopwatch. It is human ears. NASA will collect the community responses and share them with national and international regulators to help set data-driven noise limits for commercial supersonic flight over land. Think about how unusual that is. Engineers build a one-of-a-kind aircraft, and then the main output of the program is not a record but a survey: how annoying, or how acceptable, is that thump to ordinary people in their yards and kitchens? It is a rare case where an aircraft exists mostly to produce data for a rulebook. And it makes sense: you can not argue with a rule written from measurements, but you can argue forever about a rule written from guesses.",
+   "queries": [
+    "Federal Aviation Administration",
+    "Noise regulation",
+    "Los Angeles",
+    "Supersonic transport"
+   ],
+   "vqueries": [
+    "city skyline",
+    "suburb houses",
+    "airplane sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "What this could mean for travel",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what would success mean for you? Let's do a quick bit of arithmetic. Los Angeles to New York is roughly twenty-four hundred miles. At the X-59's Mach 1.4 speed of about nine hundred twenty-four miles per hour, that is a bit under three hours of cruising, compared with about five and a half hours on a typical airliner today. Real trips would take longer because of takeoff, climb and routing. And, important, the X-59 is a research aircraft, not a passenger plane. It carries a single pilot, not paying customers. Any airline that wanted to use these ideas would need a whole new aircraft, a business case, and rules that allow it.",
+   "queries": [
+    "Los Angeles",
+    "New York City",
+    "Airliner",
+    "Airport"
+   ],
+   "vqueries": [
+    "airport terminal",
+    "airplane sky",
+    "clouds sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Ascending_the_Vale.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "What nobody knows yet",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So let's be honest about the open questions. First, a quiet thump in a test is not the same as a quiet thump on a busy day, with different weather, different temperature layers, different terrain. NASA is flying over communities exactly to find out. Second, even a very quiet boom may not satisfy everyone, and regulators have not yet decided where the line is. Third, a commercial supersonic plane would face more than noise: fuel, cost, and emissions all matter, and this video is not claiming they are solved. What the X-59 can do is answer the first question with real data instead of arguments.",
+   "queries": [
+    "Weather",
+    "Regulation",
+    "Airliner",
+    "Fuel"
+   ],
+   "vqueries": [
+    "clouds sky",
+    "airplane sky",
+    "weather storm"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The bigger picture",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Zoom out for a second. Humans first flew faster than sound in 1947, in the Bell X-1. Almost eighty years later, we are still working on how to do it without bothering the neighbours. Supersonic speed is old technology. Quiet supersonic speed is new. That is the pattern in a lot of engineering: the first version proves it can be done, and the hard second chapter makes it acceptable to live next to. The X-59 is chapter two, flown by a team that has to prove something nobody can fake: that a thump is something people are willing to live with.",
+   "queries": [
+    "Bell X-1",
+    "Chuck Yeager",
+    "X-59 QueSST",
+    "Supersonic aircraft"
+   ],
+   "vqueries": [
+    "airplane takeoff",
+    "desert landscape",
+    "jet fighter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Why you should care",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the takeaway. When a news story says NASA is still flying its quiet jet, it sounds like a routine update. But behind it is a slow, careful effort to answer a question that has kept supersonic passenger travel grounded for decades: what does the public actually hear, and what will they accept? The result will not arrive in a single headline. It will arrive as measurements, surveys and, one day, maybe a rule. If it goes well, the sky above you might someday carry fast planes that sound like a distant car door. If not, we will at least know why. Either way, a plane that is built to be quiet is a rare thing in aviation.",
+   "queries": [
+    "X-59 QueSST",
+    "NASA",
+    "Airliner",
+    "Sky"
+   ],
+   "vqueries": [
+    "airplane sky",
+    "clouds sky",
+    "sunset sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Heartwarming.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Supersonic Jet That Does Not Boom",
+   "text": "A sonic boom is a shock wave, not a single bang. The air piles up in front of a fast plane and sweeps across the ground. NASA's X-59 is built to spread those shock waves out so people hear a soft thump instead. On June fifth, 2026 it made its first supersonic flight. A week later it hit Mach 1.4 at fifty-five thousand feet. Now NASA wants to know what people on the ground actually hear.",
+   "source_segs": [
+    "s02",
+    "s05"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "NASA's X-59 is built to fly supersonic without a loud boom.",
+   "hashtags": [
+    "#shorts",
+    "#nasa",
+    "#aviation",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Why Does an F-15 Fly Next to It?",
+   "text": "Why would NASA fly a loud supersonic fighter next to a plane designed to be quiet? Because the F-15's own booms would drown out the X-59's noise. NASA says upcoming flights will use a shock-sensing probe on the F-15 to measure the X-59's shock wave signature. The chase plane is basically a moving microphone, flying through the invisible structure of the air behind a new kind of jet.",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Crossing_the_Chasm.mp3",
+   "desc_line": "The F-15 chase plane is a moving microphone for the X-59's shock waves.",
+   "hashtags": [
+    "#shorts",
+    "#aviation",
+    "#engineering",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Math Check: Mach 1.4 Is 924 mph",
+   "text": "NASA says the X-59 flew Mach 1.4, about nine hundred twenty-four miles per hour, at fifty-five thousand feet. Divide nine twenty-four by one point four and you get about six hundred sixty. That is the speed of sound at that cold altitude. The numbers agree. At that speed, Los Angeles to New York would be a bit under three hours of cruising. But remember: the X-59 is a research jet with one pilot, not a passenger plane.",
+   "source_segs": [
+    "s05",
+    "s09"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "A quick math check on the X-59's Mach 1.4 speed.",
+   "hashtags": [
+    "#shorts",
+    "#math",
+    "#aviation",
+    "#facts"
+   ]
+  }
+ ]
+}
