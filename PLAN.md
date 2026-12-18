@@ -5,7 +5,6 @@ Připravených scénářů ve frontě: **6**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 11. 12. 13:00 | Short | Two Gorillas Beat an Electric Barrier Together | https://youtu.be/EpY-YBuMs2c |
 | pá 11. 12. 18:00 | Video | Two Gorillas Built a Living Ladder to Beat a Fence | https://youtu.be/VMtvPvzwagE |
 | so 12. 12. 14:00 | Short | The Only Night Launch to the Moon | https://youtu.be/HbGSgzfCpqs |
 | so 12. 12. 16:00 | Video | The Last Humans on the Moon Left 54 Years Ago This Week | https://youtu.be/VxcHjDQ636Q |

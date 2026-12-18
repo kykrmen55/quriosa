@@ -2,10 +2,10 @@
  "date": "2026-12-18",
  "days": 28,
  "channel": {
-  "viewCount": "12671",
+  "viewCount": "13421",
   "subscriberCount": "13",
   "hiddenSubscriberCount": false,
-  "videoCount": "64"
+  "videoCount": "66"
  },
  "videos": [
   {
@@ -13,7 +13,7 @@
    "views": 1479,
    "estimatedMinutesWatched": 310,
    "averageViewDuration": 22,
-   "averageViewPercentage": 102.32999999999998,
+   "averageViewPercentage": 102.15,
    "subscribersGained": 0,
    "likes": 7,
    "shares": 0,
@@ -163,7 +163,7 @@
    "views": 505,
    "estimatedMinutesWatched": 101,
    "averageViewDuration": 22,
-   "averageViewPercentage": 90.74,
+   "averageViewPercentage": 91.02,
    "subscribersGained": 0,
    "likes": 6,
    "shares": 0,
@@ -178,7 +178,7 @@
    "views": 452,
    "estimatedMinutesWatched": 56,
    "averageViewDuration": 15,
-   "averageViewPercentage": 62.68,
+   "averageViewPercentage": 62.580000000000005,
    "subscribersGained": 0,
    "likes": 2,
    "shares": 0,
@@ -639,6 +639,22 @@
    "total_views": 1
   },
   {
+   "video": "sDKpQOfvTAs",
+   "title": "A Belt That Was Never a Belt #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T15:00:19Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "k7qyq3Ac7bI",
+   "title": "The Sun Has an Invisible Shield #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T13:00:16Z",
+   "duration": "PT31S",
+   "total_views": 3
+  },
+  {
    "video": "7qMNGtBVKEY",
    "title": "Ninety Percent Is Still Buried #shorts",
    "privacy": "public",
@@ -660,7 +676,7 @@
    "privacy": "public",
    "published": "2026-12-17T23:00:38Z",
    "duration": "PT28S",
-   "total_views": 54
+   "total_views": 52
   },
   {
    "video": "nOXJtdRh2M0",
@@ -741,22 +757,6 @@
    "published": "2026-12-17T11:29:24Z",
    "duration": "PT28S",
    "total_views": 1
-  },
-  {
-   "video": "sDKpQOfvTAs",
-   "title": "A Belt That Was Never a Belt #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T11:29:22Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "k7qyq3Ac7bI",
-   "title": "The Sun Has an Invisible Shield #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T11:29:20Z",
-   "duration": "PT31S",
-   "total_views": 0
   },
   {
    "video": "CFpXSGE-4lI",
