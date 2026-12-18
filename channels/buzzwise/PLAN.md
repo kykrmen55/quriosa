@@ -5,8 +5,6 @@ Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 11. 12. 13:00 | Short | Ten Billion Pixels From Space | https://youtu.be/H9m2XaxJU4M |
-| pá 11. 12. 15:00 | Short | A Spy Mirror Now Watches Space | https://youtu.be/UIcqJVk1Xgc |
 | pá 11. 12. 18:00 | Video | NASA's New Telescope Just Took a 10-Billion-Pixel Photo | https://youtu.be/rY-BVYSkw14 |
 | pá 11. 12. 20:00 | Short | It Cancelled Out a Whole Star | https://youtu.be/Ej806rWva4w |
 | pá 11. 12. 22:00 | Short | AI Found a Dwarf Planet in Five Hours | https://youtu.be/TOoeSgSJvYI |
@@ -61,3 +59,5 @@ Připravených scénářů ve frontě: **2**
 | pá 18. 12. 19:00 | Short | This Light Left Around The Year 526 | https://youtu.be/HQgmJtHSalo |
 | pá 18. 12. 21:00 | Short | NASA Wants A Nuclear Reactor On The Moon | https://youtu.be/14TsVV4CbZE |
 | pá 18. 12. 23:00 | Video | NASA Wants a Nuclear Reactor on the Moon. Here's Why | https://youtu.be/QgeXlSQSSgg |
+| so 19. 12. 01:00 | Short | The Moon Has A Two-Week Night | https://youtu.be/tvZmNpL9S2I |
+| so 19. 12. 03:00 | Short | Sun Versus Atom On The Moon | https://youtu.be/_fNCymY-szI |

@@ -5,7 +5,7 @@
   "viewCount": "8503",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "51"
+  "videoCount": "52"
  },
  "videos": [
   {
@@ -13,7 +13,7 @@
    "views": 1086,
    "estimatedMinutesWatched": 161,
    "averageViewDuration": 16,
-   "averageViewPercentage": 59.589999999999996,
+   "averageViewPercentage": 59.599999999999994,
    "subscribersGained": 1,
    "likes": 15,
    "shares": 0,
@@ -28,7 +28,7 @@
    "views": 1001,
    "estimatedMinutesWatched": 182,
    "averageViewDuration": 19,
-   "averageViewPercentage": 76.52,
+   "averageViewPercentage": 76.64,
    "subscribersGained": 3,
    "likes": 22,
    "shares": 0,
@@ -43,7 +43,7 @@
    "views": 959,
    "estimatedMinutesWatched": 149,
    "averageViewDuration": 17,
-   "averageViewPercentage": 60.9,
+   "averageViewPercentage": 60.97,
    "subscribersGained": 0,
    "likes": 15,
    "shares": 0,
@@ -88,7 +88,7 @@
    "views": 775,
    "estimatedMinutesWatched": 137,
    "averageViewDuration": 20,
-   "averageViewPercentage": 73.64,
+   "averageViewPercentage": 73.58,
    "subscribersGained": 2,
    "likes": 20,
    "shares": 0,
@@ -148,7 +148,7 @@
    "views": 288,
    "estimatedMinutesWatched": 22,
    "averageViewDuration": 11,
-   "averageViewPercentage": 42.97,
+   "averageViewPercentage": 42.98,
    "subscribersGained": 1,
    "likes": 9,
    "shares": 0,
@@ -489,12 +489,36 @@
    "total_views": 0
   },
   {
+   "video": "lDM6i5wqmZc",
+   "title": "Three Moons Around A Newborn Giant? #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T13:00:11Z",
+   "duration": "PT26S",
+   "total_views": 459
+  },
+  {
+   "video": "_fNCymY-szI",
+   "title": "Sun Versus Atom On The Moon #shorts",
+   "privacy": "private",
+   "published": "2026-12-18T08:47:24Z",
+   "duration": "PT23S",
+   "total_views": 0
+  },
+  {
+   "video": "tvZmNpL9S2I",
+   "title": "The Moon Has A Two-Week Night #shorts",
+   "privacy": "private",
+   "published": "2026-12-18T08:47:22Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
    "video": "oBDJEhJ2R-8",
    "title": "No, They Did Not Find Alien Life #shorts",
    "privacy": "public",
    "published": "2026-12-18T03:00:20Z",
    "duration": "PT29S",
-   "total_views": 998
+   "total_views": 1024
   },
   {
    "video": "3ViCzBGnVgY",
@@ -550,7 +574,7 @@
    "privacy": "public",
    "published": "2026-12-17T12:00:12Z",
    "duration": "PT29S",
-   "total_views": 14
+   "total_views": 19
   },
   {
    "video": "14TsVV4CbZE",
@@ -585,14 +609,6 @@
    "total_views": 0
   },
   {
-   "video": "lDM6i5wqmZc",
-   "title": "Three Moons Around A Newborn Giant? #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T09:55:55Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
    "video": "F-2rAUvBJBQ",
    "title": "Webb May Have Found the First Moons Beyond Our Solar System",
    "privacy": "private",
@@ -622,7 +638,7 @@
    "privacy": "public",
    "published": "2026-12-16T22:00:16Z",
    "duration": "PT28S",
-   "total_views": 13
+   "total_views": 14
   },
   {
    "video": "3T9BODp_yJU",
