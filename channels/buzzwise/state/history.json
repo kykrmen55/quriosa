@@ -260,5 +260,35 @@
    "sh1": "14TsVV4CbZE"
   },
   "why": "Tech/space story of Nov 23-Dec 21, 2026: NASA Lunar Reactor-1 request for proposals, bids due Dec 21; verified via ANS Nuclear Newswire, NEI Magazine, Orrick, JSpaceNews, TechTimes"
+ },
+ {
+  "episode": "017-lingjing-stone-tools",
+  "date": "2026-12-18",
+  "topic": "Stone cores from Lingjing, Henan, China redated by uranium-thorium dating to about 146,000 years (previously max 126,000), Journal of Human Evolution, announced Dec 16, 2026",
+  "category": "science",
+  "format": "myth-vs-fact",
+  "title": "Ice Age Tools in China Are Older Than Anyone Thought",
+  "video_ids": {
+   "main": "hBFVXUGYOUE",
+   "sh1": "AiGKCr2XjVk",
+   "sh2": "4NhOXHyB8_Y",
+   "sh3": "snQY3oFqn4A"
+  },
+  "why": "Science/archaeology story of Dec 16, 2026: Lingjing (Henan, China) stone cores redated to about 146,000 years ago (Journal of Human Evolution, Field Museum); verified via ScienceDaily/Field Museum release and independent coverage"
+ },
+ {
+  "episode": "018-x59-fiftieth-flight",
+  "date": "2026-12-18",
+  "topic": "NASA X-59 quiet supersonic research aircraft completes 50th flight on Dec 15, 2026 from Edwards, California; how its shape reduces the sonic boom and what comes next",
+  "category": "tech",
+  "format": "how-it-works",
+  "title": "NASA's Quiet Supersonic Jet Just Flew Fifty Times",
+  "video_ids": {
+   "main": "7Jg-q4GGXxM",
+   "sh1": "LiGeHMVI9ds",
+   "sh2": "3Cn0es6ph-U",
+   "sh3": "DQPUHX6QUyo"
+  },
+  "why": "Tech/aviation story of Dec 15-16, 2026: NASA's X-59 quiet supersonic aircraft completed its 50th flight on Dec 15; verified via NASA Quesst blog (Dec 16), NASA X-59 explainer (Dec 3) and NASA Armstrong"
  }
 ]

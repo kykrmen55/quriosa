@@ -1,6 +1,6 @@
 {
  "id": "018-x59-fiftieth-flight",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Tech/aviation story of Dec 15-16, 2026: NASA's X-59 quiet supersonic aircraft completed its 50th flight on Dec 15; verified via NASA Quesst blog (Dec 16), NASA X-59 explainer (Dec 3) and NASA Armstrong",
  "title": "NASA's Quiet Supersonic Jet Just Flew Fifty Times",
@@ -30,7 +30,18 @@
  "style": "punch",
  "grade": "neutral",
  "outro_text": "BOOM OR THUMP?",
- "next_videos": [],
+ "next_videos": [
+  {
+   "thumb": "../002-amazon-rivr-robots/thumbnail.png",
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "video_id": "PoRJVX4EYMk"
+  },
+  {
+   "thumb": "../016-nasa-moon-reactor-bids/thumbnail.png",
+   "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
+   "video_id": "QgeXlSQSSgg"
+  }
+ ],
  "thumbnail": {
   "image": "img/s03/01.jpg",
   "headline": "NO SONIC BOOM?",
@@ -62,8 +73,16 @@
     "airplane takeoff desert"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Walk.mp3"
+   "bad": [
+    4
+   ],
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    5
+   ]
   },
   {
    "id": "s02",
@@ -84,7 +103,13 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Inspired.mp3"
+   "music": "Inspired.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    6
+   ]
   },
   {
    "id": "s03",
@@ -105,7 +130,13 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    3,
+    4,
+    5,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -126,7 +157,12 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    1,
+    4,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -146,7 +182,12 @@
    ],
    "subscribe": true,
    "bad": [],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "s06",
@@ -166,8 +207,17 @@
     "jet engine"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Investigations.mp3"
+   "bad": [
+    2,
+    3,
+    6,
+    13
+   ],
+   "music": "Investigations.mp3",
+   "bad_v": [
+    5,
+    6
+   ]
   },
   {
    "id": "s07",
@@ -187,8 +237,19 @@
     "airplane flying"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Long_Road_Ahead.mp3"
+   "bad": [
+    0,
+    1,
+    4,
+    9
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    7
+   ]
   },
   {
    "id": "s08",
@@ -209,7 +270,10 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Unseen_Horrors.mp3"
+   "music": "Unseen_Horrors.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s09",
@@ -229,8 +293,14 @@
     "aircraft hangar"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Inspired.mp3"
+   "bad": [
+    1,
+    5
+   ],
+   "music": "Inspired.mp3",
+   "bad_v": [
+    2
+   ]
   },
   {
    "id": "s10",
@@ -250,8 +320,15 @@
     "people outdoors"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Despair_and_Triumph.mp3"
+   "bad": [
+    4
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s11",
@@ -271,8 +348,15 @@
     "airport runway"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Clean_Soul.mp3"
+   "bad": [
+    3
+   ],
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s12",
@@ -313,8 +397,16 @@
     "desert runway"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Walk.mp3"
+   "bad": [
+    0
+   ],
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    0,
+    5,
+    6,
+    7
+   ]
   }
  ],
  "shorts": [

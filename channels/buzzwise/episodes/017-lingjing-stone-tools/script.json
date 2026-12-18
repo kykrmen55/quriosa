@@ -1,6 +1,6 @@
 {
  "id": "017-lingjing-stone-tools",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Science/archaeology story of Dec 16, 2026: Lingjing (Henan, China) stone cores redated to about 146,000 years ago (Journal of Human Evolution, Field Museum); verified via ScienceDaily/Field Museum release and independent coverage",
  "title": "Ice Age Tools in China Are Older Than Anyone Thought",
@@ -32,9 +32,14 @@
  "outro_text": "HARD TIMES, SHARP IDEAS",
  "next_videos": [
   {
-   "thumb": "../014-bennu-phosphorus-life-recipe/thumbnail.png",
-   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
-   "video_id": "3ViCzBGnVgY"
+   "thumb": "../004-terra-satellite-ends/thumbnail.png",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+   "video_id": "7PR1pABCFbM"
+  },
+  {
+   "thumb": "../007-disappearing-planet/thumbnail.png",
+   "title": "A Giant Planet Vanished From View. It's Still Out There",
+   "video_id": "HLP3yFfF5BA"
   }
  ],
  "thumbnail": {
@@ -68,7 +73,12 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Dark_Walk.mp3"
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -110,7 +120,15 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
   },
   {
    "id": "s04",
@@ -130,8 +148,21 @@
     "mass spectrometer"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Hidden_Agenda.mp3"
+   "bad": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -151,7 +182,10 @@
    ],
    "subscribe": true,
    "bad": [],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    0
+   ]
   },
   {
    "id": "s06",
@@ -171,8 +205,24 @@
     "hourglass timelapse"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Investigations.mp3"
+   "bad": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "music": "Investigations.mp3",
+   "bad_v": [
+    1,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s07",
@@ -193,7 +243,10 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    0
+   ]
   },
   {
    "id": "s08",
@@ -234,8 +287,15 @@
     "skull close up"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Inspired.mp3"
+   "bad": [
+    2
+   ],
+   "music": "Inspired.mp3",
+   "bad_v": [
+    0,
+    2,
+    3
+   ]
   },
   {
    "id": "s10",
@@ -255,8 +315,14 @@
     "cave interior"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Despair_and_Triumph.mp3"
+   "bad": [
+    0
+   ],
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    5,
+    7
+   ]
   },
   {
    "id": "s11",
@@ -277,7 +343,15 @@
    ],
    "subscribe": false,
    "bad": [],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
   },
   {
    "id": "s12",
@@ -318,8 +392,17 @@
     "stone tools close up"
    ],
    "subscribe": false,
-   "bad": [],
-   "music": "Dark_Walk.mp3"
+   "bad": [
+    1,
+    7
+   ],
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   }
  ],
  "shorts": [

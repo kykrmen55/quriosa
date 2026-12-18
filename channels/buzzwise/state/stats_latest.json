@@ -2,15 +2,15 @@
  "date": "2026-12-18",
  "days": 28,
  "channel": {
-  "viewCount": "8503",
-  "subscriberCount": "16",
+  "viewCount": "9546",
+  "subscriberCount": "17",
   "hiddenSubscriberCount": false,
-  "videoCount": "52"
+  "videoCount": "56"
  },
  "videos": [
   {
    "video": "FQCGZNl-uBU",
-   "views": 1086,
+   "views": 1087,
    "estimatedMinutesWatched": 161,
    "averageViewDuration": 16,
    "averageViewPercentage": 59.599999999999994,
@@ -25,10 +25,10 @@
   },
   {
    "video": "YPi3DYYcGgs",
-   "views": 1001,
+   "views": 1002,
    "estimatedMinutesWatched": 182,
    "averageViewDuration": 19,
-   "averageViewPercentage": 76.64,
+   "averageViewPercentage": 76.65,
    "subscribersGained": 3,
    "likes": 22,
    "shares": 0,
@@ -40,10 +40,10 @@
   },
   {
    "video": "EYCuyg1sdOY",
-   "views": 959,
+   "views": 960,
    "estimatedMinutesWatched": 149,
    "averageViewDuration": 17,
-   "averageViewPercentage": 60.97,
+   "averageViewPercentage": 60.91,
    "subscribersGained": 0,
    "likes": 15,
    "shares": 0,
@@ -54,28 +54,13 @@
    "total_views": 961
   },
   {
-   "video": "xgkQ0vC0s8o",
-   "views": 854,
-   "estimatedMinutesWatched": 109,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 60.6,
-   "subscribersGained": 3,
-   "likes": 26,
-   "shares": 0,
-   "title": "A Jupiter-Sized Planet Just Vanished #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T13:00:28Z",
-   "duration": "PT28S",
-   "total_views": 858
-  },
-  {
    "video": "pwINA-ugrLw",
-   "views": 849,
+   "views": 855,
    "estimatedMinutesWatched": 56,
    "averageViewDuration": 13,
-   "averageViewPercentage": 47.71,
-   "subscribersGained": 1,
-   "likes": 19,
+   "averageViewPercentage": 47.6,
+   "subscribersGained": 2,
+   "likes": 20,
    "shares": 0,
    "title": "One Brick Every Four Seconds #shorts",
    "privacy": "public",
@@ -84,11 +69,26 @@
    "total_views": 853
   },
   {
+   "video": "xgkQ0vC0s8o",
+   "views": 855,
+   "estimatedMinutesWatched": 109,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 60.46,
+   "subscribersGained": 4,
+   "likes": 27,
+   "shares": 0,
+   "title": "A Jupiter-Sized Planet Just Vanished #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T13:00:28Z",
+   "duration": "PT28S",
+   "total_views": 858
+  },
+  {
    "video": "9wzqcs6ynWo",
-   "views": 775,
+   "views": 776,
    "estimatedMinutesWatched": 137,
    "averageViewDuration": 20,
-   "averageViewPercentage": 73.58,
+   "averageViewPercentage": 73.64,
    "subscribersGained": 2,
    "likes": 20,
    "shares": 0,
@@ -96,14 +96,14 @@
    "privacy": "public",
    "published": "2026-12-13T12:00:10Z",
    "duration": "PT28S",
-   "total_views": 776
+   "total_views": 777
   },
   {
    "video": "M0D0K0DNgEI",
-   "views": 480,
+   "views": 481,
    "estimatedMinutesWatched": 64,
    "averageViewDuration": 15,
-   "averageViewPercentage": 54.33,
+   "averageViewPercentage": 54.16,
    "subscribersGained": 1,
    "likes": 10,
    "shares": 0,
@@ -190,7 +190,7 @@
   },
   {
    "video": "ryCSomXu5L0",
-   "views": 174,
+   "views": 178,
    "estimatedMinutesWatched": 53,
    "averageViewDuration": 57,
    "averageViewPercentage": 211.35000000000002,
@@ -234,6 +234,21 @@
    "total_views": 161
   },
   {
+   "video": "Y6ktMOp3hO8",
+   "views": 126,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 39.24,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "Nobody Can Steer a Balloon House #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T03:00:31Z",
+   "duration": "PT24S",
+   "total_views": 124
+  },
+  {
    "video": "UIcqJVk1Xgc",
    "views": 117,
    "estimatedMinutesWatched": 9,
@@ -247,21 +262,6 @@
    "published": "2026-12-11T14:00:05Z",
    "duration": "PT26S",
    "total_views": 117
-  },
-  {
-   "video": "Y6ktMOp3hO8",
-   "views": 104,
-   "estimatedMinutesWatched": 5,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 34.88,
-   "subscribersGained": 0,
-   "likes": 2,
-   "shares": 0,
-   "title": "Nobody Can Steer a Balloon House #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T03:00:31Z",
-   "duration": "PT24S",
-   "total_views": 124
   },
   {
    "video": "WMkNP-5hUQg",
@@ -280,7 +280,7 @@
   },
   {
    "video": "m2ciyrkIkks",
-   "views": 53,
+   "views": 55,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 10,
    "averageViewPercentage": 37.11,
@@ -295,10 +295,10 @@
   },
   {
    "video": "B1gFYpyOUgA",
-   "views": 43,
-   "estimatedMinutesWatched": 26,
-   "averageViewDuration": 129,
-   "averageViewPercentage": 23.72,
+   "views": 48,
+   "estimatedMinutesWatched": 31,
+   "averageViewDuration": 122,
+   "averageViewPercentage": 22.39,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -307,6 +307,21 @@
    "published": "2026-12-13T18:00:18Z",
    "duration": "PT9M5S",
    "total_views": 47
+  },
+  {
+   "video": "jVoFy0MFOOs",
+   "views": 29,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 64.47,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Coast to Coast in Two Minutes #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T19:00:12Z",
+   "duration": "PT26S",
+   "total_views": 29
   },
   {
    "video": "Mg9sBaSNY1s",
@@ -322,21 +337,6 @@
    "published": "2026-12-15T21:00:20Z",
    "duration": "PT26S",
    "total_views": 25
-  },
-  {
-   "video": "jVoFy0MFOOs",
-   "views": 26,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 64.47,
-   "subscribersGained": 0,
-   "likes": 1,
-   "shares": 0,
-   "title": "Coast to Coast in Two Minutes #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T19:00:12Z",
-   "duration": "PT26S",
-   "total_views": 29
   },
   {
    "video": "As81ueX4ORo",
@@ -369,6 +369,36 @@
    "total_views": 9
   },
   {
+   "video": "Zq8wfdoy4Cs",
+   "views": 9,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 53.839999999999996,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Spacecraft Just Split Above Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T22:00:16Z",
+   "duration": "PT28S",
+   "total_views": 15
+  },
+  {
+   "video": "HLP3yFfF5BA",
+   "views": 8,
+   "estimatedMinutesWatched": 16,
+   "averageViewDuration": 122,
+   "averageViewPercentage": 21.88,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Giant Planet Vanished From View. It's Still Out There",
+   "privacy": "public",
+   "published": "2026-12-14T16:00:28Z",
+   "duration": "PT9M22S",
+   "total_views": 9
+  },
+  {
    "video": "emc2s9_ZZso",
    "views": 8,
    "estimatedMinutesWatched": 2,
@@ -382,21 +412,6 @@
    "published": "2026-12-10T13:00:02Z",
    "duration": "PT27S",
    "total_views": 8
-  },
-  {
-   "video": "HLP3yFfF5BA",
-   "views": 7,
-   "estimatedMinutesWatched": 11,
-   "averageViewDuration": 102,
-   "averageViewPercentage": 18.24,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "A Giant Planet Vanished From View. It's Still Out There",
-   "privacy": "public",
-   "published": "2026-12-14T16:00:28Z",
-   "duration": "PT9M22S",
-   "total_views": 9
   },
   {
    "video": "PoRJVX4EYMk",
@@ -429,6 +444,21 @@
    "total_views": 5
   },
   {
+   "video": "tthahko_1ns",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 21.63,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Why It Took Nine Flybys To Reach Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T02:00:33Z",
+   "duration": "PT24S",
+   "total_views": 10
+  },
+  {
    "video": "rY-BVYSkw14",
    "views": 3,
    "estimatedMinutesWatched": 4,
@@ -457,6 +487,36 @@
    "published": "2026-12-10T18:00:16Z",
    "duration": "PT28S",
    "total_views": 1
+  },
+  {
+   "video": "C6jPb9Z_8vw",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "AI Images Now Carry A Hidden Label #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:37Z",
+   "duration": "PT27S",
+   "total_views": 1
+  },
+  {
+   "video": "Gjkmi7O2wX0",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 18.26,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Google AI Now Edits Just One Object #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T13:00:38Z",
+   "duration": "PT24S",
+   "total_views": 2
   },
   {
    "video": "X8VRATv8qFQ",
@@ -489,12 +549,44 @@
    "total_views": 0
   },
   {
+   "video": "14TsVV4CbZE",
+   "title": "NASA Wants A Nuclear Reactor On The Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:25Z",
+   "duration": "PT25S",
+   "total_views": 120
+  },
+  {
+   "video": "HQgmJtHSalo",
+   "title": "This Light Left Around The Year 526 #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T18:00:07Z",
+   "duration": "PT26S",
+   "total_views": 361
+  },
+  {
+   "video": "F-2rAUvBJBQ",
+   "title": "Webb May Have Found the First Moons Beyond Our Solar System",
+   "privacy": "public",
+   "published": "2026-12-18T16:00:10Z",
+   "duration": "PT9M13S",
+   "total_views": 0
+  },
+  {
+   "video": "5TnnY0nj6eo",
+   "title": "A Moon Eleven Times Wider Than Ours #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T15:00:00Z",
+   "duration": "PT27S",
+   "total_views": 680
+  },
+  {
    "video": "lDM6i5wqmZc",
    "title": "Three Moons Around A Newborn Giant? #shorts",
    "privacy": "public",
    "published": "2026-12-18T13:00:11Z",
    "duration": "PT26S",
-   "total_views": 459
+   "total_views": 845
   },
   {
    "video": "_fNCymY-szI",
@@ -518,7 +610,7 @@
    "privacy": "public",
    "published": "2026-12-18T03:00:20Z",
    "duration": "PT29S",
-   "total_views": 1024
+   "total_views": 1014
   },
   {
    "video": "3ViCzBGnVgY",
@@ -526,7 +618,7 @@
    "privacy": "public",
    "published": "2026-12-18T00:00:26Z",
    "duration": "PT9M42S",
-   "total_views": 1
+   "total_views": 3
   },
   {
    "video": "Ba6KIVTRvzc",
@@ -574,15 +666,7 @@
    "privacy": "public",
    "published": "2026-12-17T12:00:12Z",
    "duration": "PT29S",
-   "total_views": 19
-  },
-  {
-   "video": "14TsVV4CbZE",
-   "title": "NASA Wants A Nuclear Reactor On The Moon #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T10:51:47Z",
-   "duration": "PT25S",
-   "total_views": 0
+   "total_views": 22
   },
   {
    "video": "QgeXlSQSSgg",
@@ -593,38 +677,6 @@
    "total_views": 0
   },
   {
-   "video": "HQgmJtHSalo",
-   "title": "This Light Left Around The Year 526 #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T09:55:59Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "5TnnY0nj6eo",
-   "title": "A Moon Eleven Times Wider Than Ours #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T09:55:57Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "F-2rAUvBJBQ",
-   "title": "Webb May Have Found the First Moons Beyond Our Solar System",
-   "privacy": "private",
-   "published": "2026-12-17T09:55:44Z",
-   "duration": "PT9M13S",
-   "total_views": 0
-  },
-  {
-   "video": "tthahko_1ns",
-   "title": "Why It Took Nine Flybys To Reach Mercury #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T02:00:33Z",
-   "duration": "PT24S",
-   "total_views": 10
-  },
-  {
    "video": "T1_i3DWXMDM",
    "title": "A Glitch Almost Ruined an Eight-Year Trip #shorts",
    "privacy": "public",
@@ -633,28 +685,12 @@
    "total_views": 0
   },
   {
-   "video": "Zq8wfdoy4Cs",
-   "title": "Two Spacecraft Just Split Above Mercury #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T22:00:16Z",
-   "duration": "PT28S",
-   "total_views": 14
-  },
-  {
    "video": "3T9BODp_yJU",
    "title": "Two Spacecraft Just Split Apart Above Mercury",
    "privacy": "public",
    "published": "2026-12-16T21:00:04Z",
    "duration": "PT9M39S",
    "total_views": 0
-  },
-  {
-   "video": "C6jPb9Z_8vw",
-   "title": "AI Images Now Carry A Hidden Label #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T18:00:37Z",
-   "duration": "PT27S",
-   "total_views": 1
   },
   {
    "video": "8g-_lMZlM5A",
@@ -673,20 +709,12 @@
    "total_views": 1
   },
   {
-   "video": "Gjkmi7O2wX0",
-   "title": "Google AI Now Edits Just One Object #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T13:00:38Z",
-   "duration": "PT24S",
-   "total_views": 2
-  },
-  {
    "video": "v2aUvZKjEwY",
    "title": "How 600 Balloons Lifted a House Into the Sky",
    "privacy": "public",
    "published": "2026-12-15T23:00:30Z",
    "duration": "PT8M44S",
-   "total_views": 2
+   "total_views": 5
   },
   {
    "video": "_E1u0caxkHw",
@@ -702,7 +730,7 @@
    "privacy": "public",
    "published": "2026-12-14T22:00:32Z",
    "duration": "PT8M30S",
-   "total_views": 0
+   "total_views": 1
   }
  ]
 }

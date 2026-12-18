@@ -1,13 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **pá 18. 12. 17:00** – Webb May Have Found the First Moons Beyond Our Solar System
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **so 19. 12. 18:00** – Ice Age Tools in China Are Older Than Anyone Thought
+Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 11. 12. 18:00 | Video | NASA's New Telescope Just Took a 10-Billion-Pixel Photo | https://youtu.be/rY-BVYSkw14 |
-| pá 11. 12. 20:00 | Short | It Cancelled Out a Whole Star | https://youtu.be/Ej806rWva4w |
-| pá 11. 12. 22:00 | Short | AI Found a Dwarf Planet in Five Hours | https://youtu.be/TOoeSgSJvYI |
 | so 12. 12. 00:00 | Video | AI Found a Hidden Dwarf Planet in Five Hours | https://youtu.be/X8VRATv8qFQ |
 | so 12. 12. 02:00 | Short | The Trick That Reveals Invisible Worlds | https://youtu.be/TiifZBMWckI |
 | so 12. 12. 04:00 | Short | Two Searches Found the Same Object | https://youtu.be/lMFfrMLgWAQ |
@@ -61,3 +58,11 @@ Připravených scénářů ve frontě: **2**
 | pá 18. 12. 23:00 | Video | NASA Wants a Nuclear Reactor on the Moon. Here's Why | https://youtu.be/QgeXlSQSSgg |
 | so 19. 12. 01:00 | Short | The Moon Has A Two-Week Night | https://youtu.be/tvZmNpL9S2I |
 | so 19. 12. 03:00 | Short | Sun Versus Atom On The Moon | https://youtu.be/_fNCymY-szI |
+| so 19. 12. 13:00 | Short | Stone Tools Just Got 20,000 Years Older | https://youtu.be/AiGKCr2XjVk |
+| so 19. 12. 15:00 | Short | How Do You Date a Rock? | https://youtu.be/4NhOXHyB8_Y |
+| so 19. 12. 18:00 | Video | Ice Age Tools in China Are Older Than Anyone Thought | https://youtu.be/hBFVXUGYOUE |
+| so 19. 12. 20:00 | Short | Did an Ice Age Spark Invention? | https://youtu.be/snQY3oFqn4A |
+| so 19. 12. 22:00 | Short | This Jet Has No Front Window | https://youtu.be/LiGeHMVI9ds |
+| ne 20. 12. 00:00 | Video | NASA's Quiet Supersonic Jet Just Flew Fifty Times | https://youtu.be/7Jg-q4GGXxM |
+| ne 20. 12. 02:00 | Short | The Engine Is on Top of This Jet | https://youtu.be/3Cn0es6ph-U |
+| ne 20. 12. 04:00 | Short | Fifteen Miles a Minute, Almost Silent | https://youtu.be/DQPUHX6QUyo |
