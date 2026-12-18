@@ -1,14 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **čt 17. 12. 19:00** – AI Says It Solved Math's $1 Million Mystery. Is It True?
+Další video vyjde: **pá 18. 12. 17:00** – Webb May Have Found the First Moons Beyond Our Solar System
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| čt 10. 12. 14:00 | Short | Robot With Legs and Wheels Delivers Packages | https://youtu.be/emc2s9_ZZso |
-| čt 10. 12. 16:00 | Short | Why Delivery Robots Hate Stairs | https://youtu.be/ef4cbRb04hk |
-| čt 10. 12. 17:00 | Video | Amazon's Stair-Climbing Delivery Robots, Explained | https://youtu.be/PoRJVX4EYMk |
-| čt 10. 12. 19:00 | Short | Amazon Won't Say How Well It Works | https://youtu.be/0r0gsJ2nXZM |
 | pá 11. 12. 13:00 | Short | Ten Billion Pixels From Space | https://youtu.be/H9m2XaxJU4M |
 | pá 11. 12. 15:00 | Short | A Spy Mirror Now Watches Space | https://youtu.be/UIcqJVk1Xgc |
 | pá 11. 12. 18:00 | Video | NASA's New Telescope Just Took a 10-Billion-Pixel Photo | https://youtu.be/rY-BVYSkw14 |

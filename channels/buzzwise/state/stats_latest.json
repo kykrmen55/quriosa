@@ -1,16 +1,16 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "days": 28,
  "channel": {
-  "viewCount": "8449",
-  "subscriberCount": "15",
+  "viewCount": "8503",
+  "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "43"
+  "videoCount": "51"
  },
  "videos": [
   {
    "video": "FQCGZNl-uBU",
-   "views": 1089,
+   "views": 1086,
    "estimatedMinutesWatched": 161,
    "averageViewDuration": 16,
    "averageViewPercentage": 59.589999999999996,
@@ -25,10 +25,10 @@
   },
   {
    "video": "YPi3DYYcGgs",
-   "views": 1002,
+   "views": 1001,
    "estimatedMinutesWatched": 182,
    "averageViewDuration": 19,
-   "averageViewPercentage": 76.71,
+   "averageViewPercentage": 76.52,
    "subscribersGained": 3,
    "likes": 22,
    "shares": 0,
@@ -40,10 +40,10 @@
   },
   {
    "video": "EYCuyg1sdOY",
-   "views": 960,
+   "views": 959,
    "estimatedMinutesWatched": 149,
    "averageViewDuration": 17,
-   "averageViewPercentage": 60.88,
+   "averageViewPercentage": 60.9,
    "subscribersGained": 0,
    "likes": 15,
    "shares": 0,
@@ -51,46 +51,31 @@
    "privacy": "public",
    "published": "2026-12-13T00:00:39Z",
    "duration": "PT29S",
-   "total_views": 960
+   "total_views": 961
   },
   {
    "video": "xgkQ0vC0s8o",
-   "views": 813,
-   "estimatedMinutesWatched": 105,
+   "views": 854,
+   "estimatedMinutesWatched": 109,
    "averageViewDuration": 16,
-   "averageViewPercentage": 60.699999999999996,
+   "averageViewPercentage": 60.6,
    "subscribersGained": 3,
-   "likes": 25,
+   "likes": 26,
    "shares": 0,
    "title": "A Jupiter-Sized Planet Just Vanished #shorts",
    "privacy": "public",
    "published": "2026-12-14T13:00:28Z",
    "duration": "PT28S",
-   "total_views": 852
-  },
-  {
-   "video": "9wzqcs6ynWo",
-   "views": 756,
-   "estimatedMinutesWatched": 133,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 74.06,
-   "subscribersGained": 2,
-   "likes": 18,
-   "shares": 0,
-   "title": "Two Black Holes, One Cosmic Lens #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T12:00:10Z",
-   "duration": "PT28S",
-   "total_views": 776
+   "total_views": 858
   },
   {
    "video": "pwINA-ugrLw",
-   "views": 562,
-   "estimatedMinutesWatched": 37,
+   "views": 849,
+   "estimatedMinutesWatched": 56,
    "averageViewDuration": 13,
-   "averageViewPercentage": 47.34,
+   "averageViewPercentage": 47.71,
    "subscribersGained": 1,
-   "likes": 13,
+   "likes": 19,
    "shares": 0,
    "title": "One Brick Every Four Seconds #shorts",
    "privacy": "public",
@@ -99,8 +84,23 @@
    "total_views": 853
   },
   {
+   "video": "9wzqcs6ynWo",
+   "views": 775,
+   "estimatedMinutesWatched": 137,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 73.64,
+   "subscribersGained": 2,
+   "likes": 20,
+   "shares": 0,
+   "title": "Two Black Holes, One Cosmic Lens #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T12:00:10Z",
+   "duration": "PT28S",
+   "total_views": 776
+  },
+  {
    "video": "M0D0K0DNgEI",
-   "views": 479,
+   "views": 480,
    "estimatedMinutesWatched": 64,
    "averageViewDuration": 15,
    "averageViewPercentage": 54.33,
@@ -145,8 +145,8 @@
   },
   {
    "video": "amukTVGH13U",
-   "views": 289,
-   "estimatedMinutesWatched": 23,
+   "views": 288,
+   "estimatedMinutesWatched": 22,
    "averageViewDuration": 11,
    "averageViewPercentage": 42.97,
    "subscribersGained": 1,
@@ -160,18 +160,18 @@
   },
   {
    "video": "Zp-MD2z4p2M",
-   "views": 225,
-   "estimatedMinutesWatched": 33,
+   "views": 271,
+   "estimatedMinutesWatched": 40,
    "averageViewDuration": 18,
-   "averageViewPercentage": 68.17,
+   "averageViewPercentage": 67.61,
    "subscribersGained": 0,
-   "likes": 4,
+   "likes": 5,
    "shares": 0,
    "title": "Eight Days Around Its Star #shorts",
    "privacy": "public",
    "published": "2026-12-14T15:00:21Z",
    "duration": "PT27S",
-   "total_views": 271
+   "total_views": 273
   },
   {
    "video": "Ej806rWva4w",
@@ -189,6 +189,51 @@
    "total_views": 202
   },
   {
+   "video": "ryCSomXu5L0",
+   "views": 174,
+   "estimatedMinutesWatched": 53,
+   "averageViewDuration": 57,
+   "averageViewPercentage": 211.35000000000002,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "The Asteroid That Sheds Dust #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T14:00:40Z",
+   "duration": "PT27S",
+   "total_views": 176
+  },
+  {
+   "video": "l6vPIQmUZd0",
+   "views": 167,
+   "estimatedMinutesWatched": 18,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 66.56,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "What If the Moon Were Not Tilted? #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T18:00:28Z",
+   "duration": "PT23S",
+   "total_views": 164
+  },
+  {
+   "video": "cLPMasarqF4",
+   "views": 161,
+   "estimatedMinutesWatched": 49,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 151.06,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "You Won't See 150 Meteors an Hour #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T12:00:23Z",
+   "duration": "PT26S",
+   "total_views": 161
+  },
+  {
    "video": "UIcqJVk1Xgc",
    "views": 117,
    "estimatedMinutesWatched": 9,
@@ -204,26 +249,26 @@
    "total_views": 117
   },
   {
-   "video": "l6vPIQmUZd0",
-   "views": 114,
-   "estimatedMinutesWatched": 13,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 70.61,
+   "video": "Y6ktMOp3hO8",
+   "views": 104,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 34.88,
    "subscribersGained": 0,
-   "likes": 1,
+   "likes": 2,
    "shares": 0,
-   "title": "What If the Moon Were Not Tilted? #shorts",
+   "title": "Nobody Can Steer a Balloon House #shorts",
    "privacy": "public",
-   "published": "2026-12-14T18:00:28Z",
-   "duration": "PT23S",
-   "total_views": 164
+   "published": "2026-12-16T03:00:31Z",
+   "duration": "PT24S",
+   "total_views": 124
   },
   {
    "video": "WMkNP-5hUQg",
-   "views": 42,
-   "estimatedMinutesWatched": 35,
-   "averageViewDuration": 80,
-   "averageViewPercentage": 15.410000000000002,
+   "views": 55,
+   "estimatedMinutesWatched": 43,
+   "averageViewDuration": 91,
+   "averageViewPercentage": 17.62,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -234,11 +279,26 @@
    "total_views": 55
   },
   {
-   "video": "B1gFYpyOUgA",
-   "views": 28,
+   "video": "m2ciyrkIkks",
+   "views": 53,
    "estimatedMinutesWatched": 3,
-   "averageViewDuration": 39,
-   "averageViewPercentage": 7.249999999999999,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 37.11,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Ten Times More Balloons Than His Record #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T01:00:23Z",
+   "duration": "PT27S",
+   "total_views": 54
+  },
+  {
+   "video": "B1gFYpyOUgA",
+   "views": 43,
+   "estimatedMinutesWatched": 26,
+   "averageViewDuration": 129,
+   "averageViewPercentage": 23.72,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -247,6 +307,36 @@
    "published": "2026-12-13T18:00:18Z",
    "duration": "PT9M5S",
    "total_views": 47
+  },
+  {
+   "video": "Mg9sBaSNY1s",
+   "views": 27,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 47.87,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Six Hundred Balloons Lifted a House #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T21:00:20Z",
+   "duration": "PT26S",
+   "total_views": 25
+  },
+  {
+   "video": "jVoFy0MFOOs",
+   "views": 26,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 64.47,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Coast to Coast in Two Minutes #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T19:00:12Z",
+   "duration": "PT26S",
+   "total_views": 29
   },
   {
    "video": "As81ueX4ORo",
@@ -286,14 +376,19 @@
    "averageViewPercentage": 187.86,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0
+   "shares": 0,
+   "title": "Robot With Legs and Wheels Delivers Packages #shorts",
+   "privacy": "public",
+   "published": "2026-12-10T13:00:02Z",
+   "duration": "PT27S",
+   "total_views": 8
   },
   {
    "video": "HLP3yFfF5BA",
-   "views": 6,
+   "views": 7,
    "estimatedMinutesWatched": 11,
-   "averageViewDuration": 118,
-   "averageViewPercentage": 21.08,
+   "averageViewDuration": 102,
+   "averageViewPercentage": 18.24,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -301,7 +396,7 @@
    "privacy": "public",
    "published": "2026-12-14T16:00:28Z",
    "duration": "PT9M22S",
-   "total_views": 8
+   "total_views": 9
   },
   {
    "video": "PoRJVX4EYMk",
@@ -394,12 +489,124 @@
    "total_views": 0
   },
   {
+   "video": "oBDJEhJ2R-8",
+   "title": "No, They Did Not Find Alien Life #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T03:00:20Z",
+   "duration": "PT29S",
+   "total_views": 998
+  },
+  {
+   "video": "3ViCzBGnVgY",
+   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
+   "privacy": "public",
+   "published": "2026-12-18T00:00:26Z",
+   "duration": "PT9M42S",
+   "total_views": 1
+  },
+  {
+   "video": "Ba6KIVTRvzc",
+   "title": "Twenty Milligrams Held The Clue #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T23:00:36Z",
+   "duration": "PT27S",
+   "total_views": 9
+  },
+  {
+   "video": "CCGLK35m7OM",
+   "title": "Asteroid Dust Holds A Piece Of Life's Recipe #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T20:00:33Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "UMYfQ4Pm9s4",
+   "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
+   "privacy": "public",
+   "published": "2026-12-17T18:00:25Z",
+   "duration": "PT9M40S",
+   "total_views": 1
+  },
+  {
+   "video": "vSTQmoEcVO4",
+   "title": "OpenAI Posted Twelve Math Papers At Once #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T17:00:24Z",
+   "duration": "PT29S",
+   "total_views": 2
+  },
+  {
+   "video": "4yEc-Vm2JzA",
+   "title": "A Proof Nobody Can Read #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T15:00:49Z",
+   "duration": "PT28S",
+   "total_views": 3
+  },
+  {
+   "video": "XnBoGTlm3KM",
+   "title": "AI Says It Solved Math's Biggest Puzzle #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T12:00:12Z",
+   "duration": "PT29S",
+   "total_views": 14
+  },
+  {
+   "video": "14TsVV4CbZE",
+   "title": "NASA Wants A Nuclear Reactor On The Moon #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T10:51:47Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "QgeXlSQSSgg",
+   "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
+   "privacy": "private",
+   "published": "2026-12-17T10:51:34Z",
+   "duration": "PT9M",
+   "total_views": 0
+  },
+  {
+   "video": "HQgmJtHSalo",
+   "title": "This Light Left Around The Year 526 #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T09:55:59Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "5TnnY0nj6eo",
+   "title": "A Moon Eleven Times Wider Than Ours #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T09:55:57Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "lDM6i5wqmZc",
+   "title": "Three Moons Around A Newborn Giant? #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T09:55:55Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "F-2rAUvBJBQ",
+   "title": "Webb May Have Found the First Moons Beyond Our Solar System",
+   "privacy": "private",
+   "published": "2026-12-17T09:55:44Z",
+   "duration": "PT9M13S",
+   "total_views": 0
+  },
+  {
    "video": "tthahko_1ns",
    "title": "Why It Took Nine Flybys To Reach Mercury #shorts",
    "privacy": "public",
    "published": "2026-12-17T02:00:33Z",
    "duration": "PT24S",
-   "total_views": 4
+   "total_views": 10
   },
   {
    "video": "T1_i3DWXMDM",
@@ -415,7 +622,7 @@
    "privacy": "public",
    "published": "2026-12-16T22:00:16Z",
    "duration": "PT28S",
-   "total_views": 10
+   "total_views": 13
   },
   {
    "video": "3T9BODp_yJU",
@@ -447,39 +654,7 @@
    "privacy": "public",
    "published": "2026-12-16T15:00:21Z",
    "duration": "PT9M37S",
-   "total_views": 0
-  },
-  {
-   "video": "oBDJEhJ2R-8",
-   "title": "No, They Did Not Find Alien Life #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T14:56:42Z",
-   "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "Ba6KIVTRvzc",
-   "title": "Twenty Milligrams Held The Clue #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T14:56:40Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "CCGLK35m7OM",
-   "title": "Asteroid Dust Holds A Piece Of Life's Recipe #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T14:56:38Z",
-   "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "3ViCzBGnVgY",
-   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
-   "privacy": "private",
-   "published": "2026-12-16T14:56:26Z",
-   "duration": "PT9M42S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "Gjkmi7O2wX0",
@@ -487,55 +662,7 @@
    "privacy": "public",
    "published": "2026-12-16T13:00:38Z",
    "duration": "PT24S",
-   "total_views": 1
-  },
-  {
-   "video": "vSTQmoEcVO4",
-   "title": "OpenAI Posted Twelve Math Papers At Once #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T09:57:35Z",
-   "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "4yEc-Vm2JzA",
-   "title": "A Proof Nobody Can Read #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T09:57:33Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "XnBoGTlm3KM",
-   "title": "AI Says It Solved Math's Biggest Puzzle #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T09:57:31Z",
-   "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "UMYfQ4Pm9s4",
-   "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
-   "privacy": "private",
-   "published": "2026-12-16T09:57:21Z",
-   "duration": "PT9M40S",
-   "total_views": 0
-  },
-  {
-   "video": "Y6ktMOp3hO8",
-   "title": "Nobody Can Steer a Balloon House #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T03:00:31Z",
-   "duration": "PT24S",
-   "total_views": 124
-  },
-  {
-   "video": "m2ciyrkIkks",
-   "title": "Ten Times More Balloons Than His Record #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T01:00:23Z",
-   "duration": "PT27S",
-   "total_views": 54
+   "total_views": 2
   },
   {
    "video": "v2aUvZKjEwY",
@@ -543,23 +670,7 @@
    "privacy": "public",
    "published": "2026-12-15T23:00:30Z",
    "duration": "PT8M44S",
-   "total_views": 0
-  },
-  {
-   "video": "Mg9sBaSNY1s",
-   "title": "Six Hundred Balloons Lifted a House #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T21:00:20Z",
-   "duration": "PT26S",
-   "total_views": 25
-  },
-  {
-   "video": "jVoFy0MFOOs",
-   "title": "Coast to Coast in Two Minutes #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T19:00:12Z",
-   "duration": "PT26S",
-   "total_views": 29
+   "total_views": 2
   },
   {
    "video": "_E1u0caxkHw",
@@ -568,22 +679,6 @@
    "published": "2026-12-15T17:00:17Z",
    "duration": "PT8M47S",
    "total_views": 0
-  },
-  {
-   "video": "ryCSomXu5L0",
-   "title": "The Asteroid That Sheds Dust #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T14:00:40Z",
-   "duration": "PT27S",
-   "total_views": 176
-  },
-  {
-   "video": "cLPMasarqF4",
-   "title": "You Won't See 150 Meteors an Hour #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T12:00:23Z",
-   "duration": "PT26S",
-   "total_views": 161
   },
   {
    "video": "bBTB26GLOV8",
