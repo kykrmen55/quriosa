@@ -1,6 +1,6 @@
 {
  "id": "009-gta6-hidden-mechanics-myth-or-fact",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Dec 2026: 'things GTA 6 doesn't tell you' and enterable-building / Focus Mode tips are heavily searched since the Nov 19 launch; guides conflict on details, so a myth-vs-fact check with confidence levels adds own value",
  "title": "9 GTA 6 Hidden Mechanics: Myth or Fact?",
@@ -214,7 +214,18 @@
  "style": "punch",
  "grade": "neutral",
  "outro_text": "TEST IT IN-GAME",
- "next_videos": [],
+ "next_videos": [
+  {
+   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
+   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+   "video_id": "VUVrCkYHX7o"
+  },
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  }
+ ],
  "thumbnail": {
   "image": "",
   "headline": "MYTH OR FACT?",

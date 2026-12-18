@@ -1,7 +1,7 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **pá 18. 12. 23:00** – Where Is GTA 6 Online? What We Actually Know
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **so 19. 12. 18:00** – GTA 6 Fastest Cars: Why Every Ranking Disagrees
+Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -41,3 +41,11 @@ Připravených scénářů ve frontě: **2**
 | pá 18. 12. 19:00 | Short | GTA 6 Sales Per Second, Estimated | https://youtu.be/jgEUqhN9Dok |
 | pá 18. 12. 21:00 | Short | GTA 6 Online Has No Release Date | https://youtu.be/syUNfQcFxH8 |
 | pá 18. 12. 23:00 | Video | Where Is GTA 6 Online? What We Actually Know | https://youtu.be/FPH8lvdyB-o |
+| so 19. 12. 13:00 | Short | There Is No MPH in GTA 6 | https://youtu.be/Ka-AoZvZSIA |
+| so 19. 12. 15:00 | Short | The Fastest Car Has Two Versions | https://youtu.be/8JCv8PkfSUM |
+| so 19. 12. 18:00 | Video | GTA 6 Fastest Cars: Why Every Ranking Disagrees | https://youtu.be/hxkdnWshm9E |
+| so 19. 12. 20:00 | Short | Fastest Bike? It Depends | https://youtu.be/CZ_jMFEX1Ys |
+| so 19. 12. 22:00 | Short | Dark Blue Buildings Open in GTA 6 | https://youtu.be/DnGECJNvnpg |
+| ne 20. 12. 00:00 | Video | 9 GTA 6 Hidden Mechanics: Myth or Fact? | https://youtu.be/d7u41ltzu50 |
+| ne 20. 12. 02:00 | Short | One GTA 6 Door Calls the Police | https://youtu.be/1PCD-Z7pkPE |
+| ne 20. 12. 04:00 | Short | Never Pay to Flip Your GTA 6 Car | https://youtu.be/Y1IVKx3ATFo |

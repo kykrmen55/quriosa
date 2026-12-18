@@ -5,15 +5,15 @@
   "viewCount": "10061",
   "subscriberCount": "7",
   "hiddenSubscriberCount": false,
-  "videoCount": "33"
+  "videoCount": "36"
  },
  "videos": [
   {
    "video": "uT_Q9hn-mvo",
-   "views": 1246,
-   "estimatedMinutesWatched": 186,
+   "views": 1281,
+   "estimatedMinutesWatched": 191,
    "averageViewDuration": 15,
-   "averageViewPercentage": 57.22999999999999,
+   "averageViewPercentage": 57.10000000000001,
    "subscribersGained": 1,
    "likes": 16,
    "shares": 0,
@@ -21,7 +21,7 @@
    "privacy": "public",
    "published": "2026-12-16T01:00:15Z",
    "duration": "PT27S",
-   "total_views": 1280
+   "total_views": 1279
   },
   {
    "video": "dJOKHb9QG5A",
@@ -54,13 +54,28 @@
    "total_views": 636
   },
   {
-   "video": "h7puvstskKI",
-   "views": 251,
-   "estimatedMinutesWatched": 28,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 55.25,
+   "video": "_W03gY1uFJE",
+   "views": 510,
+   "estimatedMinutesWatched": 71,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 64.86,
    "subscribersGained": 0,
-   "likes": 2,
+   "likes": 6,
+   "shares": 0,
+   "title": "Xbox Banned Players For an Achievement #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T16:00:12Z",
+   "duration": "PT26S",
+   "total_views": 621
+  },
+  {
+   "video": "h7puvstskKI",
+   "views": 510,
+   "estimatedMinutesWatched": 59,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 51.22,
+   "subscribersGained": 0,
+   "likes": 8,
    "shares": 0,
    "title": "The Police Keep a File On You #shorts",
    "privacy": "public",
@@ -69,11 +84,56 @@
    "total_views": 550
   },
   {
+   "video": "y_0_ctWoSnQ",
+   "views": 412,
+   "estimatedMinutesWatched": 66,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 56.60000000000001,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "GTA 6 Critics Say 99, Users Say 6 #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T13:00:31Z",
+   "duration": "PT27S",
+   "total_views": 1052
+  },
+  {
+   "video": "RnW_o4nnlEA",
+   "views": 401,
+   "estimatedMinutesWatched": 36,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 49.71,
+   "subscribersGained": 1,
+   "likes": 7,
+   "shares": 0,
+   "title": "Leonida Is Tiny Compared To Florida #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T22:00:27Z",
+   "duration": "PT24S",
+   "total_views": 446
+  },
+  {
+   "video": "A7dFJYFIKZs",
+   "views": 299,
+   "estimatedMinutesWatched": 32,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 65.42,
+   "subscribersGained": 0,
+   "likes": 3,
+   "shares": 0,
+   "title": "Why Red Stars Are A Trap #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T14:00:07Z",
+   "duration": "PT20S",
+   "total_views": 307
+  },
+  {
    "video": "XW5otf2zu78",
-   "views": 248,
-   "estimatedMinutesWatched": 22,
+   "views": 258,
+   "estimatedMinutesWatched": 24,
    "averageViewDuration": 14,
-   "averageViewPercentage": 74.15,
+   "averageViewPercentage": 74.72,
    "subscribersGained": 0,
    "likes": 3,
    "shares": 0,
@@ -82,21 +142,6 @@
    "published": "2026-12-15T19:00:32Z",
    "duration": "PT19S",
    "total_views": 259
-  },
-  {
-   "video": "A7dFJYFIKZs",
-   "views": 223,
-   "estimatedMinutesWatched": 24,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 67.1,
-   "subscribersGained": 0,
-   "likes": 2,
-   "shares": 0,
-   "title": "Why Red Stars Are A Trap #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T14:00:07Z",
-   "duration": "PT20S",
-   "total_views": 308
   },
   {
    "video": "DcGw3ck_dVk",
@@ -129,6 +174,36 @@
    "total_views": 133
   },
   {
+   "video": "EHNMM__shLw",
+   "views": 86,
+   "estimatedMinutesWatched": 10,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 53.78000000000001,
+   "subscribersGained": 1,
+   "likes": 1,
+   "shares": 0,
+   "title": "GTA 6 Online: Fact vs Report #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:07Z",
+   "duration": "PT25S",
+   "total_views": 187
+  },
+  {
+   "video": "HA0V7J8-9KU",
+   "views": 64,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 48.25,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Rockstar Put A Mountain In Florida #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T00:00:10Z",
+   "duration": "PT25S",
+   "total_views": 233
+  },
+  {
    "video": "KLrOFQLUEFk",
    "views": 26,
    "estimatedMinutesWatched": 2,
@@ -144,6 +219,21 @@
    "total_views": 26
   },
   {
+   "video": "KoLiS3LQlU4",
+   "views": 17,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 98.69,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Grassrivers Is Really The Everglades #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T02:00:33Z",
+   "duration": "PT21S",
+   "total_views": 27
+  },
+  {
    "video": "XjVjJQCjwtM",
    "views": 11,
    "estimatedMinutesWatched": 24,
@@ -157,6 +247,21 @@
    "published": "2026-12-14T00:00:21Z",
    "duration": "PT8M49S",
    "total_views": 11
+  },
+  {
+   "video": "_SaLco7hEJ4",
+   "views": 9,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 36.86,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "No GTA 6 PC Download Is Real #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T03:00:22Z",
+   "duration": "PT28S",
+   "total_views": 10
   },
   {
    "video": "w357OUKYObA",
@@ -175,10 +280,10 @@
   },
   {
    "video": "K1s7NJhE5AU",
-   "views": 5,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 1.83,
+   "views": 8,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 84,
+   "averageViewPercentage": 17.26,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -186,22 +291,22 @@
    "privacy": "public",
    "published": "2026-12-15T17:00:31Z",
    "duration": "PT8M8S",
-   "total_views": 8
+   "total_views": 9
   },
   {
-   "video": "_SaLco7hEJ4",
+   "video": "cpnGQo8cVvU",
    "views": 4,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 5,
-   "averageViewPercentage": 20.1,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 0.8699999999999999,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "No GTA 6 PC Download Is Real #shorts",
+   "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
    "privacy": "public",
-   "published": "2026-12-16T03:00:22Z",
-   "duration": "PT28S",
-   "total_views": 10
+   "published": "2026-12-15T23:00:02Z",
+   "duration": "PT8M59S",
+   "total_views": 6
   },
   {
    "video": "MJu3RVqQxJk",
@@ -264,12 +369,36 @@
    "total_views": 0
   },
   {
+   "video": "FPH8lvdyB-o",
+   "title": "Where Is GTA 6 Online? What We Actually Know",
+   "privacy": "public",
+   "published": "2026-12-18T22:00:01Z",
+   "duration": "PT8M39S",
+   "total_views": 0
+  },
+  {
+   "video": "syUNfQcFxH8",
+   "title": "GTA 6 Online Has No Release Date #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:15Z",
+   "duration": "PT27S",
+   "total_views": 185
+  },
+  {
+   "video": "jgEUqhN9Dok",
+   "title": "GTA 6 Sales Per Second, Estimated #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T18:00:00Z",
+   "duration": "PT28S",
+   "total_views": 151
+  },
+  {
    "video": "ZXQkYKWDGh0",
    "title": "GTA 6 Won 8 Game Awards: What the Numbers Really Mean",
    "privacy": "public",
    "published": "2026-12-18T16:00:03Z",
    "duration": "PT8M44S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "QnffNzhla5I",
@@ -277,7 +406,7 @@
    "privacy": "public",
    "published": "2026-12-18T15:00:15Z",
    "duration": "PT28S",
-   "total_views": 64
+   "total_views": 175
   },
   {
    "video": "qAuLdfimgXw",
@@ -285,7 +414,7 @@
    "privacy": "public",
    "published": "2026-12-18T13:00:02Z",
    "duration": "PT28S",
-   "total_views": 281
+   "total_views": 473
   },
   {
    "video": "mrSpOKWEYmg",
@@ -293,7 +422,7 @@
    "privacy": "public",
    "published": "2026-12-18T03:00:09Z",
    "duration": "PT24S",
-   "total_views": 658
+   "total_views": 680
   },
   {
    "video": "oSvIwGoGn7c",
@@ -301,7 +430,7 @@
    "privacy": "public",
    "published": "2026-12-18T00:00:28Z",
    "duration": "PT8M51S",
-   "total_views": 2
+   "total_views": 6
   },
   {
    "video": "MGWm8gMBbwY",
@@ -309,7 +438,7 @@
    "privacy": "public",
    "published": "2026-12-17T23:00:38Z",
    "duration": "PT27S",
-   "total_views": 712
+   "total_views": 713
   },
   {
    "video": "QEhuFZ3HlTQ",
@@ -317,7 +446,7 @@
    "privacy": "public",
    "published": "2026-12-17T20:00:28Z",
    "duration": "PT26S",
-   "total_views": 30
+   "total_views": 43
   },
   {
    "video": "VUVrCkYHX7o",
@@ -325,7 +454,7 @@
    "privacy": "public",
    "published": "2026-12-17T18:00:25Z",
    "duration": "PT8M39S",
-   "total_views": 17
+   "total_views": 18
   },
   {
    "video": "30LBVMTh8Sc",
@@ -333,7 +462,7 @@
    "privacy": "public",
    "published": "2026-12-17T17:00:09Z",
    "duration": "PT27S",
-   "total_views": 199
+   "total_views": 210
   },
   {
    "video": "Wcso95lXZPA",
@@ -341,23 +470,7 @@
    "privacy": "public",
    "published": "2026-12-17T15:00:37Z",
    "duration": "PT27S",
-   "total_views": 807
-  },
-  {
-   "video": "syUNfQcFxH8",
-   "title": "GTA 6 Online Has No Release Date #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T12:21:17Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "FPH8lvdyB-o",
-   "title": "Where Is GTA 6 Online? What We Actually Know",
-   "privacy": "private",
-   "published": "2026-12-17T12:20:45Z",
-   "duration": "PT8M39S",
-   "total_views": 0
+   "total_views": 844
   },
   {
    "video": "txO21k7A9-o",
@@ -365,39 +478,7 @@
    "privacy": "public",
    "published": "2026-12-17T12:00:12Z",
    "duration": "PT27S",
-   "total_views": 742
-  },
-  {
-   "video": "jgEUqhN9Dok",
-   "title": "GTA 6 Sales Per Second, Estimated #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T11:21:43Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "KoLiS3LQlU4",
-   "title": "Grassrivers Is Really The Everglades #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T02:00:33Z",
-   "duration": "PT21S",
-   "total_views": 27
-  },
-  {
-   "video": "HA0V7J8-9KU",
-   "title": "Rockstar Put A Mountain In Florida #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T00:00:10Z",
-   "duration": "PT25S",
-   "total_views": 234
-  },
-  {
-   "video": "RnW_o4nnlEA",
-   "title": "Leonida Is Tiny Compared To Florida #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T22:00:27Z",
-   "duration": "PT24S",
-   "total_views": 446
+   "total_views": 825
   },
   {
    "video": "SxmdEt6LoDQ",
@@ -408,44 +489,12 @@
    "total_views": 1
   },
   {
-   "video": "EHNMM__shLw",
-   "title": "GTA 6 Online: Fact vs Report #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T18:00:07Z",
-   "duration": "PT25S",
-   "total_views": 175
-  },
-  {
-   "video": "_W03gY1uFJE",
-   "title": "Xbox Banned Players For an Achievement #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T16:00:12Z",
-   "duration": "PT26S",
-   "total_views": 608
-  },
-  {
    "video": "n1P4j6qZiXM",
    "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
    "privacy": "public",
    "published": "2026-12-16T15:00:17Z",
    "duration": "PT8M56S",
    "total_views": 9
-  },
-  {
-   "video": "y_0_ctWoSnQ",
-   "title": "GTA 6 Critics Say 99, Users Say 6 #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T13:00:31Z",
-   "duration": "PT27S",
-   "total_views": 1050
-  },
-  {
-   "video": "cpnGQo8cVvU",
-   "title": "GTA 6 on PC? What's Confirmed vs Fake Downloads",
-   "privacy": "public",
-   "published": "2026-12-15T23:00:02Z",
-   "duration": "PT8M59S",
-   "total_views": 6
   }
  ]
 }
