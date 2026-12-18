@@ -22,8 +22,26 @@ def dur(p):
                                           "-of", "csv=p=0", str(p)]).decode().strip())
 
 
+def _drop_curated_transformers():
+    """spaCy loads every installed entry point; spacy-curated-transformers imports a torch build whose
+    torch.jit.script is broken on the runner -> Kokoro's English G2P crashes. We don't need it: remove it."""
+    import importlib.metadata as md
+    bad = []
+    for p in ("spacy-curated-transformers", "curated-transformers"):
+        try:
+            md.distribution(p)
+            bad.append(p)
+        except md.PackageNotFoundError:
+            pass
+    if bad:
+        subprocess.run([sys.executable, "-m", "pip", "uninstall", "-y", "-q", *bad], check=False)
+        print("removed", bad, flush=True)
+
+
 def kokoro(text, out_mp3, voice=VOICE, speed=SPEED):
     import soundfile as sf
+    if "kokoro" not in sys.modules:
+        _drop_curated_transformers()
     from kokoro import KPipeline
     lang = voice[0]
     if lang not in _P:

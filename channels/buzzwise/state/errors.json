@@ -402,7 +402,8 @@
    "AttributeError: module 'torch.jit' has no attribute 'script'. Did you mean: '_script'?"
   ],
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 351, in produce\n    run(\"engine/tts.py\", name)\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 58, in run\n    raise RuntimeError(f\"{args[0]} {'timed out after %d s' % timeout if killed else 'exit %d' % p.returncode}\")\nRuntimeError: engine/tts.py exit 1\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "tts.py: před načtením Kokoro odinstaluje rozbitý spacy-curated-transformers/curated-transformers (padal na torch.jit.script)"
  },
  {
   "time": "2026-12-18T08:47:21Z",
@@ -493,7 +494,8 @@
    "AttributeError: module 'torch.jit' has no attribute 'script'. Did you mean: '_script'?"
   ],
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 351, in produce\n    run(\"engine/tts.py\", name)\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 58, in run\n    raise RuntimeError(f\"{args[0]} {'timed out after %d s' % timeout if killed else 'exit %d' % p.returncode}\")\nRuntimeError: engine/tts.py exit 1\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "tts.py: před načtením Kokoro odinstaluje rozbitý spacy-curated-transformers/curated-transformers (padal na torch.jit.script)"
  },
  {
   "time": "2026-12-18T14:51:58Z",
@@ -584,7 +586,8 @@
    "AttributeError: module 'torch.jit' has no attribute 'script'. Did you mean: '_script'?"
   ],
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 351, in produce\n    run(\"engine/tts.py\", name)\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 58, in run\n    raise RuntimeError(f\"{args[0]} {'timed out after %d s' % timeout if killed else 'exit %d' % p.returncode}\")\nRuntimeError: engine/tts.py exit 1\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "tts.py: před načtením Kokoro odinstaluje rozbitý spacy-curated-transformers/curated-transformers (padal na torch.jit.script)"
  },
  {
   "time": "2026-12-18T14:52:04Z",
@@ -675,6 +678,7 @@
    "AttributeError: module 'torch.jit' has no attribute 'script'. Did you mean: '_script'?"
   ],
   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 351, in produce\n    run(\"engine/tts.py\", name)\n  File \"/home/runner/work/quriosa/quriosa/engine/produce.py\", line 58, in run\n    raise RuntimeError(f\"{args[0]} {'timed out after %d s' % timeout if killed else 'exit %d' % p.returncode}\")\nRuntimeError: engine/tts.py exit 1\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "tts.py: před načtením Kokoro odinstaluje rozbitý spacy-curated-transformers/curated-transformers (padal na torch.jit.script)"
  }
 ]
