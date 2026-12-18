@@ -1,6 +1,6 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **čt 17. 12. 19:00** – Every GTA 6 Patch So Far: What Rockstar Actually Fixed
+Další video vyjde: **pá 18. 12. 17:00** – GTA 6 Won 8 Game Awards: What the Numbers Really Mean
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
