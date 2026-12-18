@@ -1,6 +1,6 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **pá 18. 12. 17:00** – GTA 6 Won 8 Game Awards: What the Numbers Really Mean
+Další video vyjde: **pá 18. 12. 23:00** – Where Is GTA 6 Online? What We Actually Know
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
