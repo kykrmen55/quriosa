@@ -1,19 +1,19 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "days": 28,
  "channel": {
-  "viewCount": "12581",
-  "subscriberCount": "12",
+  "viewCount": "12671",
+  "subscriberCount": "13",
   "hiddenSubscriberCount": false,
-  "videoCount": "56"
+  "videoCount": "64"
  },
  "videos": [
   {
    "video": "u5NeCjJtCXI",
-   "views": 1478,
-   "estimatedMinutesWatched": 308,
+   "views": 1479,
+   "estimatedMinutesWatched": 310,
    "averageViewDuration": 22,
-   "averageViewPercentage": 102.36000000000001,
+   "averageViewPercentage": 102.32999999999998,
    "subscribersGained": 0,
    "likes": 7,
    "shares": 0,
@@ -21,7 +21,7 @@
    "privacy": "public",
    "published": "2026-12-13T20:00:39Z",
    "duration": "PT22S",
-   "total_views": 1490
+   "total_views": 1493
   },
   {
    "video": "_srqfGJs84I",
@@ -36,7 +36,7 @@
    "privacy": "public",
    "published": "2026-12-09T11:00:36Z",
    "duration": "PT39S",
-   "total_views": 1409
+   "total_views": 1410
   },
   {
    "video": "O9qx0-cp_cE",
@@ -70,7 +70,7 @@
   },
   {
    "video": "hM3qrDdJ9PA",
-   "views": 1002,
+   "views": 997,
    "estimatedMinutesWatched": 110,
    "averageViewDuration": 13,
    "averageViewPercentage": 51.61,
@@ -85,10 +85,10 @@
   },
   {
    "video": "7U3FrHte9Tc",
-   "views": 963,
+   "views": 965,
    "estimatedMinutesWatched": 107,
    "averageViewDuration": 14,
-   "averageViewPercentage": 58.57,
+   "averageViewPercentage": 58.489999999999995,
    "subscribersGained": 1,
    "likes": 6,
    "shares": 0,
@@ -114,6 +114,21 @@
    "total_views": 709
   },
   {
+   "video": "wfiGfz6rBB4",
+   "views": 692,
+   "estimatedMinutesWatched": 70,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 45.73,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "This Ancient Machine Predicted Eclipses #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T23:00:10Z",
+   "duration": "PT27S",
+   "total_views": 694
+  },
+  {
    "video": "lozmCEPc1Fc",
    "views": 682,
    "estimatedMinutesWatched": 124,
@@ -127,21 +142,6 @@
    "published": "2026-12-09T00:00:20Z",
    "duration": "PT40S",
    "total_views": 682
-  },
-  {
-   "video": "wfiGfz6rBB4",
-   "views": 671,
-   "estimatedMinutesWatched": 68,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 45.39,
-   "subscribersGained": 0,
-   "likes": 3,
-   "shares": 0,
-   "title": "This Ancient Machine Predicted Eclipses #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T23:00:10Z",
-   "duration": "PT27S",
-   "total_views": 692
   },
   {
    "video": "3fcuBH7sFvY",
@@ -160,7 +160,7 @@
   },
   {
    "video": "hPBcMT5wR1c",
-   "views": 507,
+   "views": 505,
    "estimatedMinutesWatched": 101,
    "averageViewDuration": 22,
    "averageViewPercentage": 90.74,
@@ -175,8 +175,8 @@
   },
   {
    "video": "4rUG_OwKAmQ",
-   "views": 458,
-   "estimatedMinutesWatched": 57,
+   "views": 452,
+   "estimatedMinutesWatched": 56,
    "averageViewDuration": 15,
    "averageViewPercentage": 62.68,
    "subscribersGained": 0,
@@ -216,16 +216,16 @@
    "privacy": "public",
    "published": "2026-12-11T00:00:28Z",
    "duration": "PT24S",
-   "total_views": 275
+   "total_views": 276
   },
   {
    "video": "peO1AXWcuT4",
-   "views": 159,
+   "views": 162,
    "estimatedMinutesWatched": 27,
    "averageViewDuration": 20,
-   "averageViewPercentage": 74.3,
+   "averageViewPercentage": 73.48,
    "subscribersGained": 0,
-   "likes": 4,
+   "likes": 5,
    "shares": 1,
    "title": "Sixty Stars Every Second #shorts",
    "privacy": "public",
@@ -235,7 +235,7 @@
   },
   {
    "video": "pEBowLZ8pnM",
-   "views": 144,
+   "views": 145,
    "estimatedMinutesWatched": 16,
    "averageViewDuration": 18,
    "averageViewPercentage": 66.27,
@@ -246,7 +246,7 @@
    "privacy": "public",
    "published": "2026-12-14T20:00:09Z",
    "duration": "PT28S",
-   "total_views": 143
+   "total_views": 144
   },
   {
    "video": "T2wLjshQMig",
@@ -264,11 +264,26 @@
    "total_views": 120
   },
   {
+   "video": "BgSCTpPJN8M",
+   "views": 97,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 56.76,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "All Gold Ever Mined Fits One Cube #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T21:00:11Z",
+   "duration": "PT23S",
+   "total_views": 96
+  },
+  {
    "video": "79w-97Pc4x8",
-   "views": 80,
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 59.84,
+   "views": 88,
+   "estimatedMinutesWatched": 10,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 60.53000000000001,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 0,
@@ -276,11 +291,11 @@
    "privacy": "public",
    "published": "2026-12-14T18:00:19Z",
    "duration": "PT25S",
-   "total_views": 88
+   "total_views": 89
   },
   {
    "video": "w7QbOZwYtxw",
-   "views": 73,
+   "views": 74,
    "estimatedMinutesWatched": 11,
    "averageViewDuration": 19,
    "averageViewPercentage": 78.86,
@@ -295,7 +310,7 @@
   },
   {
    "video": "VV1emOmbd3k",
-   "views": 68,
+   "views": 69,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 11,
    "averageViewPercentage": 43.34,
@@ -307,6 +322,21 @@
    "published": "2026-12-15T02:00:19Z",
    "duration": "PT26S",
    "total_views": 66
+  },
+  {
+   "video": "e5KBq9VQzQU",
+   "views": 59,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 42.89,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T01:00:01Z",
+   "duration": "PT28S",
+   "total_views": 57
   },
   {
    "video": "HKBsIh9hTio",
@@ -325,18 +355,33 @@
   },
   {
    "video": "F0keFryf1zo",
-   "views": 25,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 59.58,
+   "views": 35,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 63.46000000000001,
    "subscribersGained": 0,
-   "likes": 1,
+   "likes": 2,
    "shares": 0,
    "title": "Twelve Insects Saved a Species #shorts",
    "privacy": "public",
    "published": "2026-12-15T00:00:08Z",
    "duration": "PT26S",
    "total_views": 39
+  },
+  {
+   "video": "MDGKwZ7TSPs",
+   "views": 31,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 58.97,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Gold Was Born in Dead Stars #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T03:00:06Z",
+   "duration": "PT27S",
+   "total_views": 31
   },
   {
    "video": "oSbJQUe5ifs",
@@ -369,6 +414,21 @@
    "total_views": 12
   },
   {
+   "video": "FLhqrc_yMmI",
+   "views": 9,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 14.529999999999998,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Piece of the First Airplane Is on Mars #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T19:00:35Z",
+   "duration": "PT32S",
+   "total_views": 10
+  },
+  {
    "video": "Ut7dVQDi16I",
    "views": 9,
    "estimatedMinutesWatched": 1,
@@ -397,6 +457,21 @@
    "published": "2026-12-10T15:00:12Z",
    "duration": "PT23S",
    "total_views": 9
+  },
+  {
+   "video": "WABwwOcEyU8",
+   "views": 6,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 34.67,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The First Flight Was Shorter Than a 747's Wings #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T12:00:21Z",
+   "duration": "PT30S",
+   "total_views": 7
   },
   {
    "video": "_2L8AOcb788",
@@ -459,6 +534,21 @@
    "total_views": 4
   },
   {
+   "video": "Li7kdpV7stM",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 22.58,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Coin Toss Decided Who Flew First #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T14:00:26Z",
+   "duration": "PT26S",
+   "total_views": 3
+  },
+  {
    "video": "VMtvPvzwagE",
    "views": 2,
    "estimatedMinutesWatched": 2,
@@ -471,7 +561,22 @@
    "privacy": "public",
    "published": "2026-12-11T17:00:35Z",
    "duration": "PT10M1S",
-   "total_views": 7
+   "total_views": 9
+  },
+  {
+   "video": "WRV6w9cR4K8",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "A Planet Just Vanished #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T13:00:31Z",
+   "duration": "PT27S",
+   "total_views": 2
   },
   {
    "video": "h2FC6GHnnPk",
@@ -519,21 +624,6 @@
    "total_views": 1
   },
   {
-   "video": "BgSCTpPJN8M",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 94.13,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "All Gold Ever Mined Fits One Cube #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T21:00:11Z",
-   "duration": "PT23S",
-   "total_views": 96
-  },
-  {
    "video": "VxcHjDQ636Q",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -549,12 +639,140 @@
    "total_views": 1
   },
   {
+   "video": "7qMNGtBVKEY",
+   "title": "Ninety Percent Is Still Buried #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T03:00:05Z",
+   "duration": "PT25S",
+   "total_views": 64
+  },
+  {
+   "video": "sbWGtWYTLy0",
+   "title": "This 11,500-Year-Old Temple Still Has No Explanation",
+   "privacy": "public",
+   "published": "2026-12-18T00:00:02Z",
+   "duration": "PT9M6S",
+   "total_views": 0
+  },
+  {
+   "video": "-Hs-pAsPaWI",
+   "title": "Carved Predators, Eaten Gazelle #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T23:00:38Z",
+   "duration": "PT28S",
+   "total_views": 54
+  },
+  {
+   "video": "nOXJtdRh2M0",
+   "title": "A Temple Older Than Pottery #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T20:00:34Z",
+   "duration": "PT28S",
+   "total_views": 620
+  },
+  {
+   "video": "_HA-qfzXy4s",
+   "title": "This New Telescope Did a Month of Work in 9 Hours",
+   "privacy": "public",
+   "published": "2026-12-17T18:00:08Z",
+   "duration": "PT8M34S",
+   "total_views": 0
+  },
+  {
+   "video": "m_Y1F8lp2mg",
+   "title": "The Telescope That Deletes Stars #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T17:00:22Z",
+   "duration": "PT27S",
+   "total_views": 4
+  },
+  {
+   "video": "YNXt4gWEWbM",
+   "title": "Three Hundred Million Stars, One Photo #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T15:00:44Z",
+   "duration": "PT28S",
+   "total_views": 9
+  },
+  {
+   "video": "L8HNxgxvNDc",
+   "title": "Math Check: Mach 1.4 Is 924 mph #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T12:36:23Z",
+   "duration": "PT31S",
+   "total_views": 0
+  },
+  {
+   "video": "ykVaRB1eTlY",
+   "title": "Why Does an F-15 Fly Next to It? #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T12:36:21Z",
+   "duration": "PT29S",
+   "total_views": 1
+  },
+  {
+   "video": "aGqh2p_zYzk",
+   "title": "A Supersonic Jet That Does Not Boom #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T12:36:19Z",
+   "duration": "PT30S",
+   "total_views": 1
+  },
+  {
+   "video": "dLbuqoWAvMQ",
+   "title": "NASA Built a Supersonic Jet That Does Not Boom",
+   "privacy": "private",
+   "published": "2026-12-17T12:36:07Z",
+   "duration": "PT9M2S",
+   "total_views": 0
+  },
+  {
+   "video": "z0wR9eaL70A",
+   "title": "A Month of Work in Nine Hours #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T12:00:16Z",
+   "duration": "PT30S",
+   "total_views": 0
+  },
+  {
+   "video": "6cMvZ5l3yUk",
+   "title": "We Live Where Two Clouds Overlap #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T11:29:24Z",
+   "duration": "PT28S",
+   "total_views": 1
+  },
+  {
+   "video": "sDKpQOfvTAs",
+   "title": "A Belt That Was Never a Belt #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T11:29:22Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "k7qyq3Ac7bI",
+   "title": "The Sun Has an Invisible Shield #shorts",
+   "privacy": "private",
+   "published": "2026-12-17T11:29:20Z",
+   "duration": "PT31S",
+   "total_views": 0
+  },
+  {
+   "video": "CFpXSGE-4lI",
+   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
+   "privacy": "private",
+   "published": "2026-12-17T11:29:08Z",
+   "duration": "PT8M48S",
+   "total_views": 0
+  },
+  {
    "video": "uc1dMM-OJ6o",
    "title": "Corals Spawn by Moonlight #shorts",
    "privacy": "public",
    "published": "2026-12-17T02:00:19Z",
    "duration": "PT25S",
-   "total_views": 17
+   "total_views": 55
   },
   {
    "video": "NDr1dBb0eUo",
@@ -570,7 +788,7 @@
    "privacy": "public",
    "published": "2026-12-16T22:00:09Z",
    "duration": "PT26S",
-   "total_views": 2
+   "total_views": 5
   },
   {
    "video": "Ygd50xnJtjY",
@@ -594,7 +812,7 @@
    "privacy": "public",
    "published": "2026-12-16T16:00:24Z",
    "duration": "PT27S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "UuANbQbX_cI",
@@ -610,87 +828,7 @@
    "privacy": "public",
    "published": "2026-12-16T13:00:34Z",
    "duration": "PT28S",
-   "total_views": 11
-  },
-  {
-   "video": "m_Y1F8lp2mg",
-   "title": "The Telescope That Deletes Stars #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T12:09:26Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "YNXt4gWEWbM",
-   "title": "Three Hundred Million Stars, One Photo #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T12:09:24Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "7qMNGtBVKEY",
-   "title": "Ninety Percent Is Still Buried #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T12:09:18Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "-Hs-pAsPaWI",
-   "title": "Carved Predators, Eaten Gazelle #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T12:09:16Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "nOXJtdRh2M0",
-   "title": "A Temple Older Than Pottery #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T12:09:14Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "sbWGtWYTLy0",
-   "title": "This 11,500-Year-Old Temple Still Has No Explanation",
-   "privacy": "private",
-   "published": "2026-12-16T12:08:57Z",
-   "duration": "PT9M6S",
-   "total_views": 0
-  },
-  {
-   "video": "z0wR9eaL70A",
-   "title": "A Month of Work in Nine Hours #shorts",
-   "privacy": "private",
-   "published": "2026-12-16T11:22:34Z",
-   "duration": "PT30S",
-   "total_views": 0
-  },
-  {
-   "video": "_HA-qfzXy4s",
-   "title": "This New Telescope Did a Month of Work in 9 Hours",
-   "privacy": "private",
-   "published": "2026-12-16T11:22:22Z",
-   "duration": "PT8M34S",
-   "total_views": 0
-  },
-  {
-   "video": "MDGKwZ7TSPs",
-   "title": "Gold Was Born in Dead Stars #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T03:00:06Z",
-   "duration": "PT27S",
-   "total_views": 31
-  },
-  {
-   "video": "e5KBq9VQzQU",
-   "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T01:00:01Z",
-   "duration": "PT28S",
-   "total_views": 57
+   "total_views": 16
   },
   {
    "video": "weXqT7mTq8U",
@@ -701,36 +839,12 @@
    "total_views": 0
   },
   {
-   "video": "FLhqrc_yMmI",
-   "title": "A Piece of the First Airplane Is on Mars #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T19:00:35Z",
-   "duration": "PT32S",
-   "total_views": 10
-  },
-  {
    "video": "vgd9szoXQbw",
    "title": "The First Airplane Flight Was Shorter Than a 747's Wingspan",
    "privacy": "public",
    "published": "2026-12-15T17:00:31Z",
    "duration": "PT8M28S",
    "total_views": 0
-  },
-  {
-   "video": "Li7kdpV7stM",
-   "title": "A Coin Toss Decided Who Flew First #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T14:00:26Z",
-   "duration": "PT26S",
-   "total_views": 3
-  },
-  {
-   "video": "WABwwOcEyU8",
-   "title": "The First Flight Was Shorter Than a 747's Wings #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T12:00:21Z",
-   "duration": "PT30S",
-   "total_views": 7
   },
   {
    "video": "cH4zPHKwUB4",
@@ -749,14 +863,6 @@
    "total_views": 0
   },
   {
-   "video": "WRV6w9cR4K8",
-   "title": "A Planet Just Vanished #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T13:00:31Z",
-   "duration": "PT27S",
-   "total_views": 2
-  },
-  {
    "video": "NwTzPIkgpR4",
    "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
    "privacy": "public",
@@ -770,7 +876,7 @@
    "privacy": "public",
    "published": "2026-12-13T18:00:06Z",
    "duration": "PT10M23S",
-   "total_views": 0
+   "total_views": 1
   }
  ]
 }
