@@ -67,8 +67,10 @@ for i in range(N_EPISODES):
             f"schema). Already-used titles/worlds, do not repeat: {used}. Pick a world and lead character "
             f"pair different from the recent ones if possible.")
     for attempt in range(3):
+        raw = ""
         try:
-            sc = extract_json(ask(SYSTEM, user))
+            raw = ask(SYSTEM, user)
+            sc = extract_json(raw)
             sc["category"] = "kids"
             sc["id"] = f"story-{n:02d}"
             json.dump(sc, open(f"stories/story_{n:02d}.json", "w"), ensure_ascii=False, indent=1)
@@ -77,7 +79,10 @@ for i in range(N_EPISODES):
             n += 1
             break
         except Exception as e:
-            print(f"  attempt {attempt + 1} failed: {e}", flush=True)
+            import traceback
+            print(f"  attempt {attempt + 1} failed: {e!r}", flush=True)
+            traceback.print_exc()
+            print("  raw output was:", raw[:800], flush=True)
     else:
         print("  gave up on one episode", flush=True)
 
