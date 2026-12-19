@@ -6,10 +6,11 @@
  "tagline": "Real-feeling short stories with a twist. New one every day.",
  "branding": {
   "description": "Short dramatic stories, AI-narrated, with a twist you won't see coming. New stories every day – relationships, revenge, workplace drama, strange coincidences and everything in between.\n\nNarration and visuals assembled with AI tools. Stories are fictional, written for entertainment.",
-  "keywords": "\"story time\" \"reddit stories\" \"aita stories\" \"revenge story\" \"plot twist\" \"short stories\" \"story channel\"",
+  "keywords": "\"story time\" \"plot twist\" \"short stories\" \"twist ending\" \"drama stories\" \"fiction\" \"story channel\"",
   "country": "US"
  },
  "long_per_day": 1,
  "min_main_sec": 150,
- "min_words": 350
+ "min_words": 350,
+ "yt_category": "24"
 }

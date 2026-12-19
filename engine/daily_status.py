@@ -2,7 +2,7 @@
 
     python engine/daily_status.py          -> sends "✅ Oba kanály jsou v pořádku a běží." or a plain list of problems
 
-A channel is OK when today's long videos went out (2 uploads with today's UTC date in uploads.json, or the
+A channel is OK when today's long videos went out (channel.json long_per_day uploads with today's UTC date in uploads.json, or the
 publishing schedule for today is already filled) and at least one script is waiting in the queue.
 """
 import datetime
@@ -17,7 +17,6 @@ CHANNELS = {"quriosa": (ROOT / "state", ROOT / "episodes"),
             "buzzwise": (ROOT / "channels/buzzwise/state", ROOT / "channels/buzzwise/episodes"),
             "gta6": (ROOT / "channels/gta6/state", ROOT / "channels/gta6/episodes"),
             "kids": (ROOT / "channels/kids/state", ROOT / "channels/kids/episodes")}
-PER_DAY = int(os.environ.get("LONG_PER_DAY", "2"))
 
 
 def jload(p, d):
@@ -31,13 +30,16 @@ def problems(name, state, eps):
     if cfg.get("channel_id") == "PENDING":
         return out
     title = cfg.get("name", name.capitalize())
+    per_day = int(os.environ.get("LONG_PER_DAY") or cfg.get("long_per_day", 1))
+    if per_day == 0:          # paused by the Monday scorecard (STRATEGY.md) – nothing is expected
+        return out
     today = datetime.datetime.now(datetime.timezone.utc).date()
     ups = [h for h in jload(state / "uploads.json", []) if h.get("key") == "main"]
     made_today = sum(1 for h in ups if h.get("uploaded", "")[:10] == today.isoformat())
     planned_ahead = sum(1 for h in ups if h.get("publishAt", "")[:10] >= today.isoformat())
     lim = jload(state / "upload_limit.json", {}).get("hit", "")
     limit_today = lim[:10] == today.isoformat()
-    if made_today < PER_DAY and planned_ahead < PER_DAY:
+    if made_today < per_day and planned_ahead < per_day:
         out.append(f"{title}: YouTube dnes omezil počet nahraných videí, zbytek se nahraje automaticky."
                    if limit_today else f"{title}: dnes nevyšla všechna videa.")
     queue = 0

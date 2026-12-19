@@ -405,11 +405,12 @@ def produce(ep, _retry=True):
         pb = sc.get("publish", {})
         up = {"main": dict(file="main.mp4", thumbnail="thumbnail.png", title=sc["title"][:100],
                            description=main_description(ep, sc), tags=pb.get("tags", [])[:30],
-                           publishAt=times["main"])}
+                           publishAt=times["main"], category=CONFIG.get("yt_category", "27"))}
         for s in shorts:
             t = s["title"] if "#shorts" in s["title"].lower() else s["title"] + " #shorts"
             up[s["id"]] = dict(file=f"short_{s['id']}.mp4", title=t[:100], description=short_description(ep, sc, s),
-                               tags=(s.get("tags") or pb.get("tags", [])[:8]) + ["shorts"], publishAt=times[s["id"]])
+                               tags=(s.get("tags") or pb.get("tags", [])[:8]) + ["shorts"], publishAt=times[s["id"]],
+                               category=CONFIG.get("yt_category", "27"))
         for key, lm in localize(sc, up).items():
             up[key]["localizations"] = lm
         jsave(ep / "upload.json", up)
@@ -488,6 +489,8 @@ def main():
         write_plan(); return
     if CONFIG.get("channel_id") == "PENDING":
         print("channel not connected yet – nothing to do"); return
+    if PER_DAY == 0:
+        print("paused by the Monday scorecard (STRATEGY.md) – nothing to do"); return
     started = time.time()
     # Catch-up runs (afternoon/evening) only make up for what the morning run missed – never more than PER_DAY a day,
     # so the YouTube upload quota and the script queue are never overused.

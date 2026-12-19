@@ -25,6 +25,7 @@ cast of recurring characters and no shared universe.
 - Real dialogue: have people in the story actually speak to each other in quoted lines ("She looked at
   him and said, 'You knew the whole time?'") rather than only narrated summary – it reads far better
   aloud and is what makes a story land. Narration stays third-person, one narrator voice.
+- Never claim a Reddit/AITA/forum origin or "true story" in titles, tags or text – these are original fiction.
 - No real people, no real brand names, no claims presented as true journalism – these are written as
   entertainment/fiction; never claim "this really happened to me" in a way that could mislead.
 - Nothing illegal-as-endorsed, no hate, no sexual content, no gore – dramatic and emotional is the

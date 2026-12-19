@@ -58,8 +58,11 @@ def card(name, state):
              subs_per_1k_shorts_views=round(1000 * subs / max(1, sum(int(v.get("total_views") or 0) for v in shorts)), 2),
              shorts_views_90d_approx=shorts_views_90, long_watch_hours_window_approx=round(long_hours, 1),
              top_shorts=[f'{v.get("total_views")}v {v["title"][:60]}' for v in top])
+    # one entry per ISO week: re-running it mid-week replaces that week's entry, so the PAUSE streak counts weeks
+    y, w, _ = today.isocalendar()
+    c["week"] = f"{y}-W{w:02d}"
     hist = json.loads((state / "scorecard.json").read_text(encoding="utf-8")) if (state / "scorecard.json").exists() else []
-    prev = [h for h in hist if h.get("date") != c["date"]]
+    prev = [h for h in hist if h.get("week") != c["week"]]
     if c["shorts_n"] < 5:
         c["verdict"] = "TOO_EARLY"
     elif c["shorts_median"] >= 600 and (c["shorts_duds_pct"] or 0) <= 25:

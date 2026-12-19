@@ -8,7 +8,8 @@ else that could put monetization at risk.
 ```
 python engine/daily_status.py --dry
 ```
-and read `state/errors.json` + `channels/buzzwise/state/errors.json` – entries with `"fixed": false`.
+and read `state/errors.json`, `channels/buzzwise/state/errors.json`, `channels/gta6/state/errors.json` and
+`channels/kids/state/errors.json` (Plot Twist Stories) – entries with `"fixed": false`.
 If the status line is "✅ Oba kanály jsou v pořádku a běží." AND there are no unfixed errors → end immediately,
 send nothing.
 
