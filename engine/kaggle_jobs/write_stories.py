@@ -37,7 +37,9 @@ model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.bfloat16, 
 
 def ask(system, user, max_new=3500):
     msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
-    ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt").to("cuda")
+    ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt")
+    ids = ids.input_ids if hasattr(ids, "input_ids") else ids  # some transformers versions return a BatchEncoding
+    ids = ids.to("cuda")
     out = model.generate(ids, max_new_tokens=max_new, temperature=0.9, top_p=0.95, do_sample=True,
                          pad_token_id=tok.eos_token_id)
     return tok.decode(out[0, ids.shape[1]:], skip_special_tokens=True)
