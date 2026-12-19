@@ -55,7 +55,11 @@ def extract_json(text):
     end = text.rfind("}")
     if start < 0 or end < 0:
         raise ValueError("no JSON object found")
-    return json.loads(text[start:end + 1])
+    sc = json.loads(text[start:end + 1])
+    missing = [o["id"] for o in sc.get("segments", []) + sc.get("shorts", []) if not o.get("art_tags")]
+    if missing:
+        raise ValueError(f"missing art_tags on: {missing}")
+    return sc
 
 
 SYSTEM = (
@@ -63,6 +67,10 @@ SYSTEM = (
     + RULES
     + "\n\nOutput ONLY one JSON object matching this schema (no commentary, no markdown fences):\n"
     + SCHEMA
+    + "\n\nIMPORTANT: that schema is the general one for this engine's other channels. For THIS show you "
+      "must additionally add an \"art_tags\" field (a list of 2-4 lowercase strings, as described in the "
+      "rules above) to every single object in \"segments\" and every single object in \"shorts\" - do not "
+      "skip this on any of them."
 )
 
 os.makedirs("stories", exist_ok=True)
