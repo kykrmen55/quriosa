@@ -5,9 +5,6 @@ Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| so 12. 12. 00:00 | Video | AI Found a Hidden Dwarf Planet in Five Hours | https://youtu.be/X8VRATv8qFQ |
-| so 12. 12. 02:00 | Short | The Trick That Reveals Invisible Worlds | https://youtu.be/TiifZBMWckI |
-| so 12. 12. 04:00 | Short | Two Searches Found the Same Object | https://youtu.be/lMFfrMLgWAQ |
 | so 12. 12. 14:00 | Short | A Six-Year Satellite Lasted Twenty-Seven | https://youtu.be/ccL1yT9PRMw |
 | so 12. 12. 16:00 | Video | NASA's Earth Watcher Just Went Silent After 27 Years | https://youtu.be/7PR1pABCFbM |
 | so 12. 12. 17:00 | Short | It Switched Itself Down to Survive | https://youtu.be/As81ueX4ORo |
