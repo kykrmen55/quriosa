@@ -298,6 +298,12 @@ def refresh(ep):
     jsave(STATE / "refreshed.json", log)
 
 
+def delete(vid):
+    """Delete a video outright - only for a bad upload (e.g. a broken script) that never went public."""
+    yt().videos().delete(id=vid).execute()
+    print("deleted", vid, flush=True)
+
+
 def playlist(name, vid):
     y = yt()
     pls = jload(STATE / "playlists.json", {})
@@ -394,3 +400,5 @@ if __name__ == "__main__":
         refresh(a[1])
     elif cmd == "playlist":
         playlist(a[1], a[2])
+    elif cmd == "delete":
+        delete(a[1])
