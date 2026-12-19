@@ -1,4 +1,4 @@
-name: Daily episode – Tiny Explorers Club (kids)
+name: Daily episode – Plot Twist Stories (kids)
 
 on:
   schedule:
@@ -61,7 +61,7 @@ jobs:
           Path("/tmp/history.json").write_text(json.dumps({"used": titles[-20:]}), encoding="utf-8")
           EOF
           python engine/kaggle_run.py engine/kaggle_jobs/write_stories.py /tmp/kids_stories \
-            --slug tiny-explorers-writer --files /tmp/history.json
+            --slug plot-twist-writer --files /tmp/history.json
           python engine/kids_import.py /tmp/kids_stories
 
       - name: Produce, upload, notify
@@ -83,7 +83,7 @@ jobs:
           git config user.email "kykrmen55@users.noreply.github.com"
           git add channels/kids 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -q -m "Tiny Explorers daily production $(date -u +%F)"
+          git commit -q -m "Plot Twist Stories daily production $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 10; done
 
       - name: Fail if production failed

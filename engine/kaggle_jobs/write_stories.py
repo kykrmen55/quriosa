@@ -1,9 +1,10 @@
-"""Kaggle GPU job: write the kids channel's daily stories with a free, open LLM (Qwen2.5-7B-Instruct,
-Apache-2.0) -- never this Claude conversation, per the owner's "mimo Claude" requirement.
+"""Kaggle GPU job: write the "Plot Twist Stories" channel's daily stories with a free, open LLM
+(Qwen2.5-7B-Instruct, Apache-2.0) -- never this Claude conversation, per the owner's "mimo Claude"
+requirement.
 
 Reads the live writer rules straight from GitHub (channels/kids/WRITER.md + the script.json schema in
 RUNBOOK.md) so there is one source of truth instead of a duplicated prompt. Reads inputs/history.json
-(recent titles/worlds, uploaded by kaggle_run.py) to avoid repeats. Writes stories/story_NN.json (one
+(recent titles/topics, uploaded by kaggle_run.py) to avoid repeats. Writes stories/story_NN.json (one
 per story, long + short) to /kaggle/working, downloaded by kaggle_run.py's caller.
 """
 import json
@@ -24,20 +25,15 @@ RULES = urllib.request.urlopen(RAW + "channels/kids/WRITER.md").read().decode("u
 m = re.search(r"## script\.json schema\n```json\n(.*?)\n```", urllib.request.urlopen(RAW + "RUNBOOK.md")
               .read().decode("utf-8"), re.S)
 SCHEMA = m.group(1) if m else ""
-# The pasted schema is the general one shared with this engine's other (non-kids) channels - models
-# reliably copy its exact field set and drop any field only described in prose on top of it, so splice
-# this show's required art_tags directly into the segment/short templates instead of just asking for it.
-SCHEMA = SCHEMA.replace('"id": "s01",', '"id": "s01", "art_tags": ["alex", "forest", "happy"],', 1)
-SCHEMA = SCHEMA.replace('"id": "sh1",', '"id": "sh1", "art_tags": ["lily", "castle", "curious"],', 1)
 # models mimic the length/style of the example text, not just a word-count instruction, so replace the
-# generic one-word placeholder with a full example paragraph at the length this show actually needs.
+# generic one-word placeholder with a full example paragraph at the length/genre this show actually needs
+# (a hook-driven dramatic story with real quoted dialogue, not the quriosa/buzzwise fact-quiz tone).
 _EXAMPLE_TEXT = (
-    "Alex hops out of bed and spots something glowing through the window - the old treehouse at the edge "
-    "of the magical forest is covered in sparkly blue light! \"Lily, come look at this!\" Alex shouts, "
-    "already pulling on a red hoodie. Buddy the corgi barks and spins in excited circles by the door, his "
-    "tail wagging so fast it's almost a blur. Robo beeps softly from the windowsill, scanning the strange "
-    "glow with his round cyan eyes. \"Unusual light signature detected,\" Robo says. \"Probability of "
-    "adventure: very high.\" The four friends look at each other and grin - there's only one thing to do."
+    "Maya had read the text three times before she understood it. \"I'm not coming back,\" it said. "
+    "No explanation, no warning - just four words from the man she'd been married to for six years. She "
+    "sat at the kitchen table for a long time before she noticed the second message underneath it, sent "
+    "two minutes later from a number she didn't recognize. \"Check the storage unit before you do "
+    "anything else,\" it read. \"You deserve to know.\" Her hands were shaking as she grabbed her keys."
 )
 SCHEMA = SCHEMA.replace('"text": "…", "queries"', f'"text": {json.dumps(_EXAMPLE_TEXT)}, "queries"', 1)
 
@@ -72,9 +68,6 @@ def extract_json(text):
     if start < 0 or end < 0:
         raise ValueError("no JSON object found")
     sc = json.loads(text[start:end + 1])
-    missing = [o["id"] for o in sc.get("segments", []) + sc.get("shorts", []) if not o.get("art_tags")]
-    if missing:
-        raise ValueError(f"missing art_tags on: {missing}")
     segs = sc.get("segments", [])
     words = sum(len(s.get("text", "").split()) for s in segs)
     if len(segs) < 4 or words < 350:
@@ -83,35 +76,32 @@ def extract_json(text):
 
 
 SYSTEM = (
-    "You are the writer for a real children's YouTube cartoon show. Follow these rules exactly:\n\n"
+    "You are the writer for a viral YouTube story-time channel (hooky dramatic stories with a twist, "
+    "general audience). Follow these rules exactly:\n\n"
     + RULES
     + "\n\nOutput ONLY one JSON object matching this schema (no commentary, no markdown fences):\n"
     + SCHEMA
-    + "\n\nIMPORTANT: that schema is the general one for this engine's other channels. For THIS show you "
-      "must additionally add an \"art_tags\" field (a list of 2-4 lowercase strings, as described in the "
-      "rules above) to every single object in \"segments\" and every single object in \"shorts\" - do not "
-      "skip this on any of them."
 )
 
 os.makedirs("stories", exist_ok=True)
 n = 0
 for i in range(N_EPISODES):
-    # rebuilt every loop so episodes written earlier in this same run count as "already used" too -
-    # otherwise a cold-start (empty history) run can pick the same world/topic for every episode at once
+    # rebuilt every loop so stories written earlier in this same run count as "already used" too -
+    # otherwise a cold-start (empty history) run can pick the same premise for every story at once
     used = ", ".join(history.get("used", [])[-20:]) or "(none yet)"
-    user = (f"Write one full Tiny Explorers episode now (segments + its own shorts cut from them, per the "
-            f"schema). This must be a full Long episode with a real setup, middle and resolution - at "
-            f"least 5 segments. IMPORTANT: each segment's \"text\" must be a full paragraph of 80-120 "
-            f"words - describe the scene, the action, what the characters say and feel. Do not write a "
-            f"single short sentence per segment; that makes an unusably thin episode. "
-            f"Already-used titles/topics/worlds, do not repeat: {used}. Pick a world and "
-            f"lead character pair different from the recent ones if possible.")
+    user = (f"Write one full story now (segments + its own shorts cut from them, per the schema). This "
+            f"must be a full story with a real hook, rising complications and a genuine twist - at least "
+            f"5 segments. IMPORTANT: each segment's \"text\" must be a full paragraph of 70-110 words - "
+            f"describe the scene, what people say to each other (real quoted dialogue), and what they "
+            f"feel. Do not write a single short sentence per segment; that makes an unusably thin story. "
+            f"Already-used titles/topics, do not repeat: {used}. Pick a different theme, situation and "
+            f"twist from the recent ones.")
     for attempt in range(3):
         raw = ""
         try:
             raw = ask(SYSTEM, user)
             sc = extract_json(raw)
-            sc["category"] = "kids"
+            sc["category"] = "story"
             sc["id"] = f"story-{n:02d}"
             json.dump(sc, open(f"stories/story_{n:02d}.json", "w"), ensure_ascii=False, indent=1)
             history.setdefault("used", []).append(f"{sc.get('title', sc['id'])} ({sc.get('topic', '')})")
