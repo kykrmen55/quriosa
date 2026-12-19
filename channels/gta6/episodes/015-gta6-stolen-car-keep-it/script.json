@@ -1,0 +1,484 @@
+{
+ "id": "015-gta6-stolen-car-keep-it",
+ "status": "ready",
+ "news": false,
+ "why": "Backup (evergreen): stealing vs registering cars, WAiNK scan, tracker types, Pay 'n' Spray and garage limit; guides disagree on timing/prices so hedged; own value: scorecard and mistakes",
+ "title": "A Stolen Car in GTA 6 Isn't Yours Yet. Here's How to Keep It",
+ "title_options": [
+  "A Stolen Car in GTA 6 Isn't Yours Yet. Here's How to Keep It",
+  "GTA 6 Car Myths: What Really Makes a Car Yours",
+  "Before You Steal in GTA 6: Scan, Register, Keep"
+ ],
+ "topic": "GTA 6 stolen cars myth-vs-fact: registering at Pay 'n' Spray, WAiNK scan, tracker types, garage slots, cash safety, where guides disagree",
+ "category": "guide",
+ "loc": {
+  "cs": {
+   "title": "Ukradené auto v GTA 6 ještě není tvoje. Jak si ho nechat",
+   "hook": "V GTA 6 ukradené auto automaticky nezůstane tvoje. Ukážeme, jak funguje registrace, co říká sken v telefonu, jak fungují sledovače a kde se průvodci rozcházejí.",
+   "shorts": {
+    "sh1": "Ukradené auto v GTA 6 není tvoje",
+    "sh2": "Tahle appka v GTA 6 skenuje auta",
+    "sh3": "Limit garáže v GTA 6 tě může zablokovat"
+   }
+  },
+  "sk": {
+   "title": "Ukradnuté auto v GTA 6 ešte nie je tvoje. Ako si ho nechať",
+   "hook": "V GTA 6 ukradnuté auto automaticky nezostane tvoje. Ukážeme, ako funguje registrácia, čo hovorí sken v telefóne, ako fungujú sledovače a kde sa sprievodcovia rozchádzajú.",
+   "shorts": {
+    "sh1": "Ukradnuté auto v GTA 6 nie je tvoje",
+    "sh2": "Táto appka v GTA 6 skenuje autá",
+    "sh3": "Limit garáže v GTA 6 ťa môže zablokovať"
+   }
+  },
+  "pl": {
+   "title": "Skradzione auto w GTA 6 nie jest jeszcze twoje. Jak je zatrzymać",
+   "hook": "W GTA 6 skradzione auto nie zostaje twoje automatycznie. Pokazujemy, jak działa rejestracja, co mówi skan w telefonie, jak działają nadajniki i gdzie poradniki się różnią.",
+   "shorts": {
+    "sh1": "Skradzione auto w GTA 6 nie jest twoje",
+    "sh2": "Ta aplikacja w GTA 6 skanuje auta",
+    "sh3": "Limit garażu w GTA 6 może cię zablokować"
+   }
+  },
+  "de": {
+   "title": "Gestohlenes Auto in GTA 6 gehört dir noch nicht – so behältst du es",
+   "hook": "In GTA 6 bleibt ein gestohlenes Auto nicht automatisch deins. Wir zeigen, wie die Registrierung funktioniert, was der Handy-Scan verrät, wie Tracker wirken und wo Guides sich widersprechen.",
+   "shorts": {
+    "sh1": "Gestohlenes Auto in GTA 6 gehört dir nicht",
+    "sh2": "Diese GTA-6-App scannt Autos vorab",
+    "sh3": "Das Garagenlimit in GTA 6 kann dich blockieren"
+   }
+  },
+  "fr": {
+   "title": "Une voiture volée dans GTA 6 n'est pas encore à toi. Comment la garder",
+   "hook": "Dans GTA 6, une voiture volée ne t'appartient pas automatiquement. On voit comment fonctionne l'immatriculation, ce que révèle le scan du téléphone, les traceurs et les points sur lesquels les guides divergent.",
+   "shorts": {
+    "sh1": "Une voiture volée dans GTA 6 n'est pas à toi",
+    "sh2": "Cette appli GTA 6 scanne les voitures",
+    "sh3": "La limite de garage de GTA 6 peut te bloquer"
+   }
+  },
+  "es": {
+   "title": "Un coche robado en GTA 6 aún no es tuyo. Cómo quedártelo",
+   "hook": "En GTA 6 un coche robado no se queda tuyo automáticamente. Vemos cómo funciona el registro, qué dice el escaneo del móvil, los rastreadores y dónde las guías no coinciden.",
+   "shorts": {
+    "sh1": "Un coche robado en GTA 6 no es tuyo",
+    "sh2": "Esta app de GTA 6 escanea coches",
+    "sh3": "El límite del garaje de GTA 6 puede bloquearte"
+   }
+  },
+  "pt": {
+   "title": "Carro roubado no GTA 6 ainda não é seu. Como ficar com ele",
+   "hook": "No GTA 6, um carro roubado não fica seu automaticamente. Mostramos como funciona o registro, o que o scan do celular revela, os rastreadores e onde os guias discordam.",
+   "shorts": {
+    "sh1": "Carro roubado no GTA 6 não é seu",
+    "sh2": "Este app do GTA 6 escaneia carros",
+    "sh3": "O limite da garagem do GTA 6 pode te travar"
+   }
+  },
+  "it": {
+   "title": "Un'auto rubata in GTA 6 non è ancora tua. Come tenerla",
+   "hook": "In GTA 6 un'auto rubata non resta tua automaticamente. Vediamo come funziona la registrazione, cosa mostra la scansione del telefono, i localizzatori e dove le guide non concordano.",
+   "shorts": {
+    "sh1": "Un'auto rubata in GTA 6 non è tua",
+    "sh2": "Questa app di GTA 6 scansiona le auto",
+    "sh3": "Il limite del garage in GTA 6 può bloccarti"
+   }
+  },
+  "nl": {
+   "title": "Een gestolen auto in GTA 6 is nog niet van jou. Zo hou je hem",
+   "hook": "In GTA 6 blijft een gestolen auto niet automatisch van jou. We laten zien hoe registratie werkt, wat de telefoonscan toont, hoe trackers werken en waar gidsen elkaar tegenspreken.",
+   "shorts": {
+    "sh1": "Gestolen auto in GTA 6 is niet van jou",
+    "sh2": "Deze GTA 6-app scant auto's vooraf",
+    "sh3": "De garagelimiet in GTA 6 kan je blokkeren"
+   }
+  },
+  "sv": {
+   "title": "En stulen bil i GTA 6 är inte din än. Så behåller du den",
+   "hook": "I GTA 6 blir en stulen bil inte automatiskt din. Vi visar hur registreringen fungerar, vad mobilskanningen visar, hur spårare fungerar och var guiderna inte är överens.",
+   "shorts": {
+    "sh1": "Stulen bil i GTA 6 är inte din",
+    "sh2": "Den här GTA 6-appen skannar bilar",
+    "sh3": "Garagegränsen i GTA 6 kan stoppa dig"
+   }
+  },
+  "tr": {
+   "title": "GTA 6'da çaldığın araba henüz senin değil. Nasıl saklarsın",
+   "hook": "GTA 6'da çalınan araba otomatik olarak senin olmaz. Tescilin nasıl çalıştığını, telefon taramasının ne gösterdiğini, takip cihazlarını ve rehberlerin nerede ayrıldığını anlatıyoruz.",
+   "shorts": {
+    "sh1": "GTA 6'da çalınan araba senin değil",
+    "sh2": "Bu GTA 6 uygulaması arabaları tarar",
+    "sh3": "GTA 6 garaj sınırı seni engelleyebilir"
+   }
+  },
+  "ru": {
+   "title": "Угнанная машина в GTA 6 ещё не твоя. Как её оставить себе",
+   "hook": "В GTA 6 угнанная машина не становится твоей автоматически. Разбираем, как работает регистрация, что показывает скан в телефоне, как работают трекеры и в чём расходятся гайды.",
+   "shorts": {
+    "sh1": "Угнанная машина в GTA 6 ещё не твоя",
+    "sh2": "Это приложение GTA 6 сканирует машины",
+    "sh3": "Лимит гаража в GTA 6 может помешать"
+   }
+  },
+  "uk": {
+   "title": "Вкрадене авто в GTA 6 ще не твоє. Як його залишити",
+   "hook": "У GTA 6 вкрадене авто не стає твоїм автоматично. Розбираємо, як працює реєстрація, що показує скан у телефоні, як працюють трекери і де гайди розходяться.",
+   "shorts": {
+    "sh1": "Вкрадене авто в GTA 6 ще не твоє",
+    "sh2": "Цей застосунок GTA 6 сканує авто",
+    "sh3": "Ліміт гаража в GTA 6 може завадити"
+   }
+  },
+  "ar": {
+   "title": "السيارة المسروقة في GTA 6 ليست ملكك بعد. كيف تحتفظ بها",
+   "hook": "في GTA 6 لا تصبح السيارة المسروقة ملكك تلقائيًا. نشرح كيف يعمل التسجيل وما يظهره مسح الهاتف وكيف تعمل أجهزة التتبع وأين تختلف الأدلة.",
+   "shorts": {
+    "sh1": "السيارة المسروقة في GTA 6 ليست ملكك",
+    "sh2": "هذا التطبيق في GTA 6 يفحص السيارات",
+    "sh3": "حد المرآب في GTA 6 قد يوقفك"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 में चुराई गाड़ी अभी आपकी नहीं है। उसे कैसे रखें",
+   "hook": "GTA 6 में चुराई गाड़ी अपने-आप आपकी नहीं हो जाती। हम बताते हैं कि रजिस्ट्रेशन कैसे काम करता है, फ़ोन स्कैन क्या दिखाता है, ट्रैकर कैसे काम करते हैं और गाइड कहाँ अलग बोलते हैं।",
+   "shorts": {
+    "sh1": "GTA 6 में चुराई गाड़ी आपकी नहीं",
+    "sh2": "यह GTA 6 ऐप गाड़ियाँ स्कैन करता है",
+    "sh3": "GTA 6 का गैराज लिमिट रोक सकता है"
+   }
+  },
+  "id": {
+   "title": "Mobil curian di GTA 6 belum jadi milikmu. Cara menyimpannya",
+   "hook": "Di GTA 6, mobil curian tidak otomatis jadi milikmu. Kami jelaskan cara kerja registrasi, apa yang ditunjukkan pemindaian ponsel, cara kerja pelacak, dan di mana panduan berbeda pendapat.",
+   "shorts": {
+    "sh1": "Mobil curian di GTA 6 bukan milikmu",
+    "sh2": "Aplikasi GTA 6 ini memindai mobil",
+    "sh3": "Batas garasi GTA 6 bisa menghalangimu"
+   }
+  },
+  "ja": {
+   "title": "GTA 6で盗んだ車はまだ自分のものではない。キープする方法",
+   "hook": "GTA 6では盗んだ車は自動で自分のものになりません。登録の仕組み、スマホのスキャンで分かること、トラッカー、攻略情報が食い違う点を解説します。",
+   "shorts": {
+    "sh1": "GTA 6で盗んだ車は自分のものではない",
+    "sh2": "このGTA 6アプリは車をスキャンする",
+    "sh3": "GTA 6のガレージ上限で登録できないことも"
+   }
+  },
+  "ko": {
+   "title": "GTA 6에서 훔친 차는 아직 내 차가 아니다. 지키는 법",
+   "hook": "GTA 6에서 훔친 차는 자동으로 내 차가 되지 않습니다. 등록 방식, 휴대폰 스캔이 보여주는 것, 추적기, 공략마다 다른 점을 정리합니다.",
+   "shorts": {
+    "sh1": "GTA 6에서 훔친 차는 내 차가 아니다",
+    "sh2": "이 GTA 6 앱은 차를 먼저 스캔한다",
+    "sh3": "GTA 6 차고 한도가 막을 수 있다"
+   }
+  },
+  "vi": {
+   "title": "Xe trộm trong GTA 6 chưa phải của bạn. Cách giữ lại",
+   "hook": "Trong GTA 6, xe trộm không tự động thuộc về bạn. Chúng tôi giải thích cách đăng ký hoạt động, bản quét trên điện thoại cho biết gì, thiết bị theo dõi và chỗ các hướng dẫn khác nhau.",
+   "shorts": {
+    "sh1": "Xe trộm trong GTA 6 chưa phải của bạn",
+    "sh2": "Ứng dụng GTA 6 này quét xe trước",
+    "sh3": "Giới hạn gara GTA 6 có thể chặn bạn"
+   }
+  },
+  "th": {
+   "title": "รถที่ขโมยใน GTA 6 ยังไม่ใช่ของคุณ วิธีเก็บไว้",
+   "hook": "ใน GTA 6 รถที่ขโมยมาไม่ได้เป็นของคุณโดยอัตโนมัติ เราจะอธิบายการจดทะเบียน สิ่งที่สแกนในโทรศัพท์บอก ตัวติดตาม และจุดที่ไกด์แต่ละที่ไม่ตรงกัน",
+   "shorts": {
+    "sh1": "รถที่ขโมยใน GTA 6 ไม่ใช่ของคุณ",
+    "sh2": "แอป GTA 6 นี้สแกนรถก่อน",
+    "sh3": "ขีดจำกัดโรงรถใน GTA 6 อาจขวางคุณ"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "In GTA 6, a stolen car is not automatically yours. We separate myth from fact on registration, the WAiNK phone scan, trackers and garage limits, and flag where guides disagree.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 cars",
+   "GTA 6 Pay n Spray",
+   "GTA 6 tips",
+   "GTA 6 guide",
+   "WAiNK",
+   "Rockstar Games"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "myth-vs-fact",
+ "style": "punch",
+ "grade": "neutral",
+ "outro_text": "SCAN FIRST",
+ "next_videos": [
+  {
+   "thumb": "../007-gta6-fastest-cars-ranked/thumbnail.png",
+   "title": "GTA 6 Fastest Cars: Why Every Ranking Disagrees",
+   "video_id": "hxkdnWshm9E"
+  },
+  {
+   "thumb": "../003-gta6-wanted-system-explained/thumbnail.png",
+   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
+   "video_id": "K1s7NJhE5AU"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "NOT YOURS YET",
+  "highlight": "STOLEN",
+  "badge": "KEEP IT?",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.g2a.com/news/gta-6-news/gta-6-vehicle-registration-guide/",
+  "https://gitm.gg/guides/gta-6-pay-n-spray/",
+  "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
+  "https://www.wikigtavi.com/guides/gta-6-phone-apps",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-phone-apps-every-app-and-what-they/",
+  "https://timesaver.gg/blog/gta-6-how-to-sell-cars"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Steal it, keep it?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "You stole a gorgeous car in GTA six, drove it home, and then lost it. Why? By the end you will know what really decides whether a car stays yours, what the phone scan tells you, and which guides disagree. First, does stealing a car make it yours?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Myth one",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number one: if you steal a car, it is yours. Guides say no. Getting into a car, or taking it from the street, is not enough to keep it for good. A stolen car is just a stolen car until you do something about it. Now here is what that means in practice. If you park it somewhere and wander off, you cannot count on finding it. So what is the step that turns a stolen ride into your own?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The fact",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The fact: you register it. According to several guides, you drive to a Pay 'n' Spray, pay the fee shown on screen, and the shop swaps the number plates and adds the car to your own list of registered vehicles. One guide counts nineteen Pay 'n' Spray locations on the map, and another says any shop will do. That is the core of the whole system. But hold on. Before you steal anything, is there a way to know what you are getting into?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The phone scan",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Yes, and it lives on your phone. The WAiNK app is described in guides as a car scanning tool. Before you commit to a theft, it shows a vehicle's security level, tracker type, value and the cost to register it. Guides say holding up on the D-pad opens it directly. Timing is disputed, since some guides say it arrives in the second chapter and others say you have it from the start, so check your own phone. Why do the tracker and the cost matter so much?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Myth two",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number two: every car is the same to steal. Not according to guides. They describe three kinds of cars: cars with no tracker, cars with a standard tracker, and high end or exotic cars with an advanced tracker. Kotaku's beginner advice is blunt about the last group. Avoid cars with advanced trackers, because the police can find you on the map if you drive slowly for too long. In other words, a flashy car can be a trap. Does that mean you should never touch one?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this is helping, subscribe. There is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Myth three",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number three: you can register whatever you like, whenever you like. Guides say the rules open up as the story moves on. Registration of untracked cars and cars with a standard tracker comes first. Advanced tracker cars, the expensive exotic ones, are said to come later in the story. We will not name any missions, to avoid spoilers, and guides even disagree about the exact point. One says the shops open very early. Others place registration later. So the honest answer is this: check which cars your own Pay 'n' Spray accepts. What about the limits?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "The garage limit",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is a limit, and it is easy to forget. One guide says registration is locked when all three garage slots are full. That is our reason to use the Stored Vehicles tab. Guides say that registered and garaged cars appear there, reached through the Pay 'n' Spray menu, and from there you can sell cars one at a time or all at once. Here is a simple rule: if you want a new favorite, free a slot first. Does selling a car pay well?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Price tags",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Prices are where guides disagree most. One guide cites twenty one thousand nine hundred dollars to register one specific car at one specific shop. Other guides give other figures, and fees and sale prices vary between guides. So treat any single number as an example, not a rule. Here is a better habit than memorizing prices. Scan the car with WAiNK, read the registration cost, and ask a simple question: would I still buy this car at that price?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Cash safety",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "That leads to money. Registration costs real in game money, so keep your cash safe. A guide advises depositing cash at an ATM through the BuckMe banking app, because cash on you can be lost if you are arrested or killed. The same guide says you still have to visit a physical ATM to deposit, because viewing the app does not move money. So the order is simple: bank first, shop second. Why does this matter before a big purchase?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Wanted levels",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Because a stolen car and the police belong together. If you take a car and the wanted level rises, you will not want to stroll into a Pay 'n' Spray with sirens behind you. Kotaku's tip about trackers shows why. Slow driving with a tracked car can reveal you on the map. So the smartest thieves scan first, steal untracked or standard tracker cars when they are learning, and save the exotic ones for when they know how to lose the heat. Can you really plan a theft like that?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "A simple plan",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Yes. Here is a plan. One: open WAiNK and scan the car. Two: read the tracker type and the registration cost. Three: choose a car your current progress allows. Four: make sure you have a free garage slot. Five: keep your cash in the bank until you need it. Six: drive straight to a Pay 'n' Spray and register it. Six steps, and a car you actually keep. Is there anything guides still do not agree on?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Three mistakes",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Three mistakes cost players cars again and again. First, grabbing the first shiny car and driving it around for ten minutes, which gives the police time to react. Second, registering a car before checking whether you have a free slot, which wastes a trip. Third, spending cash on registration and then having no money left for repairs. Notice what they share? Every one is a rush decision. The game rewards players who slow down for ten seconds and read the scan. Is ten seconds worth a car?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Your scorecard",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is our own scorecard, an opinion, not a Rockstar rule. Score a car from zero to three on each line: tracker level, registration cost, garage space and how far you are from a Pay 'n' Spray. A score of eight or more means go. Five to seven means think again. Under five means leave it. It is simple, it is quick, and it turns a gut feeling into a decision. It will not make you invincible, but it will make you pickier, and pickier players keep better cars.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why spend so long on one system? Because cars are how you move through Leonida, how you escape, and how you show off what you have earned. A car you cannot keep is a loan, and a loan can vanish in the middle of a chase. Knowing the rules turns luck into a habit. It also saves real time, since replaying a lost evening of progress is far more expensive than a minute at a garage. So are you ready to treat your next theft like a purchase?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "What is unclear",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Quite a lot. Chapter timing, fees, how many apps exist and when each one unlocks all differ from guide to guide. One site even says only three phone apps have shown up in Rockstar's own footage, while the rest come from previews and play. Patches can change systems, too. So treat every number here as a starting point, not a promise, and trust your own menu over any article, including this one.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s17",
+   "chapter": "The verdict",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So, can you keep a stolen car in GTA six? Yes, but only if you register it, and only if the tracker, the cost and your garage space all line up. The myth says a car you steal is yours. The fact says it becomes yours when you pay for it. Treat each car like a small decision, not a free prize, and you will lose fewer of them. And if you want more tips like this, the next video on screen is a good place to continue.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Stealing A Car Does Not Mean You Keep It",
+   "text": "In GTA six, stealing a car does not mean you keep it. Guides say getting in and driving away is not enough. You have to register it at a Pay 'n' Spray, pay the fee, and the shop swaps the plates. Does stealing a car in GTA six make it yours? No, it only becomes yours once you register it.",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Stolen is not owned.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "This GTA 6 App Scans Cars First",
+   "text": "Before you steal a car in GTA six, scan it. Guides say the WAiNK app shows a car's security, tracker type, value and registration cost. Holding up on the D-pad opens it. So what should you check first? The tracker, then the cost, because before you steal a car in GTA six, you should scan it.",
+   "source_segs": [
+    "s04",
+    "s05"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Scan before you steal.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "GTA 6 Garage Limit Can Block You",
+   "text": "One guide says GTA six blocks car registration when all three garage slots are full. The fix is simple. Open the Stored Vehicles tab at a Pay 'n' Spray and sell a car to free a slot. Guides disagree on prices, so check your own menu. Why could your new car fail to register? Because a GTA six garage limit can block you.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Free a slot before registering.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ],
+ "backup": true
+}
