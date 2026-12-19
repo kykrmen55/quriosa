@@ -2,10 +2,10 @@
  "date": "2026-12-19",
  "days": 28,
  "channel": {
-  "viewCount": "10975",
+  "viewCount": "12341",
   "subscriberCount": "7",
   "hiddenSubscriberCount": false,
-  "videoCount": "36"
+  "videoCount": "38"
  },
  "videos": [
   {
@@ -291,7 +291,7 @@
    "privacy": "public",
    "published": "2026-12-15T17:00:31Z",
    "duration": "PT8M8S",
-   "total_views": 9
+   "total_views": 10
   },
   {
    "video": "cpnGQo8cVvU",
@@ -369,6 +369,38 @@
    "total_views": 0
   },
   {
+   "video": "8JCv8PkfSUM",
+   "title": "The Fastest Car Has Two Versions #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T14:00:17Z",
+   "duration": "PT24S",
+   "total_views": 252
+  },
+  {
+   "video": "Ka-AoZvZSIA",
+   "title": "There Is No MPH in GTA 6 #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T12:00:12Z",
+   "duration": "PT24S",
+   "total_views": 56
+  },
+  {
+   "video": "_7fsbDbf5DA",
+   "title": "GTA 6 Has A Hidden Easy Mode #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T10:59:17Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "rN3l1ki35Yk",
+   "title": "GTA 6 Has No Easy Mode… Except These 2 Settings",
+   "privacy": "private",
+   "published": "2026-12-19T10:59:03Z",
+   "duration": "PT8M44S",
+   "total_views": 0
+  },
+  {
    "video": "Y1IVKx3ATFo",
    "title": "Never Pay to Flip Your GTA 6 Car #shorts",
    "privacy": "private",
@@ -409,22 +441,6 @@
    "total_views": 0
   },
   {
-   "video": "8JCv8PkfSUM",
-   "title": "The Fastest Car Has Two Versions #shorts",
-   "privacy": "private",
-   "published": "2026-12-18T23:02:00Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "Ka-AoZvZSIA",
-   "title": "There Is No MPH in GTA 6 #shorts",
-   "privacy": "private",
-   "published": "2026-12-18T23:01:56Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
    "video": "hxkdnWshm9E",
    "title": "GTA 6 Fastest Cars: Why Every Ranking Disagrees",
    "privacy": "private",
@@ -446,7 +462,7 @@
    "privacy": "public",
    "published": "2026-12-18T20:00:15Z",
    "duration": "PT27S",
-   "total_views": 705
+   "total_views": 718
   },
   {
    "video": "jgEUqhN9Dok",
@@ -470,7 +486,7 @@
    "privacy": "public",
    "published": "2026-12-18T15:00:15Z",
    "duration": "PT28S",
-   "total_views": 233
+   "total_views": 247
   },
   {
    "video": "qAuLdfimgXw",
@@ -478,7 +494,7 @@
    "privacy": "public",
    "published": "2026-12-18T13:00:02Z",
    "duration": "PT28S",
-   "total_views": 557
+   "total_views": 565
   },
   {
    "video": "mrSpOKWEYmg",
@@ -486,7 +502,7 @@
    "privacy": "public",
    "published": "2026-12-18T03:00:09Z",
    "duration": "PT24S",
-   "total_views": 711
+   "total_views": 720
   },
   {
    "video": "oSvIwGoGn7c",
@@ -510,7 +526,7 @@
    "privacy": "public",
    "published": "2026-12-17T20:00:28Z",
    "duration": "PT26S",
-   "total_views": 46
+   "total_views": 49
   },
   {
    "video": "VUVrCkYHX7o",
@@ -526,7 +542,7 @@
    "privacy": "public",
    "published": "2026-12-17T17:00:09Z",
    "duration": "PT27S",
-   "total_views": 236
+   "total_views": 242
   },
   {
    "video": "Wcso95lXZPA",
@@ -534,7 +550,7 @@
    "privacy": "public",
    "published": "2026-12-17T15:00:37Z",
    "duration": "PT27S",
-   "total_views": 850
+   "total_views": 1010
   },
   {
    "video": "txO21k7A9-o",
@@ -542,7 +558,7 @@
    "privacy": "public",
    "published": "2026-12-17T12:00:12Z",
    "duration": "PT27S",
-   "total_views": 899
+   "total_views": 953
   },
   {
    "video": "SxmdEt6LoDQ",
