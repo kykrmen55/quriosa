@@ -29,6 +29,17 @@ SCHEMA = m.group(1) if m else ""
 # this show's required art_tags directly into the segment/short templates instead of just asking for it.
 SCHEMA = SCHEMA.replace('"id": "s01",', '"id": "s01", "art_tags": ["alex", "forest", "happy"],', 1)
 SCHEMA = SCHEMA.replace('"id": "sh1",', '"id": "sh1", "art_tags": ["lily", "castle", "curious"],', 1)
+# models mimic the length/style of the example text, not just a word-count instruction, so replace the
+# generic one-word placeholder with a full example paragraph at the length this show actually needs.
+_EXAMPLE_TEXT = (
+    "Alex hops out of bed and spots something glowing through the window - the old treehouse at the edge "
+    "of the magical forest is covered in sparkly blue light! \"Lily, come look at this!\" Alex shouts, "
+    "already pulling on a red hoodie. Buddy the corgi barks and spins in excited circles by the door, his "
+    "tail wagging so fast it's almost a blur. Robo beeps softly from the windowsill, scanning the strange "
+    "glow with his round cyan eyes. \"Unusual light signature detected,\" Robo says. \"Probability of "
+    "adventure: very high.\" The four friends look at each other and grin - there's only one thing to do."
+)
+SCHEMA = SCHEMA.replace('"text": "…", "queries"', f'"text": {json.dumps(_EXAMPLE_TEXT)}, "queries"', 1)
 
 history = json.load(open("inputs/history.json")) if os.path.exists("inputs/history.json") else {"used": []}
 # every story is a full episode (segments + its own shorts cut from them, per the shared schema) -
@@ -66,8 +77,8 @@ def extract_json(text):
         raise ValueError(f"missing art_tags on: {missing}")
     segs = sc.get("segments", [])
     words = sum(len(s.get("text", "").split()) for s in segs)
-    if len(segs) < 4 or words < 600:
-        raise ValueError(f"episode too thin: {len(segs)} segments, {words} words narration (need >=4 segs, >=600 words)")
+    if len(segs) < 4 or words < 350:
+        raise ValueError(f"episode too thin: {len(segs)} segments, {words} words narration (need >=4 segs, >=350 words)")
     return sc
 
 
@@ -89,9 +100,11 @@ for i in range(N_EPISODES):
     # otherwise a cold-start (empty history) run can pick the same world/topic for every episode at once
     used = ", ".join(history.get("used", [])[-20:]) or "(none yet)"
     user = (f"Write one full Tiny Explorers episode now (segments + its own shorts cut from them, per the "
-            f"schema). This must be a full Long episode: at least 5 segments, together at least 900 words "
-            f"of narration text - not a short clip, a complete multi-beat story with a real setup, middle "
-            f"and resolution. Already-used titles/topics/worlds, do not repeat: {used}. Pick a world and "
+            f"schema). This must be a full Long episode with a real setup, middle and resolution - at "
+            f"least 5 segments. IMPORTANT: each segment's \"text\" must be a full paragraph of 80-120 "
+            f"words - describe the scene, the action, what the characters say and feel. Do not write a "
+            f"single short sentence per segment; that makes an unusably thin episode. "
+            f"Already-used titles/topics/worlds, do not repeat: {used}. Pick a world and "
             f"lead character pair different from the recent ones if possible.")
     for attempt in range(3):
         raw = ""
