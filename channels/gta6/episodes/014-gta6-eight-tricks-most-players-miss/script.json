@@ -1,0 +1,486 @@
+{
+ "id": "014-gta6-eight-tricks-most-players-miss",
+ "status": "ready",
+ "news": false,
+ "why": "Dec 2026: Kotaku's advanced tips (published Dec 17) and secret-radio guides trend; own value: seconds-saved ranking, button cheat sheet, 10-minute practice plan",
+ "title": "8 GTA 6 Tricks Most Players Still Miss",
+ "title_options": [
+  "8 GTA 6 Tricks Most Players Still Miss",
+  "GTA 6: 8 Things The Game Never Explains",
+  "Hold, Flip, Scan: 8 GTA 6 Tricks You Need"
+ ],
+ "topic": "GTA 6 eight little-known controls and tricks: hold-to-loot, trunk while driving, weapon swap, flipping cars, gold weapons, fitness, trackers and fences, two secret Waink radio stations",
+ "category": "tips",
+ "loc": {
+  "cs": {
+   "title": "8 triků v GTA 6, které většina hráčů stále přehlíží",
+   "hook": "Osm malých triků v GTA 6, které hra nevysvětluje: rychlejší loupeže, zbraň z kufru za jízdy, překlopení auta i dvě tajné rádiové stanice.",
+   "shorts": {
+    "sh1": "Při loupeži v GTA 6 tlačítko drž",
+    "sh2": "GTA 6 skrývá dvě tajné rádiové stanice",
+    "sh3": "Překlop auto na střeše v GTA 6"
+   }
+  },
+  "sk": {
+   "title": "8 trikov v GTA 6, ktoré väčšina hráčov stále prehliada",
+   "hook": "Osem malých trikov v GTA 6, ktoré hra nevysvetľuje: rýchlejšie lúpeže, zbraň z kufra za jazdy, preklopenie auta aj dve tajné rádiové stanice.",
+   "shorts": {
+    "sh1": "Pri lúpeži v GTA 6 tlačidlo drž",
+    "sh2": "GTA 6 skrýva dve tajné rádiové stanice",
+    "sh3": "Preklop auto na streche v GTA 6"
+   }
+  },
+  "pl": {
+   "title": "8 trików w GTA 6, które większość graczy nadal pomija",
+   "hook": "Osiem małych trików w GTA 6, których gra nie tłumaczy: szybsze napady, broń z bagażnika w jeździe, odwracanie aut i dwie tajne stacje radiowe.",
+   "shorts": {
+    "sh1": "Podczas napadu w GTA 6 przytrzymaj przycisk",
+    "sh2": "GTA 6 ukrywa dwie tajne stacje radiowe",
+    "sh3": "Odwróć auto na dachu w GTA 6"
+   }
+  },
+  "de": {
+   "title": "8 GTA-6-Tricks, die die meisten Spieler noch übersehen",
+   "hook": "Acht kleine GTA-6-Tricks, die das Spiel nicht erklärt: schnellere Überfälle, Waffe aus dem Kofferraum während der Fahrt, Autos umdrehen und zwei geheime Radiosender.",
+   "shorts": {
+    "sh1": "Bei GTA-6-Überfällen Taste gedrückt halten",
+    "sh2": "GTA 6 versteckt zwei geheime Radiosender",
+    "sh3": "Dreh ein Auto auf dem Dach in GTA 6 um"
+   }
+  },
+  "fr": {
+   "title": "8 astuces GTA 6 que la plupart des joueurs ratent encore",
+   "hook": "Huit petites astuces GTA 6 que le jeu n'explique pas : braquages plus rapides, arme du coffre en roulant, retourner une voiture et deux radios secrètes.",
+   "shorts": {
+    "sh1": "Dans GTA 6, maintiens le bouton pendant un braquage",
+    "sh2": "GTA 6 cache deux radios secrètes",
+    "sh3": "Retourne une voiture sur le toit dans GTA 6"
+   }
+  },
+  "es": {
+   "title": "8 trucos de GTA 6 que casi todos siguen pasando por alto",
+   "hook": "Ocho pequeños trucos de GTA 6 que el juego no explica: robos más rápidos, sacar un arma del maletero conduciendo, voltear coches y dos emisoras secretas.",
+   "shorts": {
+    "sh1": "En un robo de GTA 6, mantén el botón",
+    "sh2": "GTA 6 esconde dos emisoras secretas",
+    "sh3": "Voltea un coche boca abajo en GTA 6"
+   }
+  },
+  "pt": {
+   "title": "8 truques de GTA 6 que a maioria dos jogadores ainda perde",
+   "hook": "Oito pequenos truques de GTA 6 que o jogo não explica: roubos mais rápidos, arma do porta-malas dirigindo, virar carros e duas rádios secretas.",
+   "shorts": {
+    "sh1": "Em roubos de GTA 6, segure o botão",
+    "sh2": "GTA 6 esconde duas rádios secretas",
+    "sh3": "Desvire um carro de cabeça para baixo em GTA 6"
+   }
+  },
+  "it": {
+   "title": "8 trucchi di GTA 6 che molti giocatori ancora ignorano",
+   "hook": "Otto piccoli trucchi di GTA 6 che il gioco non spiega: rapine più veloci, arma dal bagagliaio mentre guidi, auto da rimettere in piedi e due radio segrete.",
+   "shorts": {
+    "sh1": "Nelle rapine di GTA 6 tieni premuto il tasto",
+    "sh2": "GTA 6 nasconde due radio segrete",
+    "sh3": "Rimetti in piedi un'auto in GTA 6"
+   }
+  },
+  "nl": {
+   "title": "8 GTA 6-trucs die de meeste spelers nog missen",
+   "hook": "Acht kleine GTA 6-trucs die het spel niet uitlegt: snellere overvallen, wapen uit de kofferbak tijdens het rijden, auto's omdraaien en twee geheime radiozenders.",
+   "shorts": {
+    "sh1": "Houd de knop vast bij een GTA 6-overval",
+    "sh2": "GTA 6 verbergt twee geheime radiozenders",
+    "sh3": "Draai een auto op zijn dak om in GTA 6"
+   }
+  },
+  "sv": {
+   "title": "8 GTA 6-knep som de flesta spelare fortfarande missar",
+   "hook": "Åtta små GTA 6-knep som spelet inte förklarar: snabbare rån, vapen ur bagageutrymmet under körning, vända bilar och två hemliga radiostationer.",
+   "shorts": {
+    "sh1": "Håll in knappen vid rån i GTA 6",
+    "sh2": "GTA 6 gömmer två hemliga radiostationer",
+    "sh3": "Vänd en bil på taket i GTA 6"
+   }
+  },
+  "tr": {
+   "title": "Çoğu oyuncunun hâlâ kaçırdığı 8 GTA 6 ipucu",
+   "hook": "GTA 6'nın anlatmadığı sekiz küçük ipucu: daha hızlı soygun, sürerken bagajdan silah alma, arabayı çevirme ve iki gizli radyo istasyonu.",
+   "shorts": {
+    "sh1": "GTA 6 soygununda tuşu basılı tut",
+    "sh2": "GTA 6 iki gizli radyo istasyonu saklıyor",
+    "sh3": "GTA 6'da ters dönen arabayı çevir"
+   }
+  },
+  "ru": {
+   "title": "8 приёмов GTA 6, которые большинство игроков всё ещё пропускают",
+   "hook": "Восемь мелочей GTA 6, которые игра не объясняет: быстрее грабить, достать оружие из багажника на ходу, перевернуть машину и найти две секретные радиостанции.",
+   "shorts": {
+    "sh1": "В ограблении GTA 6 удерживай кнопку",
+    "sh2": "В GTA 6 спрятаны две секретные радиостанции",
+    "sh3": "Переверни машину на крыше в GTA 6"
+   }
+  },
+  "uk": {
+   "title": "8 прийомів GTA 6, які більшість гравців досі пропускає",
+   "hook": "Вісім дрібниць GTA 6, які гра не пояснює: швидші пограбування, зброя з багажника на ходу, перевертання авто і дві таємні радіостанції.",
+   "shorts": {
+    "sh1": "У пограбуванні GTA 6 утримуй кнопку",
+    "sh2": "У GTA 6 сховано дві таємні радіостанції",
+    "sh3": "Переверни авто на даху в GTA 6"
+   }
+  },
+  "ar": {
+   "title": "8 حيل في GTA 6 لا يزال معظم اللاعبين يفوّتونها",
+   "hook": "ثماني حيل صغيرة في GTA 6 لا تشرحها اللعبة: سرقات أسرع، سلاح من الصندوق أثناء القيادة، قلب السيارات ومحطتان إذاعيتان سريتان.",
+   "shorts": {
+    "sh1": "في سرقة GTA 6 أبقِ الزر مضغوطًا",
+    "sh2": "GTA 6 تخفي محطتين إذاعيتين سريتين",
+    "sh3": "اقلب سيارة مقلوبة في GTA 6"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 की 8 ट्रिक्स जो ज़्यादातर खिलाड़ी अब भी चूक रहे हैं",
+   "hook": "GTA 6 की आठ छोटी ट्रिक्स जो गेम नहीं बताता: तेज़ लूट, चलते समय ट्रंक से हथियार, गाड़ी पलटना और दो गुप्त रेडियो स्टेशन।",
+   "shorts": {
+    "sh1": "GTA 6 की लूट में बटन दबाकर रखें",
+    "sh2": "GTA 6 में दो गुप्त रेडियो स्टेशन छिपे हैं",
+    "sh3": "GTA 6 में उलटी गाड़ी सीधी करें"
+   }
+  },
+  "id": {
+   "title": "8 trik GTA 6 yang masih dilewatkan kebanyakan pemain",
+   "hook": "Delapan trik kecil GTA 6 yang tidak dijelaskan game: perampokan lebih cepat, ambil senjata dari bagasi saat menyetir, membalik mobil, dan dua stasiun radio rahasia.",
+   "shorts": {
+    "sh1": "Saat merampok di GTA 6, tahan tombolnya",
+    "sh2": "GTA 6 menyembunyikan dua stasiun radio rahasia",
+    "sh3": "Balikkan mobil terbalik di GTA 6"
+   }
+  },
+  "ja": {
+   "title": "GTA 6で多くの人がまだ見逃している8つのコツ",
+   "hook": "ゲームが説明しないGTA 6の小ワザ8つ。強盗を速く終える方法、運転中にトランクから武器を取る方法、車を起こす方法、2つの隠しラジオ局。",
+   "shorts": {
+    "sh1": "GTA 6の強盗ではボタンを長押し",
+    "sh2": "GTA 6には隠しラジオ局が2つある",
+    "sh3": "GTA 6でひっくり返った車を戻す"
+   }
+  },
+  "ko": {
+   "title": "대부분의 플레이어가 아직 놓치는 GTA 6 꿀팁 8가지",
+   "hook": "게임이 알려주지 않는 GTA 6 작은 팁 8가지: 더 빠른 강도, 운전 중 트렁크에서 무기 꺼내기, 차 뒤집기, 숨겨진 라디오 방송국 2개.",
+   "shorts": {
+    "sh1": "GTA 6 강도 때는 버튼을 길게 누르세요",
+    "sh2": "GTA 6에는 숨겨진 라디오 방송국이 2개 있다",
+    "sh3": "GTA 6에서 뒤집힌 차 되돌리기"
+   }
+  },
+  "vi": {
+   "title": "8 mẹo GTA 6 mà đa số người chơi vẫn bỏ lỡ",
+   "hook": "Tám mẹo nhỏ GTA 6 mà game không giải thích: cướp nhanh hơn, lấy súng từ cốp khi đang lái, lật xe lại và hai đài radio bí mật.",
+   "shorts": {
+    "sh1": "Khi cướp trong GTA 6 hãy giữ nút",
+    "sh2": "GTA 6 giấu hai đài radio bí mật",
+    "sh3": "Lật lại chiếc xe bị úp trong GTA 6"
+   }
+  },
+  "th": {
+   "title": "8 เทคนิค GTA 6 ที่ผู้เล่นส่วนใหญ่ยังพลาด",
+   "hook": "8 เทคนิคเล็ก ๆ ใน GTA 6 ที่เกมไม่บอก: ปล้นเร็วขึ้น หยิบปืนจากท้ายรถขณะขับ พลิกรถ และวิทยุลับสองสถานี",
+   "shorts": {
+    "sh1": "ตอนปล้นใน GTA 6 ให้กดปุ่มค้าง",
+    "sh2": "GTA 6 ซ่อนสถานีวิทยุลับสองแห่ง",
+    "sh3": "พลิกรถที่คว่ำใน GTA 6"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Eight small GTA 6 tricks the game never explains: faster robberies, a gun from the trunk while driving, flipping a wrecked car and two radio stations hidden behind posters. Counted down from eight to one.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 tips",
+   "GTA 6 guide",
+   "Rockstar Games",
+   "Vice City",
+   "GTA 6 settings",
+   "GTA 6 tricks",
+   "GTA 6 secret radio",
+   "GTA 6 advanced tips",
+   "GTA 6 Waink"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "countdown",
+ "style": "box",
+ "grade": "neutral",
+ "outro_text": "TRY ONE TONIGHT",
+ "next_videos": [
+  {
+   "thumb": "../009-gta6-hidden-mechanics-myth-or-fact/thumbnail.png",
+   "title": "9 GTA 6 Hidden Mechanics: Myth or Fact?",
+   "video_id": "d7u41ltzu50"
+  },
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "8 TRICKS",
+  "highlight": "MISS",
+  "badge": "GTA 6",
+  "side": "left"
+ },
+ "sources": [
+  "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942",
+  "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
+  "https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/",
+  "https://www.gtalab.gg/en/guides/tips",
+  "https://consolepulse.com/multiplatform/gta/guides/gta-6-advanced-tips"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Eight tricks",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Most GTA six players are missing at least five of these eight tricks. By the end you will know how to rob faster, flip a car, grab a gun from the trunk without stopping, and unlock two radio stations hidden behind posters. Which one is number eight?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Eight: hold, do not tap",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number eight is the simplest. During a bank or jewelry store robbery, do not tap the loot button over and over. Kotaku's advanced tips list says you can just hold the action button, triangle on PlayStation or Y on Xbox, and grab all the cash or goods in one go. The same trick works on safes. It saves your thumb, and in a heist it saves seconds. But why does it matter more than it sounds?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Why seconds matter",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Because every second inside a robbery is time for the police to arrive. When you hold the button instead of tapping, your eyes stay on the room, not on a prompt. That is our own take, not a number from Rockstar, but any player who has fled a store with a three star wanted level knows the feeling. Faster loot means a calmer exit. And the next trick helps you carry what you stole, without ever getting out of the car.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Seven: the trunk",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number seven. Guides say that while you are driving, holding L1 opens your car's trunk inventory. That means you can swap to a long gun without leaving the seat. One guide also notes your personal vehicle's trunk stays synced with weapon lockers at Ammu-Nation and with garage lockers. So what is the catch? One catch is that you cannot change outfits while driving. Another is that this is a PlayStation button, so Xbox players should check their own controller layout.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Six: swap while aiming",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number six is for gunfights. While you are aiming, guides say a single tap of Y on Xbox or triangle on PlayStation switches to your other weapon without opening the weapon wheel. It is faster than reloading when you run dry. It also helps when a quiet approach with a silenced pistol suddenly turns loud, and you need something heavier. Think about how often the wheel slows you down. Now imagine skipping it. Is there a trick for vehicles too?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Five: flip a car",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number five is oddly satisfying. Kotaku says you can sprint into an overturned car, and your character will start to shove it. Then hold square on PlayStation, or X on Xbox, to flip it back onto its wheels. The same shove works to push cars down a road, or to push boats back into the water. When is that useful? When a crash leaves your only getaway vehicle on its roof, and the sirens are getting closer.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If these tricks are new to you, subscribe. There is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Four: gold weapons",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number four is for collectors. One guide says that when you find a gold rarity gun, you can pick it up and drop it, and the variant is saved. After that you can reach it from any gun locker. Combine that with the synced trunk and Ammu-Nation lockers from number seven, and you have a loadout system that follows you around the map. We could only find this in one guide, so test it in your own game before you rely on it. Next, how does your character get stronger?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Three: train your body",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number three is about fitness. Guides say your character has strength and cardio, each with four levels. Lifting at the gym raises your maximum health. Cardio, such as running or cycling, raises your stamina. Protein bars from the kitchen cupboard give a temporary buff to health and stamina, and sleeping at your safehouse skips time, refills health and focus, and gives a stamina boost. The Fitness app on your phone tells you more. So are you treating your character like a gym member, or like a statue?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Two: heat and fences",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number two keeps you out of trouble. Kotaku's beginner list advises you to avoid cars with advanced trackers, because the police can find you on the map if you drive slowly for too long. Another guide adds a rule for loot. Visit a fence right after a big haul, instead of driving around with full bags. Why? Because the longer you carry stolen goods, the longer you carry the risk. And we have saved the best trick for last. Did you know GTA six hides radio stations?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "One: secret radio",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number one is not a gameplay trick. It is a secret. GamesRadar and Video Games Chronicle both cover two hidden radio stations. You unlock them by scanning posters with the Waink app on your in game phone. When you get near a poster, look for the Waink notification, point your phone at it and follow the scan prompt. So how many scans do you need?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "The two stations",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Guides say The Vault Radio needs one scan. A poster inside The Vault nightclub in Vice City unlocks it, though sources differ on exactly what the poster looks like. The second station, The Sniper of La Perle, needs four scans. Three posters are in La Perle, and the fourth is in a club that you reach only after some story progress. You can check your progress under Progress, Collections, Exploration, then Unique Playlists. Where would you have looked first?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Button cheat sheet",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a cheat sheet you can screenshot in your head. Looting: hold triangle on PlayStation, Y on Xbox. Trunk while driving: hold L1 on PlayStation. Weapon swap while aiming: tap triangle or Y. Flipping a car: sprint into it, then hold square or X. Radio stations: use the Waink app on your phone near a poster. Notice something? Four of these five rely on the same two buttons. Learn two buttons, and you have learned most of the list. Can you really memorize it in one evening?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Ten minute practice",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Yes, with a plan. Spend ten minutes in free roam. Minute one to three: take a car and open the trunk while driving. Minute four to six: practise the weapon swap with two guns equipped. Minute seven to eight: roll a car over and flip it back. Minute nine to ten: open the Progress menu and look at Unique Playlists, so you know how many stations you have unlocked. Nothing here breaks the game or needs a glitch. It is all normal play. And what do you gain? Smoother runs in every later mission.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Ranked by value",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now our own ranking, and remember it is an opinion. The biggest time saver is the trunk trick, because it removes a whole stop from a chase. Second is the weapon swap, because gunfights punish delay. Third is holding to loot. The most fun is the secret radio, and the best story trick is the car flip. The most useful long term? Fitness, because the benefits stay with your character. Do you agree? Your own order depends on how you play, a driver or a shooter.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "The real lesson",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Look at the pattern in all eight tricks. None of them are cheats. They are small rules the game never explains: hold instead of tap, hold a trigger in the car, tap to swap, sprint into a wreck. Rockstar hides depth in controls and posters, not in menus. That is why guides keep finding new things weeks after launch. So which one will you try first? Pick one tonight, because the best trick is the one you actually use.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s17",
+   "chapter": "Check your build",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One honest warning before you go. Most of these tips come from guides and publications, and we could not always confirm which game version each applies to. Button names also differ between PlayStation and Xbox. Patches can change details at any time. If a tip does not work for you, it may have changed, or your controller layout may differ. Check it in your own game, and tell us what you find. And if you want to know what else Rockstar has changed since launch, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Hold This Button During A GTA 6 Robbery",
+   "text": "In GTA six robberies, do not tap the loot button. Hold it. Kotaku says holding triangle on PlayStation or Y on Xbox grabs all the cash or goods in a bank or jewelry store, and it works on safes too. Fewer taps, faster exit. So what is the fastest way to loot in GTA six? Hold, do not tap.",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Hold, do not tap, to loot faster.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "GTA 6 Hides Two Secret Radio Stations",
+   "text": "GTA six hides two radio stations behind posters. You unlock them with the Waink app on your in game phone. The Vault Radio needs one scan. The Sniper of La Perle needs four. You can track them under Unique Playlists. Where are the posters? Guides place the first in The Vault nightclub, and GTA six hides two radio stations behind them.",
+   "source_segs": [
+    "s11",
+    "s12"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Two secret stations, unlocked by scanning posters.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Flip Overturned Cars In GTA 6",
+   "text": "Your getaway car landed on its roof in GTA six? Sprint into it. Kotaku says your character starts shoving it, then you hold square or X to flip it back over. The same trick pushes cars down the road and boats back into the water. So can you fix a wrecked escape? Yes, if your getaway car landed on its roof, sprint into it.",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Sprint into a wreck to flip it.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ]
+}
