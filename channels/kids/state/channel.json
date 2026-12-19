@@ -1,13 +1,12 @@
 {
- "name": "Tiny Explorers Club",
+ "name": "Plot Twist Stories",
  "handle": "@TinyExplorersClub-e1o",
- "made_for_kids": true,
- "media": "cartoon",
+ "made_for_kids": false,
  "same_day": true,
- "tagline": "Explore · Learn · Have Fun! Cartoon adventures for curious kids",
+ "tagline": "Real-feeling short stories with a twist. New one every day.",
  "branding": {
-  "description": "Tiny Explorers – funny animated adventures with Alex, Lily, Buddy the corgi and Robo the robot! Dinosaurs, space, magic forests and candy lands: every story has a surprise ending and a little lesson. New cartoons every day for kids 3–10.\n\nMusic by Kevin MacLeod (incompetech.com), CC BY 4.0. Animation and voices made with AI tools.",
-  "keywords": "\"kids cartoon\" \"cartoons for kids\" \"bedtime stories\" \"kids stories\" dinosaurs \"learning for kids\" \"Tiny Explorers\"",
+  "description": "Short dramatic stories, AI-narrated, with a twist you won't see coming. New stories every day \u2013 relationships, revenge, workplace drama, strange coincidences and everything in between.\n\nNarration and visuals assembled with AI tools. Stories are fictional, written for entertainment.",
+  "keywords": "\"story time\" \"reddit stories\" \"aita stories\" \"revenge story\" \"plot twist\" \"short stories\" \"story channel\"",
   "country": "US"
  }
 }

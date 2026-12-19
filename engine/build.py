@@ -24,6 +24,10 @@ _fc = {}
 SFX_GAIN = dict(drone=.10, ping=.22, splash=.25, whoosh=.13, bubbles=.15, shimmer=.10, boom=.28, whale=.18,
                 creak=.16, vent=.12, heartbeat=.18, bloop=.7, rumble=.25, click=.3, riser=.15)
 DEFAULT_MUSIC = "Lightless_Dawn.mp3"
+# the writer picks music/sfx from the full documentary-style catalog (dark ambient, drones, mystery stingers)
+# meant for quriosa/buzzwise; a kids cartoon needs a cheerful, fixed rotation instead of trusting that choice.
+KIDS_MUSIC = ["Carefree.mp3", "Merry_Go.mp3", "Heartwarming.mp3", "Dreamer.mp3", "Clean_Soul.mp3",
+              "Fluffing_a_Duck.mp3", "Pixel_Peeker_Polka__faster.mp3"]
 END_SCREEN = 20.0          # seconds of end screen after the narration (YouTube end screens use the last 5-20 s)
 _THUMBS = {}
 
@@ -695,13 +699,21 @@ def mix_audio(ctx, mode):
         return cache[name]
 
     genv = np.ones(n, np.float32)
+    is_kids = CONFIG.get("media") == "cartoon"
     if mode == "main":
         cues = []
-        for x in ctx["tl"]:
-            m = x["seg"].get("music")
-            if m:
-                fn, off = (m, 0.0) if isinstance(m, str) else (m[0], float(m[1]))
-                cues.append((x["start"], fn, off))
+        if is_kids:
+            # the writer picks from the full documentary-style catalog (dark ambient, mystery stingers);
+            # a kids cartoon always gets one cheerful track instead of trusting that per-segment choice.
+            import hashlib as _hl
+            pick = KIDS_MUSIC[int(_hl.md5(ctx.get("name", "").encode()).hexdigest(), 16) % len(KIDS_MUSIC)]
+            cues.append((0.0, pick, 0.0))
+        else:
+            for x in ctx["tl"]:
+                m = x["seg"].get("music")
+                if m:
+                    fn, off = (m, 0.0) if isinstance(m, str) else (m[0], float(m[1]))
+                    cues.append((x["start"], fn, off))
         if not cues or cues[0][0] > 0:
             cues.insert(0, (0.0, DEFAULT_MUSIC, 0.0))
         for k, (a0, fn, off) in enumerate(cues):
@@ -717,30 +729,38 @@ def mix_audio(ctx, mode):
             place(mus, m, a0 - 0.5, 1.0)
         for x in ctx["tl"]:
             s = x["seg"]
-            for name, when in s.get("sfx", []):
-                tt = x["end"] - 0.7 if when == "end" else (x["nend"] - 12 if when == "last12" else x["start"] + float(when))
-                place(fx, sfx(name), tt, SFX_GAIN.get(name, .2))
+            if not is_kids:   # the writer's sfx/stinger picks (drone, riser...) are documentary-mood, not for a cartoon
+                for name, when in s.get("sfx", []):
+                    tt = x["end"] - 0.7 if when == "end" else (x["nend"] - 12 if when == "last12" else x["start"] + float(when))
+                    place(fx, sfx(name), tt, SFX_GAIN.get(name, .2))
             for (pt, sec) in x["pauses"]:   # dramatic beat: music drops, optional hit
                 i0, i1 = int(pt * SR), int((pt + sec) * SR)
-                genv[i0:i1] = float(s.get("pause_music", 0.08))
-                hit = s.get("pause_fx", "ping")
+                genv[i0:i1] = float(s.get("pause_music", 0.35 if is_kids else 0.08))
+                hit = None if is_kids else s.get("pause_fx", "ping")
                 if hit:
                     place(fx, sfx(hit), pt + 0.2, max(0.5, SFX_GAIN.get(hit, .3)))
         oi = int((total - 8.0) * SR)
         genv[oi:] = np.linspace(1.0, 1.9, n - oi)
     else:
         sh = ctx["short"]
-        m = read_audio(music_file(sh.get("music", DEFAULT_MUSIC)))
+        if is_kids:
+            import hashlib as _hl
+            pick = KIDS_MUSIC[int(_hl.md5((ctx.get("name", "") + "sh").encode()).hexdigest(), 16) % len(KIDS_MUSIC)]
+        else:
+            pick = sh.get("music", DEFAULT_MUSIC)
+        m = read_audio(music_file(pick))
         m = m[int(20 * SR):int(20 * SR) + n]
         if len(m) < n:
             m = np.concatenate([m, np.zeros((n - len(m), 2), np.float32)])
         place(mus, m, 0, 1.0)
-        place(fx, sfx("whoosh"), 0.0, 0.5)
-        place(fx, sfx("ping"), 0.2, 0.35)
-        for word, name in sh.get("hits", []):
-            w = next((w for w in ctx["tl"][0]["words"] if norm(w["w"]) == norm(word)), None)
-            if w:
-                place(fx, sfx(name), w["s"] - 0.05, 0.55)
+        if not is_kids:   # a documentary-style reveal stinger doesn't belong at the start of a cartoon short
+            place(fx, sfx("whoosh"), 0.0, 0.5)
+            place(fx, sfx("ping"), 0.2, 0.35)
+        if not is_kids:
+            for word, name in sh.get("hits", []):
+                w = next((w for w in ctx["tl"][0]["words"] if norm(w["w"]) == norm(word)), None)
+                if w:
+                    place(fx, sfx(name), w["s"] - 0.05, 0.55)
     env = np.abs(voice).mean(axis=1)
     k = int(0.25 * SR)
     cs = np.concatenate([[0.0], np.cumsum(env, dtype=np.float64)])
