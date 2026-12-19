@@ -33,7 +33,7 @@ jobs:
 
       - name: Python packages
         run: |
-          pip install -q -r requirements.txt tzdata kaggle
+          pip install -q -r requirements.txt tzdata kaggle six
           python -m spacy download en_core_web_sm -q || true
 
       - name: Cache voice models
