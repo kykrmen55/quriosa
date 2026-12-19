@@ -1,6 +1,6 @@
 {
  "id": "018-gotthard-ride",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Evergreen engineering journey (megaprojects category not used since Kola; journey with HUD); tenth anniversary of passenger service on Dec 11 2026 as a soft hook.",
  "title": "Ride Through the Longest Railway Tunnel on Earth",
@@ -235,9 +235,9 @@
  "outro_text": "57 KM UNDER THE ALPS",
  "next_videos": [
   {
-   "thumb": "../006-kola-borehole/thumbnail.png",
-   "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
-   "video_id": "4dyZY5njCy4"
+   "thumb": "../024-nasa-quiet-supersonic/thumbnail.png",
+   "title": "NASA Built a Supersonic Jet That Does Not Boom",
+   "video_id": "dLbuqoWAvMQ"
   },
   {
    "thumb": "../001-ocean/thumbnail.png",
@@ -294,7 +294,13 @@
      "end"
     ]
    ],
-   "music": "Ascending_the_Vale.mp3"
+   "music": "Ascending_the_Vale.mp3",
+   "bad_v": [
+    2,
+    4,
+    5,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -314,14 +320,22 @@
     "mountain road switzerland",
     "steam train"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    4,
+    7
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    9
+   ]
   },
   {
    "id": "s03",
@@ -348,7 +362,13 @@
      "end"
     ]
    ],
-   "music": "Ascending_the_Vale.mp3"
+   "music": "Ascending_the_Vale.mp3",
+   "bad_v": [
+    0,
+    1,
+    3,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -368,14 +388,24 @@
     "tunnel construction",
     "drilling rig"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Crossing_the_Chasm.mp3"
+   "music": "Crossing_the_Chasm.mp3",
+   "bad_v": [
+    0,
+    1,
+    3,
+    7,
+    8
+   ]
   },
   {
    "id": "s05",
@@ -401,7 +431,12 @@
     ]
    ],
    "music": "Inspired.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    1,
+    3,
+    6
+   ]
   },
   {
    "id": "s06",
@@ -421,14 +456,26 @@
     "construction site mountain",
     "elevator shaft"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s07",
@@ -448,14 +495,26 @@
     "steel arches",
     "rock wall"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Unseen_Horrors.mp3"
+   "music": "Unseen_Horrors.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "s08",
@@ -475,14 +534,21 @@
     "tunnel ventilation",
     "snow mountain"
    ],
-   "bad": [],
+   "bad": [
+    1
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Despair_and_Triumph.mp3"
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s09",
@@ -509,7 +575,10 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    5
+   ]
   },
   {
    "id": "s10",
@@ -536,7 +605,12 @@
      "end"
     ]
    ],
-   "music": "Heartwarming.mp3"
+   "music": "Heartwarming.mp3",
+   "bad_v": [
+    0,
+    2,
+    5
+   ]
   },
   {
    "id": "s11",
@@ -556,14 +630,26 @@
     "concrete mixer",
     "quarry"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    5,
+    9,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Ascending_the_Vale.mp3"
+   "music": "Ascending_the_Vale.mp3",
+   "bad_v": [
+    1,
+    4,
+    5
+   ]
   },
   {
    "id": "s12",
@@ -583,14 +669,22 @@
     "ticino valley",
     "swiss railway"
    ],
-   "bad": [],
+   "bad": [
+    0
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Inspired.mp3"
+   "music": "Inspired.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "s13",
@@ -610,14 +704,24 @@
     "swiss village",
     "alpine valley"
    ],
-   "bad": [],
+   "bad": [
+    3,
+    4,
+    6,
+    10,
+    11,
+    12
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    5
+   ]
   },
   {
    "id": "s14",
@@ -637,14 +741,26 @@
     "alps sunrise",
     "tunnel lights"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    5,
+    6,
+    8,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    0,
+    2,
+    3
+   ]
   }
  ],
  "shorts": [

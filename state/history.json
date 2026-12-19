@@ -307,5 +307,35 @@
    "sh3": "VVjgIMlPjWo"
   },
   "why": "Evergreen human body/brain story (category not used yet), 'story' format with a myth-vs-record twist; fills the queue after topical episodes."
+ },
+ {
+  "episode": "017-honey-never-spoils",
+  "date": "2026-12-19",
+  "topic": "Honey shelf life and five honey myths: bee vomit, never spoils, tomb honey, crystals, just sugar",
+  "category": "food & everyday things",
+  "format": "myth-vs-fact",
+  "title": "Does Honey Really Never Spoil? 5 Myths Tested",
+  "video_ids": {
+   "main": "rfXeQW3KgAQ",
+   "sh1": "hY9ht0WDb9w",
+   "sh2": "V2AJU8IPFeM",
+   "sh3": "iJJenfuDapY"
+  },
+  "why": "Evergreen everyday-food myth-vs-fact (format and kitchen category not used yet); invites shareable 'one jar = 500 bees' calculation."
+ },
+ {
+  "episode": "018-gotthard-ride",
+  "date": "2026-12-19",
+  "topic": "Gotthard Base Tunnel ride from Erstfeld to Bodio: boring machines, Sedrun shafts, squeezing rock, Piora basin, breakthrough",
+  "category": "engineering & megaprojects",
+  "format": "journey",
+  "title": "Ride Through the Longest Railway Tunnel on Earth",
+  "video_ids": {
+   "main": "jw4uWBH0TyQ",
+   "sh1": "cVETOA2_zlw",
+   "sh2": "iF3daIZFbok",
+   "sh3": "ZD4bkJ4PKJw"
+  },
+  "why": "Evergreen engineering journey (megaprojects category not used since Kola; journey with HUD); tenth anniversary of passenger service on Dec 11 2026 as a soft hook."
  }
 ]

@@ -1,7 +1,7 @@
 # Plán vydávání – Quriosa
 
 Další video vyjde: **so 19. 12. 18:00** – How Big Is the Sun Really? It Gets Absurd Fast
-Připravených scénářů ve frontě: **4**
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -69,3 +69,11 @@ Připravených scénářů ve frontě: **4**
 | ne 20. 12. 00:00 | Video | The Man Who Survived an Iron Rod Through His Skull | https://youtu.be/DpuPw6Zu0y4 |
 | ne 20. 12. 02:00 | Short | The Gage Legend Is Mostly Wrong | https://youtu.be/wsyu-ujcxYw |
 | ne 20. 12. 04:00 | Short | The Rod Is Still at Harvard | https://youtu.be/VVjgIMlPjWo |
+| ne 20. 12. 14:00 | Short | One Jar, Five Hundred Bees | https://youtu.be/hY9ht0WDb9w |
+| ne 20. 12. 16:00 | Video | Does Honey Really Never Spoil? 5 Myths Tested | https://youtu.be/rfXeQW3KgAQ |
+| ne 20. 12. 17:00 | Short | Honey Pulls Water From Bacteria | https://youtu.be/V2AJU8IPFeM |
+| ne 20. 12. 19:00 | Short | Crystallized Honey Is Not Spoiled | https://youtu.be/iJJenfuDapY |
+| ne 20. 12. 22:00 | Video | Ride Through the Longest Railway Tunnel on Earth | https://youtu.be/jw4uWBH0TyQ |
+| ne 20. 12. 23:00 | Short | Seventeen Years Dug, Seventeen Minutes Ridden | https://youtu.be/cVETOA2_zlw |
+| po 21. 12. 01:00 | Short | Rock That Squeezes Like Toothpaste | https://youtu.be/iF3daIZFbok |
+| po 21. 12. 03:00 | Short | Seven Eiffel Towers of Rock Above You | https://youtu.be/ZD4bkJ4PKJw |
