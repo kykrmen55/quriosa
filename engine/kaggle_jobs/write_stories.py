@@ -24,6 +24,11 @@ RULES = urllib.request.urlopen(RAW + "channels/kids/WRITER.md").read().decode("u
 m = re.search(r"## script\.json schema\n```json\n(.*?)\n```", urllib.request.urlopen(RAW + "RUNBOOK.md")
               .read().decode("utf-8"), re.S)
 SCHEMA = m.group(1) if m else ""
+# The pasted schema is the general one shared with this engine's other (non-kids) channels - models
+# reliably copy its exact field set and drop any field only described in prose on top of it, so splice
+# this show's required art_tags directly into the segment/short templates instead of just asking for it.
+SCHEMA = SCHEMA.replace('"id": "s01",', '"id": "s01", "art_tags": ["alex", "forest", "happy"],', 1)
+SCHEMA = SCHEMA.replace('"id": "sh1",', '"id": "sh1", "art_tags": ["lily", "castle", "curious"],', 1)
 
 history = json.load(open("inputs/history.json")) if os.path.exists("inputs/history.json") else {"used": []}
 # every story is a full episode (segments + its own shorts cut from them, per the shared schema) -
