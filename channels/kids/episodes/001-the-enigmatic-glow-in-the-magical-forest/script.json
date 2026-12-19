@@ -1,0 +1,340 @@
+{
+ "id": "001-the-enigmatic-glow-in-the-magical-forest",
+ "status": "uploaded",
+ "news": false,
+ "why": "Curiosity drives Alex and Lily into new adventures in the magical forest.",
+ "title": "The Enigmatic Glow in the Magical Forest",
+ "title_options": [
+  "Discovering the Enigma",
+  "A Sparkling Mystery",
+  "The Great Glowing Adventure"
+ ],
+ "topic": "Exploring the magical forest for unknown phenomena",
+ "category": "kids",
+ "loc": {
+  "cs": {
+   "title": "The Enigmatic Glow",
+   "hook": "Alex and Lily discover a mysterious light in the forest, and the four friends decide to investigate."
+  }
+ },
+ "publish": {
+  "description_hook": "Alex, Lily, Buddy, and Robo find a glowing treehouse that lights up the night sky, leading them on a quest to uncover the mystery behind the magical light.",
+  "tags": [
+   "magical forest",
+   "adventure",
+   "exploration",
+   "mystery"
+  ],
+  "playlist": "Magical Forest Adventures",
+  "affiliate": [
+   {
+    "label": "Starry Night Camping Gear",
+    "q": "camping gear for starry nights"
+   }
+  ]
+ },
+ "format": "journey",
+ "style": "classic",
+ "grade": "magical forest",
+ "hud": {
+  "label": "DISTANCE",
+  "unit": "m",
+  "max": 5000,
+  "marks": [
+   100,
+   1000,
+   2000,
+   3000,
+   4000,
+   5000
+  ]
+ },
+ "outro_text": "Together, Alex, Lily, Buddy, and Robo showed bravery and teamwork, and now they've solved another magical mystery!",
+ "next_videos": [
+  {
+   "thumb": "../001-nighttime-star-hunt/thumbnail.png",
+   "title": "Nighttime Star Hunt",
+   "video_id": "hQDOi0zVMkc"
+  },
+  {
+   "thumb": "../002-the-secret-space-mission/thumbnail.png",
+   "title": "The Secret Space Mission",
+   "video_id": "RtvLC9pgzSE"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/t01/t01.jpg",
+  "headline": "The Enigmatic Glow in the Magical Forest",
+  "highlight": "Adventure Awaits",
+  "badge": "NEW ADVENTURE!",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.example.com/magical-forest-mysteries"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "art_tags": [
+    "alex",
+    "forest",
+    "excited"
+   ],
+   "chapter": "Discovering the Enigmatic Glow",
+   "vqueries": [
+    "magic discovery"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One night, as Alex hopped out of bed, he spotted a sparkling light through his bedroom window. 'Lily, look at this!' Alex called, quickly grabbing a red hoodie. Buddy the corgi barked excitedly, spinning in circles and jumping up and down. Robo beamed brightly and scanned the light with his cyan eyes. 'Unusual light signature detected,' Robo said. 'Probability of magical origin: very high.' The four friends rushed to the window, where Alex pointed towards the edge of the magical forest. 'That old treehouse is glowing!' Alex exclaimed. 'Let’s go check it out!'",
+   "queries": [
+    "glowing treehouse"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "art_tags": [
+    "lily",
+    "forest",
+    "curious"
+   ],
+   "chapter": "The Mysterious Light",
+   "vqueries": [
+    "mysterious light"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "As they approached the glowing treehouse, Lily noticed something unusual. 'Look at the branches,' she said carefully, pointing to the leaves. 'They look like they're made of light.' The friends stepped closer, and the light became brighter, casting a warm blue glow around them. 'What could be making such a beautiful light?' Robo beeped softly, 'Probability of enchantment: very high.'",
+   "queries": [
+    "treehouse lights"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "art_tags": [
+    "buddy",
+    "forest",
+    "worried"
+   ],
+   "chapter": "Checking Inside the Treehouse",
+   "vqueries": [
+    "exploring inside"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Inside the treehouse, they found a small room with walls made of shimmering blue light. In the center stood a pedestal with an unfamiliar crystal. 'Wow, look at that,' Alex said in awe. 'It must be the source of the light!' But Buddy sniffed the air and barked worriedly, 'This smells weird!' The friends exchanged concerned glances, and Lily suggested, 'We should take a closer look at the crystal and see what it’s made of.'",
+   "queries": [
+    "exploring crystal"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "art_tags": [
+    "robo",
+    "forest",
+    "surprised"
+   ],
+   "chapter": "The Crystal Reveals Its Secrets",
+   "vqueries": [
+    "examining crystal"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Robo carefully placed a hand on the crystal and scanned it with his bright eyes. 'Crystal type: Enchanted Luminary,' Robo announced. 'It can produce light without burning anything, and it’s powered by magic.' The friends were amazed. 'So, this crystal is the source of our light,' Lily said, smiling. 'Maybe it’s a way to harness magic and light for good!' Robo nodded, 'Probability of positive outcome: 100%,' he said.",
+   "queries": [
+    "crystal magic"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "art_tags": [
+    "alex",
+    "forest",
+    "happy"
+   ],
+   "chapter": "Solving the Mystery",
+   "vqueries": [
+    "ending the mystery"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "With the crystal revealed, Alex and Lily felt relieved and happy. 'We solved another magical mystery!' Alex said. They turned to Buddy and Robo, both of whom nodded in agreement. 'And we did it together,' Lily added. The friends decided to keep the crystal safe to share its power. 'Thank you all for solving this together,' Robo said. 'Your teamwork was amazing.' The friends hugged and headed back to the cottage, excited for their next adventure.",
+   "queries": [
+    "solution reached"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "art_tags": [
+    "lily",
+    "forest",
+    "curious"
+   ],
+   "title": "The Curious Case of the Blue Light",
+   "text": "Lily finds a small glowing object near the treehouse while the others are exploring. 'Look, guys, I found this!' She holds up a small, blue stone. 'I wonder what it does?' Robo inspects it with his glowing eyes. 'Probability of enchantment: medium.'",
+   "source_segs": [
+    "s02"
+   ],
+   "picks": [
+    [
+     "s02",
+     2
+    ]
+   ],
+   "music": "Dark_Fog.mp3",
+   "hits": [
+    [
+     "word",
+     "enchanted"
+    ]
+   ]
+  }
+ ]
+}
