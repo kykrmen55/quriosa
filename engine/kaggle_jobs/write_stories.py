@@ -79,12 +79,14 @@ SYSTEM = (
 )
 
 os.makedirs("stories", exist_ok=True)
-used = ", ".join(history.get("used", [])[-20:]) or "(none yet)"
 n = 0
 for i in range(N_EPISODES):
+    # rebuilt every loop so episodes written earlier in this same run count as "already used" too -
+    # otherwise a cold-start (empty history) run can pick the same world/topic for every episode at once
+    used = ", ".join(history.get("used", [])[-20:]) or "(none yet)"
     user = (f"Write one full Tiny Explorers episode now (segments + its own shorts cut from them, per the "
-            f"schema). Already-used titles/worlds, do not repeat: {used}. Pick a world and lead character "
-            f"pair different from the recent ones if possible.")
+            f"schema). Already-used titles/topics/worlds, do not repeat: {used}. Pick a world and lead "
+            f"character pair different from the recent ones if possible.")
     for attempt in range(3):
         raw = ""
         try:
@@ -93,7 +95,7 @@ for i in range(N_EPISODES):
             sc["category"] = "kids"
             sc["id"] = f"story-{n:02d}"
             json.dump(sc, open(f"stories/story_{n:02d}.json", "w"), ensure_ascii=False, indent=1)
-            history.setdefault("used", []).append(sc.get("title", sc["id"]))
+            history.setdefault("used", []).append(f"{sc.get('title', sc['id'])} ({sc.get('topic', '')})")
             print("wrote", sc["id"], "-", sc.get("title"), flush=True)
             n += 1
             break
