@@ -53,13 +53,16 @@ jobs:
           python - <<'EOF'
           import json
           from pathlib import Path
-          titles = []
+          titles, ready = [], 0
           for d in sorted(Path("channels/kids/episodes").glob("*")):
               sc = json.loads((d / "script.json").read_text(encoding="utf-8")) if (d / "script.json").exists() else {}
               if sc.get("title"):
                   titles.append(sc["title"])
+              ready += sc.get("status") == "ready" and not (d / "uploaded.json").exists()
           Path("/tmp/history.json").write_text(json.dumps({"used": titles[-20:]}), encoding="utf-8")
+          Path("/tmp/queue_full").write_text("1") if ready >= 3 else None
           EOF
+          if [ -f /tmp/queue_full ]; then echo "3+ stories already queued - not writing today"; exit 0; fi
           python engine/kaggle_run.py engine/kaggle_jobs/write_stories.py /tmp/kids_stories \
             --slug plot-twist-writer --files /tmp/history.json
           python engine/kids_import.py /tmp/kids_stories

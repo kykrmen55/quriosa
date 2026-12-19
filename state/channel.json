@@ -7,5 +7,6 @@
  "same_day": false,
  "branding": {
   "country": "US"
- }
+ },
+ "long_per_day": 1
 }

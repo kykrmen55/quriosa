@@ -1,6 +1,8 @@
 # Repair run (every evening, after the 20:00 status message) – fix problems so the owner never has to
 
 The owner (Czech) wants zero work with problems: when something breaks, YOU fix it. Run unattended, no questions.
+STRATEGY.md is binding: never "fix" a problem by raising volume, weakening the variety/quality gates or anything
+else that could put monetization at risk.
 
 ## 1. Is anything wrong? (cheap check – stop here if not)
 ```

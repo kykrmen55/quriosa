@@ -1,5 +1,7 @@
 # Plot Twist Stories – writer rules
 
+STRATEGY.md (repo root) is binding for this channel too: monetization safety first, every story distinct.
+
 Read by `engine/kaggle_jobs/write_stories.py`, a free open-source LLM running on the owner's own free
 Kaggle GPU quota (never this Claude conversation – the owner was explicit: writing must not cost Claude
 tokens). Mirrors `RUNBOOK.md`'s shared `script.json` schema exactly – this channel uses the same

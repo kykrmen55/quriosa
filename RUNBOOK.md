@@ -22,6 +22,9 @@ send nothing; an automatic evening message at 20:00 tells the owner both channel
 
 ## W. Writer run (every day; full weekly tasks on Mondays) – do these in order, all in the foreground
 
+**STRATEGY.md is binding** (monetization safety first, volume caps, 6–8 min search-titled long videos until YPP,
+Monday scorecard). Read it at the start of every run; it overrides the numbers in this section.
+
 **Usage limit – survive it automatically (applies to every writer run):**
 - First, if any episode has `"status": "draft"`, finish it before anything else (a previous run was cut off by the limit).
 - Then every episode with `"status": "rewrite"` (the variety gate stopped it; reasons in `rewrite_reasons`): fix exactly
@@ -37,13 +40,14 @@ send nothing; an automatic evening message at 20:00 tells the owner both channel
    (needed for stats/comments) and read `state/history.json`, `state/stats_latest.json`, newest `state/reports/*.md`,
    `PLAN.md`, and the queue: every `episodes/*/script.json` with `"status": "ready"`.
 2. `python engine/youtube.py stats 28` (refresh numbers).
-3. **Mondays only:** the weekly Czech report (section 5 "Mondays") + monetization progress, sent to Telegram.
+3. **Mondays only:** `python engine/scorecard.py` and apply STRATEGY.md section 4 (edit `long_per_day` in
+   `state/channel.json` if the verdict says so); then the weekly Czech report (section 5 "Mondays") + monetization progress, sent to Telegram.
 4. **Low-CTR refresh:** `python engine/youtube.py ctr`; for a `refresh_candidate`, write `thumbnail_b` +
    `refresh.json` as in section 5 – but the thumbnail must be rendered, so only do it if the episode's `img/`
    exists locally; otherwise put the new title only into `refresh.json` (no "thumbnail" key) and run
    `python engine/youtube.py refresh <EP>`.
 5. **Comments:** section 4b (fetch, pick ≤ 10, reply, commit `state/comments_done.json`).
-6. **Write episodes until the queue holds 10 ready episodes** (2 are published per day; normally 7 new ones per run).
+6. **Write episodes until the queue holds 5 ready episodes** (`long_per_day` – normally 1 – is published per day).
    If your usage limit is close, write fewer but complete episodes – never a half-finished script.json. Rules:
    - **At least half of the new ones are topical**: something people are talking about in the last 7 days
      (a discovery, a mission, a record, a viral question, a big anniversary, a weird news story with a science /
@@ -54,7 +58,8 @@ send nothing; an automatic evening message at 20:00 tells the owner both channel
      (schema at the end) including `"status": "ready"`, `"publish"`, `vqueries`, `chapter` per segment,
      3 Shorts (sh1–sh3) with `desc_line` + `hashtags`, the `loc` block (20 languages), and verified `sources`. Validate with
      `python -c "import json,sys;json.load(open(sys.argv[1]))" episodes/NNN-slug/script.json`.
-   - Word count 1,300–1,850 per long video = 8–12 min (rendered without you – it must be ≥ 8:00 by itself; 8+ min allows mid-roll ads).
+   - Word count: until the channel is in YPP 950–1,250 words = 6–8 min with a search-phrase title (STRATEGY.md §3);
+     after YPP 1,300–1,850 words = 8–12 min (≥ 8:00 allows mid-roll ads).
    - **Variety (mandatory, protects monetization):** follow section "V. Variety & own value" below and run
      `python engine/variety.py NNN-slug` before setting `"ready"` – it must print "variety OK".
    - Choose image `queries` and `vqueries` carefully (an automatic CLIP check filters them, nobody else).
@@ -146,7 +151,7 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
 
 **Script rules (retention is everything):**
 - Total narration **1,600–1,850 words** (Kokoro at speed 0.86 ≈ 150 wpm → ~10:30–12:00). Hard minimum: the
-  rendered `main.mp4` must be ≥ 8:00 (`check.py` enforces it). If shorter, add a segment and re-render.
+  rendered `main.mp4` must reach `check.py`'s minimum (channel.json `min_main_sec`, default 6:00; 8:00 after YPP). If shorter, add a segment and re-render.
   Length must come from more great facts, never from padding or repetition – retention matters more.
 - 0–20 s hook (see "Quest structure" below): start in the middle of the most extreme fact, promise a payoff at the end ("…and what we
   found at the bottom isn't an animal"). No intro, no "welcome back", no channel name.

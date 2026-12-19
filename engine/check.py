@@ -4,7 +4,11 @@
 """
 import re, subprocess, sys
 
-from common import ep_dir, load_script
+from common import CONFIG, ep_dir, load_script
+
+# STRATEGY.md: until a channel is in YPP, long videos aim for retention (6-8 min), not mid-roll length
+MIN_SEC = CONFIG.get("min_main_sec", 360)
+MIN_WORDS = CONFIG.get("min_words", 900)
 
 
 def probe(p):
@@ -42,7 +46,7 @@ def main():
     res("main.mp4 exists", main_mp4.exists())
     if main_mp4.exists():
         d, w, h = probe(main_mp4)
-        res("main duration >= 8:00", d >= 480, f"{d / 60:.2f} min")
+        res(f"main duration >= {MIN_SEC // 60}:{MIN_SEC % 60:02d}", d >= MIN_SEC, f"{d / 60:.2f} min")
         res("main is 1920x1080", (w, h) == (1920, 1080), f"{w}x{h}")
         L = loudness(main_mp4)
         res("main loudness -16..-12 LUFS", L is not None and -16 <= L <= -12, f"{L} LUFS")
@@ -56,7 +60,7 @@ def main():
             res(f"{p.name} not black", black_ratio(p, d) < 0.05)
     res("thumbnail.png exists", (ep / "thumbnail.png").exists())
     words = sum(len(x["text"].split()) for x in sc["segments"])
-    res("narration >= 1300 words", words >= 1300, f"{words} words")
+    res(f"narration >= {MIN_WORDS} words", words >= MIN_WORDS, f"{words} words")
     sys.exit(0 if ok else 1)
 
 

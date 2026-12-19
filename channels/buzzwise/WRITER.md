@@ -1,5 +1,7 @@
 # Buzzwise – daily writer run (news explainer channel)
 
+**Read STRATEGY.md first – it is binding and wins over this file on volume, length and topics.**
+
 Buzzwise (YouTube, English, audience USA + UK + worldwide) explains **today's most talked-about story** fast,
 clearly and with real facts. The engine is shared with Quriosa: read `RUNBOOK.md` sections 1–2 (script rules,
 Shorts rules, translations `loc`, schema) – they all apply – plus the differences below. Everything for the
@@ -24,9 +26,9 @@ today's 2 fresh episodes are done.
    **Never:** politics, elections, wars, crime/true crime, celebrities' private lives, tragedies for shock,
    medical advice, conspiracy theories, anything unverified. Pick the story with the biggest curiosity gap
    that you can verify with 2 reputable sources (Reuters, AP, BBC, NASA, Nature, The Verge, Ars Technica…).
-4. Write TWO episodes (2 different stories of the day; the second may be yesterday's still-trending story), each `channels/buzzwise/episodes/NNN-slug/script.json` (next free numbers), `"status": "ready"`,
+4. Write ONE episode (the day's best story – `long_per_day` in state/channel.json is the daily number; write that many), as `channels/buzzwise/episodes/NNN-slug/script.json` (next free numbers), `"status": "ready"`,
    `"news": true`, category = one of: tech, ai, science, space, internet, weird, records, nature-event, business.
-   - Long video 1,300–1,850 words (8–12 min, ≥ 8:00); follow the RUNBOOK retention playbook: what happened → why it's a big deal → the surprising details →
+   - Long video 950–1,250 words (6–8 min) until the channel is in YPP, title = the exact phrase people search (STRATEGY.md §3); follow the RUNBOOK retention playbook: what happened → why it's a big deal → the surprising details →
      what happens next. Hook in the first sentence ("Yesterday, …"). State dates explicitly ("on December 9").
    - **Variety & own value (RUNBOOK section V, mandatory):** don't just retell the news – add the context people
      can't get from the headline (how it compares, why it matters to an ordinary person, what experts disagree on,
@@ -38,7 +40,7 @@ today's 2 fresh episodes are done.
      for free – use concrete b-roll: "server room", "rocket launch", "storm clouds timelapse", "stock market screen").
    - Playlists: tech/ai → "Tech & AI", science/space → "Science & Space", internet/weird/records → "Viral & Weird",
      nature-event → "Planet Earth Events", business → "Money & Companies".
-5. Mondays also: a short Czech report to Telegram based on `channels/buzzwise/state/stats_latest.json` (what worked,
+5. Mondays also: `CHANNEL=buzzwise python engine/scorecard.py`, apply STRATEGY.md §4, then a short Czech report to Telegram based on `channels/buzzwise/state/stats_latest.json` (what worked,
    what didn't, what changes next week, subscribers).
 6. Commit `channels/buzzwise/`, `git push` (on rejection `git pull --rebase`).
 7. No routine Telegram message – follow the Telegram policy in RUNBOOK.md (top): only the Monday report or one plain

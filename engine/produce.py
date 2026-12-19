@@ -19,8 +19,9 @@ from common import ROOT, STATE, EPISODES, ASSETS, CONFIG, CHANNEL, jload, jsave
 
 ET = ZoneInfo("America/New_York")
 PRG = ZoneInfo("Europe/Prague")
-PER_DAY = int(os.environ.get("LONG_PER_DAY", "2"))     # long videos per channel per day
-SHORTS_PER_EP = 3                                        # 2 episodes x 3 Shorts = 6 Shorts a day
+# long videos per channel per day: channel.json "long_per_day" (set by the Monday scorecard, see STRATEGY.md)
+PER_DAY = int(os.environ.get("LONG_PER_DAY") or CONFIG.get("long_per_day", 1))
+SHORTS_PER_EP = 3                                        # each long video brings 3 Shorts
 # Publishing hours (US Eastern) rotate by day so the weekly report can compare which times work best.
 SLOT_SETS = [
     {"main": [11, 17], "shorts": [8, 10, 13, 15, 19, 21]},

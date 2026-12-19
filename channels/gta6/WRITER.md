@@ -1,5 +1,7 @@
 # GTA 6 Moments – daily writer run (narrated GTA 6 secrets, facts & guides)
 
+**Read STRATEGY.md first – it is binding and wins over this file on volume, length and topics.**
+
 GTA 6 Moments (YouTube, English, worldwide gaming audience) explains **GTA 6** – hidden details, easter eggs,
 secrets, tips & guides, the map of Leonida vs real Florida, rankings, records and fresh game updates – in a
 narrated video over real GTA 6 gameplay. The engine is shared with Quriosa/Buzzwise: read `RUNBOOK.md`
@@ -29,13 +31,13 @@ content, politics, real crimes, real living people as subject. No violence-glori
 ## Every day (06:30 UTC), in order, all in the foreground
 1. `pip install -q google-api-python-client google-auth google-auth-oauthlib`; read
    `channels/gta6/state/history.json` (never repeat a topic) and `stats_latest.json` if present.
-2. Write TWO episodes `channels/gta6/episodes/NNN-slug/script.json` (next free numbers), `"status": "ready"`,
+2. Write ONE episode (or `long_per_day` from state/channel.json) `channels/gta6/episodes/NNN-slug/script.json` (next free numbers), `"status": "ready"`,
    category = one of: secrets, easter-eggs, tips, guide, map, versus, ranking, news, records.
    - Topic ideas: "15 hidden details in GTA 6 you missed", "Leonida vs real Miami", "GTA 6 tips nobody tells you",
      "every vehicle class explained", "how the wanted system works", "biggest GTA 6 records so far",
      "GTA 6 vs GTA 5: 12 differences", "what's new in the latest update", "best ways to make money (legit, no
      glitches)". Pick what people search right now (web search "GTA 6" news/trends of the last days).
-   - Long video 1,300–1,850 words (8–12 min, ≥ 8:00), countdown / list formats work best, every item a concrete
+   - Long video 950–1,250 words (6–8 min) until the channel is in YPP, title = the exact phrase people search (STRATEGY.md §3), countdown / list formats work best, every item a concrete
      verifiable fact. Hook in the first sentence. Retention playbook from RUNBOOK applies.
    - **Variety & own value (RUNBOOK section V):** vary `format` and `style`; run
      `CHANNEL=gta6 python engine/variety.py NNN-slug` → must print "variety OK" before `"ready"`.
@@ -44,7 +46,7 @@ content, politics, real crimes, real living people as subject. No violence-glori
    - `publish` block (gaming tags, category not needed), `loc` translations (20 languages), `sources`.
    - Playlists: secrets/easter-eggs → "GTA 6 Secrets & Easter Eggs", tips/guide → "GTA 6 Tips & Guides",
      map/versus → "Leonida vs Real Life", ranking/records → "GTA 6 Top Lists", news → "GTA 6 News".
-3. Keep 2 backup episodes queued (evergreen topics, `"backup": true`) after today's 2 are done.
-4. Mondays also: a short Czech report to Telegram from `channels/gta6/state/stats_latest.json`.
+3. Keep 2 backup episodes queued (evergreen topics, `"backup": true`) after today's episode is done.
+4. Mondays also: `CHANNEL=gta6 python engine/scorecard.py`, apply STRATEGY.md §4, then a short Czech report to Telegram from `channels/gta6/state/stats_latest.json`.
 5. Commit `channels/gta6/`, `git push` (on rejection `git pull --rebase`).
 6. No routine Telegram message – follow the Telegram policy in RUNBOOK.md (top). Never print or commit secrets.
