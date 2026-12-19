@@ -90,7 +90,8 @@ def upload_one(y, path, m):
                     "tags": m.get("tags", [])[:30], "categoryId": m.get("category", "27"),
                     "defaultLanguage": "en", "defaultAudioLanguage": "en"},
         "status": {"privacyStatus": "private" if pa else m.get("privacy", "private"),
-                   "selfDeclaredMadeForKids": False, "containsSyntheticMedia": m.get("synthetic", True)},
+                   "selfDeclaredMadeForKids": bool(CONFIG.get("made_for_kids", False)),
+                   "containsSyntheticMedia": m.get("synthetic", True)},
     }
     if pa:
         body["status"]["publishAt"] = pa
