@@ -444,6 +444,8 @@ def fmt_hud(v, hud):
 
 def overlay_main(img, d, ctx, t, hv):
     W, H, tl, hud = ctx["W"], ctx["H"], ctx["tl"], EP.sc["hud"]
+    if CONFIG.get("media") == "cartoon":
+        hud = None  # a progress counter doesn't fit a kids story format
     if hud and 1.0 < t < ctx["total"] - 7.5:
         mx = float(hud.get("max", 1)) or 1
         d.text((70, 52), hud.get("label", "").upper(), font=font(26, "SemiBold"), fill=(170, 205, 230),
