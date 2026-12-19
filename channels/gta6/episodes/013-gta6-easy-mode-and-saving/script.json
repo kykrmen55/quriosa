@@ -1,0 +1,500 @@
+{
+ "id": "013-gta6-easy-mode-and-saving",
+ "status": "ready",
+ "news": false,
+ "why": "Dec 2026: players search for a GTA 6 difficulty setting and lose progress to autosave; Push Square's 'hidden easy mode' report plus save-slot rules; own value: 16-file math, rotation plan, test method",
+ "title": "GTA 6 Has No Easy Mode… Except These 2 Settings",
+ "title_options": [
+  "GTA 6 Has No Easy Mode… Except These 2 Settings",
+  "GTA 6 Difficulty: The Hidden Easy Mode and Saving Guide",
+  "Don't Lose Progress: GTA 6 Settings You Must Know"
+ ],
+ "topic": "GTA 6 has no difficulty slider: Accessible Combat and Reduced Vehicle Damage toggles, wider accessibility options, 15 manual saves plus autosave, how to avoid losing progress",
+ "category": "guide",
+ "loc": {
+  "cs": {
+   "title": "GTA 6 nemá lehkou obtížnost… kromě těchto 2 voleb",
+   "hook": "GTA 6 nemá posuvník obtížnosti, ale dvě přístupnostní volby fungují jako lehký režim. Ukážeme, kde jsou, co dělají a jak správně ukládat.",
+   "shorts": {
+    "sh1": "GTA 6 má skrytý lehký režim",
+    "sh2": "GTA 6 má 15 slotů pro uložení",
+    "sh3": "Ulož ručně, než GTA 6 vypneš"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 nemá ľahkú obtiažnosť… okrem týchto 2 volieb",
+   "hook": "GTA 6 nemá posuvník obtiažnosti, ale dve voľby prístupnosti fungujú ako ľahký režim. Ukážeme, kde sú, čo robia a ako správne ukladať.",
+   "shorts": {
+    "sh1": "GTA 6 má skrytý ľahký režim",
+    "sh2": "GTA 6 má 15 slotov na uloženie",
+    "sh3": "Ulož ručne, kým GTA 6 vypneš"
+   }
+  },
+  "pl": {
+   "title": "GTA 6 nie ma łatwego trybu… poza tymi 2 opcjami",
+   "hook": "GTA 6 nie ma suwaka trudności, ale dwie opcje dostępności działają jak łatwy tryb. Pokazujemy, gdzie są, co robią i jak dobrze zapisywać grę.",
+   "shorts": {
+    "sh1": "GTA 6 ma ukryty łatwy tryb",
+    "sh2": "GTA 6 ma 15 slotów zapisu",
+    "sh3": "Zapisz ręcznie, zanim wyłączysz GTA 6"
+   }
+  },
+  "de": {
+   "title": "GTA 6 hat keinen leichten Modus… außer diesen 2 Optionen",
+   "hook": "GTA 6 hat keinen Schwierigkeitsregler, doch zwei Barrierefreiheits-Optionen wirken wie ein leichter Modus. Wir zeigen, wo sie sind, was sie tun und wie man richtig speichert.",
+   "shorts": {
+    "sh1": "GTA 6 hat einen versteckten leichten Modus",
+    "sh2": "GTA 6 hat 15 Speicherplätze",
+    "sh3": "Speichere manuell, bevor du GTA 6 ausmachst"
+   }
+  },
+  "fr": {
+   "title": "GTA 6 n'a pas de mode facile… sauf ces 2 options",
+   "hook": "GTA 6 n'a pas de curseur de difficulté, mais deux options d'accessibilité font office de mode facile. On vous montre où elles sont, ce qu'elles font et comment bien sauvegarder.",
+   "shorts": {
+    "sh1": "GTA 6 cache un mode facile",
+    "sh2": "GTA 6 a 15 emplacements de sauvegarde",
+    "sh3": "Sauvegarde à la main avant de quitter GTA 6"
+   }
+  },
+  "es": {
+   "title": "GTA 6 no tiene modo fácil… salvo estas 2 opciones",
+   "hook": "GTA 6 no tiene control de dificultad, pero dos opciones de accesibilidad hacen de modo fácil. Te mostramos dónde están, qué hacen y cómo guardar bien la partida.",
+   "shorts": {
+    "sh1": "GTA 6 tiene un modo fácil oculto",
+    "sh2": "GTA 6 tiene 15 ranuras de guardado",
+    "sh3": "Guarda a mano antes de apagar GTA 6"
+   }
+  },
+  "pt": {
+   "title": "GTA 6 não tem modo fácil… exceto estas 2 opções",
+   "hook": "GTA 6 não tem controle de dificuldade, mas duas opções de acessibilidade funcionam como modo fácil. Mostramos onde estão, o que fazem e como salvar direito.",
+   "shorts": {
+    "sh1": "GTA 6 tem um modo fácil escondido",
+    "sh2": "GTA 6 tem 15 espaços para salvar",
+    "sh3": "Salve manualmente antes de desligar GTA 6"
+   }
+  },
+  "it": {
+   "title": "GTA 6 non ha la modalità facile… tranne queste 2 opzioni",
+   "hook": "GTA 6 non ha un selettore di difficoltà, ma due opzioni di accessibilità fanno da modalità facile. Vediamo dove sono, cosa fanno e come salvare bene.",
+   "shorts": {
+    "sh1": "GTA 6 ha una modalità facile nascosta",
+    "sh2": "GTA 6 ha 15 slot di salvataggio",
+    "sh3": "Salva a mano prima di spegnere GTA 6"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 heeft geen makkelijke modus… behalve deze 2 opties",
+   "hook": "GTA 6 heeft geen moeilijkheidsschuif, maar twee toegankelijkheidsopties werken als makkelijke modus. We laten zien waar ze staan, wat ze doen en hoe je goed opslaat.",
+   "shorts": {
+    "sh1": "GTA 6 heeft een verborgen makkelijke modus",
+    "sh2": "GTA 6 heeft 15 opslagplekken",
+    "sh3": "Sla handmatig op voor je GTA 6 uitzet"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 har inget lätt läge… förutom dessa 2 inställningar",
+   "hook": "GTA 6 har ingen svårighetsreglage, men två tillgänglighetsval fungerar som lätt läge. Vi visar var de finns, vad de gör och hur du sparar rätt.",
+   "shorts": {
+    "sh1": "GTA 6 har ett dolt lätt läge",
+    "sh2": "GTA 6 har 15 sparplatser",
+    "sh3": "Spara manuellt innan du stänger av GTA 6"
+   }
+  },
+  "tr": {
+   "title": "GTA 6'da kolay mod yok… bu 2 ayar hariç",
+   "hook": "GTA 6'da zorluk ayarı yok ama iki erişilebilirlik seçeneği kolay mod gibi çalışıyor. Nerede olduklarını, ne yaptıklarını ve nasıl doğru kayıt alacağını gösteriyoruz.",
+   "shorts": {
+    "sh1": "GTA 6'nın gizli bir kolay modu var",
+    "sh2": "GTA 6'da 15 kayıt yuvası var",
+    "sh3": "GTA 6'yı kapatmadan önce elle kaydet"
+   }
+  },
+  "ru": {
+   "title": "В GTA 6 нет лёгкого режима… кроме этих 2 настроек",
+   "hook": "В GTA 6 нет ползунка сложности, но две настройки доступности работают как лёгкий режим. Показываем, где они, что делают и как правильно сохраняться.",
+   "shorts": {
+    "sh1": "В GTA 6 есть скрытый лёгкий режим",
+    "sh2": "В GTA 6 есть 15 слотов сохранения",
+    "sh3": "Сохранись вручную, прежде чем выйти из GTA 6"
+   }
+  },
+  "uk": {
+   "title": "У GTA 6 немає легкого режиму… крім цих 2 налаштувань",
+   "hook": "У GTA 6 немає повзунка складності, але два налаштування доступності працюють як легкий режим. Показуємо, де вони, що роблять і як правильно зберігатися.",
+   "shorts": {
+    "sh1": "У GTA 6 є прихований легкий режим",
+    "sh2": "У GTA 6 є 15 слотів збереження",
+    "sh3": "Збережися вручну, перш ніж вийти з GTA 6"
+   }
+  },
+  "ar": {
+   "title": "GTA 6 بلا وضع سهل… إلا هذين الإعدادين",
+   "hook": "لا يوجد في GTA 6 شريط للصعوبة، لكن خيارين لإمكانية الوصول يعملان كوضع سهل. نوضح أين هما وماذا يفعلان وكيف تحفظ تقدمك بشكل صحيح.",
+   "shorts": {
+    "sh1": "GTA 6 فيها وضع سهل مخفي",
+    "sh2": "GTA 6 فيها 15 خانة حفظ",
+    "sh3": "احفظ يدويًا قبل إغلاق GTA 6"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 में आसान मोड नहीं है… सिवाय इन 2 सेटिंग्स के",
+   "hook": "GTA 6 में कठिनाई स्लाइडर नहीं है, पर दो एक्सेसिबिलिटी विकल्प आसान मोड जैसा काम करते हैं। हम बताते हैं कि वे कहाँ हैं, क्या करते हैं और सही तरह से सेव कैसे करें।",
+   "shorts": {
+    "sh1": "GTA 6 में छिपा हुआ आसान मोड है",
+    "sh2": "GTA 6 में 15 सेव स्लॉट हैं",
+    "sh3": "GTA 6 बंद करने से पहले हाथ से सेव करें"
+   }
+  },
+  "id": {
+   "title": "GTA 6 tak punya mode mudah… kecuali 2 pengaturan ini",
+   "hook": "GTA 6 tidak punya penggeser kesulitan, tetapi dua opsi aksesibilitas berfungsi seperti mode mudah. Kami tunjukkan letaknya, fungsinya, dan cara menyimpan dengan benar.",
+   "shorts": {
+    "sh1": "GTA 6 punya mode mudah tersembunyi",
+    "sh2": "GTA 6 punya 15 slot simpan",
+    "sh3": "Simpan manual sebelum mematikan GTA 6"
+   }
+  },
+  "ja": {
+   "title": "GTA 6にイージーモードはない…この2つの設定を除いて",
+   "hook": "GTA 6に難易度スライダーはありませんが、2つのアクセシビリティ設定がイージーモードのように働きます。場所、効果、正しいセーブ方法を解説します。",
+   "shorts": {
+    "sh1": "GTA 6に隠れたイージーモードがある",
+    "sh2": "GTA 6のセーブ枠は15個",
+    "sh3": "GTA 6を終了する前に手動でセーブ"
+   }
+  },
+  "ko": {
+   "title": "GTA 6에 쉬움 모드는 없다… 이 2가지 설정만 빼고",
+   "hook": "GTA 6에는 난이도 슬라이더가 없지만 두 가지 접근성 옵션이 쉬움 모드처럼 작동합니다. 위치와 효과, 올바른 저장 방법을 알려드립니다.",
+   "shorts": {
+    "sh1": "GTA 6에는 숨겨진 쉬움 모드가 있다",
+    "sh2": "GTA 6 저장 슬롯은 15개",
+    "sh3": "GTA 6를 끄기 전에 수동 저장하세요"
+   }
+  },
+  "vi": {
+   "title": "GTA 6 không có chế độ dễ… trừ 2 tùy chọn này",
+   "hook": "GTA 6 không có thanh độ khó, nhưng hai tùy chọn trợ năng hoạt động như chế độ dễ. Chúng tôi chỉ chỗ tìm, tác dụng và cách lưu game đúng cách.",
+   "shorts": {
+    "sh1": "GTA 6 có chế độ dễ ẩn",
+    "sh2": "GTA 6 có 15 ô lưu game",
+    "sh3": "Hãy lưu tay trước khi tắt GTA 6"
+   }
+  },
+  "th": {
+   "title": "GTA 6 ไม่มีโหมดง่าย… ยกเว้น 2 ตัวเลือกนี้",
+   "hook": "GTA 6 ไม่มีแถบปรับความยาก แต่ตัวเลือกการเข้าถึงสองอย่างทำงานเหมือนโหมดง่าย เราจะพาไปดูว่าอยู่ตรงไหน ทำอะไร และเซฟอย่างไรให้ถูกวิธี",
+   "shorts": {
+    "sh1": "GTA 6 มีโหมดง่ายซ่อนอยู่",
+    "sh2": "GTA 6 มีช่องเซฟ 15 ช่อง",
+    "sh3": "เซฟเองก่อนปิด GTA 6"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "GTA 6 has no difficulty slider, but two accessibility toggles act like an easy mode. We show where they are, what they do, what they do not do, and how the save system can quietly cost you progress.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 tips",
+   "GTA 6 guide",
+   "Rockstar Games",
+   "Vice City",
+   "GTA 6 settings",
+   "GTA 6 easy mode",
+   "GTA 6 difficulty",
+   "GTA 6 accessibility",
+   "GTA 6 save",
+   "GTA 6 autosave"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "how-it-works",
+ "style": "clean",
+ "grade": "neutral",
+ "outro_text": "SAVE BY HAND",
+ "next_videos": [
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../007-gta6-fastest-cars-ranked/thumbnail.png",
+   "title": "GTA 6 Fastest Cars: Why Every Ranking Disagrees",
+   "video_id": "hxkdnWshm9E"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "NO EASY MODE?",
+  "highlight": "EASY MODE",
+  "badge": "2 SETTINGS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.pushsquare.com/news/2026/11/gta-6-has-an-easy-mode-buried-in-an-impressive-range-of-accessibility-options",
+  "https://www.ggrecon.com/articles/gta-6-easy-mode-accessibility-options/",
+  "https://timesaver.gg/blog/gta-6-save-slots",
+  "https://gta.tech4gamers.com/gta-6/guides/how-autosave-works/",
+  "https://wantedstate.com/gta-6/how-to/",
+  "https://swisherpost.com/gaming/gta-6-updates-patch-notes-and-whats-next"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Why no slider",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "GTA six has no difficulty slider, yet two settings can make it far easier. By the end you will know exactly which two, how saving really works, and the accessibility options most players never open. First, where is the difficulty menu?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "The missing menu",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Open the settings and you will not find Easy, Normal and Hard. Several guides confirm it, and Push Square points out that Rockstar has never really dealt in difficulty levels. Every player gets the same game by default. So if a mission feels brutal, what can you actually change? The answer is hiding at the very bottom of one menu, and it is not where most people look.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Where to look",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Go to Settings, then the Gameplay tab, and scroll all the way down to the Accessibility section. That is where Push Square found two toggles it describes as an easy mode. They are not labelled that way in the game. Rockstar treats them as accessibility tools, and the game even warns that switching them on significantly changes the balance and experience. So what does each one do?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Accessible Combat",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The first toggle is called Accessible Combat. Reports describe it as weakening enemies, so they have less health and deal less damage to your character. Think of it as a shield for the shooting parts of the game, such as gunfights, ambushes and getaway missions that turn into firefights. One thing to know before you try it: guides word the exact numbers differently, and Rockstar has not published a damage table. So treat any percentage you see online as a guess.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Reduced Vehicle Damage",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The second toggle is Reduced Vehicle Damage. It makes your vehicles tougher, so crashes and gunfire hurt them less. If you have ever lost a mission because a getaway car caught fire, this is the one that matters. Here is a practical way to think about it. Accessible Combat protects you on foot. Reduced Vehicle Damage protects you on the road. Together they cover most of what kills players. But does using them cost you anything?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "No penalty",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Good news. Push Square tested it, and other guides repeat the result: turning these options on does not disable trophies or achievements, and it does not stop you from saving. Both work from the very start of the game. And neither makes you invincible. You can still lose, you will just lose less often. Please note one disagreement. One guide counts four easy mode style settings, including simplified minigames, while most reports name only two. So check your own menu after the next patch.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this is useful so far, subscribe. There is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Who it is for",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Who should use these switches? Not only beginners. Think about a player with an hour a night who wants to see the story, not repeat one firefight ten times. Think about someone returning to shooters after years away. Think about a player with sore hands who needs lighter controls. Each of them gets a better evening from a small change. And here is a point many forget: it is a single player game mode choice, so nobody else is affected. What is the harm in trying it for one mission?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Test it yourself",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a simple experiment. Pick one mission that frustrated you. Save by hand first. Play it once with the toggles off, and once with both on. Notice how many times you died, and whether you still feel challenged. If the fight feels empty, turn one toggle off and keep the other. Many players will want the vehicle toggle on and the combat toggle off, or the reverse. Because the settings are separate, you can mix them. Is there a downside? Only one: the game itself warns that the experience changes.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "More accessibility",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Those two are only the headline. Push Square describes a wide range of accessibility options. Reports list aim assist and lock on options, customizable button taps and holds, multiple controller layouts, subtitle and caption choices, and screen narration. There are also low vision tools, including a high contrast setting and a one toggle brightness modifier, plus adjustable motion blur. If a long session gives you eye strain or sore hands, these are worth ten minutes. Now for the part that has cost players real progress. How does saving work?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Fifteen plus one",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is our own math from the guides. GTA six gives you fifteen manual save slots plus one autosave. That makes sixteen save files in total. Sounds like plenty, right? But the rules matter. Guides say you can save manually only in free roam, not in the middle of a mission. So when a mission starts, the safe return point is the save you made before it. Why does that change how you play?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Autosave trap",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Because the autosave is not a safety net you can fully trust. Guides say it runs mainly after missions. One guide warns that free roam activities do not trigger it, so if you spend an evening exploring and then switch the console off, you could lose that time. Another adds a nasty detail: loading an older manual save also overwrites your autosave. In plain words, loading the wrong file can erase newer progress. And yes, Rockstar has already touched this system.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "What Rockstar fixed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The November twenty third patch, version zero one point zero zero two point zero zero two, fixed autosave not saving correctly, according to the guides we checked. That is a reminder that this system has had real bugs. So here is a habit worth building. Before you switch off, save by hand in a fresh slot. Use a rotation, for example three slots you cycle through, so one bad save never costs you a whole week. Now, is there anything you should not rely on?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Save routine in numbers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us put the save system into numbers. Fifteen manual slots. Divide them into five groups of three. Use one group per chapter of play, and rotate inside it. That way you always keep an older file from before a bad decision, and your newest files stay fresh. It costs about ten seconds per save. Over a thirty hour playthrough, saving twice per hour is sixty saves and about ten minutes of your time. Compare that with replaying one lost evening. Which is cheaper?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "What not to assume",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Yes. One guide says there is no mission replay menu, so a failed mission means loading a save rather than picking it from a list. Other details differ between sites, and several guides are written by fans, not by Rockstar. That is why we only quote what multiple sources agree on. When in doubt, Rockstar Support is the final word, and patches can change any of this. So what is the smartest setup for a new player?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "Common mistakes",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Three mistakes come up again and again. First, saving over the same slot every time, so one corrupted or regretted save wipes your only copy. Second, trusting the autosave after long free roam sessions. Third, loading an old file without checking, which according to one guide also overwrites the autosave. Do you see the pattern? Every mistake comes from assuming the game protects you. It protects you less than you think, so build the habit yourself.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s17",
+   "chapter": "A setup that works",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a simple plan. One: if you want a calmer first playthrough, switch on Accessible Combat and Reduced Vehicle Damage from the start. Nothing is locked, and you can turn them off later. Two: check the accessibility menu for controls and display options that suit your hands and eyes. Three: save by hand before every mission and before you quit. That takes under a minute and protects hours.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s18",
+   "chapter": "The honest verdict",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So does GTA six have an easy mode? Not by name. But two toggles at the bottom of the gameplay settings do the job, they do not cost you trophies, and they do not stop you from saving. The game does not shame you for using them, and it does not need to. Players play for different reasons, and a heist is still a heist. If this saved you a headache, the next video on screen is a good one to watch next.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6 Has A Hidden Easy Mode",
+   "text": "GTA six has no difficulty slider. But two switches at the bottom of the gameplay settings act like an easy mode. Accessible Combat weakens enemies. Reduced Vehicle Damage makes your vehicles tougher. Push Square found neither one makes you invincible, and neither turns off trophies or saving. So where is the difficulty slider? There is none, but two switches at the bottom of the gameplay settings.",
+   "source_segs": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Two settings act as a hidden easy mode.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "GTA 6 Has 15 Save Slots",
+   "text": "GTA six has fifteen manual save slots and one autosave. That is sixteen files. But guides say you can save by hand only in free roam, not during a mission. So the save you make before a mission is your way back. Is the autosave enough? Not always, and that is why GTA six players rotate their slots.",
+   "source_segs": [
+    "s11",
+    "s12"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "15 manual saves, 1 autosave.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Save By Hand Before You Quit GTA 6",
+   "text": "Do this before you switch off GTA six. One guide warns that free roam activities do not trigger the autosave. Another says loading an older manual save overwrites it. Rockstar even fixed an autosave bug in the November twenty third patch. So save by hand first, in a fresh slot. Why? Because before you switch off GTA six, a one minute habit can save hours.",
+   "source_segs": [
+    "s12",
+    "s13"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Autosave can miss free roam progress.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ]
+}
