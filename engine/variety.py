@@ -61,8 +61,9 @@ def check(ep):
     if sc.get("format") and len(recent) >= 2 and all(r.get("format") == sc["format"] for r in recent[:2]):
         probs.append(f"formát „{sc['format']}“ potřetí za sebou")
     # quest structure (RUNBOOK): short hook that promises, several mini-questions, every video standalone
+    # - this is the quriosa/buzzwise fact-quiz format and doesn't fit a kids' narrative story, so skip it there
     segs = sc.get("segments") or []
-    if segs:
+    if segs and sc.get("category") != "kids":
         hook = re.split(r"(?<=[.!?])\s+", segs[0].get("text", "").strip())[:3]
         if len(" ".join(hook).split()) > 55:
             probs.append("háček je moc dlouhý – první 3 věty mají mít max ~45 slov a říct, co divák dostane")
