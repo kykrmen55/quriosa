@@ -61,9 +61,10 @@ def main():
     img = th.get("image")
     if not img:
         sid = sc["segments"][min(1, len(sc["segments"]) - 1)]["id"]
-        img = f"img/{sid}/00.jpg"
+        seg_pics = sorted((ep / "img" / sid).glob("*.*")) if (ep / "img" / sid).exists() else []
+        img = seg_pics[0].relative_to(ep).as_posix() if seg_pics else f"img/{sid}/00.jpg"
     if not (ep / img).exists():      # e.g. that segment's images were skipped – use any picture of the episode
-        pics = sorted((ep / "img").glob("*/*.jpg"))
+        pics = sorted((ep / "img").glob("*/*.*"))
         img = pics[min(len(pics) - 1, 3)].relative_to(ep).as_posix() if pics else img
     if (ep / img).exists():
         im = cover(ep / img)
