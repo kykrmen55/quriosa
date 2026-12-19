@@ -44,6 +44,10 @@ def upload_dataset(files, me, slug):
                          check=False).strip()[-300:], flush=True)
         else:
             print(kaggle("datasets", "create", "-p", td, "-r", "zip", "--dir-mode", "zip").strip()[-300:], flush=True)
+    for _ in range(20):  # new/updated dataset processes asynchronously; wait or the kernel push rejects it
+        if kaggle("datasets", "status", f"{me}/{ds_slug}", check=False).strip().lower() == "ready":
+            break
+        time.sleep(15)
     return f"{me}/{ds_slug}"
 
 
