@@ -1,0 +1,12 @@
+[
+ {
+  "time": "2026-12-19T13:37:08Z",
+  "channel": "kids",
+  "episode": "-",
+  "step": "fronta scénářů",
+  "error": "queue empty in catch-up run",
+  "output_tail": [],
+  "traceback": "NoneType: None\n",
+  "fixed": false
+ }
+]
