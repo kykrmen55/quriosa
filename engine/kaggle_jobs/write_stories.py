@@ -72,6 +72,10 @@ def extract_json(text):
     words = sum(len(s.get("text", "").split()) for s in segs)
     if len(segs) < 4 or words < 350:
         raise ValueError(f"episode too thin: {len(segs)} segments, {words} words narration (need >=4 segs, >=350 words)")
+    shorts = [s for s in sc.get("shorts", []) if len(s.get("text", "").split()) >= 25]
+    if len(shorts) < 2:
+        raise ValueError(f"need >=2 shorts of 25+ words each, got {[len(s.get('text', '').split()) for s in sc.get('shorts', [])]}")
+    sc["shorts"] = shorts[:3]
     return sc
 
 
@@ -94,6 +98,8 @@ for i in range(N_EPISODES):
             f"5 segments. IMPORTANT: each segment's \"text\" must be a full paragraph of 70-110 words - "
             f"describe the scene, what people say to each other (real quoted dialogue), and what they "
             f"feel. Do not write a single short sentence per segment; that makes an unusably thin story. "
+            f"Also write exactly 3 \"shorts\" (sh1, sh2, sh3): each a standalone 30-50 word mini-story with "
+            f"its own hook in the first sentence and its own twist in the last one - never a one-line summary. "
             f"Already-used titles/topics, do not repeat: {used}. Pick a different theme, situation and "
             f"twist from the recent ones.")
     for attempt in range(3):

@@ -20,6 +20,42 @@ def slugify(title):
     return s[:40] or "episode"
 
 
+SFX_OK = {p.stem for p in (Path(__file__).resolve().parent.parent / "assets" / "sfx").glob("*.wav")}
+
+
+def sanitize(sc):
+    """The small writer model copies the shared schema's example fields verbatim or fills them with nonsense
+    (a DISTANCE hud over a drama story, fake next_videos, an English-only 'cs' loc, template pauses on the
+    literal word "word"). Drop or repair everything the engine would otherwise render as-is."""
+    for k in ("hud", "grade", "next_videos", "loc", "sources", "affiliate", "rewrite_reasons"):
+        sc.pop(k, None)
+    pub = sc.setdefault("publish", {})
+    pub.pop("affiliate", None)
+    if not pub.get("playlist") or pub["playlist"] in ("Space & Universe",):
+        pub["playlist"] = "Plot Twist Stories"
+    (sc.get("thumbnail") or {}).pop("image", None)
+    segs = sc.get("segments", [])
+    ids = [s["id"] for s in segs]
+    for s in segs:
+        for k in ("label", "sub", "d0", "d1", "art_tags"):
+            s.pop(k, None)
+        if s.get("chapter") in (None, "", "Chapter name"):
+            s.pop("chapter", None)
+        words = {w.strip(".,!?;:\"'").lower() for w in s.get("text", "").split()}
+        s["pauses"] = [p for p in s.get("pauses", []) if str(p[0]).lower() in words and p[0] != "word"]
+        s["sfx"] = [x for x in s.get("sfx", []) if x and x[0] in SFX_OK]
+        if s.get("pause_fx") not in SFX_OK:
+            s.pop("pause_fx", None)
+    for sh in sc.get("shorts", []):
+        sh.pop("art_tags", None)
+        src = [x for x in sh.get("source_segs", []) if x in ids] or ids[:2]
+        sh["source_segs"] = src
+        sh["picks"] = [p for p in sh.get("picks", []) if p and p[0] in ids]
+        words = {w.strip(".,!?;:\"'").lower() for w in sh.get("text", "").split()}
+        sh["hits"] = [h for h in sh.get("hits", []) if h and str(h[0]).lower() in words and h[1] in SFX_OK]
+    return sc
+
+
 def next_id():
     nums = [int(p.name[:3]) for p in EPISODES.glob("[0-9][0-9][0-9]-*") if p.name[:3].isdigit()]
     return (max(nums) + 1) if nums else 1
@@ -34,7 +70,7 @@ def main():
             used_titles.add(sc["title"])
     n = next_id()
     for f in sorted(src.rglob("story_*.json")):
-        sc = json.loads(f.read_text(encoding="utf-8"))
+        sc = sanitize(json.loads(f.read_text(encoding="utf-8")))
         title = sc.get("title", f.stem)
         if title in used_titles:
             print(f"skip {f.name}: title already used ({title})")

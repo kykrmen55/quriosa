@@ -71,6 +71,7 @@ jobs:
           YT_TOKEN_JSON_KIDS: ${{ secrets.YT_TOKEN_JSON_KIDS }}
           CHANNEL: kids
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           WORKERS: "4"
           PYTHONUNBUFFERED: "1"
           CATCHUP: ${{ github.event_name == 'schedule' && github.event.schedule != '0 7 * * *' && '1' || '0' }}
