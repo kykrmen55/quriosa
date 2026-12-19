@@ -15,7 +15,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CHANNELS = {"quriosa": (ROOT / "state", ROOT / "episodes"),
             "buzzwise": (ROOT / "channels/buzzwise/state", ROOT / "channels/buzzwise/episodes"),
-            "gta6": (ROOT / "channels/gta6/state", ROOT / "channels/gta6/episodes")}
+            "gta6": (ROOT / "channels/gta6/state", ROOT / "channels/gta6/episodes"),
+            "kids": (ROOT / "channels/kids/state", ROOT / "channels/kids/episodes")}
 PER_DAY = int(os.environ.get("LONG_PER_DAY", "2"))
 
 
