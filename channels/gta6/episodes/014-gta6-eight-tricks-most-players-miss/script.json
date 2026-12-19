@@ -217,14 +217,14 @@
  "outro_text": "TRY ONE TONIGHT",
  "next_videos": [
   {
-   "thumb": "../009-gta6-hidden-mechanics-myth-or-fact/thumbnail.png",
-   "title": "9 GTA 6 Hidden Mechanics: Myth or Fact?",
-   "video_id": "d7u41ltzu50"
-  },
-  {
    "thumb": "../002-gta6-beginner-tips/thumbnail.png",
    "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
    "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
+   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+   "video_id": "VUVrCkYHX7o"
   }
  ],
  "thumbnail": {
