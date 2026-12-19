@@ -59,12 +59,18 @@ def run(job, out_dir, files=(), slug="tiny-explorers-gen", timeout=3 * 3600, gpu
     if files:
         ds_id = upload_dataset(files, me, slug)
         ds_sources = [ds_id]
-        pre = ["import os, shutil, time", "os.makedirs('inputs', exist_ok=True)",
-               f"_SRC = '/kaggle/input/{ds_id.split('/')[1]}'",
-               # the dataset can still be attaching behind the scenes even once the kernel starts running
-               "for _i in range(12):",
-               "    if os.path.isdir(_SRC): break",
+        pre = ["import os, shutil, time",
+               "os.makedirs('inputs', exist_ok=True)",
+               # Kaggle mounts an input dataset at /kaggle/input/<slug> on some kernels and at the
+               # newer /kaggle/input/datasets/<user>/<slug> on others - and it can still be attaching
+               # behind the scenes even once the kernel starts running, so check both and retry.
+               f"_CANDS = ['/kaggle/input/{ds_id.split('/')[1]}', '/kaggle/input/datasets/{ds_id}']",
+               "_SRC = None",
+               "for _i in range(18):",
+               "    _SRC = next((c for c in _CANDS if os.path.isdir(c)), None)",
+               "    if _SRC: break",
                "    print('waiting for input dataset to attach...'); time.sleep(10)",
+               "if _SRC is None: raise FileNotFoundError(f'input dataset never attached, tried {_CANDS}')",
                "for _f in os.listdir(_SRC):",
                "    _s, _d = os.path.join(_SRC, _f), os.path.join('inputs', _f)",
                "    shutil.copytree(_s, _d) if os.path.isdir(_s) else shutil.copy(_s, _d)"]
