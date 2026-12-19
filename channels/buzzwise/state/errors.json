@@ -690,5 +690,15 @@
   "output_tail": [],
   "traceback": "NoneType: None\n",
   "fixed": false
+ },
+ {
+  "time": "2026-12-19T20:38:52Z",
+  "channel": "buzzwise",
+  "episode": "-",
+  "step": "fronta scénářů",
+  "error": "queue empty in catch-up run",
+  "output_tail": [],
+  "traceback": "NoneType: None\n",
+  "fixed": false
  }
 ]
