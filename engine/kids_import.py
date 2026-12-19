@@ -33,7 +33,7 @@ def main():
         if sc.get("title"):
             used_titles.add(sc["title"])
     n = next_id()
-    for f in sorted(src.glob("story_*.json")):
+    for f in sorted(src.rglob("story_*.json")):
         sc = json.loads(f.read_text(encoding="utf-8"))
         title = sc.get("title", f.stem)
         if title in used_titles:
