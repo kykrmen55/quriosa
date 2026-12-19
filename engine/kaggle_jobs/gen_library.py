@@ -1,9 +1,9 @@
 """Kaggle GPU job: render the Tiny Explorers scene-art library once, using the trained LoRA.
 
-Inputs (via kaggle_run.py --files): the lora/ weight files from the train_lora.py run, zipped as
-lora.zip (see engine/kaggle_run.py usage below). Generates full "scene" illustrations - characters
-already composited into a world, exactly the format that worked well in the LoRA test (test_4/test_5
-in the training run): no cutout/segmentation step needed.
+Inputs (via kaggle_run.py --files): pytorch_lora_weights.safetensors from the train_lora.py run's
+lora/ directory. Generates full "scene" illustrations - characters already composited into a world,
+exactly the format that worked well in the LoRA test (test_4/test_5 in the training run): no
+cutout/segmentation step needed.
 
 Output: library/*.png + library/manifest.json (list of {"file","tags"}), downloaded straight into
 channels/kids/branding/library/ by the caller.
@@ -13,15 +13,11 @@ import json
 import os
 import subprocess
 import sys
-import zipfile
 from pathlib import Path
 
 subprocess.run(f"{sys.executable} -m pip install -q diffusers transformers accelerate safetensors", shell=True, check=True)
 import torch
 from diffusers import AutoencoderKL, StableDiffusionXLPipeline
-
-with zipfile.ZipFile("inputs/lora.zip") as z:
-    z.extractall("lora")
 
 DESC = {
     "alex": "alextx boy, messy curly brown hair, big brown eyes, red hoodie over white t-shirt, dark grey cargo pants, red and white sneakers",
@@ -45,7 +41,7 @@ MOODS = ["happy and laughing", "curious, looking around", "surprised, mouth open
 vae = AutoencoderKL.from_pretrained("madebyollin/sdxl-vae-fp16-fix", torch_dtype=torch.float16)
 pipe = StableDiffusionXLPipeline.from_pretrained("stabilityai/stable-diffusion-xl-base-1.0", vae=vae,
                                                  torch_dtype=torch.float16, variant="fp16").to("cuda")
-pipe.load_lora_weights("lora")
+pipe.load_lora_weights("inputs", weight_name="pytorch_lora_weights.safetensors")
 
 Path("library").mkdir(exist_ok=True)
 manifest = []

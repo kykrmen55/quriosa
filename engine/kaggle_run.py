@@ -61,7 +61,9 @@ def run(job, out_dir, files=(), slug="tiny-explorers-gen", timeout=3 * 3600, gpu
         ds_sources = [ds_id]
         pre = ["import os, shutil", "os.makedirs('inputs', exist_ok=True)",
                f"_SRC = '/kaggle/input/{ds_id.split('/')[1]}'",
-               "for _f in os.listdir(_SRC): shutil.copy(os.path.join(_SRC, _f), os.path.join('inputs', _f))"]
+               "for _f in os.listdir(_SRC):",
+               "    _s, _d = os.path.join(_SRC, _f), os.path.join('inputs', _f)",
+               "    shutil.copytree(_s, _d) if os.path.isdir(_s) else shutil.copy(_s, _d)"]
     with tempfile.TemporaryDirectory() as td:
         (Path(td) / "job.py").write_text("\n".join(pre) + "\n" + code, encoding="utf-8")
         (Path(td) / "kernel-metadata.json").write_text(json.dumps({
