@@ -1,6 +1,6 @@
 {
  "id": "004-a-space-adventure-together",
- "status": "ready",
+ "status": "rewrite",
  "news": false,
  "why": "Discovering space together sparks excitement and a love for exploration.",
  "title": "A Space Adventure Together",
@@ -358,5 +358,8 @@
     ]
    ]
   }
+ ],
+ "rewrite_reasons": [
+  "téma/titulek moc podobné jako 003-alien-adventure-island (50%)"
  ]
 }

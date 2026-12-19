@@ -1,6 +1,6 @@
 {
  "id": "003-alien-adventure-island",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Exploring space is a great way to inspire young minds to learn about the universe and its wonders.",
  "title": "Alien Adventure Island",
@@ -51,9 +51,14 @@
  "outro_text": "Remember, every planet is a new adventure waiting to be discovered!",
  "next_videos": [
   {
-   "thumb": "../001-space-forest/thumbnail.png",
-   "title": "Mysterious Space Forest",
-   "video_id": "001-space-forest"
+   "thumb": "../001-nighttime-star-hunt/thumbnail.png",
+   "title": "Nighttime Star Hunt",
+   "video_id": "hQDOi0zVMkc"
+  },
+  {
+   "thumb": "../002-the-secret-space-mission/thumbnail.png",
+   "title": "The Secret Space Mission",
+   "video_id": "RtvLC9pgzSE"
   }
  ],
  "thumbnail": {
