@@ -29,11 +29,11 @@ SCHEMA = m.group(1) if m else ""
 # generic one-word placeholder with a full example paragraph at the length/genre this show actually needs
 # (a hook-driven dramatic story with real quoted dialogue, not the quriosa/buzzwise fact-quiz tone).
 _EXAMPLE_TEXT = (
-    "Maya had read the text three times before she understood it. \"I'm not coming back,\" it said. "
-    "No explanation, no warning - just four words from the man she'd been married to for six years. She "
+    "Maya had read the text three times before she understood it. 'I am not coming back,' it said. "
+    "No explanation, no warning - just five words from the man she had been married to for six years. She "
     "sat at the kitchen table for a long time before she noticed the second message underneath it, sent "
-    "two minutes later from a number she didn't recognize. \"Check the storage unit before you do "
-    "anything else,\" it read. \"You deserve to know.\" Her hands were shaking as she grabbed her keys."
+    "two minutes later from a number she did not recognize. 'Check the storage unit before you do "
+    "anything else,' it read. 'You deserve to know.' Her hands were shaking as she grabbed her keys."
 )
 SCHEMA = SCHEMA.replace('"text": "…", "queries"', f'"text": {json.dumps(_EXAMPLE_TEXT)}, "queries"', 1)
 
@@ -61,22 +61,54 @@ def ask(system, user, max_new=4500):
     return tok.decode(out[0, ids.shape[1]:], skip_special_tokens=True)
 
 
-def extract_json(text):
+def parse_json(text, opener="{", closer="}"):
     text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M)
-    start = text.find("{")
-    end = text.rfind("}")
+    start, end = text.find(opener), text.rfind(closer)
     if start < 0 or end < 0:
-        raise ValueError("no JSON object found")
-    sc = json.loads(text[start:end + 1])
+        raise ValueError("no JSON found")
+    return json.loads(text[start:end + 1])
+
+
+def extract_json(text):
+    sc = parse_json(text)
     segs = sc.get("segments", [])
     words = sum(len(s.get("text", "").split()) for s in segs)
     if len(segs) < 4 or words < 350:
         raise ValueError(f"episode too thin: {len(segs)} segments, {words} words narration (need >=4 segs, >=350 words)")
-    shorts = [s for s in sc.get("shorts", []) if len(s.get("text", "").split()) >= 25]
-    if len(shorts) < 2:
-        raise ValueError(f"need >=2 shorts of 25+ words each, got {[len(s.get('text', '').split()) for s in sc.get('shorts', [])]}")
-    sc["shorts"] = shorts[:3]
     return sc
+
+
+SHORTS_SYSTEM = ("You write YouTube Shorts scripts for a story channel. Output ONLY a JSON array, no commentary. "
+                 "Inside JSON strings write dialogue with single quotes ('like this'), never double quotes.")
+
+
+def write_shorts(sc):
+    """A 7B model writes one-line Shorts when they are a small part of a big JSON, so ask for them separately:
+    3 standalone 35-50 word mini-stories (~15-25 s read aloud) spun off the episode's premise."""
+    story = " ".join(s.get("text", "") for s in sc.get("segments", []))[:2500]
+    ids = [s["id"] for s in sc.get("segments", [])]
+    ex = ("Her neighbor waved at her every single morning for eleven years. She never knew his name. The day he "
+          "moved out, he left an envelope on her porch. Inside was a photo of her as a baby, in his arms, and a note: "
+          "'Your mother asked me to watch over you.'")
+    user = (f"Story:\n{story}\n\nWrite exactly 3 different Shorts inspired by this story's premise (new characters "
+            f"or angles are fine). Each: a hook first sentence, then build-up, and a twist in the LAST sentence. "
+            f"Each text MUST be 35-50 words - count them. Example of the right length and shape ({len(ex.split())} "
+            f"words): {json.dumps(ex)}\nFormat: "
+            f'[{{"id": "sh1", "title": "4-8 word hook title", "text": "..."}}, {{"id": "sh2", ...}}, {{"id": "sh3", ...}}]')
+    for attempt in range(4):
+        try:
+            arr = parse_json(ask(SHORTS_SYSTEM, user, max_new=900), "[", "]")
+            good = [x for x in arr if isinstance(x, dict) and 28 <= len(str(x.get("text", "")).split()) <= 70
+                    and x.get("title")]
+            if len(good) >= 2:
+                for k, x in enumerate(good[:3], 1):
+                    x["id"] = f"sh{k}"
+                    x["source_segs"] = ids[(k - 1) * 2:(k - 1) * 2 + 2] or ids[:2]
+                return good[:3]
+            print(f"  shorts attempt {attempt + 1}: lengths {[len(str(x.get('text', '')).split()) for x in arr if isinstance(x, dict)]}", flush=True)
+        except Exception as e:
+            print(f"  shorts attempt {attempt + 1} failed: {e!r}", flush=True)
+    raise ValueError("could not get 2+ Shorts of 28+ words")
 
 
 SYSTEM = (
@@ -98,15 +130,16 @@ for i in range(N_EPISODES):
             f"5 segments. IMPORTANT: each segment's \"text\" must be a full paragraph of 70-110 words - "
             f"describe the scene, what people say to each other (real quoted dialogue), and what they "
             f"feel. Do not write a single short sentence per segment; that makes an unusably thin story. "
-            f"Also write exactly 3 \"shorts\" (sh1, sh2, sh3): each a standalone 30-50 word mini-story with "
-            f"its own hook in the first sentence and its own twist in the last one - never a one-line summary. "
+            f"Inside JSON strings write all dialogue with single quotes ('like this'), never double quotes - "
+            f"double quotes break the JSON. Leave \"shorts\" as an empty list; they are written separately. "
             f"Already-used titles/topics, do not repeat: {used}. Pick a different theme, situation and "
             f"twist from the recent ones.")
-    for attempt in range(3):
+    for attempt in range(4):
         raw = ""
         try:
             raw = ask(SYSTEM, user)
             sc = extract_json(raw)
+            sc["shorts"] = write_shorts(sc)
             sc["category"] = "story"
             sc["id"] = f"story-{n:02d}"
             json.dump(sc, open(f"stories/story_{n:02d}.json", "w"), ensure_ascii=False, indent=1)
