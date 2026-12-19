@@ -1,11 +1,11 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "days": 28,
  "channel": {
   "viewCount": "13421",
   "subscriberCount": "13",
   "hiddenSubscriberCount": false,
-  "videoCount": "69"
+  "videoCount": "72"
  },
  "videos": [
   {
@@ -70,7 +70,7 @@
   },
   {
    "video": "hM3qrDdJ9PA",
-   "views": 997,
+   "views": 996,
    "estimatedMinutesWatched": 110,
    "averageViewDuration": 13,
    "averageViewPercentage": 51.61,
@@ -115,18 +115,13 @@
   },
   {
    "video": "wfiGfz6rBB4",
-   "views": 692,
+   "views": 694,
    "estimatedMinutesWatched": 70,
    "averageViewDuration": 12,
    "averageViewPercentage": 45.73,
    "subscribersGained": 0,
    "likes": 4,
-   "shares": 0,
-   "title": "This Ancient Machine Predicted Eclipses #shorts",
-   "privacy": "public",
-   "published": "2026-12-13T23:00:10Z",
-   "duration": "PT27S",
-   "total_views": 694
+   "shares": 0
   },
   {
    "video": "lozmCEPc1Fc",
@@ -220,7 +215,7 @@
   },
   {
    "video": "peO1AXWcuT4",
-   "views": 162,
+   "views": 161,
    "estimatedMinutesWatched": 27,
    "averageViewDuration": 20,
    "averageViewPercentage": 73.48,
@@ -235,7 +230,7 @@
   },
   {
    "video": "pEBowLZ8pnM",
-   "views": 145,
+   "views": 144,
    "estimatedMinutesWatched": 16,
    "averageViewDuration": 18,
    "averageViewPercentage": 66.27,
@@ -310,7 +305,7 @@
   },
   {
    "video": "VV1emOmbd3k",
-   "views": 69,
+   "views": 66,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 11,
    "averageViewPercentage": 43.34,
@@ -336,7 +331,7 @@
    "privacy": "public",
    "published": "2026-12-16T01:00:01Z",
    "duration": "PT28S",
-   "total_views": 57
+   "total_views": 56
   },
   {
    "video": "HKBsIh9hTio",
@@ -355,7 +350,7 @@
   },
   {
    "video": "F0keFryf1zo",
-   "views": 40,
+   "views": 39,
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 16,
    "averageViewPercentage": 63.46000000000001,
@@ -501,7 +496,7 @@
    "privacy": "public",
    "published": "2026-12-11T17:00:35Z",
    "duration": "PT10M1S",
-   "total_views": 9
+   "total_views": 10
   },
   {
    "video": "WABwwOcEyU8",
@@ -711,7 +706,95 @@
    "privacy": "public",
    "published": "2026-12-12T15:00:26Z",
    "duration": "PT8M21S",
-   "total_views": 1
+   "total_views": 2
+  },
+  {
+   "video": "L8HNxgxvNDc",
+   "title": "Math Check: Mach 1.4 Is 924 mph #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T02:00:24Z",
+   "duration": "PT31S",
+   "total_views": 13
+  },
+  {
+   "video": "VVjgIMlPjWo",
+   "title": "The Rod Is Still at Harvard #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T00:02:48Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "wsyu-ujcxYw",
+   "title": "The Gage Legend Is Mostly Wrong #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T00:02:46Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "aIyr2vCfIHI",
+   "title": "Iron Rod Through His Head, Still Talking #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T00:02:44Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "DpuPw6Zu0y4",
+   "title": "The Man Who Survived an Iron Rod Through His Skull",
+   "privacy": "private",
+   "published": "2026-12-19T00:02:32Z",
+   "duration": "PT8M38S",
+   "total_views": 0
+  },
+  {
+   "video": "ykVaRB1eTlY",
+   "title": "Why Does an F-15 Fly Next to It? #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T00:00:21Z",
+   "duration": "PT29S",
+   "total_views": 72
+  },
+  {
+   "video": "MUmQsRylbcc",
+   "title": "Sunlight Is Thousands of Years Old #shorts",
+   "privacy": "private",
+   "published": "2026-12-18T22:52:41Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "w8etN2PVTmk",
+   "title": "The Moon's Orbit Fits Inside the Sun #shorts",
+   "privacy": "private",
+   "published": "2026-12-18T22:52:40Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "yI5DzycqybI",
+   "title": "1.3 Million Earths Fit Inside #shorts",
+   "privacy": "private",
+   "published": "2026-12-18T22:52:38Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "IYjEPEemunE",
+   "title": "How Big Is the Sun Really? It Gets Absurd Fast",
+   "privacy": "private",
+   "published": "2026-12-18T22:52:27Z",
+   "duration": "PT9M2S",
+   "total_views": 0
+  },
+  {
+   "video": "dLbuqoWAvMQ",
+   "title": "NASA Built a Supersonic Jet That Does Not Boom",
+   "privacy": "public",
+   "published": "2026-12-18T22:00:07Z",
+   "duration": "PT9M2S",
+   "total_views": 0
   },
   {
    "video": "aGqh2p_zYzk",
@@ -719,7 +802,7 @@
    "privacy": "public",
    "published": "2026-12-18T20:00:25Z",
    "duration": "PT30S",
-   "total_views": 2
+   "total_views": 18
   },
   {
    "video": "6cMvZ5l3yUk",
@@ -727,7 +810,7 @@
    "privacy": "public",
    "published": "2026-12-18T18:00:30Z",
    "duration": "PT28S",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "CFpXSGE-4lI",
@@ -743,7 +826,7 @@
    "privacy": "public",
    "published": "2026-12-18T15:00:19Z",
    "duration": "PT28S",
-   "total_views": 1
+   "total_views": 3
   },
   {
    "video": "k7qyq3Ac7bI",
@@ -759,7 +842,7 @@
    "privacy": "public",
    "published": "2026-12-18T03:00:05Z",
    "duration": "PT25S",
-   "total_views": 66
+   "total_views": 67
   },
   {
    "video": "sbWGtWYTLy0",
@@ -808,30 +891,6 @@
    "published": "2026-12-17T15:00:44Z",
    "duration": "PT28S",
    "total_views": 9
-  },
-  {
-   "video": "L8HNxgxvNDc",
-   "title": "Math Check: Mach 1.4 Is 924 mph #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T12:36:23Z",
-   "duration": "PT31S",
-   "total_views": 0
-  },
-  {
-   "video": "ykVaRB1eTlY",
-   "title": "Why Does an F-15 Fly Next to It? #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T12:36:21Z",
-   "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "dLbuqoWAvMQ",
-   "title": "NASA Built a Supersonic Jet That Does Not Boom",
-   "privacy": "private",
-   "published": "2026-12-17T12:36:07Z",
-   "duration": "PT9M2S",
-   "total_views": 0
   },
   {
    "video": "z0wR9eaL70A",
