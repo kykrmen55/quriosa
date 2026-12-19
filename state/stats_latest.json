@@ -5,15 +5,15 @@
   "viewCount": "13421",
   "subscriberCount": "13",
   "hiddenSubscriberCount": false,
-  "videoCount": "66"
+  "videoCount": "69"
  },
  "videos": [
   {
    "video": "u5NeCjJtCXI",
-   "views": 1479,
-   "estimatedMinutesWatched": 310,
+   "views": 1490,
+   "estimatedMinutesWatched": 312,
    "averageViewDuration": 22,
-   "averageViewPercentage": 102.15,
+   "averageViewPercentage": 102.02,
    "subscribersGained": 0,
    "likes": 7,
    "shares": 0,
@@ -25,10 +25,10 @@
   },
   {
    "video": "_srqfGJs84I",
-   "views": 1408,
+   "views": 1409,
    "estimatedMinutesWatched": 316,
    "averageViewDuration": 23,
-   "averageViewPercentage": 59.099999999999994,
+   "averageViewPercentage": 59.040000000000006,
    "subscribersGained": 1,
    "likes": 15,
    "shares": 0,
@@ -160,7 +160,7 @@
   },
   {
    "video": "hPBcMT5wR1c",
-   "views": 505,
+   "views": 506,
    "estimatedMinutesWatched": 101,
    "averageViewDuration": 22,
    "averageViewPercentage": 91.02,
@@ -355,7 +355,7 @@
   },
   {
    "video": "F0keFryf1zo",
-   "views": 35,
+   "views": 40,
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 16,
    "averageViewPercentage": 63.46000000000001,
@@ -382,6 +382,21 @@
    "published": "2026-12-16T03:00:06Z",
    "duration": "PT27S",
    "total_views": 31
+  },
+  {
+   "video": "uc1dMM-OJ6o",
+   "views": 21,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 91.01,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Corals Spawn by Moonlight #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T02:00:19Z",
+   "duration": "PT25S",
+   "total_views": 55
   },
   {
    "video": "oSbJQUe5ifs",
@@ -414,11 +429,26 @@
    "total_views": 12
   },
   {
+   "video": "dKp_71Tjg6o",
+   "views": 11,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 49.31,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Coldest Place Ever Measured #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T13:00:34Z",
+   "duration": "PT28S",
+   "total_views": 16
+  },
+  {
    "video": "FLhqrc_yMmI",
-   "views": 9,
+   "views": 10,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 4,
-   "averageViewPercentage": 14.529999999999998,
+   "averageViewPercentage": 14.899999999999999,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -459,8 +489,23 @@
    "total_views": 9
   },
   {
+   "video": "VMtvPvzwagE",
+   "views": 7,
+   "estimatedMinutesWatched": 30,
+   "averageViewDuration": 270,
+   "averageViewPercentage": 45.06,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "privacy": "public",
+   "published": "2026-12-11T17:00:35Z",
+   "duration": "PT10M1S",
+   "total_views": 9
+  },
+  {
    "video": "WABwwOcEyU8",
-   "views": 6,
+   "views": 7,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 10,
    "averageViewPercentage": 34.67,
@@ -534,6 +579,21 @@
    "total_views": 4
   },
   {
+   "video": "bO55uO986bQ",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 107.91999999999999,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "The Moon Is Escaping Earth #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T22:00:09Z",
+   "duration": "PT26S",
+   "total_views": 5
+  },
+  {
    "video": "Li7kdpV7stM",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -549,19 +609,34 @@
    "total_views": 3
   },
   {
-   "video": "VMtvPvzwagE",
+   "video": "KCkZvoqsbM4",
    "views": 2,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 74,
-   "averageViewPercentage": 12.48,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 99.07,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "title": "Antarctica's Ice Grows Seven Times Bigger #shorts",
    "privacy": "public",
-   "published": "2026-12-11T17:00:35Z",
-   "duration": "PT10M1S",
-   "total_views": 9
+   "published": "2026-12-16T18:00:36Z",
+   "duration": "PT27S",
+   "total_views": 2
+  },
+  {
+   "video": "NDr1dBb0eUo",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 20.35,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "If the Moon Vanished, Tides Would Shrink #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T00:00:12Z",
+   "duration": "PT26S",
+   "total_views": 3
   },
   {
    "video": "WRV6w9cR4K8",
@@ -639,12 +714,36 @@
    "total_views": 1
   },
   {
+   "video": "aGqh2p_zYzk",
+   "title": "A Supersonic Jet That Does Not Boom #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:25Z",
+   "duration": "PT30S",
+   "total_views": 2
+  },
+  {
+   "video": "6cMvZ5l3yUk",
+   "title": "We Live Where Two Clouds Overlap #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T18:00:30Z",
+   "duration": "PT28S",
+   "total_views": 1
+  },
+  {
+   "video": "CFpXSGE-4lI",
+   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
+   "privacy": "public",
+   "published": "2026-12-18T16:00:24Z",
+   "duration": "PT8M48S",
+   "total_views": 0
+  },
+  {
    "video": "sDKpQOfvTAs",
    "title": "A Belt That Was Never a Belt #shorts",
    "privacy": "public",
    "published": "2026-12-18T15:00:19Z",
    "duration": "PT28S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "k7qyq3Ac7bI",
@@ -660,7 +759,7 @@
    "privacy": "public",
    "published": "2026-12-18T03:00:05Z",
    "duration": "PT25S",
-   "total_views": 64
+   "total_views": 66
   },
   {
    "video": "sbWGtWYTLy0",
@@ -676,7 +775,7 @@
    "privacy": "public",
    "published": "2026-12-17T23:00:38Z",
    "duration": "PT28S",
-   "total_views": 52
+   "total_views": 53
   },
   {
    "video": "nOXJtdRh2M0",
@@ -684,7 +783,7 @@
    "privacy": "public",
    "published": "2026-12-17T20:00:34Z",
    "duration": "PT28S",
-   "total_views": 620
+   "total_views": 607
   },
   {
    "video": "_HA-qfzXy4s",
@@ -724,15 +823,7 @@
    "privacy": "private",
    "published": "2026-12-17T12:36:21Z",
    "duration": "PT29S",
-   "total_views": 1
-  },
-  {
-   "video": "aGqh2p_zYzk",
-   "title": "A Supersonic Jet That Does Not Boom #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T12:36:19Z",
-   "duration": "PT30S",
-   "total_views": 1
+   "total_views": 0
   },
   {
    "video": "dLbuqoWAvMQ",
@@ -751,60 +842,12 @@
    "total_views": 0
   },
   {
-   "video": "6cMvZ5l3yUk",
-   "title": "We Live Where Two Clouds Overlap #shorts",
-   "privacy": "private",
-   "published": "2026-12-17T11:29:24Z",
-   "duration": "PT28S",
-   "total_views": 1
-  },
-  {
-   "video": "CFpXSGE-4lI",
-   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
-   "privacy": "private",
-   "published": "2026-12-17T11:29:08Z",
-   "duration": "PT8M48S",
-   "total_views": 0
-  },
-  {
-   "video": "uc1dMM-OJ6o",
-   "title": "Corals Spawn by Moonlight #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T02:00:19Z",
-   "duration": "PT25S",
-   "total_views": 55
-  },
-  {
-   "video": "NDr1dBb0eUo",
-   "title": "If the Moon Vanished, Tides Would Shrink #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T00:00:12Z",
-   "duration": "PT26S",
-   "total_views": 3
-  },
-  {
-   "video": "bO55uO986bQ",
-   "title": "The Moon Is Escaping Earth #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T22:00:09Z",
-   "duration": "PT26S",
-   "total_views": 5
-  },
-  {
    "video": "Ygd50xnJtjY",
    "title": "What Happens to Earth If the Moon Disappears Tonight?",
    "privacy": "public",
    "published": "2026-12-16T21:00:14Z",
    "duration": "PT8M17S",
    "total_views": 0
-  },
-  {
-   "video": "KCkZvoqsbM4",
-   "title": "Antarctica's Ice Grows Seven Times Bigger #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T18:00:36Z",
-   "duration": "PT27S",
-   "total_views": 2
   },
   {
    "video": "l9Ym0KPCY24",
@@ -821,14 +864,6 @@
    "published": "2026-12-16T15:00:11Z",
    "duration": "PT9M46S",
    "total_views": 0
-  },
-  {
-   "video": "dKp_71Tjg6o",
-   "title": "The Coldest Place Ever Measured #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T13:00:34Z",
-   "duration": "PT28S",
-   "total_views": 16
   },
   {
    "video": "weXqT7mTq8U",
@@ -852,7 +887,7 @@
    "privacy": "public",
    "published": "2026-12-14T22:00:30Z",
    "duration": "PT10M5S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "DjWhh2xefwI",

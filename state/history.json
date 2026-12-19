@@ -277,5 +277,35 @@
    "sh3": "L8HNxgxvNDc"
   },
   "why": "Topical: NASA's X-59 quiet supersonic jet is still in flight testing (NASA Quesst updates through Dec 2026) after first supersonic flight on June 5 and Mach 1.4 on June 12; story format, aviation/engineering category."
+ },
+ {
+  "episode": "014-sun-scale",
+  "date": "2026-12-18",
+  "topic": "Scale of the Sun: Earths by width and volume, Moon orbit inside, travel times, scale model, mass share, core fusion, photon travel time, galactic orbit",
+  "category": "space",
+  "format": "scale",
+  "title": "How Big Is the Sun Really? It Gets Absurd Fast",
+  "video_ids": {
+   "main": "IYjEPEemunE",
+   "sh1": "yI5DzycqybI",
+   "sh2": "w8etN2PVTmk",
+   "sh3": "MUmQsRylbcc"
+  },
+  "why": "Evergreen scale video (format not used yet, clean style, space category); makes NASA numbers visual with own calculations (model, flight times, Moon orbit inside the Sun). Verified with NASA and Wikipedia."
+ },
+ {
+  "episode": "016-iron-rod-survivor",
+  "date": "2026-12-19",
+  "topic": "Phineas Gage story: 1848 railroad accident, recovery, the legend versus the records, life in Chile, skull and rod at Harvard, brain modeling",
+  "category": "the human body",
+  "format": "story",
+  "title": "The Man Who Survived an Iron Rod Through His Skull",
+  "video_ids": {
+   "main": "DpuPw6Zu0y4",
+   "sh1": "aIyr2vCfIHI",
+   "sh2": "wsyu-ujcxYw",
+   "sh3": "VVjgIMlPjWo"
+  },
+  "why": "Evergreen human body/brain story (category not used yet), 'story' format with a myth-vs-record twist; fills the queue after topical episodes."
  }
 ]

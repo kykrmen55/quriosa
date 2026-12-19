@@ -1,11 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **pá 18. 12. 17:00** – Something Strange Was Just Found at the Edge of Our Solar System
-Připravených scénářů ve frontě: **6**
+Další video vyjde: **so 19. 12. 18:00** – How Big Is the Sun Really? It Gets Absurd Fast
+Připravených scénářů ve frontě: **4**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 11. 12. 18:00 | Video | Two Gorillas Built a Living Ladder to Beat a Fence | https://youtu.be/VMtvPvzwagE |
 | so 12. 12. 14:00 | Short | The Only Night Launch to the Moon | https://youtu.be/HbGSgzfCpqs |
 | so 12. 12. 16:00 | Video | The Last Humans on the Moon Left 54 Years Ago This Week | https://youtu.be/VxcHjDQ636Q |
 | so 12. 12. 17:00 | Short | Orange Soil on the Moon Shocked Everyone | https://youtu.be/1BwMhZKyXTE |
@@ -62,3 +61,11 @@ Připravených scénářů ve frontě: **6**
 | pá 18. 12. 23:00 | Video | NASA Built a Supersonic Jet That Does Not Boom | https://youtu.be/dLbuqoWAvMQ |
 | so 19. 12. 01:00 | Short | Why Does an F-15 Fly Next to It? | https://youtu.be/ykVaRB1eTlY |
 | so 19. 12. 03:00 | Short | Math Check: Mach 1.4 Is 924 mph | https://youtu.be/L8HNxgxvNDc |
+| so 19. 12. 13:00 | Short | 1.3 Million Earths Fit Inside | https://youtu.be/yI5DzycqybI |
+| so 19. 12. 15:00 | Short | The Moon's Orbit Fits Inside the Sun | https://youtu.be/w8etN2PVTmk |
+| so 19. 12. 18:00 | Video | How Big Is the Sun Really? It Gets Absurd Fast | https://youtu.be/IYjEPEemunE |
+| so 19. 12. 20:00 | Short | Sunlight Is Thousands of Years Old | https://youtu.be/MUmQsRylbcc |
+| so 19. 12. 22:00 | Short | Iron Rod Through His Head, Still Talking | https://youtu.be/aIyr2vCfIHI |
+| ne 20. 12. 00:00 | Video | The Man Who Survived an Iron Rod Through His Skull | https://youtu.be/DpuPw6Zu0y4 |
+| ne 20. 12. 02:00 | Short | The Gage Legend Is Mostly Wrong | https://youtu.be/wsyu-ujcxYw |
+| ne 20. 12. 04:00 | Short | The Rod Is Still at Harvard | https://youtu.be/VVjgIMlPjWo |

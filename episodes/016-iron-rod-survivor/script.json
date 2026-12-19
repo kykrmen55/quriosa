@@ -1,6 +1,6 @@
 {
  "id": "016-iron-rod-survivor",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Evergreen human body/brain story (category not used yet), 'story' format with a myth-vs-record twist; fills the queue after topical episodes.",
  "title": "The Man Who Survived an Iron Rod Through His Skull",
@@ -223,9 +223,9 @@
  "outro_text": "THE REAL GAGE",
  "next_videos": [
   {
-   "thumb": "../007-antikythera/thumbnail.png",
-   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
-   "video_id": "NwTzPIkgpR4"
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
   },
   {
    "thumb": "../005-gorilla-ladder/thumbnail.png",
@@ -284,7 +284,13 @@
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    2,
+    3,
+    5,
+    8
+   ]
   },
   {
    "id": "s02",
@@ -304,14 +310,33 @@
     "drill rock",
     "iron bar"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -338,7 +363,15 @@
      "end"
     ]
    ],
-   "music": "Unseen_Horrors.mp3"
+   "music": "Unseen_Horrors.mp3",
+   "bad_v": [
+    0,
+    1,
+    3,
+    4,
+    7,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -358,14 +391,31 @@
     "old hotel",
     "country road"
    ],
-   "bad": [],
+   "bad": [
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -392,7 +442,12 @@
     ]
    ],
    "music": "Dreamer.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    3,
+    4,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -412,14 +467,26 @@
     "candle light",
     "bandage"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    8
+   ]
   },
   {
    "id": "s07",
@@ -446,7 +513,16 @@
      "end"
     ]
    ],
-   "music": "Hiding_Your_Reality.mp3"
+   "music": "Hiding_Your_Reality.mp3",
+   "bad_v": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s08",
@@ -473,7 +549,18 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s09",
@@ -500,7 +587,17 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9
+   ]
   },
   {
    "id": "s10",
@@ -527,7 +624,13 @@
      "end"
     ]
    ],
-   "music": "Crossing_the_Chasm.mp3"
+   "music": "Crossing_the_Chasm.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    9
+   ]
   },
   {
    "id": "s11",
@@ -547,14 +650,21 @@
     "cemetery",
     "old city"
    ],
-   "bad": [],
+   "bad": [
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Despair_and_Triumph.mp3"
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    1,
+    8,
+    9
+   ]
   },
   {
    "id": "s12",
@@ -581,7 +691,17 @@
      "end"
     ]
    ],
-   "music": "Inspired.mp3"
+   "music": "Inspired.mp3",
+   "bad_v": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s13",
@@ -608,7 +728,13 @@
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s14",
@@ -635,7 +761,17 @@
      "end"
     ]
    ],
-   "music": "Long_Road_Ahead.mp3"
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9
+   ]
   }
  ],
  "shorts": [
