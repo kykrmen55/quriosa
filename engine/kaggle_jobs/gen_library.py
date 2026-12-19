@@ -15,7 +15,10 @@ import subprocess
 import sys
 from pathlib import Path
 
-subprocess.run(f"{sys.executable} -m pip install -q diffusers transformers accelerate safetensors", shell=True, check=True)
+subprocess.run(f"{sys.executable} -m pip install -q diffusers transformers accelerate safetensors peft", shell=True, check=True)
+# Kaggle's preinstalled torchao (0.10.0) makes peft's LoRA injection raise ImportError even though torchao
+# itself is unused here - remove it so peft's availability check just returns False instead of crashing.
+subprocess.run(f"{sys.executable} -m pip uninstall -y -q torchao", shell=True, check=True)
 import torch
 from diffusers import AutoencoderKL, StableDiffusionXLPipeline
 
