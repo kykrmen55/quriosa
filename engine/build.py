@@ -727,11 +727,13 @@ def mix_audio(ctx, mode):
             m[:fi] *= np.linspace(0, 1, fi)[:, None]
             m[-fo:] *= np.linspace(1, 0, fo)[:, None]
             place(mus, m, a0 - 0.5, 1.0)
-        for x in ctx["tl"]:
+        for i, x in enumerate(ctx["tl"]):
             s = x["seg"]
             if not is_kids:   # the writer's sfx/stinger picks (drone, riser...) are documentary-mood, not for a cartoon
                 for name, when in s.get("sfx", []):
                     tt = x["end"] - 0.7 if when == "end" else (x["nend"] - 12 if when == "last12" else x["start"] + float(when))
+                    if i == 0 and tt < 1.5:
+                        continue  # no opening "gong" sfx on any channel - owner flagged it, cut everywhere
                     place(fx, sfx(name), tt, SFX_GAIN.get(name, .2))
             for (pt, sec) in x["pauses"]:   # dramatic beat: music drops, optional hit
                 i0, i1 = int(pt * SR), int((pt + sec) * SR)
@@ -753,9 +755,8 @@ def mix_audio(ctx, mode):
         if len(m) < n:
             m = np.concatenate([m, np.zeros((n - len(m), 2), np.float32)])
         place(mus, m, 0, 1.0)
-        if not is_kids:   # a documentary-style reveal stinger doesn't belong at the start of a cartoon short
-            place(fx, sfx("whoosh"), 0.0, 0.5)
-            place(fx, sfx("ping"), 0.2, 0.35)
+        # no opening whoosh+ping reveal stinger on any channel - owner flagged it as an unpleasant
+        # "gong" right at the start of every Short, so it's removed everywhere, not just for kids.
         if not is_kids:
             for word, name in sh.get("hits", []):
                 w = next((w for w in ctx["tl"][0]["words"] if norm(w["w"]) == norm(word)), None)
