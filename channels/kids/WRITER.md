@@ -32,7 +32,8 @@ audience.
 ## Format
 - Long episode: 8–12 minutes read-aloud (roughly 900–1300 words of narration across segments), 5–8
   segments, each its own beat of the story (matches `RUNBOOK.md`'s quest structure: a hook in the first
-  line, then a chain of small question→answer moments).
+  line, then a chain of small question→answer moments). This is a hard minimum, not a suggestion: fewer
+  than 5 segments or under 900 words is not a valid episode and will be rejected and retried.
 - Shorts: 30–50 words, one tiny self-contained story or a single funny beat lifted from the day's world,
   always endable in under 45 seconds read aloud.
 - Output must be valid JSON matching the shared `script.json` schema in `RUNBOOK.md`, with these

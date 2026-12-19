@@ -44,7 +44,7 @@ quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=torch.bfloa
 model = AutoModelForCausalLM.from_pretrained(MODEL, quantization_config=quant, device_map="cuda")
 
 
-def ask(system, user, max_new=3500):
+def ask(system, user, max_new=4500):
     msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt")
     ids = ids.input_ids if hasattr(ids, "input_ids") else ids  # some transformers versions return a BatchEncoding
@@ -64,6 +64,10 @@ def extract_json(text):
     missing = [o["id"] for o in sc.get("segments", []) + sc.get("shorts", []) if not o.get("art_tags")]
     if missing:
         raise ValueError(f"missing art_tags on: {missing}")
+    segs = sc.get("segments", [])
+    words = sum(len(s.get("text", "").split()) for s in segs)
+    if len(segs) < 4 or words < 600:
+        raise ValueError(f"episode too thin: {len(segs)} segments, {words} words narration (need >=4 segs, >=600 words)")
     return sc
 
 
@@ -85,8 +89,10 @@ for i in range(N_EPISODES):
     # otherwise a cold-start (empty history) run can pick the same world/topic for every episode at once
     used = ", ".join(history.get("used", [])[-20:]) or "(none yet)"
     user = (f"Write one full Tiny Explorers episode now (segments + its own shorts cut from them, per the "
-            f"schema). Already-used titles/topics/worlds, do not repeat: {used}. Pick a world and lead "
-            f"character pair different from the recent ones if possible.")
+            f"schema). This must be a full Long episode: at least 5 segments, together at least 900 words "
+            f"of narration text - not a short clip, a complete multi-beat story with a real setup, middle "
+            f"and resolution. Already-used titles/topics/worlds, do not repeat: {used}. Pick a world and "
+            f"lead character pair different from the recent ones if possible.")
     for attempt in range(3):
         raw = ""
         try:
