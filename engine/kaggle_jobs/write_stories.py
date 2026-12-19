@@ -14,10 +14,10 @@ import sys
 import urllib.request
 
 sh = lambda cmd: subprocess.run(cmd, shell=True, check=True)
-sh(f"{sys.executable} -m pip install -q transformers accelerate")
+sh(f"{sys.executable} -m pip install -q transformers accelerate bitsandbytes")
 
 import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
+from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
 RAW = "https://raw.githubusercontent.com/kykrmen55/quriosa/main/"
 RULES = urllib.request.urlopen(RAW + "channels/kids/WRITER.md").read().decode("utf-8")
@@ -32,7 +32,11 @@ N_EPISODES = int(os.environ.get("N_EPISODES", "2"))
 
 MODEL = "Qwen/Qwen2.5-7B-Instruct"
 tok = AutoTokenizer.from_pretrained(MODEL)
-model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.bfloat16, device_map="cuda")
+# bf16 weights alone (~14GB) leave no headroom for generation on a 16GB T4 and OOM immediately;
+# 4-bit quantization gets the 7B model down to ~5GB.
+quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=torch.bfloat16,
+                           bnb_4bit_quant_type="nf4", bnb_4bit_use_double_quant=True)
+model = AutoModelForCausalLM.from_pretrained(MODEL, quantization_config=quant, device_map="cuda")
 
 
 def ask(system, user, max_new=3500):
