@@ -161,6 +161,8 @@ def footage_line(ep):
     if CONFIG.get("media") == "gameplay":
         return ("Gameplay footage used with permission. Narration is AI-generated; facts checked against the sources "
                 "above.\nFan channel – not affiliated with Rockstar Games or Take-Two Interactive.")
+    if CONFIG.get("media") == "cartoon":
+        return "Artwork and narration are AI-generated. A fun, original cartoon story for kids."
     srcs = sorted({it["source"] for v in jload(ep / "credits_videos.json", {}).values() for it in v})
     line = "Images: public domain (Wikimedia Commons / NASA / NOAA)."
     if srcs:
@@ -352,6 +354,9 @@ def produce(ep, _retry=True):
             if CONFIG.get("media") == "gameplay":       # GTA 6 channel: partner gameplay instead of photos
                 step = "herní záběry"
                 run("engine/fetch_gameplay.py", name, timeout=4000)
+            elif CONFIG.get("media") == "cartoon":      # kids channel: pre-rendered AI art library
+                step = "kreslené scény"
+                run("engine/fetch_cartoon.py", name)
             else:
                 step = "obrázky"
                 run("engine/fetch_images.py", name)
@@ -359,8 +364,8 @@ def produce(ep, _retry=True):
                 run("engine/fetch_videos.py", name)
             step = "kontrola obrázků"
             try:
-                if CONFIG.get("media") != "gameplay":    # gameplay clips were already checked frame by frame
-                    run("engine/qa_media.py", name)
+                if CONFIG.get("media") not in ("gameplay", "cartoon"):  # already vetted (gameplay: frame by
+                    run("engine/qa_media.py", name)                     # frame; cartoon: own art library)
             except Exception as e:
                 warnings.append(f"kontrola obrázků neproběhla: {e}")
             step = "doporučená videa"

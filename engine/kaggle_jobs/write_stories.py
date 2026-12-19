@@ -1,0 +1,85 @@
+"""Kaggle GPU job: write the kids channel's daily stories with a free, open LLM (Qwen2.5-7B-Instruct,
+Apache-2.0) -- never this Claude conversation, per the owner's "mimo Claude" requirement.
+
+Reads the live writer rules straight from GitHub (channels/kids/WRITER.md + the script.json schema in
+RUNBOOK.md) so there is one source of truth instead of a duplicated prompt. Reads inputs/history.json
+(recent titles/worlds, uploaded by kaggle_run.py) to avoid repeats. Writes stories/story_NN.json (one
+per story, long + short) to /kaggle/working, downloaded by kaggle_run.py's caller.
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.request
+
+sh = lambda cmd: subprocess.run(cmd, shell=True, check=True)
+sh(f"{sys.executable} -m pip install -q transformers accelerate")
+
+import torch
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+RAW = "https://raw.githubusercontent.com/kykrmen55/quriosa/main/"
+RULES = urllib.request.urlopen(RAW + "channels/kids/WRITER.md").read().decode("utf-8")
+m = re.search(r"## script\.json schema\n```json\n(.*?)\n```", urllib.request.urlopen(RAW + "RUNBOOK.md")
+              .read().decode("utf-8"), re.S)
+SCHEMA = m.group(1) if m else ""
+
+history = json.load(open("inputs/history.json")) if os.path.exists("inputs/history.json") else {"used": []}
+# every story is a full episode (segments + its own shorts cut from them, per the shared schema) -
+# no separate "shorts-only" concept, so the normal engine needs no special-casing for this channel.
+N_EPISODES = int(os.environ.get("N_EPISODES", "2"))
+
+MODEL = "Qwen/Qwen2.5-7B-Instruct"
+tok = AutoTokenizer.from_pretrained(MODEL)
+model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.bfloat16, device_map="cuda")
+
+
+def ask(system, user, max_new=3500):
+    msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+    ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt").to("cuda")
+    out = model.generate(ids, max_new_tokens=max_new, temperature=0.9, top_p=0.95, do_sample=True,
+                         pad_token_id=tok.eos_token_id)
+    return tok.decode(out[0, ids.shape[1]:], skip_special_tokens=True)
+
+
+def extract_json(text):
+    text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M)
+    start = text.find("{")
+    end = text.rfind("}")
+    if start < 0 or end < 0:
+        raise ValueError("no JSON object found")
+    return json.loads(text[start:end + 1])
+
+
+SYSTEM = (
+    "You are the writer for a real children's YouTube cartoon show. Follow these rules exactly:\n\n"
+    + RULES
+    + "\n\nOutput ONLY one JSON object matching this schema (no commentary, no markdown fences):\n"
+    + SCHEMA
+)
+
+os.makedirs("stories", exist_ok=True)
+used = ", ".join(history.get("used", [])[-20:]) or "(none yet)"
+n = 0
+for i in range(N_EPISODES):
+    user = (f"Write one full Tiny Explorers episode now (segments + its own shorts cut from them, per the "
+            f"schema). Already-used titles/worlds, do not repeat: {used}. Pick a world and lead character "
+            f"pair different from the recent ones if possible.")
+    for attempt in range(3):
+        try:
+            sc = extract_json(ask(SYSTEM, user))
+            sc["category"] = "kids"
+            sc["id"] = f"story-{n:02d}"
+            json.dump(sc, open(f"stories/story_{n:02d}.json", "w"), ensure_ascii=False, indent=1)
+            history.setdefault("used", []).append(sc.get("title", sc["id"]))
+            print("wrote", sc["id"], "-", sc.get("title"), flush=True)
+            n += 1
+            break
+        except Exception as e:
+            print(f"  attempt {attempt + 1} failed: {e}", flush=True)
+    else:
+        print("  gave up on one episode", flush=True)
+
+json.dump(history, open("stories/history.json", "w"), ensure_ascii=False, indent=1)
+print(n, "stories written", flush=True)
