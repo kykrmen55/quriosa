@@ -1,0 +1,362 @@
+{
+ "id": "004-a-space-adventure-together",
+ "status": "ready",
+ "news": false,
+ "why": "Discovering space together sparks excitement and a love for exploration.",
+ "title": "A Space Adventure Together",
+ "title_options": [
+  "Our First Space Flight",
+  "Starry Night Discovery",
+  "Rocket Launch Fun"
+ ],
+ "topic": "Exploring space",
+ "category": "kids",
+ "loc": {
+  "cs": {
+   "title": "A Space Adventure Together",
+   "hook": "Join Alex and Lily on their first space adventure!",
+   "shorts": {
+    "sh1": "Curious about the stars"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Alex and Lily explore the wonders of outer space for the very first time.",
+  "tags": [
+   "space",
+   "first adventure",
+   "exploration"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   }
+  ]
+ },
+ "format": "journey",
+ "style": "classic",
+ "grade": "space",
+ "hud": {
+  "label": "DISTANCE",
+  "unit": "km",
+  "max": 384400,
+  "marks": [
+   100,
+   36000,
+   384400
+  ]
+ },
+ "outro_text": "The stars are out there waiting for us to discover them together!",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "...",
+   "video_id": "..."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "Join Alex and Lily on their first space adventure!",
+  "highlight": "Explore the stars with our brave explorers",
+  "badge": "New",
+  "side": "left"
+ },
+ "sources": [
+  "https://..."
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "art_tags": [
+    "alex",
+    "space",
+    "happy"
+   ],
+   "chapter": "Starting the Adventure",
+   "vqueries": [
+    "rocket launch night"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Alex and Lily stand in front of a small rocket ship. They're both wearing astronaut helmets. Alex looks eager, while Lily seems a bit curious but also ready for adventure.",
+   "queries": [
+    "nighttime star hunt"
+   ],
+   "sfx": [
+    [],
+    [],
+    []
+   ],
+   "pauses": [],
+   "pause_fx": "",
+   "pause_music": 0,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "art_tags": [
+    "lily",
+    "space",
+    "curious"
+   ],
+   "chapter": "The Rocket Ship is Ready",
+   "vqueries": [
+    "prepare for launch"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "They strap themselves into the seats and Lily starts to notice the controls. She points out the different buttons and switches.",
+   "queries": [
+    "first space flight"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.2
+    ]
+   ],
+   "pause_fx": "whoosh",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "art_tags": [
+    "alex",
+    "space",
+    "excited"
+   ],
+   "chapter": "Off We Go!",
+   "vqueries": [
+    "launch countdown"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Alex pushes the button, and the rocket ship hums to life. They count down and the rocket blasts off into the sky. Alex yells with excitement, while Lily clutches her helmet.",
+   "queries": [
+    "rocket launch fun"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "engine",
+     "end-0.5"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.3
+    ]
+   ],
+   "pause_fx": "engine",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "art_tags": [
+    "alex",
+    "space",
+    "wonder"
+   ],
+   "chapter": "Looking at the Stars",
+   "vqueries": [
+    "glimpse of stars"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "As they fly higher, Alex and Lily look out at the stars. The sky is so dark, and the stars shine brightly. Lily points out a planet she thinks is Mars.",
+   "queries": [
+    "first space flight"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.2
+    ]
+   ],
+   "pause_fx": "drone",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "art_tags": [
+    "robo",
+    "space",
+    "fact"
+   ],
+   "chapter": "Learning About Space",
+   "vqueries": [
+    "learn about space"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Robo floats around them, providing facts about space. He explains about constellations and the solar system.",
+   "queries": [
+    "space mission"
+   ],
+   "sfx": [
+    []
+   ],
+   "pauses": [],
+   "pause_fx": "",
+   "pause_music": 0,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "art_tags": [
+    "alex",
+    "space",
+    "hope"
+   ],
+   "chapter": "Back Home Again",
+   "vqueries": [
+    "return to Earth"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Alex and Lily decide to head back home. They wave goodbye to Robo, and the rocket safely lands. They both feel proud of their first space adventure together.",
+   "queries": [
+    "first space flight"
+   ],
+   "sfx": [
+    [
+     "landing",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "landing",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "art_tags": [
+    "buddy",
+    "space",
+    "loyal"
+   ],
+   "chapter": "Happy Rover",
+   "vqueries": [
+    "buddy joins"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Buddy the corgi comes bounding up with a toy rocket. He's happy to join in the space adventure.",
+   "queries": [
+    "space companion"
+   ],
+   "sfx": [
+    [
+     "happy_bark",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.2
+    ]
+   ],
+   "pause_fx": "happy_bark",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "art_tags": [
+    "lily",
+    "space",
+    "curious"
+   ],
+   "title": "Curious About the Stars",
+   "text": "Lily points out a bright star and wonders what it might be.",
+   "source_segs": [
+    "s04"
+   ],
+   "picks": [
+    [
+     "s04",
+     2
+    ]
+   ],
+   "music": "Dark_Fog.mp3",
+   "hits": [
+    [
+     "word",
+     "boom"
+    ]
+   ]
+  }
+ ]
+}

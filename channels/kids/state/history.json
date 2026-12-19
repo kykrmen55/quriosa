@@ -1,0 +1,28 @@
+[
+ {
+  "episode": "001-nighttime-star-hunt",
+  "date": "2026-12-19",
+  "topic": "Alex and Lily use a star map to locate different constellations in the night sky.",
+  "category": "kids",
+  "format": "journey",
+  "title": "Nighttime Star Hunt",
+  "video_ids": {
+   "main": "hQDOi0zVMkc",
+   "sh1": "jDJTMYACo6s"
+  },
+  "why": "Exploring the vastness of space fascinates children, and it's a great opportunity to teach them about stars and planets."
+ },
+ {
+  "episode": "002-the-secret-space-mission",
+  "date": "2026-12-19",
+  "topic": "Exploring the magical space world and uncovering hidden treasures.",
+  "category": "kids",
+  "format": "journey",
+  "title": "The Secret Space Mission",
+  "video_ids": {
+   "main": "RtvLC9pgzSE",
+   "sh1": "lXaUbhZtDn0"
+  },
+  "why": "Teaching children about the importance of teamwork and perseverance."
+ }
+]

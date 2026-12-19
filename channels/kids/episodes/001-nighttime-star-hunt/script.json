@@ -1,6 +1,6 @@
 {
  "id": "001-nighttime-star-hunt",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Exploring the vastness of space fascinates children, and it's a great opportunity to teach them about stars and planets.",
  "title": "Nighttime Star Hunt",
@@ -50,13 +50,7 @@
   ]
  },
  "outro_text": "Remember, even though the stars seem so far away, they're all part of our universe!",
- "next_videos": [
-  {
-   "thumb": "../001-ocean/thumbnail.png",
-   "title": "Ocean Creatures",
-   "video_id": "001-ocean"
-  }
- ],
+ "next_videos": [],
  "thumbnail": {
   "image": "img/s02/01.jpg",
   "headline": "Nighttime Star Hunt",

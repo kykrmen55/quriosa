@@ -1,0 +1,339 @@
+{
+ "id": "003-alien-adventure-island",
+ "status": "ready",
+ "news": false,
+ "why": "Exploring space is a great way to inspire young minds to learn about the universe and its wonders.",
+ "title": "Alien Adventure Island",
+ "title_options": [
+  "Alien Adventure",
+  "Island Explore",
+  "Space Quest"
+ ],
+ "topic": "Exploring an alien island in space",
+ "category": "kids",
+ "loc": {
+  "cs": {
+   "title": "Alien Adventure Island",
+   "hook": "Alex and Lily find themselves on a mysterious alien island in space. Can they solve the puzzle to find their way back home?",
+   "shorts": {
+    "sh1": "Buddy gets a treat."
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Alex and Lily discover a floating island in space filled with strange creatures and puzzles. Can they solve the riddle to find their way back home?",
+  "tags": [
+   "space exploration",
+   "alien creatures",
+   "adventure"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   }
+  ]
+ },
+ "format": "journey",
+ "style": "classic",
+ "grade": "space",
+ "hud": {
+  "label": "DISTANCE",
+  "unit": "km",
+  "max": 384400,
+  "marks": [
+   100,
+   36000,
+   384400
+  ]
+ },
+ "outro_text": "Remember, every planet is a new adventure waiting to be discovered!",
+ "next_videos": [
+  {
+   "thumb": "../001-space-forest/thumbnail.png",
+   "title": "Mysterious Space Forest",
+   "video_id": "001-space-forest"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/tice/002-alienspace.png",
+  "headline": "Alien Adventure Island",
+  "highlight": "Find your way back home",
+  "badge": "Next",
+  "side": "left"
+ },
+ "sources": [
+  "https://example.com/learning-spaceship"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "art_tags": [
+    "alex",
+    "buddy",
+    "space",
+    "excited"
+   ],
+   "chapter": "Space Discovery",
+   "vqueries": [
+    "floating island"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Alex and Lily look out into space. Suddenly, they spot a floating island far away.",
+   "queries": [
+    "floating island"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "art_tags": [
+    "lily",
+    "robo",
+    "space",
+    "curious"
+   ],
+   "chapter": "Puzzle Time",
+   "vqueries": [
+    "riddle"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Lily notices a large sign with a riddle written on it: 'What am I? A place where no one stays.'",
+   "queries": [
+    "riddle"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0.5
+    ],
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "art_tags": [
+    "alex",
+    "robo",
+    "space",
+    "excited"
+   ],
+   "chapter": "Teamwork",
+   "vqueries": [
+    "solve riddle"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Alex quickly realizes the answer is Earth. They explain this to Robo, who confirms it with his facts.",
+   "queries": [
+    "solve riddle"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0.5
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "art_tags": [
+    "alex",
+    "lily",
+    "space",
+    "excited"
+   ],
+   "chapter": "Path Forward",
+   "vqueries": [
+    "correct path"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "With the riddle solved, Alex and Lily head towards the correct path on the island. Buddy leads the way, sniffing and digging around for clues.",
+   "queries": [
+    "correct path"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "art_tags": [
+    "alex",
+    "lily",
+    "space",
+    "happy"
+   ],
+   "chapter": "Back Home",
+   "vqueries": [
+    "find home"
+   ],
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "They find the spaceship they left behind, now with a map showing the path back to Earth. They all smile with relief as they board the ship.",
+   "queries": [
+    "find home"
+   ],
+   "sfx": [
+    [
+     "drone",
+     0
+    ],
+    [
+     "ping",
+     0.5
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "pauses": [
+    [
+     "word",
+     1.1
+    ]
+   ],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "art_tags": [
+    "lily",
+    "castle",
+    "curious"
+   ],
+   "title": "Buddy gets a treat.",
+   "text": "Buddy finds a tasty treat hidden in the rocks on the alien island. He enjoys it while the others solve the riddle.",
+   "source_segs": [
+    "s03"
+   ],
+   "picks": [
+    [
+     "s03",
+     2
+    ]
+   ],
+   "music": "Dark_Fog.mp3",
+   "hits": [
+    [
+     "word",
+     "treat"
+    ]
+   ]
+  }
+ ]
+}

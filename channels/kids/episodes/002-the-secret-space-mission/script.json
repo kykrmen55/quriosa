@@ -1,6 +1,6 @@
 {
  "id": "002-the-secret-space-mission",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Teaching children about the importance of teamwork and perseverance.",
  "title": "The Secret Space Mission",
@@ -49,13 +49,7 @@
   ]
  },
  "outro_text": "Always remember, working together can help you achieve great things!",
- "next_videos": [
-  {
-   "thumb": "../001-adventure-in-space/thumbnail.png",
-   "title": "The Secret Space Mission Part 2",
-   "video_id": "next002"
-  }
- ],
+ "next_videos": [],
  "thumbnail": {
   "image": "img/s02/01.jpg",
   "headline": "Alex and Lily set off on a secret space mission!",
