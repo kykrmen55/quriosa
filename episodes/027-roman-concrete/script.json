@@ -1,0 +1,680 @@
+{
+ "id": "027-roman-concrete",
+ "news": false,
+ "why": "Evergreen ancient-technology mystery (proven Quriosa subject: Antikythera, Gobekli Tepe); search title; mystery format with a twist, style box after clean.",
+ "title": "Why Roman Concrete Lasts 2,000 Years (It Heals Itself)",
+ "title_options": [
+  "Why Roman Concrete Lasts 2,000 Years (It Heals Itself)",
+  "The Mistake That Kept the Pantheon Standing",
+  "Roman Concrete Had a Secret Modern Concrete Lacks"
+ ],
+ "topic": "Roman concrete self-healing lime clasts, Pantheon dome, MIT Harvard 2023 Science Advances study, quicklime hot mixing",
+ "category": "ancient history & engineering",
+ "publish": {
+  "description_hook": "The Pantheon has stood for nearly 2,000 years with no steel inside. A 2023 MIT and Harvard study suggests the white lumps in Roman concrete helped it heal its own cracks.",
+  "tags": [
+   "roman concrete",
+   "pantheon",
+   "ancient rome",
+   "engineering",
+   "self-healing concrete",
+   "history mysteries",
+   "ancient technology"
+  ],
+  "playlist": "Engineering & Megaprojects",
+  "affiliate": [
+   {
+    "label": "Ancient Rome book",
+    "q": "ancient rome history book"
+   },
+   {
+    "label": "Architecture book",
+    "q": "architecture history book"
+   }
+  ]
+ },
+ "format": "mystery",
+ "style": "box",
+ "grade": "warm",
+ "outro_text": "THE LUMPS WERE THE SECRET",
+ "next_videos": [
+  {
+   "thumb": "../007-antikythera/thumbnail.png",
+   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+   "video_id": "NwTzPIkgpR4"
+  },
+  {
+   "thumb": "../013-gobekli-tepe/thumbnail.png",
+   "title": "This 11,500-Year-Old Temple Still Has No Explanation",
+   "video_id": "sbWGtWYTLy0"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "IT HEALS ITSELF",
+  "highlight": "HEALS",
+  "badge": "ROMAN SECRET",
+  "side": "left"
+ },
+ "sources": [
+  "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+  "https://www.smithsonianmag.com/smart-news/self-healing-concrete-may-have-preserved-ancient-roman-structures-180981411/",
+  "https://www.scientificamerican.com/article/ancient-roman-concrete-has-self-healing-capabilities/",
+  "https://www.eurekalert.org/news-releases/975532"
+ ],
+ "status": "ready",
+ "loc": {
+  "cs": {
+   "title": "Římský beton, který se sám opravuje: tajemství Pantheonu",
+   "hook": "Pantheon stojí skoro 2000 let bez ocelové výztuže. Vědci z MIT a Harvardu našli možné vysvětlení v bílých hrudkách, které se dlouho považovaly za chybu.",
+   "shorts": {
+    "sh1": "Římský beton se uměl sám spravit",
+    "sh2": "Největší nevyztužená betonová kupole světa",
+    "sh3": "Moderní beton vs římský beton"
+   }
+  },
+  "sk": {
+   "title": "Rímsky betón, ktorý sa sám opravuje: tajomstvo Pantheonu",
+   "hook": "Pantheon stojí takmer 2000 rokov bez oceľovej výstuže. Vedci z MIT a Harvardu našli možné vysvetlenie v bielych hrudkách, ktoré sa dlho považovali za chybu.",
+   "shorts": {
+    "sh1": "Rímsky betón sa vedel sám opraviť",
+    "sh2": "Najväčšia nevystužená betónová kupola sveta",
+    "sh3": "Moderný betón vs rímsky betón"
+   }
+  },
+  "pl": {
+   "title": "Rzymski beton, który sam się naprawia: sekret Panteonu",
+   "hook": "Panteon stoi prawie 2000 lat bez stalowego zbrojenia. Naukowcy z MIT i Harvardu znaleźli możliwe wyjaśnienie w białych grudkach, uznawanych za błąd.",
+   "shorts": {
+    "sh1": "Rzymski beton umiał się sam naprawić",
+    "sh2": "Największa niezbrojona kopuła betonowa świata",
+    "sh3": "Beton współczesny kontra rzymski"
+   }
+  },
+  "de": {
+   "title": "Römischer Beton, der sich selbst repariert: Das Geheimnis des Pantheons",
+   "hook": "Das Pantheon steht seit fast 2000 Jahren ohne Stahlbewehrung. Forscher von MIT und Harvard fanden eine mögliche Erklärung in weißen Klümpchen, die man für Pfusch hielt.",
+   "shorts": {
+    "sh1": "Römischer Beton konnte sich selbst heilen",
+    "sh2": "Die größte unbewehrte Betonkuppel der Welt",
+    "sh3": "Moderner Beton gegen römischen Beton"
+   }
+  },
+  "fr": {
+   "title": "Le béton romain qui se répare tout seul : le secret du Panthéon",
+   "hook": "Le Panthéon tient depuis près de 2000 ans sans armature d'acier. Des chercheurs du MIT et de Harvard ont trouvé une piste dans de petits grumeaux blancs longtemps pris pour une erreur.",
+   "shorts": {
+    "sh1": "Le béton romain savait se réparer",
+    "sh2": "Le plus grand dôme en béton non armé",
+    "sh3": "Béton moderne contre béton romain"
+   }
+  },
+  "es": {
+   "title": "El hormigón romano que se repara solo: el secreto del Panteón",
+   "hook": "El Panteón lleva casi 2000 años en pie sin acero. Investigadores del MIT y Harvard hallaron una pista en unos grumos blancos que se creían un error.",
+   "shorts": {
+    "sh1": "El hormigón romano podía curarse solo",
+    "sh2": "La cúpula de hormigón sin armar más grande",
+    "sh3": "Hormigón moderno contra hormigón romano"
+   }
+  },
+  "pt": {
+   "title": "O concreto romano que se conserta sozinho: o segredo do Panteão",
+   "hook": "O Panteão está de pé há quase 2000 anos sem aço. Pesquisadores do MIT e de Harvard acharam uma pista em grumos brancos antes vistos como erro.",
+   "shorts": {
+    "sh1": "O concreto romano sabia se curar sozinho",
+    "sh2": "A maior cúpula de concreto sem armadura",
+    "sh3": "Concreto moderno contra concreto romano"
+   }
+  },
+  "it": {
+   "title": "Il cemento romano che si ripara da solo: il segreto del Pantheon",
+   "hook": "Il Pantheon resta in piedi da quasi 2000 anni senza armatura d'acciaio. Ricercatori di MIT e Harvard hanno trovato un indizio in grumi bianchi ritenuti un errore.",
+   "shorts": {
+    "sh1": "Il cemento romano sapeva ripararsi",
+    "sh2": "La più grande cupola in calcestruzzo non armato",
+    "sh3": "Cemento moderno contro cemento romano"
+   }
+  },
+  "nl": {
+   "title": "Romeins beton dat zichzelf repareert: het geheim van het Pantheon",
+   "hook": "Het Pantheon staat bijna 2000 jaar zonder stalen wapening. Onderzoekers van MIT en Harvard vonden een aanwijzing in witte klontjes die voor slordigheid werden gehouden.",
+   "shorts": {
+    "sh1": "Romeins beton kon zichzelf helen",
+    "sh2": "De grootste ongewapende betonnen koepel",
+    "sh3": "Modern beton tegen Romeins beton"
+   }
+  },
+  "sv": {
+   "title": "Romersk betong som lagar sig själv: Pantheons hemlighet",
+   "hook": "Pantheon har stått i nästan 2000 år utan stålarmering. Forskare vid MIT och Harvard hittade en ledtråd i vita klumpar som trotts vara slarv.",
+   "shorts": {
+    "sh1": "Romersk betong kunde läka sig själv",
+    "sh2": "Världens största oarmerade betongkupol",
+    "sh3": "Modern betong mot romersk betong"
+   }
+  },
+  "tr": {
+   "title": "Kendini onaran Roma betonu: Pantheon'un sırrı",
+   "hook": "Pantheon, çelik donatı olmadan yaklaşık 2000 yıldır ayakta. MIT ve Harvard araştırmacıları, hata sanılan beyaz topakçıklarda bir ipucu buldu.",
+   "shorts": {
+    "sh1": "Roma betonu kendini onarabiliyordu",
+    "sh2": "Dünyanın en büyük donatısız beton kubbesi",
+    "sh3": "Modern beton mu, Roma betonu mu?"
+   }
+  },
+  "ru": {
+   "title": "Римский бетон, который чинит себя сам: секрет Пантеона",
+   "hook": "Пантеон стоит почти 2000 лет без стальной арматуры. Учёные MIT и Гарварда нашли подсказку в белых комках, которые считали браком.",
+   "shorts": {
+    "sh1": "Римский бетон умел сам заживлять трещины",
+    "sh2": "Крупнейший купол из неармированного бетона",
+    "sh3": "Современный бетон против римского"
+   }
+  },
+  "uk": {
+   "title": "Римський бетон, що сам себе лагодить: секрет Пантеону",
+   "hook": "Пантеон стоїть майже 2000 років без сталевої арматури. Науковці MIT і Гарварду знайшли підказку в білих грудках, які вважали браком.",
+   "shorts": {
+    "sh1": "Римський бетон умів самозцілюватися",
+    "sh2": "Найбільший купол із неармованого бетону",
+    "sh3": "Сучасний бетон проти римського"
+   }
+  },
+  "ar": {
+   "title": "الخرسانة الرومانية التي تصلح نفسها: سر البانثيون",
+   "hook": "يقف البانثيون منذ نحو 2000 عام دون حديد تسليح. وجد باحثون من MIT وهارفارد دليلاً في كتل بيضاء ظُنّت خطأً.",
+   "shorts": {
+    "sh1": "الخرسانة الرومانية كانت تُشفى ذاتياً",
+    "sh2": "أكبر قبة خرسانية غير مسلّحة في العالم",
+    "sh3": "الخرسانة الحديثة مقابل الرومانية"
+   }
+  },
+  "hi": {
+   "title": "रोमन कंक्रीट जो ख़ुद को ठीक करता है: पैंथियन का राज़",
+   "hook": "पैंथियन लगभग 2000 साल से बिना स्टील के खड़ा है। MIT और हार्वर्ड के शोधकर्ताओं को सफ़ेद गुच्छों में सुराग मिला, जिन्हें गलती माना जाता था।",
+   "shorts": {
+    "sh1": "रोमन कंक्रीट ख़ुद को ठीक कर लेता था",
+    "sh2": "दुनिया का सबसे बड़ा बिना सरिया वाला कंक्रीट गुंबद",
+    "sh3": "आधुनिक कंक्रीट बनाम रोमन कंक्रीट"
+   }
+  },
+  "id": {
+   "title": "Beton Romawi yang Memperbaiki Dirinya Sendiri: Rahasia Pantheon",
+   "hook": "Pantheon berdiri hampir 2000 tahun tanpa tulangan baja. Peneliti MIT dan Harvard menemukan petunjuk pada gumpalan putih yang dulu dianggap kesalahan.",
+   "shorts": {
+    "sh1": "Beton Romawi Bisa Menyembuhkan Dirinya",
+    "sh2": "Kubah Beton Tanpa Tulangan Terbesar di Dunia",
+    "sh3": "Beton Modern vs Beton Romawi"
+   }
+  },
+  "ja": {
+   "title": "自己修復するローマ・コンクリート：パンテオンの秘密",
+   "hook": "パンテオンは鉄筋なしで約2000年立ち続けています。MITとハーバードの研究者は、失敗と思われた白い塊に手がかりを見つけました。",
+   "shorts": {
+    "sh1": "ローマのコンクリートは自己修復した",
+    "sh2": "世界最大の無筋コンクリートのドーム",
+    "sh3": "現代のコンクリート対ローマのコンクリート"
+   }
+  },
+  "ko": {
+   "title": "스스로 수리하는 로마 콘크리트: 판테온의 비밀",
+   "hook": "판테온은 철근 없이 약 2000년 동안 서 있습니다. MIT와 하버드 연구진은 실수로 여겨지던 흰 덩어리에서 단서를 찾았습니다.",
+   "shorts": {
+    "sh1": "로마 콘크리트는 스스로 치유했다",
+    "sh2": "세계에서 가장 큰 무근 콘크리트 돔",
+    "sh3": "현대 콘크리트 vs 로마 콘크리트"
+   }
+  },
+  "vi": {
+   "title": "Bê tông La Mã tự sửa chữa: bí mật của Pantheon",
+   "hook": "Pantheon đứng vững gần 2000 năm mà không có thép. Nhà nghiên cứu MIT và Harvard tìm thấy manh mối trong những cục trắng từng bị coi là lỗi.",
+   "shorts": {
+    "sh1": "Bê tông La Mã có thể tự lành",
+    "sh2": "Mái vòm bê tông không cốt thép lớn nhất",
+    "sh3": "Bê tông hiện đại và bê tông La Mã"
+   }
+  },
+  "th": {
+   "title": "คอนกรีตโรมันที่ซ่อมตัวเองได้: ความลับของแพนธีออน",
+   "hook": "แพนธีออนยืนมาเกือบ 2,000 ปีโดยไม่มีเหล็กเสริม นักวิจัย MIT และฮาร์วาร์ดพบเบาะแสในก้อนสีขาวที่เคยคิดว่าเป็นความผิดพลาด",
+   "shorts": {
+    "sh1": "คอนกรีตโรมันรักษาตัวเองได้",
+    "sh2": "โดมคอนกรีตไม่เสริมเหล็กที่ใหญ่ที่สุดในโลก",
+    "sh3": "คอนกรีตสมัยใหม่ vs คอนกรีตโรมัน"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Pantheon in Rome has stood for almost two thousand years without a single steel bar inside its dome. Modern concrete often starts cracking within decades. So what did the Romans know that we forgot? A recent study found a surprising answer, and it started with what everyone thought was a mistake.",
+   "queries": [
+    "Pantheon Rome",
+    "Roman concrete",
+    "Ancient Rome",
+    "Dome"
+   ],
+   "vqueries": [
+    "rome pantheon",
+    "ancient ruins",
+    "concrete wall"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The dome",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with the building. The Pantheon was dedicated around the year one hundred twenty-eight. Its dome is about one hundred forty-two feet, or forty-three metres, wide, and sources describe it as the largest unreinforced concrete dome in the world. Unreinforced means no steel inside. Today, engineers build almost everything with steel bars hidden in the concrete. The Romans had none, and the dome is still there.",
+   "queries": [
+    "Pantheon Rome",
+    "Dome",
+    "Oculus",
+    "Rome"
+   ],
+   "vqueries": [
+    "rome pantheon",
+    "dome architecture",
+    "ancient rome"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The problem with modern concrete",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does that matter? Modern concrete has a weakness. Cracks form, water gets in, and the steel inside rusts and swells. That pushes the concrete apart from within. Many modern structures are designed to last around fifty to a hundred years before major repair. Roman harbours, aqueducts and tombs are still standing after two thousand. Of course, we only see the survivors. Many Roman buildings fell down, were robbed for stone, or burned. But the best ones lasted in a way that still surprises engineers today. So is it luck, or is it chemistry?",
+   "queries": [
+    "Concrete",
+    "Rust",
+    "Bridge",
+    "Crack"
+   ],
+   "vqueries": [
+    "concrete bridge",
+    "construction site",
+    "cracked wall"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The white spots",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "For a long time, scientists studied Roman concrete and noticed odd white chunks in it, small lumps of lime called lime clasts. Researchers had often treated them as a sign of sloppy work: lime that was not mixed properly, or poor raw materials. Think of finding lumps in your pancake batter. You assume the cook was careless. But what if the lumps were deliberate?",
+   "queries": [
+    "Lime",
+    "Concrete",
+    "Microscope",
+    "Mortar"
+   ],
+   "vqueries": [
+    "concrete texture",
+    "microscope lab",
+    "limestone"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you are enjoying this, please subscribe, it helps more than you think. Now, back to the story.",
+   "queries": [
+    "Rome"
+   ],
+   "vqueries": [
+    "ancient rome"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The twist",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In January twenty twenty-three, a team from MIT and Harvard published a study in the journal Science Advances. Their conclusion turned the old idea upside down. Those lumps were not a mistake. They gave Roman concrete what the researchers called a previously unrecognized self-healing ability. The lumps were the secret.",
+   "queries": [
+    "MIT",
+    "Science",
+    "Laboratory",
+    "Research"
+   ],
+   "vqueries": [
+    "science lab",
+    "laboratory",
+    "researcher"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "How the healing works",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is how it seems to work. When a crack forms in the concrete, it tends to run straight through the weak lime clasts. Later, when rainwater seeps into the crack, it dissolves some of the calcium from the clast. That calcium-rich liquid flows through the crack and hardens again as crystals, filling the gap. It is like a wound that closes itself, only made of stone.",
+   "queries": [
+    "Crack",
+    "Calcium carbonate",
+    "Water",
+    "Crystal"
+   ],
+   "vqueries": [
+    "water drops",
+    "crystal",
+    "cracked wall"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The quicklime recipe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Where did the clasts come from? The researchers think the Romans mixed in quicklime, the very reactive dry form of limestone, instead of only using slaked lime that had already been mixed with water. Mixing quicklime directly with ash and water makes the mixture heat up, and that so-called hot mixing leaves those white lumps behind. The lumps are the fingerprint of the recipe, a bit like the burn marks on a pizza from a wood-fired oven.",
+   "queries": [
+    "Quicklime",
+    "Limestone",
+    "Volcanic ash",
+    "Roman builders"
+   ],
+   "vqueries": [
+    "limestone quarry",
+    "volcanic ash",
+    "construction mix"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The lab test",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Did it work in the lab? The team made two kinds of concrete. One followed the hot-mixing recipe with quicklime, the other was a standard mix without it. They cracked both and ran water through them. In the quicklime blocks, the cracks healed within about two weeks and water could no longer flow through. The blocks without quicklime never healed. Same ingredients, same cracks, completely different outcome. That is a clear result, though it was small lab samples, not whole buildings.",
+   "queries": [
+    "Laboratory",
+    "Concrete",
+    "Experiment",
+    "Water"
+   ],
+   "vqueries": [
+    "laboratory",
+    "science lab",
+    "water flow"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "What they tested",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One honest detail matters here. The real samples the researchers studied came from an ancient site at Privernum, in Italy, not from the Pantheon itself. The Pantheon is the most famous example of how long Roman concrete can last, but the study looked at mortar from other Roman walls. So the dome is the symbol, and the clue came from another place. That is worth remembering whenever a headline says the Pantheon heals itself. It is a careful scientific claim about a recipe, not a magic trick.",
+   "queries": [
+    "Privernum",
+    "Roman ruins",
+    "Wall",
+    "Italy"
+   ],
+   "vqueries": [
+    "roman ruins",
+    "italy ruins",
+    "ancient wall"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Own maths",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us put numbers on it. If a modern design life is fifty to a hundred years, the Pantheon at about nineteen hundred years old has already outlived that by roughly nineteen to thirty-eight times. And it has done it with weather, earthquakes and nearly two thousand winters. Even if it was repaired over the centuries, that record is hard to beat. And here is a connection you will not find in most articles: the very thing that makes the dome so long-lived, a mixture that keeps reacting with water, is the thing a modern engineer would normally fear.",
+   "queries": [
+    "Pantheon Rome",
+    "Time",
+    "Rome",
+    "Building"
+   ],
+   "vqueries": [
+    "rome pantheon",
+    "clock time lapse",
+    "ancient rome"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Why it matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Concrete is the most used building material in the world after water, and making cement produces a large amount of carbon dioxide. A concrete that heals its own cracks could last longer and need fewer repairs, which means less cement. That is why the team says it is working toward a more durable modern formula. But remember, that is a goal, not a finished product yet.",
+   "queries": [
+    "Cement",
+    "Construction",
+    "Carbon dioxide",
+    "Factory"
+   ],
+   "vqueries": [
+    "cement factory",
+    "construction site",
+    "skyscraper construction"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Open question",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So is the mystery solved? Not entirely. This is the researchers' interpretation, tested on small samples, and Roman builders did not all use one recipe. Other ingredients, like volcanic ash, also played a big role in the durability. Scientists still debate how much each part contributes. The honest answer is that we have found one important piece, not the whole puzzle.",
+   "queries": [
+    "Volcanic ash",
+    "Pozzolana",
+    "Roman concrete",
+    "Science"
+   ],
+   "vqueries": [
+    "volcano ash",
+    "ancient rome",
+    "science lab"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why does the Pantheon still stand? Partly design, partly materials, and, it seems, partly because the Romans accidentally built concrete that could heal. The lumps everyone called sloppy may have been the secret ingredient all along. If you like stories where the mistake turns out to be the genius, watch the next video.",
+   "queries": [
+    "Pantheon Rome",
+    "Rome",
+    "Dome",
+    "Ancient history"
+   ],
+   "vqueries": [
+    "rome pantheon",
+    "ancient rome",
+    "dome architecture"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Roman Concrete Could Heal Itself",
+   "text": "The Pantheon dome has no steel inside and has stood for almost two thousand years. In twenty twenty-three, MIT and Harvard researchers found a reason. Tiny white lumps in Roman concrete, long dismissed as sloppy mixing, helped it heal. Water dissolved calcium from the lumps, and it crystallised inside the cracks. In a lab test, the cracks healed in about two weeks. The lumps were not a mistake.",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "MIT and Harvard found why Roman concrete may heal its own cracks.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#engineering",
+    "#rome"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Largest Unreinforced Dome Ever",
+   "text": "How wide is the Pantheon's dome? About one hundred forty-two feet, or forty-three metres. It is described as the largest unreinforced concrete dome in the world. Unreinforced means no steel bars inside. It was dedicated around the year one hundred twenty-eight. Almost nineteen centuries later, it is still standing in the middle of Rome.",
+   "source_segs": [
+    "s02"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "The Pantheon in Rome has the largest unreinforced concrete dome on Earth.",
+   "hashtags": [
+    "#shorts",
+    "#rome",
+    "#history",
+    "#architecture"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Modern Concrete vs Roman Concrete",
+   "text": "Modern concrete often needs major repair after fifty to a hundred years. Steel inside rusts, swells and cracks the concrete from within. Roman concrete has no steel, and it is still standing after two thousand years. The Pantheon is about nineteen hundred years old. That is up to thirty-eight times a modern design life. So what did the Romans know?",
+   "source_segs": [
+    "s03",
+    "s10"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Why Roman concrete outlasts modern concrete by so many centuries.",
+   "hashtags": [
+    "#shorts",
+    "#engineering",
+    "#history",
+    "#facts"
+   ]
+  }
+ ]
+}
