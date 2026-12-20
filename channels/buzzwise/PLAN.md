@@ -1,18 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **so 19. 12. 18:00** – Ice Age Tools in China Are Older Than Anyone Thought
+Další video vyjde: **ne 20. 12. 16:00** – New Mammal Found in the US: The Miipuvuchi Shrew Explained
 Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| so 12. 12. 14:00 | Short | A Six-Year Satellite Lasted Twenty-Seven | https://youtu.be/ccL1yT9PRMw |
-| so 12. 12. 16:00 | Video | NASA's Earth Watcher Just Went Silent After 27 Years | https://youtu.be/7PR1pABCFbM |
-| so 12. 12. 17:00 | Short | It Switched Itself Down to Survive | https://youtu.be/As81ueX4ORo |
-| so 12. 12. 19:00 | Short | Twenty-Seven Years of Earth, Free | https://youtu.be/amukTVGH13U |
-| so 12. 12. 22:00 | Video | NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back | https://youtu.be/WMkNP-5hUQg |
-| so 12. 12. 23:00 | Short | Earth Seen in Heat, Not Light | https://youtu.be/dmN35buHQVg |
-| ne 13. 12. 01:00 | Short | They Photographed the Spacecraft Itself | https://youtu.be/EYCuyg1sdOY |
-| ne 13. 12. 03:00 | Short | A Navigation Camera Took This Photo | https://youtu.be/M0D0K0DNgEI |
 | ne 13. 12. 13:00 | Short | Two Black Holes, One Cosmic Lens | https://youtu.be/9wzqcs6ynWo |
 | ne 13. 12. 16:00 | Short | Each One Outweighs Our Black Hole | https://youtu.be/YPi3DYYcGgs |
 | ne 13. 12. 18:00 | Short | They Will Merge in Two Billion Years | https://youtu.be/FQCGZNl-uBU |
@@ -63,3 +55,7 @@ Připravených scénářů ve frontě: **0**
 | ne 20. 12. 00:00 | Video | NASA's Quiet Supersonic Jet Just Flew Fifty Times | https://youtu.be/7Jg-q4GGXxM |
 | ne 20. 12. 02:00 | Short | The Engine Is on Top of This Jet | https://youtu.be/3Cn0es6ph-U |
 | ne 20. 12. 04:00 | Short | Fifteen Miles a Minute, Almost Silent | https://youtu.be/DQPUHX6QUyo |
+| ne 20. 12. 14:00 | Short | A Brand-New US Mammal Just Appeared | https://youtu.be/RGF9herRLqE |
+| ne 20. 12. 16:00 | Video | New Mammal Found in the US: The Miipuvuchi Shrew Explained | https://youtu.be/Xs3EcOF56xg |
+| ne 20. 12. 17:00 | Short | Only Nine Of These Shrews Found | https://youtu.be/N8NM44ZMCDc |
+| ne 20. 12. 19:00 | Short | Its Name Means Tiny In Ute | https://youtu.be/aJnRmj1me3k |

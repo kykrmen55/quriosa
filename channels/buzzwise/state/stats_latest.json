@@ -1,11 +1,11 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-20",
  "days": 28,
  "channel": {
-  "viewCount": "9546",
-  "subscriberCount": "17",
+  "viewCount": "15394",
+  "subscriberCount": "23",
   "hiddenSubscriberCount": false,
-  "videoCount": "56"
+  "videoCount": "67"
  },
  "videos": [
   {
@@ -24,6 +24,21 @@
    "total_views": 1087
   },
   {
+   "video": "oBDJEhJ2R-8",
+   "views": 1019,
+   "estimatedMinutesWatched": 164,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 54.50000000000001,
+   "subscribersGained": 0,
+   "likes": 8,
+   "shares": 0,
+   "title": "No, They Did Not Find Alien Life #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T03:00:20Z",
+   "duration": "PT29S",
+   "total_views": 1026
+  },
+  {
    "video": "YPi3DYYcGgs",
    "views": 1002,
    "estimatedMinutesWatched": 182,
@@ -40,10 +55,10 @@
   },
   {
    "video": "EYCuyg1sdOY",
-   "views": 960,
+   "views": 961,
    "estimatedMinutesWatched": 149,
    "averageViewDuration": 17,
-   "averageViewPercentage": 60.91,
+   "averageViewPercentage": 60.99,
    "subscribersGained": 0,
    "likes": 15,
    "shares": 0,
@@ -54,8 +69,23 @@
    "total_views": 961
   },
   {
+   "video": "xgkQ0vC0s8o",
+   "views": 858,
+   "estimatedMinutesWatched": 110,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 61.38,
+   "subscribersGained": 4,
+   "likes": 27,
+   "shares": 0,
+   "title": "A Jupiter-Sized Planet Just Vanished #shorts",
+   "privacy": "public",
+   "published": "2026-12-14T13:00:28Z",
+   "duration": "PT28S",
+   "total_views": 858
+  },
+  {
    "video": "pwINA-ugrLw",
-   "views": 855,
+   "views": 853,
    "estimatedMinutesWatched": 56,
    "averageViewDuration": 13,
    "averageViewPercentage": 47.6,
@@ -67,21 +97,6 @@
    "published": "2026-12-14T20:00:10Z",
    "duration": "PT28S",
    "total_views": 853
-  },
-  {
-   "video": "xgkQ0vC0s8o",
-   "views": 855,
-   "estimatedMinutesWatched": 109,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 60.46,
-   "subscribersGained": 4,
-   "likes": 27,
-   "shares": 0,
-   "title": "A Jupiter-Sized Planet Just Vanished #shorts",
-   "privacy": "public",
-   "published": "2026-12-14T13:00:28Z",
-   "duration": "PT28S",
-   "total_views": 858
   },
   {
    "video": "9wzqcs6ynWo",
@@ -160,7 +175,7 @@
   },
   {
    "video": "Zp-MD2z4p2M",
-   "views": 271,
+   "views": 273,
    "estimatedMinutesWatched": 40,
    "averageViewDuration": 18,
    "averageViewPercentage": 67.61,
@@ -205,7 +220,7 @@
   },
   {
    "video": "l6vPIQmUZd0",
-   "views": 167,
+   "views": 165,
    "estimatedMinutesWatched": 18,
    "averageViewDuration": 15,
    "averageViewPercentage": 66.56,
@@ -216,7 +231,7 @@
    "privacy": "public",
    "published": "2026-12-14T18:00:28Z",
    "duration": "PT23S",
-   "total_views": 164
+   "total_views": 167
   },
   {
    "video": "cLPMasarqF4",
@@ -354,6 +369,51 @@
    "total_views": 18
   },
   {
+   "video": "XnBoGTlm3KM",
+   "views": 15,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 91.88,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "AI Says It Solved Math's Biggest Puzzle #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T12:00:12Z",
+   "duration": "PT29S",
+   "total_views": 23
+  },
+  {
+   "video": "Zq8wfdoy4Cs",
+   "views": 13,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 47.33,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Spacecraft Just Split Above Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T22:00:16Z",
+   "duration": "PT28S",
+   "total_views": 15
+  },
+  {
+   "video": "tthahko_1ns",
+   "views": 10,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 21.63,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Why It Took Nine Flybys To Reach Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T02:00:33Z",
+   "duration": "PT24S",
+   "total_views": 10
+  },
+  {
    "video": "7PR1pABCFbM",
    "views": 9,
    "estimatedMinutesWatched": 7,
@@ -366,26 +426,26 @@
    "privacy": "public",
    "published": "2026-12-12T15:00:35Z",
    "duration": "PT9M",
-   "total_views": 9
+   "total_views": 11
   },
   {
-   "video": "Zq8wfdoy4Cs",
+   "video": "Ba6KIVTRvzc",
    "views": 9,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 53.839999999999996,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 39.42,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Two Spacecraft Just Split Above Mercury #shorts",
+   "title": "Twenty Milligrams Held The Clue #shorts",
    "privacy": "public",
-   "published": "2026-12-16T22:00:16Z",
-   "duration": "PT28S",
-   "total_views": 15
+   "published": "2026-12-17T23:00:36Z",
+   "duration": "PT27S",
+   "total_views": 9
   },
   {
    "video": "HLP3yFfF5BA",
-   "views": 8,
+   "views": 9,
    "estimatedMinutesWatched": 16,
    "averageViewDuration": 122,
    "averageViewPercentage": 21.88,
@@ -426,7 +486,7 @@
    "privacy": "public",
    "published": "2026-12-10T16:00:28Z",
    "duration": "PT9M10S",
-   "total_views": 5
+   "total_views": 6
   },
   {
    "video": "ef4cbRb04hk",
@@ -441,22 +501,22 @@
    "privacy": "public",
    "published": "2026-12-10T15:00:34Z",
    "duration": "PT25S",
-   "total_views": 5
+   "total_views": 6
   },
   {
-   "video": "tthahko_1ns",
-   "views": 4,
+   "video": "4yEc-Vm2JzA",
+   "views": 3,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 5,
-   "averageViewPercentage": 21.63,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 79.66,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Why It Took Nine Flybys To Reach Mercury #shorts",
+   "title": "A Proof Nobody Can Read #shorts",
    "privacy": "public",
-   "published": "2026-12-17T02:00:33Z",
-   "duration": "PT24S",
-   "total_views": 10
+   "published": "2026-12-17T15:00:49Z",
+   "duration": "PT28S",
+   "total_views": 3
   },
   {
    "video": "rY-BVYSkw14",
@@ -474,6 +534,51 @@
    "total_views": 3
   },
   {
+   "video": "Gjkmi7O2wX0",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 18.26,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Google AI Now Edits Just One Object #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T13:00:38Z",
+   "duration": "PT24S",
+   "total_views": 2
+  },
+  {
+   "video": "v2aUvZKjEwY",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How 600 Balloons Lifted a House Into the Sky",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:30Z",
+   "duration": "PT8M44S",
+   "total_views": 6
+  },
+  {
+   "video": "vSTQmoEcVO4",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "OpenAI Posted Twelve Math Papers At Once #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T17:00:24Z",
+   "duration": "PT29S",
+   "total_views": 2
+  },
+  {
    "video": "0r0gsJ2nXZM",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -489,6 +594,36 @@
    "total_views": 1
   },
   {
+   "video": "3ViCzBGnVgY",
+   "views": 1,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 548,
+   "averageViewPercentage": 94.32,
+   "subscribersGained": 1,
+   "likes": 0,
+   "shares": 0,
+   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
+   "privacy": "public",
+   "published": "2026-12-18T00:00:26Z",
+   "duration": "PT9M42S",
+   "total_views": 3
+  },
+  {
+   "video": "7jFAgkRM5L8",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 1.3,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Google's AI Can Now Split Any Image Into Layers",
+   "privacy": "public",
+   "published": "2026-12-16T15:00:21Z",
+   "duration": "PT9M37S",
+   "total_views": 1
+  },
+  {
    "video": "C6jPb9Z_8vw",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -501,22 +636,22 @@
    "privacy": "public",
    "published": "2026-12-16T18:00:37Z",
    "duration": "PT27S",
-   "total_views": 1
+   "total_views": 2
   },
   {
-   "video": "Gjkmi7O2wX0",
+   "video": "UMYfQ4Pm9s4",
    "views": 1,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 4,
-   "averageViewPercentage": 18.26,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 2.19,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Google AI Now Edits Just One Object #shorts",
+   "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
    "privacy": "public",
-   "published": "2026-12-16T13:00:38Z",
-   "duration": "PT24S",
-   "total_views": 2
+   "published": "2026-12-17T18:00:25Z",
+   "duration": "PT9M40S",
+   "total_views": 1
   },
   {
    "video": "X8VRATv8qFQ",
@@ -549,12 +684,100 @@
    "total_views": 0
   },
   {
+   "video": "DQPUHX6QUyo",
+   "title": "Fifteen Miles a Minute, Almost Silent #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T03:00:07Z",
+   "duration": "PT28S",
+   "total_views": 436
+  },
+  {
+   "video": "3Cn0es6ph-U",
+   "title": "The Engine Is on Top of This Jet #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T01:00:23Z",
+   "duration": "PT25S",
+   "total_views": 1067
+  },
+  {
+   "video": "7Jg-q4GGXxM",
+   "title": "NASA's Quiet Supersonic Jet Just Flew Fifty Times",
+   "privacy": "public",
+   "published": "2026-12-19T23:00:24Z",
+   "duration": "PT8M45S",
+   "total_views": 28
+  },
+  {
+   "video": "LiGeHMVI9ds",
+   "title": "This Jet Has No Front Window #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T21:00:32Z",
+   "duration": "PT27S",
+   "total_views": 894
+  },
+  {
+   "video": "snQY3oFqn4A",
+   "title": "Did an Ice Age Spark Invention? #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T19:00:21Z",
+   "duration": "PT27S",
+   "total_views": 462
+  },
+  {
+   "video": "hBFVXUGYOUE",
+   "title": "Ice Age Tools in China Are Older Than Anyone Thought",
+   "privacy": "public",
+   "published": "2026-12-19T17:00:17Z",
+   "duration": "PT9M5S",
+   "total_views": 6
+  },
+  {
+   "video": "4NhOXHyB8_Y",
+   "title": "How Do You Date a Rock? #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T14:00:10Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "AiGKCr2XjVk",
+   "title": "Stone Tools Just Got 20,000 Years Older #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T12:00:12Z",
+   "duration": "PT27S",
+   "total_views": 838
+  },
+  {
+   "video": "_fNCymY-szI",
+   "title": "Sun Versus Atom On The Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T02:00:20Z",
+   "duration": "PT23S",
+   "total_views": 733
+  },
+  {
+   "video": "tvZmNpL9S2I",
+   "title": "The Moon Has A Two-Week Night #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T00:00:08Z",
+   "duration": "PT26S",
+   "total_views": 1001
+  },
+  {
+   "video": "QgeXlSQSSgg",
+   "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
+   "privacy": "public",
+   "published": "2026-12-18T22:00:33Z",
+   "duration": "PT9M",
+   "total_views": 1
+  },
+  {
    "video": "14TsVV4CbZE",
    "title": "NASA Wants A Nuclear Reactor On The Moon #shorts",
    "privacy": "public",
    "published": "2026-12-18T20:00:25Z",
    "duration": "PT25S",
-   "total_views": 120
+   "total_views": 828
   },
   {
    "video": "HQgmJtHSalo",
@@ -562,7 +785,7 @@
    "privacy": "public",
    "published": "2026-12-18T18:00:07Z",
    "duration": "PT26S",
-   "total_views": 361
+   "total_views": 825
   },
   {
    "video": "F-2rAUvBJBQ",
@@ -570,7 +793,7 @@
    "privacy": "public",
    "published": "2026-12-18T16:00:10Z",
    "duration": "PT9M13S",
-   "total_views": 0
+   "total_views": 3
   },
   {
    "video": "5TnnY0nj6eo",
@@ -578,7 +801,7 @@
    "privacy": "public",
    "published": "2026-12-18T15:00:00Z",
    "duration": "PT27S",
-   "total_views": 680
+   "total_views": 686
   },
   {
    "video": "lDM6i5wqmZc",
@@ -586,47 +809,7 @@
    "privacy": "public",
    "published": "2026-12-18T13:00:11Z",
    "duration": "PT26S",
-   "total_views": 845
-  },
-  {
-   "video": "_fNCymY-szI",
-   "title": "Sun Versus Atom On The Moon #shorts",
-   "privacy": "private",
-   "published": "2026-12-18T08:47:24Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "tvZmNpL9S2I",
-   "title": "The Moon Has A Two-Week Night #shorts",
-   "privacy": "private",
-   "published": "2026-12-18T08:47:22Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "oBDJEhJ2R-8",
-   "title": "No, They Did Not Find Alien Life #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T03:00:20Z",
-   "duration": "PT29S",
-   "total_views": 1014
-  },
-  {
-   "video": "3ViCzBGnVgY",
-   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
-   "privacy": "public",
-   "published": "2026-12-18T00:00:26Z",
-   "duration": "PT9M42S",
-   "total_views": 3
-  },
-  {
-   "video": "Ba6KIVTRvzc",
-   "title": "Twenty Milligrams Held The Clue #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T23:00:36Z",
-   "duration": "PT27S",
-   "total_views": 9
+   "total_views": 841
   },
   {
    "video": "CCGLK35m7OM",
@@ -634,47 +817,7 @@
    "privacy": "public",
    "published": "2026-12-17T20:00:33Z",
    "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "UMYfQ4Pm9s4",
-   "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
-   "privacy": "public",
-   "published": "2026-12-17T18:00:25Z",
-   "duration": "PT9M40S",
    "total_views": 1
-  },
-  {
-   "video": "vSTQmoEcVO4",
-   "title": "OpenAI Posted Twelve Math Papers At Once #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T17:00:24Z",
-   "duration": "PT29S",
-   "total_views": 2
-  },
-  {
-   "video": "4yEc-Vm2JzA",
-   "title": "A Proof Nobody Can Read #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T15:00:49Z",
-   "duration": "PT28S",
-   "total_views": 3
-  },
-  {
-   "video": "XnBoGTlm3KM",
-   "title": "AI Says It Solved Math's Biggest Puzzle #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T12:00:12Z",
-   "duration": "PT29S",
-   "total_views": 22
-  },
-  {
-   "video": "QgeXlSQSSgg",
-   "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
-   "privacy": "private",
-   "published": "2026-12-17T10:51:34Z",
-   "duration": "PT9M",
-   "total_views": 0
   },
   {
    "video": "T1_i3DWXMDM",
@@ -699,22 +842,6 @@
    "published": "2026-12-16T16:00:09Z",
    "duration": "PT26S",
    "total_views": 0
-  },
-  {
-   "video": "7jFAgkRM5L8",
-   "title": "Google's AI Can Now Split Any Image Into Layers",
-   "privacy": "public",
-   "published": "2026-12-16T15:00:21Z",
-   "duration": "PT9M37S",
-   "total_views": 1
-  },
-  {
-   "video": "v2aUvZKjEwY",
-   "title": "How 600 Balloons Lifted a House Into the Sky",
-   "privacy": "public",
-   "published": "2026-12-15T23:00:30Z",
-   "duration": "PT8M44S",
-   "total_views": 5
   },
   {
    "video": "_E1u0caxkHw",
