@@ -1,7 +1,7 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **so 19. 12. 18:00** – GTA 6 Fastest Cars: Why Every Ranking Disagrees
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **ne 20. 12. 16:00** – GTA 6 Has No Easy Mode… Except These 2 Settings
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -51,3 +51,7 @@ Připravených scénářů ve frontě: **2**
 | ne 20. 12. 04:00 | Short | Never Pay to Flip Your GTA 6 Car | https://youtu.be/Y1IVKx3ATFo |
 | ne 20. 12. 14:00 | Short | GTA 6 Has A Hidden Easy Mode | https://youtu.be/_7fsbDbf5DA |
 | ne 20. 12. 16:00 | Video | GTA 6 Has No Easy Mode… Except These 2 Settings | https://youtu.be/rN3l1ki35Yk |
+| po 21. 12. 13:00 | Short | Hold This Button During A GTA 6 Robbery | https://youtu.be/8rJRMqOmLiU |
+| po 21. 12. 16:00 | Short | GTA 6 Hides Two Secret Radio Stations | https://youtu.be/8b5E1_BLyUg |
+| po 21. 12. 18:00 | Short | Flip Overturned Cars In GTA 6 | https://youtu.be/Q0yAlmZZb2Y |
+| po 21. 12. 19:00 | Video | 8 GTA 6 Tricks Most Players Still Miss | https://youtu.be/vJNw6fLU29o |
