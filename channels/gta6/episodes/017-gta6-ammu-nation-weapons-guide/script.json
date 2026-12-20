@@ -1,0 +1,452 @@
+{
+ "id": "017-gta6-ammu-nation-weapons-guide",
+ "status": "ready",
+ "news": false,
+ "why": "Dec 2026: 'GTA 6 weapons guide / how to upgrade weapons' is heavily searched since launch; guides conflict on prices and unlocks, so own value = ownership rules, one-purchase-for-both-characters math, flagged single-source claims",
+ "title": "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
+ "title_options": [
+  "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
+  "How to Upgrade Weapons in GTA 6 (and Not Waste Cash)",
+  "GTA 6 Ammu-Nation Guide: Mods, Lockers and Mistakes"
+ ],
+ "topic": "GTA 6 weapons guide: Ammu-Nation stores, Expanded stores, owned guns kept in lockers, shared between characters, picked-up guns cannot be upgraded, mod menu, cosmetic wraps, weapon wheel",
+ "category": "guide",
+ "loc": {
+  "cs": {
+   "title": "GTA 6 zbraně: jak fungují Ammu-Nation, úpravy a sklady",
+   "hook": "7 věcí o zbraních v GTA 6: kde jsou uložené, co se dá upravit a chyba, která zničí tvé vylepšení.",
+   "shorts": {
+    "sh1": "Sebranou zbraň v GTA 6 nejde vylepšit",
+    "sh2": "GTA 6 tvé zbraně nikdy úplně neztratí",
+    "sh3": "V GTA 6 je 24 obchodů Ammu-Nation"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 zbrane: ako fungujú Ammu-Nation, úpravy a sklady",
+   "hook": "7 vecí o zbraniach v GTA 6: kde sú uložené, čo sa dá upraviť a chyba, ktorá zničí tvoje vylepšenie.",
+   "shorts": {
+    "sh1": "Zobranú zbraň v GTA 6 nejde vylepšiť",
+    "sh2": "GTA 6 tvoje zbrane nikdy úplne nestratí",
+    "sh3": "V GTA 6 je 24 obchodov Ammu-Nation"
+   }
+  },
+  "pl": {
+   "title": "Broń w GTA 6: jak działa Ammu-Nation, modyfikacje i skrzynki",
+   "hook": "7 rzeczy o broni w GTA 6: gdzie jest przechowywana, co można modyfikować i błąd, który marnuje ulepszenia.",
+   "shorts": {
+    "sh1": "Znalezionej broni w GTA 6 nie ulepszysz",
+    "sh2": "GTA 6 nigdy do końca nie gubi twojej broni",
+    "sh3": "W GTA 6 jest 24 sklepy Ammu-Nation"
+   }
+  },
+  "de": {
+   "title": "GTA 6 Waffen-Guide: Ammu-Nation, Mods und Waffenschränke",
+   "hook": "7 Dinge über Waffen in GTA 6: wo sie gelagert sind, was sich modden lässt und ein Fehler, der Upgrades verschwendet.",
+   "shorts": {
+    "sh1": "Aufgesammelte Waffen lassen sich in GTA 6 nicht upgraden",
+    "sh2": "GTA 6 verliert deine Waffen nie wirklich",
+    "sh3": "GTA 6 hat 24 Ammu-Nation-Läden"
+   }
+  },
+  "fr": {
+   "title": "Armes dans GTA 6 : Ammu-Nation, mods et casiers expliqués",
+   "hook": "7 choses à savoir sur les armes de GTA 6 : où elles sont stockées, ce qu'on peut modifier et l'erreur qui gâche tes améliorations.",
+   "shorts": {
+    "sh1": "Une arme ramassée ne s'améliore pas dans GTA 6",
+    "sh2": "GTA 6 ne perd jamais vraiment tes armes",
+    "sh3": "GTA 6 compte 24 magasins Ammu-Nation"
+   }
+  },
+  "es": {
+   "title": "Armas en GTA 6: Ammu-Nation, mejoras y taquillas explicadas",
+   "hook": "7 cosas sobre las armas de GTA 6: dónde se guardan, qué se puede modificar y el error que desperdicia tus mejoras.",
+   "shorts": {
+    "sh1": "Un arma recogida no se puede mejorar en GTA 6",
+    "sh2": "GTA 6 nunca pierde del todo tus armas",
+    "sh3": "GTA 6 tiene 24 tiendas Ammu-Nation"
+   }
+  },
+  "pt": {
+   "title": "Armas no GTA 6: Ammu-Nation, mods e armários explicados",
+   "hook": "7 coisas sobre as armas do GTA 6: onde ficam guardadas, o que dá para modificar e o erro que desperdiça suas melhorias.",
+   "shorts": {
+    "sh1": "Arma pega no chão não pode ser melhorada no GTA 6",
+    "sh2": "GTA 6 nunca perde de verdade suas armas",
+    "sh3": "GTA 6 tem 24 lojas Ammu-Nation"
+   }
+  },
+  "it": {
+   "title": "Armi in GTA 6: Ammu-Nation, mod e armadietti spiegati",
+   "hook": "7 cose sulle armi di GTA 6: dove sono conservate, cosa si può modificare e l'errore che spreca i tuoi potenziamenti.",
+   "shorts": {
+    "sh1": "Un'arma raccolta non si può potenziare in GTA 6",
+    "sh2": "GTA 6 non perde mai davvero le tue armi",
+    "sh3": "GTA 6 ha 24 negozi Ammu-Nation"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 wapengids: Ammu-Nation, mods en kluisjes uitgelegd",
+   "hook": "7 dingen over wapens in GTA 6: waar ze liggen, wat je kunt aanpassen en de fout die je upgrades verspilt.",
+   "shorts": {
+    "sh1": "Een opgepakt wapen kun je in GTA 6 niet upgraden",
+    "sh2": "GTA 6 verliest je wapens nooit echt",
+    "sh3": "GTA 6 heeft 24 Ammu-Nation-winkels"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 vapenguide: Ammu-Nation, moddar och skåp förklarade",
+   "hook": "7 saker om vapen i GTA 6: var de förvaras, vad som kan moddas och felet som slösar dina uppgraderingar.",
+   "shorts": {
+    "sh1": "Ett upplockat vapen kan inte uppgraderas i GTA 6",
+    "sh2": "GTA 6 förlorar aldrig dina vapen på riktigt",
+    "sh3": "GTA 6 har 24 Ammu-Nation-butiker"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 silah rehberi: Ammu-Nation, modlar ve dolaplar",
+   "hook": "GTA 6 silahları hakkında 7 şey: nerede saklanırlar, nelerin modlanabileceği ve geliştirmelerini boşa harcatan hata.",
+   "shorts": {
+    "sh1": "GTA 6'da yerden alınan silah geliştirilemez",
+    "sh2": "GTA 6 silahlarını asla gerçekten kaybetmez",
+    "sh3": "GTA 6'da 24 Ammu-Nation mağazası var"
+   }
+  },
+  "ru": {
+   "title": "Оружие в GTA 6: Ammu-Nation, моды и шкафчики",
+   "hook": "7 вещей об оружии в GTA 6: где оно хранится, что можно улучшить и ошибка, которая тратит улучшения впустую.",
+   "shorts": {
+    "sh1": "Подобранное оружие в GTA 6 нельзя улучшить",
+    "sh2": "GTA 6 никогда по-настоящему не теряет ваше оружие",
+    "sh3": "В GTA 6 есть 24 магазина Ammu-Nation"
+   }
+  },
+  "uk": {
+   "title": "Зброя в GTA 6: Ammu-Nation, моди та шафки",
+   "hook": "7 речей про зброю в GTA 6: де вона зберігається, що можна покращити і помилка, що марнує апгрейди.",
+   "shorts": {
+    "sh1": "Підібрану зброю в GTA 6 не можна покращити",
+    "sh2": "GTA 6 ніколи по-справжньому не губить вашу зброю",
+    "sh3": "У GTA 6 є 24 магазини Ammu-Nation"
+   }
+  },
+  "ar": {
+   "title": "دليل أسلحة GTA 6: أمو-نيشن والتعديلات والخزائن",
+   "hook": "7 أشياء عن الأسلحة في GTA 6: أين تُخزَّن، وما الذي يمكن تعديله، والخطأ الذي يهدر ترقياتك.",
+   "shorts": {
+    "sh1": "السلاح الملتقط في GTA 6 لا يمكن ترقيته",
+    "sh2": "GTA 6 لا تفقدك أسلحتك فعلاً",
+    "sh3": "في GTA 6 أربعة وعشرون متجر أمو-نيشن"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 हथियार गाइड: Ammu-Nation, मॉड और लॉकर",
+   "hook": "GTA 6 के हथियारों की 7 बातें: वे कहाँ रखे जाते हैं, क्या मॉड हो सकता है और वह गलती जो आपके अपग्रेड बर्बाद करती है।",
+   "shorts": {
+    "sh1": "GTA 6 में उठाई गई गन अपग्रेड नहीं हो सकती",
+    "sh2": "GTA 6 आपकी गन कभी सच में नहीं खोता",
+    "sh3": "GTA 6 में 24 Ammu-Nation स्टोर हैं"
+   }
+  },
+  "id": {
+   "title": "Panduan senjata GTA 6: Ammu-Nation, mod, dan loker",
+   "hook": "7 hal tentang senjata di GTA 6: di mana disimpan, apa yang bisa dimodifikasi, dan kesalahan yang menyia-nyiakan upgrade.",
+   "shorts": {
+    "sh1": "Senjata pungutan tidak bisa di-upgrade di GTA 6",
+    "sh2": "GTA 6 tidak pernah benar-benar menghilangkan senjatamu",
+    "sh3": "GTA 6 punya 24 toko Ammu-Nation"
+   }
+  },
+  "ja": {
+   "title": "GTA 6の武器ガイド：Ammu-Nation、改造、ロッカー",
+   "hook": "GTA 6の武器に関する7つのこと：保管場所、改造できるもの、アップグレードを無駄にするミス。",
+   "shorts": {
+    "sh1": "GTA 6では拾った銃は強化できない",
+    "sh2": "GTA 6は所有した銃を本当には失わない",
+    "sh3": "GTA 6にはAmmu-Nationが24店舗ある"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 무기 가이드: Ammu-Nation, 개조, 보관함",
+   "hook": "GTA 6 무기에 대한 7가지: 보관 위치, 개조 가능한 것, 업그레이드를 낭비하는 실수.",
+   "shorts": {
+    "sh1": "GTA 6에서 주운 총은 업그레이드할 수 없다",
+    "sh2": "GTA 6는 보유한 총을 진짜로 잃지 않는다",
+    "sh3": "GTA 6에는 Ammu-Nation이 24곳 있다"
+   }
+  },
+  "vi": {
+   "title": "Hướng dẫn vũ khí GTA 6: Ammu-Nation, nâng cấp và tủ khóa",
+   "hook": "7 điều về vũ khí trong GTA 6: cất ở đâu, nâng cấp được gì và lỗi khiến bạn phí tiền nâng cấp.",
+   "shorts": {
+    "sh1": "Súng nhặt được không nâng cấp được trong GTA 6",
+    "sh2": "GTA 6 không bao giờ thực sự làm mất súng của bạn",
+    "sh3": "GTA 6 có 24 cửa hàng Ammu-Nation"
+   }
+  },
+  "th": {
+   "title": "คู่มืออาวุธ GTA 6: Ammu-Nation ม็อด และตู้เก็บของ",
+   "hook": "7 เรื่องเกี่ยวกับอาวุธใน GTA 6: เก็บไว้ที่ไหน ม็อดอะไรได้บ้าง และข้อผิดพลาดที่ทำให้อัปเกรดเสียเปล่า",
+   "shorts": {
+    "sh1": "ปืนที่เก็บจากพื้นอัปเกรดไม่ได้ใน GTA 6",
+    "sh2": "GTA 6 ไม่เคยทำปืนของคุณหายจริงๆ",
+    "sh3": "GTA 6 มีร้าน Ammu-Nation 24 แห่ง"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "How weapon ownership works in GTA 6: 24 Ammu-Nation stores, lockers that never lose your guns, why picked-up guns cannot be upgraded, what the mod menu offers and what wraps really do, counted down from seven to one.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 weapons",
+   "GTA 6 weapons guide",
+   "GTA 6 Ammu-Nation",
+   "GTA 6 weapon mods",
+   "GTA 6 guide",
+   "GTA 6 tips",
+   "Rockstar Games",
+   "Jason and Lucia",
+   "Leonida"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "countdown",
+ "style": "classic",
+ "grade": "neutral",
+ "outro_text": "BUY ONCE, MOD THE OWNED COPY",
+ "next_videos": [
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
+   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+   "video_id": "VUVrCkYHX7o"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "7 WEAPON RULES",
+  "highlight": "RULES",
+  "badge": "GTA 6",
+  "side": "left"
+ },
+ "sources": [
+  "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/",
+  "https://www.gfinityesports.com/article/gta-6-weapon-modding-guide",
+  "https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks",
+  "https://games.gg/grand-theft-auto-vi/guides/gta-6-weapon-guide/",
+  "https://metaforge.app/gta-6/how-to-upgrade-weapons-gta-6"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Seven things",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Most players buy a gun in GTA six and never learn how weapon ownership really works. By the end you will know where your guns are stored, what you can modify, and one mistake that wastes your upgrades. Which one is number seven?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Seven: 24 stores",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number seven is a number. Guides say there are twenty-four Ammu-Nation stores on the map. That sounds like a lot, but not every store is equal. Stores marked Expanded on the map carry the complete range, including grenade and rocket launchers. A normal store sells less. So before a big shopping trip, check the map marker. Why does that matter? Because driving across Leonida to the wrong shop wastes a lot of time.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Why Expanded matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the practical side. If you want a basic handgun, any store will do. If you want something special, look for the Expanded label first. One guide lists an assault rifle that costs ten thousand dollars and is sold only at an Expanded store. Other guides list different prices, so treat every price you read as a snapshot, not a rule. Check the number on the shop screen. What happens after you buy something, though?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Six: owned guns stay",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number six is a relief. Guides say a weapon you own is never truly lost. If you drop it, lose it in a chase or leave it behind, you can pull it out again from any Ammu-Nation weapon locker, or from your personal vehicle. That changes how you play. You do not need to hoard every gun in a pocket. Which raises a bigger question. Does a weapon belong to one character, or both?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Five: shared between both",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number five: one purchase covers both heroes. A weapon bought at Ammu-Nation is unlocked for both Jason and Lucia. So you do not buy the same gun twice. Here is our own take. That makes the first purchase more important than it looks. Spend once, use it twice. If cash is tight, buying a gun that suits both of your playstyles is better than buying two specialist weapons you will rarely use.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this guide already saved you some cash, subscribe. There is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Four: picked up guns",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number four is the trap. A gun you pick up in the world cannot be upgraded. Unowned weapons you carry into Ammu-Nation will not even show up in the modification menu. This is the mistake that wastes upgrades. Players find a nice gun in a pickup, plan an attachment, then discover it is not theirs. The fix is easy. Buy the same model at Ammu-Nation first, then modify that copy. Is it worth buying again? Often, yes.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Three: the mod menu",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number three is how to actually modify. Guides say you walk into a store, speak to the counter staff, choose Weapons and Mods, then pick an owned weapon. The options include grips, magazines, optics, muzzle attachments and tactical attachments. Suppressors are sold there too. One guide says they make shooting quieter, which can help during robberies. That is a stealth tool, not a scoreboard trick. But do all attachments only help?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Why modding has tradeoffs",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Not quite. Guides say some attachments boost one stat while lowering another. A longer barrel may help in one way and hurt another. So read the stat panel before you confirm. The honest rule of thumb is to pick the weakness you most want to fix, then accept the cost. If you cannot name your weakness, you are probably not ready to spend cash on parts yet. So what about the colourful options?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Two: wraps are cosmetic",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number two is the one that surprises people. Cosmetic wraps and colours are purely visual. One source notes that they change how a gun looks, not how much damage it does. So if you are tight on money, skip the paint until the performance upgrades are done. Looks are fun, but they do not win a chase. Next comes a mistake with a different menu.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "One: wheel is not shop",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number one is a mix-up. The weapon wheel lets you select a gun you are already carrying. It is not the shop's modify menu. Players sometimes open the wheel hoping to change grips or optics, then wonder where the options went. For that you must go back to Ammu-Nation. Short version: the wheel chooses, the shop changes. Simple, but it saves a lot of confusion.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Bonus: gun unlocks",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One more detail, as a bonus. One source says the Hillinger M306 TMR has a special unlock: you earn gold medals in the shooting range challenges before you can buy it. That is a single source, so treat it as a lead and check it in your own game. If it is right, it means the shooting range is not just for fun. It is a gate to a weapon. Why mention it? Because it breaks the idea that money alone decides everything.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Our own math",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us put a number on the main lesson. You have twenty-four stores, two characters and one shared collection. Buy once, store once, modify the owned copy. That means one purchase per gun instead of two, and no wasted upgrades on a picked-up weapon. Over a long playthrough that is a lot of saved cash. It is simple arithmetic from the guides, not an official figure. So the best habit is a boring one: visit an Expanded store, buy the model you actually like, and keep it as your main. Then spend your upgrade cash on that one gun, not on five different ones. Does that sound less exciting than a shopping spree? Maybe. But it is the version that leaves you with money for everything else.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Honest limits",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One honest warning. Everything here comes from guides, not a full Rockstar list. Some pages were written before launch and details conflict, especially prices and unlock conditions. Patches can change details at any time. If your game shows something different, trust your game. And if you want to know what Rockstar has actually changed since launch, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Gun You Pick Up Can't Be Upgraded",
+   "text": "In GTA six, a gun you pick up in the world cannot be upgraded. Guides say unowned weapons will not even show in the Ammu-Nation modification menu. So players plan a perfect attachment, then find the gun is not theirs. The fix is to buy the same model first, then modify that copy. So why is your upgrade menu empty? Because the gun is not yours.",
+   "source_segs": [
+    "s07"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Picked-up guns can't be modded.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "GTA 6 Never Truly Loses Your Guns",
+   "text": "Lost a gun in GTA six? You may not have lost it. Guides say a weapon you own can be pulled back out of any Ammu-Nation weapon locker, or from your personal vehicle. And a gun bought at Ammu-Nation is unlocked for both Jason and Lucia. Buy once, use twice. So where did your gun go? Check a locker.",
+   "source_segs": [
+    "s04",
+    "s05"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Owned guns are never truly lost.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "GTA 6 Has 24 Ammu-Nation Stores",
+   "text": "There are twenty-four Ammu-Nation stores in GTA six, according to guides. But only the ones marked Expanded on the map carry the full range, including grenade and rocket launchers. A normal store sells less. So before a long drive, check the marker. Why is the shop missing what you wanted? You went to the wrong one.",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Only Expanded stores sell the full range.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ]
+}
