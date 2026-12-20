@@ -7,7 +7,8 @@
   "error": "queue empty in catch-up run",
   "output_tail": [],
   "traceback": "NoneType: None\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "Kaggle writer returned no stories (cause not visible in logs); added kernel-log diagnostics to kaggle_run.py, next morning run retries"
  },
  {
   "time": "2026-12-20T13:38:44Z",
@@ -17,6 +18,7 @@
   "error": "queue empty in catch-up run",
   "output_tail": [],
   "traceback": "NoneType: None\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "Kaggle writer returned no stories (cause not visible in logs); added kernel-log diagnostics to kaggle_run.py, next morning run retries"
  }
 ]

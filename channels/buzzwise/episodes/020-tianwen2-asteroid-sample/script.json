@@ -1,0 +1,501 @@
+{
+ "id": "020-tianwen2-asteroid-sample",
+ "status": "ready",
+ "news": true,
+ "why": "Space story of Dec 5-12, 2026: China's Tianwen-2 collected its first sample from quasi-moon Kamo'oalewa on Dec 5 (CNSA; Planetary Society, Space.com, Live Science, Gizmodo)",
+ "title": "Tianwen-2 Just Sampled an Asteroid That May Be From the Moon",
+ "title_options": [
+  "Tianwen-2 Just Sampled an Asteroid That May Be From the Moon",
+  "China Grabbed a Piece of Earth's Mystery Mini-Moon",
+  "What Is Kamo'oalewa? China's Asteroid Sample Explained"
+ ],
+ "topic": "Tianwen-2 touch-and-go sample from quasi-satellite asteroid 469219 Kamo'oalewa on December 5, 2026",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Čína odebrala vzorek z asteroidu, který může být kusem Měsíce",
+   "hook": "8. prosince 2026 zveřejnila Čína záběry, jak sonda Tianwen-2 odebrala vzorek z asteroidu Kamo'oalewa. Je to jen třetí země, které se to povedlo.",
+   "shorts": {
+    "sh1": "Čína získala kus tajemného asteroidu",
+    "sh2": "Asteroid, který obíhá Slunce s Zemí",
+    "sh3": "Je to kus Měsíce kolem Slunce?"
+   }
+  },
+  "sk": {
+   "title": "Čína odobrala vzorku z asteroidu, ktorý môže byť kusom Mesiaca",
+   "hook": "Čína zverejnila zábery, ako sonda Tianwen-2 odobrala vzorku z asteroidu Kamo'oalewa. Je to len tretia krajina, ktorej sa to podarilo.",
+   "shorts": {
+    "sh1": "Čína získala kus tajomného asteroidu",
+    "sh2": "Asteroid, ktorý obieha Slnko spolu so Zemou",
+    "sh3": "Je to kus Mesiaca okolo Slnka?"
+   }
+  },
+  "pl": {
+   "title": "Chiny pobrały próbkę z asteroidy, która może być kawałkiem Księżyca",
+   "hook": "Chiny pokazały nagranie, jak sonda Tianwen-2 pobrała próbkę z asteroidy Kamo'oalewa. To dopiero trzeci kraj, któremu się to udało.",
+   "shorts": {
+    "sh1": "Chiny zdobyły kawałek tajemniczej asteroidy",
+    "sh2": "Asteroida, która krąży wokół Słońca razem z Ziemią",
+    "sh3": "Kawałek Księżyca wokół Słońca?"
+   }
+  },
+  "de": {
+   "title": "China hat eine Probe von einem Asteroiden geholt – vielleicht ein Stück Mond",
+   "hook": "China hat Aufnahmen gezeigt, wie die Sonde Tianwen-2 eine Probe vom Asteroiden Kamo'oalewa nahm. Erst das dritte Land, dem das gelingt.",
+   "shorts": {
+    "sh1": "China holt Probe von einem Rätsel-Asteroiden",
+    "sh2": "Dieser Asteroid folgt der Erde um die Sonne",
+    "sh3": "Ein Stück Mond, das die Sonne umkreist?"
+   }
+  },
+  "fr": {
+   "title": "La Chine a prélevé un échantillon d'un astéroïde peut-être issu de la Lune",
+   "hook": "La Chine a diffusé les images de la sonde Tianwen-2 prélevant un échantillon sur l'astéroïde Kamo'oalewa. Seul le troisième pays à y parvenir.",
+   "shorts": {
+    "sh1": "La Chine a saisi un morceau d'astéroïde mystérieux",
+    "sh2": "Cet astéroïde suit la Terre autour du Soleil",
+    "sh3": "Un morceau de Lune autour du Soleil ?"
+   }
+  },
+  "es": {
+   "title": "China tomó una muestra de un asteroide que podría ser un trozo de la Luna",
+   "hook": "China mostró imágenes de la sonda Tianwen-2 tomando una muestra del asteroide Kamo'oalewa. Es solo el tercer país en lograrlo.",
+   "shorts": {
+    "sh1": "China atrapó un trozo de un asteroide misterioso",
+    "sh2": "Este asteroide sigue a la Tierra alrededor del Sol",
+    "sh3": "¿Un trozo de la Luna orbitando el Sol?"
+   }
+  },
+  "pt": {
+   "title": "A China coletou uma amostra de um asteroide que pode ser um pedaço da Lua",
+   "hook": "A China divulgou imagens da sonda Tianwen-2 coletando uma amostra do asteroide Kamo'oalewa. Apenas o terceiro país a conseguir isso.",
+   "shorts": {
+    "sh1": "A China pegou um pedaço de um asteroide misterioso",
+    "sh2": "Este asteroide segue a Terra ao redor do Sol",
+    "sh3": "Um pedaço da Lua orbitando o Sol?"
+   }
+  },
+  "it": {
+   "title": "La Cina ha prelevato un campione da un asteroide forse nato dalla Luna",
+   "hook": "La Cina ha mostrato le immagini della sonda Tianwen-2 che preleva un campione dall'asteroide Kamo'oalewa. È solo il terzo paese a riuscirci.",
+   "shorts": {
+    "sh1": "La Cina ha preso un pezzo di asteroide misterioso",
+    "sh2": "Questo asteroide segue la Terra intorno al Sole",
+    "sh3": "Un pezzo di Luna intorno al Sole?"
+   }
+  },
+  "nl": {
+   "title": "China nam een monster van een asteroïde die mogelijk een stuk van de Maan is",
+   "hook": "China toonde beelden van de sonde Tianwen-2 die een monster nam van asteroïde Kamo'oalewa. Pas het derde land dat dit lukt.",
+   "shorts": {
+    "sh1": "China pakte een stuk van een mysterieuze asteroïde",
+    "sh2": "Deze asteroïde volgt de Aarde rond de Zon",
+    "sh3": "Een stuk Maan rond de Zon?"
+   }
+  },
+  "sv": {
+   "title": "Kina tog prov från en asteroid som kan vara en bit av månen",
+   "hook": "Kina visade bilder när sonden Tianwen-2 tog ett prov från asteroiden Kamo'oalewa. Bara det tredje landet som lyckats.",
+   "shorts": {
+    "sh1": "Kina tog en bit av en mystisk asteroid",
+    "sh2": "Asteroiden som följer jorden runt solen",
+    "sh3": "En bit av månen runt solen?"
+   }
+  },
+  "tr": {
+   "title": "Çin, Ay'ın parçası olabilecek bir asteroitten numune aldı",
+   "hook": "Çin, Tianwen-2 uzay aracının Kamo'oalewa asteroitinden numune aldığı görüntüleri yayınladı. Bunu başaran yalnızca üçüncü ülke.",
+   "shorts": {
+    "sh1": "Çin gizemli bir asteroitten parça aldı",
+    "sh2": "Dünya'yla Güneş'in etrafında dönen asteroit",
+    "sh3": "Güneş'in etrafında dönen bir Ay parçası mı?"
+   }
+  },
+  "ru": {
+   "title": "Китай взял образец астероида, который может быть частью Луны",
+   "hook": "Китай показал кадры, как зонд Tianwen-2 взял образец с астероида Камоалева. Это лишь третья страна, которой это удалось.",
+   "shorts": {
+    "sh1": "Китай добыл кусок загадочного астероида",
+    "sh2": "Астероид, который следует за Землёй вокруг Солнца",
+    "sh3": "Кусок Луны вокруг Солнца?"
+   }
+  },
+  "uk": {
+   "title": "Китай взяв зразок астероїда, який може бути частиною Місяця",
+   "hook": "Китай показав кадри, як зонд Tianwen-2 взяв зразок з астероїда Камоалева. Це лише третя країна, якій це вдалося.",
+   "shorts": {
+    "sh1": "Китай здобув шматок загадкового астероїда",
+    "sh2": "Астероїд, що летить за Землею навколо Сонця",
+    "sh3": "Шматок Місяця навколо Сонця?"
+   }
+  },
+  "ar": {
+   "title": "الصين تأخذ عينة من كويكب قد يكون قطعة من القمر",
+   "hook": "نشرت الصين لقطات لمسبار تيانوين-2 وهو يأخذ عينة من الكويكب كامو'أوالِوا. إنها ثالث دولة تنجح في ذلك.",
+   "shorts": {
+    "sh1": "الصين تلتقط قطعة من كويكب غامض",
+    "sh2": "كويكب يلاحق الأرض حول الشمس",
+    "sh3": "هل هي قطعة من القمر حول الشمس؟"
+   }
+  },
+  "hi": {
+   "title": "चीन ने एक क्षुद्रग्रह से नमूना लिया, जो चाँद का टुकड़ा हो सकता है",
+   "hook": "चीन ने तियानवेन-2 यान द्वारा क्षुद्रग्रह कामोओआलेवा से नमूना लेने के दृश्य जारी किए। ऐसा करने वाला यह केवल तीसरा देश है।",
+   "shorts": {
+    "sh1": "चीन ने रहस्यमयी क्षुद्रग्रह का टुकड़ा पकड़ा",
+    "sh2": "पृथ्वी के साथ सूरज का चक्कर लगाता क्षुद्रग्रह",
+    "sh3": "क्या सूरज की परिक्रमा करता चाँद का टुकड़ा?"
+   }
+  },
+  "id": {
+   "title": "China Ambil Sampel Asteroid yang Mungkin Serpihan Bulan",
+   "hook": "China merilis rekaman wahana Tianwen-2 mengambil sampel dari asteroid Kamo'oalewa. Baru negara ketiga yang berhasil.",
+   "shorts": {
+    "sh1": "China Ambil Potongan Asteroid Misterius",
+    "sh2": "Asteroid Ini Mengikuti Bumi Mengelilingi Matahari",
+    "sh3": "Serpihan Bulan Mengorbit Matahari?"
+   }
+  },
+  "ja": {
+   "title": "中国が月のかけらかもしれない小惑星からサンプルを採取",
+   "hook": "中国は探査機「天問2号」が小惑星カモオアレワから試料を採取する映像を公開。成功したのは世界で3番目の国です。",
+   "shorts": {
+    "sh1": "中国が謎の小惑星のかけらを採取",
+    "sh2": "地球と一緒に太陽を回る小惑星",
+    "sh3": "太陽を回る月のかけら?"
+   }
+  },
+  "ko": {
+   "title": "중국, 달의 조각일 수 있는 소행성에서 샘플 채취",
+   "hook": "중국이 탐사선 톈원-2가 소행성 카모오알레바에서 샘플을 채취하는 영상을 공개했습니다. 세 번째로 성공한 나라입니다.",
+   "shorts": {
+    "sh1": "중국, 미스터리 소행성 조각을 손에 넣다",
+    "sh2": "지구와 함께 태양을 도는 소행성",
+    "sh3": "태양 주위를 도는 달의 조각?"
+   }
+  },
+  "vi": {
+   "title": "Trung Quốc lấy mẫu từ tiểu hành tinh có thể là mảnh của Mặt Trăng",
+   "hook": "Trung Quốc công bố hình ảnh tàu Tianwen-2 lấy mẫu từ tiểu hành tinh Kamo'oalewa. Mới là quốc gia thứ ba làm được.",
+   "shorts": {
+    "sh1": "Trung Quốc lấy mẫu tiểu hành tinh bí ẩn",
+    "sh2": "Tiểu hành tinh bám theo Trái Đất quanh Mặt Trời",
+    "sh3": "Mảnh Mặt Trăng quay quanh Mặt Trời?"
+   }
+  },
+  "th": {
+   "title": "จีนเก็บตัวอย่างจากดาวเคราะห์น้อยที่อาจเป็นชิ้นส่วนของดวงจันทร์",
+   "hook": "จีนเผยภาพยานเทียนเวิน-2 เก็บตัวอย่างจากดาวเคราะห์น้อยคาโมโออาเลวา เป็นประเทศที่สามที่ทำได้",
+   "shorts": {
+    "sh1": "จีนคว้าชิ้นส่วนดาวเคราะห์น้อยลึกลับ",
+    "sh2": "ดาวเคราะห์น้อยที่ตามโลกรอบดวงอาทิตย์",
+    "sh3": "ชิ้นส่วนดวงจันทร์รอบดวงอาทิตย์?"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "On December 5, 2026, China's Tianwen-2 spacecraft collected its first sample from Kamo'oalewa, an asteroid that travels alongside Earth and may be a piece of the Moon. Here is what we know, what we don't, and when the sample returns.",
+  "tags": [
+   "Tianwen-2",
+   "Kamo'oalewa",
+   "asteroid",
+   "China space",
+   "quasi-moon",
+   "asteroid sample",
+   "space news",
+   "explained"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "how-it-works",
+ "style": "clean",
+ "grade": "space",
+ "outro_text": "ANSWER ARRIVES IN 2027",
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "ASTEROID FROM THE MOON?",
+  "highlight": "MOON",
+  "badge": "CHINA SAMPLED IT",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa",
+  "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
+  "https://www.livescience.com/space/space-exploration/chinas-secretive-tianwen-2-probe-snags-first-samples-from-earths-mysterious-quasi-moon",
+  "https://gizmodo.com/this-asteroid-may-be-a-missing-chunk-of-our-moon-and-china-just-grabbed-samples-2000849953",
+  "https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/",
+  "https://www.astronomy.com/space-exploration/tianwen-2-arrives-at-target-asteroid-kamo%CA%BBoalewa/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The sample",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "China's Tianwen-2 spacecraft just grabbed a piece of an asteroid that may have been torn off our own Moon. On December fifth, twenty twenty-six, the probe touched down on an asteroid called Kamo'oalewa and collected its first sample. China's space agency announced it, and video of the touchdown followed a few days later. This is only the third time any country has pulled material off an asteroid. So what is this rock, and why does everyone care?",
+   "queries": [
+    "asteroid in space",
+    "spacecraft near asteroid",
+    "China space"
+   ],
+   "vqueries": [
+    "asteroid space",
+    "spacecraft in orbit"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s02",
+   "chapter": "What Kamo'oalewa is",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Kamo'oalewa is a small asteroid, roughly the size of a large building or a small stadium, by most estimates somewhere between forty and one hundred meters across. Its name comes from a Hawaiian phrase about an offspring that travels alone. It was spotted in twenty sixteen by the Pan-STARRS telescope in Hawaii. It also has a second official name, two thousand sixteen H O three. And it has a strange trick. It is called a quasi-moon, and that is not a normal moon at all. So what makes an orbit like that possible?",
+   "queries": [
+    "Pan-STARRS telescope Hawaii",
+    "asteroid",
+    "night sky telescope"
+   ],
+   "vqueries": [
+    "telescope observatory night",
+    "stars timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "A quasi-moon",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A quasi-moon does not orbit Earth. It orbits the Sun, but in a path so similar to ours that, from Earth, it seems to loop around us year after year. It stays tens of millions of kilometers away, far beyond our real Moon. It never gets close enough to be pulled in. It is simply our cosmic travel companion, keeping pace with Earth around the Sun. That makes it one of the easiest asteroids in space to keep visiting, and one of the most unusual. Scientists estimate it has been in this kind of orbit for a long time, which is part of why it is such a puzzling object. It is also very faint, which is why it went unnoticed until twenty sixteen.",
+   "queries": [
+    "solar system orbit",
+    "Earth from space",
+    "planet orbit"
+   ],
+   "vqueries": [
+    "earth from space",
+    "solar system animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The Moon theory",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is why scientists are excited. In twenty twenty-one, astronomers studied the light reflecting off Kamo'oalewa, and its spectrum looked a lot like lunar rocks brought back by the Apollo missions. It was redder than most asteroids, a sign of material that has been baked by the Sun for a very long time. One idea is that it is a chunk blasted off the Moon by an ancient impact. Not everyone agrees, though. After the first close-up images arrived, one astronomer said it looked more like an ordinary asteroid. So the question is still open. So where did this rock really come from?",
+   "queries": [
+    "Moon surface",
+    "lunar crater",
+    "Apollo moon rock"
+   ],
+   "vqueries": [
+    "moon surface closeup",
+    "meteor impact"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "How the touchdown worked",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Tianwen-2 launched from southern China in May twenty twenty-five and spent more than a year chasing the asteroid. Its job was to touch down for just a moment, collect material, and lift off again, a technique called touch-and-go. Reports say the probe descended on its own from about thirty meters above the surface, grabbed samples, and rose away. Japan's Hayabusa probes and NASA's OSIRIS-REx used a similar idea. Gravity there is incredibly weak, so a spacecraft cannot really land. It has to brush the surface and leave before it drifts. But how do you collect a sample where there is almost no gravity?",
+   "queries": [
+    "spacecraft landing asteroid",
+    "robotic arm",
+    "rocket launch"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "space probe animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "How much did it get",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the honest part. China has not said how much material the probe collected. The mission's goal is at least one hundred grams, about as much as a small apple weighs, but that is a target, not a confirmed result. More sampling attempts are planned before the spacecraft heads home. So nobody outside the mission knows yet whether the sample is a pinch of dust or a heaping handful. That is worth remembering whenever a headline claims it already holds a piece of the Moon. The agency tends to share details slowly, so patience is needed. Expect more information once the capsule is closer to home. So how much did it actually grab?",
+   "queries": [
+    "asteroid dust",
+    "laboratory sample",
+    "scientist laboratory"
+   ],
+   "vqueries": [
+    "laboratory research",
+    "dust particles macro"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "How big is a good haul",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "To judge how much is a lot, look at the earlier missions. Japan's Hayabusa2 brought back about five grams from the asteroid Ryugu in twenty twenty. NASA's OSIRIS-REx returned about one hundred twenty-one grams from the asteroid Bennu in twenty twenty-three, and that was considered a huge success. So if Tianwen-2 really reaches its target of one hundred grams or more, it would land in the same league as the best asteroid hauls ever made. If it grabs only a few grams, scientists can still do a surprising amount with that. A single grain can be tested for age, minerals and exposure to space. And is that a lot?",
+   "queries": [
+    "asteroid Bennu",
+    "OSIRIS-REx",
+    "Ryugu asteroid"
+   ],
+   "vqueries": [
+    "laboratory sample",
+    "space probe animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Why the sample matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why go through all this trouble? Because an asteroid sample can be studied in a lab with instruments far better than anything a probe can carry. If this rock really came from the Moon, it could reveal how a piece of lunar surface survived for thousands of years in space. If it is a normal asteroid, it still adds a rare snapshot of the early solar system. China is now the third country to sample an asteroid, after Japan and the United States. Either answer is a win for science. So what can a lab learn from it?",
+   "queries": [
+    "laboratory microscope",
+    "solar system",
+    "scientist microscope"
+   ],
+   "vqueries": [
+    "microscope lab",
+    "solar system animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s09",
+   "chapter": "What happens next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what comes next? Tianwen-2 is expected to leave Kamo'oalewa in April twenty twenty-seven. The sample capsule should then return to Earth, landing in China's Gobi Desert around November twenty twenty-seven. After that, researchers will finally open it and test the Moon theory. Until then, we have a spacecraft carrying a secret, and an asteroid that has followed us around the Sun for a very long time. The next big answer arrives almost a year from now. So when do we get answers?",
+   "queries": [
+    "desert landscape",
+    "capsule parachute landing",
+    "Gobi desert"
+   ],
+   "vqueries": [
+    "desert landscape",
+    "parachute landing"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The comet bonus",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is one more twist. Tianwen-2 is not done after this asteroid. Mission plans say that after delivering its capsule to Earth, the spacecraft will use gravity to swing toward a second target, a comet-like object in the main asteroid belt called three eleven P. That means one launch could give scientists two different small worlds, a quasi-moon and a comet. It is an ambitious plan, and it shows China's space program is moving from firsts to long, complicated missions. We will see whether it all works.",
+   "queries": [
+    "comet in space",
+    "asteroid belt",
+    "deep space"
+   ],
+   "vqueries": [
+    "comet space",
+    "stars deep space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "China Grabbed a Piece of a Mystery Asteroid",
+   "text": "China just grabbed a piece of an asteroid that may have come from our Moon. On December fifth, a spacecraft called Tianwen-2 touched down on Kamo'oalewa and collected a sample. Only two other countries have ever done that. Nobody knows yet how much it got. But the Moon theory is still alive. China just grabbed a piece of a mystery asteroid.",
+   "source_segs": [
+    "s01"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Tianwen-2 collected its first asteroid sample on December 5, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#asteroid",
+    "#china"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "This Asteroid Follows Earth Around the Sun",
+   "text": "There is an asteroid that follows Earth around the Sun. It is called Kamo'oalewa. It is not a moon, because it never orbits us. But its path is so similar to ours that it seems to loop around Earth every year. It stays tens of millions of kilometers away. An asteroid that follows Earth around the Sun.",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "Kamo'oalewa is a quasi-moon that travels alongside Earth.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#asteroid",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Chunk of the Moon Is Orbiting the Sun?",
+   "text": "Is a chunk of our Moon drifting around the Sun? In twenty twenty-one, astronomers found that asteroid Kamo'oalewa reflects light like Apollo moon rocks. Some think an ancient impact blasted it off the Moon. Others say it looks like a normal asteroid. We will know when the sample lands in twenty twenty-seven. A chunk of the Moon, drifting around the Sun?",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "The Moon-origin theory for Kamo'oalewa is still unproven.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#moon",
+    "#mystery"
+   ]
+  }
+ ]
+}

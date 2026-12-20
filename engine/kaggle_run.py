@@ -91,6 +91,13 @@ def run(job, out_dir, files=(), slug="tiny-explorers-gen", timeout=3 * 3600, gpu
             break
     Path(out_dir).mkdir(parents=True, exist_ok=True)
     kaggle("kernels", "output", f"{me}/{slug}", "-p", str(out_dir), "-o", check=False)
+    try:  # diagnostics: show what the kernel produced and the tail of its log, so an empty result is explainable
+        got = sorted(p.name for p in Path(out_dir).rglob("*") if p.is_file())
+        print(f"kernel output files: {got[:20]}", flush=True)
+        for lg in Path(out_dir).glob("*.log"):
+            print("---- kernel log tail ----\n" + lg.read_text(encoding="utf-8", errors="replace")[-2500:], flush=True)
+    except Exception as e:
+        print(f"(could not show kernel diagnostics: {e!r})", flush=True)
     if "complete" not in status.lower():
         log = Path(out_dir) / f"{slug}.log"
         raise RuntimeError(f"Kaggle job ended: {status.strip()[-200:]} (log: {log if log.exists() else 'none'})")
