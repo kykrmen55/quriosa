@@ -20,5 +20,15 @@
   "traceback": "NoneType: None\n",
   "fixed": true,
   "fix": "Kaggle writer returned no stories (cause not visible in logs); added kernel-log diagnostics to kaggle_run.py, next morning run retries"
+ },
+ {
+  "time": "2026-12-20T19:38:51Z",
+  "channel": "kids",
+  "episode": "-",
+  "step": "fronta scénářů",
+  "error": "queue empty in catch-up run",
+  "output_tail": [],
+  "traceback": "NoneType: None\n",
+  "fixed": false
  }
 ]
