@@ -1,0 +1,662 @@
+{
+ "id": "026-parker-solar-probe",
+ "news": false,
+ "why": "Evergreen space probe (proven Quriosa subject: Voyager/probes), search title; Dec 24 is the 2nd anniversary of the record flyby; journey format after myth-vs-fact.",
+ "title": "How Close Did Parker Solar Probe Get to the Sun?",
+ "title_options": [
+  "How Close Did Parker Solar Probe Get to the Sun?",
+  "The Spacecraft That Touched the Sun",
+  "The Fastest Thing Humans Ever Built"
+ ],
+ "topic": "Parker Solar Probe record flyby 3.8 million miles at 430,000 mph, hot corona puzzle, touching the Sun, what it is for",
+ "category": "space",
+ "publish": {
+  "description_hook": "On Christmas Eve 2024 Parker Solar Probe flew 3.8 million miles above the Sun at about 430,000 mph. How close is that really, why did NASA go, and what is the puzzle it is solving?",
+  "tags": [
+   "parker solar probe",
+   "sun",
+   "nasa",
+   "space",
+   "solar corona",
+   "fastest spacecraft",
+   "space facts"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   },
+   {
+    "label": "Astronomy book",
+    "q": "astronomy book"
+   }
+  ]
+ },
+ "format": "journey",
+ "style": "classic",
+ "grade": "space",
+ "hud": {
+  "label": "DISTANCE FROM SUN",
+  "unit": "million miles",
+  "max": 93,
+  "marks": [
+   93,
+   15,
+   3.8
+  ]
+ },
+ "outro_text": "3.8 MILLION MILES FROM THE SUN",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../023-imap-solar-edge/thumbnail.png",
+   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
+   "video_id": "CFpXSGE-4lI"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "3.8 MILLION MILES",
+  "highlight": "3.8",
+  "badge": "CLOSEST EVER",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/missions/parker-solar-probe/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/",
+  "https://hub.jhu.edu/2025/01/02/parker-solar-probe-makes-closest-pass-to-sun",
+  "https://sciencenews.org/article/nasa-parker-solar-probe-approach-sun",
+  "https://earthsky.org/space/parker-solar-probe-1st-spacecraft-to-touch-the-sun/",
+  "https://hub.jhu.edu/2018/10/31/parker-solar-probe-record-breaking-speed-distance/"
+ ],
+ "status": "ready",
+ "loc": {
+  "cs": {
+   "title": "Jak blízko se lidstvo dostalo ke Slunci?",
+   "hook": "Sonda Parker proletěla 6 milionů km nad povrchem Slunce rychlostí 690 000 km/h. Proč tam letěla a co zjistila?",
+   "shorts": {
+    "sh1": "Rychlejší než cokoli, co lidé postavili",
+    "sh2": "Vzduch kolem Slunce je žhavější než jeho povrch",
+    "sh3": "Jak se sonda dotkla Slunce"
+   }
+  },
+  "sk": {
+   "title": "Ako blízko sa ľudstvo dostalo k Slnku?",
+   "hook": "Sonda Parker preletela 6 miliónov km nad povrchom Slnka rýchlosťou 690 000 km/h. Prečo tam letela a čo zistila?",
+   "shorts": {
+    "sh1": "Rýchlejšie než čokoľvek, čo ľudia postavili",
+    "sh2": "Vzduch okolo Slnka je žeravejší než jeho povrch",
+    "sh3": "Ako sa sonda dotkla Slnka"
+   }
+  },
+  "pl": {
+   "title": "Jak blisko Słońca dotarła ludzkość?",
+   "hook": "Sonda Parker przeleciała 6 mln km nad powierzchnią Słońca z prędkością 690 000 km/h. Po co tam leciała i co odkryła?",
+   "shorts": {
+    "sh1": "Szybsze niż cokolwiek zbudowanego przez ludzi",
+    "sh2": "Powietrze wokół Słońca jest gorętsze niż jego powierzchnia",
+    "sh3": "Jak sonda dotknęła Słońca"
+   }
+  },
+  "de": {
+   "title": "Wie nah ist die Menschheit der Sonne gekommen?",
+   "hook": "Die Sonde Parker flog 6 Millionen km über der Sonnenoberfläche mit 690.000 km/h. Warum – und was hat sie gefunden?",
+   "shorts": {
+    "sh1": "Schneller als alles, was Menschen je gebaut haben",
+    "sh2": "Die Luft der Sonne ist heißer als ihre Oberfläche",
+    "sh3": "Wie eine Sonde die Sonne berührte"
+   }
+  },
+  "fr": {
+   "title": "Jusqu'où l'humanité s'est-elle approchée du Soleil ?",
+   "hook": "La sonde Parker a survolé le Soleil à 6 millions de km, à 690 000 km/h. Pourquoi y aller, et qu'a-t-elle trouvé ?",
+   "shorts": {
+    "sh1": "Plus rapide que tout ce que l'humain a construit",
+    "sh2": "L'air du Soleil est plus chaud que sa surface",
+    "sh3": "Comment une sonde a touché le Soleil"
+   }
+  },
+  "es": {
+   "title": "¿Cuánto se ha acercado la humanidad al Sol?",
+   "hook": "La sonda Parker pasó a 6 millones de km del Sol a 690 000 km/h. ¿Por qué fue allí y qué encontró?",
+   "shorts": {
+    "sh1": "Más rápido que nada que el ser humano haya construido",
+    "sh2": "El aire del Sol es más caliente que su superficie",
+    "sh3": "Cómo una sonda tocó el Sol"
+   }
+  },
+  "pt": {
+   "title": "Até onde a humanidade chegou perto do Sol?",
+   "hook": "A sonda Parker passou a 6 milhões de km do Sol a 690 000 km/h. Por que foi até lá e o que descobriu?",
+   "shorts": {
+    "sh1": "Mais rápido que tudo que o ser humano já construiu",
+    "sh2": "O ar do Sol é mais quente que a sua superfície",
+    "sh3": "Como uma sonda tocou o Sol"
+   }
+  },
+  "it": {
+   "title": "Quanto si è avvicinata l'umanità al Sole?",
+   "hook": "La sonda Parker è passata a 6 milioni di km dal Sole a 690.000 km/h. Perché è andata lì e cosa ha scoperto?",
+   "shorts": {
+    "sh1": "Più veloce di qualsiasi cosa costruita dall'uomo",
+    "sh2": "L'aria del Sole è più calda della sua superficie",
+    "sh3": "Come una sonda ha toccato il Sole"
+   }
+  },
+  "nl": {
+   "title": "Hoe dicht is de mensheid bij de zon gekomen?",
+   "hook": "Sonde Parker vloog op 6 miljoen km van de zon met 690.000 km/u. Waarom, en wat vond ze?",
+   "shorts": {
+    "sh1": "Sneller dan alles wat mensen ooit bouwden",
+    "sh2": "De lucht van de zon is heter dan haar oppervlak",
+    "sh3": "Hoe een sonde de zon aanraakte"
+   }
+  },
+  "sv": {
+   "title": "Hur nära solen har mänskligheten kommit?",
+   "hook": "Sonden Parker flög 6 miljoner km från solen i 690 000 km/h. Varför, och vad hittade den?",
+   "shorts": {
+    "sh1": "Snabbare än något människan byggt",
+    "sh2": "Solens luft är hetare än dess yta",
+    "sh3": "Så rörde en sond vid solen"
+   }
+  },
+  "tr": {
+   "title": "İnsanlık Güneş'e ne kadar yaklaştı?",
+   "hook": "Parker sondası Güneş'in 6 milyon km yakınından 690.000 km/s hızla geçti. Neden gitti, ne buldu?",
+   "shorts": {
+    "sh1": "İnsanın yaptığı her şeyden daha hızlı",
+    "sh2": "Güneş'in havası yüzeyinden daha sıcak",
+    "sh3": "Bir sonda Güneş'e nasıl dokundu"
+   }
+  },
+  "ru": {
+   "title": "Как близко человечество подлетело к Солнцу?",
+   "hook": "Зонд «Паркер» пролетел в 6 млн км от Солнца со скоростью 690 000 км/ч. Зачем и что он нашёл?",
+   "shorts": {
+    "sh1": "Быстрее всего, что построили люди",
+    "sh2": "Воздух Солнца горячее его поверхности",
+    "sh3": "Как зонд коснулся Солнца"
+   }
+  },
+  "uk": {
+   "title": "Як близько людство підлетіло до Сонця?",
+   "hook": "Зонд «Паркер» пролетів за 6 млн км від Сонця зі швидкістю 690 000 км/год. Навіщо й що він знайшов?",
+   "shorts": {
+    "sh1": "Швидше за все, що збудували люди",
+    "sh2": "Повітря Сонця гарячіше за його поверхню",
+    "sh3": "Як зонд торкнувся Сонця"
+   }
+  },
+  "ar": {
+   "title": "إلى أي مدى اقتربت البشرية من الشمس؟",
+   "hook": "مرّ المسبار باركر على بُعد 6 ملايين كم من الشمس بسرعة 690 ألف كم/س. لماذا ذهب وماذا وجد؟",
+   "shorts": {
+    "sh1": "أسرع من أي شيء صنعه البشر",
+    "sh2": "هواء الشمس أحرّ من سطحها",
+    "sh3": "كيف لمس مسبار الشمس"
+   }
+  },
+  "hi": {
+   "title": "इंसान सूरज के कितने क़रीब पहुँचा?",
+   "hook": "पार्कर यान सूरज की सतह से 60 लाख किमी ऊपर 6,90,000 किमी/घंटा की रफ़्तार से गुज़रा। क्यों और क्या मिला?",
+   "shorts": {
+    "sh1": "इंसान की बनाई हर चीज़ से तेज़",
+    "sh2": "सूरज की हवा उसकी सतह से ज़्यादा गर्म है",
+    "sh3": "यान ने सूरज को कैसे छुआ"
+   }
+  },
+  "id": {
+   "title": "Seberapa Dekat Manusia Terbang ke Matahari?",
+   "hook": "Wahana Parker melintas 6 juta km dari Matahari dengan 690.000 km/jam. Kenapa ke sana dan apa temuannya?",
+   "shorts": {
+    "sh1": "Lebih cepat dari apa pun buatan manusia",
+    "sh2": "Udara Matahari lebih panas dari permukaannya",
+    "sh3": "Bagaimana wahana menyentuh Matahari"
+   }
+  },
+  "ja": {
+   "title": "人類は太陽にどこまで近づいた？",
+   "hook": "探査機パーカーは時速69万kmで太陽表面から600万kmを通過。なぜ行き、何を見つけたのか？",
+   "shorts": {
+    "sh1": "人類が作った最速の物体",
+    "sh2": "太陽の大気は表面より熱い",
+    "sh3": "探査機は太陽に「触れた」"
+   }
+  },
+  "ko": {
+   "title": "인류는 태양에 얼마나 가까이 갔을까?",
+   "hook": "파커 탐사선은 태양 표면 600만 km 위를 시속 69만 km로 지나갔습니다. 왜 갔고 무엇을 찾았을까요?",
+   "shorts": {
+    "sh1": "인간이 만든 가장 빠른 물체",
+    "sh2": "태양의 대기는 표면보다 뜨겁다",
+    "sh3": "탐사선이 태양을 만진 방법"
+   }
+  },
+  "vi": {
+   "title": "Loài người đã đến gần Mặt Trời đến mức nào?",
+   "hook": "Tàu Parker bay cách Mặt Trời 6 triệu km với 690.000 km/h. Vì sao lại đến đó và tìm thấy gì?",
+   "shorts": {
+    "sh1": "Nhanh hơn mọi thứ con người từng chế tạo",
+    "sh2": "Khí quyển Mặt Trời nóng hơn bề mặt",
+    "sh3": "Tàu đã chạm vào Mặt Trời thế nào"
+   }
+  },
+  "th": {
+   "title": "มนุษย์เข้าใกล้ดวงอาทิตย์ได้แค่ไหน?",
+   "hook": "ยานพาร์กเกอร์ผ่านห่างผิวดวงอาทิตย์ 6 ล้านกม. ด้วยความเร็ว 690,000 กม./ชม. ไปทำไม และพบอะไร?",
+   "shorts": {
+    "sh1": "เร็วกว่าทุกสิ่งที่มนุษย์สร้าง",
+    "sh2": "อากาศของดวงอาทิตย์ร้อนกว่าพื้นผิว",
+    "sh3": "ยานแตะดวงอาทิตย์ได้อย่างไร"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Two years ago on Christmas Eve, a car-sized spacecraft flew through the Sun's atmosphere at four hundred thirty thousand miles per hour. How close did it really get? And what did it find there? The answer is not as close as you think, and that is exactly the point.",
+   "queries": [
+    "Parker Solar Probe",
+    "Sun",
+    "Corona",
+    "Solar flare"
+   ],
+   "vqueries": [
+    "sun solar",
+    "space sun",
+    "solar flare"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The record",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the headline number. On December twenty-fourth, twenty twenty-four, Parker Solar Probe passed just three point eight million miles above the surface of the Sun. That is about six million kilometres. NASA says it reached about four hundred thirty thousand miles per hour, faster than any human-made object has ever travelled. Do the maths: that is about one hundred twenty miles every second. New York to Los Angeles in roughly twenty seconds.",
+   "queries": [
+    "Parker Solar Probe",
+    "Sun",
+    "Perihelion",
+    "Spacecraft"
+   ],
+   "vqueries": [
+    "sun solar",
+    "rocket launch",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "How close is close",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Three point eight million miles sounds huge, and next to the Sun it is. The Sun is about eight hundred sixty-four thousand miles wide, so the probe passed within less than nine solar radii of its surface. Earth sits about ninety-three million miles away. So Parker was at roughly four percent of our distance. Close enough to hurt, far enough that the Sun still looks like a wall of light, not a ball of fire.",
+   "queries": [
+    "Sun",
+    "Solar System",
+    "Earth",
+    "Astronomy"
+   ],
+   "vqueries": [
+    "sun solar",
+    "earth from space",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Why go there",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why fly into that heat on purpose? Because of a puzzle that is more than seventy years old. The surface of the Sun is around five thousand five hundred degrees Celsius. But the corona, the thin outer atmosphere above it, is over a million degrees. It makes no sense. It is like the air above a campfire being hotter than the flames. Nobody could study it from Earth, so NASA decided to go and stand in it.",
+   "queries": [
+    "Solar corona",
+    "Sun",
+    "Eclipse",
+    "Plasma"
+   ],
+   "vqueries": [
+    "solar eclipse",
+    "sun solar",
+    "plasma"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you are enjoying this, please subscribe, it helps more than you think. Now, back to the story.",
+   "queries": [
+    "Space"
+   ],
+   "vqueries": [
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The long way in",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "You cannot just aim at the Sun and fly. Earth moves so fast around the Sun that a spacecraft launched from here keeps that sideways speed, and it would miss. So Parker took a clever path. After launch in August twenty eighteen, it used gravity assists from Venus again and again, each one shaving off sideways speed and pulling the orbit closer to the Sun. It was a slow spiral, step by step, over six years.",
+   "queries": [
+    "Venus",
+    "Gravity assist",
+    "Orbit",
+    "Parker Solar Probe"
+   ],
+   "vqueries": [
+    "venus planet",
+    "orbit space",
+    "rocket launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Speed records",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Did every close pass break a record? Yes. The first perihelion, in twenty eighteen, came at about fifteen million miles and two hundred thirteen thousand miles per hour. The fourth came at eleven point six million miles and over two hundred forty-four thousand. Notice the pattern: closer to the Sun, faster the probe. That is gravity at work. Falling toward the Sun is like falling down a hill, and the nearer you get to the bottom, the faster you move.",
+   "queries": [
+    "Orbit",
+    "Gravity",
+    "Speed",
+    "Sun"
+   ],
+   "vqueries": [
+    "orbit space",
+    "sun solar",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Touching the Sun",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In April twenty twenty-one, Parker did something no spacecraft had done. It crossed into the corona. NASA announced that it had effectively touched the Sun, as the first spacecraft to fly through its atmosphere. There is a boundary there where the solar material stops being held by the Sun's gravity and magnetism and flows away. Parker crossed it, dipped in, and came out again with data.",
+   "queries": [
+    "Solar corona",
+    "Sun",
+    "Magnetic field",
+    "Spacecraft"
+   ],
+   "vqueries": [
+    "sun solar",
+    "solar flare",
+    "space sun"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The shield",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How does a spacecraft survive that? Not by being tough, but by hiding. Parker carries a heat shield that always faces the Sun, and everything else sits in its shadow. The delicate instruments stay at a comfortable temperature while the shield takes the heat. And during the closest approach the spacecraft was on its own, out of contact with Earth, running programs written in advance. That is the scary part: nobody could help it.",
+   "queries": [
+    "Heat shield",
+    "Spacecraft",
+    "Thermal protection",
+    "Sun"
+   ],
+   "vqueries": [
+    "spacecraft",
+    "sun solar",
+    "engineering"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The long wait",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what did the team on Earth do on Christmas Eve? They had to wait. The flyby happened while the probe was out of contact, and a quiet beacon tone was expected afterwards, a simple signal meaning: I am alive. Reports give slightly different dates, but the news came in a couple of days later, around December twenty-sixth or twenty-seventh. Later telemetry showed that Parker had run its commands and its science instruments were working during the flyby.",
+   "queries": [
+    "Mission control",
+    "Radio",
+    "Parker Solar Probe",
+    "Antenna"
+   ],
+   "vqueries": [
+    "mission control",
+    "radio antenna",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "What it is for",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This is not only about records. The Sun throws out a stream of charged particles called the solar wind, and sometimes giant eruptions. When they hit Earth they can disturb satellites, radio and power grids. If we understand how the solar wind is born in the corona, we can forecast space weather better. That is the real reason three point eight million miles matters to people on the ground. Think of it as a weather station for the Sun. Today we get a few days of warning before a big storm arrives. Better data from the place where storms begin could turn a few days into something much more useful for airlines, satellite operators and power companies.",
+   "queries": [
+    "Solar wind",
+    "Aurora",
+    "Satellite",
+    "Power grid"
+   ],
+   "vqueries": [
+    "aurora",
+    "solar flare",
+    "satellites"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The open question",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is the mystery solved? Here is the honest part. The mystery of the hot corona is not fully closed. Parker is giving scientists the first direct measurements from inside the region where it happens, and the explanations are still being tested. The data keeps coming. A spacecraft that was built to answer one old question is, so far, mostly teaching us how many new ones there are. Scientists still disagree about which processes heat the corona, and the leading ideas, waves and tiny explosions, may both turn out to be partly right.",
+   "queries": [
+    "Sun",
+    "Science",
+    "Space",
+    "Astronomy"
+   ],
+   "vqueries": [
+    "sun solar",
+    "space",
+    "science lab"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So how close did Parker get? Three point eight million miles, four percent of the way from Earth to the Sun, at four hundred thirty thousand miles per hour. A car-sized machine that went somewhere nothing from Earth had ever been, and came back with the answers. If you enjoyed that, watch the next video. It goes even further out, to the edge of the Solar System.",
+   "queries": [
+    "Parker Solar Probe",
+    "Sun",
+    "Spacecraft",
+    "Space"
+   ],
+   "vqueries": [
+    "sun solar",
+    "space",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Faster Than Anything Humans Ever Built",
+   "text": "How fast is the fastest thing humans ever built? NASA says Parker Solar Probe reached about four hundred thirty thousand miles per hour on Christmas Eve, twenty twenty-four. That is roughly one hundred twenty miles every second. New York to Los Angeles in about twenty seconds. And it did that while flying through the Sun's atmosphere. Faster than anything humans ever built. Four hundred thirty thousand miles per hour.",
+   "source_segs": [
+    "s02"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "NASA's Parker Solar Probe set the human speed record at about 430,000 mph.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#sun"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Sun's Air Is Hotter Than Its Surface",
+   "text": "Here is a puzzle that is seventy years old. The surface of the Sun is around five thousand five hundred degrees Celsius. The air above it is over a million. Hotter the farther you go from the fire. Nobody knows exactly why. So NASA sent a spacecraft to fly through that air and measure it. That is the mystery Parker Solar Probe went to solve.",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Why is the Sun's atmosphere hotter than its surface? A spacecraft went to look.",
+   "hashtags": [
+    "#shorts",
+    "#sun",
+    "#space",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "How a Spacecraft Touched the Sun",
+   "text": "In April twenty twenty-one, a spacecraft did something nobody had done: it touched the Sun. Not the surface, but its atmosphere, the corona. NASA announced Parker Solar Probe had crossed the boundary where solar material escapes the Sun's pull and flows into space. It dipped in, took measurements, and came out. First human-made object to touch a star.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Parker Solar Probe became the first spacecraft to fly through the Sun's atmosphere.",
+   "hashtags": [
+    "#shorts",
+    "#nasa",
+    "#sun",
+    "#space"
+   ]
+  }
+ ]
+}
