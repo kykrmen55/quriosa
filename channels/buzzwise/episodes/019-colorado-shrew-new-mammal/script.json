@@ -1,0 +1,555 @@
+{
+ "id": "019-colorado-shrew-new-mammal",
+ "status": "ready",
+ "news": true,
+ "why": "Science story of Dec 14-17, 2026: first new US land mammal from newly collected specimens since 1938, Sorex miipuvuchi in Journal of Mammalogy (Dec 15); verified via Smithsonian, Axios, Scientific American, New Atlas, UPI, ScienceAlert, Newswise",
+ "title": "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
+ "title_options": [
+  "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
+  "The First New US Mammal in 88 Years Is Tiny",
+  "A Brand-New Mammal Was Hiding in Colorado"
+ ],
+ "topic": "Miipuvuchi shrew (Sorex miipuvuchi), new species from the San Juan Mountains, Colorado, described in the Journal of Mammalogy on Dec 15, 2026 by Christy McCain's CU Boulder team",
+ "category": "science",
+ "publish": {
+  "description_hook": "On December 15, 2026, scientists described the Miipuvuchi shrew, a tiny new species from Colorado and the first new US land mammal from newly collected specimens since 1938. Here is how it was found, why it is so rare and what happens next.",
+  "tags": [
+   "new species",
+   "shrew",
+   "Colorado",
+   "mammal",
+   "discovery",
+   "Miipuvuchi shrew",
+   "Sorex miipuvuchi",
+   "science news",
+   "explained"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "news-explainer",
+ "style": "clean",
+ "grade": "neutral",
+ "outro_text": "88 YEARS IN THE MAKING",
+ "next_videos": [
+  {
+   "thumb": "../017-lingjing-stone-tools/thumbnail.png",
+   "title": "Ice Age Tools in China Are Older Than Anyone Thought",
+   "video_id": "hBFVXUGYOUE"
+  },
+  {
+   "thumb": "../014-bennu-phosphorus-life-recipe/thumbnail.png",
+   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
+   "video_id": "3ViCzBGnVgY"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "NEW US MAMMAL",
+  "highlight": "NEW",
+  "badge": "FIRST IN 88 YEARS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
+  "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery",
+  "https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag112/9230146",
+  "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/",
+  "https://newatlas.com/biology/first-us-land-mammal/",
+  "https://www.upi.com/Top_News/US/2026/12/16/new-shrew-species-discovered-colorado/5361797454182/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The discovery",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A new mammal has just been found in the United States, and it fits on your fingertip. On December fifteen, twenty twenty-six, scientists published the discovery of a tiny shrew from Colorado. By the end, you'll know why it took so long, and why this happened at all. So what exactly did they find?",
+   "queries": [
+    "Colorado mountains",
+    "San Juan Mountains",
+    "shrew"
+   ],
+   "vqueries": [
+    "mountain forest",
+    "small mammal in grass"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s02",
+   "chapter": "What it is",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "It is called the Miipuvuchi shrew, scientific name Sorex miipuvuchi. A team at the University of Colorado Boulder, led by biologist Christy McCain, described it in the Journal of Mammalogy. It is about three inches long, roughly seven and a half centimeters. Reports compare its weight to a dime or a nickel, and one reference lists about two grams. Its skull is only about half an inch long. That is small even for a shrew. And the headline everyone is repeating is the date. When was the last time this happened?",
+   "queries": [
+    "shrew",
+    "Sorex",
+    "shrew skull"
+   ],
+   "vqueries": [
+    "shrew",
+    "tiny animal macro"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Not a mouse",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, a common mix-up. A shrew is not a mouse. It looks like one, with a long pointed snout and tiny eyes, but shrews are not rodents. They belong to a different group of mammals that includes moles and hedgehogs, and the scientific paper files this animal under Eulipotyphla. Shrews mostly hunt insects and other small creatures in the leaf litter. So do not picture a mouse, picture a tiny hunter. Now, back to the date. Why is the date such a big deal?",
+   "queries": [
+    "shrew",
+    "mole animal",
+    "hedgehog"
+   ],
+   "vqueries": [
+    "shrew",
+    "hedgehog walking"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The 88-year gap",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the number behind the buzz. Coverage says this is the first new land mammal in the United States identified from newly collected specimens since nineteen thirty-eight. The last one, McCain said, was a pocket mouse from Texas. Headlines vary, with some saying more than eighty years and others nearly ninety, but the math is simple. From nineteen thirty-eight to twenty twenty-six is eighty-eight years. In that time, people went to the Moon and built the internet. Yet a new mammal was sitting in the mountains of Colorado the whole time. How does that happen in a country this well studied?",
+   "queries": [
+    "Texas desert",
+    "pocket mouse",
+    "museum mammal collection"
+   ],
+   "vqueries": [
+    "desert landscape",
+    "museum specimens"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The hidden clue",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "It started with a skull, back in twenty twelve. Researchers noticed a shrew with an unusually small skull and distinctive teeth. It did not match what they expected. But one odd animal is not proof. It could be a freak, or a known species with a quirk. So what do you do when you suspect a new species but only have a few animals? You go back and find more. And that took a while.",
+   "queries": [
+    "skull micro CT",
+    "shrew teeth",
+    "scientist laboratory"
+   ],
+   "vqueries": [
+    "laboratory microscope",
+    "scientist working"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like stories where one tiny detail changes the map of life, subscribe. There is a new explainer every day. Now, back to the shrew, because the detective work is the best part.",
+   "queries": [
+    "Colorado forest"
+   ],
+   "vqueries": [
+    "forest timelapse"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "music": "Dark_Walk.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The proof",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Researchers caught more of these shrews in two thousand twenty-four. Then came the proof. The team borrowed shrew skulls from museums and other institutions and compared them using computed tomography, or CT scanning. Micro-CT builds a detailed three-dimensional model of a skull without cutting it. They also sequenced the animal's genome. Skull shape says it looks different. Genes say it is different. Together, that is why scientists are confident. But why is a mammal this hard to spot in the first place?",
+   "queries": [
+    "CT scan skull",
+    "DNA sequencing",
+    "museum drawer specimens"
+   ],
+   "vqueries": [
+    "DNA sequencing lab",
+    "museum collection"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Investigations.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Why nobody noticed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A few reasons stack up. Shrews are small, secretive animals that live hidden in leaf litter, logs and thick plants. They are not the kind of animal people photograph on a hike. This one also lives in a very narrow band of the San Juan Mountains in southwestern Colorado, between about seventy-six hundred and eighty-five hundred feet. That is roughly twenty-three hundred to twenty-six hundred meters. By my own math, that is a strip only nine hundred feet tall, a little shorter than the Eiffel Tower, which is about one thousand and eighty feet. Imagine an animal that lives only between the middle and the top of one tower-sized slice of mountain. Is it really that rare?",
+   "queries": [
+    "San Juan Mountains Colorado",
+    "forest floor leaf litter",
+    "mountain slope"
+   ],
+   "vqueries": [
+    "mountain forest",
+    "forest floor"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Long_Road_Ahead.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s09",
+   "chapter": "How rare",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "That is the open question. McCain says only nine individuals have been found so far. Nine. That does not mean there are only nine alive. It means scientists have only caught nine, and no one yet knows how many exist or how far they spread. McCain has said it likely has the smallest range of any mammal in Colorado. Notice the careful wording, likely. It is an estimate, not a measured fact. Scientists plan further field surveys to find out. So what happens if the range really is tiny?",
+   "queries": [
+    "Colorado mountains",
+    "field researcher trapping",
+    "Sorex"
+   ],
+   "vqueries": [
+    "field research forest",
+    "scientist outdoors"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Unseen_Horrors.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The name",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Then there is the name, which is a story of its own. Miipuvuchi comes from the Ute word for tiny. McCain consulted the Southern Ute Cultural Preservation Department, and they recommended the name. so a name from a local language is a respectful touch, and it means the species is literally called the tiny one. That is the kind of detail a headline skips. Why does naming matter this much?",
+   "queries": [
+    "Ute Mountain",
+    "San Juan Mountains",
+    "Colorado landscape"
+   ],
+   "vqueries": [
+    "mountains clouds",
+    "Colorado landscape"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is my own take on why this matters, even if you never see one. First, it shows how much of nature is still unlisted, even in a country with huge museums and well-funded science. Second, a species can only be protected once it has a name and a description. Before this paper, nobody could ask whether this animal needs help. Now they can. Third, it shows how new tools, like micro-CT and genome sequencing, find differences that the eye misses. Old museum drawers may hide more surprises. So what do scientists still not know?",
+   "queries": [
+    "natural history museum",
+    "wildlife conservation",
+    "scientist microscope"
+   ],
+   "vqueries": [
+    "museum storage",
+    "laboratory research"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What to watch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what to watch. First, those new field surveys, which should show how many shrews there are and where they live. Second, whether the species gets a conservation assessment, and the paper includes one. Third, whether other overlooked small mammals turn up. Remember what is confirmed: a new species, described December fifteen, twenty twenty-six, from nine animals, in a narrow Colorado band. What is not confirmed is how many exist. After eighty-eight years of waiting, the next chapter may not take that long. And that changes how you see a quiet forest.",
+   "queries": [
+    "Colorado mountains forest",
+    "shrew",
+    "mountain sunrise"
+   ],
+   "vqueries": [
+    "mountain sunrise",
+    "forest path"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Walk.mp3",
+   "bad_v": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Brand-New US Mammal Just Appeared",
+   "text": "The United States just got a brand-new mammal. First one since nineteen thirty-eight. That is eighty-eight years. It is a shrew from Colorado, about three inches long, and scientists announced it on December fifteen. Nobody had properly described it before. How did a whole mammal hide for that long? A brand-new mammal just appeared.",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "First new US land mammal from new specimens since 1938.",
+   "hashtags": [
+    "#shorts",
+    "#science",
+    "#animals",
+    "#discovery"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Only Nine Of These Shrews Found",
+   "text": "Only nine of these shrews have ever been found. Nine. The Miipuvuchi shrew lives in a band of Colorado mountains about nine hundred feet tall. Scientists think it may have the smallest range of any mammal in the state. How many are out there? Nobody knows yet. Only nine have been found.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Unseen_Horrors.mp3",
+   "desc_line": "Only nine Miipuvuchi shrews have been found so far.",
+   "hashtags": [
+    "#shorts",
+    "#shrew",
+    "#nature",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Its Name Means Tiny In Ute",
+   "text": "This animal's name literally means tiny. Miipuvuchi comes from the Ute language, chosen with the Southern Ute Cultural Preservation Department. It weighs about as much as a dime or a nickel. Its skull is half an inch long. Tiny is exactly right. Its name literally means tiny.",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "Miipuvuchi comes from the Ute word for tiny.",
+   "hashtags": [
+    "#shorts",
+    "#shrew",
+    "#animals",
+    "#colorado"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Nový savec v USA: rejsek Miipuvuchi",
+   "hook": "15. prosince 2026 vědci popsali nový druh rejska z Colorada – první nový suchozemský savec USA z nově odchycených exemplářů od roku 1938.",
+   "shorts": {
+    "sh1": "Do USA přibyl zcela nový savec",
+    "sh2": "Našlo se jen devět těchto rejsků",
+    "sh3": "Jeho jméno znamená v řeči Ute „malý“"
+   }
+  },
+  "sk": {
+   "title": "Nový cicavec v USA: piskor Miipuvuchi",
+   "hook": "15. decembra 2026 vedci opísali nový druh piskora z Colorada – prvý nový suchozemský cicavec USA z novozískaných exemplárov od roku 1938.",
+   "shorts": {
+    "sh1": "USA majú úplne nového cicavca",
+    "sh2": "Našlo sa len deväť týchto piskorov",
+    "sh3": "Jeho meno v reči Ute znamená „malý“"
+   }
+  },
+  "pl": {
+   "title": "Nowy ssak w USA: ryjówka Miipuvuchi",
+   "hook": "15 grudnia 2026 naukowcy opisali nowy gatunek ryjówki z Kolorado – pierwszego nowego ssaka lądowego USA z nowo odłowionych okazów od 1938 roku.",
+   "shorts": {
+    "sh1": "USA mają zupełnie nowego ssaka",
+    "sh2": "Znaleziono tylko dziewięć takich ryjówek",
+    "sh3": "Jej nazwa w języku Ute znaczy „mała”"
+   }
+  },
+  "de": {
+   "title": "Neues Säugetier in den USA: die Miipuvuchi-Spitzmaus",
+   "hook": "Am 15. Dezember 2026 beschrieben Forscher eine neue Spitzmausart aus Colorado – das erste neue Landsäugetier der USA aus neu gesammelten Tieren seit 1938.",
+   "shorts": {
+    "sh1": "Die USA haben ein ganz neues Säugetier",
+    "sh2": "Nur neun dieser Spitzmäuse sind bekannt",
+    "sh3": "Ihr Name bedeutet in der Ute-Sprache „winzig“"
+   }
+  },
+  "fr": {
+   "title": "Nouveau mammifère aux USA : la musaraigne Miipuvuchi",
+   "hook": "Le 15 décembre 2026, des chercheurs ont décrit une nouvelle musaraigne du Colorado – le premier nouveau mammifère terrestre des États-Unis issu de spécimens récoltés depuis 1938.",
+   "shorts": {
+    "sh1": "Les USA ont un tout nouveau mammifère",
+    "sh2": "Seules neuf de ces musaraignes sont connues",
+    "sh3": "Son nom signifie « minuscule » en langue ute"
+   }
+  },
+  "es": {
+   "title": "Nuevo mamífero en EE. UU.: la musaraña Miipuvuchi",
+   "hook": "El 15 de diciembre de 2026, científicos describieron una nueva musaraña de Colorado: el primer mamífero terrestre nuevo de EE. UU. a partir de ejemplares recién recogidos desde 1938.",
+   "shorts": {
+    "sh1": "EE. UU. tiene un mamífero totalmente nuevo",
+    "sh2": "Solo se han hallado nueve de estas musarañas",
+    "sh3": "Su nombre significa «diminuto» en ute"
+   }
+  },
+  "pt": {
+   "title": "Novo mamífero nos EUA: a musaranho-de-Miipuvuchi",
+   "hook": "Em 15 de dezembro de 2026, cientistas descreveram uma nova espécie de musaranho do Colorado – o primeiro mamífero terrestre novo dos EUA a partir de espécimes recém-coletados desde 1938.",
+   "shorts": {
+    "sh1": "Os EUA têm um mamífero totalmente novo",
+    "sh2": "Só nove desses musaranhos foram achados",
+    "sh3": "O nome significa «minúsculo» na língua ute"
+   }
+  },
+  "it": {
+   "title": "Nuovo mammifero negli USA: il toporagno Miipuvuchi",
+   "hook": "Il 15 dicembre 2026 gli scienziati hanno descritto un nuovo toporagno del Colorado: il primo nuovo mammifero terrestre degli USA da esemplari appena raccolti dal 1938.",
+   "shorts": {
+    "sh1": "Gli USA hanno un mammifero tutto nuovo",
+    "sh2": "Trovati solo nove di questi toporagni",
+    "sh3": "Il suo nome significa «minuscolo» in ute"
+   }
+  },
+  "nl": {
+   "title": "Nieuw zoogdier in de VS: de Miipuvuchi-spitsmuis",
+   "hook": "Op 15 december 2026 beschreven onderzoekers een nieuwe spitsmuis uit Colorado – het eerste nieuwe landzoogdier van de VS uit nieuw verzamelde dieren sinds 1938.",
+   "shorts": {
+    "sh1": "De VS heeft een gloednieuw zoogdier",
+    "sh2": "Slechts negen van deze spitsmuizen gevonden",
+    "sh3": "Haar naam betekent ‘piepklein’ in het Ute"
+   }
+  },
+  "sv": {
+   "title": "Nytt däggdjur i USA: Miipuvuchi-näbbmusen",
+   "hook": "Den 15 december 2026 beskrev forskare en ny näbbmusart från Colorado – USA:s första nya landdäggdjur från nyinsamlade exemplar sedan 1938.",
+   "shorts": {
+    "sh1": "USA har fått ett helt nytt däggdjur",
+    "sh2": "Bara nio av dessa näbbmöss har hittats",
+    "sh3": "Namnet betyder ”liten” på ute"
+   }
+  },
+  "tr": {
+   "title": "ABD'de yeni memeli: Miipuvuchi sivri faresi",
+   "hook": "15 Aralık 2026'da bilim insanları Colorado'dan yeni bir sivri fare türü tanımladı – 1938'den beri yeni toplanan örneklerden ABD'nin ilk yeni kara memelisi.",
+   "shorts": {
+    "sh1": "ABD'ye yepyeni bir memeli eklendi",
+    "sh2": "Bu sivri farelerden yalnızca dokuz tane bulundu",
+    "sh3": "Adı Ute dilinde “minik” demek"
+   }
+  },
+  "ru": {
+   "title": "Новое млекопитающее в США: бурозубка Миипувучи",
+   "hook": "15 декабря 2026 года учёные описали новый вид землеройки из Колорадо – первое новое наземное млекопитающее США по новым образцам с 1938 года.",
+   "shorts": {
+    "sh1": "В США нашли совершенно новое млекопитающее",
+    "sh2": "Найдено всего девять таких землероек",
+    "sh3": "Её имя на языке юте значит «крошечный»"
+   }
+  },
+  "uk": {
+   "title": "Новий ссавець у США: бурозубка Міїпувучі",
+   "hook": "15 грудня 2026 року вчені описали новий вид землерийки з Колорадо – першого нового наземного ссавця США за новими зразками з 1938 року.",
+   "shorts": {
+    "sh1": "У США знайшли зовсім нового ссавця",
+    "sh2": "Знайдено лише дев’ять таких землерийок",
+    "sh3": "Її ім’я мовою юте означає «крихітний»"
+   }
+  },
+  "ar": {
+   "title": "حيوان ثديي جديد في أمريكا: زبابة ميبوفوتشي",
+   "hook": "في 15 ديسمبر 2026 وصف علماء نوعًا جديدًا من الزبابة في كولورادو، وهو أول ثدي بري جديد في الولايات المتحدة من عينات جُمعت حديثًا منذ 1938.",
+   "shorts": {
+    "sh1": "أمريكا تحصل على حيوان ثديي جديد تمامًا",
+    "sh2": "لم يُعثر إلا على تسع من هذه الزبابات",
+    "sh3": "اسمها يعني «صغير» بلغة اليوت"
+   }
+  },
+  "hi": {
+   "title": "अमेरिका में नया स्तनधारी: मीपुवुची छछूंदर",
+   "hook": "15 दिसंबर 2026 को वैज्ञानिकों ने कोलोराडो में छछूंदर की नई प्रजाति बताई – 1938 के बाद नए जुटाए नमूनों से अमेरिका का पहला नया ज़मीनी स्तनधारी।",
+   "shorts": {
+    "sh1": "अमेरिका को मिला बिल्कुल नया स्तनधारी",
+    "sh2": "इन छछूंदरों में सिर्फ़ नौ मिले हैं",
+    "sh3": "इसके नाम का ute भाषा में मतलब “नन्हा” है"
+   }
+  },
+  "id": {
+   "title": "Mamalia baru di AS: cecurut Miipuvuchi",
+   "hook": "Pada 15 Desember 2026, ilmuwan menjelaskan spesies cecurut baru dari Colorado – mamalia darat baru pertama AS dari spesimen yang baru dikumpulkan sejak 1938.",
+   "shorts": {
+    "sh1": "AS punya mamalia yang benar-benar baru",
+    "sh2": "Hanya sembilan cecurut ini yang ditemukan",
+    "sh3": "Namanya berarti “mungil” dalam bahasa Ute"
+   }
+  },
+  "ja": {
+   "title": "アメリカで新種の哺乳類：ミープヴチトガリネズミ",
+   "hook": "2026年12月15日、科学者がコロラド州で新種のトガリネズミを発表。1938年以来、新たに採集した標本から見つかったアメリカ初の陸生哺乳類です。",
+   "shorts": {
+    "sh1": "アメリカに全く新しい哺乳類が登場",
+    "sh2": "このトガリネズミはまだ9匹しか見つかっていない",
+    "sh3": "名前はユート語で「小さい」という意味"
+   }
+  },
+  "ko": {
+   "title": "미국에서 발견된 새 포유류: 미푸부치 뾰족뒤쥐",
+   "hook": "2026년 12월 15일 과학자들이 콜로라도의 새 뾰족뒤쥐 종을 발표했습니다. 1938년 이후 새로 채집한 표본으로 확인된 미국 최초의 신종 육상 포유류입니다.",
+   "shorts": {
+    "sh1": "미국에 완전히 새로운 포유류가 나타났다",
+    "sh2": "이 뾰족뒤쥐는 단 아홉 마리만 발견됐다",
+    "sh3": "이름은 유트어로 ‘아주 작다’는 뜻"
+   }
+  },
+  "vi": {
+   "title": "Loài thú mới ở Mỹ: chuột chù Miipuvuchi",
+   "hook": "Ngày 15/12/2026, các nhà khoa học mô tả một loài chuột chù mới ở Colorado – loài thú trên cạn mới đầu tiên của Mỹ từ mẫu vật mới thu thập kể từ 1938.",
+   "shorts": {
+    "sh1": "Nước Mỹ có một loài thú hoàn toàn mới",
+    "sh2": "Mới chỉ tìm thấy chín con chuột chù này",
+    "sh3": "Tên của nó nghĩa là “nhỏ xíu” trong tiếng Ute"
+   }
+  },
+  "th": {
+   "title": "สัตว์เลี้ยงลูกด้วยนมชนิดใหม่ในสหรัฐฯ: หนูผี Miipuvuchi",
+   "hook": "วันที่ 15 ธันวาคม 2026 นักวิทยาศาสตร์อธิบายหนูผีชนิดใหม่จากโคโลราโด สัตว์เลี้ยงลูกด้วยนมบนบกชนิดใหม่ตัวแรกของสหรัฐฯ จากตัวอย่างที่เก็บใหม่ตั้งแต่ปี 1938",
+   "shorts": {
+    "sh1": "สหรัฐฯ ได้สัตว์เลี้ยงลูกด้วยนมชนิดใหม่เอี่ยม",
+    "sh2": "พบหนูผีชนิดนี้เพียงเก้าตัวเท่านั้น",
+    "sh3": "ชื่อของมันแปลว่า “เล็กจิ๋ว” ในภาษาอูท"
+   }
+  }
+ }
+}
