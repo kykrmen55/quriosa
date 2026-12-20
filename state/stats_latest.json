@@ -1,19 +1,19 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "days": 28,
  "channel": {
-  "viewCount": "13414",
+  "viewCount": "13772",
   "subscriberCount": "14",
   "hiddenSubscriberCount": false,
-  "videoCount": "72"
+  "videoCount": "80"
  },
  "videos": [
   {
    "video": "u5NeCjJtCXI",
-   "views": 1490,
+   "views": 1493,
    "estimatedMinutesWatched": 312,
    "averageViewDuration": 22,
-   "averageViewPercentage": 102.02,
+   "averageViewPercentage": 101.9,
    "subscribersGained": 0,
    "likes": 7,
    "shares": 0,
@@ -21,14 +21,14 @@
    "privacy": "public",
    "published": "2026-12-13T20:00:39Z",
    "duration": "PT22S",
-   "total_views": 1493
+   "total_views": 1494
   },
   {
    "video": "_srqfGJs84I",
-   "views": 1409,
+   "views": 1410,
    "estimatedMinutesWatched": 316,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 59.040000000000006,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 58.97,
    "subscribersGained": 1,
    "likes": 15,
    "shares": 0,
@@ -121,7 +121,12 @@
    "averageViewPercentage": 45.73,
    "subscribersGained": 0,
    "likes": 4,
-   "shares": 0
+   "shares": 0,
+   "title": "This Ancient Machine Predicted Eclipses #shorts",
+   "privacy": "public",
+   "published": "2026-12-13T23:00:10Z",
+   "duration": "PT27S",
+   "total_views": 694
   },
   {
    "video": "lozmCEPc1Fc",
@@ -152,6 +157,21 @@
    "published": "2026-12-10T13:00:32Z",
    "duration": "PT23S",
    "total_views": 621
+  },
+  {
+   "video": "nOXJtdRh2M0",
+   "views": 620,
+   "estimatedMinutesWatched": 20,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 34.74,
+   "subscribersGained": 1,
+   "likes": 5,
+   "shares": 0,
+   "title": "A Temple Older Than Pottery #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T20:00:34Z",
+   "duration": "PT28S",
+   "total_views": 607
   },
   {
    "video": "hPBcMT5wR1c",
@@ -200,7 +220,7 @@
   },
   {
    "video": "yLuLpzOtohc",
-   "views": 275,
+   "views": 276,
    "estimatedMinutesWatched": 29,
    "averageViewDuration": 19,
    "averageViewPercentage": 80.94,
@@ -275,10 +295,10 @@
   },
   {
    "video": "79w-97Pc4x8",
-   "views": 88,
+   "views": 89,
    "estimatedMinutesWatched": 10,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 60.53000000000001,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 59.18,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 0,
@@ -319,6 +339,21 @@
    "total_views": 66
   },
   {
+   "video": "7qMNGtBVKEY",
+   "views": 64,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 32.78,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Ninety Percent Is Still Buried #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T03:00:05Z",
+   "duration": "PT25S",
+   "total_views": 67
+  },
+  {
    "video": "e5KBq9VQzQU",
    "views": 59,
    "estimatedMinutesWatched": 4,
@@ -347,6 +382,36 @@
    "published": "2026-12-13T15:00:19Z",
    "duration": "PT25S",
    "total_views": 56
+  },
+  {
+   "video": "uc1dMM-OJ6o",
+   "views": 55,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 75.83,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "Corals Spawn by Moonlight #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T02:00:19Z",
+   "duration": "PT25S",
+   "total_views": 55
+  },
+  {
+   "video": "-Hs-pAsPaWI",
+   "views": 54,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 37.2,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Carved Predators, Eaten Gazelle #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T23:00:38Z",
+   "duration": "PT28S",
+   "total_views": 53
   },
   {
    "video": "F0keFryf1zo",
@@ -379,21 +444,6 @@
    "total_views": 31
   },
   {
-   "video": "uc1dMM-OJ6o",
-   "views": 21,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 91.01,
-   "subscribersGained": 0,
-   "likes": 1,
-   "shares": 0,
-   "title": "Corals Spawn by Moonlight #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T02:00:19Z",
-   "duration": "PT25S",
-   "total_views": 55
-  },
-  {
    "video": "oSbJQUe5ifs",
    "views": 18,
    "estimatedMinutesWatched": 2,
@@ -409,6 +459,21 @@
    "total_views": 18
   },
   {
+   "video": "dKp_71Tjg6o",
+   "views": 16,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 41.3,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Coldest Place Ever Measured #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T13:00:34Z",
+   "duration": "PT28S",
+   "total_views": 16
+  },
+  {
    "video": "JYzb9cdZnIk",
    "views": 12,
    "estimatedMinutesWatched": 3,
@@ -422,21 +487,6 @@
    "published": "2026-12-08T22:10:38Z",
    "duration": "PT8M2S",
    "total_views": 12
-  },
-  {
-   "video": "dKp_71Tjg6o",
-   "views": 11,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 49.31,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Coldest Place Ever Measured #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T13:00:34Z",
-   "duration": "PT28S",
-   "total_views": 16
   },
   {
    "video": "FLhqrc_yMmI",
@@ -469,6 +519,21 @@
    "total_views": 9
   },
   {
+   "video": "VMtvPvzwagE",
+   "views": 9,
+   "estimatedMinutesWatched": 31,
+   "averageViewDuration": 236,
+   "averageViewPercentage": 39.34,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "privacy": "public",
+   "published": "2026-12-11T17:00:35Z",
+   "duration": "PT10M1S",
+   "total_views": 12
+  },
+  {
    "video": "Xo7JoJDZoUc",
    "views": 9,
    "estimatedMinutesWatched": 0,
@@ -484,19 +549,19 @@
    "total_views": 9
   },
   {
-   "video": "VMtvPvzwagE",
-   "views": 7,
-   "estimatedMinutesWatched": 30,
-   "averageViewDuration": 270,
-   "averageViewPercentage": 45.06,
+   "video": "YNXt4gWEWbM",
+   "views": 9,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 74.12,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "title": "Three Hundred Million Stars, One Photo #shorts",
    "privacy": "public",
-   "published": "2026-12-11T17:00:35Z",
-   "duration": "PT10M1S",
-   "total_views": 11
+   "published": "2026-12-17T15:00:44Z",
+   "duration": "PT28S",
+   "total_views": 9
   },
   {
    "video": "WABwwOcEyU8",
@@ -526,6 +591,21 @@
    "privacy": "public",
    "published": "2026-12-09T19:00:09Z",
    "duration": "PT9M4S",
+   "total_views": 6
+  },
+  {
+   "video": "bO55uO986bQ",
+   "views": 5,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 80.28,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "The Moon Is Escaping Earth #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T22:00:09Z",
+   "duration": "PT26S",
    "total_views": 5
   },
   {
@@ -574,19 +654,19 @@
    "total_views": 4
   },
   {
-   "video": "bO55uO986bQ",
+   "video": "m_Y1F8lp2mg",
    "views": 4,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 107.91999999999999,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 28.52,
    "subscribersGained": 0,
-   "likes": 1,
+   "likes": 0,
    "shares": 0,
-   "title": "The Moon Is Escaping Earth #shorts",
+   "title": "The Telescope That Deletes Stars #shorts",
    "privacy": "public",
-   "published": "2026-12-16T22:00:09Z",
-   "duration": "PT26S",
-   "total_views": 5
+   "published": "2026-12-17T17:00:22Z",
+   "duration": "PT27S",
+   "total_views": 4
   },
   {
    "video": "Li7kdpV7stM",
@@ -604,6 +684,21 @@
    "total_views": 3
   },
   {
+   "video": "NDr1dBb0eUo",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 20.35,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "If the Moon Vanished, Tides Would Shrink #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T00:00:12Z",
+   "duration": "PT26S",
+   "total_views": 3
+  },
+  {
    "video": "KCkZvoqsbM4",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -617,21 +712,6 @@
    "published": "2026-12-16T18:00:36Z",
    "duration": "PT27S",
    "total_views": 2
-  },
-  {
-   "video": "NDr1dBb0eUo",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 5,
-   "averageViewPercentage": 20.35,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "If the Moon Vanished, Tides Would Shrink #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T00:00:12Z",
-   "duration": "PT26S",
-   "total_views": 3
   },
   {
    "video": "WRV6w9cR4K8",
@@ -679,6 +759,51 @@
    "total_views": 2
   },
   {
+   "video": "l9Ym0KPCY24",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Polar Bears and Penguins Never Meet #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T16:00:24Z",
+   "duration": "PT27S",
+   "total_views": 2
+  },
+  {
+   "video": "4dyZY5njCy4",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
+   "privacy": "public",
+   "published": "2026-12-13T18:00:06Z",
+   "duration": "PT10M23S",
+   "total_views": 1
+  },
+  {
+   "video": "6cMvZ5l3yUk",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 18.82,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "We Live Where Two Clouds Overlap #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T18:00:30Z",
+   "duration": "PT28S",
+   "total_views": 4
+  },
+  {
    "video": "8ONEihFl3aY",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -706,7 +831,165 @@
    "privacy": "public",
    "published": "2026-12-12T15:00:26Z",
    "duration": "PT8M21S",
-   "total_views": 2
+   "total_views": 3
+  },
+  {
+   "video": "aGqh2p_zYzk",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 32.2,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Supersonic Jet That Does Not Boom #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:25Z",
+   "duration": "PT30S",
+   "total_views": 94
+  },
+  {
+   "video": "ykVaRB1eTlY",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Why Does an F-15 Fly Next to It? #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T00:00:21Z",
+   "duration": "PT29S",
+   "total_views": 321
+  },
+  {
+   "video": "VVjgIMlPjWo",
+   "title": "The Rod Is Still at Harvard #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T03:00:30Z",
+   "duration": "PT25S",
+   "total_views": 82
+  },
+  {
+   "video": "wsyu-ujcxYw",
+   "title": "The Gage Legend Is Mostly Wrong #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T01:00:15Z",
+   "duration": "PT28S",
+   "total_views": 16
+  },
+  {
+   "video": "DpuPw6Zu0y4",
+   "title": "The Man Who Survived an Iron Rod Through His Skull",
+   "privacy": "public",
+   "published": "2026-12-19T23:00:22Z",
+   "duration": "PT8M38S",
+   "total_views": 0
+  },
+  {
+   "video": "aIyr2vCfIHI",
+   "title": "Iron Rod Through His Head, Still Talking #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T21:00:34Z",
+   "duration": "PT24S",
+   "total_views": 179
+  },
+  {
+   "video": "MUmQsRylbcc",
+   "title": "Sunlight Is Thousands of Years Old #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T19:00:23Z",
+   "duration": "PT27S",
+   "total_views": 41
+  },
+  {
+   "video": "IYjEPEemunE",
+   "title": "How Big Is the Sun Really? It Gets Absurd Fast",
+   "privacy": "public",
+   "published": "2026-12-19T17:00:08Z",
+   "duration": "PT9M2S",
+   "total_views": 0
+  },
+  {
+   "video": "w8etN2PVTmk",
+   "title": "The Moon's Orbit Fits Inside the Sun #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T14:00:30Z",
+   "duration": "PT27S",
+   "total_views": 123
+  },
+  {
+   "video": "ZD4bkJ4PKJw",
+   "title": "Seven Eiffel Towers of Rock Above You #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T12:07:49Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "iF3daIZFbok",
+   "title": "Rock That Squeezes Like Toothpaste #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T12:07:47Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "cVETOA2_zlw",
+   "title": "Seventeen Years Dug, Seventeen Minutes Ridden #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T12:07:45Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "jw4uWBH0TyQ",
+   "title": "Ride Through the Longest Railway Tunnel on Earth",
+   "privacy": "private",
+   "published": "2026-12-19T12:07:29Z",
+   "duration": "PT8M44S",
+   "total_views": 0
+  },
+  {
+   "video": "yI5DzycqybI",
+   "title": "1.3 Million Earths Fit Inside #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T12:00:24Z",
+   "duration": "PT25S",
+   "total_views": 111
+  },
+  {
+   "video": "iJJenfuDapY",
+   "title": "Crystallized Honey Is Not Spoiled #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T10:58:47Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "V2AJU8IPFeM",
+   "title": "Honey Pulls Water From Bacteria #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T10:58:45Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "hY9ht0WDb9w",
+   "title": "One Jar, Five Hundred Bees #shorts",
+   "privacy": "private",
+   "published": "2026-12-19T10:58:42Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "rfXeQW3KgAQ",
+   "title": "Does Honey Really Never Spoil? 5 Myths Tested",
+   "privacy": "private",
+   "published": "2026-12-19T10:58:26Z",
+   "duration": "PT9M1S",
+   "total_views": 0
   },
   {
    "video": "L8HNxgxvNDc",
@@ -717,100 +1000,12 @@
    "total_views": 13
   },
   {
-   "video": "VVjgIMlPjWo",
-   "title": "The Rod Is Still at Harvard #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T00:02:48Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "wsyu-ujcxYw",
-   "title": "The Gage Legend Is Mostly Wrong #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T00:02:46Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "aIyr2vCfIHI",
-   "title": "Iron Rod Through His Head, Still Talking #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T00:02:44Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "DpuPw6Zu0y4",
-   "title": "The Man Who Survived an Iron Rod Through His Skull",
-   "privacy": "private",
-   "published": "2026-12-19T00:02:32Z",
-   "duration": "PT8M38S",
-   "total_views": 0
-  },
-  {
-   "video": "ykVaRB1eTlY",
-   "title": "Why Does an F-15 Fly Next to It? #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T00:00:21Z",
-   "duration": "PT29S",
-   "total_views": 303
-  },
-  {
-   "video": "MUmQsRylbcc",
-   "title": "Sunlight Is Thousands of Years Old #shorts",
-   "privacy": "private",
-   "published": "2026-12-18T22:52:41Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "w8etN2PVTmk",
-   "title": "The Moon's Orbit Fits Inside the Sun #shorts",
-   "privacy": "private",
-   "published": "2026-12-18T22:52:40Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "yI5DzycqybI",
-   "title": "1.3 Million Earths Fit Inside #shorts",
-   "privacy": "private",
-   "published": "2026-12-18T22:52:38Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "IYjEPEemunE",
-   "title": "How Big Is the Sun Really? It Gets Absurd Fast",
-   "privacy": "private",
-   "published": "2026-12-18T22:52:27Z",
-   "duration": "PT9M2S",
-   "total_views": 0
-  },
-  {
    "video": "dLbuqoWAvMQ",
    "title": "NASA Built a Supersonic Jet That Does Not Boom",
    "privacy": "public",
    "published": "2026-12-18T22:00:07Z",
    "duration": "PT9M2S",
    "total_views": 0
-  },
-  {
-   "video": "aGqh2p_zYzk",
-   "title": "A Supersonic Jet That Does Not Boom #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T20:00:25Z",
-   "duration": "PT30S",
-   "total_views": 23
-  },
-  {
-   "video": "6cMvZ5l3yUk",
-   "title": "We Live Where Two Clouds Overlap #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T18:00:30Z",
-   "duration": "PT28S",
-   "total_views": 3
   },
   {
    "video": "CFpXSGE-4lI",
@@ -826,7 +1021,7 @@
    "privacy": "public",
    "published": "2026-12-18T15:00:19Z",
    "duration": "PT28S",
-   "total_views": 3
+   "total_views": 5
   },
   {
    "video": "k7qyq3Ac7bI",
@@ -834,15 +1029,7 @@
    "privacy": "public",
    "published": "2026-12-18T13:00:16Z",
    "duration": "PT31S",
-   "total_views": 4
-  },
-  {
-   "video": "7qMNGtBVKEY",
-   "title": "Ninety Percent Is Still Buried #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T03:00:05Z",
-   "duration": "PT25S",
-   "total_views": 67
+   "total_views": 6
   },
   {
    "video": "sbWGtWYTLy0",
@@ -853,44 +1040,12 @@
    "total_views": 0
   },
   {
-   "video": "-Hs-pAsPaWI",
-   "title": "Carved Predators, Eaten Gazelle #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T23:00:38Z",
-   "duration": "PT28S",
-   "total_views": 53
-  },
-  {
-   "video": "nOXJtdRh2M0",
-   "title": "A Temple Older Than Pottery #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T20:00:34Z",
-   "duration": "PT28S",
-   "total_views": 607
-  },
-  {
    "video": "_HA-qfzXy4s",
    "title": "This New Telescope Did a Month of Work in 9 Hours",
    "privacy": "public",
    "published": "2026-12-17T18:00:08Z",
    "duration": "PT8M34S",
-   "total_views": 0
-  },
-  {
-   "video": "m_Y1F8lp2mg",
-   "title": "The Telescope That Deletes Stars #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T17:00:22Z",
-   "duration": "PT27S",
-   "total_views": 4
-  },
-  {
-   "video": "YNXt4gWEWbM",
-   "title": "Three Hundred Million Stars, One Photo #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T15:00:44Z",
-   "duration": "PT28S",
-   "total_views": 9
+   "total_views": 2
   },
   {
    "video": "z0wR9eaL70A",
@@ -909,14 +1064,6 @@
    "total_views": 0
   },
   {
-   "video": "l9Ym0KPCY24",
-   "title": "Polar Bears and Penguins Never Meet #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T16:00:24Z",
-   "duration": "PT27S",
-   "total_views": 2
-  },
-  {
    "video": "UuANbQbX_cI",
    "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
    "privacy": "public",
@@ -930,7 +1077,7 @@
    "privacy": "public",
    "published": "2026-12-15T23:00:04Z",
    "duration": "PT8M14S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "vgd9szoXQbw",
@@ -963,14 +1110,6 @@
    "published": "2026-12-14T00:00:31Z",
    "duration": "PT10M38S",
    "total_views": 0
-  },
-  {
-   "video": "4dyZY5njCy4",
-   "title": "Let's Go Down the Deepest Hole Humans Ever Dug",
-   "privacy": "public",
-   "published": "2026-12-13T18:00:06Z",
-   "duration": "PT10M23S",
-   "total_views": 1
   }
  ]
 }
