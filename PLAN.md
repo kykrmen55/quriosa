@@ -1,18 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **so 19. 12. 18:00** – How Big Is the Sun Really? It Gets Absurd Fast
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **ne 20. 12. 16:00** – Does Honey Really Never Spoil? 5 Myths Tested
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| so 12. 12. 14:00 | Short | The Only Night Launch to the Moon | https://youtu.be/HbGSgzfCpqs |
-| so 12. 12. 16:00 | Video | The Last Humans on the Moon Left 54 Years Ago This Week | https://youtu.be/VxcHjDQ636Q |
-| so 12. 12. 17:00 | Short | Orange Soil on the Moon Shocked Everyone | https://youtu.be/1BwMhZKyXTE |
-| so 12. 12. 19:00 | Short | Nobody Has Stood on the Moon Since 1972 | https://youtu.be/w7QbOZwYtxw |
-| so 12. 12. 22:00 | Video | Earth Is Closest to the Sun in Winter (Here's Why It's Cold) | https://youtu.be/jDd8oQ3BKBc |
-| so 12. 12. 23:00 | Short | Earth Is Closest to the Sun in Winter | https://youtu.be/T2wLjshQMig |
-| ne 13. 12. 01:00 | Short | The Shortest Day Is Not the Earliest Sunset | https://youtu.be/hM3qrDdJ9PA |
-| ne 13. 12. 03:00 | Short | This Tomb Is Lit Once a Year | https://youtu.be/7U3FrHte9Tc |
 | ne 13. 12. 13:00 | Short | The Deepest Hole Ever Dug Is Nine Inches Wide | https://youtu.be/oSbJQUe5ifs |
 | ne 13. 12. 16:00 | Short | The Rock at the Bottom Was Far Hotter Than Expected | https://youtu.be/HKBsIh9hTio |
 | ne 13. 12. 18:00 | Short | They Found Tiny Fossils Six Kilometers Underground | https://youtu.be/hPBcMT5wR1c |
@@ -77,3 +69,7 @@ Připravených scénářů ve frontě: **2**
 | ne 20. 12. 23:00 | Short | Seventeen Years Dug, Seventeen Minutes Ridden | https://youtu.be/cVETOA2_zlw |
 | po 21. 12. 01:00 | Short | Rock That Squeezes Like Toothpaste | https://youtu.be/iF3daIZFbok |
 | po 21. 12. 03:00 | Short | Seven Eiffel Towers of Rock Above You | https://youtu.be/ZD4bkJ4PKJw |
+| po 21. 12. 13:00 | Short | The Fastest Animal Is Not the Cheetah | https://youtu.be/QPE-Y-yw2aw |
+| po 21. 12. 16:00 | Short | The Sailfish Record Is Probably a Myth | https://youtu.be/Xkv3dnsO4Ns |
+| po 21. 12. 18:00 | Short | A Punch Faster Than Your Blink | https://youtu.be/lQsQSA5pVFo |
+| po 21. 12. 19:00 | Video | The Fastest Animal on Earth Is Not the Cheetah | https://youtu.be/6WsWK7vUfUQ |

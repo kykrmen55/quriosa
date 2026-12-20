@@ -2,7 +2,7 @@
  "date": "2026-12-20",
  "days": 28,
  "channel": {
-  "viewCount": "13772",
+  "viewCount": "14130",
   "subscriberCount": "14",
   "hiddenSubscriberCount": false,
   "videoCount": "80"
@@ -280,7 +280,7 @@
   },
   {
    "video": "BgSCTpPJN8M",
-   "views": 97,
+   "views": 96,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 13,
    "averageViewPercentage": 56.76,
@@ -354,21 +354,6 @@
    "total_views": 67
   },
   {
-   "video": "e5KBq9VQzQU",
-   "views": 59,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 42.89,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T01:00:01Z",
-   "duration": "PT28S",
-   "total_views": 56
-  },
-  {
    "video": "HKBsIh9hTio",
    "views": 56,
    "estimatedMinutesWatched": 4,
@@ -381,6 +366,21 @@
    "privacy": "public",
    "published": "2026-12-13T15:00:19Z",
    "duration": "PT25S",
+   "total_views": 56
+  },
+  {
+   "video": "e5KBq9VQzQU",
+   "views": 56,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 42.89,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T01:00:01Z",
+   "duration": "PT28S",
    "total_views": 56
   },
   {
@@ -531,7 +531,7 @@
    "privacy": "public",
    "published": "2026-12-11T17:00:35Z",
    "duration": "PT10M1S",
-   "total_views": 12
+   "total_views": 13
   },
   {
    "video": "Xo7JoJDZoUc",
@@ -714,6 +714,21 @@
    "total_views": 2
   },
   {
+   "video": "VxcHjDQ636Q",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 3.84,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "privacy": "public",
+   "published": "2026-12-12T15:00:26Z",
+   "duration": "PT8M21S",
+   "total_views": 3
+  },
+  {
    "video": "WRV6w9cR4K8",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -819,21 +834,6 @@
    "total_views": 1
   },
   {
-   "video": "VxcHjDQ636Q",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 3.84,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
-   "privacy": "public",
-   "published": "2026-12-12T15:00:26Z",
-   "duration": "PT8M21S",
-   "total_views": 3
-  },
-  {
    "video": "aGqh2p_zYzk",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -846,7 +846,7 @@
    "privacy": "public",
    "published": "2026-12-18T20:00:25Z",
    "duration": "PT30S",
-   "total_views": 94
+   "total_views": 108
   },
   {
    "video": "ykVaRB1eTlY",
@@ -861,7 +861,7 @@
    "privacy": "public",
    "published": "2026-12-19T00:00:21Z",
    "duration": "PT29S",
-   "total_views": 321
+   "total_views": 322
   },
   {
    "video": "VVjgIMlPjWo",
@@ -869,7 +869,7 @@
    "privacy": "public",
    "published": "2026-12-20T03:00:30Z",
    "duration": "PT25S",
-   "total_views": 82
+   "total_views": 87
   },
   {
    "video": "wsyu-ujcxYw",
@@ -893,7 +893,7 @@
    "privacy": "public",
    "published": "2026-12-19T21:00:34Z",
    "duration": "PT24S",
-   "total_views": 179
+   "total_views": 186
   },
   {
    "video": "MUmQsRylbcc",
@@ -901,7 +901,7 @@
    "privacy": "public",
    "published": "2026-12-19T19:00:23Z",
    "duration": "PT27S",
-   "total_views": 41
+   "total_views": 46
   },
   {
    "video": "IYjEPEemunE",
@@ -917,7 +917,7 @@
    "privacy": "public",
    "published": "2026-12-19T14:00:30Z",
    "duration": "PT27S",
-   "total_views": 123
+   "total_views": 124
   },
   {
    "video": "ZD4bkJ4PKJw",
@@ -997,7 +997,7 @@
    "privacy": "public",
    "published": "2026-12-19T02:00:24Z",
    "duration": "PT31S",
-   "total_views": 13
+   "total_views": 17
   },
   {
    "video": "dLbuqoWAvMQ",
@@ -1077,7 +1077,7 @@
    "privacy": "public",
    "published": "2026-12-15T23:00:04Z",
    "duration": "PT8M14S",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "vgd9szoXQbw",
