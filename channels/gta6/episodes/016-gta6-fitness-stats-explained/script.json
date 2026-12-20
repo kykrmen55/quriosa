@@ -1,0 +1,462 @@
+{
+ "id": "016-gta6-fitness-stats-explained",
+ "status": "ready",
+ "news": false,
+ "why": "Dec 2026: 'GTA 6 stats / fitness / workout' guides are heavily searched since launch (Insider Gaming, Dexerto, GTABase); guides disagree on details, so own value = 12-step math, honest list of unknowns, 3-day plan",
+ "title": "GTA 6 Fitness Explained: Strength, Cardio and Focus",
+ "title_options": [
+  "GTA 6 Fitness Explained: Strength, Cardio and Focus",
+  "GTA 6 Stats Guide: What Each Fitness Stat Really Does",
+  "How to Increase Stats in GTA 6 (and Not Lose Them)"
+ ],
+ "topic": "GTA 6 three fitness stats Strength Cardio Focus: levels, workout windows, quitting early, recovery, decay unknowns, Fitness app",
+ "category": "guide",
+ "loc": {
+  "cs": {
+   "title": "GTA 6 fitness: co dělají Síla, Kondice a Soustředění",
+   "hook": "Tři skryté fitness staty v GTA 6: co dělají, proč se trénink nepočítá a který trénovat jako první.",
+   "shorts": {
+    "sh1": "Jason začíná GTA 6 s jedním silným statem",
+    "sh2": "Ukonči trénink v GTA 6 dřív a o zisky přijdeš",
+    "sh3": "GTA 6 má tři fitness staty, ne jeden"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 fitness: čo robia Sila, Kondícia a Sústredenie",
+   "hook": "Tri skryté fitness staty v GTA 6: čo robia, prečo sa tréning nepočíta a ktorý trénovať ako prvý.",
+   "shorts": {
+    "sh1": "Jason začína GTA 6 s jedným silným statom",
+    "sh2": "Ukonči tréning v GTA 6 skôr a o zisky prídeš",
+    "sh3": "GTA 6 má tri fitness staty, nie jeden"
+   }
+  },
+  "pl": {
+   "title": "GTA 6 fitness: co dają Siła, Kondycja i Skupienie",
+   "hook": "Trzy ukryte statystyki fitness w GTA 6: co robią, dlaczego trening może się nie liczyć i którą trenować najpierw.",
+   "shorts": {
+    "sh1": "Jason zaczyna GTA 6 z jedną mocną statystyką",
+    "sh2": "Przerwij trening w GTA 6 i stracisz postępy",
+    "sh3": "GTA 6 ma trzy statystyki fitness, nie jedną"
+   }
+  },
+  "de": {
+   "title": "GTA 6 Fitness erklärt: Kraft, Ausdauer und Fokus",
+   "hook": "Drei versteckte Fitnesswerte in GTA 6: was sie tun, warum ein Training verfallen kann und welchen du zuerst trainieren solltest.",
+   "shorts": {
+    "sh1": "Jason startet GTA 6 mit nur einem starken Wert",
+    "sh2": "Training in GTA 6 abbrechen kostet Fortschritt",
+    "sh3": "GTA 6 hat drei Fitnesswerte, nicht einen"
+   }
+  },
+  "fr": {
+   "title": "Fitness dans GTA 6 : Force, Cardio et Concentration",
+   "hook": "Trois stats de forme cachées dans GTA 6 : ce qu'elles font, pourquoi une séance peut être perdue et laquelle travailler en premier.",
+   "shorts": {
+    "sh1": "Jason commence GTA 6 avec une seule stat forte",
+    "sh2": "Quitte une séance de GTA 6 et perds tes gains",
+    "sh3": "GTA 6 a trois stats de forme, pas une"
+   }
+  },
+  "es": {
+   "title": "Fitness en GTA 6: qué hacen Fuerza, Cardio y Concentración",
+   "hook": "Tres estadísticas ocultas de forma física en GTA 6: qué hacen, por qué un entrenamiento puede perderse y cuál entrenar primero.",
+   "shorts": {
+    "sh1": "Jason empieza GTA 6 con una sola stat fuerte",
+    "sh2": "Abandona un entreno en GTA 6 y pierdes todo",
+    "sh3": "GTA 6 tiene tres stats de forma, no una"
+   }
+  },
+  "pt": {
+   "title": "Fitness no GTA 6: o que fazem Força, Cardio e Foco",
+   "hook": "Três estatísticas de forma escondidas no GTA 6: o que fazem, por que um treino pode ser perdido e qual treinar primeiro.",
+   "shorts": {
+    "sh1": "Jason começa o GTA 6 com só um atributo forte",
+    "sh2": "Largue um treino no GTA 6 e perca o ganho",
+    "sh3": "GTA 6 tem três atributos de forma, não um"
+   }
+  },
+  "it": {
+   "title": "Fitness in GTA 6: cosa fanno Forza, Cardio e Concentrazione",
+   "hook": "Tre statistiche fitness nascoste in GTA 6: cosa fanno, perché un allenamento può andare perso e quale allenare per prima.",
+   "shorts": {
+    "sh1": "Jason inizia GTA 6 con una sola stat forte",
+    "sh2": "Lascia un allenamento in GTA 6 e perdi tutto",
+    "sh3": "GTA 6 ha tre stat fitness, non una"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 fitness uitgelegd: Kracht, Cardio en Focus",
+   "hook": "Drie verborgen fitnessstats in GTA 6: wat ze doen, waarom een training kan mislukken en welke je als eerste traint.",
+   "shorts": {
+    "sh1": "Jason begint GTA 6 met maar één sterke stat",
+    "sh2": "Stop een training in GTA 6 en je verliest winst",
+    "sh3": "GTA 6 heeft drie fitnessstats, niet één"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 fitness förklarat: Styrka, Kondition och Fokus",
+   "hook": "Tre dolda fitnessvärden i GTA 6: vad de gör, varför ett pass kan gå förlorat och vilket du ska träna först.",
+   "shorts": {
+    "sh1": "Jason startar GTA 6 med bara ett starkt värde",
+    "sh2": "Avbryt ett pass i GTA 6 och förlora vinsten",
+    "sh3": "GTA 6 har tre fitnessvärden, inte ett"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 fitness rehberi: Güç, Kondisyon ve Odak",
+   "hook": "GTA 6'daki üç gizli fitness değeri: ne işe yaradıkları, antrenmanın neden boşa gidebileceği ve önce hangisini geliştirmen gerektiği.",
+   "shorts": {
+    "sh1": "Jason GTA 6'ya tek güçlü değerle başlıyor",
+    "sh2": "GTA 6'da antrenmanı bırakırsan kazanç gider",
+    "sh3": "GTA 6'da bir değil üç fitness değeri var"
+   }
+  },
+  "ru": {
+   "title": "Фитнес в GTA 6: что дают Сила, Выносливость и Фокус",
+   "hook": "Три скрытых показателя формы в GTA 6: что они дают, почему тренировка может не засчитаться и какой качать первым.",
+   "shorts": {
+    "sh1": "Джейсон начинает GTA 6 с одним сильным навыком",
+    "sh2": "Бросишь тренировку в GTA 6 — потеряешь прогресс",
+    "sh3": "В GTA 6 три показателя формы, а не один"
+   }
+  },
+  "uk": {
+   "title": "Фітнес у GTA 6: що дають Сила, Витривалість і Фокус",
+   "hook": "Три приховані показники форми в GTA 6: що вони дають, чому тренування може не зарахуватися і який качати першим.",
+   "shorts": {
+    "sh1": "Джейсон починає GTA 6 з одним сильним навиком",
+    "sh2": "Кинеш тренування в GTA 6 — втратиш прогрес",
+    "sh3": "У GTA 6 три показники форми, а не один"
+   }
+  },
+  "ar": {
+   "title": "لياقة GTA 6 شرح: القوة والتحمل والتركيز",
+   "hook": "ثلاث مهارات لياقة مخفية في GTA 6: ماذا تفعل، ولماذا قد يضيع التمرين، وأيها تدرّب أولاً.",
+   "shorts": {
+    "sh1": "جيسون يبدأ GTA 6 بمهارة واحدة قوية فقط",
+    "sh2": "اترك التمرين في GTA 6 وستخسر التقدم",
+    "sh3": "في GTA 6 ثلاث مهارات لياقة وليست واحدة"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 फिटनेस: स्ट्रेंथ, कार्डियो और फोकस क्या करते हैं",
+   "hook": "GTA 6 के तीन छिपे फिटनेस स्टैट: वे क्या करते हैं, वर्कआउट क्यों बेकार जा सकता है और पहले किसे ट्रेन करें।",
+   "shorts": {
+    "sh1": "जेसन GTA 6 में सिर्फ एक मज़बूत स्टैट के साथ शुरू होता है",
+    "sh2": "GTA 6 में वर्कआउट छोड़ा तो फायदा गया",
+    "sh3": "GTA 6 में एक नहीं, तीन फिटनेस स्टैट हैं"
+   }
+  },
+  "id": {
+   "title": "Fitness GTA 6: fungsi Strength, Cardio dan Focus",
+   "hook": "Tiga statistik fitness tersembunyi di GTA 6: fungsinya, kenapa latihan bisa gagal dihitung, dan mana yang dilatih dulu.",
+   "shorts": {
+    "sh1": "Jason mulai GTA 6 dengan satu stat kuat saja",
+    "sh2": "Berhenti latihan di GTA 6, hasilnya hilang",
+    "sh3": "GTA 6 punya tiga stat fitness, bukan satu"
+   }
+  },
+  "ja": {
+   "title": "GTA 6のフィットネス解説：筋力・持久力・集中力",
+   "hook": "GTA 6に隠れた3つのフィットネス値：その効果、トレーニングが無駄になる理由、最初に鍛えるべきもの。",
+   "shorts": {
+    "sh1": "ジェイソンはGTA 6を1つの強い能力で始める",
+    "sh2": "GTA 6でトレーニングを途中でやめると成果が消える",
+    "sh3": "GTA 6のフィットネス値は1つではなく3つ"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 피트니스 정리: 근력, 지구력, 집중력",
+   "hook": "GTA 6의 숨은 피트니스 스탯 3가지: 각각의 효과, 운동이 날아갈 수 있는 이유, 먼저 키울 스탯.",
+   "shorts": {
+    "sh1": "제이슨은 GTA 6를 강한 스탯 하나로 시작한다",
+    "sh2": "GTA 6에서 운동을 중간에 끊으면 성과가 날아간다",
+    "sh3": "GTA 6의 피트니스 스탯은 하나가 아니라 셋"
+   }
+  },
+  "vi": {
+   "title": "Thể lực GTA 6: Sức mạnh, Sức bền và Tập trung",
+   "hook": "Ba chỉ số thể lực ẩn trong GTA 6: tác dụng, vì sao buổi tập có thể mất và nên luyện chỉ số nào trước.",
+   "shorts": {
+    "sh1": "Jason bắt đầu GTA 6 chỉ với một chỉ số mạnh",
+    "sh2": "Bỏ dở buổi tập GTA 6 là mất thành quả",
+    "sh3": "GTA 6 có ba chỉ số thể lực, không phải một"
+   }
+  },
+  "th": {
+   "title": "ฟิตเนส GTA 6 อธิบาย: พลัง ความอึด และสมาธิ",
+   "hook": "ค่าฟิตเนสที่ซ่อนอยู่ 3 อย่างใน GTA 6: ทำอะไรได้บ้าง ทำไมการออกกำลังกายอาจเสียเปล่า และควรฝึกอะไรก่อน",
+   "shorts": {
+    "sh1": "เจสันเริ่ม GTA 6 ด้วยค่าที่แข็งแรงแค่อย่างเดียว",
+    "sh2": "เลิกออกกำลังกลางคันใน GTA 6 แล้วผลหาย",
+    "sh3": "GTA 6 มีค่าฟิตเนสสามอย่าง ไม่ใช่อย่างเดียว"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "GTA 6 has three fitness stats: Strength, Cardio and Focus. What each one does, how workout windows work, why quitting early loses gains and which stat to train first, with the unknowns flagged honestly.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 fitness",
+   "GTA 6 stats",
+   "GTA 6 guide",
+   "GTA 6 gym",
+   "GTA 6 strength cardio focus",
+   "GTA 6 workout",
+   "Rockstar Games",
+   "Jason and Lucia",
+   "Leonida"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "how-it-works",
+ "style": "clean",
+ "grade": "neutral",
+ "outro_text": "CHECK YOUR FITNESS APP",
+ "next_videos": [
+  {
+   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
+   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+   "video_id": "VUVrCkYHX7o"
+  },
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  }
+ ],
+ "thumbnail": {
+  "image": "",
+  "headline": "3 HIDDEN STATS",
+  "highlight": "STATS",
+  "badge": "GTA 6",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+  "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/",
+  "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+  "https://beebom.com/how-to-increase-stats-in-gta-6/",
+  "https://www.shacknews.com/article/151398/working-out-gta6"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Three stats",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Most GTA six players train one fitness stat by accident and ignore the other two. By the end you will know what Strength, Cardio and Focus really do, why a workout can fail, and which one to train first. Why does your character run out of breath so fast?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "What the stats are",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the short version. Jason and Lucia each track three stats: Strength, Cardio and Focus. Dexerto, GTABase and PowerPyx all agree on that. One site lists five, but it stands alone. Strength raises maximum health. Cardio raises maximum stamina. Focus makes your combat slow motion last longer. Each stat has four levels. That is twelve steps per character, and twenty-four if you count both of them. So how do you climb them?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Strength",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with Strength, the stat behind your health bar. Guides tie it to weights: bench presses, squats, deadlifts, pull-ups and the dumbbell rack. One guide says gym memberships are bought at fitness studios through the map's Activities tab. Another says Jason already has a home gym, so he can train without paying. Those two details differ, so check your own game. The key point is simple. Strength comes from lifting, not from running around the city.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Cardio",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Cardio is the stamina stat, and it is the easiest to train without noticing. Guides say running, cycling and swimming in the open world all build it. A punching bag counts too, and one guide claims it raises cardio every eighteen to twenty seconds. Treat that number as a guide's estimate, not an official figure. Here is the useful part. If you play normally and sprint between missions, you may already be training Cardio. But is that enough to reach level four?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Focus",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Focus is the odd one out. It does not come from the gym. Guides list meditation, basketball, fishing and the shooting range as ways to raise it. The payoff is longer combat slow motion, which matters in a firefight or a tense getaway. Here is the best part. Focus has no workout window, so you can train it whenever you like. That makes it the perfect filler between gym sessions. So what exactly is a workout window?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this guide already saved you a trip to the gym menu, subscribe. There is a new GTA six video every day.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Workout windows",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Strength and Cardio each have their own workout window. You can check both in the Fitness app on your in-game phone. The rule from the guides is simple: exercise while the window is open, and keep going until the game confirms the session is finished. Think of it like a timer on a real training plan. Skip the window and you skip the gain. So what happens if you quit halfway through a set?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Quit early",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a common mistake. Many players assume that a half workout gives half a gain. Guides say the opposite. If you leave before the progress bar fills, or the window closes midway, the session's gains can be lost. That means ten minutes of effort, gone. The fix is boring but reliable. Before you start, make sure you have time to finish. Do not start a workout right before a mission, a chase or a story cutscene. Which leads to the next question. Can you speed up recovery?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Recovery",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Some guides say a protein shake from a fridge, or a protein bar from a gym, shortens the wait before your next window. One site puts that at fifty percent, but only one source gives a number, so we will not rely on it. Sleeping at a safehouse is also listed as helpful. Yet another source says Rockstar has confirmed the visual effects of sleep more clearly than the numerical ones. The honest summary: food and sleep probably help, but nobody has proven how much.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Stats can slip",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is a catch. Stats can drop. Several guides say that if you miss too many workout windows, your fitness can fall by a level. But no guide gives the exact number of missed windows, or how fast the drop happens. That is an open question, and it will probably need patch notes or more testing to settle. Until then, the safest plan is steady and boring. A few finished sessions often beats one huge session followed by a long break.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Where to start",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So which stat first? Insider Gaming reports that Jason starts with decent strength, but poor cardio and focus. Our suggestion, and it is only a suggestion, not Rockstar's advice: begin with the stats that do not need a workout window. Sprint and swim for Cardio. Play pool, fish or meditate for Focus. Then spend your timed gym sessions on whichever stat is behind. Do you really need to max everything at once? Probably not.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "The regime challenge",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There is one goal that shows how deep the system goes. One guide says that to complete the Strength or Cardio Regime challenge, you must keep both Jason and Lucia at level four in that stat at the same time, for five in-game days in a row. That is a lot more work than maxing one character. It also counts toward your hundred percent completion list, according to one source. So the stats are not just for show.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Looks matter too",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Fitness app does more than count levels. Guides say it also tracks sleep, and has pages for Focus, Body Shape and Calorie Intake. Exercise, diet and sleep can change how your character looks. A separate source says Rockstar has confirmed those visual effects more clearly than the numbers behind them. This is a video game system, not real health advice. But it does make the world feel like it reacts to how you live.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Three day plan",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a simple plan you can steal. Day one: check the Fitness app and write down your three levels. Day two: finish one full Strength session and one full Cardio session, and fill the gaps with Focus activities. Day three: check the app again. Did anything move? If not, your window may have been missed. The goal is not speed. The goal is finishing sessions, not abandoning them.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Honest limits",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One honest warning before you go. Everything here comes from guides and news sites, not an official Rockstar list. Some were written from the launch build, and patches can change numbers at any time. Details like protein timing and the drop threshold come from very few sources. If something does not match your game, trust your game. And if you want to see what Rockstar has actually changed since launch, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Jason Starts GTA 6 With One Strong Stat",
+   "text": "Jason does not start GTA six in perfect shape. Insider Gaming says his strength is decent, but his cardio and focus are poor. That is why he runs out of breath so fast. The fix is simple: sprint, swim and cycle to raise Cardio, and play pool, fish or meditate for Focus. So which stat is your Jason missing? Cardio and focus first.",
+   "source_segs": [
+    "s11"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Jason starts weak in cardio and focus.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Quit A GTA 6 Workout, Lose The Gains",
+   "text": "In GTA six, do not quit a workout halfway. Guides say if you leave before the progress bar fills, or the window closes midway, the session's gains can be lost. Ten minutes of effort, gone. Check the Fitness app, start only when you have time, and finish the set. So why did your stats not move? You probably quit early.",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Finish the workout or lose the gains.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "GTA 6 Has Three Fitness Stats, Not One",
+   "text": "GTA six has three fitness stats, not one. Strength raises your maximum health. Cardio raises your maximum stamina. Focus makes combat slow motion last longer. Each has four levels, so that is twelve steps per character. Most players only train one by accident. So which one are you ignoring? The one you never checked.",
+   "source_segs": [
+    "s02"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Strength, Cardio and Focus explained.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ]
+}
