@@ -1,0 +1,28 @@
+[
+ {
+  "date": "2026-12-20",
+  "channel": "gta6",
+  "subs": 8,
+  "long_per_day": 1,
+  "shorts_n": 21,
+  "shorts_median": 306,
+  "shorts_duds_pct": 19,
+  "long_n": 7,
+  "long_median": 11,
+  "long_avg_view_pct": 16.8,
+  "subs_per_1k_shorts_views": 0.56,
+  "shorts_views_90d_approx": 14200,
+  "long_watch_hours_window_approx": 2.0,
+  "top_shorts": [
+   "1279v A 72 MB Game That Was 796 KB #shorts",
+   "1071v GTA 6 Earned $43,000+ Every Second #shorts",
+   "1052v GTA 6 Critics Say 99, Users Say 6 #shorts",
+   "1021v No GTA 6 Patch Added New Content #shorts",
+   "974v Three GTA 6 Patches in 19 Days #shorts"
+  ],
+  "week": "2026-W51",
+  "verdict": "HOLD",
+  "long_form_ok": false,
+  "long_form_fix": true
+ }
+]
