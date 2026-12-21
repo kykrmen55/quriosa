@@ -1,6 +1,6 @@
 {
  "id": "020-tianwen2-asteroid-sample",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Space story of Dec 5-12, 2026: China's Tianwen-2 collected its first sample from quasi-moon Kamo'oalewa on Dec 5 (CNSA; Planetary Society, Space.com, Live Science, Gizmodo)",
  "title": "Tianwen-2 Just Sampled an Asteroid That May Be From the Moon",
@@ -245,9 +245,19 @@
     "spacecraft in orbit"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    6,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -267,7 +277,14 @@
     "stars timelapse"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
    "music": "Clean_Soul.mp3",
    "bad_v": []
   },
@@ -289,7 +306,17 @@
     "solar system animation"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13
+   ],
    "music": "Lightless_Dawn.mp3",
    "bad_v": []
   },
@@ -311,9 +338,19 @@
     "meteor impact"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    4,
+    5,
+    7
+   ],
    "music": "Dark_Fog.mp3",
-   "bad_v": []
+   "bad_v": [
+    0,
+    1,
+    4,
+    5,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -333,9 +370,18 @@
     "space probe animation"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0
+   ],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -357,7 +403,11 @@
    "subscribe": false,
    "bad": [],
    "music": "Clean_Soul.mp3",
-   "bad_v": []
+   "bad_v": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s07",
@@ -379,7 +429,14 @@
    "subscribe": false,
    "bad": [],
    "music": "Lightless_Dawn.mp3",
-   "bad_v": []
+   "bad_v": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s08",
@@ -401,7 +458,9 @@
    "subscribe": false,
    "bad": [],
    "music": "Dark_Fog.mp3",
-   "bad_v": []
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s09",
@@ -421,9 +480,14 @@
     "parachute landing"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    6
+   ],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    3,
+    5
+   ]
   },
   {
    "id": "s10",
@@ -496,6 +560,18 @@
     "#moon",
     "#mystery"
    ]
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  },
+  {
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
   }
  ]
 }

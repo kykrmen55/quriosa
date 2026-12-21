@@ -305,5 +305,20 @@
    "sh3": "aJnRmj1me3k"
   },
   "why": "Science story of Dec 14-17, 2026: first new US land mammal from newly collected specimens since 1938, Sorex miipuvuchi in Journal of Mammalogy (Dec 15); verified via Smithsonian, Axios, Scientific American, New Atlas, UPI, ScienceAlert, Newswise"
+ },
+ {
+  "episode": "020-tianwen2-asteroid-sample",
+  "date": "2026-12-21",
+  "topic": "Tianwen-2 touch-and-go sample from quasi-satellite asteroid 469219 Kamo'oalewa on December 5, 2026",
+  "category": "space",
+  "format": "how-it-works",
+  "title": "Tianwen-2 Just Sampled an Asteroid That May Be From the Moon",
+  "video_ids": {
+   "main": "zTcIJjSvn54",
+   "sh1": "XisZDBB7GlI",
+   "sh2": "gx8TlPXEhVo",
+   "sh3": "WvDZUZT5PhI"
+  },
+  "why": "Space story of Dec 5-12, 2026: China's Tianwen-2 collected its first sample from quasi-moon Kamo'oalewa on Dec 5 (CNSA; Planetary Society, Space.com, Live Science, Gizmodo)"
  }
 ]

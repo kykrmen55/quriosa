@@ -1,11 +1,11 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "days": 28,
  "channel": {
-  "viewCount": "15394",
-  "subscriberCount": "23",
+  "viewCount": "22310",
+  "subscriberCount": "26",
   "hiddenSubscriberCount": false,
-  "videoCount": "67"
+  "videoCount": "71"
  },
  "videos": [
   {
@@ -25,10 +25,10 @@
   },
   {
    "video": "oBDJEhJ2R-8",
-   "views": 1019,
-   "estimatedMinutesWatched": 164,
+   "views": 1033,
+   "estimatedMinutesWatched": 166,
    "averageViewDuration": 15,
-   "averageViewPercentage": 54.50000000000001,
+   "averageViewPercentage": 54.66,
    "subscribersGained": 0,
    "likes": 8,
    "shares": 0,
@@ -69,11 +69,26 @@
    "total_views": 961
   },
   {
+   "video": "tvZmNpL9S2I",
+   "views": 872,
+   "estimatedMinutesWatched": 156,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 90.51,
+   "subscribersGained": 0,
+   "likes": 6,
+   "shares": 0,
+   "title": "The Moon Has A Two-Week Night #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T00:00:08Z",
+   "duration": "PT26S",
+   "total_views": 1001
+  },
+  {
    "video": "xgkQ0vC0s8o",
    "views": 858,
    "estimatedMinutesWatched": 110,
    "averageViewDuration": 17,
-   "averageViewPercentage": 61.38,
+   "averageViewPercentage": 61.17,
    "subscribersGained": 4,
    "likes": 27,
    "shares": 0,
@@ -99,11 +114,56 @@
    "total_views": 853
   },
   {
+   "video": "lDM6i5wqmZc",
+   "views": 846,
+   "estimatedMinutesWatched": 107,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 63.32,
+   "subscribersGained": 0,
+   "likes": 9,
+   "shares": 0,
+   "title": "Three Moons Around A Newborn Giant? #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T13:00:11Z",
+   "duration": "PT26S",
+   "total_views": 1000
+  },
+  {
+   "video": "14TsVV4CbZE",
+   "views": 828,
+   "estimatedMinutesWatched": 102,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 53.29999999999999,
+   "subscribersGained": 1,
+   "likes": 17,
+   "shares": 0,
+   "title": "NASA Wants A Nuclear Reactor On The Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:25Z",
+   "duration": "PT25S",
+   "total_views": 1005
+  },
+  {
+   "video": "HQgmJtHSalo",
+   "views": 825,
+   "estimatedMinutesWatched": 62,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 44.57,
+   "subscribersGained": 1,
+   "likes": 8,
+   "shares": 0,
+   "title": "This Light Left Around The Year 526 #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T18:00:07Z",
+   "duration": "PT26S",
+   "total_views": 1005
+  },
+  {
    "video": "9wzqcs6ynWo",
-   "views": 776,
+   "views": 777,
    "estimatedMinutesWatched": 137,
    "averageViewDuration": 20,
-   "averageViewPercentage": 73.64,
+   "averageViewPercentage": 73.58,
    "subscribersGained": 2,
    "likes": 20,
    "shares": 0,
@@ -112,6 +172,36 @@
    "published": "2026-12-13T12:00:10Z",
    "duration": "PT28S",
    "total_views": 777
+  },
+  {
+   "video": "_fNCymY-szI",
+   "views": 737,
+   "estimatedMinutesWatched": 53,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 39.86,
+   "subscribersGained": 1,
+   "likes": 3,
+   "shares": 0,
+   "title": "Sun Versus Atom On The Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T02:00:20Z",
+   "duration": "PT23S",
+   "total_views": 733
+  },
+  {
+   "video": "5TnnY0nj6eo",
+   "views": 687,
+   "estimatedMinutesWatched": 54,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 55.31,
+   "subscribersGained": 1,
+   "likes": 4,
+   "shares": 0,
+   "title": "A Moon Eleven Times Wider Than Ours #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T15:00:00Z",
+   "duration": "PT27S",
+   "total_views": 961
   },
   {
    "video": "M0D0K0DNgEI",
@@ -205,7 +295,7 @@
   },
   {
    "video": "ryCSomXu5L0",
-   "views": 178,
+   "views": 176,
    "estimatedMinutesWatched": 53,
    "averageViewDuration": 57,
    "averageViewPercentage": 211.35000000000002,
@@ -220,10 +310,10 @@
   },
   {
    "video": "l6vPIQmUZd0",
-   "views": 165,
+   "views": 166,
    "estimatedMinutesWatched": 18,
    "averageViewDuration": 15,
-   "averageViewPercentage": 66.56,
+   "averageViewPercentage": 66.11,
    "subscribersGained": 0,
    "likes": 2,
    "shares": 0,
@@ -250,10 +340,10 @@
   },
   {
    "video": "Y6ktMOp3hO8",
-   "views": 126,
+   "views": 124,
    "estimatedMinutesWatched": 6,
    "averageViewDuration": 9,
-   "averageViewPercentage": 39.24,
+   "averageViewPercentage": 39.88,
    "subscribersGained": 0,
    "likes": 2,
    "shares": 0,
@@ -291,11 +381,11 @@
    "privacy": "public",
    "published": "2026-12-12T21:00:23Z",
    "duration": "PT8M41S",
-   "total_views": 55
+   "total_views": 56
   },
   {
    "video": "m2ciyrkIkks",
-   "views": 55,
+   "views": 54,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 10,
    "averageViewPercentage": 37.11,
@@ -306,14 +396,14 @@
    "privacy": "public",
    "published": "2026-12-16T01:00:23Z",
    "duration": "PT27S",
-   "total_views": 54
+   "total_views": 55
   },
   {
    "video": "B1gFYpyOUgA",
-   "views": 48,
+   "views": 47,
    "estimatedMinutesWatched": 31,
-   "averageViewDuration": 122,
-   "averageViewPercentage": 22.39,
+   "averageViewDuration": 128,
+   "averageViewPercentage": 23.6,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -340,7 +430,7 @@
   },
   {
    "video": "Mg9sBaSNY1s",
-   "views": 27,
+   "views": 25,
    "estimatedMinutesWatched": 1,
    "averageViewDuration": 12,
    "averageViewPercentage": 47.87,
@@ -352,6 +442,21 @@
    "published": "2026-12-15T21:00:20Z",
    "duration": "PT26S",
    "total_views": 25
+  },
+  {
+   "video": "XnBoGTlm3KM",
+   "views": 23,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 96.4,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "AI Says It Solved Math's Biggest Puzzle #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T12:00:12Z",
+   "duration": "PT29S",
+   "total_views": 23
   },
   {
    "video": "As81ueX4ORo",
@@ -369,23 +474,8 @@
    "total_views": 18
   },
   {
-   "video": "XnBoGTlm3KM",
-   "views": 15,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 26,
-   "averageViewPercentage": 91.88,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "AI Says It Solved Math's Biggest Puzzle #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T12:00:12Z",
-   "duration": "PT29S",
-   "total_views": 23
-  },
-  {
    "video": "Zq8wfdoy4Cs",
-   "views": 13,
+   "views": 15,
    "estimatedMinutesWatched": 1,
    "averageViewDuration": 13,
    "averageViewPercentage": 47.33,
@@ -426,7 +516,7 @@
    "privacy": "public",
    "published": "2026-12-12T15:00:35Z",
    "duration": "PT9M",
-   "total_views": 11
+   "total_views": 12
   },
   {
    "video": "Ba6KIVTRvzc",
@@ -456,7 +546,7 @@
    "privacy": "public",
    "published": "2026-12-14T16:00:28Z",
    "duration": "PT9M22S",
-   "total_views": 9
+   "total_views": 10
   },
   {
    "video": "emc2s9_ZZso",
@@ -474,6 +564,21 @@
    "total_views": 8
   },
   {
+   "video": "v2aUvZKjEwY",
+   "views": 6,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How 600 Balloons Lifted a House Into the Sky",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:30Z",
+   "duration": "PT8M44S",
+   "total_views": 8
+  },
+  {
    "video": "PoRJVX4EYMk",
    "views": 5,
    "estimatedMinutesWatched": 2,
@@ -486,7 +591,7 @@
    "privacy": "public",
    "published": "2026-12-10T16:00:28Z",
    "duration": "PT9M10S",
-   "total_views": 6
+   "total_views": 7
   },
   {
    "video": "ef4cbRb04hk",
@@ -504,6 +609,21 @@
    "total_views": 6
   },
   {
+   "video": "3ViCzBGnVgY",
+   "views": 3,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 222,
+   "averageViewPercentage": 38.31,
+   "subscribersGained": 1,
+   "likes": 0,
+   "shares": 0,
+   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
+   "privacy": "public",
+   "published": "2026-12-18T00:00:26Z",
+   "duration": "PT9M42S",
+   "total_views": 3
+  },
+  {
    "video": "4yEc-Vm2JzA",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -517,6 +637,21 @@
    "published": "2026-12-17T15:00:49Z",
    "duration": "PT28S",
    "total_views": 3
+  },
+  {
+   "video": "F-2rAUvBJBQ",
+   "views": 3,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 144,
+   "averageViewPercentage": 26.16,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Webb May Have Found the First Moons Beyond Our Solar System",
+   "privacy": "public",
+   "published": "2026-12-18T16:00:10Z",
+   "duration": "PT9M13S",
+   "total_views": 4
   },
   {
    "video": "rY-BVYSkw14",
@@ -549,21 +684,6 @@
    "total_views": 2
   },
   {
-   "video": "v2aUvZKjEwY",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "How 600 Balloons Lifted a House Into the Sky",
-   "privacy": "public",
-   "published": "2026-12-15T23:00:30Z",
-   "duration": "PT8M44S",
-   "total_views": 6
-  },
-  {
    "video": "vSTQmoEcVO4",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -592,21 +712,6 @@
    "published": "2026-12-10T18:00:16Z",
    "duration": "PT28S",
    "total_views": 1
-  },
-  {
-   "video": "3ViCzBGnVgY",
-   "views": 1,
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 548,
-   "averageViewPercentage": 94.32,
-   "subscribersGained": 1,
-   "likes": 0,
-   "shares": 0,
-   "title": "Asteroid Samples Just Revealed a Piece of Life's Recipe",
-   "privacy": "public",
-   "published": "2026-12-18T00:00:26Z",
-   "duration": "PT9M42S",
-   "total_views": 3
   },
   {
    "video": "7jFAgkRM5L8",
@@ -651,7 +756,7 @@
    "privacy": "public",
    "published": "2026-12-17T18:00:25Z",
    "duration": "PT9M40S",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "X8VRATv8qFQ",
@@ -666,6 +771,21 @@
    "privacy": "public",
    "published": "2026-12-11T23:00:13Z",
    "duration": "PT11M18S",
+   "total_views": 1
+  },
+  {
+   "video": "bBTB26GLOV8",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 1,
+   "averageViewPercentage": 0.38,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "He Built a 4,784-Piece Star Destroyer in Five Hours",
+   "privacy": "public",
+   "published": "2026-12-14T22:00:32Z",
+   "duration": "PT8M30S",
    "total_views": 1
   },
   {
@@ -684,12 +804,44 @@
    "total_views": 0
   },
   {
+   "video": "aJnRmj1me3k",
+   "title": "Its Name Means Tiny In Ute #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T18:00:17Z",
+   "duration": "PT21S",
+   "total_views": 912
+  },
+  {
+   "video": "N8NM44ZMCDc",
+   "title": "Only Nine Of These Shrews Found #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T16:00:01Z",
+   "duration": "PT21S",
+   "total_views": 832
+  },
+  {
+   "video": "Xs3EcOF56xg",
+   "title": "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
+   "privacy": "public",
+   "published": "2026-12-20T15:00:01Z",
+   "duration": "PT6M38S",
+   "total_views": 16
+  },
+  {
+   "video": "RGF9herRLqE",
+   "title": "A Brand-New US Mammal Just Appeared #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T13:00:27Z",
+   "duration": "PT24S",
+   "total_views": 958
+  },
+  {
    "video": "DQPUHX6QUyo",
    "title": "Fifteen Miles a Minute, Almost Silent #shorts",
    "privacy": "public",
    "published": "2026-12-20T03:00:07Z",
    "duration": "PT28S",
-   "total_views": 436
+   "total_views": 849
   },
   {
    "video": "3Cn0es6ph-U",
@@ -697,7 +849,7 @@
    "privacy": "public",
    "published": "2026-12-20T01:00:23Z",
    "duration": "PT25S",
-   "total_views": 1067
+   "total_views": 1272
   },
   {
    "video": "7Jg-q4GGXxM",
@@ -705,7 +857,7 @@
    "privacy": "public",
    "published": "2026-12-19T23:00:24Z",
    "duration": "PT8M45S",
-   "total_views": 28
+   "total_views": 60
   },
   {
    "video": "LiGeHMVI9ds",
@@ -713,7 +865,7 @@
    "privacy": "public",
    "published": "2026-12-19T21:00:32Z",
    "duration": "PT27S",
-   "total_views": 894
+   "total_views": 1042
   },
   {
    "video": "snQY3oFqn4A",
@@ -721,7 +873,7 @@
    "privacy": "public",
    "published": "2026-12-19T19:00:21Z",
    "duration": "PT27S",
-   "total_views": 462
+   "total_views": 469
   },
   {
    "video": "hBFVXUGYOUE",
@@ -729,7 +881,7 @@
    "privacy": "public",
    "published": "2026-12-19T17:00:17Z",
    "duration": "PT9M5S",
-   "total_views": 6
+   "total_views": 8
   },
   {
    "video": "4NhOXHyB8_Y",
@@ -745,23 +897,7 @@
    "privacy": "public",
    "published": "2026-12-19T12:00:12Z",
    "duration": "PT27S",
-   "total_views": 838
-  },
-  {
-   "video": "_fNCymY-szI",
-   "title": "Sun Versus Atom On The Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T02:00:20Z",
-   "duration": "PT23S",
-   "total_views": 733
-  },
-  {
-   "video": "tvZmNpL9S2I",
-   "title": "The Moon Has A Two-Week Night #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T00:00:08Z",
-   "duration": "PT26S",
-   "total_views": 1001
+   "total_views": 858
   },
   {
    "video": "QgeXlSQSSgg",
@@ -770,46 +906,6 @@
    "published": "2026-12-18T22:00:33Z",
    "duration": "PT9M",
    "total_views": 1
-  },
-  {
-   "video": "14TsVV4CbZE",
-   "title": "NASA Wants A Nuclear Reactor On The Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T20:00:25Z",
-   "duration": "PT25S",
-   "total_views": 828
-  },
-  {
-   "video": "HQgmJtHSalo",
-   "title": "This Light Left Around The Year 526 #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T18:00:07Z",
-   "duration": "PT26S",
-   "total_views": 825
-  },
-  {
-   "video": "F-2rAUvBJBQ",
-   "title": "Webb May Have Found the First Moons Beyond Our Solar System",
-   "privacy": "public",
-   "published": "2026-12-18T16:00:10Z",
-   "duration": "PT9M13S",
-   "total_views": 3
-  },
-  {
-   "video": "5TnnY0nj6eo",
-   "title": "A Moon Eleven Times Wider Than Ours #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T15:00:00Z",
-   "duration": "PT27S",
-   "total_views": 686
-  },
-  {
-   "video": "lDM6i5wqmZc",
-   "title": "Three Moons Around A Newborn Giant? #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T13:00:11Z",
-   "duration": "PT26S",
-   "total_views": 841
   },
   {
    "video": "CCGLK35m7OM",
@@ -850,14 +946,6 @@
    "published": "2026-12-15T17:00:17Z",
    "duration": "PT8M47S",
    "total_views": 0
-  },
-  {
-   "video": "bBTB26GLOV8",
-   "title": "He Built a 4,784-Piece Star Destroyer in Five Hours",
-   "privacy": "public",
-   "published": "2026-12-14T22:00:32Z",
-   "duration": "PT8M30S",
-   "total_views": 1
   }
  ]
 }
