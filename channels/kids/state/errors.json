@@ -29,7 +29,8 @@
   "error": "queue empty in catch-up run",
   "output_tail": [],
   "traceback": "NoneType: None\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "Kaggle writer discarded stories as too thin (~306 words, 3 days running); write_stories.py now rewrites short paragraphs longer before validating and tries 5 times; next morning run retries"
  },
  {
   "time": "2026-12-21T13:52:05Z",
@@ -39,6 +40,7 @@
   "error": "queue empty in catch-up run",
   "output_tail": [],
   "traceback": "NoneType: None\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "Kaggle writer discarded stories as too thin (~306 words, 3 days running); write_stories.py now rewrites short paragraphs longer before validating and tries 5 times; next morning run retries"
  }
 ]

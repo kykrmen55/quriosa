@@ -69,8 +69,33 @@ def parse_json(text, opener="{", closer="}"):
     return json.loads(text[start:end + 1])
 
 
+def expand_thin(sc):
+    """A 7B model often writes ~60-word paragraphs. Instead of discarding the whole story (which left the
+    queue empty three days running), rewrite each short paragraph longer, keeping the plot and facts."""
+    segs = sc.get("segments", [])
+    for i, s in enumerate(segs):
+        t = str(s.get("text", ""))
+        if len(t.split()) >= 72:
+            continue
+        for _ in range(3):
+            try:
+                out = ask("You are a fiction editor. Output ONLY the rewritten paragraph as plain text, no commentary, "
+                          "no quotes around it, no JSON. Use single quotes for dialogue.",
+                          f"Rewrite this paragraph of a dramatic story to 80-100 words. Keep exactly the same events "
+                          f"and the same twist, but add vivid detail, what the people feel, and at least one line of "
+                          f"spoken dialogue in single quotes. Do not add new plot.\n\nParagraph ({len(t.split())} "
+                          f"words): {t}", max_new=400).strip()
+                out = re.sub(r"^```\w*|```$", "", out, flags=re.M).strip().strip('"')
+                if 72 <= len(out.split()) <= 140:
+                    s["text"] = out
+                    break
+            except Exception as e:
+                print(f"  expand segment {i} failed: {e!r}", flush=True)
+    return sc
+
+
 def extract_json(text):
-    sc = parse_json(text)
+    sc = expand_thin(parse_json(text))
     segs = sc.get("segments", [])
     words = sum(len(s.get("text", "").split()) for s in segs)
     if len(segs) < 4 or words < 350:
@@ -134,7 +159,7 @@ for i in range(N_EPISODES):
             f"double quotes break the JSON. Leave \"shorts\" as an empty list; they are written separately. "
             f"Already-used titles/topics, do not repeat: {used}. Pick a different theme, situation and "
             f"twist from the recent ones.")
-    for attempt in range(4):
+    for attempt in range(5):
         raw = ""
         try:
             raw = ask(SYSTEM, user)
