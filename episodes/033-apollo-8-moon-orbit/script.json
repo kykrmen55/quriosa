@@ -1,0 +1,728 @@
+{
+ "news": true,
+ "why": "Topical anniversary: Apollo 8 launched 2026-12-21 (58 years ago this week), Earthrise 12-24. Space journey format with HUD distance counter, clean style.",
+ "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
+ "title_options": [
+  "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
+  "What Happened on Apollo 8? The Christmas Eve Moon Mission",
+  "Apollo 8 Was a Last-Minute Gamble to Reach the Moon"
+ ],
+ "topic": "Apollo 8 (Dec 21-27, 1968): changed to a Moon-orbit mission, first crewed Saturn V, Earthrise, Genesis broadcast",
+ "category": "space",
+ "publish": {
+  "description_hook": "On December 21, 1968, three astronauts left Earth on the first crewed Saturn V and became the first people to orbit the Moon. The mission was changed to fly there before the lunar lander was ready.",
+  "tags": [
+   "apollo 8",
+   "earthrise",
+   "moon mission",
+   "nasa history",
+   "christmas eve 1968",
+   "space history",
+   "saturn v"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Apollo book",
+    "q": "apollo 8 book"
+   },
+   {
+    "label": "Moon model kit",
+    "q": "saturn v model kit"
+   }
+  ]
+ },
+ "format": "journey",
+ "style": "clean",
+ "grade": "space",
+ "hud": {
+  "label": "DISTANCE FROM EARTH",
+  "unit": "km",
+  "max": 377349,
+  "marks": [
+   185,
+   100000,
+   377349
+  ]
+ },
+ "outro_text": "THEY WENT ALL THE WAY",
+ "next_videos": [
+  {
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "THEY ORBITED THE MOON",
+  "highlight": "MOON",
+  "badge": "1968",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nasa.gov/mission/apollo-8/",
+  "https://en.wikipedia.org/wiki/Apollo_8"
+ ],
+ "id": "033-apollo-8-moon-orbit",
+ "loc": {
+  "cs": {
+   "title": "Apollo 8: první posádka na oběžné dráze Měsíce, před 58 lety",
+   "hook": "Apollo 8 odstartovala 21. 12. 1968 jako první s lidskou posádkou na raketě Saturn V. Mise se změnila, protože nebyl hotový lunární modul.",
+   "shorts": {
+    "sh1": "Apollo 8 se na Měsíc původně nemělo vydat",
+    "sh2": "Byli rychlejší než kterýkoli člověk před nimi",
+    "sh3": "Slavná fotka Země vznikla u Měsíce"
+   }
+  },
+  "sk": {
+   "title": "Apollo 8: prvá posádka na obežnej dráhe Mesiaca, pred 58 rokmi",
+   "hook": "Apollo 8 odštartovalo 21. 12. 1968 ako prvé s ľudskou posádkou na rakete Saturn V. Misia sa zmenila, lebo nebol hotový lunárny modul.",
+   "shorts": {
+    "sh1": "Apollo 8 sa na Mesiac pôvodne nemalo vydať",
+    "sh2": "Boli rýchlejší než ktorýkoľvek človek pred nimi",
+    "sh3": "Slávna fotka Zeme vznikla pri Mesiaci"
+   }
+  },
+  "pl": {
+   "title": "Apollo 8: pierwsza załoga na orbicie Księżyca, 58 lat temu",
+   "hook": "Apollo 8 wystartowało 21.12.1968 jako pierwsze z załogą na rakiecie Saturn V. Misję zmieniono, bo lądownik nie był gotowy.",
+   "shorts": {
+    "sh1": "Apollo 8 nie miało lecieć na Księżyc",
+    "sh2": "Byli szybsi niż jakikolwiek człowiek wcześniej",
+    "sh3": "Słynne zdjęcie Ziemi powstało przy Księżycu"
+   }
+  },
+  "de": {
+   "title": "Apollo 8: Die erste Crew im Mondorbit, vor 58 Jahren",
+   "hook": "Apollo 8 startete am 21.12.1968 als erster bemannter Flug einer Saturn V. Die Mission wurde geändert, weil die Mondfähre nicht fertig war.",
+   "shorts": {
+    "sh1": "Apollo 8 sollte gar nicht zum Mond fliegen",
+    "sh2": "Schneller als jeder Mensch zuvor",
+    "sh3": "Das berühmte Erdfoto entstand am Mond"
+   }
+  },
+  "fr": {
+   "title": "Apollo 8 : le premier équipage en orbite lunaire, il y a 58 ans",
+   "hook": "Apollo 8 a décollé le 21/12/1968, premier vol habité d'une Saturn V. La mission a changé car le module lunaire n'était pas prêt.",
+   "shorts": {
+    "sh1": "Apollo 8 ne devait pas aller sur la Lune",
+    "sh2": "Plus rapides que tout humain avant eux",
+    "sh3": "La célèbre photo de la Terre date de la Lune"
+   }
+  },
+  "es": {
+   "title": "Apollo 8: la primera tripulación en orbitar la Luna, hace 58 años",
+   "hook": "Apollo 8 despegó el 21/12/1968 en el primer Saturn V tripulado. La misión cambió porque el módulo lunar no estaba listo.",
+   "shorts": {
+    "sh1": "Apollo 8 no iba a ir a la Luna",
+    "sh2": "Más rápidos que cualquier humano antes",
+    "sh3": "La famosa foto de la Tierra se tomó en la Luna"
+   }
+  },
+  "pt": {
+   "title": "Apollo 8: a primeira tripulação a orbitar a Lua, há 58 anos",
+   "hook": "A Apollo 8 decolou em 21/12/1968 no primeiro Saturn V tripulado. A missão mudou porque o módulo lunar não estava pronto.",
+   "shorts": {
+    "sh1": "A Apollo 8 não ia à Lua",
+    "sh2": "Mais rápidos que qualquer humano antes",
+    "sh3": "A famosa foto da Terra foi tirada na Lua"
+   }
+  },
+  "it": {
+   "title": "Apollo 8: il primo equipaggio in orbita lunare, 58 anni fa",
+   "hook": "Apollo 8 partì il 21/12/1968 sul primo Saturn V con equipaggio. La missione cambiò perché il modulo lunare non era pronto.",
+   "shorts": {
+    "sh1": "Apollo 8 non doveva andare sulla Luna",
+    "sh2": "Più veloci di qualsiasi umano prima",
+    "sh3": "La famosa foto della Terra fu scattata alla Luna"
+   }
+  },
+  "nl": {
+   "title": "Apollo 8: de eerste bemanning in een baan om de maan, 58 jaar geleden",
+   "hook": "Apollo 8 vertrok op 21-12-1968 met de eerste bemande Saturnus V. De missie veranderde omdat de maanlander niet klaar was.",
+   "shorts": {
+    "sh1": "Apollo 8 zou niet naar de maan gaan",
+    "sh2": "Sneller dan welk mens ervoor",
+    "sh3": "De beroemde aardefoto is bij de maan genomen"
+   }
+  },
+  "sv": {
+   "title": "Apollo 8: första besättningen i omloppsbana runt månen, för 58 år sedan",
+   "hook": "Apollo 8 sköts upp 21/12/1968 med första bemannade Saturn V. Uppdraget ändrades eftersom månlandaren inte var klar.",
+   "shorts": {
+    "sh1": "Apollo 8 skulle inte till månen",
+    "sh2": "Snabbare än någon människa tidigare",
+    "sh3": "Det berömda jordfotot togs vid månen"
+   }
+  },
+  "tr": {
+   "title": "Apollo 8: Ay yörüngesindeki ilk mürettebat, 58 yıl önce",
+   "hook": "Apollo 8, 21.12.1968'de ilk mürettebatlı Saturn V ile fırlatıldı. Ay modülü hazır olmadığı için görev değişti.",
+   "shorts": {
+    "sh1": "Apollo 8 Ay'a gitmeyecekti",
+    "sh2": "Önceki her insandan daha hızlıydılar",
+    "sh3": "Ünlü Dünya fotoğrafı Ay'dan çekildi"
+   }
+  },
+  "ru": {
+   "title": "Аполлон-8: первый экипаж на орбите Луны, 58 лет назад",
+   "hook": "Аполлон-8 стартовал 21.12.1968 на первом пилотируемом «Сатурне-5». Миссию изменили, потому что лунный модуль был не готов.",
+   "shorts": {
+    "sh1": "Аполлон-8 не должен был лететь к Луне",
+    "sh2": "Быстрее любого человека до них",
+    "sh3": "Знаменитое фото Земли снято у Луны"
+   }
+  },
+  "uk": {
+   "title": "Аполлон-8: перший екіпаж на орбіті Місяця, 58 років тому",
+   "hook": "Аполлон-8 стартував 21.12.1968 на першому пілотованому «Сатурні-5». Місію змінили, бо місячний модуль був не готовий.",
+   "shorts": {
+    "sh1": "Аполлон-8 не мав летіти до Місяця",
+    "sh2": "Швидше за будь-яку людину до них",
+    "sh3": "Знамените фото Землі зроблено біля Місяця"
+   }
+  },
+  "ar": {
+   "title": "أبولو 8: أول طاقم يدور حول القمر قبل 58 عامًا",
+   "hook": "انطلقت أبولو 8 في 21/12/1968 على أول صاروخ ساتورن 5 مأهول. تغيّرت المهمة لأن مركبة الهبوط لم تكن جاهزة.",
+   "shorts": {
+    "sh1": "أبولو 8 لم تكن مخصصة للقمر",
+    "sh2": "أسرع من أي إنسان قبلهم",
+    "sh3": "صورة الأرض الشهيرة التُقطت عند القمر"
+   }
+  },
+  "hi": {
+   "title": "अपोलो 8: चाँद की कक्षा में पहला दल, 58 साल पहले",
+   "hook": "अपोलो 8 ने 21/12/1968 को पहले मानव-सहित सैटर्न V से उड़ान भरी। मिशन बदला क्योंकि चंद्र यान तैयार नहीं था।",
+   "shorts": {
+    "sh1": "अपोलो 8 को चाँद पर जाना ही नहीं था",
+    "sh2": "किसी भी इंसान से तेज़",
+    "sh3": "धरती की मशहूर तस्वीर चाँद से ली गई"
+   }
+  },
+  "id": {
+   "title": "Apollo 8: kru pertama yang mengorbit Bulan, 58 tahun lalu",
+   "hook": "Apollo 8 meluncur 21/12/1968 dengan Saturn V berawak pertama. Misi diubah karena modul pendarat belum siap.",
+   "shorts": {
+    "sh1": "Apollo 8 awalnya tak akan ke Bulan",
+    "sh2": "Lebih cepat dari manusia mana pun sebelumnya",
+    "sh3": "Foto Bumi yang terkenal diambil di Bulan"
+   }
+  },
+  "ja": {
+   "title": "アポロ8号：月を周回した最初の乗組員、58年前",
+   "hook": "アポロ8号は1968年12月21日、初の有人サターンVで打ち上げ。月着陸船が未完成のため計画が変更されました。",
+   "shorts": {
+    "sh1": "アポロ8号は本来月に行く予定ではなかった",
+    "sh2": "それまでのどの人間よりも速かった",
+    "sh3": "有名な地球の写真は月で撮られた"
+   }
+  },
+  "ko": {
+   "title": "아폴로 8호: 달을 처음 돈 승무원, 58년 전",
+   "hook": "아폴로 8호는 1968년 12월 21일 첫 유인 새턴 V로 발사됐습니다. 달 착륙선이 준비되지 않아 임무가 바뀌었습니다.",
+   "shorts": {
+    "sh1": "아폴로 8호는 원래 달에 가지 않을 예정이었다",
+    "sh2": "어떤 인간보다 빨랐다",
+    "sh3": "유명한 지구 사진은 달에서 찍혔다"
+   }
+  },
+  "vi": {
+   "title": "Apollo 8: phi hành đoàn đầu tiên quay quanh Mặt Trăng, 58 năm trước",
+   "hook": "Apollo 8 phóng ngày 21/12/1968 trên Saturn V có người lái đầu tiên. Sứ mệnh đổi vì tàu đổ bộ chưa sẵn sàng.",
+   "shorts": {
+    "sh1": "Apollo 8 vốn không định bay tới Mặt Trăng",
+    "sh2": "Nhanh hơn mọi con người trước đó",
+    "sh3": "Bức ảnh Trái Đất nổi tiếng chụp từ Mặt Trăng"
+   }
+  },
+  "th": {
+   "title": "อพอลโล 8: ลูกเรือชุดแรกที่โคจรรอบดวงจันทร์ เมื่อ 58 ปีก่อน",
+   "hook": "อพอลโล 8 ขึ้นสู่อวกาศ 21/12/1968 บนจรวดแซทเทิร์น 5 ลำแรกที่มีมนุษย์ ภารกิจเปลี่ยนเพราะยานลงจอดยังไม่พร้อม",
+   "shorts": {
+    "sh1": "อพอลโล 8 ไม่ได้ตั้งใจไปดวงจันทร์",
+    "sh2": "เร็วกว่ามนุษย์ทุกคนก่อนหน้า",
+    "sh3": "ภาพโลกชื่อดังถ่ายที่ดวงจันทร์"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In December nineteen sixty-eight, three men rode a rocket that had never carried a crew. They became the first people to orbit the Moon. Stay, and you will learn why the mission changed at the last minute.",
+   "queries": [
+    "Apollo 8",
+    "Saturn V launch",
+    "Apollo 8 crew",
+    "Moon"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The gamble",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the twist. Apollo 8 was not supposed to go to the Moon. The lunar module, the lander, was far behind schedule and had over a hundred defects, so it would not be ready in nineteen sixty-eight. George Low proposed flying a command-module-only mission around the Moon instead. Soviet space moves added pressure on the schedule too. Was it a smart plan or a gamble?",
+   "queries": [
+    "George Low NASA",
+    "Apollo lunar module",
+    "Apollo program",
+    "Zond 5"
+   ],
+   "vqueries": [
+    "nasa archive",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The crew",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The crew were Frank Borman, Jim Lovell and William Anders. They launched from Kennedy Space Center on a Saturn V at about seven fifty-one in the morning, Eastern time. It was the first crewed launch of that giant rocket. Imagine sitting on top of it. How fast did it need to go to leave Earth behind?",
+   "queries": [
+    "Frank Borman",
+    "Jim Lovell",
+    "William Anders",
+    "Apollo 8 crew"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "astronaut"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "A funny detail",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a detail that makes the gamble clear. Frank Borman was commander, Jim Lovell was command module pilot, and William Anders was listed as lunar module pilot. But there was no lunar module on board at all. His title seems to come from the original plan, and he ended up as the man with the camera when Earthrise appeared. Funny how plans change, right?",
+   "queries": [
+    "Apollo 8 crew",
+    "Astronaut",
+    "Apollo command module",
+    "Camera"
+   ],
+   "vqueries": [
+    "astronaut",
+    "nasa archive"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Leaving Earth",
+   "label": "",
+   "d0": 0,
+   "d1": 377349,
+   "text": "Soon after launch, a burn from the rocket's upper stage sent them toward the Moon. The speed reached about ten thousand eight hundred metres a second, nearly thirty-nine thousand kilometres an hour. At the time, no human had ever travelled that fast relative to Earth. From then on, they were coasting. Where were they going, and how far?",
+   "queries": [
+    "Saturn V third stage",
+    "Trans-lunar injection",
+    "Earth from space",
+    "Saturn V"
+   ],
+   "vqueries": [
+    "earth from space",
+    "rocket launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 377349,
+   "d1": 377349,
+   "text": "If space history is your thing, subscribe. There is a new fact video every day. Now, back to the long coast.",
+   "queries": [
+    "Space"
+   ],
+   "vqueries": [
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s07",
+   "chapter": "Own maths: the journey",
+   "label": "",
+   "d0": 377349,
+   "d1": 377349,
+   "text": "At its farthest, Apollo 8 was about three hundred and seventy-seven thousand kilometres from Earth. The whole mission lasted six days and three hours. That is a trip of a few days to a place so far that light takes more than a second to cover the distance. Imagine a drive of that length, without a single road, using computers weaker than a modern phone.",
+   "queries": [
+    "Earth Moon distance",
+    "Moon",
+    "Earth",
+    "Spacecraft"
+   ],
+   "vqueries": [
+    "moon",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The Moon appears",
+   "label": "",
+   "d0": 377349,
+   "d1": 377349,
+   "text": "Then they reached the Moon. They fired their engine to slow down and be captured by its gravity. If that burn had failed, they would have flown past. It worked. They entered orbit and began to circle, ten times, over about twenty hours. And on the far side, they became the first humans to see and photograph it with their own eyes. What did they find?",
+   "queries": [
+    "Far side of the Moon",
+    "Lunar orbit",
+    "Moon crater",
+    "Apollo 8 Moon"
+   ],
+   "vqueries": [
+    "moon",
+    "lunar surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Own maths: the pace",
+   "label": "",
+   "d0": 377349,
+   "d1": 377349,
+   "text": "Let us put numbers on it. Ten orbits in about twenty hours means roughly two hours for each lap of the Moon. And the distance they covered to get there, about three hundred and seventy-seven thousand kilometres at the farthest, is like circling the Earth nine and a half times, end to end. They did that in a few days, not in a lifetime. How did anyone keep track of where they were?",
+   "queries": [
+    "Earth circumference",
+    "Globe",
+    "Orbit diagram",
+    "Moon orbit"
+   ],
+   "vqueries": [
+    "earth from space",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Earthrise",
+   "label": "",
+   "d0": 377349,
+   "d1": 377349,
+   "text": "On the fourth orbit, Anders took a colour photo that became famous: Earthrise. Our planet, small and blue, rising over the grey Moon. NASA says it was taken on December twenty-fourth. Think about it. The astronauts went all that way to study the Moon, and what many people remember is a picture of home. Why did this one picture hit so hard?",
+   "queries": [
+    "Earthrise",
+    "William Anders",
+    "Earth from Moon",
+    "Apollo 8 Earthrise"
+   ],
+   "vqueries": [
+    "earth from space",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The broadcast",
+   "label": "",
+   "d0": 377349,
+   "d1": 377349,
+   "text": "That same Christmas Eve, on the ninth orbit, the crew read the first ten verses of Genesis in a live broadcast. One estimate says that about a quarter of the people alive at the time saw or heard it, live or on delay. That is an estimate, not an exact count. But it shows what that mission meant. Was it only about the Moon?",
+   "queries": [
+    "Television broadcast 1968",
+    "Apollo 8 crew",
+    "Earth",
+    "Christmas Eve"
+   ],
+   "vqueries": [
+    "old television",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The risky part",
+   "label": "",
+   "d0": 377349,
+   "d1": 0,
+   "text": "Now the hard part: getting home. They needed to fire the engine on the far side of the Moon, where no radio could reach them, to get back toward Earth. For a few tense minutes, Mission Control could only wait. The signal returned, and the crew was on its way. That is why astronauts speak of the quiet behind the Moon. Would you have been calm?",
+   "queries": [
+    "Mission Control Houston",
+    "Apollo 8 Mission Control",
+    "Moon far side",
+    "Spacecraft"
+   ],
+   "vqueries": [
+    "control room",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Coming home",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December twenty-seventh, nineteen sixty-eight, the capsule splashed down in the North Pacific, southwest of Hawaii. The ship USS Yorktown recovered the crew. Six days, three hours, a few seconds, and everything had worked. The crew became Time magazine's Men of the Year. And NASA suddenly believed it could do the next step. What was it?",
+   "queries": [
+    "Apollo 8 splashdown",
+    "USS Yorktown",
+    "Apollo capsule recovery",
+    "Pacific Ocean"
+   ],
+   "vqueries": [
+    "ocean waves",
+    "ship"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What came next",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The next step was a real landing. Apollo 8 proved the Saturn V could carry humans to the Moon, that the navigation worked, and that a crew could survive the trip. Just seven months later, in July nineteen sixty-nine, Apollo 11 landed. Each mission built on the one before. Apollo 8 was the bold shortcut that made that schedule possible. Was it worth the risk?",
+   "queries": [
+    "Apollo 11",
+    "Apollo program",
+    "Moon landing",
+    "Saturn V"
+   ],
+   "vqueries": [
+    "moon",
+    "rocket launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "Why it matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does this still matter after fifty-eight years? Because it shows that big leaps often come from changing the plan. The lander was late, so NASA flew without it. It also shows how one photograph can change how we see ourselves. Almost nobody talks about the engine burns now, but everybody knows Earthrise. What would you have photographed?",
+   "queries": [
+    "Earthrise",
+    "Earth",
+    "Moon",
+    "Apollo program"
+   ],
+   "vqueries": [
+    "earth from space",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So that is Apollo 8: a plan changed, a rocket never flown with people, ten orbits, one famous photo, and a Christmas Eve reading heard around the world. For the first time, humans looked back at their home from another world. If you want to go even further, watch this one next.",
+   "queries": [
+    "Apollo 8",
+    "Earthrise",
+    "Saturn V",
+    "Apollo crew"
+   ],
+   "vqueries": [
+    "moon",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Apollo 8 Was Never Meant to Go to the Moon",
+   "text": "Apollo 8 was not supposed to go to the Moon. The lander was far behind schedule, with over a hundred defects. So NASA changed the plan and sent a crew around the Moon without it. It launched on December twenty-first, nineteen sixty-eight, on the first crewed Saturn V. Apollo 8 was not supposed to go to the Moon, and it went anyway.",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "desc_line": "Apollo 8 became a Moon mission because the lunar lander was not ready.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#apollo",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "They Were Faster Than Any Human Before",
+   "text": "Three men were faster than any human before them. Their rocket burn reached about ten thousand eight hundred metres a second, nearly thirty-nine thousand kilometres an hour. That was a record at the time. At the farthest, they were about three hundred and seventy-seven thousand kilometres from Earth. Faster than any human before them, and the Moon was still ahead.",
+   "source_segs": [
+    "s04",
+    "s06"
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "desc_line": "Apollo 8 set a human speed record on its way to the Moon.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#apollo8",
+    "#history"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The Famous Photo of Earth Was Taken at the Moon",
+   "text": "The most famous photo of Earth was taken from another world. On December twenty-fourth, nineteen sixty-eight, William Anders took Earthrise from lunar orbit. The crew had become the first to orbit the Moon. On the same Christmas Eve, they read from Genesis in a broadcast that about a quarter of humanity may have seen. The most famous photo of Earth was taken from another world.",
+   "source_segs": [
+    "s08",
+    "s09"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Apollo 8's Earthrise photo was taken from lunar orbit on Christmas Eve 1968.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#earthrise",
+    "#nasa"
+   ]
+  }
+ ],
+ "status": "ready"
+}
