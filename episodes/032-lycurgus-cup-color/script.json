@@ -1,0 +1,692 @@
+{
+ "news": false,
+ "why": "Ancient-technology mystery (Quriosa top subject: Antikythera 1,497-view Short). Search-style title, mystery format, classic style (previous box).",
+ "title": "Why Does This 1,700-Year-Old Roman Cup Change Color?",
+ "title_options": [
+  "Why Does This 1,700-Year-Old Roman Cup Change Color?",
+  "The Roman Cup That Used Nanotechnology",
+  "Lycurgus Cup Explained: Green Outside, Red Inside"
+ ],
+ "topic": "Lycurgus Cup, Late Roman dichroic glass, gold and silver nanoparticles, British Museum",
+ "category": "ancient history & engineering",
+ "publish": {
+  "description_hook": "A Roman glass cup in the British Museum looks green in daylight and glows red when light shines through it. The reason is gold and silver nanoparticles, and nobody is sure how the Romans made it.",
+  "tags": [
+   "lycurgus cup",
+   "roman glass",
+   "nanotechnology",
+   "british museum",
+   "ancient technology",
+   "history mysteries",
+   "dichroic glass"
+  ],
+  "playlist": "History Mysteries",
+  "affiliate": [
+   {
+    "label": "Ancient Rome book",
+    "q": "ancient rome history book"
+   },
+   {
+    "label": "Glass art book",
+    "q": "history of glass book"
+   }
+  ]
+ },
+ "format": "mystery",
+ "style": "classic",
+ "grade": "warm",
+ "outro_text": "ROMAN NANOTECH?",
+ "next_videos": [
+  {
+   "thumb": "../007-antikythera/thumbnail.png",
+   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+   "video_id": "NwTzPIkgpR4"
+  },
+  {
+   "thumb": "../013-gobekli-tepe/thumbnail.png",
+   "title": "This 11,500-Year-Old Temple Still Has No Explanation",
+   "video_id": "sbWGtWYTLy0"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "IT CHANGES COLOR",
+  "highlight": "COLOR",
+  "badge": "ROMAN",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lycurgus_Cup",
+  "https://en.wikipedia.org/wiki/Dichroic_glass",
+  "https://www.livescience.com/archaeology/romans/lycurgus-cup-a-roman-glass-goblet-made-with-ancient-color-changing-nanotechnology"
+ ],
+ "id": "032-lycurgus-cup-color",
+ "loc": {
+  "cs": {
+   "title": "Proč tento 1700 let starý římský pohár mění barvu?",
+   "hook": "V britském muzeu je římský pohár, který je za světla zelený a rudě svítí, když jím prochází světlo. Důvodem jsou nanočástice zlata a stříbra. Nikdo přesně neví, jak ho vyrobili.",
+   "shorts": {
+    "sh1": "Římský pohár, který mění barvu",
+    "sh2": "Římské sklo se zlatem uvnitř",
+    "sh3": "1000× tenčí než lidský vlas"
+   }
+  },
+  "sk": {
+   "title": "Prečo tento 1700 rokov starý rímsky pohár mení farbu?",
+   "hook": "V britskom múzeu je rímsky pohár, ktorý je za svetla zelený a červene svieti, keď ním prechádza svetlo. Dôvodom sú nanočastice zlata a striebra. Nikto presne nevie, ako ho vyrobili.",
+   "shorts": {
+    "sh1": "Rímsky pohár, ktorý mení farbu",
+    "sh2": "Rímske sklo so zlatom vnútri",
+    "sh3": "1000× tenšie než ľudský vlas"
+   }
+  },
+  "pl": {
+   "title": "Dlaczego ten 1700-letni rzymski puchar zmienia kolor?",
+   "hook": "W British Museum stoi rzymski puchar, który w świetle jest zielony, a pod światło czerwony. Powodem są nanocząstki złota i srebra. Nikt dokładnie nie wie, jak go zrobiono.",
+   "shorts": {
+    "sh1": "Rzymski puchar, który zmienia kolor",
+    "sh2": "Rzymskie szkło ze złotem w środku",
+    "sh3": "1000 razy cieńsze niż włos"
+   }
+  },
+  "de": {
+   "title": "Warum ändert dieser 1.700 Jahre alte Römerbecher die Farbe?",
+   "hook": "Im British Museum steht ein römischer Becher, der im Tageslicht grün und im Durchlicht rot leuchtet. Der Grund sind Gold- und Silber-Nanopartikel. Wie er gemacht wurde, weiß niemand genau.",
+   "shorts": {
+    "sh1": "Ein Römerbecher, der die Farbe wechselt",
+    "sh2": "Römisches Glas mit Gold im Inneren",
+    "sh3": "1000-mal dünner als ein Haar"
+   }
+  },
+  "fr": {
+   "title": "Pourquoi cette coupe romaine de 1 700 ans change-t-elle de couleur ?",
+   "hook": "Au British Museum, une coupe romaine est verte à la lumière du jour et rouge quand la lumière la traverse. La cause : des nanoparticules d'or et d'argent. Personne ne sait exactement comment elle a été faite.",
+   "shorts": {
+    "sh1": "Une coupe romaine qui change de couleur",
+    "sh2": "Du verre romain avec de l'or dedans",
+    "sh3": "1000 fois plus fin qu'un cheveu"
+   }
+  },
+  "es": {
+   "title": "¿Por qué esta copa romana de 1.700 años cambia de color?",
+   "hook": "En el Museo Británico hay una copa romana verde a la luz del día y roja cuando la luz la atraviesa. La causa: nanopartículas de oro y plata. Nadie sabe con exactitud cómo la hicieron.",
+   "shorts": {
+    "sh1": "Una copa romana que cambia de color",
+    "sh2": "Vidrio romano con oro dentro",
+    "sh3": "1000 veces más fino que un cabello"
+   }
+  },
+  "pt": {
+   "title": "Por que este cálice romano de 1.700 anos muda de cor?",
+   "hook": "No Museu Britânico há um cálice romano verde à luz do dia e vermelho quando a luz o atravessa. A causa: nanopartículas de ouro e prata. Ninguém sabe ao certo como foi feito.",
+   "shorts": {
+    "sh1": "Um cálice romano que muda de cor",
+    "sh2": "Vidro romano com ouro dentro",
+    "sh3": "1000 vezes mais fino que um fio de cabelo"
+   }
+  },
+  "it": {
+   "title": "Perché questa coppa romana di 1.700 anni cambia colore?",
+   "hook": "Al British Museum c'è una coppa romana verde alla luce del giorno e rossa quando la luce l'attraversa. La causa: nanoparticelle di oro e argento. Nessuno sa esattamente come fu fatta.",
+   "shorts": {
+    "sh1": "Una coppa romana che cambia colore",
+    "sh2": "Vetro romano con dell'oro dentro",
+    "sh3": "1000 volte più sottile di un capello"
+   }
+  },
+  "nl": {
+   "title": "Waarom verandert deze 1700 jaar oude Romeinse beker van kleur?",
+   "hook": "In het British Museum staat een Romeinse beker die bij daglicht groen is en rood oplicht als er licht doorheen valt. De oorzaak: nanodeeltjes van goud en zilver. Niemand weet precies hoe hij gemaakt is.",
+   "shorts": {
+    "sh1": "Een Romeinse beker die van kleur verandert",
+    "sh2": "Romeins glas met goud erin",
+    "sh3": "1000 keer dunner dan een haar"
+   }
+  },
+  "sv": {
+   "title": "Varför ändrar den här 1 700 år gamla romerska bägaren färg?",
+   "hook": "På British Museum står en romersk bägare som är grön i dagsljus och röd när ljus lyser igenom. Orsaken är nanopartiklar av guld och silver. Ingen vet exakt hur den gjordes.",
+   "shorts": {
+    "sh1": "En romersk bägare som byter färg",
+    "sh2": "Romerskt glas med guld inuti",
+    "sh3": "1 000 gånger tunnare än ett hårstrå"
+   }
+  },
+  "tr": {
+   "title": "1700 yıllık bu Roma kupası neden renk değiştiriyor?",
+   "hook": "British Museum'da gün ışığında yeşil, ışık arkadan geçince kırmızı görünen bir Roma kupası var. Nedeni altın ve gümüş nanoparçacıklar. Nasıl yapıldığını kimse tam bilmiyor.",
+   "shorts": {
+    "sh1": "Renk değiştiren bir Roma kupası",
+    "sh2": "İçinde altın olan Roma camı",
+    "sh3": "Saçtan 1000 kat daha ince"
+   }
+  },
+  "ru": {
+   "title": "Почему этот 1700-летний римский кубок меняет цвет?",
+   "hook": "В Британском музее стоит римский кубок: при дневном свете он зелёный, а на просвет красный. Причина — наночастицы золота и серебра. Как его сделали, точно никто не знает.",
+   "shorts": {
+    "sh1": "Римский кубок, который меняет цвет",
+    "sh2": "Римское стекло с золотом внутри",
+    "sh3": "В 1000 раз тоньше волоса"
+   }
+  },
+  "uk": {
+   "title": "Чому цей 1700-річний римський келих змінює колір?",
+   "hook": "У Британському музеї є римський келих: при денному світлі він зелений, а на просвіт червоний. Причина — наночастинки золота й срібла. Як його зробили, точно ніхто не знає.",
+   "shorts": {
+    "sh1": "Римський келих, що змінює колір",
+    "sh2": "Римське скло із золотом усередині",
+    "sh3": "У 1000 разів тонше за волосину"
+   }
+  },
+  "ar": {
+   "title": "لماذا يغيّر هذا الكأس الروماني عمره 1700 عام لونه؟",
+   "hook": "في المتحف البريطاني كأس روماني يبدو أخضر في ضوء النهار وأحمر عندما يمر الضوء عبره. السبب جسيمات نانوية من الذهب والفضة. ولا أحد يعرف بدقة كيف صُنع.",
+   "shorts": {
+    "sh1": "كأس روماني يغيّر لونه",
+    "sh2": "زجاج روماني بداخله ذهب",
+    "sh3": "أرقّ بألف مرة من شعرة"
+   }
+  },
+  "hi": {
+   "title": "1700 साल पुराना यह रोमन प्याला रंग क्यों बदलता है?",
+   "hook": "ब्रिटिश म्यूज़ियम में एक रोमन प्याला है जो दिन की रोशनी में हरा और पीछे से रोशनी पड़ने पर लाल दिखता है। वजह सोने-चाँदी के नैनोकण हैं। इसे कैसे बनाया गया, यह कोई ठीक से नहीं जानता।",
+   "shorts": {
+    "sh1": "रंग बदलने वाला रोमन प्याला",
+    "sh2": "अंदर सोने वाला रोमन काँच",
+    "sh3": "बाल से 1000 गुना पतले कण"
+   }
+  },
+  "id": {
+   "title": "Mengapa cawan Romawi berusia 1.700 tahun ini berubah warna?",
+   "hook": "Di British Museum ada cawan Romawi yang hijau di bawah cahaya biasa dan merah saat cahaya menembusnya. Penyebabnya nanopartikel emas dan perak. Tak ada yang tahu persis cara membuatnya.",
+   "shorts": {
+    "sh1": "Cawan Romawi yang bisa berubah warna",
+    "sh2": "Kaca Romawi dengan emas di dalamnya",
+    "sh3": "1.000 kali lebih tipis dari rambut"
+   }
+  },
+  "ja": {
+   "title": "1700年前のローマの杯はなぜ色が変わるのか？",
+   "hook": "大英博物館にあるローマの杯は、昼の光では緑、光を透かすと赤に見えます。理由は金と銀のナノ粒子。作り方は今も正確にはわかっていません。",
+   "shorts": {
+    "sh1": "色が変わるローマ時代の杯",
+    "sh2": "金入りのローマ時代のガラス",
+    "sh3": "髪の毛の1000分の1の細さ"
+   }
+  },
+  "ko": {
+   "title": "1,700년 된 로마 잔은 왜 색이 변할까?",
+   "hook": "영국박물관의 로마 잔은 일반 빛에서는 초록, 빛이 통과하면 붉게 보입니다. 이유는 금과 은 나노입자. 어떻게 만들었는지는 정확히 모릅니다.",
+   "shorts": {
+    "sh1": "색이 변하는 로마의 잔",
+    "sh2": "안에 금이 든 로마 유리",
+    "sh3": "머리카락보다 1000배 얇다"
+   }
+  },
+  "vi": {
+   "title": "Vì sao chiếc cốc La Mã 1.700 tuổi này đổi màu?",
+   "hook": "Ở Bảo tàng Anh có một chiếc cốc La Mã màu xanh dưới ánh sáng thường và đỏ khi ánh sáng xuyên qua. Nguyên nhân là hạt nano vàng và bạc. Không ai biết chính xác cách làm ra nó.",
+   "shorts": {
+    "sh1": "Chiếc cốc La Mã đổi màu",
+    "sh2": "Thủy tinh La Mã có vàng bên trong",
+    "sh3": "Mỏng hơn sợi tóc 1000 lần"
+   }
+  },
+  "th": {
+   "title": "ทำไมถ้วยโรมันอายุ 1,700 ปีนี้จึงเปลี่ยนสี?",
+   "hook": "ที่พิพิธภัณฑ์บริติชมีถ้วยโรมันที่เป็นสีเขียวเมื่อโดนแสงปกติ และเป็นสีแดงเมื่อแสงส่องผ่าน สาเหตุคืออนุภาคนาโนทองและเงิน และไม่มีใครรู้แน่ว่าทำอย่างไร",
+   "shorts": {
+    "sh1": "ถ้วยโรมันที่เปลี่ยนสีได้",
+    "sh2": "แก้วโรมันที่มีทองอยู่ข้างใน",
+    "sh3": "บางกว่าเส้นผม 1,000 เท่า"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In a London museum sits a Roman cup that is green in daylight and glows red when a light shines through it. Nobody fully knows how the Romans made it. Stay, and you will learn what is inside the glass, and why scientists call it ancient nanotechnology.",
+   "queries": [
+    "Lycurgus Cup",
+    "British Museum",
+    "Roman glass",
+    "Dichroic glass"
+   ],
+   "vqueries": [
+    "museum glass",
+    "ancient rome"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The cup",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "It is called the Lycurgus Cup. It was probably made in Alexandria or Rome around the years two hundred and ninety to three hundred and twenty-five. It is about sixteen centimetres tall and weighs roughly seven hundred grams. It is a cage cup, with a thin outer net of glass carved free from the body. It lives in Room Forty-One of the British Museum. So what is so special?",
+   "queries": [
+    "Lycurgus Cup",
+    "Roman cage cup",
+    "British Museum",
+    "Roman glass"
+   ],
+   "vqueries": [
+    "museum glass",
+    "glass blowing"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Two colours",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Look at it in normal reflected light, and the glass looks green. Shine a lamp through it from behind, and it turns red. It is the only complete Roman dichroic glass object known. Dichroic means two colours from the same material. A normal piece of glass does not do that. So what is hiding inside?",
+   "queries": [
+    "Dichroic glass",
+    "Lycurgus Cup",
+    "Glass colors",
+    "Roman glass"
+   ],
+   "vqueries": [
+    "glass colorful",
+    "museum glass"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The scene",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The carving shows a story from Greek myth. King Lycurgus is trapped by a vine, while the god Dionysus and his followers, including a satyr and Pan, taunt him. A panther watches too. One suggestion links it to a Roman emperor's victory, but that is only a proposal. The craft is stunning. But the real secret is not the scene, it is the glass. Where did that colour come from?",
+   "queries": [
+    "Dionysus",
+    "Lycurgus king myth",
+    "Roman mosaic Dionysus",
+    "Satyr"
+   ],
+   "vqueries": [
+    "ancient statue",
+    "ancient ruins"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If history mysteries are your thing, subscribe. A new fact video comes out every day. Now, the part scientists could not see for a long time.",
+   "queries": [
+    "Rome"
+   ],
+   "vqueries": [
+    "ancient rome"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The 1990 clue",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In nineteen ninety, researchers used an analytical transmission electron microscope to study the glass. They found particles of gold and silver, far too small to see. Later work by British Museum scientists put them at about fifty to one hundred nanometres, with seventy often quoted. Their mix is mostly silver with some gold. How can a few specks of metal change the colour of glass?",
+   "queries": [
+    "Transmission electron microscope",
+    "Nanoparticle",
+    "Gold nanoparticles",
+    "Microscope"
+   ],
+   "vqueries": [
+    "microscope",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Own maths: how small",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us try a scale check. A human hair is roughly seventy thousand nanometres wide. A seventy-nanometre particle is therefore about a thousand times thinner than a hair. You could line up a thousand of them across a single hair. And these tiny particles are spread through the entire cup, doing their work on light. So how do they do it?",
+   "queries": [
+    "Human hair",
+    "Nanometre",
+    "Nanoparticle size",
+    "Microscope hair"
+   ],
+   "vqueries": [
+    "microscope",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "How it works",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The metal specks scatter and absorb light in a way that depends on the colour. When light bounces off the surface, green dominates. When light passes through the glass, the specks absorb the shorter wavelengths, and red gets through. The colour is not paint, and it is not a coating. It comes from colloidal gold and silver dispersed through the glass. Did the Romans know that?",
+   "queries": [
+    "Light scattering",
+    "Prism light",
+    "Colloid",
+    "Gold"
+   ],
+   "vqueries": [
+    "light prism",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Own maths: the recipe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "An estimate gives about three hundred and thirty parts per million of silver and forty parts per million of gold in the glass mix. If the whole seven hundred grams had that recipe, that is about twenty-eight milligrams of gold, around the weight of a grain of rice or two. A tiny amount, a huge effect. But that number is an estimate, and the real cup may differ.",
+   "queries": [
+    "Gold",
+    "Silver",
+    "Rice grain",
+    "Glass"
+   ],
+   "vqueries": [
+    "gold",
+    "glass blowing"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The big question",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So could the Romans have known what they were doing? Scientists are not sure. The process is not well understood. One idea is that the effect was found by accident, when gold and silver dust got into the glass. It may have taken up to three workshops: one to make the blank, another to cut the cage, and one for the polish. Was that luck, or skill?",
+   "queries": [
+    "Roman glassmaker",
+    "Glass furnace",
+    "Glassblowing",
+    "Roman workshop"
+   ],
+   "vqueries": [
+    "glass blowing",
+    "ancient rome"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Lost and found",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Where was the cup for most of its history? Nobody knows. It first appears in print in eighteen forty-five. It later belonged to the Rothschild family, and around nineteen fifty-eight it was sold to the British Museum for twenty thousand pounds, with two thousand of that coming from the Art Fund. The rim and foot are later additions, added around eighteen hundred. A Roman marvel survived, but its early life is a blank.",
+   "queries": [
+    "Rothschild family",
+    "British Museum",
+    "Art Fund",
+    "Museum"
+   ],
+   "vqueries": [
+    "museum",
+    "ancient artifacts"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "What we do not know",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Be careful with the neat story, because several details are still open. The recipe numbers are estimates. The exact particle size depends on the study, from about fifty to one hundred nanometres. Sources differ on whether the museum bought it in nineteen fifty-seven or fifty-eight, and on whether the rim is gilt bronze or silver gilt. And the cup was also flame-polished by someone who left no name. So how much do we really know?",
+   "queries": [
+    "Museum archive",
+    "Roman artifact",
+    "Question mark",
+    "Glass"
+   ],
+   "vqueries": [
+    "museum",
+    "microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Copying the Romans",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Can we copy it today? Yes, in part. Researchers made a similar glass, a Dutch team printed a dichroic material in twenty twenty, and in twenty twenty-six, scientists at the University of Sheffield recreated the colour-shifting effect by forming gold and silver nanocrystals as molten glass cooled. So the Romans' trick works, and modern labs are only now catching up. Does that change how we see the past?",
+   "queries": [
+    "University of Sheffield",
+    "Glass lab",
+    "Molten glass",
+    "Nanocrystals"
+   ],
+   "vqueries": [
+    "glass blowing",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Why it matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does it matter to you? Because it breaks the idea that old means simple. Ancient craftspeople could use materials in ways we only explain with electron microscopes. It does not mean they understood nanotechnology the way we do. It means careful trial and error can produce results science explains later. What else are we calling old and simple that is not?",
+   "queries": [
+    "Ancient Rome",
+    "Roman craftsman",
+    "Microscope",
+    "Glass"
+   ],
+   "vqueries": [
+    "ancient rome",
+    "microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So the cup is green in daylight, red in lamplight, and full of gold and silver specks about a thousand times thinner than a hair. It is the only complete Roman object of its kind, and we still do not know exactly how it was made. Sometimes the best mystery is sitting behind museum glass. If you want more like this, watch this video next.",
+   "queries": [
+    "Lycurgus Cup",
+    "British Museum",
+    "Roman glass",
+    "Dichroic glass"
+   ],
+   "vqueries": [
+    "museum glass",
+    "ancient rome"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Roman Cup That Changes Color",
+   "text": "This Roman cup is green in daylight and red when light shines through it. It is about one thousand seven hundred years old. Inside the glass are gold and silver particles around seventy nanometres wide. It is the only complete Roman object of its kind known. And nobody is sure how the Romans made it. A Roman cup that changes color.",
+   "source_segs": [
+    "s03",
+    "s06"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "The Lycurgus Cup changes from green to red thanks to gold and silver nanoparticles.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#rome",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Roman Glass With Gold Inside",
+   "text": "Romans put real gold into this glass. The estimate is about forty parts per million, mixed with silver. That would be roughly twenty-eight milligrams in the whole cup, a grain of rice or two, if the whole cup were made from that recipe. Yet that tiny amount changes the color of the glass. Romans put real gold into this glass, and you can see it glow.",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "A tiny estimated amount of gold and silver gives the Lycurgus Cup its colors.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#gold",
+    "#rome"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "1,000 Times Thinner Than a Hair",
+   "text": "The metal specks inside this Roman cup are about a thousand times thinner than a human hair. A hair is around seventy thousand nanometres wide. The particles are around seventy. Scientists studied them in nineteen ninety with an electron microscope. The Romans could not see them, yet the effect still works. Specks a thousand times thinner than a hair, inside a Roman cup.",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "desc_line": "Nanoparticles in the Lycurgus Cup are about a thousand times thinner than a hair.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#nanotechnology",
+    "#museum"
+   ]
+  }
+ ],
+ "status": "ready"
+}
