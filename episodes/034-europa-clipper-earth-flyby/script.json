@@ -1,0 +1,718 @@
+{
+ "news": false,
+ "why": "Space-probe subject (Quriosa top performer). Europa Clipper's Dec 3 2026 Earth flyby (images released Dec 8-9; not within 7 days so evergreen-ish). Scale format, violet style.",
+ "title": "Why Is Europa Clipper Flying Past Earth Before Jupiter?",
+ "title_options": [
+  "Why Is Europa Clipper Flying Past Earth Before Jupiter?",
+  "How NASA's Biggest Planetary Probe Used Earth as a Slingshot",
+  "Europa Clipper Just Flew Past Earth. Here's Why"
+ ],
+ "topic": "Europa Clipper Earth gravity assist Dec 3 2026, E-THEMIS infrared image, star tracker crescent Earth, Hale Telescope photo, size and mission to Europa",
+ "category": "space",
+ "publish": {
+  "description_hook": "On December 3, 2026, NASA's Europa Clipper flew past Earth on purpose, using our planet's gravity to change course for Jupiter. Here is how a flyby works, how big the spacecraft is, and what it will look for at Europa.",
+  "tags": [
+   "europa clipper",
+   "gravity assist",
+   "nasa",
+   "jupiter",
+   "europa",
+   "space probe",
+   "earth flyby",
+   "space"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   },
+   {
+    "label": "Planets book",
+    "q": "solar system book"
+   }
+  ]
+ },
+ "format": "scale",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "NEXT STOP: JUPITER",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../022-roman-first-images/thumbnail.png",
+   "title": "This New Telescope Did a Month of Work in 9 Hours",
+   "video_id": "_HA-qfzXy4s"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "A SLINGSHOT PAST EARTH",
+  "highlight": "SLINGSHOT",
+  "badge": "EUROPA",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.jpl.nasa.gov/news/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+  "https://en.wikipedia.org/wiki/Europa_Clipper",
+  "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/"
+ ],
+ "id": "034-europa-clipper-earth-flyby",
+ "loc": {
+  "cs": {
+   "title": "Proč Europa Clipper letí kolem Země, než zamíří k Jupiteru?",
+   "hook": "Dne 3. 12. 2026 Europa Clipper proletěla kolem Země a gravitace jí změnila kurz k Jupiteru. Jak taková smyčka funguje a jak velká sonda je.",
+   "shorts": {
+    "sh1": "Největší planetární sonda NASA je delší než hřiště",
+    "sh2": "Sonda proletěla kolem Země, aby zrychlila",
+    "sh3": "NASA vyfotila svou sondu ze Země"
+   }
+  },
+  "sk": {
+   "title": "Prečo Europa Clipper letí popri Zemi, kým zamieri k Jupiteru?",
+   "hook": "3. 12. 2026 Europa Clipper preletela okolo Zeme a gravitácia jej zmenila kurz k Jupiteru. Ako takáto slučka funguje a aká veľká je sonda.",
+   "shorts": {
+    "sh1": "Najväčšia planetárna sonda NASA je dlhšia než ihrisko",
+    "sh2": "Sonda preletela okolo Zeme, aby zrýchlila",
+    "sh3": "NASA odfotila svoju sondu zo Zeme"
+   }
+  },
+  "pl": {
+   "title": "Dlaczego Europa Clipper leci obok Ziemi przed Jowiszem?",
+   "hook": "3.12.2026 Europa Clipper przeleciała obok Ziemi i grawitacja zmieniła jej kurs na Jowisza. Jak działa taki manewr i jak duża jest sonda.",
+   "shorts": {
+    "sh1": "Największa sonda NASA jest dłuższa niż boisko",
+    "sh2": "Sonda przeleciała obok Ziemi, by przyspieszyć",
+    "sh3": "NASA sfotografowała swoją sondę z Ziemi"
+   }
+  },
+  "de": {
+   "title": "Warum fliegt Europa Clipper vor Jupiter an der Erde vorbei?",
+   "hook": "Am 3.12.2026 flog Europa Clipper an der Erde vorbei und änderte per Schwerkraft ihren Kurs zum Jupiter. Wie das funktioniert und wie groß die Sonde ist.",
+   "shorts": {
+    "sh1": "Die größte Planetensonde der NASA ist länger als ein Basketballfeld",
+    "sh2": "Eine Sonde flog an der Erde vorbei, um schneller zu werden",
+    "sh3": "Die NASA fotografierte ihre Sonde vom Boden aus"
+   }
+  },
+  "fr": {
+   "title": "Pourquoi Europa Clipper passe-t-elle près de la Terre avant Jupiter ?",
+   "hook": "Le 3/12/2026, Europa Clipper a survolé la Terre et sa gravité a changé sa route vers Jupiter. Comment ça marche et quelle est la taille de la sonde.",
+   "shorts": {
+    "sh1": "La plus grande sonde planétaire de la NASA dépasse un terrain de basket",
+    "sh2": "Une sonde a frôlé la Terre pour accélérer",
+    "sh3": "La NASA a photographié sa sonde depuis le sol"
+   }
+  },
+  "es": {
+   "title": "¿Por qué Europa Clipper pasa junto a la Tierra antes de Júpiter?",
+   "hook": "El 3/12/2026 Europa Clipper pasó junto a la Tierra y su gravedad cambió su rumbo hacia Júpiter. Cómo funciona y qué tan grande es la sonda.",
+   "shorts": {
+    "sh1": "La mayor sonda planetaria de la NASA es más larga que una cancha",
+    "sh2": "Una sonda pasó junto a la Tierra para acelerar",
+    "sh3": "La NASA fotografió su sonda desde el suelo"
+   }
+  },
+  "pt": {
+   "title": "Por que a Europa Clipper passa pela Terra antes de Júpiter?",
+   "hook": "Em 3/12/2026 a Europa Clipper passou pela Terra e a gravidade mudou seu rumo para Júpiter. Como funciona e o tamanho da sonda.",
+   "shorts": {
+    "sh1": "A maior sonda planetária da NASA é mais longa que uma quadra",
+    "sh2": "Uma sonda passou pela Terra para acelerar",
+    "sh3": "A NASA fotografou sua sonda do chão"
+   }
+  },
+  "it": {
+   "title": "Perché Europa Clipper passa vicino alla Terra prima di Giove?",
+   "hook": "Il 3/12/2026 Europa Clipper è passata vicino alla Terra e la gravità ha cambiato la sua rotta verso Giove. Come funziona e quanto è grande la sonda.",
+   "shorts": {
+    "sh1": "La più grande sonda planetaria NASA è più lunga di un campo da basket",
+    "sh2": "Una sonda ha sfiorato la Terra per accelerare",
+    "sh3": "La NASA ha fotografato la sua sonda da terra"
+   }
+  },
+  "nl": {
+   "title": "Waarom vliegt Europa Clipper langs de aarde voor Jupiter?",
+   "hook": "Op 3-12-2026 vloog Europa Clipper langs de aarde en veranderde de zwaartekracht haar koers naar Jupiter. Hoe dat werkt en hoe groot de sonde is.",
+   "shorts": {
+    "sh1": "NASA's grootste planeetsonde is langer dan een basketbalveld",
+    "sh2": "Een sonde vloog langs de aarde om sneller te worden",
+    "sh3": "NASA fotografeerde haar sonde vanaf de grond"
+   }
+  },
+  "sv": {
+   "title": "Varför flyger Europa Clipper förbi jorden före Jupiter?",
+   "hook": "Den 3/12/2026 flög Europa Clipper förbi jorden och tyngdkraften ändrade kursen mot Jupiter. Hur det fungerar och hur stor sonden är.",
+   "shorts": {
+    "sh1": "NASA:s största planetsond är längre än en basketplan",
+    "sh2": "En sond flög förbi jorden för att få fart",
+    "sh3": "NASA fotograferade sin sond från marken"
+   }
+  },
+  "tr": {
+   "title": "Europa Clipper Jüpiter'den önce neden Dünya'nın yanından geçiyor?",
+   "hook": "3 Aralık 2026'da Europa Clipper Dünya'nın yanından geçti ve kütleçekim rotasını Jüpiter'e çevirdi. Nasıl işliyor ve sonda ne kadar büyük.",
+   "shorts": {
+    "sh1": "NASA'nın en büyük gezegen sondası basketbol sahasından uzun",
+    "sh2": "Bir sonda hızlanmak için Dünya'nın yanından geçti",
+    "sh3": "NASA kendi sondasını yerden fotoğrafladı"
+   }
+  },
+  "ru": {
+   "title": "Почему Europa Clipper летит мимо Земли перед Юпитером?",
+   "hook": "3.12.2026 Europa Clipper пролетел мимо Земли, и гравитация изменила его курс к Юпитеру. Как это работает и насколько велик зонд.",
+   "shorts": {
+    "sh1": "Крупнейший планетный зонд NASA длиннее баскетбольной площадки",
+    "sh2": "Зонд пролетел мимо Земли, чтобы разогнаться",
+    "sh3": "NASA сфотографировало свой зонд с земли"
+   }
+  },
+  "uk": {
+   "title": "Чому Europa Clipper летить повз Землю перед Юпітером?",
+   "hook": "3.12.2026 Europa Clipper пролетів повз Землю, і гравітація змінила його курс до Юпітера. Як це працює і наскільки великий зонд.",
+   "shorts": {
+    "sh1": "Найбільший планетний зонд NASA довший за баскетбольний майданчик",
+    "sh2": "Зонд пролетів повз Землю, щоб прискоритись",
+    "sh3": "NASA сфотографувало свій зонд із землі"
+   }
+  },
+  "ar": {
+   "title": "لماذا تمرّ يوروبا كليبر بالأرض قبل المشتري؟",
+   "hook": "في 3/12/2026 مرّت يوروبا كليبر بالأرض وغيّرت الجاذبية مسارها نحو المشتري. كيف يعمل ذلك وما حجم المسبار.",
+   "shorts": {
+    "sh1": "أكبر مسبار كوكبي لناسا أطول من ملعب كرة سلة",
+    "sh2": "مسبار مرّ بالأرض عمدًا ليتسارع",
+    "sh3": "ناسا صوّرت مسبارها من الأرض"
+   }
+  },
+  "hi": {
+   "title": "यूरोपा क्लिपर बृहस्पति से पहले पृथ्वी के पास से क्यों गुज़रा?",
+   "hook": "3/12/2026 को यूरोपा क्लिपर पृथ्वी के पास से गुज़रा और गुरुत्व ने उसका रास्ता बृहस्पति की ओर मोड़ दिया। यह कैसे काम करता है और यान कितना बड़ा है।",
+   "shorts": {
+    "sh1": "NASA का सबसे बड़ा ग्रह-यान बास्केटबॉल कोर्ट से लंबा है",
+    "sh2": "एक यान तेज़ होने के लिए पृथ्वी के पास से गुज़रा",
+    "sh3": "NASA ने अपने यान की तस्वीर ज़मीन से ली"
+   }
+  },
+  "id": {
+   "title": "Mengapa Europa Clipper melewati Bumi sebelum Jupiter?",
+   "hook": "Pada 3/12/2026 Europa Clipper melintasi Bumi dan gravitasi mengubah arahnya ke Jupiter. Cara kerjanya dan seberapa besar wahana ini.",
+   "shorts": {
+    "sh1": "Wahana planet terbesar NASA lebih panjang dari lapangan basket",
+    "sh2": "Wahana melintasi Bumi agar makin cepat",
+    "sh3": "NASA memotret wahananya dari darat"
+   }
+  },
+  "ja": {
+   "title": "なぜエウロパ・クリッパーは木星の前に地球をかすめたのか？",
+   "hook": "2026年12月3日、エウロパ・クリッパーは地球の重力で木星への進路を変えました。仕組みと探査機の大きさを解説します。",
+   "shorts": {
+    "sh1": "NASA最大の惑星探査機はバスケコートより長い",
+    "sh2": "探査機は加速のため地球をかすめた",
+    "sh3": "NASAは自分の探査機を地上から撮影した"
+   }
+  },
+  "ko": {
+   "title": "유로파 클리퍼는 왜 목성 전에 지구를 스쳐 갔을까?",
+   "hook": "2026년 12월 3일 유로파 클리퍼는 지구 중력으로 목성을 향한 경로를 바꿨습니다. 원리와 탐사선의 크기를 알아봅니다.",
+   "shorts": {
+    "sh1": "NASA 최대 행성 탐사선은 농구 코트보다 길다",
+    "sh2": "탐사선이 가속하려고 지구를 스쳐 갔다",
+    "sh3": "NASA가 지상에서 자기 탐사선을 촬영했다"
+   }
+  },
+  "vi": {
+   "title": "Vì sao Europa Clipper bay qua Trái Đất trước khi tới Sao Mộc?",
+   "hook": "Ngày 3/12/2026 Europa Clipper bay qua Trái Đất và lực hấp dẫn đổi hướng nó tới Sao Mộc. Cách nó hoạt động và kích thước tàu.",
+   "shorts": {
+    "sh1": "Tàu hành tinh lớn nhất của NASA dài hơn sân bóng rổ",
+    "sh2": "Con tàu bay qua Trái Đất để tăng tốc",
+    "sh3": "NASA chụp tàu của mình từ mặt đất"
+   }
+  },
+  "th": {
+   "title": "ทำไมยูโรปาคลิปเปอร์ต้องบินผ่านโลกก่อนไปดาวพฤหัส?",
+   "hook": "วันที่ 3/12/2026 ยูโรปาคลิปเปอร์บินผ่านโลก แรงโน้มถ่วงเปลี่ยนเส้นทางไปดาวพฤหัสบดี ทำงานอย่างไรและยานใหญ่แค่ไหน",
+   "shorts": {
+    "sh1": "ยานดาวเคราะห์ที่ใหญ่สุดของนาซายาวกว่าสนามบาส",
+    "sh2": "ยานบินผ่านโลกเพื่อเพิ่มความเร็ว",
+    "sh3": "นาซาถ่ายภาพยานของตัวเองจากพื้นดิน"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December third, twenty twenty-six, NASA's biggest planetary spacecraft flew past Earth on purpose. It was heading for Jupiter, not for us. Stay, and you will see how a flyby makes a spacecraft faster, and how big this machine really is.",
+   "queries": [
+    "Europa Clipper",
+    "Spacecraft Earth flyby",
+    "Jupiter",
+    "Europa moon"
+   ],
+   "vqueries": [
+    "earth from space",
+    "spacecraft"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Meet Europa Clipper",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Europa Clipper launched on October fourteenth, twenty twenty-four, on a Falcon Heavy rocket. Its target is Europa, an icy moon of Jupiter that may hide an ocean under its shell. NASA says it will fly past Europa dozens of times to ask whether the moon holds the ingredients for life. But Jupiter is far away. So why come back past Earth first?",
+   "queries": [
+    "Europa Clipper",
+    "Falcon Heavy launch",
+    "Europa moon",
+    "Jupiter"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "jupiter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The slingshot",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the trick, called a gravity assist. When a spacecraft passes close to a planet, it can borrow a little of that planet's motion. The planet barely notices, but the spacecraft changes direction and gains speed, without burning its precious fuel. NASA says the flyby was meant to change its trajectory and increase its speed. How much fuel would that save?",
+   "queries": [
+    "Gravity assist",
+    "Orbital mechanics",
+    "Earth",
+    "Spacecraft trajectory"
+   ],
+   "vqueries": [
+    "earth from space",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Why not fly straight",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Jupiter is far, and carrying all the energy as fuel would be heavy and expensive. So the mission borrows energy from planets. Europa Clipper flew by Mars first, in March twenty twenty-five, at a closest approach of about eight hundred and eighty-four kilometres. Then back to Earth in twenty twenty-six. The total cruise is about five and a half years. Is a longer path really better?",
+   "queries": [
+    "Mars flyby",
+    "Trajectory",
+    "Solar system map",
+    "Spacecraft"
+   ],
+   "vqueries": [
+    "mars",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like space missions, subscribe. A new fact video comes out every day. Now, how big is this thing?",
+   "queries": [
+    "Space"
+   ],
+   "vqueries": [
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "A giant",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Europa Clipper is the largest interplanetary spacecraft NASA has ever launched. It is about five metres tall, and its solar panels stretch about thirty point five metres across. That is longer than a basketball court. At launch it weighed about six thousand and sixty-five kilograms, and nearly half of that, two thousand seven hundred and fifty kilograms, was propellant. Why does it carry so much?",
+   "queries": [
+    "Europa Clipper",
+    "Basketball court",
+    "Solar panels spacecraft",
+    "Spacecraft size"
+   ],
+   "vqueries": [
+    "spacecraft",
+    "solar panel"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Own maths: the trip",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us do some arithmetic. The total trip to Jupiter is about two point nine billion kilometres. Spread across about five and a half years, that is an average of roughly sixty thousand kilometres an hour. A beam of light would cover the same distance in a bit under three hours. So the spacecraft is incredibly fast by our standards, and still slow compared with the Solar System's size.",
+   "queries": [
+    "Speed of light",
+    "Solar system map",
+    "Jupiter",
+    "Distance"
+   ],
+   "vqueries": [
+    "space",
+    "clock time lapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The price tag",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the money. NASA's cost estimate rose from about two billion dollars in twenty thirteen to four point two five billion by twenty twenty. Choosing a Falcon Heavy to launch it saved an estimated two billion dollars in launch costs. It also uses solar panels that make about six hundred watts at Jupiter distance, instead of a plutonium generator, because that was cheaper. That is roughly the power of one microwave oven. Is that enough to run a science lab?",
+   "queries": [
+    "Solar panel",
+    "Falcon Heavy",
+    "Money",
+    "Spacecraft"
+   ],
+   "vqueries": [
+    "solar panel",
+    "rocket launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Earth up close",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "During the flyby, the team used the spacecraft's instruments as a rehearsal. The thermal instrument E-THEMIS, built to study Europa's temperature, scanned Earth every eight hours as it approached. The final image shows temperature at about twenty-five kilometres per pixel. Why would you test an ice detector on the planet you know best?",
+   "queries": [
+    "Infrared Earth",
+    "E-THEMIS",
+    "Thermal imaging",
+    "Patagonia"
+   ],
+   "vqueries": [
+    "earth from space",
+    "thermal camera"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The crescent",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Afterward, the spacecraft turned around, and a star tracker, a camera normally used for navigation, took a two-second picture of crescent Earth. Each pixel covered about six hundred and twenty kilometres. It was a test of whether a navigation camera can also help science. Cheap tricks like that stretch a mission. But the best photo was taken from the ground. How?",
+   "queries": [
+    "Crescent Earth",
+    "Star tracker",
+    "Earth from space",
+    "Spacecraft camera"
+   ],
+   "vqueries": [
+    "earth from space",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Caught from the ground",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "About thirty-six hours after the flyby, the team pointed the two-hundred-inch Hale Telescope at Palomar Observatory in California toward the spacecraft. They stitched the pictures into an animation of the spacecraft streaking across the sky. It shows a machine the size of a basketball court, shrunk to a dot by distance. Why is this useful beyond being cool?",
+   "queries": [
+    "Hale Telescope",
+    "Palomar Observatory",
+    "Telescope dome",
+    "Night sky"
+   ],
+   "vqueries": [
+    "telescope",
+    "night sky timelapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The big payoff",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Because it checks the spacecraft's path. Every flyby must be precise. Arrive at Jupiter in April twenty thirty with the wrong trajectory, and you waste years. NASA then plans forty-nine close passes of Europa, at altitudes from twenty-five kilometres to twenty-seven hundred. The first science flyby is expected in March twenty thirty-one. That is a long wait. What is it looking for?",
+   "queries": [
+    "Jupiter",
+    "Europa Clipper",
+    "Europa moon",
+    "Trajectory"
+   ],
+   "vqueries": [
+    "jupiter",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Arriving at Jupiter",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Arriving is its own challenge. The plan is to fly past Jupiter's moon Ganymede, then fire the main engine to slow down and be captured into orbit around Jupiter in April twenty thirty. A mistake there would be extremely costly. So every earlier flyby, including this one, matters. Which is why the team was watching so carefully.",
+   "queries": [
+    "Ganymede moon",
+    "Jupiter",
+    "Orbit insertion",
+    "Spacecraft engine"
+   ],
+   "vqueries": [
+    "jupiter",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What it will look for",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The mission follows three ideas: liquid water, chemistry, and energy. A radar called REASON is designed to look through the ice shell, down to the ice-ocean boundary, up to thirty kilometres. E-THEMIS will look for warmer ice, which could mark places where water lies near the surface, or has erupted onto it. Does Europa really have an ocean?",
+   "queries": [
+    "Europa moon ice shell",
+    "Europa surface",
+    "Subsurface ocean",
+    "Radar"
+   ],
+   "vqueries": [
+    "ice",
+    "jupiter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "The honest answer",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The honest answer is that evidence points toward a subsurface ocean, but this mission is meant to test that. Clipper is not a life detector. It cannot land, and it will not prove life. It will tell us whether Europa has the conditions that could support life. That is a smaller claim than the headlines, but a much more useful one.",
+   "queries": [
+    "Europa moon",
+    "Ocean",
+    "Ice",
+    "Question mark"
+   ],
+   "vqueries": [
+    "ocean waves",
+    "ice"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So the flyby was a slingshot, a rehearsal and a health check, all at once. Europa Clipper left Earth behind on its way to Jupiter, with about three more years to go. If you want to know what else we found on the edge of the Solar System, watch this next.",
+   "queries": [
+    "Europa Clipper",
+    "Jupiter",
+    "Earth",
+    "Spacecraft"
+   ],
+   "vqueries": [
+    "space",
+    "jupiter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "NASA's Biggest Planet Probe Is Wider Than a Court",
+   "text": "NASA's Europa Clipper is longer than a basketball court. Its solar panels span about thirty point five metres. It is the largest interplanetary spacecraft NASA has launched. And it is heading to a moon of Jupiter to ask whether it holds the ingredients for life. NASA's Europa Clipper is longer than a basketball court.",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Europa Clipper's solar panels span about 30.5 metres.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#europa"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Spacecraft Flew Past Earth to Go Faster",
+   "text": "A spacecraft flew past Earth on purpose to go faster. On December third, twenty twenty-six, Europa Clipper used our planet's gravity to change its path on the way to Jupiter. Its whole trip is about two point nine billion kilometres. It arrives in April twenty thirty. A spacecraft flew past Earth on purpose to go faster.",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Deep_Haze.mp3",
+   "desc_line": "Europa Clipper used Earth's gravity on December 3, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#jupiter",
+    "#gravity"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "NASA Photographed Its Own Spacecraft From the Ground",
+   "text": "NASA photographed its own spacecraft from the ground. About thirty-six hours after Europa Clipper flew past Earth, the two-hundred-inch Hale Telescope in California caught it streaking across the sky. The pictures became an animation. Its next stop is Jupiter, in April twenty thirty. NASA photographed its own spacecraft from the ground.",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "The Hale Telescope tracked Europa Clipper 36 hours after its Earth flyby.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#telescope",
+    "#nasa"
+   ]
+  }
+ ],
+ "status": "ready"
+}
