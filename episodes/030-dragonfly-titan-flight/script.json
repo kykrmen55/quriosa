@@ -1,0 +1,720 @@
+{
+ "news": true,
+ "why": "Topical (NASA Science, Dec 18 2026: Dragonfly gets its DraGNS element-mapping instrument). Space probe subject = Quriosa top performer; how-it-works format, punch style.",
+ "title": "How Will NASA's Dragonfly Fly on Titan?",
+ "title_options": [
+  "How Will NASA's Dragonfly Fly on Titan?",
+  "NASA Is Building a Drone to Fly on Another Moon",
+  "Why Can a Drone Fly on Saturn's Moon Titan?"
+ ],
+ "topic": "NASA Dragonfly rotorcraft for Titan, launch July 2028, arrival late 2034, DraGNS spectrometer integrated Nov 2026, why flight is easy on Titan",
+ "category": "space",
+ "publish": {
+  "description_hook": "NASA is building a car-sized drone to fly on Saturn's moon Titan, and this December it gained an instrument that reads the ground element by element. Here is why flying on Titan is easier than on Earth.",
+  "tags": [
+   "dragonfly",
+   "titan",
+   "nasa",
+   "saturn moon",
+   "space probe",
+   "rotorcraft",
+   "drone on titan",
+   "space news"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   },
+   {
+    "label": "Planets book",
+    "q": "solar system book"
+   }
+  ]
+ },
+ "format": "how-it-works",
+ "style": "punch",
+ "grade": "space",
+ "outro_text": "A DRONE FOR ANOTHER WORLD",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../023-imap-solar-edge/thumbnail.png",
+   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
+   "video_id": "CFpXSGE-4lI"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "A DRONE ON TITAN",
+  "highlight": "TITAN",
+  "badge": "2034",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+  "https://science.nasa.gov/mission/dragonfly/",
+  "https://en.wikipedia.org/wiki/Titan_(moon)",
+  "https://en.wikipedia.org/wiki/Dragonfly_(Titan_space_probe)"
+ ],
+ "id": "030-dragonfly-titan-flight",
+ "loc": {
+  "cs": {
+   "title": "Jak bude létat dron NASA Dragonfly na Titanu?",
+   "hook": "NASA staví osmirotorový dron pro Saturnův měsíc Titan. Letos dostal přístroj, který čte prvky v půdě. Proč se na Titanu létá snáz než na Zemi.",
+   "shorts": {
+    "sh1": "NASA pošle dron k měsíci Saturnu",
+    "sh2": "Na Titanu se létá 40× snáz než na Zemi",
+    "sh3": "Dron musí vzít vlastní neutrony"
+   }
+  },
+  "sk": {
+   "title": "Ako bude lietať dron NASA Dragonfly na Titane?",
+   "hook": "NASA stavia osemrotorový dron pre Saturnov mesiac Titan. Tento rok dostal prístroj, ktorý číta prvky v pôde. Prečo sa na Titane lieta ľahšie ako na Zemi.",
+   "shorts": {
+    "sh1": "NASA pošle dron k mesiacu Saturnu",
+    "sh2": "Na Titane sa lieta 40× ľahšie ako na Zemi",
+    "sh3": "Dron musí vziať vlastné neutróny"
+   }
+  },
+  "pl": {
+   "title": "Jak poleci dron NASA Dragonfly na Tytanie?",
+   "hook": "NASA buduje ośmiowirnikowy dron dla księżyca Saturna, Tytana. W tym roku dostał instrument czytający pierwiastki w gruncie. Dlaczego na Tytanie lata się łatwiej niż na Ziemi.",
+   "shorts": {
+    "sh1": "NASA wyśle drona na księżyc Saturna",
+    "sh2": "Na Tytanie lata się 40 razy łatwiej",
+    "sh3": "Dron musi zabrać własne neutrony"
+   }
+  },
+  "de": {
+   "title": "Wie fliegt NASAs Dragonfly auf dem Titan?",
+   "hook": "Die NASA baut eine Drohne mit acht Rotoren für den Saturnmond Titan. Dieses Jahr bekam sie ein Instrument, das Elemente im Boden liest. Warum Fliegen auf dem Titan leichter ist als auf der Erde.",
+   "shorts": {
+    "sh1": "Die NASA schickt eine Drohne zu einem Saturnmond",
+    "sh2": "Auf dem Titan fliegt man 40-mal leichter",
+    "sh3": "Die Drohne muss eigene Neutronen mitbringen"
+   }
+  },
+  "fr": {
+   "title": "Comment le drone Dragonfly de la NASA volera-t-il sur Titan ?",
+   "hook": "La NASA construit un drone à huit rotors pour Titan, lune de Saturne. Il vient de recevoir un instrument qui lit les éléments du sol. Pourquoi voler sur Titan est plus facile que sur Terre.",
+   "shorts": {
+    "sh1": "La NASA envoie un drone vers une lune de Saturne",
+    "sh2": "Voler sur Titan est 40 fois plus facile",
+    "sh3": "Ce drone doit apporter ses propres neutrons"
+   }
+  },
+  "es": {
+   "title": "¿Cómo volará el dron Dragonfly de la NASA en Titán?",
+   "hook": "La NASA construye un dron de ocho rotores para Titán, luna de Saturno. Este año recibió un instrumento que lee los elementos del suelo. Por qué volar en Titán es más fácil que en la Tierra.",
+   "shorts": {
+    "sh1": "La NASA enviará un dron a una luna de Saturno",
+    "sh2": "Volar en Titán es 40 veces más fácil",
+    "sh3": "El dron debe llevar sus propios neutrones"
+   }
+  },
+  "pt": {
+   "title": "Como o drone Dragonfly da NASA vai voar em Titã?",
+   "hook": "A NASA constrói um drone de oito rotores para Titã, lua de Saturno. Este ano ele ganhou um instrumento que lê os elementos do solo. Por que voar em Titã é mais fácil que na Terra.",
+   "shorts": {
+    "sh1": "A NASA vai enviar um drone a uma lua de Saturno",
+    "sh2": "Voar em Titã é 40 vezes mais fácil",
+    "sh3": "O drone precisa levar seus próprios nêutrons"
+   }
+  },
+  "it": {
+   "title": "Come volerà il drone Dragonfly della NASA su Titano?",
+   "hook": "La NASA costruisce un drone a otto rotori per Titano, luna di Saturno. Quest'anno ha ricevuto uno strumento che legge gli elementi del suolo. Perché volare su Titano è più facile che sulla Terra.",
+   "shorts": {
+    "sh1": "La NASA manda un drone su una luna di Saturno",
+    "sh2": "Su Titano volare è 40 volte più facile",
+    "sh3": "Il drone deve portare i suoi neutroni"
+   }
+  },
+  "nl": {
+   "title": "Hoe vliegt NASA's Dragonfly op Titan?",
+   "hook": "NASA bouwt een drone met acht rotors voor Saturnusmaan Titan. Dit jaar kreeg hij een instrument dat elementen in de bodem leest. Waarom vliegen op Titan makkelijker is dan op aarde.",
+   "shorts": {
+    "sh1": "NASA stuurt een drone naar een maan van Saturnus",
+    "sh2": "Vliegen is op Titan 40 keer makkelijker",
+    "sh3": "De drone moet eigen neutronen meenemen"
+   }
+  },
+  "sv": {
+   "title": "Hur ska NASA:s Dragonfly flyga på Titan?",
+   "hook": "NASA bygger en drönare med åtta rotorer till Saturnus måne Titan. I år fick den ett instrument som läser grundämnen i marken. Varför det är lättare att flyga på Titan än på jorden.",
+   "shorts": {
+    "sh1": "NASA skickar en drönare till en måne vid Saturnus",
+    "sh2": "Det är 40 gånger lättare att flyga på Titan",
+    "sh3": "Drönaren måste ta med egna neutroner"
+   }
+  },
+  "tr": {
+   "title": "NASA'nın Dragonfly dronu Titan'da nasıl uçacak?",
+   "hook": "NASA, Satürn'ün uydusu Titan için sekiz pervaneli bir dron yapıyor. Bu yıl topraktaki elementleri okuyan bir cihaz aldı. Titan'da uçmak neden Dünya'dan kolay?",
+   "shorts": {
+    "sh1": "NASA Satürn'ün uydusuna dron gönderiyor",
+    "sh2": "Titan'da uçmak 40 kat daha kolay",
+    "sh3": "Dron kendi nötronlarını getirmek zorunda"
+   }
+  },
+  "ru": {
+   "title": "Как дрон NASA Dragonfly будет летать на Титане?",
+   "hook": "NASA строит дрон с восемью винтами для спутника Сатурна Титана. В этом году он получил прибор, читающий элементы в грунте. Почему на Титане летать легче, чем на Земле.",
+   "shorts": {
+    "sh1": "NASA отправит дрон к спутнику Сатурна",
+    "sh2": "На Титане летать в 40 раз легче",
+    "sh3": "Дрон должен везти свои нейтроны"
+   }
+  },
+  "uk": {
+   "title": "Як дрон NASA Dragonfly літатиме на Титані?",
+   "hook": "NASA будує дрон з вісьмома гвинтами для супутника Сатурна Титана. Цього року він отримав прилад, що читає елементи у ґрунті. Чому на Титані літати легше, ніж на Землі.",
+   "shorts": {
+    "sh1": "NASA відправить дрон до супутника Сатурна",
+    "sh2": "На Титані літати у 40 разів легше",
+    "sh3": "Дрон мусить везти власні нейтрони"
+   }
+  },
+  "ar": {
+   "title": "كيف ستحلّق طائرة ناسا دراجونفلاي على تيتان؟",
+   "hook": "تبني ناسا طائرة مسيّرة بثمانية دوّارات لتيتان، قمر زحل. حصلت هذا العام على جهاز يقرأ عناصر التربة. لماذا الطيران على تيتان أسهل منه على الأرض.",
+   "shorts": {
+    "sh1": "ناسا سترسل طائرة مسيّرة إلى قمر زحل",
+    "sh2": "الطيران على تيتان أسهل بأربعين مرة",
+    "sh3": "الطائرة يجب أن تحمل نيوتروناتها بنفسها"
+   }
+  },
+  "hi": {
+   "title": "NASA का ड्रैगनफ्लाई ड्रोन टाइटन पर कैसे उड़ेगा?",
+   "hook": "NASA शनि के चंद्रमा टाइटन के लिए आठ रोटर वाला ड्रोन बना रही है। इस साल उसमें मिट्टी के तत्व पढ़ने वाला यंत्र लगा। टाइटन पर उड़ना धरती से आसान क्यों है।",
+   "shorts": {
+    "sh1": "NASA शनि के चंद्रमा पर ड्रोन भेजेगी",
+    "sh2": "टाइटन पर उड़ना 40 गुना आसान है",
+    "sh3": "ड्रोन को अपने न्यूट्रॉन खुद ले जाने होंगे"
+   }
+  },
+  "id": {
+   "title": "Bagaimana drone NASA Dragonfly terbang di Titan?",
+   "hook": "NASA membangun drone berotor delapan untuk Titan, bulan Saturnus. Tahun ini ia mendapat alat pembaca unsur tanah. Mengapa terbang di Titan lebih mudah daripada di Bumi.",
+   "shorts": {
+    "sh1": "NASA akan kirim drone ke bulan Saturnus",
+    "sh2": "Terbang di Titan 40 kali lebih mudah",
+    "sh3": "Drone harus membawa neutronnya sendiri"
+   }
+  },
+  "ja": {
+   "title": "NASAのドローン「ドラゴンフライ」はタイタンでどう飛ぶ？",
+   "hook": "NASAは土星の衛星タイタン用に8ローターのドローンを開発中。今年、地面の元素を読む装置が加わりました。タイタンで飛ぶほうが地球より簡単な理由。",
+   "shorts": {
+    "sh1": "NASAが土星の衛星へドローンを送る",
+    "sh2": "タイタンでは飛ぶのが40倍ラク",
+    "sh3": "ドローンは自前の中性子を持っていく"
+   }
+  },
+  "ko": {
+   "title": "NASA 드래곤플라이는 타이탄에서 어떻게 날까?",
+   "hook": "NASA가 토성의 위성 타이탄을 위해 8개 로터 드론을 만들고 있습니다. 올해 땅의 원소를 읽는 장비가 장착됐습니다. 타이탄에서 나는 것이 지구보다 쉬운 이유.",
+   "shorts": {
+    "sh1": "NASA가 토성 위성에 드론을 보낸다",
+    "sh2": "타이탄에서는 나는 게 40배 쉽다",
+    "sh3": "드론은 자기 중성자를 직접 가져가야 한다"
+   }
+  },
+  "vi": {
+   "title": "Drone Dragonfly của NASA sẽ bay trên Titan thế nào?",
+   "hook": "NASA đang chế tạo drone tám cánh quạt cho Titan, mặt trăng của Sao Thổ. Năm nay nó nhận thiết bị đọc nguyên tố trong đất. Vì sao bay trên Titan dễ hơn trên Trái Đất.",
+   "shorts": {
+    "sh1": "NASA sẽ gửi drone tới mặt trăng Sao Thổ",
+    "sh2": "Bay trên Titan dễ gấp 40 lần",
+    "sh3": "Drone phải tự mang theo neutron"
+   }
+  },
+  "th": {
+   "title": "โดรน Dragonfly ของนาซาจะบินบนไททันได้อย่างไร?",
+   "hook": "นาซากำลังสร้างโดรนแปดใบพัดไปยังไททัน ดวงจันทร์ของดาวเสาร์ ปีนี้ได้เครื่องมืออ่านธาตุในพื้นดิน ทำไมการบินบนไททันง่ายกว่าบนโลก",
+   "shorts": {
+    "sh1": "นาซาจะส่งโดรนไปดวงจันทร์ดาวเสาร์",
+    "sh2": "บินบนไททันง่ายกว่าบนโลก 40 เท่า",
+    "sh3": "โดรนต้องนำนิวตรอนของตัวเองไป"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "NASA is building a drone with eight rotors to fly over a moon of Saturn. It will launch in twenty twenty-eight and land in twenty thirty-four. Stay and you will learn why flying there is easier than on Earth, and how it will read the ground element by element.",
+   "queries": [
+    "Dragonfly rotorcraft",
+    "Titan moon",
+    "Saturn",
+    "Drone"
+   ],
+   "vqueries": [
+    "saturn",
+    "drone flying"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Meet Titan",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Titan is Saturn's biggest moon, about five thousand one hundred and fifty kilometres wide, roughly fifty percent bigger than our Moon. It is the only moon in the solar system with a thick atmosphere. It has lakes and seas, but made of liquid methane and ethane, with a surface temperature around minus one hundred and seventy-nine degrees Celsius. Would you want to fly there?",
+   "queries": [
+    "Titan moon",
+    "Saturn",
+    "Kraken Mare",
+    "Cassini"
+   ],
+   "vqueries": [
+    "saturn",
+    "space planet"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The idea",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "NASA picked the idea in twenty nineteen as its fourth New Frontiers mission. It is called Dragonfly. Instead of a wheeled rover creeping along, it is a rotorcraft, a flying lab that can hop between very different places. NASA says this is a first-of-its-kind rotorcraft to explore another world. But how does a drone fly somewhere so strange?",
+   "queries": [
+    "Dragonfly rotorcraft",
+    "Titan",
+    "NASA",
+    "Rotorcraft"
+   ],
+   "vqueries": [
+    "drone flying",
+    "helicopter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The trick",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the trick. Titan's gravity is only about fourteen percent of Earth's. And its atmosphere is thick: the surface pressure is about one point four five times ours, and the air is about four times denser. Thin gravity plus thick air makes flying far easier. The power needed to lift something is about forty times lower than on Earth. Titan may be the best place to fly in the solar system.",
+   "queries": [
+    "Atmosphere of Titan",
+    "Titan atmosphere haze",
+    "Gravity",
+    "Earth atmosphere"
+   ],
+   "vqueries": [
+    "clouds sky",
+    "drone flying"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Not like Mars",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Compare that with Mars. Its air is so thin that a helicopter there has to spin its blades extremely fast just to stay up, and even a tiny one struggles. Titan flips the problem around. The air is dense, so the blades bite, and gravity is gentle. The hard parts on Titan are different: the cold, the haze, and being so far from Earth that every command takes more than an hour to arrive. So what does the machine itself look like?",
+   "queries": [
+    "Mars helicopter Ingenuity",
+    "Mars surface",
+    "Helicopter",
+    "Rotor blade"
+   ],
+   "vqueries": [
+    "mars",
+    "helicopter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If space missions are your thing, subscribe. New fact videos come out every day. Now, what this machine looks like.",
+   "queries": [
+    "Space"
+   ],
+   "vqueries": [
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s07",
+   "chapter": "The machine",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Dragonfly has eight rotors, each about one point three five metres across. It lands with a mass of about eight hundred and seventy-five kilograms, and the body is nearly four metres long. If one motor fails, the others can still fly it. It cruises at about thirty-six kilometres an hour, and can climb as high as four kilometres. Where does the power come from, so far from the Sun?",
+   "queries": [
+    "Dragonfly rotorcraft",
+    "Octocopter",
+    "Drone",
+    "Rotor"
+   ],
+   "vqueries": [
+    "drone flying",
+    "helicopter"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The power",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Sunlight on Titan is weak and the atmosphere is hazy, so solar panels would not do much. Dragonfly uses a nuclear battery called an MMRTG, which makes electricity from the heat of decaying radioactive material. It recharges a lithium-ion battery during the long Titan night. That battery gives the flights power, then the craft rests and charges. How often can it fly?",
+   "queries": [
+    "Radioisotope thermoelectric generator",
+    "Battery",
+    "Nuclear power",
+    "Titan"
+   ],
+   "vqueries": [
+    "laboratory",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Own maths: the flight log",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "NASA says about one flight every one to two Titan days, and a Titan day lasts about sixteen Earth days. Dragonfly is planned to cover about one hundred and fifteen kilometres over twenty to thirty sites. At thirty-six kilometres an hour, that is roughly three hours of actual flying, spread across more than three years. That is a very patient drone.",
+   "queries": [
+    "Calendar",
+    "Clock",
+    "Map",
+    "Titan"
+   ],
+   "vqueries": [
+    "clock time lapse",
+    "map"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The new instrument",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In late November twenty twenty-six, NASA integrated a new instrument at Johns Hopkins Applied Physics Laboratory, called DraGNS, the Dragonfly Gamma-ray and Neutron Spectrometer. It reads the elements in the ground each time the drone lands. One sensor sits on a landing skid, in the open air of Titan. The other sits inside, in the warm. How can a gamma-ray detector work at minus one hundred and seventy-nine degrees?",
+   "queries": [
+    "Spectrometer",
+    "Gamma ray",
+    "Johns Hopkins Applied Physics Laboratory",
+    "Cleanroom"
+   ],
+   "vqueries": [
+    "laboratory",
+    "cleanroom"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Run_Amok.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "The cold helps",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The detector uses ultra-pure germanium, and it normally needs heavy cooling. On Titan, the cold air does the cooling by convection, so no cooling machine is needed. That saves size, weight and power. A problem on Earth becomes a bonus on Titan. Then there is another problem: where do the signals come from?",
+   "queries": [
+    "Germanium",
+    "Detector",
+    "Titan",
+    "Cold"
+   ],
+   "vqueries": [
+    "ice",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Run_Amok.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Bring your own neutrons",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On other worlds, cosmic rays hit the ground and make gamma rays for instruments to read. But Titan's thick atmosphere blocks most of those rays. So Dragonfly carries its own neutron source, a shielded americium-beryllium unit called FIRE, which NASA plans to install in spring twenty twenty-seven. One scientist put it simply: we have to bring our own neutrons.",
+   "queries": [
+    "Neutron",
+    "Americium",
+    "Atom",
+    "Radiation"
+   ],
+   "vqueries": [
+    "laboratory",
+    "atom"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Run_Amok.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What it is looking for",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What for? DraGNS shows the elements of the surface and even the depth of a buried layer of water ice. That helps pick where to run deeper chemistry tests. The big goals are to assess whether Titan could be habitable, how far prebiotic chemistry has gone, and whether there are signs of water-based or hydrocarbon-based life. Is that realistic?",
+   "queries": [
+    "Water ice",
+    "Titan surface",
+    "Huygens probe",
+    "Dunes"
+   ],
+   "vqueries": [
+    "ice",
+    "desert dunes"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Where it lands",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The plan is to land in a region of sand dunes called Ahmakiq Undae, southwest of a large impact crater named Selk. From there the drone hops on to new sites. NASA lists both the dunes and Selk Crater as geologically interesting places to visit. Each hop is a few miles. After each landing it measures, then flies on. Is that really enough to read a whole moon?",
+   "queries": [
+    "Sand dunes",
+    "Impact crater",
+    "Titan surface",
+    "Selk crater"
+   ],
+   "vqueries": [
+    "desert dunes",
+    "crater"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "A weight check",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a fun scale check. On Titan, gravity is about zero point one four of Earth's. A person who weighs seventy kilograms here would weigh about ten kilograms there. So you could, in theory, jump high, but you would also be freezing in a thick orange haze, breathing nothing useful. The drone has it easier than you do.",
+   "queries": [
+    "Astronaut jump",
+    "Titan surface",
+    "Gravity",
+    "Human"
+   ],
+   "vqueries": [
+    "astronaut",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So the plan is this. Launch in July twenty twenty-eight. Arrive in late twenty thirty-four, after about six years of travel. Then spend about three years hopping across dunes and craters on a moon where flying is easy and everything else is hard. The first drone to visit another world may find chemistry that tells us how life gets started. If you want more like this, watch this next.",
+   "queries": [
+    "Dragonfly rotorcraft",
+    "Titan",
+    "Saturn",
+    "Dunes"
+   ],
+   "vqueries": [
+    "saturn",
+    "drone flying"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "NASA Is Sending a Drone to Saturn's Moon",
+   "text": "NASA is sending a drone to a moon of Saturn. It is called Dragonfly, it has eight rotors, and it will launch in twenty twenty-eight. It will reach Titan in late twenty thirty-four. Titan's air is thick and its gravity is weak, so flying there is far easier than on Earth. NASA is sending a drone to a moon of Saturn, and the flights will take years.",
+   "source_segs": [
+    "s04",
+    "s06"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "NASA's Dragonfly drone will launch in 2028 and fly on Saturn's moon Titan.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#titan"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Flying Is 40 Times Easier on Titan",
+   "text": "Flying is about forty times easier on Titan than on Earth. Titan's gravity is only fourteen percent of ours, and its air is about four times denser. That means a drone needs far less power to lift off. It is why NASA is building Dragonfly, a drone that will hop across Saturn's biggest moon. Flying is about forty times easier on Titan.",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "Low gravity plus thick air makes flying on Titan far easier than on Earth.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#titan",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Dragonfly Has to Bring Its Own Neutrons",
+   "text": "A NASA drone has to bring its own neutrons. On most worlds, cosmic rays hit the ground and make gamma rays that instruments can read. But Titan's thick air blocks them. So Dragonfly carries its own neutron source to read the ground element by element. It even measures buried water ice. A NASA drone has to bring its own neutrons.",
+   "source_segs": [
+    "s09",
+    "s11"
+   ],
+   "music": "Run_Amok.mp3",
+   "desc_line": "Dragonfly carries its own neutron source because Titan's air blocks cosmic rays.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#dragonfly"
+   ]
+  }
+ ],
+ "status": "ready"
+}
