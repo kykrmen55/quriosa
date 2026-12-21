@@ -39,14 +39,14 @@
  "outro_text": "THE FIRST LIGHT MAY BE FOUND",
  "next_videos": [
   {
-   "thumb": "../022-roman-first-images/thumbnail.png",
-   "title": "This New Telescope Did a Month of Work in 9 Hours",
-   "video_id": "_HA-qfzXy4s"
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
   },
   {
-   "thumb": "../023-imap-solar-edge/thumbnail.png",
-   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
-   "video_id": "CFpXSGE-4lI"
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
   }
  ],
  "thumbnail": {
@@ -273,7 +273,10 @@
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s02",
@@ -292,7 +295,18 @@
     "galaxy space",
     "night sky timelapse"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
    "sfx": [
     [
      "whoosh",
@@ -318,14 +332,23 @@
     "telescope",
     "stars night sky"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s04",
@@ -392,7 +415,13 @@
    "vqueries": [
     "space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -400,7 +429,11 @@
     ]
    ],
    "music": "Deep_Haze.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s07",
@@ -452,7 +485,13 @@
      "end"
     ]
    ],
-   "music": "Deep_Haze.mp3"
+   "music": "Deep_Haze.mp3",
+   "bad_v": [
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s09",
@@ -471,14 +510,23 @@
     "black hole",
     "nebula"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    5,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s10",
@@ -497,7 +545,11 @@
     "sun",
     "stars night sky"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    4,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
@@ -523,7 +575,16 @@
     "sun",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
@@ -549,14 +610,26 @@
     "star cluster",
     "nebula"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    9,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    2
+   ]
   },
   {
    "id": "s13",
@@ -575,7 +648,12 @@
     "sun",
     "time lapse clouds"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -601,14 +679,21 @@
     "supernova",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    1
+   ]
   },
   {
    "id": "s15",
@@ -627,14 +712,27 @@
     "laboratory",
     "telescope"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "s16",
@@ -653,7 +751,17 @@
     "stars night sky",
     "galaxy space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    4,
+    5,
+    6,
+    8,
+    9,
+    13,
+    15,
+    16
+   ],
    "sfx": [
     [
      "whoosh",
@@ -715,5 +823,5 @@
    ]
   }
  ],
- "status": "ready"
+ "status": "uploaded"
 }

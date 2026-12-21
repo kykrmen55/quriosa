@@ -1,18 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **ne 20. 12. 16:00** – Does Honey Really Never Spoil? 5 Myths Tested
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **po 21. 12. 19:00** – The Fastest Animal on Earth Is Not the Cheetah
+Připravených scénářů ve frontě: **9**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| ne 13. 12. 13:00 | Short | The Deepest Hole Ever Dug Is Nine Inches Wide | https://youtu.be/oSbJQUe5ifs |
-| ne 13. 12. 16:00 | Short | The Rock at the Bottom Was Far Hotter Than Expected | https://youtu.be/HKBsIh9hTio |
-| ne 13. 12. 18:00 | Short | They Found Tiny Fossils Six Kilometers Underground | https://youtu.be/hPBcMT5wR1c |
-| ne 13. 12. 19:00 | Video | Let's Go Down the Deepest Hole Humans Ever Dug | https://youtu.be/4dyZY5njCy4 |
-| ne 13. 12. 21:00 | Short | Sponge Divers Found a 2,000-Year-Old Machine | https://youtu.be/u5NeCjJtCXI |
-| po 14. 12. 00:00 | Short | This Ancient Machine Predicted Eclipses | https://youtu.be/wfiGfz6rBB4 |
-| po 14. 12. 01:00 | Video | The 2,000-Year-Old Computer Found in a Shipwreck | https://youtu.be/NwTzPIkgpR4 |
-| po 14. 12. 04:00 | Short | Nothing This Complex Appeared for 1,000 Years | https://youtu.be/4rUG_OwKAmQ |
 | po 14. 12. 14:00 | Short | A Planet Just Vanished | https://youtu.be/WRV6w9cR4K8 |
 | po 14. 12. 16:00 | Short | Sixty Stars Every Second | https://youtu.be/peO1AXWcuT4 |
 | po 14. 12. 17:00 | Video | 6 Space Stories This Week That Sound Made Up | https://youtu.be/DjWhh2xefwI |
@@ -73,3 +65,7 @@ Připravených scénářů ve frontě: **3**
 | po 21. 12. 16:00 | Short | The Sailfish Record Is Probably a Myth | https://youtu.be/Xkv3dnsO4Ns |
 | po 21. 12. 18:00 | Short | A Punch Faster Than Your Blink | https://youtu.be/lQsQSA5pVFo |
 | po 21. 12. 19:00 | Video | The Fastest Animal on Earth Is Not the Cheetah | https://youtu.be/6WsWK7vUfUQ |
+| út 22. 12. 14:00 | Short | Webb May Have Found the First Stars | https://youtu.be/qrYfKdfMQnw |
+| út 22. 12. 16:00 | Short | One of These Stars Would Burn You Instantly | https://youtu.be/uRHtN3ZAGiE |
+| út 22. 12. 17:00 | Video | Did Webb Just Find the First Stars Ever Born? | https://youtu.be/1pvTy4K1h7g |
+| út 22. 12. 19:00 | Short | The First Stars Lived Only Millions of Years | https://youtu.be/M62JLKHp9aU |
