@@ -1,11 +1,11 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "days": 28,
  "channel": {
-  "viewCount": "14130",
+  "viewCount": "14759",
   "subscriberCount": "14",
   "hiddenSubscriberCount": false,
-  "videoCount": "80"
+  "videoCount": "88"
  },
  "videos": [
   {
@@ -21,7 +21,7 @@
    "privacy": "public",
    "published": "2026-12-13T20:00:39Z",
    "duration": "PT22S",
-   "total_views": 1494
+   "total_views": 1497
   },
   {
    "video": "_srqfGJs84I",
@@ -156,7 +156,7 @@
    "privacy": "public",
    "published": "2026-12-10T13:00:32Z",
    "duration": "PT23S",
-   "total_views": 621
+   "total_views": 622
   },
   {
    "video": "nOXJtdRh2M0",
@@ -171,7 +171,7 @@
    "privacy": "public",
    "published": "2026-12-17T20:00:34Z",
    "duration": "PT28S",
-   "total_views": 607
+   "total_views": 604
   },
   {
    "video": "hPBcMT5wR1c",
@@ -217,6 +217,21 @@
    "published": "2026-12-11T02:00:21Z",
    "duration": "PT27S",
    "total_views": 319
+  },
+  {
+   "video": "ykVaRB1eTlY",
+   "views": 305,
+   "estimatedMinutesWatched": 57,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 62.71,
+   "subscribersGained": 0,
+   "likes": 3,
+   "shares": 0,
+   "title": "Why Does an F-15 Fly Next to It? #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T00:00:21Z",
+   "duration": "PT29S",
+   "total_views": 363
   },
   {
    "video": "yLuLpzOtohc",
@@ -324,6 +339,21 @@
    "total_views": 74
   },
   {
+   "video": "7qMNGtBVKEY",
+   "views": 70,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 32.78,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Ninety Percent Is Still Buried #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T03:00:05Z",
+   "duration": "PT25S",
+   "total_views": 67
+  },
+  {
    "video": "VV1emOmbd3k",
    "views": 66,
    "estimatedMinutesWatched": 5,
@@ -337,21 +367,6 @@
    "published": "2026-12-15T02:00:19Z",
    "duration": "PT26S",
    "total_views": 66
-  },
-  {
-   "video": "7qMNGtBVKEY",
-   "views": 64,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 32.78,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Ninety Percent Is Still Buried #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T03:00:05Z",
-   "duration": "PT25S",
-   "total_views": 67
   },
   {
    "video": "HKBsIh9hTio",
@@ -384,6 +399,21 @@
    "total_views": 56
   },
   {
+   "video": "-Hs-pAsPaWI",
+   "views": 55,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 37.2,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Carved Predators, Eaten Gazelle #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T23:00:38Z",
+   "duration": "PT28S",
+   "total_views": 55
+  },
+  {
    "video": "uc1dMM-OJ6o",
    "views": 55,
    "estimatedMinutesWatched": 4,
@@ -396,22 +426,7 @@
    "privacy": "public",
    "published": "2026-12-17T02:00:19Z",
    "duration": "PT25S",
-   "total_views": 55
-  },
-  {
-   "video": "-Hs-pAsPaWI",
-   "views": 54,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 37.2,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Carved Predators, Eaten Gazelle #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T23:00:38Z",
-   "duration": "PT28S",
-   "total_views": 53
+   "total_views": 56
   },
   {
    "video": "F0keFryf1zo",
@@ -444,6 +459,21 @@
    "total_views": 31
   },
   {
+   "video": "aGqh2p_zYzk",
+   "views": 24,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 49.88,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Supersonic Jet That Does Not Boom #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:25Z",
+   "duration": "PT30S",
+   "total_views": 192
+  },
+  {
    "video": "oSbJQUe5ifs",
    "views": 18,
    "estimatedMinutesWatched": 2,
@@ -474,6 +504,21 @@
    "total_views": 16
   },
   {
+   "video": "L8HNxgxvNDc",
+   "views": 13,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 58.35,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Math Check: Mach 1.4 Is 924 mph #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T02:00:24Z",
+   "duration": "PT31S",
+   "total_views": 17
+  },
+  {
    "video": "JYzb9cdZnIk",
    "views": 12,
    "estimatedMinutesWatched": 3,
@@ -487,6 +532,21 @@
    "published": "2026-12-08T22:10:38Z",
    "duration": "PT8M2S",
    "total_views": 12
+  },
+  {
+   "video": "VMtvPvzwagE",
+   "views": 11,
+   "estimatedMinutesWatched": 31,
+   "averageViewDuration": 236,
+   "averageViewPercentage": 39.34,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "privacy": "public",
+   "published": "2026-12-11T17:00:35Z",
+   "duration": "PT10M1S",
+   "total_views": 13
   },
   {
    "video": "FLhqrc_yMmI",
@@ -517,21 +577,6 @@
    "published": "2026-12-09T21:00:15Z",
    "duration": "PT33S",
    "total_views": 9
-  },
-  {
-   "video": "VMtvPvzwagE",
-   "views": 9,
-   "estimatedMinutesWatched": 31,
-   "averageViewDuration": 236,
-   "averageViewPercentage": 39.34,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
-   "privacy": "public",
-   "published": "2026-12-11T17:00:35Z",
-   "duration": "PT10M1S",
-   "total_views": 13
   },
   {
    "video": "Xo7JoJDZoUc",
@@ -591,7 +636,7 @@
    "privacy": "public",
    "published": "2026-12-09T19:00:09Z",
    "duration": "PT9M4S",
-   "total_views": 6
+   "total_views": 5
   },
   {
    "video": "bO55uO986bQ",
@@ -654,6 +699,21 @@
    "total_views": 4
   },
   {
+   "video": "k7qyq3Ac7bI",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 48.06,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Sun Has an Invisible Shield #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T13:00:16Z",
+   "duration": "PT31S",
+   "total_views": 7
+  },
+  {
    "video": "m_Y1F8lp2mg",
    "views": 4,
    "estimatedMinutesWatched": 0,
@@ -669,6 +729,21 @@
    "total_views": 4
   },
   {
+   "video": "6cMvZ5l3yUk",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 25.09,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "We Live Where Two Clouds Overlap #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T18:00:30Z",
+   "duration": "PT28S",
+   "total_views": 4
+  },
+  {
    "video": "Li7kdpV7stM",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -676,12 +751,7 @@
    "averageViewPercentage": 22.58,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0,
-   "title": "A Coin Toss Decided Who Flew First #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T14:00:26Z",
-   "duration": "PT26S",
-   "total_views": 3
+   "shares": 0
   },
   {
    "video": "NDr1dBb0eUo",
@@ -697,6 +767,21 @@
    "published": "2026-12-17T00:00:12Z",
    "duration": "PT26S",
    "total_views": 3
+  },
+  {
+   "video": "sDKpQOfvTAs",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 43.18,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Belt That Was Never a Belt #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T15:00:19Z",
+   "duration": "PT28S",
+   "total_views": 5
   },
   {
    "video": "KCkZvoqsbM4",
@@ -741,6 +826,21 @@
    "privacy": "public",
    "published": "2026-12-14T13:00:31Z",
    "duration": "PT27S",
+   "total_views": 2
+  },
+  {
+   "video": "cH4zPHKwUB4",
+   "views": 2,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 114,
+   "averageViewPercentage": 18.84,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How Scientists Brought Back One of Earth's Heaviest Insects",
+   "privacy": "public",
+   "published": "2026-12-14T22:00:30Z",
+   "duration": "PT10M5S",
    "total_views": 2
   },
   {
@@ -804,21 +904,6 @@
    "total_views": 1
   },
   {
-   "video": "6cMvZ5l3yUk",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 5,
-   "averageViewPercentage": 18.82,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "We Live Where Two Clouds Overlap #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T18:00:30Z",
-   "duration": "PT28S",
-   "total_views": 4
-  },
-  {
    "video": "8ONEihFl3aY",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -834,34 +919,100 @@
    "total_views": 1
   },
   {
-   "video": "aGqh2p_zYzk",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 32.2,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "A Supersonic Jet That Does Not Boom #shorts",
+   "video": "ZD4bkJ4PKJw",
+   "title": "Seven Eiffel Towers of Rock Above You #shorts",
    "privacy": "public",
-   "published": "2026-12-18T20:00:25Z",
-   "duration": "PT30S",
-   "total_views": 108
+   "published": "2026-12-21T02:00:31Z",
+   "duration": "PT25S",
+   "total_views": 0
   },
   {
-   "video": "ykVaRB1eTlY",
-   "views": 0,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Why Does an F-15 Fly Next to It? #shorts",
+   "video": "iF3daIZFbok",
+   "title": "Rock That Squeezes Like Toothpaste #shorts",
    "privacy": "public",
-   "published": "2026-12-19T00:00:21Z",
-   "duration": "PT29S",
-   "total_views": 322
+   "published": "2026-12-21T00:00:15Z",
+   "duration": "PT26S",
+   "total_views": 3
+  },
+  {
+   "video": "cVETOA2_zlw",
+   "title": "Seventeen Years Dug, Seventeen Minutes Ridden #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T22:00:16Z",
+   "duration": "PT27S",
+   "total_views": 43
+  },
+  {
+   "video": "jw4uWBH0TyQ",
+   "title": "Ride Through the Longest Railway Tunnel on Earth",
+   "privacy": "public",
+   "published": "2026-12-20T21:00:30Z",
+   "duration": "PT8M44S",
+   "total_views": 0
+  },
+  {
+   "video": "iJJenfuDapY",
+   "title": "Crystallized Honey Is Not Spoiled #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T18:00:28Z",
+   "duration": "PT25S",
+   "total_views": 55
+  },
+  {
+   "video": "V2AJU8IPFeM",
+   "title": "Honey Pulls Water From Bacteria #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T16:00:29Z",
+   "duration": "PT25S",
+   "total_views": 92
+  },
+  {
+   "video": "rfXeQW3KgAQ",
+   "title": "Does Honey Really Never Spoil? 5 Myths Tested",
+   "privacy": "public",
+   "published": "2026-12-20T15:00:23Z",
+   "duration": "PT9M1S",
+   "total_views": 0
+  },
+  {
+   "video": "hY9ht0WDb9w",
+   "title": "One Jar, Five Hundred Bees #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T13:00:21Z",
+   "duration": "PT26S",
+   "total_views": 55
+  },
+  {
+   "video": "lQsQSA5pVFo",
+   "title": "A Punch Faster Than Your Blink #shorts",
+   "privacy": "private",
+   "published": "2026-12-20T10:56:09Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "Xkv3dnsO4Ns",
+   "title": "The Sailfish Record Is Probably a Myth #shorts",
+   "privacy": "private",
+   "published": "2026-12-20T10:56:06Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "QPE-Y-yw2aw",
+   "title": "The Fastest Animal Is Not the Cheetah #shorts",
+   "privacy": "private",
+   "published": "2026-12-20T10:56:03Z",
+   "duration": "PT31S",
+   "total_views": 0
+  },
+  {
+   "video": "6WsWK7vUfUQ",
+   "title": "The Fastest Animal on Earth Is Not the Cheetah",
+   "privacy": "private",
+   "published": "2026-12-20T10:55:46Z",
+   "duration": "PT8M25S",
+   "total_views": 0
   },
   {
    "video": "VVjgIMlPjWo",
@@ -869,7 +1020,7 @@
    "privacy": "public",
    "published": "2026-12-20T03:00:30Z",
    "duration": "PT25S",
-   "total_views": 87
+   "total_views": 72
   },
   {
    "video": "wsyu-ujcxYw",
@@ -877,7 +1028,7 @@
    "privacy": "public",
    "published": "2026-12-20T01:00:15Z",
    "duration": "PT28S",
-   "total_views": 16
+   "total_views": 23
   },
   {
    "video": "DpuPw6Zu0y4",
@@ -885,7 +1036,7 @@
    "privacy": "public",
    "published": "2026-12-19T23:00:22Z",
    "duration": "PT8M38S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "aIyr2vCfIHI",
@@ -893,7 +1044,7 @@
    "privacy": "public",
    "published": "2026-12-19T21:00:34Z",
    "duration": "PT24S",
-   "total_views": 186
+   "total_views": 178
   },
   {
    "video": "MUmQsRylbcc",
@@ -901,7 +1052,7 @@
    "privacy": "public",
    "published": "2026-12-19T19:00:23Z",
    "duration": "PT27S",
-   "total_views": 46
+   "total_views": 49
   },
   {
    "video": "IYjEPEemunE",
@@ -917,39 +1068,7 @@
    "privacy": "public",
    "published": "2026-12-19T14:00:30Z",
    "duration": "PT27S",
-   "total_views": 124
-  },
-  {
-   "video": "ZD4bkJ4PKJw",
-   "title": "Seven Eiffel Towers of Rock Above You #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T12:07:49Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "iF3daIZFbok",
-   "title": "Rock That Squeezes Like Toothpaste #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T12:07:47Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "cVETOA2_zlw",
-   "title": "Seventeen Years Dug, Seventeen Minutes Ridden #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T12:07:45Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "jw4uWBH0TyQ",
-   "title": "Ride Through the Longest Railway Tunnel on Earth",
-   "privacy": "private",
-   "published": "2026-12-19T12:07:29Z",
-   "duration": "PT8M44S",
-   "total_views": 0
+   "total_views": 133
   },
   {
    "video": "yI5DzycqybI",
@@ -957,47 +1076,7 @@
    "privacy": "public",
    "published": "2026-12-19T12:00:24Z",
    "duration": "PT25S",
-   "total_views": 111
-  },
-  {
-   "video": "iJJenfuDapY",
-   "title": "Crystallized Honey Is Not Spoiled #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T10:58:47Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "V2AJU8IPFeM",
-   "title": "Honey Pulls Water From Bacteria #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T10:58:45Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "hY9ht0WDb9w",
-   "title": "One Jar, Five Hundred Bees #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T10:58:42Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "rfXeQW3KgAQ",
-   "title": "Does Honey Really Never Spoil? 5 Myths Tested",
-   "privacy": "private",
-   "published": "2026-12-19T10:58:26Z",
-   "duration": "PT9M1S",
-   "total_views": 0
-  },
-  {
-   "video": "L8HNxgxvNDc",
-   "title": "Math Check: Mach 1.4 Is 924 mph #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T02:00:24Z",
-   "duration": "PT31S",
-   "total_views": 17
+   "total_views": 92
   },
   {
    "video": "dLbuqoWAvMQ",
@@ -1014,22 +1093,6 @@
    "published": "2026-12-18T16:00:24Z",
    "duration": "PT8M48S",
    "total_views": 0
-  },
-  {
-   "video": "sDKpQOfvTAs",
-   "title": "A Belt That Was Never a Belt #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T15:00:19Z",
-   "duration": "PT28S",
-   "total_views": 5
-  },
-  {
-   "video": "k7qyq3Ac7bI",
-   "title": "The Sun Has an Invisible Shield #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T13:00:16Z",
-   "duration": "PT31S",
-   "total_views": 6
   },
   {
    "video": "sbWGtWYTLy0",
@@ -1077,7 +1140,7 @@
    "privacy": "public",
    "published": "2026-12-15T23:00:04Z",
    "duration": "PT8M14S",
-   "total_views": 2
+   "total_views": 3
   },
   {
    "video": "vgd9szoXQbw",
@@ -1088,20 +1151,12 @@
    "total_views": 0
   },
   {
-   "video": "cH4zPHKwUB4",
-   "title": "How Scientists Brought Back One of Earth's Heaviest Insects",
-   "privacy": "public",
-   "published": "2026-12-14T22:00:30Z",
-   "duration": "PT10M5S",
-   "total_views": 2
-  },
-  {
    "video": "DjWhh2xefwI",
    "title": "6 Space Stories This Week That Sound Made Up",
    "privacy": "public",
    "published": "2026-12-14T16:00:21Z",
    "duration": "PT11M37S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "NwTzPIkgpR4",

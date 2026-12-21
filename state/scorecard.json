@@ -1,0 +1,28 @@
+[
+ {
+  "date": "2026-12-21",
+  "channel": "quriosa",
+  "subs": 14,
+  "long_per_day": 1,
+  "shorts_n": 40,
+  "shorts_median": 56,
+  "shorts_duds_pct": 42,
+  "long_n": 19,
+  "long_median": 2,
+  "long_avg_view_pct": 10.2,
+  "subs_per_1k_shorts_views": 0.95,
+  "shorts_views_90d_approx": 14757,
+  "long_watch_hours_window_approx": 0.7,
+  "top_shorts": [
+   "1497v Sponge Divers Found a 2,000-Year-Old Machine #shorts",
+   "1410v The Ocean Made a Sound Nobody Could Explain #shorts",
+   "1250v NASA Fixed Voyager 1 From 15 Billion Miles Away #shorts",
+   "1176v Voyager 1 Is So Far Away, Messages Take a Day to Arrive #sho",
+   "996v The Shortest Day Is Not the Earliest Sunset #shorts"
+  ],
+  "week": "2026-W52",
+  "verdict": "FIX",
+  "long_form_ok": false,
+  "long_form_fix": true
+ }
+]
