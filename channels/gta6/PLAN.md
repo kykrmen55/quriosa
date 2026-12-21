@@ -1,16 +1,10 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **ne 20. 12. 16:00** – GTA 6 Has No Easy Mode… Except These 2 Settings
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **po 21. 12. 19:00** – 8 GTA 6 Tricks Most Players Still Miss
+Připravených scénářů ve frontě: **4**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| ne 13. 12. 13:00 | Short | GTA 6 Earned $43,000+ Every Second | https://youtu.be/dJOKHb9QG5A |
-| ne 13. 12. 16:00 | Short | GTA 6 Swept The Game Awards | https://youtu.be/YVV-lAEhZLQ |
-| ne 13. 12. 18:00 | Short | The 53 Million Number Nobody Confirmed | https://youtu.be/lW6wAoGdYCc |
-| ne 13. 12. 19:00 | Video | GTA 6 Made $3.79 Billion in One Day. Here's the Math | https://youtu.be/w357OUKYObA |
-| ne 13. 12. 21:00 | Short | Never Carry Your Cash Around | https://youtu.be/KLrOFQLUEFk |
-| po 14. 12. 01:00 | Video | GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light) | https://youtu.be/XjVjJQCjwtM |
 | út 15. 12. 13:00 | Short | The Police Keep a File On You | https://youtu.be/h7puvstskKI |
 | út 15. 12. 15:00 | Short | Why Red Stars Are A Trap | https://youtu.be/A7dFJYFIKZs |
 | út 15. 12. 18:00 | Video | GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape | https://youtu.be/K1s7NJhE5AU |
@@ -55,3 +49,7 @@ Připravených scénářů ve frontě: **3**
 | po 21. 12. 16:00 | Short | GTA 6 Hides Two Secret Radio Stations | https://youtu.be/8b5E1_BLyUg |
 | po 21. 12. 18:00 | Short | Flip Overturned Cars In GTA 6 | https://youtu.be/Q0yAlmZZb2Y |
 | po 21. 12. 19:00 | Video | 8 GTA 6 Tricks Most Players Still Miss | https://youtu.be/vJNw6fLU29o |
+| út 22. 12. 14:00 | Short | Stealing A Car Does Not Mean You Keep It | https://youtu.be/2OXeiM2qoUg |
+| út 22. 12. 16:00 | Short | This GTA 6 App Scans Cars First | https://youtu.be/wh6fUOGUdmk |
+| út 22. 12. 17:00 | Video | A Stolen Car in GTA 6 Isn't Yours Yet. Here's How to Keep It | https://youtu.be/S-p5GDBg1pU |
+| út 22. 12. 19:00 | Short | GTA 6 Garage Limit Can Block You | https://youtu.be/i8PBtsx1jaQ |

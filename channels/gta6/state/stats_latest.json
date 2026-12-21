@@ -1,11 +1,11 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "days": 28,
  "channel": {
-  "viewCount": "13199",
+  "viewCount": "14978",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "44"
+  "videoCount": "46"
  },
  "videos": [
   {
@@ -40,10 +40,10 @@
   },
   {
    "video": "y_0_ctWoSnQ",
-   "views": 1050,
+   "views": 1052,
    "estimatedMinutesWatched": 152,
    "averageViewDuration": 12,
-   "averageViewPercentage": 46.81,
+   "averageViewPercentage": 46.77,
    "subscribersGained": 1,
    "likes": 9,
    "shares": 0,
@@ -54,13 +54,28 @@
    "total_views": 1052
   },
   {
-   "video": "Wcso95lXZPA",
-   "views": 783,
-   "estimatedMinutesWatched": 128,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 59.660000000000004,
+   "video": "txO21k7A9-o",
+   "views": 899,
+   "estimatedMinutesWatched": 183,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 84.74,
    "subscribersGained": 0,
-   "likes": 13,
+   "likes": 11,
+   "shares": 0,
+   "title": "Three GTA 6 Patches in 19 Days #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T12:00:12Z",
+   "duration": "PT27S",
+   "total_views": 971
+  },
+  {
+   "video": "Wcso95lXZPA",
+   "views": 853,
+   "estimatedMinutesWatched": 141,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 59.42000000000001,
+   "subscribersGained": 0,
+   "likes": 14,
    "shares": 0,
    "title": "No GTA 6 Patch Added New Content #shorts",
    "privacy": "public",
@@ -70,10 +85,10 @@
   },
   {
    "video": "MGWm8gMBbwY",
-   "views": 717,
-   "estimatedMinutesWatched": 93,
+   "views": 720,
+   "estimatedMinutesWatched": 94,
    "averageViewDuration": 12,
-   "averageViewPercentage": 47.12,
+   "averageViewPercentage": 47.16,
    "subscribersGained": 1,
    "likes": 7,
    "shares": 0,
@@ -84,19 +99,34 @@
    "total_views": 715
   },
   {
-   "video": "txO21k7A9-o",
-   "views": 699,
-   "estimatedMinutesWatched": 140,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 82.9,
+   "video": "mrSpOKWEYmg",
+   "views": 720,
+   "estimatedMinutesWatched": 185,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 90.18,
+   "subscribersGained": 0,
+   "likes": 13,
+   "shares": 0,
+   "title": "A Nest on the Tallest Tower #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T03:00:09Z",
+   "duration": "PT24S",
+   "total_views": 891
+  },
+  {
+   "video": "syUNfQcFxH8",
+   "views": 703,
+   "estimatedMinutesWatched": 145,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 73.19,
    "subscribersGained": 0,
    "likes": 8,
    "shares": 0,
-   "title": "Three GTA 6 Patches in 19 Days #shorts",
+   "title": "GTA 6 Online Has No Release Date #shorts",
    "privacy": "public",
-   "published": "2026-12-17T12:00:12Z",
+   "published": "2026-12-18T20:00:15Z",
    "duration": "PT27S",
-   "total_views": 974
+   "total_views": 766
   },
   {
    "video": "YVV-lAEhZLQ",
@@ -115,12 +145,12 @@
   },
   {
    "video": "_W03gY1uFJE",
-   "views": 600,
-   "estimatedMinutesWatched": 85,
+   "views": 621,
+   "estimatedMinutesWatched": 89,
    "averageViewDuration": 17,
-   "averageViewPercentage": 66.37,
+   "averageViewPercentage": 66.48,
    "subscribersGained": 0,
-   "likes": 6,
+   "likes": 7,
    "shares": 0,
    "title": "Xbox Banned Players For an Achievement #shorts",
    "privacy": "public",
@@ -129,19 +159,19 @@
    "total_views": 622
   },
   {
-   "video": "mrSpOKWEYmg",
-   "views": 558,
-   "estimatedMinutesWatched": 166,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 97.48,
+   "video": "qAuLdfimgXw",
+   "views": 557,
+   "estimatedMinutesWatched": 117,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 74.66,
    "subscribersGained": 0,
-   "likes": 11,
+   "likes": 10,
    "shares": 0,
-   "title": "A Nest on the Tallest Tower #shorts",
+   "title": "GTA 6 Won Eight of Nine Awards #shorts",
    "privacy": "public",
-   "published": "2026-12-18T03:00:09Z",
-   "duration": "PT24S",
-   "total_views": 888
+   "published": "2026-12-18T13:00:02Z",
+   "duration": "PT28S",
+   "total_views": 614
   },
   {
    "video": "h7puvstskKI",
@@ -160,7 +190,7 @@
   },
   {
    "video": "RnW_o4nnlEA",
-   "views": 446,
+   "views": 447,
    "estimatedMinutesWatched": 43,
    "averageViewDuration": 12,
    "averageViewPercentage": 51.76,
@@ -175,7 +205,7 @@
   },
   {
    "video": "A7dFJYFIKZs",
-   "views": 307,
+   "views": 306,
    "estimatedMinutesWatched": 33,
    "averageViewDuration": 12,
    "averageViewPercentage": 64.96,
@@ -204,26 +234,11 @@
    "total_views": 259
   },
   {
-   "video": "HA0V7J8-9KU",
-   "views": 230,
-   "estimatedMinutesWatched": 64,
-   "averageViewDuration": 45,
-   "averageViewPercentage": 182.68,
-   "subscribersGained": 0,
-   "likes": 3,
-   "shares": 0,
-   "title": "Rockstar Put A Mountain In Florida #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T00:00:10Z",
-   "duration": "PT25S",
-   "total_views": 234
-  },
-  {
    "video": "30LBVMTh8Sc",
-   "views": 184,
-   "estimatedMinutesWatched": 28,
+   "views": 238,
+   "estimatedMinutesWatched": 36,
    "averageViewDuration": 14,
-   "averageViewPercentage": 53.15,
+   "averageViewPercentage": 52.68000000000001,
    "subscribersGained": 0,
    "likes": 4,
    "shares": 0,
@@ -232,6 +247,51 @@
    "published": "2026-12-17T17:00:09Z",
    "duration": "PT27S",
    "total_views": 249
+  },
+  {
+   "video": "HA0V7J8-9KU",
+   "views": 234,
+   "estimatedMinutesWatched": 64,
+   "averageViewDuration": 44,
+   "averageViewPercentage": 179.47,
+   "subscribersGained": 0,
+   "likes": 3,
+   "shares": 0,
+   "title": "Rockstar Put A Mountain In Florida #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T00:00:10Z",
+   "duration": "PT25S",
+   "total_views": 235
+  },
+  {
+   "video": "QnffNzhla5I",
+   "views": 234,
+   "estimatedMinutesWatched": 33,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 45.86,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "GTA 6 Broke One Record, Missed Another #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T15:00:15Z",
+   "duration": "PT28S",
+   "total_views": 334
+  },
+  {
+   "video": "EHNMM__shLw",
+   "views": 187,
+   "estimatedMinutesWatched": 66,
+   "averageViewDuration": 43,
+   "averageViewPercentage": 174.54,
+   "subscribersGained": 1,
+   "likes": 1,
+   "shares": 0,
+   "title": "GTA 6 Online: Fact vs Report #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:07Z",
+   "duration": "PT25S",
+   "total_views": 187
   },
   {
    "video": "DcGw3ck_dVk",
@@ -249,19 +309,19 @@
    "total_views": 172
   },
   {
-   "video": "EHNMM__shLw",
-   "views": 168,
-   "estimatedMinutesWatched": 63,
-   "averageViewDuration": 47,
-   "averageViewPercentage": 191.07,
-   "subscribersGained": 1,
-   "likes": 1,
+   "video": "jgEUqhN9Dok",
+   "views": 159,
+   "estimatedMinutesWatched": 25,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 68.58,
+   "subscribersGained": 0,
+   "likes": 0,
    "shares": 0,
-   "title": "GTA 6 Online: Fact vs Report #shorts",
+   "title": "GTA 6 Sales Per Second, Estimated #shorts",
    "privacy": "public",
-   "published": "2026-12-16T18:00:07Z",
-   "duration": "PT25S",
-   "total_views": 187
+   "published": "2026-12-18T18:00:00Z",
+   "duration": "PT28S",
+   "total_views": 163
   },
   {
    "video": "lW6wAoGdYCc",
@@ -277,6 +337,21 @@
    "published": "2026-12-13T17:00:16Z",
    "duration": "PT27S",
    "total_views": 133
+  },
+  {
+   "video": "QEhuFZ3HlTQ",
+   "views": 46,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 47.94,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Portal to Tommy Vercetti's Era #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T20:00:28Z",
+   "duration": "PT26S",
+   "total_views": 49
   },
   {
    "video": "KoLiS3LQlU4",
@@ -310,10 +385,10 @@
   },
   {
    "video": "VUVrCkYHX7o",
-   "views": 17,
-   "estimatedMinutesWatched": 52,
-   "averageViewDuration": 209,
-   "averageViewPercentage": 40.44,
+   "views": 18,
+   "estimatedMinutesWatched": 53,
+   "averageViewDuration": 201,
+   "averageViewPercentage": 38.89,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 0,
@@ -321,7 +396,7 @@
    "privacy": "public",
    "published": "2026-12-17T18:00:25Z",
    "duration": "PT8M39S",
-   "total_views": 18
+   "total_views": 19
   },
   {
    "video": "XjVjJQCjwtM",
@@ -354,6 +429,21 @@
    "total_views": 10
   },
   {
+   "video": "K1s7NJhE5AU",
+   "views": 9,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 74,
+   "averageViewPercentage": 15.289999999999997,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
+   "privacy": "public",
+   "published": "2026-12-15T17:00:31Z",
+   "duration": "PT8M8S",
+   "total_views": 13
+  },
+  {
    "video": "n1P4j6qZiXM",
    "views": 9,
    "estimatedMinutesWatched": 3,
@@ -384,34 +474,19 @@
    "total_views": 11
   },
   {
-   "video": "K1s7NJhE5AU",
-   "views": 8,
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 84,
-   "averageViewPercentage": 17.26,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
-   "privacy": "public",
-   "published": "2026-12-15T17:00:31Z",
-   "duration": "PT8M8S",
-   "total_views": 12
-  },
-  {
-   "video": "QEhuFZ3HlTQ",
+   "video": "oSvIwGoGn7c",
    "views": 7,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 65,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 4.12,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "A Portal to Tommy Vercetti's Era #shorts",
+   "title": "GTA 6 Easter Eggs: 7 Secrets Players Found (Real or Rumor?)",
    "privacy": "public",
-   "published": "2026-12-17T20:00:28Z",
-   "duration": "PT26S",
-   "total_views": 49
+   "published": "2026-12-18T00:00:28Z",
+   "duration": "PT8M51S",
+   "total_views": 7
   },
   {
    "video": "cpnGQo8cVvU",
@@ -444,19 +519,19 @@
    "total_views": 2
   },
   {
-   "video": "oSvIwGoGn7c",
+   "video": "ZXQkYKWDGh0",
    "views": 2,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 30,
-   "averageViewPercentage": 5.73,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0.03,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "GTA 6 Easter Eggs: 7 Secrets Players Found (Real or Rumor?)",
+   "title": "GTA 6 Won 8 Game Awards: What the Numbers Really Mean",
    "privacy": "public",
-   "published": "2026-12-18T00:00:28Z",
-   "duration": "PT8M51S",
-   "total_views": 7
+   "published": "2026-12-18T16:00:03Z",
+   "duration": "PT8M44S",
+   "total_views": 2
   },
   {
    "video": "G673gWGBVK0",
@@ -519,12 +594,60 @@
    "total_views": 0
   },
   {
+   "video": "rN3l1ki35Yk",
+   "title": "GTA 6 Has No Easy Mode… Except These 2 Settings",
+   "privacy": "public",
+   "published": "2026-12-20T15:00:14Z",
+   "duration": "PT8M44S",
+   "total_views": 3
+  },
+  {
+   "video": "_7fsbDbf5DA",
+   "title": "GTA 6 Has A Hidden Easy Mode #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T13:00:27Z",
+   "duration": "PT28S",
+   "total_views": 34
+  },
+  {
+   "video": "Q0yAlmZZb2Y",
+   "title": "Flip Overturned Cars In GTA 6 #shorts",
+   "privacy": "private",
+   "published": "2026-12-20T10:50:22Z",
+   "duration": "PT24S",
+   "total_views": 1
+  },
+  {
+   "video": "8b5E1_BLyUg",
+   "title": "GTA 6 Hides Two Secret Radio Stations #shorts",
+   "privacy": "private",
+   "published": "2026-12-20T10:50:20Z",
+   "duration": "PT25S",
+   "total_views": 1
+  },
+  {
+   "video": "8rJRMqOmLiU",
+   "title": "Hold This Button During A GTA 6 Robbery #shorts",
+   "privacy": "private",
+   "published": "2026-12-20T10:50:18Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "vJNw6fLU29o",
+   "title": "8 GTA 6 Tricks Most Players Still Miss",
+   "privacy": "private",
+   "published": "2026-12-20T10:50:09Z",
+   "duration": "PT8M8S",
+   "total_views": 0
+  },
+  {
    "video": "Y1IVKx3ATFo",
    "title": "Never Pay to Flip Your GTA 6 Car #shorts",
    "privacy": "public",
    "published": "2026-12-20T03:00:32Z",
    "duration": "PT20S",
-   "total_views": 413
+   "total_views": 653
   },
   {
    "video": "1PCD-Z7pkPE",
@@ -532,7 +655,7 @@
    "privacy": "public",
    "published": "2026-12-20T01:00:17Z",
    "duration": "PT26S",
-   "total_views": 335
+   "total_views": 746
   },
   {
    "video": "d7u41ltzu50",
@@ -540,7 +663,7 @@
    "privacy": "public",
    "published": "2026-12-19T23:00:38Z",
    "duration": "PT8M44S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "DnGECJNvnpg",
@@ -548,7 +671,7 @@
    "privacy": "public",
    "published": "2026-12-19T21:00:24Z",
    "duration": "PT26S",
-   "total_views": 206
+   "total_views": 213
   },
   {
    "video": "CZ_jMFEX1Ys",
@@ -556,7 +679,7 @@
    "privacy": "public",
    "published": "2026-12-19T19:00:01Z",
    "duration": "PT28S",
-   "total_views": 164
+   "total_views": 177
   },
   {
    "video": "hxkdnWshm9E",
@@ -572,7 +695,7 @@
    "privacy": "public",
    "published": "2026-12-19T14:00:17Z",
    "duration": "PT24S",
-   "total_views": 270
+   "total_views": 301
   },
   {
    "video": "Ka-AoZvZSIA",
@@ -580,23 +703,7 @@
    "privacy": "public",
    "published": "2026-12-19T12:00:12Z",
    "duration": "PT24S",
-   "total_views": 59
-  },
-  {
-   "video": "_7fsbDbf5DA",
-   "title": "GTA 6 Has A Hidden Easy Mode #shorts",
-   "privacy": "private",
-   "published": "2026-12-19T10:59:17Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "rN3l1ki35Yk",
-   "title": "GTA 6 Has No Easy Mode… Except These 2 Settings",
-   "privacy": "private",
-   "published": "2026-12-19T10:59:03Z",
-   "duration": "PT8M44S",
-   "total_views": 0
+   "total_views": 75
   },
   {
    "video": "FPH8lvdyB-o",
@@ -605,46 +712,6 @@
    "published": "2026-12-18T22:00:01Z",
    "duration": "PT8M39S",
    "total_views": 0
-  },
-  {
-   "video": "syUNfQcFxH8",
-   "title": "GTA 6 Online Has No Release Date #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T20:00:15Z",
-   "duration": "PT27S",
-   "total_views": 767
-  },
-  {
-   "video": "jgEUqhN9Dok",
-   "title": "GTA 6 Sales Per Second, Estimated #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T18:00:00Z",
-   "duration": "PT28S",
-   "total_views": 163
-  },
-  {
-   "video": "ZXQkYKWDGh0",
-   "title": "GTA 6 Won 8 Game Awards: What the Numbers Really Mean",
-   "privacy": "public",
-   "published": "2026-12-18T16:00:03Z",
-   "duration": "PT8M44S",
-   "total_views": 2
-  },
-  {
-   "video": "QnffNzhla5I",
-   "title": "GTA 6 Broke One Record, Missed Another #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T15:00:15Z",
-   "duration": "PT28S",
-   "total_views": 309
-  },
-  {
-   "video": "qAuLdfimgXw",
-   "title": "GTA 6 Won Eight of Nine Awards #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T13:00:02Z",
-   "duration": "PT28S",
-   "total_views": 606
   }
  ]
 }
