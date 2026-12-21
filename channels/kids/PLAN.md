@@ -1,6 +1,5 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **ne 20. 12. 16:00** – The Enigmatic Glow in the Magical Forest
 Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
