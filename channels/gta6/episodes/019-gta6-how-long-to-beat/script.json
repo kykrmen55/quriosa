@@ -1,0 +1,475 @@
+{
+ "news": false,
+ "next_videos": [
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
+   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+   "video_id": "VUVrCkYHX7o"
+  }
+ ],
+ "grade": "neutral",
+ "why": "Dec 2026: 'how long to beat GTA 6' is a top search; numbers conflict (45-80 h), so own value = sample-size warning, per-mission and per-night maths",
+ "title": "How Long Is GTA 6? Story Length and 100% Time Explained",
+ "title_options": [
+  "How Long Is GTA 6? Story Length and 100% Time Explained",
+  "How Many Hours Does GTA 6 Really Take?",
+  "GTA 6 Length: 52 Hours or 80? The Numbers Checked"
+ ],
+ "topic": "GTA 6 length: HowLongToBeat averages (52 h story, 77 h with side content, ~103 h completionist), reviewer estimates 45-60 h, reported 80 h claim, 91 missions in 5 chapters, per-mission and per-night maths",
+ "category": "records",
+ "publish": {
+  "description_hook": "How many hours GTA 6 really takes: player averages from HowLongToBeat, reviewer estimates, a reported 80-hour claim and what it means for your evenings, with our own maths. Spoiler-free. All numbers are early estimates from small samples.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 guide",
+   "Rockstar Games",
+   "Jason and Lucia",
+   "Leonida",
+   "how long is GTA 6",
+   "GTA 6 length",
+   "how long to beat GTA 6",
+   "GTA 6 100 percent"
+  ],
+  "playlist": "GTA 6 Top Lists",
+  "affiliate": []
+ },
+ "format": "scale",
+ "style": "violet",
+ "outro_text": "PLAN YOUR NIGHTS",
+ "thumbnail": {
+  "image": "",
+  "headline": "HOW LONG IS GTA 6?",
+  "highlight": "HOW LONG",
+  "badge": "GTA 6",
+  "side": "left"
+ },
+ "sources": [
+  "https://esports.gg/guides/grand-theft-auto-6/how-long-does-it-take-to-beat-gta-6-story-length-explained/",
+  "https://www.dexerto.com/wikis/gta-6/time-to-beat/",
+  "https://game8.co/games/GTA-6/archives/640511",
+  "https://outputlag.com/guides/gta-6-how-long-to-beat/",
+  "https://gta6news.gg/gta-6-how-long-to-beat/",
+  "https://www.sportskeeda.com/gta/will-gta-6-100-hours-content-possibilities-explored"
+ ],
+ "id": "019-gta6-how-long-to-beat",
+ "status": "ready",
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How long does it take to beat GTA six? About fifty to sixty hours for the main story, and well over a hundred for everything. But that is only the short answer, and the sources disagree in interesting ways. Here are the numbers, and what they mean for your free time. Which figure is the most honest?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "What Rockstar says",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with what is official. Rockstar has not published a main-story-only length, and it has not published an official mission count. That matters, because every number you see online is an estimate. Some are based on reviewers, some on player submissions, and some are just guesses from sites that want clicks. So we will label every source.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The community average",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The most useful number comes from player submissions on HowLongToBeat. As of early December, the main story averaged about fifty-two hours, based on sixty-eight players. Add side content and the average rises to about seventy-seven hours, from one hundred and seventeen players. Those are real play times, but the sample is still small, so they may shift.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Reviewers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Reviewers are a little different. VGC estimated about sixty hours for the main story without side content. Another reviewer reported around forty-five to fifty hours. Why the gap? Reviewers play on a deadline, skip some activities, and drive straight to markers. Regular players stop, explore and take wrong turns. Both ways of playing are normal.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The big claim",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Then there is the big claim. One report says a Rockstar figure took about eighty hours to finish the story. But read the small print. That run reportedly included optional goals with narrative consequences. So eighty hours is not a straight story length. It is a full, careful run. Without that detail, the number looks much scarier than it is.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Missions and chapters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What is the story made of? Community counts say five chapters and ninety-one main missions, though another guide lists ninety-three. That is why you should treat mission counts as approximate. One guide says Chapter Four is the longest, at around twenty to twenty-five hours. That is a single-source claim, so take it with caution.",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Our own maths",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now some maths of our own. Fifty-two hours across ninety-one missions is about thirty-four minutes per mission. At sixty hours it is about forty minutes. That is longer than it sounds, because it includes driving, cutscenes and the odd retry. So when a mission feels long, that is simply normal for this game.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Your calendar",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean for your calendar? Play two hours a night. The fifty-two hour story takes twenty-six nights. The seventy-seven hour run with side content takes about thirty-nine nights. That is more than five weeks. Play only on weekends, and you are looking at the better part of a season.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "100 percent",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about doing everything? The completionist entry on HowLongToBeat says about one hundred and three hours, but it is based on only four submissions. Guides range from one hundred and sixty to over two hundred hours for one hundred percent. An older estimate of one hundred and eighty-eight hours was made before launch data existed, so we weigh it less.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Why numbers vary",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why do all these numbers disagree? Three reasons. First, players choose different amounts of side content. Second, a hundred percent is defined differently by different guides. Third, many figures were written before launch from trailers and rumours. The lesson is simple. Be suspicious of any single number that has no sample size.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Rushing or exploring",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Does rushing really change the count? Yes. Players who follow only the mission markers land near the low end of the range, close to forty-five hours. Players who stop for side activities, collect items and take detours drift toward seventy-seven and beyond. The same game, played two ways, can differ by thirty hours. Neither way is wrong.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Sample sizes",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A quick word on sample sizes, because this is where numbers fool people. Sixty-eight players is a small group for a game this large. Four players for completion is tiny. A few very slow or very fast players can drag an average around. So the figures will probably settle as thousands more people finish the game.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "One hour a day",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Not everyone has two hours a night. At one hour a day, the fifty-two hour story takes fifty-two days, almost two months. At three hours a day on weekends only, about six hours a week, it takes nine weeks. Our own maths is simple, but it shows why a game this size is a season, not a weekend.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Pacing tips",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So how do you use the time well? Guides suggest not rushing the early chapters, because side content unlocks as the story moves forward. Another habit helps too. Save in a fresh slot every so often, because autosave can overwrite progress. A long game rewards patience more than speed.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Honest limits",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Remember the limits of every figure here. They are early, they come from small samples, and the game gets patched. Estimates can drift as more players finish. If you want a number for yourself, track your own hours for a week, then use our two-hours-a-night maths. That will beat any average.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "Final answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So, the honest answer. Expect about fifty to sixty hours for the main story, around seventy-five to eighty with side content, and a hundred or more for a full completion. Treat anything more precise with suspicion. And if you want to know what Rockstar has actually changed since launch, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6's Story Length, in Nights",
+   "text": "How many nights does GTA six take? Do the maths. Player submissions put the main story at about fifty-two hours. Play two hours a night, and that is twenty-six nights. Add side content at seventy-seven hours, and it is about thirty-nine. So are you a weekend player or a nightly player?",
+   "source_segs": [
+    "s03",
+    "s08"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The story in nights.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Is GTA 6 Eighty Hours Long?",
+   "text": "Is GTA six really eighty hours long? One report says a Rockstar figure took about eighty hours, but read the small print. That run reportedly included optional goals with narrative consequences. So it is not a straight story length. Player averages sit nearer fifty-two. Which number scared you first?",
+   "source_segs": [
+    "s05",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Eighty hours, with a catch.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Every GTA 6 Mission Takes This Long",
+   "text": "How long is one mission in GTA six? Guides count about ninety-one main missions. Fifty-two hours divided by ninety-one is about thirty-four minutes each. At sixty hours, it is about forty. That includes driving, cutscenes and retries. So does your next mission really take half an hour?",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "A mission is 34 minutes.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Jak dlouhé je GTA 6? Délka příběhu a 100 % hry vysvětlena",
+   "hook": "Kolik hodin GTA 6 opravdu zabere: průměry hráčů, odhady recenzentů a co to znamená pro tvoje večery.",
+   "shorts": {
+    "sh1": "Příběh GTA 6 spočítaný na večery",
+    "sh2": "Je GTA 6 opravdu dlouhé 80 hodin?",
+    "sh3": "Jak dlouho trvá jedna mise v GTA 6?"
+   }
+  },
+  "sk": {
+   "title": "Ako dlhé je GTA 6? Dĺžka príbehu a 100 % hry vysvetlená",
+   "hook": "Koľko hodín GTA 6 naozaj zaberie: priemery hráčov, odhady recenzentov a čo to znamená pre tvoje večery.",
+   "shorts": {
+    "sh1": "Príbeh GTA 6 spočítaný na večery",
+    "sh2": "Je GTA 6 naozaj dlhé 80 hodín?",
+    "sh3": "Ako dlho trvá jedna misia v GTA 6?"
+   }
+  },
+  "pl": {
+   "title": "Jak długie jest GTA 6? Długość fabuły i 100% gry wyjaśnione",
+   "hook": "Ile godzin naprawdę zajmuje GTA 6: średnie graczy, szacunki recenzentów i co to znaczy dla twoich wieczorów.",
+   "shorts": {
+    "sh1": "Fabuła GTA 6 przeliczona na wieczory",
+    "sh2": "Czy GTA 6 naprawdę trwa 80 godzin?",
+    "sh3": "Ile trwa jedna misja w GTA 6?"
+   }
+  },
+  "de": {
+   "title": "Wie lang ist GTA 6? Story-Länge und 100 % erklärt",
+   "hook": "Wie viele Stunden GTA 6 wirklich dauert: Spieler-Durchschnitte, Schätzungen von Testern und was das für deine Abende heißt.",
+   "shorts": {
+    "sh1": "GTA 6s Story, in Abenden gerechnet",
+    "sh2": "Ist GTA 6 wirklich 80 Stunden lang?",
+    "sh3": "Wie lange dauert eine Mission in GTA 6?"
+   }
+  },
+  "fr": {
+   "title": "Combien de temps dure GTA 6 ? Histoire et 100 % expliqués",
+   "hook": "Combien d'heures GTA 6 prend vraiment : moyennes des joueurs, estimations des testeurs et ce que ça change pour tes soirées.",
+   "shorts": {
+    "sh1": "L'histoire de GTA 6, comptée en soirées",
+    "sh2": "GTA 6 dure-t-il vraiment 80 heures ?",
+    "sh3": "Combien de temps dure une mission de GTA 6 ?"
+   }
+  },
+  "es": {
+   "title": "¿Cuánto dura GTA 6? Historia y 100 % explicados",
+   "hook": "Cuántas horas lleva de verdad GTA 6: medias de jugadores, estimaciones de analistas y qué significa para tus tardes.",
+   "shorts": {
+    "sh1": "La historia de GTA 6, contada en noches",
+    "sh2": "¿GTA 6 dura de verdad 80 horas?",
+    "sh3": "¿Cuánto dura una misión de GTA 6?"
+   }
+  },
+  "pt": {
+   "title": "Quanto tempo dura GTA 6? História e 100% explicados",
+   "hook": "Quantas horas o GTA 6 leva de verdade: médias de jogadores, estimativas de críticos e o que isso significa para suas noites.",
+   "shorts": {
+    "sh1": "A história de GTA 6, contada em noites",
+    "sh2": "GTA 6 tem mesmo 80 horas?",
+    "sh3": "Quanto dura uma missão de GTA 6?"
+   }
+  },
+  "it": {
+   "title": "Quanto dura GTA 6? Storia e 100% spiegati",
+   "hook": "Quante ore richiede davvero GTA 6: medie dei giocatori, stime dei recensori e cosa significa per le tue serate.",
+   "shorts": {
+    "sh1": "La storia di GTA 6, contata in serate",
+    "sh2": "GTA 6 dura davvero 80 ore?",
+    "sh3": "Quanto dura una missione di GTA 6?"
+   }
+  },
+  "nl": {
+   "title": "Hoe lang duurt GTA 6? Verhaal en 100% uitgelegd",
+   "hook": "Hoeveel uur GTA 6 echt kost: gemiddelden van spelers, schattingen van reviewers en wat dat voor je avonden betekent.",
+   "shorts": {
+    "sh1": "Het verhaal van GTA 6, in avonden",
+    "sh2": "Duurt GTA 6 echt 80 uur?",
+    "sh3": "Hoe lang duurt één missie in GTA 6?"
+   }
+  },
+  "sv": {
+   "title": "Hur långt är GTA 6? Storyn och 100 % förklarat",
+   "hook": "Hur många timmar GTA 6 egentligen tar: spelarnas snitt, recensenters uppskattningar och vad det betyder för dina kvällar.",
+   "shorts": {
+    "sh1": "GTA 6-storyn, räknad i kvällar",
+    "sh2": "Är GTA 6 verkligen 80 timmar långt?",
+    "sh3": "Hur lång är ett uppdrag i GTA 6?"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 kaç saat sürüyor? Hikaye ve %100 tamamlama açıklandı",
+   "hook": "GTA 6'nın gerçekte kaç saat sürdüğü: oyuncu ortalamaları, inceleme tahminleri ve akşamların için anlamı.",
+   "shorts": {
+    "sh1": "GTA 6 hikayesi akşamlarla hesaplandı",
+    "sh2": "GTA 6 gerçekten 80 saat mi?",
+    "sh3": "GTA 6'da bir görev ne kadar sürer?"
+   }
+  },
+  "ru": {
+   "title": "Сколько длится GTA 6? Сюжет и 100% прохождения",
+   "hook": "Сколько часов на самом деле занимает GTA 6: средние данные игроков, оценки обозревателей и что это значит для ваших вечеров.",
+   "shorts": {
+    "sh1": "Сюжет GTA 6 в вечерах",
+    "sh2": "GTA 6 правда идёт 80 часов?",
+    "sh3": "Сколько длится одна миссия в GTA 6?"
+   }
+  },
+  "uk": {
+   "title": "Скільки триває GTA 6? Сюжет і 100% проходження",
+   "hook": "Скільки годин насправді забирає GTA 6: середні дані гравців, оцінки оглядачів і що це означає для ваших вечорів.",
+   "shorts": {
+    "sh1": "Сюжет GTA 6 у вечорах",
+    "sh2": "GTA 6 справді триває 80 годин?",
+    "sh3": "Скільки триває одна місія в GTA 6?"
+   }
+  },
+  "ar": {
+   "title": "كم مدة GTA 6؟ شرح طول القصة والإكمال 100%",
+   "hook": "كم ساعة تستغرق GTA 6 فعلاً: متوسطات اللاعبين وتقديرات المراجعين وما يعنيه ذلك لأمسياتك.",
+   "shorts": {
+    "sh1": "قصة GTA 6 محسوبة بالليالي",
+    "sh2": "هل GTA 6 طويلة فعلاً 80 ساعة؟",
+    "sh3": "كم تستغرق مهمة واحدة في GTA 6؟"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 कितने घंटे की है? कहानी और 100% पूरा करने का समय",
+   "hook": "GTA 6 में असल में कितने घंटे लगते हैं: खिलाड़ियों का औसत, रिव्यूअर के अनुमान और आपकी शामों के लिए इसका मतलब।",
+   "shorts": {
+    "sh1": "GTA 6 की कहानी, रातों में गिनी हुई",
+    "sh2": "क्या GTA 6 सच में 80 घंटे की है?",
+    "sh3": "GTA 6 का एक मिशन कितना लंबा है?"
+   }
+  },
+  "id": {
+   "title": "Berapa lama GTA 6? Cerita dan 100% dijelaskan",
+   "hook": "Berapa jam GTA 6 sebenarnya: rata-rata pemain, perkiraan reviewer, dan artinya untuk malam-malammu.",
+   "shorts": {
+    "sh1": "Cerita GTA 6, dihitung dalam malam",
+    "sh2": "Apa GTA 6 benar-benar 80 jam?",
+    "sh3": "Berapa lama satu misi GTA 6?"
+   }
+  },
+  "ja": {
+   "title": "GTA 6のクリア時間は？ストーリーと100%を解説",
+   "hook": "GTA 6が実際に何時間かかるか：プレイヤー平均、レビュアーの見積もり、そしてあなたの夜への意味。",
+   "shorts": {
+    "sh1": "GTA 6のストーリーを夜数で計算",
+    "sh2": "GTA 6は本当に80時間？",
+    "sh3": "GTA 6のミッション1つは何分？"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 클리어 시간은? 스토리와 100% 달성 정리",
+   "hook": "GTA 6가 실제로 몇 시간 걸리는지: 플레이어 평균, 리뷰어 추정, 그리고 내 저녁 시간에 의미하는 바.",
+   "shorts": {
+    "sh1": "GTA 6 스토리를 밤 수로 계산하면",
+    "sh2": "GTA 6는 정말 80시간일까?",
+    "sh3": "GTA 6 미션 하나는 얼마나 걸릴까?"
+   }
+  },
+  "vi": {
+   "title": "GTA 6 dài bao lâu? Cốt truyện và 100% giải thích",
+   "hook": "GTA 6 thực sự mất bao nhiêu giờ: trung bình của người chơi, ước tính của reviewer và ý nghĩa với các buổi tối của bạn.",
+   "shorts": {
+    "sh1": "Cốt truyện GTA 6 tính theo số đêm",
+    "sh2": "GTA 6 có thật sự dài 80 giờ?",
+    "sh3": "Một nhiệm vụ GTA 6 kéo dài bao lâu?"
+   }
+  },
+  "th": {
+   "title": "GTA 6 เล่นนานแค่ไหน? เนื้อเรื่องและ 100% อธิบายให้",
+   "hook": "GTA 6 ใช้เวลากี่ชั่วโมงจริง ๆ: ค่าเฉลี่ยผู้เล่น ประมาณการของรีวิวเวอร์ และความหมายต่อค่ำคืนของคุณ",
+   "shorts": {
+    "sh1": "เนื้อเรื่อง GTA 6 นับเป็นคืน",
+    "sh2": "GTA 6 ยาว 80 ชั่วโมงจริงไหม?",
+    "sh3": "ภารกิจเดียวใน GTA 6 ใช้เวลานานแค่ไหน?"
+   }
+  }
+ }
+}
