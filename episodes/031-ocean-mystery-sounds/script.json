@@ -1,0 +1,694 @@
+{
+ "news": false,
+ "why": "Follow-up to our best Short ('The Ocean Made a Sound Nobody Could Explain', 1,410 views): ocean-mystery subject, countdown format, search-style title; box style.",
+ "title": "5 Mysterious Ocean Sounds Scientists Recorded (And What Made Them)",
+ "title_options": [
+  "5 Mysterious Ocean Sounds Scientists Recorded (And What Made Them)",
+  "Unexplained Ocean Sounds: What Were They?",
+  "The Strangest Sounds Ever Recorded in the Ocean"
+ ],
+ "topic": "Unexplained underwater sounds: Ping 2016, Julia 1999, Slow Down 1997, Upsweep 1991, 52-hertz whale, Bloop 1997; NOAA PMEL hydrophone recordings",
+ "category": "ocean",
+ "publish": {
+  "description_hook": "Since the 1990s, underwater microphones have picked up sounds that nobody could place at first. Here are five of them, what scientists think made them, and which ones are still not fully explained.",
+  "tags": [
+   "ocean sounds",
+   "bloop",
+   "52 hertz whale",
+   "upsweep",
+   "unexplained sounds",
+   "ocean mysteries",
+   "noaa",
+   "hydrophone"
+  ],
+  "playlist": "Ocean & Deep Sea",
+  "affiliate": [
+   {
+    "label": "Ocean book",
+    "q": "ocean mysteries book"
+   },
+   {
+    "label": "Whale book",
+    "q": "whales book for adults"
+   }
+  ]
+ },
+ "format": "countdown",
+ "style": "box",
+ "grade": "depth",
+ "outro_text": "THE OCEAN IS NEVER SILENT",
+ "next_videos": [
+  {
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
+  },
+  {
+   "thumb": "../007-antikythera/thumbnail.png",
+   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+   "video_id": "NwTzPIkgpR4"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "WHO MADE THAT SOUND?",
+  "highlight": "SOUND",
+  "badge": "5",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.pmel.noaa.gov/acoustics/sounds_cryogenic.html",
+  "https://en.wikipedia.org/wiki/List_of_unexplained_sounds",
+  "https://en.wikipedia.org/wiki/Bloop",
+  "https://en.wikipedia.org/wiki/52-hertz_whale"
+ ],
+ "id": "031-ocean-mystery-sounds",
+ "loc": {
+  "cs": {
+   "title": "5 záhadných zvuků z oceánu a co je způsobilo",
+   "hook": "Podmořské mikrofony zachytily zvuky, které vědce zarazily. Pět z nich, co je podle vědců způsobilo a které dodnes nejsou plně vysvětlené.",
+   "shorts": {
+    "sh1": "Velryba volá na frekvenci, kterou nemá nikdo",
+    "sh2": "Bloop slyšeli na 5 000 km daleko",
+    "sh3": "Záhadné pípnutí z Kanady dodnes nikdo nevysvětlil"
+   }
+  },
+  "sk": {
+   "title": "5 záhadných zvukov z oceánu a čo ich spôsobilo",
+   "hook": "Podmorské mikrofóny zachytili zvuky, ktoré vedcov zarazili. Päť z nich, čo ich podľa vedcov spôsobilo a ktoré dodnes nie sú plne vysvetlené.",
+   "shorts": {
+    "sh1": "Veľryba volá na frekvencii, ktorú nemá nikto",
+    "sh2": "Bloop počuli na 5 000 km ďaleko",
+    "sh3": "Záhadné pípnutie z Kanady dodnes nikto nevysvetlil"
+   }
+  },
+  "pl": {
+   "title": "5 tajemniczych dźwięków oceanu i co je wywołało",
+   "hook": "Podwodne mikrofony nagrały dźwięki, które zbiły ekspertów z tropu. Pięć z nich, co je według naukowców wywołało i które nadal nie są w pełni wyjaśnione.",
+   "shorts": {
+    "sh1": "Wieloryb woła na częstotliwości, której nie używa nikt",
+    "sh2": "Bloop słyszano z 5000 km",
+    "sh3": "Tajemniczy sygnał z Kanady wciąż bez wyjaśnienia"
+   }
+  },
+  "de": {
+   "title": "5 mysteriöse Meeresgeräusche und was sie verursachte",
+   "hook": "Unterwassermikrofone nahmen Geräusche auf, die Experten ratlos machten. Fünf davon, was Forscher als Ursache sehen und welche bis heute nicht ganz erklärt sind.",
+   "shorts": {
+    "sh1": "Ein Wal ruft auf einer Frequenz, die sonst keiner nutzt",
+    "sh2": "Der Bloop war 5.000 km weit zu hören",
+    "sh3": "Der rätselhafte Ping aus Kanada ist bis heute ungeklärt"
+   }
+  },
+  "fr": {
+   "title": "5 sons mystérieux de l'océan et ce qui les a causés",
+   "hook": "Des micros sous-marins ont capté des sons qui ont laissé les experts perplexes. Cinq d'entre eux, leur cause selon les scientifiques et ceux qui restent inexpliqués.",
+   "shorts": {
+    "sh1": "Une baleine chante sur une fréquence unique",
+    "sh2": "Le Bloop s'est entendu à 5 000 km",
+    "sh3": "Le mystérieux bip du Canada reste inexpliqué"
+   }
+  },
+  "es": {
+   "title": "5 sonidos misteriosos del océano y qué los causó",
+   "hook": "Micrófonos submarinos captaron sonidos que desconcertaron a los expertos. Cinco de ellos, qué los causó según los científicos y cuáles siguen sin explicarse del todo.",
+   "shorts": {
+    "sh1": "Una ballena llama en una frecuencia que nadie usa",
+    "sh2": "El Bloop se oyó a 5.000 km",
+    "sh3": "El misterioso pitido de Canadá sigue sin explicación"
+   }
+  },
+  "pt": {
+   "title": "5 sons misteriosos do oceano e o que os causou",
+   "hook": "Microfones submarinos captaram sons que deixaram especialistas perplexos. Cinco deles, o que os causou segundo os cientistas e quais ainda não têm explicação completa.",
+   "shorts": {
+    "sh1": "Uma baleia canta numa frequência que ninguém usa",
+    "sh2": "O Bloop foi ouvido a 5.000 km",
+    "sh3": "O misterioso bipe do Canadá segue sem explicação"
+   }
+  },
+  "it": {
+   "title": "5 misteriosi suoni dell'oceano e cosa li ha causati",
+   "hook": "I microfoni subacquei hanno registrato suoni che hanno lasciato perplessi gli esperti. Cinque di essi, cosa li ha causati secondo gli scienziati e quali restano senza spiegazione completa.",
+   "shorts": {
+    "sh1": "Una balena canta su una frequenza che nessuno usa",
+    "sh2": "Il Bloop si sentì a 5.000 km",
+    "sh3": "Il misterioso bip del Canada è ancora senza spiegazione"
+   }
+  },
+  "nl": {
+   "title": "5 mysterieuze oceaangeluiden en wat ze veroorzaakte",
+   "hook": "Onderwatermicrofoons namen geluiden op die experts verbaasden. Vijf ervan, wat wetenschappers als oorzaak zien en welke nog niet volledig verklaard zijn.",
+   "shorts": {
+    "sh1": "Een walvis roept op een frequentie die niemand gebruikt",
+    "sh2": "De Bloop was op 5.000 km te horen",
+    "sh3": "De mysterieuze piep uit Canada blijft onverklaard"
+   }
+  },
+  "sv": {
+   "title": "5 mystiska havsljud och vad som orsakade dem",
+   "hook": "Undervattensmikrofoner spelade in ljud som förbryllade experter. Fem av dem, vad forskarna tror orsakade dem och vilka som fortfarande inte är helt förklarade.",
+   "shorts": {
+    "sh1": "En val ropar på en frekvens ingen annan använder",
+    "sh2": "Bloop hördes på 5 000 km avstånd",
+    "sh3": "Det mystiska pipet i Kanada är fortfarande olöst"
+   }
+  },
+  "tr": {
+   "title": "Okyanustan 5 gizemli ses ve nedenleri",
+   "hook": "Sualtı mikrofonları uzmanları şaşırtan sesler kaydetti. Bunlardan beşi, bilim insanlarına göre nedenleri ve hâlâ tam açıklanamayanlar.",
+   "shorts": {
+    "sh1": "Bir balina kimsenin kullanmadığı frekansta ötüyor",
+    "sh2": "Bloop 5.000 km öteden duyuldu",
+    "sh3": "Kanada'daki gizemli bip hâlâ çözülemedi"
+   }
+  },
+  "ru": {
+   "title": "5 загадочных звуков океана и что их вызвало",
+   "hook": "Подводные микрофоны записали звуки, озадачившие учёных. Пять из них: что их вызвало по мнению специалистов и какие до сих пор не объяснены.",
+   "shorts": {
+    "sh1": "Кит поёт на частоте, которой нет ни у кого",
+    "sh2": "Блуп слышали за 5000 км",
+    "sh3": "Загадочный сигнал в Канаде до сих пор не объяснён"
+   }
+  },
+  "uk": {
+   "title": "5 загадкових звуків океану і що їх спричинило",
+   "hook": "Підводні мікрофони записали звуки, що спантеличили вчених. П'ять із них: що їх спричинило на думку науковців і які досі не пояснені.",
+   "shorts": {
+    "sh1": "Кит співає на частоті, якої немає ні в кого",
+    "sh2": "Блуп чули за 5000 км",
+    "sh3": "Загадковий сигнал у Канаді досі не пояснено"
+   }
+  },
+  "ar": {
+   "title": "5 أصوات غامضة في المحيط وما الذي سبّبها",
+   "hook": "التقطت ميكروفونات تحت الماء أصواتًا حيّرت الخبراء. خمسة منها، وما سبّبها بحسب العلماء، وأيها لا يزال غير مفسَّر بالكامل.",
+   "shorts": {
+    "sh1": "حوت ينادي بتردد لا يستخدمه أحد",
+    "sh2": "سُمع صوت بلوب على بُعد 5000 كم",
+    "sh3": "الصفير الغامض في كندا بلا تفسير حتى اليوم"
+   }
+  },
+  "hi": {
+   "title": "समुद्र की 5 रहस्यमयी आवाज़ें और उनका कारण",
+   "hook": "पानी के नीचे के माइक्रोफ़ोन ने ऐसी आवाज़ें पकड़ीं जिन्होंने विशेषज्ञों को चौंका दिया। उनमें से पाँच, वैज्ञानिक क्या मानते हैं और कौन सी अब भी पूरी तरह अनसुलझी हैं।",
+   "shorts": {
+    "sh1": "एक व्हेल ऐसी आवृत्ति पर पुकारती है जो कोई और नहीं",
+    "sh2": "ब्लूप 5,000 किमी दूर तक सुनाई दिया",
+    "sh3": "कनाडा की रहस्यमयी बीप आज भी अनसुलझी है"
+   }
+  },
+  "id": {
+   "title": "5 suara misterius laut dan penyebabnya",
+   "hook": "Mikrofon bawah air merekam suara yang membuat para ahli terdiam. Lima di antaranya, penyebabnya menurut ilmuwan, dan mana yang belum sepenuhnya terjelaskan.",
+   "shorts": {
+    "sh1": "Paus memanggil di frekuensi yang tak dipakai siapa pun",
+    "sh2": "Bloop terdengar sampai 5.000 km",
+    "sh3": "Bunyi misterius di Kanada masih belum terjelaskan"
+   }
+  },
+  "ja": {
+   "title": "海の謎の音5選とその正体",
+   "hook": "水中マイクが専門家を驚かせた音を記録しました。そのうち5つと、科学者が考える原因、今も完全には解明されていないもの。",
+   "shorts": {
+    "sh1": "誰も使わない周波数で鳴くクジラ",
+    "sh2": "ブループは5000km先まで聞こえた",
+    "sh3": "カナダの謎の電子音は今も未解明"
+   }
+  },
+  "ko": {
+   "title": "바다의 미스터리 소리 5가지와 그 정체",
+   "hook": "수중 마이크가 전문가들을 당황시킨 소리를 녹음했습니다. 그중 다섯 가지와 과학자들이 보는 원인, 아직 완전히 설명되지 않은 것들.",
+   "shorts": {
+    "sh1": "아무도 쓰지 않는 주파수로 우는 고래",
+    "sh2": "블루프는 5,000km 밖에서도 들렸다",
+    "sh3": "캐나다의 수수께끼 신호음은 아직 미해결"
+   }
+  },
+  "vi": {
+   "title": "5 âm thanh bí ẩn của đại dương và nguyên nhân",
+   "hook": "Micro dưới nước đã thu những âm thanh khiến chuyên gia sững sờ. Năm âm thanh trong số đó, nguyên nhân theo các nhà khoa học và âm nào vẫn chưa được giải thích đầy đủ.",
+   "shorts": {
+    "sh1": "Một con cá voi hát ở tần số không ai dùng",
+    "sh2": "Tiếng Bloop nghe được từ 5.000 km",
+    "sh3": "Tiếng bíp bí ẩn ở Canada vẫn chưa có lời giải"
+   }
+  },
+  "th": {
+   "title": "5 เสียงลึกลับจากมหาสมุทรและสาเหตุ",
+   "hook": "ไมโครโฟนใต้น้ำบันทึกเสียงที่ทำให้ผู้เชี่ยวชาญงุนงง 5 เสียงในนั้น สาเหตุตามที่นักวิทยาศาสตร์คิด และเสียงไหนยังอธิบายไม่ได้เต็มที่",
+   "shorts": {
+    "sh1": "วาฬร้องด้วยความถี่ที่ไม่มีใครใช้",
+    "sh2": "เสียงบลูปได้ยินไกลถึง 5,000 กม.",
+    "sh3": "เสียงปิ๊งลึกลับในแคนาดายังไม่มีคำตอบ"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Underwater microphones have recorded sounds that made experts stop and stare. One was loud enough to be heard more than five thousand kilometres away. Stay for all five, and you will learn what made each one, and which are still not fully explained.",
+   "queries": [
+    "Hydrophone",
+    "Ocean waves",
+    "Ocean",
+    "Underwater"
+   ],
+   "vqueries": [
+    "ocean underwater",
+    "deep sea"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The ears in the sea",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How do we even hear the ocean? With hydrophones, underwater microphones. In the nineteen nineties, the US Navy partly declassified its SOSUS hydrophone arrays, built to listen for submarines, and scientists started using them to study the sea. Sound travels astonishingly far underwater. So what did the ears of the Navy pick up that nobody expected?",
+   "queries": [
+    "Hydrophone",
+    "Submarine",
+    "Ocean sonar",
+    "Spectrogram"
+   ],
+   "vqueries": [
+    "ocean underwater",
+    "submarine"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Number five: the Ping",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number five is the Ping. In the summer of twenty sixteen, ships' sonars picked up a hum or a beep in the Fury and Hecla Strait, in northern Canada. Canadian military investigators went to the source and found no anomalies on the seabed. The cause is still unresolved. Possible explanations include sonar surveys nearby or ice acoustics in the Arctic. So this one is still open. Is the next one different?",
+   "queries": [
+    "Fury and Hecla Strait",
+    "Arctic ocean",
+    "Sonar",
+    "Arctic ice"
+   ],
+   "vqueries": [
+    "arctic ice",
+    "ocean waves"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Number four: Julia and Slow Down",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number four is a pair. Julia was recorded on March first, nineteen ninety-nine, and lasted about two minutes and forty-three seconds. It was loud enough to be heard across the whole Equatorial Pacific array. NOAA said the source was most likely a large iceberg that had run aground off Antarctica. Slow Down, in nineteen ninety-seven, lasted about seven minutes, and its frequency slowly fell. Same idea: an iceberg grinding to a halt.",
+   "queries": [
+    "Iceberg",
+    "Antarctica",
+    "Iceberg grounding",
+    "Antarctic ocean"
+   ],
+   "vqueries": [
+    "iceberg",
+    "antarctica"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If ocean mysteries are your thing, subscribe. A new fact video comes out every day. Now, number three.",
+   "queries": [
+    "Ocean"
+   ],
+   "vqueries": [
+    "ocean"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Fog.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "Number three: Upsweep",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number three is Upsweep. NOAA began recording it in August nineteen ninety-one. It is a long train of narrow sounds, each rising in pitch over several seconds, roughly near fifty-four degrees south, one hundred and forty west, between New Zealand and South America. It has been picked up across the Pacific and has faded since. NOAA scientists suspect underwater volcanic activity, but it peaks in spring and autumn, and that is unexplained. Could a volcano follow the seasons?",
+   "queries": [
+    "Underwater volcano",
+    "Hydrothermal vent",
+    "Pacific Ocean",
+    "Seafloor"
+   ],
+   "vqueries": [
+    "underwater volcano",
+    "ocean waves"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Own maths: the distance",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Before the top two, a scale check. Bloop was heard on sensors more than five thousand kilometres away, about the distance from New York to Ireland. Imagine somebody shouting in New York, and microphones in Dublin hearing it clearly. That means the source was either enormous, or extremely powerful, or both. What kind of thing does that?",
+   "queries": [
+    "New York",
+    "Ireland",
+    "Atlantic Ocean",
+    "Map"
+   ],
+   "vqueries": [
+    "map",
+    "ocean waves"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Number two: the loneliest whale",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number two is a voice with a name: the fifty-two-hertz whale. First recorded in nineteen eighty-nine, its calls sit at fifty-two hertz, while blue whales usually call at ten to thirty-nine and fin whales at about twenty. It was tracked from the Aleutian Islands down to California, swimming roughly thirty to seventy kilometres a day. Woods Hole scientists could not identify its species. Is it really alone?",
+   "queries": [
+    "Blue whale",
+    "Whale",
+    "Humpback whale",
+    "Ocean"
+   ],
+   "vqueries": [
+    "whale",
+    "ocean underwater"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The whale twist",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The twist is that the story is more careful than the legend. Its call has deepened to about fifty hertz by two thousand and four. In twenty ten, calls in California suggested a second whale may also call at fifty-two. Scientists say it might be a hybrid or a whale with a different call, but nobody has confirmed that. So the lonely whale may not be lonely, and it is not proven what it is.",
+   "queries": [
+    "Whale song",
+    "Blue whale",
+    "Fin whale",
+    "Pacific Ocean"
+   ],
+   "vqueries": [
+    "whale",
+    "ocean underwater"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Number one: the Bloop",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And number one: the Bloop. In nineteen ninety-seven, NOAA recorded a very powerful, ultra-low sound that rose in frequency over about one minute. It was heard on multiple sensors more than five thousand kilometres away, and traced to a remote spot in the South Pacific, west of the southern tip of South America. At first, people asked: could it be a creature? The sound resembled one, but it was far more powerful than any animal call.",
+   "queries": [
+    "Bloop",
+    "South Pacific",
+    "Ocean",
+    "Spectrogram"
+   ],
+   "vqueries": [
+    "ocean waves",
+    "deep sea"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "What it really was",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what NOAA says. The sounds are consistent with icequakes generated by large icebergs as they crack and fracture. NOAA hydrophones in the Scotia Sea heard many icequakes with spectrograms very similar to Bloop. NOAA's own recordings are sped up sixteen times so humans can hear them. So no monster, but not the whole story either, since no single iceberg has been pinned down.",
+   "queries": [
+    "Iceberg",
+    "Icequake",
+    "Scotia Sea",
+    "Antarctic ice"
+   ],
+   "vqueries": [
+    "iceberg",
+    "antarctica"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "How scientists read a sound",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How do experts tell an iceberg from an animal? They turn each sound into a picture called a spectrogram, with time across and pitch up the side. Whale calls tend to sit in narrower bands of pitch, while NOAA describes iceberg sounds as broad-spectrum noise. When Bloop's picture matched many icequakes in the Scotia Sea, the monster idea faded. Is a match the same as proof?",
+   "queries": [
+    "Spectrogram",
+    "Sound wave",
+    "Waveform",
+    "Whale song"
+   ],
+   "vqueries": [
+    "laboratory",
+    "ocean waves"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "A common mistake",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now a common mistake. People hear unexplained and think alien or monster. In science, unexplained simply means we have not got enough data yet. Every sound on this list has a natural candidate: ice, volcanoes, sonar, or a whale. The honest answer for some is, probably, but not proven. Keeping that gap open is how real discoveries get made.",
+   "queries": [
+    "Scientist",
+    "Ocean",
+    "Question mark",
+    "Research"
+   ],
+   "vqueries": [
+    "research ship",
+    "ocean underwater"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Why it matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does this matter to you? Because it shows how science works. A strange sound is first a mystery, then a hypothesis, then a pattern across hundreds of recordings. Icebergs, volcanoes and whales fill the ocean with noise we cannot hear. And the unexplained leftovers are where the next discoveries hide. Which of the five do you think is still the strangest?",
+   "queries": [
+    "Ocean",
+    "Scientist",
+    "Research vessel",
+    "Hydrophone"
+   ],
+   "vqueries": [
+    "research ship",
+    "ocean waves"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So that is the countdown. A ping that is still open, icebergs that moan, a volcano that may follow the seasons, a whale on its own frequency, and a Bloop that turned out to be ice. The ocean is never silent, we just needed ears. If you want to go deeper, watch this video next.",
+   "queries": [
+    "Ocean",
+    "Deep sea",
+    "Iceberg",
+    "Whale"
+   ],
+   "vqueries": [
+    "ocean underwater",
+    "deep sea"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Whale Calls at a Frequency Nobody Else Does",
+   "text": "One whale calls at a frequency no other whale uses. It was first recorded in nineteen eighty-nine at fifty-two hertz, while blue whales call at ten to thirty-nine. It was tracked from Alaska to California for years. Scientists still cannot say for sure what it is, and a second caller may exist. One whale calls at a frequency nobody else uses.",
+   "source_segs": [
+    "s08",
+    "s09"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "The 52-hertz whale: recorded since 1989, still not identified.",
+   "hashtags": [
+    "#shorts",
+    "#ocean",
+    "#whales",
+    "#mystery"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Bloop Was Heard 5,000 Kilometres Away",
+   "text": "A sound in the ocean was heard by sensors more than five thousand kilometres away. That is about New York to Ireland. In nineteen ninety-seven, NOAA recorded the Bloop, a powerful sound that rose in pitch for about one minute. People wondered about a giant creature. NOAA says it fits icequakes from cracking icebergs. A sound in the ocean was heard five thousand kilometres away.",
+   "source_segs": [
+    "s10",
+    "s11"
+   ],
+   "music": "Lost_Frontier.mp3",
+   "desc_line": "The 1997 Bloop was heard more than 5,000 km away; NOAA links it to icequakes.",
+   "hashtags": [
+    "#shorts",
+    "#ocean",
+    "#bloop",
+    "#noaa"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Canada's Ocean Ping Is Still Unsolved",
+   "text": "In the summer of twenty sixteen, sonars in northern Canada picked up a strange beep. It came from the Fury and Hecla Strait. Military investigators went to the source and found no anomalies on the seabed. Still today, nobody can say what caused it, only that it might be sonar surveys or Arctic ice. Canada's ocean ping is still unsolved.",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "A 2016 beep in Canada's Arctic has no confirmed explanation.",
+   "hashtags": [
+    "#shorts",
+    "#ocean",
+    "#mystery",
+    "#arctic"
+   ]
+  }
+ ],
+ "status": "ready"
+}
