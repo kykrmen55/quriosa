@@ -1,0 +1,488 @@
+{
+ "id": "021-winter-solstice-2026",
+ "status": "ready",
+ "news": true,
+ "why": "Space/sky story of Dec 21, 2026: winter solstice at 3:50 p.m. EST; most-searched sky event of the day (Fox, RMG, Farmers' Almanac, NBC Chicago, Boston Globe, EarthSky)",
+ "title": "Winter Solstice 2026: Why Today Isn't the Earliest Sunset",
+ "title_options": [
+  "Winter Solstice 2026: Why Today Isn't the Earliest Sunset",
+  "Shortest Day of the Year 2026: What Really Happens Today",
+  "Why the Shortest Day Isn't the Earliest Sunset"
+ ],
+ "topic": "December 21, 2026 winter solstice (3:50 p.m. EST / 20:50 UTC): shortest day vs earliest sunset, seasons myths",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Zimní slunovrat 2026: proč dnes nezapadá slunce nejdřív",
+   "hook": "21. prosince 2026 je nejkratší den roku na severní polokouli. Ale nejdřív slunce zapadlo už před dvěma týdny – a tady je proč.",
+   "shorts": {
+    "sh1": "Nejkratší den není den s nejdřívějším západem",
+    "sh2": "Země je v zimě nejblíž Slunci",
+    "sh3": "Dnes se Slunce na chvíli zastaví"
+   }
+  },
+  "sk": {
+   "title": "Zimný slnovrat 2026: prečo dnes slnko nezapadá najskôr",
+   "hook": "21. decembra 2026 je najkratší deň roka na severnej pologuli. No najskôr zapadlo slnko už pred dvoma týždňami – a tu je prečo.",
+   "shorts": {
+    "sh1": "Najkratší deň nie je deň s najskorším západom",
+    "sh2": "Zem je v zime najbližšie k Slnku",
+    "sh3": "Dnes sa Slnko na chvíľu zastaví"
+   }
+  },
+  "pl": {
+   "title": "Przesilenie zimowe 2026: dlaczego dziś nie ma najwcześniejszego zachodu słońca",
+   "hook": "21 grudnia 2026 to najkrótszy dzień roku na półkuli północnej. Ale najwcześniejszy zachód słońca był już dwa tygodnie temu – oto dlaczego.",
+   "shorts": {
+    "sh1": "Najkrótszy dzień to nie najwcześniejszy zachód",
+    "sh2": "Zimą Ziemia jest najbliżej Słońca",
+    "sh3": "Dziś Słońce na chwilę się zatrzymuje"
+   }
+  },
+  "de": {
+   "title": "Wintersonnenwende 2026: Warum heute nicht der früheste Sonnenuntergang ist",
+   "hook": "Der 21. Dezember 2026 ist der kürzeste Tag des Jahres im Norden. Doch der früheste Sonnenuntergang war schon vor zwei Wochen – hier ist der Grund.",
+   "shorts": {
+    "sh1": "Der kürzeste Tag hat nicht den frühesten Sonnenuntergang",
+    "sh2": "Im Winter ist die Erde der Sonne am nächsten",
+    "sh3": "Heute steht die Sonne fast still"
+   }
+  },
+  "fr": {
+   "title": "Solstice d'hiver 2026 : pourquoi ce n'est pas le coucher de soleil le plus tôt",
+   "hook": "Le 21 décembre 2026 est le jour le plus court de l'année dans l'hémisphère nord. Mais le coucher de soleil le plus précoce a eu lieu il y a deux semaines – voici pourquoi.",
+   "shorts": {
+    "sh1": "Le jour le plus court n'a pas le coucher le plus tôt",
+    "sh2": "En hiver, la Terre est au plus près du Soleil",
+    "sh3": "Aujourd'hui, le Soleil s'arrête presque"
+   }
+  },
+  "es": {
+   "title": "Solsticio de invierno 2026: por qué hoy no es el atardecer más temprano",
+   "hook": "El 21 de diciembre de 2026 es el día más corto del año en el hemisferio norte. Pero el atardecer más temprano fue hace dos semanas: te explicamos por qué.",
+   "shorts": {
+    "sh1": "El día más corto no tiene el atardecer más temprano",
+    "sh2": "En invierno la Tierra está más cerca del Sol",
+    "sh3": "Hoy el Sol casi se detiene"
+   }
+  },
+  "pt": {
+   "title": "Solstício de inverno 2026: por que hoje não é o pôr do sol mais cedo",
+   "hook": "21 de dezembro de 2026 é o dia mais curto do ano no hemisfério norte. Mas o pôr do sol mais cedo foi há duas semanas – veja por quê.",
+   "shorts": {
+    "sh1": "O dia mais curto não tem o pôr do sol mais cedo",
+    "sh2": "No inverno a Terra está mais perto do Sol",
+    "sh3": "Hoje o Sol quase para"
+   }
+  },
+  "it": {
+   "title": "Solstizio d'inverno 2026: perché oggi non c'è il tramonto più presto",
+   "hook": "Il 21 dicembre 2026 è il giorno più corto dell'anno nell'emisfero nord. Ma il tramonto più precoce c'è stato due settimane fa: ecco perché.",
+   "shorts": {
+    "sh1": "Il giorno più corto non ha il tramonto più presto",
+    "sh2": "In inverno la Terra è più vicina al Sole",
+    "sh3": "Oggi il Sole quasi si ferma"
+   }
+  },
+  "nl": {
+   "title": "Winterzonnewende 2026: waarom vandaag niet de vroegste zonsondergang is",
+   "hook": "21 december 2026 is de kortste dag van het jaar op het noordelijk halfrond. Maar de vroegste zonsondergang was al twee weken geleden – dit is waarom.",
+   "shorts": {
+    "sh1": "De kortste dag heeft niet de vroegste zonsondergang",
+    "sh2": "In de winter staat de aarde het dichtst bij de zon",
+    "sh3": "Vandaag staat de zon bijna stil"
+   }
+  },
+  "sv": {
+   "title": "Vintersolståndet 2026: varför idag inte har den tidigaste solnedgången",
+   "hook": "Den 21 december 2026 är årets kortaste dag på norra halvklotet. Men den tidigaste solnedgången var redan för två veckor sedan – här är varför.",
+   "shorts": {
+    "sh1": "Kortaste dagen har inte tidigaste solnedgången",
+    "sh2": "På vintern är jorden närmast solen",
+    "sh3": "Idag står solen nästan still"
+   }
+  },
+  "tr": {
+   "title": "Kış gündönümü 2026: Bugün neden en erken gün batımı değil",
+   "hook": "21 Aralık 2026, kuzey yarımkürede yılın en kısa günü. Ama en erken gün batımı iki hafta önceydi – nedeni şu.",
+   "shorts": {
+    "sh1": "En kısa gün en erken gün batımı değildir",
+    "sh2": "Kışın Dünya Güneş'e en yakındır",
+    "sh3": "Bugün Güneş neredeyse duruyor"
+   }
+  },
+  "ru": {
+   "title": "Зимнее солнцестояние 2026: почему сегодня не самый ранний закат",
+   "hook": "21 декабря 2026 года — самый короткий день в году в Северном полушарии. Но самый ранний закат был две недели назад — вот почему.",
+   "shorts": {
+    "sh1": "Самый короткий день — не самый ранний закат",
+    "sh2": "Зимой Земля ближе всего к Солнцу",
+    "sh3": "Сегодня Солнце почти замирает"
+   }
+  },
+  "uk": {
+   "title": "Зимове сонцестояння 2026: чому сьогодні не найраніший захід сонця",
+   "hook": "21 грудня 2026 року — найкоротший день року в Північній півкулі. Але найраніший захід сонця був два тижні тому — ось чому.",
+   "shorts": {
+    "sh1": "Найкоротший день — не найраніший захід",
+    "sh2": "Взимку Земля найближче до Сонця",
+    "sh3": "Сьогодні Сонце майже завмирає"
+   }
+  },
+  "ar": {
+   "title": "الانقلاب الشتوي 2026: لماذا لا يكون اليوم أبكر غروب للشمس",
+   "hook": "21 ديسمبر 2026 هو أقصر يوم في السنة في نصف الكرة الشمالي. لكن أبكر غروب كان قبل أسبوعين — وهذا هو السبب.",
+   "shorts": {
+    "sh1": "أقصر يوم ليس أبكر غروب",
+    "sh2": "الأرض أقرب ما تكون إلى الشمس في الشتاء",
+    "sh3": "اليوم تكاد الشمس تتوقف"
+   }
+  },
+  "hi": {
+   "title": "शीतकालीन संक्रांति 2026: आज सबसे जल्दी सूर्यास्त क्यों नहीं है",
+   "hook": "21 दिसंबर 2026 उत्तरी गोलार्ध में साल का सबसे छोटा दिन है। लेकिन सबसे जल्दी सूर्यास्त दो हफ्ते पहले हो चुका – जानिए क्यों।",
+   "shorts": {
+    "sh1": "सबसे छोटा दिन सबसे जल्दी सूर्यास्त नहीं होता",
+    "sh2": "सर्दियों में पृथ्वी सूर्य के सबसे करीब होती है",
+    "sh3": "आज सूर्य लगभग ठहर जाता है"
+   }
+  },
+  "id": {
+   "title": "Titik balik Matahari musim dingin 2026: kenapa hari ini bukan matahari terbenam paling awal",
+   "hook": "21 Desember 2026 adalah hari terpendek tahun ini di belahan Bumi utara. Tapi matahari terbenam paling awal terjadi dua minggu lalu – ini alasannya.",
+   "shorts": {
+    "sh1": "Hari terpendek bukan matahari terbenam paling awal",
+    "sh2": "Bumi paling dekat dengan Matahari saat musim dingin",
+    "sh3": "Hari ini Matahari nyaris berhenti"
+   }
+  },
+  "ja": {
+   "title": "2026年冬至:今日が日没最速の日ではない理由",
+   "hook": "2026年12月21日は北半球で一年で最も昼が短い日です。でも日没が最も早かったのは2週間前――その理由はこちら。",
+   "shorts": {
+    "sh1": "いちばん短い日は日没がいちばん早い日ではない",
+    "sh2": "冬、地球は太陽にいちばん近い",
+    "sh3": "今日、太陽はほぼ立ち止まる"
+   }
+  },
+  "ko": {
+   "title": "2026 동지: 오늘이 해가 가장 일찍 지는 날이 아닌 이유",
+   "hook": "2026년 12월 21일은 북반구에서 1년 중 낮이 가장 짧은 날입니다. 하지만 해가 가장 일찍 진 날은 2주 전이었습니다. 그 이유는 이렇습니다.",
+   "shorts": {
+    "sh1": "가장 짧은 날이 일몰이 가장 빠른 날은 아니다",
+    "sh2": "겨울에 지구는 태양에 가장 가깝다",
+    "sh3": "오늘 태양은 거의 멈춘다"
+   }
+  },
+  "vi": {
+   "title": "Đông chí 2026: Vì sao hôm nay không phải ngày Mặt Trời lặn sớm nhất",
+   "hook": "Ngày 21 tháng 12 năm 2026 là ngày ngắn nhất năm ở Bắc bán cầu. Nhưng Mặt Trời lặn sớm nhất đã diễn ra hai tuần trước – đây là lý do.",
+   "shorts": {
+    "sh1": "Ngày ngắn nhất không có hoàng hôn sớm nhất",
+    "sh2": "Mùa đông Trái Đất gần Mặt Trời nhất",
+    "sh3": "Hôm nay Mặt Trời gần như đứng yên"
+   }
+  },
+  "th": {
+   "title": "ครีษมายันฤดูหนาว 2026: ทำไมวันนี้ไม่ใช่วันที่ตะวันตกดินเร็วที่สุด",
+   "hook": "21 ธันวาคม 2026 คือวันที่สั้นที่สุดของปีในซีกโลกเหนือ แต่ตะวันตกดินเร็วที่สุดเกิดขึ้นไปแล้วเมื่อสองสัปดาห์ก่อน – นี่คือเหตุผล",
+   "shorts": {
+    "sh1": "วันที่สั้นที่สุดไม่ใช่วันตะวันตกดินเร็วที่สุด",
+    "sh2": "ฤดูหนาวโลกอยู่ใกล้ดวงอาทิตย์ที่สุด",
+    "sh3": "วันนี้ดวงอาทิตย์เกือบหยุดนิ่ง"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "The winter solstice arrives on December 21, 2026 at 3:50 p.m. Eastern. It is the shortest day of the year in the Northern Hemisphere, yet the earliest sunset was already two weeks ago. Here is why.",
+  "tags": [
+   "winter solstice",
+   "winter solstice 2026",
+   "shortest day of the year",
+   "earliest sunset",
+   "seasons",
+   "space news",
+   "explained"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "myth-vs-fact",
+ "style": "classic",
+ "grade": "space",
+ "outro_text": "DAYS GET LONGER NOW",
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "SHORTEST DAY?",
+  "highlight": "SHORTEST",
+  "badge": "NOT EARLIEST SUNSET",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.fox5ny.com/news/winter-solstice-2026-exact-date-time-shortest-day-year-arrives",
+  "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day",
+  "https://www.farmersalmanac.com/earliest-sunset-latest-sunrise-winter-solstice",
+  "https://www.nbcchicago.com/weather/winter-solstice-2026-when-is-the-shortest-day-of-the-year-and-when-will-sunsets-get-later/4025749/",
+  "https://www.bostonglobe.com/2026/12/05/metro/losing-daylight-winter-darkness-new-england/",
+  "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/",
+  "https://space.com/winter-solstice"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Today's solstice",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Today, December twenty-first, is the shortest day of the year in the Northern Hemisphere. But it is not the day the sun sets earliest. By the end of this video you'll know why, what really happens at the solstice, and when your evenings finally get brighter. The solstice arrives at three-fifty p.m. Eastern time on Monday, December twenty-first, twenty twenty-six. That is twenty-fifty Universal Time, or ten-fifty in the evening in central Europe. So what exactly happens at that moment?",
+   "queries": [
+    "winter solstice",
+    "sun low sky winter",
+    "Earth axial tilt"
+   ],
+   "vqueries": [
+    "winter sunset",
+    "sun low horizon winter",
+    "snow landscape sunset"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s02",
+   "chapter": "What a solstice is",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A solstice is not a day. It is a moment. It is the instant the Sun reaches its farthest point south in our sky, directly over the Tropic of Capricorn, at twenty-three point four degrees south latitude. The word comes from Latin and means the sun stands still. After that moment, the Sun slowly turns back north. For us in the Northern Hemisphere, that means the day with the least daylight, and the start of astronomical winter. Why does the Sun swing north and south at all?",
+   "queries": [
+    "solstice diagram",
+    "Tropic of Capricorn",
+    "Earth orbit seasons diagram"
+   ],
+   "vqueries": [
+    "earth rotating",
+    "sun rising timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Myth one: distance",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the first myth. Many people think winter happens because Earth is farther from the Sun. It is the opposite. Earth is actually closest to the Sun in early January, in the middle of Northern winter. Seasons come from the tilt of Earth's axis, about twenty-three point four degrees. In December our half of the planet leans away from the Sun. The light hits at a low angle, spreads out over more ground, and has to cross more air. That means less heat and shorter days. And while we shiver, Australia is having its longest day of the year. Is today also the coldest day?",
+   "queries": [
+    "Earth axial tilt diagram",
+    "Australia summer beach",
+    "winter frost"
+   ],
+   "vqueries": [
+    "frost winter morning",
+    "beach summer australia",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Myth two: coldest day",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number two: the solstice is the coldest day. It almost never is. In the United States the coldest days usually come between mid-December and late January. Why the delay? Because the ground and the oceans store heat all summer and release it slowly. Earth is still losing more heat each night than it gets each day, so temperatures keep falling for weeks after the solstice. Scientists call this seasonal lag. Think of a pan on a stove. Turn the burner down, and the pan stays hot for a while. The shortest day is the burner at its lowest. The coldest weeks come later. So here is the real puzzle: if today is the shortest day, why did the sun already set earliest two weeks ago?",
+   "queries": [
+    "snow storm",
+    "frozen lake",
+    "winter city"
+   ],
+   "vqueries": [
+    "snow falling",
+    "frozen lake winter",
+    "cold winter city"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Myth three: earliest sunset",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This is the one that surprises almost everyone. The earliest sunset of the year does not happen on the shortest day. In the continental United States it arrives about one to three weeks before the solstice, depending on how far north you live. In New England it was around December eighth, when the sun set at roughly four-eleven p.m. Meanwhile the latest sunrise comes after the solstice, in early January. So the shortest day sits in the middle. Evenings started getting lighter a while ago, and mornings will keep getting darker for another two weeks. How can that possibly work?",
+   "queries": [
+    "sunset winter evening",
+    "clock sunset",
+    "Boston winter evening"
+   ],
+   "vqueries": [
+    "sunset timelapse",
+    "clock ticking",
+    "winter evening city"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Clock time vs sun time",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The answer is that our clocks and the real Sun do not agree. A clock divides the day into exactly twenty-four hours. But the real Sun, from one noon to the next, is not always exactly twenty-four hours. Earth's orbit is an oval, and Earth moves faster in winter, so it needs a little extra rotation to bring the Sun back to the same spot. Add the axial tilt, and around the solstice the Sun's noon slips later by roughly half a minute each day. That slow drift pushes sunsets later and sunrises later at the same time. The shortest day, measured from sunrise to sunset, still happens today. But the clock-time sunset has already started moving later. Where does this matter most?",
+   "queries": [
+    "analemma",
+    "sundial",
+    "Earth orbit ellipse"
+   ],
+   "vqueries": [
+    "sundial shadow",
+    "time lapse sun sky",
+    "clock face closeup"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "What it means for you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what it means for you. The farther from the equator you live, the bigger the gap between the earliest sunset and the shortest day. And the first days after the solstice add only seconds of daylight, not minutes. Most of that extra light shows up in the evening first, so by early January you will notice it after work. The mornings stay dark until about the end of the first week of January. If you live north of the Arctic Circle, the sun may not rise at all for weeks. If you live near the equator, the difference is tiny. If this explained something you always wondered about, subscribe. There is a new story every day. And one more thing makes this day famous. What did people do about it long ago?",
+   "queries": [
+    "Arctic polar night",
+    "northern lights winter",
+    "equator sunrise"
+   ],
+   "vqueries": [
+    "polar night aurora",
+    "arctic winter",
+    "northern lights"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Ancient solstice",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "People have watched this day for thousands of years. Stonehenge in England is lined up with the midwinter sunset and the midsummer sunrise, and many archaeologists think the winter side was the main event. At the solstice, the sun sets between the great stones, and for ancient farmers it was proof that the dark half of the year was over. Festivals around the solstice, from Roman Saturnalia to Yule, grew from the same relief that light was coming back. The idea is simple and powerful. The longest night is the turning point. And it all comes from a tilt of just twenty-three point four degrees. What happens next?",
+   "queries": [
+    "Stonehenge winter solstice",
+    "Stonehenge sunset",
+    "Yule log"
+   ],
+   "vqueries": [
+    "Stonehenge",
+    "sunset stones",
+    "candle winter night"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s09",
+   "chapter": "What happens next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the timeline. Today is the shortest day in the Northern Hemisphere, with the solstice at three-fifty p.m. Eastern. The earliest sunsets are already behind us. The latest sunrises come in early January. The full Moon follows on December twenty-fourth, and the coldest weeks usually arrive between now and late January. After today, every day gets a little longer. First by seconds, then by minutes, until the June solstice, when the Northern Hemisphere has its longest day. The shortest day is not a low point to dread. It is the turning point. Tonight, look at the clock at sunset, and remember that it is already running late. If you want more space and science explained fast, watch this next one.",
+   "queries": [
+    "sunrise winter morning",
+    "Moon night December",
+    "calendar December"
+   ],
+   "vqueries": [
+    "sunrise winter morning",
+    "full moon night",
+    "night sky stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The Shortest Day Isn't the Earliest Sunset",
+   "text": "The shortest day of the year does not have the earliest sunset. In New England the earliest sunset came around December eighth. Today, December twenty-first, is the shortest day anyway. The latest sunrise won't come until early January. Our clocks and the real Sun drift apart in winter, so the dark evenings ended before the shortest day did. And that is why the shortest day isn't the earliest sunset.",
+   "source_segs": [
+    "s05"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "Earliest sunset came around December 8; the shortest day is December 21, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#solstice",
+    "#science",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Earth Is Closest to the Sun in Winter",
+   "text": "Earth is closest to the Sun in the middle of Northern winter. In early January, we are at our nearest point. So why is it cold? The tilt of Earth's axis, about twenty-three point four degrees, points our half away from the Sun in December. Australia gets its longest day today. Distance doesn't make seasons. Tilt does. Earth is closest to the Sun in winter.",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Seasons come from Earth's 23.4 degree tilt, not distance from the Sun.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#earth",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The Sun Stands Still Today, Almost",
+   "text": "The Sun stands still today. That's literally what solstice means in Latin. At three-fifty p.m. Eastern on December twenty-first, the Sun reaches its farthest point south, over the Tropic of Capricorn. Then it turns back north. Ancient builders lined up Stonehenge with this moment. From tomorrow every day gets longer, first by seconds, then by minutes. The Sun stands still today.",
+   "source_segs": [
+    "s02",
+    "s08"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "The 2026 winter solstice is Dec 21 at 3:50 p.m. EST (20:50 UTC).",
+   "hashtags": [
+    "#shorts",
+    "#solstice",
+    "#space",
+    "#history"
+   ]
+  }
+ ]
+}

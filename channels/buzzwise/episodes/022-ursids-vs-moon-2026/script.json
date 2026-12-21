@@ -1,0 +1,510 @@
+{
+ "id": "022-ursids-vs-moon-2026",
+ "status": "ready",
+ "news": true,
+ "why": "Sky story of Dec 21-22, 2026: Ursid meteor shower peaks under a nearly full Moon (EarthSky, Star Walk, Fox 5, Royal Museums Greenwich)",
+ "title": "Ursid Meteor Shower 2026: Can You See It Under a Full Moon?",
+ "title_options": [
+  "Ursid Meteor Shower 2026: Can You See It Under a Full Moon?",
+  "Ursids vs the Moon: What You'll Really See Tonight",
+  "Ursid Meteor Shower Tonight: How Many Meteors to Expect"
+ ],
+ "topic": "Ursid meteor shower peak Dec 21-22, 2026 versus a nearly full Moon (full Moon Dec 24, 01:28 UTC)",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Ursidy 2026: uvidíte meteory pod téměř úplňkem?",
+   "hook": "V noci 21.–22. prosince 2026 vrcholí meteorický roj Ursidy – jenže téměř úplněk jim bude svítit do cesty. Co se dá opravdu vidět?",
+   "shorts": {
+    "sh1": "Jeden meteor za deset minut",
+    "sh2": "Téměř úplněk proti Ursidám",
+    "sh3": "Meteorický roj v Malém voze"
+   }
+  },
+  "sk": {
+   "title": "Ursidy 2026: uvidíte meteory pod takmer splnom?",
+   "hook": "V noci 21.–22. decembra 2026 vrcholí meteorický roj Ursidy – no takmer spln im bude svietiť do cesty. Čo sa dá naozaj vidieť?",
+   "shorts": {
+    "sh1": "Jeden meteor za desať minút",
+    "sh2": "Takmer spln proti Ursidám",
+    "sh3": "Meteorický roj v Malom voze"
+   }
+  },
+  "pl": {
+   "title": "Ursydy 2026: czy zobaczysz meteory przy prawie pełni Księżyca?",
+   "hook": "W nocy z 21 na 22 grudnia 2026 szczyt roju Ursydów – ale prawie pełny Księżyc będzie im przeszkadzał. Co naprawdę zobaczysz?",
+   "shorts": {
+    "sh1": "Jeden meteor na dziesięć minut",
+    "sh2": "Prawie pełnia kontra Ursydy",
+    "sh3": "Rój meteorów w Małym Wozie"
+   }
+  },
+  "de": {
+   "title": "Ursiden 2026: Sieht man Sternschnuppen bei fast Vollmond?",
+   "hook": "In der Nacht vom 21. auf den 22. Dezember 2026 erreichen die Ursiden ihr Maximum – doch der fast volle Mond stört. Was kann man wirklich sehen?",
+   "shorts": {
+    "sh1": "Eine Sternschnuppe alle zehn Minuten",
+    "sh2": "Fast Vollmond gegen die Ursiden",
+    "sh3": "Der Meteorstrom im Kleinen Wagen"
+   }
+  },
+  "fr": {
+   "title": "Ursides 2026 : voir des étoiles filantes sous une Lune presque pleine ?",
+   "hook": "Dans la nuit du 21 au 22 décembre 2026, les Ursides atteignent leur pic – mais une Lune presque pleine gêne. Que peut-on vraiment voir ?",
+   "shorts": {
+    "sh1": "Une étoile filante toutes les dix minutes",
+    "sh2": "Lune presque pleine contre les Ursides",
+    "sh3": "L'essaim caché dans la Petite Ourse"
+   }
+  },
+  "es": {
+   "title": "Úrsidas 2026: ¿se ven estrellas fugaces con Luna casi llena?",
+   "hook": "En la noche del 21 al 22 de diciembre de 2026 alcanzan su pico las Úrsidas, pero una Luna casi llena estorba. ¿Qué se puede ver de verdad?",
+   "shorts": {
+    "sh1": "Una estrella fugaz cada diez minutos",
+    "sh2": "Luna casi llena contra las Úrsidas",
+    "sh3": "La lluvia de estrellas en la Osa Menor"
+   }
+  },
+  "pt": {
+   "title": "Ursídeos 2026: dá para ver meteoros com a Lua quase cheia?",
+   "hook": "Na noite de 21 para 22 de dezembro de 2026 os Ursídeos chegam ao pico, mas a Lua quase cheia atrapalha. O que dá para ver de verdade?",
+   "shorts": {
+    "sh1": "Um meteoro a cada dez minutos",
+    "sh2": "Lua quase cheia contra os Ursídeos",
+    "sh3": "A chuva de meteoros na Ursa Menor"
+   }
+  },
+  "it": {
+   "title": "Ursidi 2026: si vedono meteore con la Luna quasi piena?",
+   "hook": "Nella notte tra il 21 e il 22 dicembre 2026 gli Ursidi raggiungono il picco, ma la Luna quasi piena disturba. Cosa si vede davvero?",
+   "shorts": {
+    "sh1": "Una meteora ogni dieci minuti",
+    "sh2": "Luna quasi piena contro gli Ursidi",
+    "sh3": "Lo sciame nascosto nell'Orsa Minore"
+   }
+  },
+  "nl": {
+   "title": "Ursiden 2026: zie je vallende sterren bij bijna volle maan?",
+   "hook": "In de nacht van 21 op 22 december 2026 pieken de Ursiden – maar een bijna volle maan zit in de weg. Wat kun je echt zien?",
+   "shorts": {
+    "sh1": "Eén vallende ster per tien minuten",
+    "sh2": "Bijna volle maan tegen de Ursiden",
+    "sh3": "De meteorenzwerm in de Kleine Beer"
+   }
+  },
+  "sv": {
+   "title": "Ursiderna 2026: syns stjärnfall under nästan full måne?",
+   "hook": "Natten mellan 21 och 22 december 2026 når Ursiderna sin topp – men en nästan full måne stör. Vad kan man verkligen se?",
+   "shorts": {
+    "sh1": "Ett stjärnfall var tionde minut",
+    "sh2": "Nästan full måne mot Ursiderna",
+    "sh3": "Meteorsvärmen i Lilla björn"
+   }
+  },
+  "tr": {
+   "title": "Ursid 2026: Neredeyse dolunay altında meteor görülür mü?",
+   "hook": "21–22 Aralık 2026 gecesi Ursid meteor yağmuru zirve yapıyor – ama neredeyse dolunay engel. Gerçekte ne görülebilir?",
+   "shorts": {
+    "sh1": "On dakikada bir meteor",
+    "sh2": "Neredeyse dolunay Ursidlere karşı",
+    "sh3": "Küçük Ayı'da saklı meteor yağmuru"
+   }
+  },
+  "ru": {
+   "title": "Урсиды 2026: видны ли метеоры при почти полной Луне?",
+   "hook": "В ночь на 22 декабря 2026 года пик метеорного потока Урсиды — но почти полная Луна мешает. Что можно увидеть на самом деле?",
+   "shorts": {
+    "sh1": "Один метеор раз в десять минут",
+    "sh2": "Почти полная Луна против Урсид",
+    "sh3": "Метеорный поток в Малой Медведице"
+   }
+  },
+  "uk": {
+   "title": "Урсиди 2026: чи видно метеори за майже повного Місяця?",
+   "hook": "У ніч на 22 грудня 2026 року пік метеорного потоку Урсиди — але майже повний Місяць заважає. Що можна побачити насправді?",
+   "shorts": {
+    "sh1": "Один метеор раз на десять хвилин",
+    "sh2": "Майже повний Місяць проти Урсид",
+    "sh3": "Метеорний потік у Малій Ведмедиці"
+   }
+  },
+  "ar": {
+   "title": "الأورسيدات 2026: هل ترى الشهب تحت قمر شبه مكتمل؟",
+   "hook": "ليلة 21–22 ديسمبر 2026 تبلغ الأورسيدات ذروتها، لكن قمرًا شبه مكتمل يعيق الرؤية. ماذا يمكن أن ترى فعلًا؟",
+   "shorts": {
+    "sh1": "شهاب واحد كل عشر دقائق",
+    "sh2": "قمر شبه مكتمل ضد الأورسيدات",
+    "sh3": "زخة الشهب في الدب الأصغر"
+   }
+  },
+  "hi": {
+   "title": "उर्सिड्स 2026: लगभग पूर्ण चाँद में क्या उल्का दिखेंगे?",
+   "hook": "21–22 दिसंबर 2026 की रात उर्सिड उल्कावृष्टि चरम पर है – पर लगभग पूरा चाँद बाधा है। असल में क्या दिख सकता है?",
+   "shorts": {
+    "sh1": "हर दस मिनट में एक उल्का",
+    "sh2": "लगभग पूरा चाँद बनाम उर्सिड्स",
+    "sh3": "छोटे भालू में छिपी उल्कावृष्टि"
+   }
+  },
+  "id": {
+   "title": "Ursid 2026: Bisakah melihat meteor di bawah Bulan hampir purnama?",
+   "hook": "Malam 21–22 Desember 2026 hujan meteor Ursid mencapai puncak – tapi Bulan hampir purnama mengganggu. Apa yang benar-benar bisa terlihat?",
+   "shorts": {
+    "sh1": "Satu meteor setiap sepuluh menit",
+    "sh2": "Bulan hampir purnama lawan Ursid",
+    "sh3": "Hujan meteor di Beruang Kecil"
+   }
+  },
+  "ja": {
+   "title": "2026年こぐま座流星群:ほぼ満月でも流れ星は見える?",
+   "hook": "2026年12月21日〜22日の夜、こぐま座流星群が極大に。でもほぼ満月が邪魔をします。実際に何が見えるのでしょう?",
+   "shorts": {
+    "sh1": "10分に1個の流れ星",
+    "sh2": "ほぼ満月 対 こぐま座流星群",
+    "sh3": "こぐま座に隠れた流星群"
+   }
+  },
+  "ko": {
+   "title": "2026 우르사이드 유성우: 보름달에 가까운 밤에도 보일까?",
+   "hook": "2026년 12월 21~22일 밤 우르사이드 유성우가 절정이지만 거의 보름달이 방해합니다. 실제로 무엇을 볼 수 있을까요?",
+   "shorts": {
+    "sh1": "10분에 유성 하나",
+    "sh2": "거의 보름달 대 우르사이드",
+    "sh3": "작은곰자리에 숨은 유성우"
+   }
+  },
+  "vi": {
+   "title": "Mưa sao băng Ursid 2026: Có thấy được dưới Trăng gần tròn?",
+   "hook": "Đêm 21–22 tháng 12 năm 2026, mưa sao băng Ursid đạt đỉnh – nhưng Trăng gần tròn gây cản trở. Thực tế bạn thấy được gì?",
+   "shorts": {
+    "sh1": "Cứ mười phút một sao băng",
+    "sh2": "Trăng gần tròn đấu với Ursid",
+    "sh3": "Mưa sao băng ẩn trong chòm Tiểu Hùng"
+   }
+  },
+  "th": {
+   "title": "ฝนดาวตกเออร์ซิดส์ 2026: เห็นได้ไหมใต้พระจันทร์เกือบเต็มดวง",
+   "hook": "คืน 21–22 ธันวาคม 2026 ฝนดาวตกเออร์ซิดส์ถึงจุดสูงสุด แต่พระจันทร์เกือบเต็มดวงรบกวน จะเห็นอะไรได้จริง",
+   "shorts": {
+    "sh1": "ดาวตกหนึ่งดวงทุกสิบนาที",
+    "sh2": "จันทร์เกือบเต็มดวงสู้เออร์ซิดส์",
+    "sh3": "ฝนดาวตกที่ซ่อนในหมีเล็ก"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "The Ursid meteor shower peaks on the night of December 21-22, 2026, but a nearly full Moon lights the sky. Here is how many meteors to expect and how to still see some.",
+  "tags": [
+   "Ursids",
+   "Ursid meteor shower",
+   "meteor shower tonight",
+   "meteor shower 2026",
+   "full moon",
+   "space news",
+   "explained"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "versus",
+ "style": "box",
+ "grade": "space",
+ "outro_text": "LOOK UP TONIGHT",
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "METEORS VS MOON",
+  "highlight": "MOON",
+  "badge": "URSIDS TONIGHT",
+  "side": "left"
+ },
+ "sources": [
+  "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/",
+  "https://starwalk.space/ay/en/ursids",
+  "https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more",
+  "https://www.rmg.co.uk/stories/space-astronomy/ursid-meteor-shower-when-where-see-it-uk",
+  "https://starwalk.space/ay/en/ms-dec"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Tonight's shower",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Tonight a meteor shower peaks, and a nearly full Moon is trying to ruin it. By the end, you'll know how many meteors to expect and the trick to see some. The shower peaks on the night of December twenty-first into the twenty-second, twenty twenty-six. So can anything beat a Moon that bright?",
+   "queries": [
+    "Ursid meteor shower",
+    "meteor night sky",
+    "Little Dipper"
+   ],
+   "vqueries": [
+    "meteor shower night",
+    "night sky stars",
+    "full moon night"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s02",
+   "chapter": "The two fighters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's set up the fight. In one corner, the Ursids: a small shower that is active around the winter solstice and peaks near December twenty-second. EarthSky predicts the peak at about twenty-fifty-nine UTC on December twenty-second, based on American Meteor Society predictions. Other guides put it a little later that night. In the other corner, the Moon. The full Moon arrives at one twenty-eight UTC on December twenty-fourth, so on the peak night it is about ninety to ninety-five percent lit. That is a brutal opponent. How many meteors does the Ursid side bring?",
+   "queries": [
+    "Moon bright night",
+    "Ursa Minor constellation",
+    "night sky winter"
+   ],
+   "vqueries": [
+    "moon bright night",
+    "stars timelapse",
+    "winter night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The numbers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here are the numbers. Under a dark sky with no Moon, the Ursids give about five to ten meteors an hour. Let's do the math. Sixty minutes divided by ten is one meteor every six minutes at best. Divided by five, it is one every twelve minutes at worst. Compare that with last week's Geminids, which can deliver more than a hundred an hour under perfect skies. So the Ursids start as the underdog. Now add a Moon that washes out the faint streaks. Most of the meteors you could see in a dark sky disappear. Only the brightest ones survive. So where do you even look?",
+   "queries": [
+    "meteor streak",
+    "Geminid meteor",
+    "night sky long exposure"
+   ],
+   "vqueries": [
+    "meteor streak night",
+    "long exposure stars",
+    "night sky timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Where to look",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Ursids come from the direction of the Little Dipper, in the constellation Ursa Minor, close to the North Star. That is called the radiant. It is a lucky spot. For most of the Northern Hemisphere, the Little Dipper never sets, so the shower can be seen all night. But you do not need to stare at the radiant. Meteors can appear anywhere in the sky. Looking about halfway up, away from the Moon, is the best idea. Meteors near the radiant look short. The ones farther away show longer tails. Why does a tiny speck make such a big streak?",
+   "queries": [
+    "Little Dipper",
+    "North Star",
+    "Ursa Minor"
+   ],
+   "vqueries": [
+    "north star timelapse",
+    "night sky north",
+    "stars rotating"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "What a meteor is",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A meteor is not a star falling. It is a speck of space dust, often no bigger than a grain of sand, hitting the atmosphere at tens of thousands of miles per hour. The air in front of it is squeezed so hard that it glows, and so does the dust. The Ursids come from dust left behind by a comet called Tuttle. Every December Earth plows through that trail. The grains burn up many miles above your head, long before they reach the ground. So the show is harmless, and free. If you like clear explanations, subscribe. There is a new one every day. But how do you give yourself the best chance tonight?",
+   "queries": [
+    "comet",
+    "meteor atmosphere",
+    "space dust"
+   ],
+   "vqueries": [
+    "comet space",
+    "meteor entering atmosphere",
+    "asteroid space"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "The Moon trick",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the trick. First, let the Moon work for you. Put a building, a hill or a tree between you and the Moon, and look away from it. Second, give your eyes twenty minutes to adjust, and keep your phone dark. Third, be patient. With a bright Moon you may only see a few meteors an hour, and those will be the brightest. Fourth, dress warm. It is the winter solstice, and you will be lying still outside. Looking at a wide piece of sky is better than any telescope or binoculars. Is there any chance this shower surprises us?",
+   "queries": [
+    "person stargazing",
+    "night sky winter",
+    "stars"
+   ],
+   "vqueries": [
+    "person stargazing night",
+    "stars night sky",
+    "winter night"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The wild card",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Sometimes the Ursids do surprise us. Rare outbursts have produced rates of a hundred meteors an hour or more. But those are rare, and nobody can promise one. For tonight, forecasters expect the normal weak show. So the honest score is: the Moon wins on points, but you may still catch a bright one, a fireball even. And the meteor shower is a nice excuse to look up on the longest night of the year. Which of them wins for you, the quiet Ursids or the bright Moon?",
+   "queries": [
+    "fireball meteor",
+    "bright meteor",
+    "Moon over night"
+   ],
+   "vqueries": [
+    "fireball meteor",
+    "bright meteor night",
+    "moon rising"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Reading the forecast",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One thing about the forecast numbers: they describe perfect conditions. Astronomers use a number called the zenithal hourly rate. It is the most meteors one observer could see in an hour with a perfectly dark sky and the radiant straight overhead. Real skies are never perfect. City lights, haze, clouds and a bright Moon all cut that number down, often by more than half. So when a guide says five to ten an hour for the Ursids, treat it as a ceiling, not a promise. In a suburb under a bright Moon, two or three bright ones in an hour would be a good night. Is there anything else in the sky this week?",
+   "queries": [
+    "night sky city lights",
+    "telescope observatory",
+    "sky chart"
+   ],
+   "vqueries": [
+    "city lights night",
+    "observatory telescope",
+    "night sky stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s09",
+   "chapter": "A busy week",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Yes, and this week is packed. The winter solstice happens on December twenty-first at three-fifty p.m. Eastern, twenty-fifty UTC. The Ursids peak the night after. And the full Moon arrives on December twenty-fourth, Christmas Eve, at one twenty-eight UTC. That is the Moon that is trying to ruin the Ursids, and it will be a gorgeous sight rising on the longest nights of the year. So even if the meteors disappoint, the sky will not.",
+   "queries": [
+    "full moon rising",
+    "winter solstice sunset",
+    "night sky"
+   ],
+   "vqueries": [
+    "full moon rising",
+    "winter sunset",
+    "night sky timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Final score",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the final scoreboard. The Ursids peak around December twenty-second, with about five to ten meteors an hour in perfect conditions. The nearly full Moon is about ninety to ninety-five percent lit and gets full on December twenty-fourth. Best case tonight: one bright streak every ten minutes or so. Worst case: you see none, and you still got a long look at the winter sky. After the Ursids, the next big meteor shower of the year is in early January. If you want to understand why the sky does all this, watch this next one.",
+   "queries": [
+    "night sky meteor",
+    "Moon winter",
+    "stars winter"
+   ],
+   "vqueries": [
+    "night sky timelapse",
+    "moon winter night",
+    "stars winter"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "One Meteor Every Ten Minutes Tonight",
+   "text": "The Ursid meteor shower peaks tonight, and it only gives about five to ten meteors an hour. That's one every six to twelve minutes, in a perfect dark sky. Add a nearly full Moon and you may see fewer. But the brightest ones still cut through. Look away from the Moon, wait twenty minutes for your eyes, and be patient. One meteor every ten minutes tonight.",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The Ursids peak around Dec 22, 2026 at 5-10 meteors an hour in dark skies.",
+   "hashtags": [
+    "#shorts",
+    "#meteors",
+    "#space",
+    "#astronomy"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Nearly Full Moon vs the Ursids",
+   "text": "The Moon is about ninety-five percent lit tonight. The Ursid meteors are tiny specks of dust the size of sand. Guess who wins? The Moon drowns out the faint ones. Only the brightest streaks get through. The full Moon arrives at one twenty-eight UTC on December twenty-fourth. Hide behind a building, look away, and wait. A nearly full Moon versus the Ursids is a fair fight.",
+   "source_segs": [
+    "s02"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "Full Moon is Dec 24, 2026 at 01:28 UTC, so the Ursid peak night is nearly full.",
+   "hashtags": [
+    "#shorts",
+    "#moon",
+    "#space",
+    "#meteors"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The Meteor Shower Hiding in the Little Dipper",
+   "text": "There is a meteor shower hiding in the Little Dipper. The Ursids seem to fly out of Ursa Minor, close to the North Star. And for most of the Northern Hemisphere, that spot never sets. The dust comes from comet Tuttle, and every December Earth runs through its trail. The grains burn up miles above you. So the meteor shower hiding in the Little Dipper is harmless and free.",
+   "source_segs": [
+    "s04",
+    "s05"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "Ursids radiate from Ursa Minor near the Little Dipper and come from comet Tuttle's dust.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#comet",
+    "#stars"
+   ]
+  }
+ ]
+}

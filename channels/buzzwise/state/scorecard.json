@@ -1,0 +1,28 @@
+[
+ {
+  "date": "2026-12-20",
+  "channel": "buzzwise",
+  "subs": 23,
+  "long_per_day": 1,
+  "shorts_n": 36,
+  "shorts_median": 54,
+  "shorts_duds_pct": 50,
+  "long_n": 13,
+  "long_median": 3,
+  "long_avg_view_pct": 21.7,
+  "subs_per_1k_shorts_views": 1.27,
+  "shorts_views_90d_approx": 18044,
+  "long_watch_hours_window_approx": 2.0,
+  "top_shorts": [
+   "1087v They Will Merge in Two Billion Years #shorts",
+   "1067v The Engine Is on Top of This Jet #shorts",
+   "1026v No, They Did Not Find Alien Life #shorts",
+   "1002v Each One Outweighs Our Black Hole #shorts",
+   "1001v The Moon Has A Two-Week Night #shorts"
+  ],
+  "week": "2026-W51",
+  "verdict": "FIX",
+  "long_form_ok": false,
+  "long_form_fix": true
+ }
+]

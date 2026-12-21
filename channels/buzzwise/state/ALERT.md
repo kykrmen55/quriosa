@@ -1,8 +1,5 @@
-# Upozornění (2026-12-19, psací běh Buzzwise)
+# Upozornění (2026-12-21, psací běh Buzzwise)
 
-Ani dnes se nepodařilo napsat nové epizody. V cloudovém prostředí psacího běhu nejdou otevřít zpravodajské a vědecké weby
-(WebFetch: colorado.edu, gizmodo.com… "outside allowed network domains"), funguje jen WebSearch se strohými výtahy.
-Bez ověření faktů ve 2 zdrojích a bez detailů nelze napsat celé 8+ minutové scénáře, takže jsem nic nevymýšlel.
-
-- Řešení: v nastavení cloudového prostředí (síť) povolit weby colorado.edu, nasa.gov, science.nasa.gov, eurekalert.org, phys.org, sciencedaily.com, gizmodo.com, axios.com, wikipedia.org.
-- Ověřené téma připravené na další běh: nový druh rejska Sorex miipuvuchi (Colorado, první nový americký suchozemský savec za 88 let; zdroje CU Boulder, EurekAlert, Axios, Gizmodo).
+Dnes napsány 2 epizody (021 zimní slunovrat, 022 Ursidy). Cloudové prostředí ale stále blokuje většinu zpravodajských webů (space.com, nasa.gov, fox5ny.com, rmg.co.uk aj.), funguje jen WebSearch s výtahy a pár webů. Ověřování zdrojů je proto omezené a nejde napsat víc aktuálních zpráv.
+- Řešení: v nastavení sítě cloudového prostředí povolit nasa.gov, science.nasa.gov, space.com, esawebb.org, earthsky.org, rmg.co.uk, almanac.com, phys.org, eurekalert.org.
+- Epizoda 022 (Ursidy) zmiňuje kometu Tuttle jako zdroj roje (běžně známý fakt, v hledání nepotvrzený druhým zdrojem) – případně zkontrolovat.
