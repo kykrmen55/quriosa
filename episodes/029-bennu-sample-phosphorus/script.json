@@ -1,0 +1,720 @@
+{
+ "news": true,
+ "why": "Topical (NASA Science, Dec 11 2026; Nature Dec 2 and Nature Astronomy Dec 11): phosphorus/triphosphate in OSIRIS-REx Bennu sample. Search-style title, story format, clean style after violet.",
+ "title": "What Did NASA Find in the Asteroid Bennu Sample?",
+ "title_options": [
+  "What Did NASA Find in the Asteroid Bennu Sample?",
+  "The Missing Ingredient of Life Was Found in an Asteroid",
+  "Bennu Sample Contains a Piece of ATP, the Energy Molecule"
+ ],
+ "topic": "OSIRIS-REx Bennu sample: organic phosphorus compounds (Nature, Dec 2 2026) and triphosphate (Nature Astronomy, Dec 11 2026), NASA Science release",
+ "category": "space",
+ "publish": {
+  "description_hook": "In December 2026, two studies reported phosphorus compounds in the asteroid Bennu sample, including triphosphate, the three-phosphate chain at the core of ATP. Here is what NASA says it means, and what it does not.",
+  "tags": [
+   "bennu",
+   "osiris-rex",
+   "asteroid sample",
+   "origin of life",
+   "atp",
+   "phosphorus",
+   "nasa",
+   "space news"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Astronomy book",
+    "q": "astronomy book for adults"
+   },
+   {
+    "label": "Solar system poster",
+    "q": "solar system poster"
+   }
+  ]
+ },
+ "format": "story",
+ "style": "clean",
+ "grade": "space",
+ "outro_text": "THE INGREDIENTS WERE EVERYWHERE",
+ "next_videos": [
+  {
+   "thumb": "../023-imap-solar-edge/thumbnail.png",
+   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
+   "video_id": "CFpXSGE-4lI"
+  },
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "LIFE'S INGREDIENT",
+  "highlight": "LIFE'S",
+  "badge": "BENNU",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+  "https://www.nature.com/articles/s41550-026-03037-8",
+  "https://en.wikipedia.org/wiki/101955_Bennu"
+ ],
+ "id": "029-bennu-sample-phosphorus",
+ "loc": {
+  "cs": {
+   "title": "Co NASA našla ve vzorku z asteroidu Bennu?",
+   "hook": "Dvě studie z prosince 2026 našly ve vzorku z Bennu fosforové sloučeniny, včetně trifosfátu, jádra molekuly ATP. Co to podle NASA znamená a co ne.",
+   "shorts": {
+    "sh1": "Asteroid skrýval kousek molekuly ATP",
+    "sh2": "Vědci uvařili čaj z asteroidu",
+    "sh3": "Bennu má suroviny života, ale ne život"
+   }
+  },
+  "sk": {
+   "title": "Čo NASA našla vo vzorke z asteroidu Bennu?",
+   "hook": "Dve štúdie z decembra 2026 našli vo vzorke z Bennu fosforové zlúčeniny vrátane trifosfátu, jadra molekuly ATP. Čo to podľa NASA znamená a čo nie.",
+   "shorts": {
+    "sh1": "Asteroid ukrýval kúsok molekuly ATP",
+    "sh2": "Vedci uvarili čaj z asteroidu",
+    "sh3": "Bennu má suroviny života, ale nie život"
+   }
+  },
+  "pl": {
+   "title": "Co NASA znalazła w próbce z planetoidy Bennu?",
+   "hook": "Dwa badania z grudnia 2026 wykryły w próbce z Bennu związki fosforu, w tym trifosforan, rdzeń cząsteczki ATP. Co to znaczy według NASA, a czego nie.",
+   "shorts": {
+    "sh1": "Planetoida skrywała cząstkę ATP",
+    "sh2": "Naukowcy zrobili herbatę z planetoidy",
+    "sh3": "Bennu ma składniki życia, ale nie życie"
+   }
+  },
+  "de": {
+   "title": "Was fand die NASA in der Probe vom Asteroiden Bennu?",
+   "hook": "Zwei Studien vom Dezember 2026 fanden in der Bennu-Probe Phosphorverbindungen, darunter Triphosphat, den Kern von ATP. Was das laut NASA bedeutet und was nicht.",
+   "shorts": {
+    "sh1": "Ein Asteroid trug ein Stück ATP in sich",
+    "sh2": "Forscher kochten Tee aus einem Asteroiden",
+    "sh3": "Bennu hat Bausteine des Lebens, aber kein Leben"
+   }
+  },
+  "fr": {
+   "title": "Qu'a trouvé la NASA dans l'échantillon de l'astéroïde Bennu ?",
+   "hook": "Deux études de décembre 2026 ont trouvé dans l'échantillon de Bennu des composés du phosphore, dont le triphosphate, cœur de l'ATP. Ce que cela signifie selon la NASA, et ce que non.",
+   "shorts": {
+    "sh1": "Un astéroïde cachait un morceau d'ATP",
+    "sh2": "Des chercheurs ont fait du thé avec un astéroïde",
+    "sh3": "Bennu a les ingrédients de la vie, pas la vie"
+   }
+  },
+  "es": {
+   "title": "¿Qué encontró la NASA en la muestra del asteroide Bennu?",
+   "hook": "Dos estudios de diciembre de 2026 hallaron compuestos de fósforo en la muestra de Bennu, incluido el trifosfato, el núcleo del ATP. Qué significa según la NASA y qué no.",
+   "shorts": {
+    "sh1": "Un asteroide guardaba una pieza del ATP",
+    "sh2": "Científicos hicieron té con un asteroide",
+    "sh3": "Bennu tiene ingredientes de la vida, pero no vida"
+   }
+  },
+  "pt": {
+   "title": "O que a NASA achou na amostra do asteroide Bennu?",
+   "hook": "Dois estudos de dezembro de 2026 acharam na amostra de Bennu compostos de fósforo, incluindo o trifosfato, núcleo do ATP. O que isso significa segundo a NASA e o que não.",
+   "shorts": {
+    "sh1": "Um asteroide guardava uma peça do ATP",
+    "sh2": "Cientistas fizeram chá de um asteroide",
+    "sh3": "Bennu tem ingredientes da vida, mas não vida"
+   }
+  },
+  "it": {
+   "title": "Cosa ha trovato la NASA nel campione dell'asteroide Bennu?",
+   "hook": "Due studi di dicembre 2026 hanno trovato nel campione di Bennu composti del fosforo, incluso il trifosfato, cuore dell'ATP. Cosa significa secondo la NASA e cosa no.",
+   "shorts": {
+    "sh1": "Un asteroide nascondeva un pezzo di ATP",
+    "sh2": "Gli scienziati hanno fatto il tè con un asteroide",
+    "sh3": "Bennu ha gli ingredienti della vita, ma non la vita"
+   }
+  },
+  "nl": {
+   "title": "Wat vond NASA in het monster van asteroïde Bennu?",
+   "hook": "Twee studies van december 2026 vonden in het Bennu-monster fosforverbindingen, waaronder trifosfaat, de kern van ATP. Wat dat volgens NASA betekent en wat niet.",
+   "shorts": {
+    "sh1": "Een asteroïde bevatte een stukje ATP",
+    "sh2": "Wetenschappers zetten thee van een asteroïde",
+    "sh3": "Bennu heeft bouwstenen van leven, maar geen leven"
+   }
+  },
+  "sv": {
+   "title": "Vad hittade NASA i provet från asteroiden Bennu?",
+   "hook": "Två studier från december 2026 hittade fosforföreningar i Bennu-provet, bland annat trifosfat, kärnan i ATP. Vad det betyder enligt NASA och vad det inte gör.",
+   "shorts": {
+    "sh1": "En asteroid dolde en bit av ATP",
+    "sh2": "Forskare gjorde te på en asteroid",
+    "sh3": "Bennu har livets ingredienser men inget liv"
+   }
+  },
+  "tr": {
+   "title": "NASA, Bennu asteroit örneğinde ne buldu?",
+   "hook": "Aralık 2026'daki iki çalışma, Bennu örneğinde ATP'nin çekirdeği olan trifosfat dahil fosfor bileşikleri buldu. NASA'ya göre bunun anlamı ne, ne değil.",
+   "shorts": {
+    "sh1": "Bir asteroit ATP'den bir parça saklıyordu",
+    "sh2": "Bilim insanları asteroitten çay yaptı",
+    "sh3": "Bennu'da yaşamın malzemesi var ama yaşam yok"
+   }
+  },
+  "ru": {
+   "title": "Что NASA нашло в образце астероида Бенну?",
+   "hook": "Два исследования декабря 2026 года нашли в образце Бенну соединения фосфора, включая трифосфат — ядро АТФ. Что это значит по словам NASA, а что нет.",
+   "shorts": {
+    "sh1": "В астероиде нашли кусочек АТФ",
+    "sh2": "Учёные заварили чай из астероида",
+    "sh3": "В Бенну есть ингредиенты жизни, но нет жизни"
+   }
+  },
+  "uk": {
+   "title": "Що NASA знайшло в зразку астероїда Бенну?",
+   "hook": "Два дослідження грудня 2026 року знайшли в зразку Бенну сполуки фосфору, зокрема трифосфат — ядро АТФ. Що це означає за словами NASA, а що ні.",
+   "shorts": {
+    "sh1": "В астероїді знайшли частинку АТФ",
+    "sh2": "Вчені заварили чай з астероїда",
+    "sh3": "У Бенну є інгредієнти життя, але немає життя"
+   }
+  },
+  "ar": {
+   "title": "ماذا وجدت ناسا في عينة الكويكب بينو؟",
+   "hook": "وجدت دراستان في ديسمبر 2026 مركبات فوسفور في عينة بينو، منها الفوسفات الثلاثي، جوهر ATP. ماذا يعني ذلك بحسب ناسا وماذا لا يعني.",
+   "shorts": {
+    "sh1": "كويكب يخبّئ قطعة من جزيء ATP",
+    "sh2": "علماء صنعوا شايًا من كويكب",
+    "sh3": "بينو فيه مكوّنات الحياة لكن لا حياة"
+   }
+  },
+  "hi": {
+   "title": "NASA को क्षुद्रग्रह बेन्नू के नमूने में क्या मिला?",
+   "hook": "दिसंबर 2026 के दो अध्ययनों ने बेन्नू के नमूने में फॉस्फोरस यौगिक पाए, जिनमें ATP का मूल हिस्सा ट्राइफॉस्फेट भी है। NASA के अनुसार इसका क्या मतलब है और क्या नहीं।",
+   "shorts": {
+    "sh1": "एक क्षुद्रग्रह में ATP का टुकड़ा मिला",
+    "sh2": "वैज्ञानिकों ने क्षुद्रग्रह की चाय बनाई",
+    "sh3": "बेन्नू में जीवन की सामग्री है, जीवन नहीं"
+   }
+  },
+  "id": {
+   "title": "Apa yang ditemukan NASA di sampel asteroid Bennu?",
+   "hook": "Dua studi Desember 2026 menemukan senyawa fosfor di sampel Bennu, termasuk trifosfat, inti ATP. Apa artinya menurut NASA dan apa yang bukan.",
+   "shorts": {
+    "sh1": "Asteroid ini menyimpan sepotong ATP",
+    "sh2": "Ilmuwan membuat teh dari asteroid",
+    "sh3": "Bennu punya bahan kehidupan, tapi bukan kehidupan"
+   }
+  },
+  "ja": {
+   "title": "NASAは小惑星ベンヌの試料で何を見つけたのか？",
+   "hook": "2026年12月の2つの研究が、ベンヌの試料からATPの核であるトリリン酸を含むリン化合物を発見。NASAによる意味と、意味しないこと。",
+   "shorts": {
+    "sh1": "小惑星にATPの一部が隠れていた",
+    "sh2": "科学者が小惑星でお茶を入れた",
+    "sh3": "ベンヌに生命の材料はあるが生命はない"
+   }
+  },
+  "ko": {
+   "title": "NASA는 소행성 베누 시료에서 무엇을 찾았을까?",
+   "hook": "2026년 12월 두 연구가 베누 시료에서 ATP의 핵심인 삼인산을 포함한 인 화합물을 발견했습니다. NASA가 말하는 의미와 의미하지 않는 것.",
+   "shorts": {
+    "sh1": "소행성에 ATP의 일부가 숨어 있었다",
+    "sh2": "과학자들이 소행성으로 차를 끓였다",
+    "sh3": "베누에는 생명의 재료는 있지만 생명은 없다"
+   }
+  },
+  "vi": {
+   "title": "NASA tìm thấy gì trong mẫu tiểu hành tinh Bennu?",
+   "hook": "Hai nghiên cứu tháng 12/2026 tìm thấy hợp chất phốt pho trong mẫu Bennu, gồm triphosphate, lõi của ATP. Điều đó có nghĩa gì theo NASA và không có nghĩa gì.",
+   "shorts": {
+    "sh1": "Tiểu hành tinh giấu một mảnh của ATP",
+    "sh2": "Các nhà khoa học pha trà từ tiểu hành tinh",
+    "sh3": "Bennu có nguyên liệu của sự sống nhưng không có sự sống"
+   }
+  },
+  "th": {
+   "title": "NASA พบอะไรในตัวอย่างดาวเคราะห์น้อยเบนนู?",
+   "hook": "งานวิจัย 2 ชิ้นในเดือนธันวาคม 2026 พบสารประกอบฟอสฟอรัสในตัวอย่างเบนนู รวมถึงไตรฟอสเฟต แกนหลักของ ATP นาซาบอกว่าหมายถึงอะไรและไม่ได้หมายถึงอะไร",
+   "shorts": {
+    "sh1": "ดาวเคราะห์น้อยซ่อนชิ้นส่วนของ ATP",
+    "sh2": "นักวิทยาศาสตร์ชงชาจากดาวเคราะห์น้อย",
+    "sh3": "เบนนูมีวัตถุดิบของชีวิต แต่ไม่มีชีวิต"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A small bag of dust from an asteroid just filled in a missing piece of the chemistry of life. NASA says it is not life itself. Stay, and you will learn what scientists found in the Bennu sample, why phosphorus matters, and what it still does not prove.",
+   "queries": [
+    "Bennu asteroid",
+    "OSIRIS-REx",
+    "Asteroid sample",
+    "Phosphorus"
+   ],
+   "vqueries": [
+    "asteroid space",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The trip",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The story starts with a spacecraft called OSIRIS-REx. It visited a dark asteroid named Bennu, about four hundred and ninety metres across, slightly taller than the Empire State Building. It grabbed rubble and sent it home. On September twenty-fourth, twenty twenty-three, the capsule landed in the Utah desert with about one hundred and twenty grams of Bennu. Why go to all that trouble?",
+   "queries": [
+    "OSIRIS-REx",
+    "Bennu",
+    "Utah desert capsule",
+    "Asteroid Bennu surface"
+   ],
+   "vqueries": [
+    "asteroid space",
+    "desert landscape"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Why Bennu",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Because Bennu is old. NASA says it is about four and a half billion years old, a fragment of a larger ancient parent body. It is like a time capsule from the birth of the solar system, untouched by Earth's weather and life. If the ingredients of life were floating around early on, this rock could have kept them. What were scientists hoping to find?",
+   "queries": [
+    "Bennu asteroid",
+    "Asteroid belt",
+    "Solar system formation",
+    "Meteorite"
+   ],
+   "vqueries": [
+    "asteroid space",
+    "rocks close up"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Earlier findings",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "They had already found a lot. Earlier analysis turned up fourteen of the twenty amino acids that life on Earth uses to build proteins. All five nucleobases used in DNA and RNA were there too. Minerals of magnesium and phosphorus hinted that the parent body was once wet and salty. But one famous piece was missing. Which one?",
+   "queries": [
+    "Amino acid",
+    "DNA structure",
+    "Nucleobase",
+    "Meteorite"
+   ],
+   "vqueries": [
+    "laboratory",
+    "microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like stories from real space missions, subscribe. A new fact video comes out every day. Now, the missing piece.",
+   "queries": [
+    "Space"
+   ],
+   "vqueries": [
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "Why phosphorus",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Phosphorus. Life on Earth cannot work without it. It is in the backbone of DNA and RNA, and in ATP, the molecule cells use as energy currency. A long-standing puzzle was whether space chemistry could make it in a usable form. Did the asteroid have it, and in which shape?",
+   "queries": [
+    "ATP molecule",
+    "DNA",
+    "Phosphorus",
+    "Cell"
+   ],
+   "vqueries": [
+    "laboratory",
+    "microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Bennu tea",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is where it gets fun. On December second, twenty twenty-six, a team led by Yuta Hirakawa published a paper in Nature. They extracted molecules from Bennu powder using water, and the researchers jokingly called the result Bennu tea. In it they found organic compounds with carbon, oxygen and phosphorus bonds. These bonds are in DNA and RNA backbones, and in ATP.",
+   "queries": [
+    "Tea",
+    "Laboratory",
+    "Mass spectrometry",
+    "Nature journal"
+   ],
+   "vqueries": [
+    "tea cup",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "A first",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "NASA says these are the first detections of such phosphorus compounds and bonds in a sample from space. Think about how hard that is. You have a tiny, precious sample, you cannot contaminate it, and you want to find a chemical signal that Earth life makes everywhere. So how do they know it came from Bennu?",
+   "queries": [
+    "Clean room",
+    "Laboratory",
+    "Sample container",
+    "Asteroid sample"
+   ],
+   "vqueries": [
+    "laboratory",
+    "scientist microscope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "A salty past",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Where did the phosphorus come from? Magnesium and phosphorus minerals suggest the parent body had a wet, salty environment, a bit like a salty pond slowly drying out, though that is only an analogy. Naraoka said polyphosphates were likely common in watery, prebiotic places on asteroids. If that is true, Bennu is not a special case. Is it typical?",
+   "queries": [
+    "Salt lake",
+    "Evaporite",
+    "Dead Sea salt",
+    "Asteroid"
+   ],
+   "vqueries": [
+    "salt lake",
+    "water drops"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Triphosphate",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The second paper came out nine days later, on December eleventh, in Nature Astronomy. Hiroshi Naraoka of JAXA noticed unusual peaks in his data while hunting organic acids. Many lab experiments later, his team reported triphosphate, the three-phosphate chain at the core of ATP. Adenine and ribose, two other ATP parts, had been found earlier. Does that mean ATP was in Bennu?",
+   "queries": [
+    "Triphosphate",
+    "ATP molecule",
+    "Chemistry",
+    "Nature Astronomy"
+   ],
+   "vqueries": [
+    "laboratory",
+    "chemistry"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Own maths: the checklist",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "No, and that is the key. Think of ATP like a three-part recipe: a base, a sugar, and a phosphate chain. Bennu now has all three kinds of part, found in the same sample. But ATP itself, the finished molecule, has not been detected. It is like finding flour, eggs and an oven in a kitchen, but no cake. The parts are there. The cake is not.",
+   "queries": [
+    "ATP molecule",
+    "Kitchen",
+    "Ingredients",
+    "Chemistry"
+   ],
+   "vqueries": [
+    "kitchen",
+    "laboratory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Why no life",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Did anything live on Bennu's parent body? NASA says no. The findings do not show life was ever there, only that life's ingredients can form naturally in space. Scientist Daniel Glavin suggested the parent body may have existed for only about three million years, not long enough for chemistry to reach life, and maybe a violent breakup ended it early.",
+   "queries": [
+    "Asteroid collision",
+    "Asteroid breakup",
+    "Bennu",
+    "Early solar system"
+   ],
+   "vqueries": [
+    "asteroid space",
+    "explosion space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "A common mistake",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now, a common mistake. Headlines sometimes say asteroids brought life to Earth. This study does not say that. It says life's ingredients can form naturally in space, and that rocks like Bennu carry them. How the ingredients turned into the first living cell is a different, much harder question that nobody has answered. Where would we look next?",
+   "queries": [
+    "Early Earth",
+    "Asteroid impact",
+    "Cell",
+    "Question mark"
+   ],
+   "vqueries": [
+    "earth from space",
+    "meteor"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "What it means",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why does this matter for you? Because the building blocks of life seem to have been spread widely around the early solar system. Rocks like Bennu fell on young planets, including Earth. That does not tell us how life began, and nobody knows yet. But it makes one old question smaller. What if the ingredients are common everywhere?",
+   "queries": [
+    "Early Earth",
+    "Meteorite impact",
+    "Primordial soup",
+    "Earth"
+   ],
+   "vqueries": [
+    "earth from space",
+    "meteor"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "What comes next",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And the hunt is not over. Bennu's sample is still being studied, and each new instrument can ask a different question of the same few grams. Meanwhile Japan's MMX spacecraft is heading to Mars' moon Phobos to bring back a sample that may even include grains from Mars itself. Every new sample is a new chance to test the idea. What would a surprise look like?",
+   "queries": [
+    "Phobos",
+    "Mars moon Phobos",
+    "Spacecraft",
+    "Mars"
+   ],
+   "vqueries": [
+    "mars",
+    "spacecraft launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The big picture: a pinch of ancient asteroid dust, a cup of Bennu tea, and two studies that answer a question people have chased for decades. No life, no alien claim, just chemistry that makes life possible. So the question is now smaller, not closed. If you want to go further, watch this next.",
+   "queries": [
+    "Bennu",
+    "Mars moon Phobos",
+    "OSIRIS-REx",
+    "Asteroid"
+   ],
+   "vqueries": [
+    "asteroid space",
+    "mars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "An Asteroid Held a Piece of ATP",
+   "text": "A dusty asteroid just gave up a piece of the energy molecule your cells use. NASA's Bennu sample contains triphosphate, the three-phosphate chain at the core of ATP. Adenine and ribose, the other parts, were found earlier. ATP itself has not been detected. So the parts are there, but the finished molecule is not. A dusty asteroid just gave up a piece of the molecule of life.",
+   "source_segs": [
+    "s09",
+    "s10"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "NASA's Bennu sample contains triphosphate, a core part of ATP.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#nasa",
+    "#asteroid"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Scientists Made Tea From an Asteroid",
+   "text": "Scientists made tea from an asteroid. They soaked a tiny amount of Bennu dust in water and called the result Bennu tea. Inside, they found compounds with carbon, oxygen and phosphorus bonds, the kind in DNA, RNA and ATP. NASA says it is the first time these were seen in a sample from space. That is how scientists made tea from an asteroid.",
+   "source_segs": [
+    "s07",
+    "s08"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Researchers soaked Bennu dust in water and found phosphorus compounds linked to life's chemistry.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#bennu",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Bennu Has Life's Ingredients but No Life",
+   "text": "An asteroid from the dawn of the solar system holds fourteen of the twenty amino acids life uses, and all five DNA and RNA bases. But NASA says there is no sign of life. One idea is that the parent body lasted only about three million years, too short for chemistry to reach life. The ingredients were there, the time was not. An asteroid with life's ingredients but no life.",
+   "source_segs": [
+    "s04",
+    "s11"
+   ],
+   "music": "Deep_Haze.mp3",
+   "desc_line": "Bennu has amino acids and nucleobases, but NASA says no sign of life.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#originoflife",
+    "#nasa"
+   ]
+  }
+ ],
+ "status": "ready"
+}
