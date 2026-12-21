@@ -1,0 +1,719 @@
+{
+ "news": true,
+ "why": "Topical (NASA/ESA release 2026-12-18): Webb may have seen Population III stars in galaxy Hebe. Space is Quriosa's proven subject; news-explainer format, violet style.",
+ "title": "Did Webb Just Find the First Stars Ever Born?",
+ "title_options": [
+  "Did Webb Just Find the First Stars Ever Born?",
+  "The First Stars in the Universe May Finally Be Found",
+  "What Were the First Stars Like? Webb May Have the Answer"
+ ],
+ "topic": "JWST galaxy Hebe near GN-z11, Population III stars, NASA/ESA release Dec 18 2026, three papers (A&A Letters, MNRAS, ApJ Letters)",
+ "category": "space",
+ "publish": {
+  "description_hook": "On December 18, 2026, NASA and ESA reported that Webb may have found stars with no heavy elements at all, in a galaxy named Hebe seen 440 million years after the Big Bang. Here is what the evidence shows, and what is still uncertain.",
+  "tags": [
+   "first stars",
+   "james webb",
+   "population iii",
+   "hebe galaxy",
+   "gn-z11",
+   "space news",
+   "early universe",
+   "astronomy"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   },
+   {
+    "label": "Astronomy book",
+    "q": "astronomy book for adults"
+   }
+  ]
+ },
+ "format": "news-explainer",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "THE FIRST LIGHT MAY BE FOUND",
+ "next_videos": [
+  {
+   "thumb": "../022-roman-first-images/thumbnail.png",
+   "title": "This New Telescope Did a Month of Work in 9 Hours",
+   "video_id": "_HA-qfzXy4s"
+  },
+  {
+   "thumb": "../023-imap-solar-edge/thumbnail.png",
+   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
+   "video_id": "CFpXSGE-4lI"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "THE FIRST STARS?",
+  "highlight": "FIRST",
+  "badge": "WEBB",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+  "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+  "https://www.stsci.edu/contents/news-releases/2026/news-2026-125"
+ ],
+ "id": "028-first-stars-hebe",
+ "loc": {
+  "cs": {
+   "title": "Našel Webb první hvězdy, které kdy vznikly?",
+   "hook": "Webb možná zachytil první hvězdy vesmíru v galaxii Hebe, 440 milionů let po velkém třesku. Co ukazují důkazy a co je stále nejisté.",
+   "shorts": {
+    "sh1": "Webb možná našel úplně první hvězdy",
+    "sh2": "Jedna z těchto hvězd by vás spálila okamžitě",
+    "sh3": "První hvězdy žily jen pár milionů let"
+   }
+  },
+  "sk": {
+   "title": "Našiel Webb prvé hviezdy, ktoré kedy vznikli?",
+   "hook": "Webb možno zachytil prvé hviezdy vesmíru v galaxii Hebe, 440 miliónov rokov po veľkom tresku. Čo ukazujú dôkazy a čo je stále neisté.",
+   "shorts": {
+    "sh1": "Webb možno našiel úplne prvé hviezdy",
+    "sh2": "Jedna z týchto hviezd by vás spálila okamžite",
+    "sh3": "Prvé hviezdy žili len pár miliónov rokov"
+   }
+  },
+  "pl": {
+   "title": "Czy Webb znalazł pierwsze gwiazdy w historii?",
+   "hook": "Webb mógł uchwycić pierwsze gwiazdy wszechświata w galaktyce Hebe, 440 milionów lat po Wielkim Wybuchu. Co mówią dowody, a co jest wciąż niepewne.",
+   "shorts": {
+    "sh1": "Webb mógł znaleźć pierwsze gwiazdy",
+    "sh2": "Jedna z tych gwiazd spaliłaby cię natychmiast",
+    "sh3": "Pierwsze gwiazdy żyły tylko miliony lat"
+   }
+  },
+  "de": {
+   "title": "Hat Webb die allerersten Sterne gefunden?",
+   "hook": "Webb hat womöglich die ersten Sterne des Universums in der Galaxie Hebe erfasst, 440 Millionen Jahre nach dem Urknall. Was die Beweise zeigen und was unsicher bleibt.",
+   "shorts": {
+    "sh1": "Webb hat vielleicht die ersten Sterne gefunden",
+    "sh2": "Einer dieser Sterne würde dich sofort verbrennen",
+    "sh3": "Die ersten Sterne lebten nur Millionen Jahre"
+   }
+  },
+  "fr": {
+   "title": "Webb a-t-il trouvé les tout premiers astres ?",
+   "hook": "Webb a peut-être repéré les premières étoiles de l'univers dans la galaxie Hebe, 440 millions d'années après le Big Bang. Ce que montrent les preuves, et ce qui reste incertain.",
+   "shorts": {
+    "sh1": "Webb a peut-être trouvé les premières étoiles",
+    "sh2": "L'une de ces étoiles vous brûlerait instantanément",
+    "sh3": "Les premières étoiles n'ont vécu que quelques millions d'années"
+   }
+  },
+  "es": {
+   "title": "¿Ha encontrado Webb las primeras estrellas?",
+   "hook": "Webb pudo captar las primeras estrellas del universo en la galaxia Hebe, 440 millones de años tras el Big Bang. Qué muestran las pruebas y qué sigue siendo incierto.",
+   "shorts": {
+    "sh1": "Webb pudo hallar las primeras estrellas",
+    "sh2": "Una de estas estrellas te quemaría al instante",
+    "sh3": "Las primeras estrellas vivieron solo millones de años"
+   }
+  },
+  "pt": {
+   "title": "O Webb achou as primeiras estrelas de todas?",
+   "hook": "O Webb pode ter captado as primeiras estrelas do universo na galáxia Hebe, 440 milhões de anos após o Big Bang. O que as provas mostram e o que ainda é incerto.",
+   "shorts": {
+    "sh1": "O Webb pode ter achado as primeiras estrelas",
+    "sh2": "Uma destas estrelas queimaria você na hora",
+    "sh3": "As primeiras estrelas viveram só milhões de anos"
+   }
+  },
+  "it": {
+   "title": "Webb ha trovato le prime stelle di sempre?",
+   "hook": "Webb potrebbe aver colto le prime stelle dell'universo nella galassia Hebe, 440 milioni di anni dopo il Big Bang. Cosa mostrano le prove e cosa resta incerto.",
+   "shorts": {
+    "sh1": "Webb forse ha trovato le prime stelle",
+    "sh2": "Una di queste stelle ti ustionerebbe subito",
+    "sh3": "Le prime stelle vissero solo milioni di anni"
+   }
+  },
+  "nl": {
+   "title": "Heeft Webb de allereerste sterren gevonden?",
+   "hook": "Webb heeft misschien de eerste sterren van het heelal vastgelegd in sterrenstelsel Hebe, 440 miljoen jaar na de oerknal. Wat het bewijs toont en wat onzeker blijft.",
+   "shorts": {
+    "sh1": "Webb vond misschien de eerste sterren",
+    "sh2": "Een van deze sterren zou je meteen verbranden",
+    "sh3": "De eerste sterren leefden maar miljoenen jaren"
+   }
+  },
+  "sv": {
+   "title": "Har Webb hittat de allra första stjärnorna?",
+   "hook": "Webb kan ha fångat universums första stjärnor i galaxen Hebe, 440 miljoner år efter big bang. Vad bevisen visar och vad som är osäkert.",
+   "shorts": {
+    "sh1": "Webb kan ha hittat de första stjärnorna",
+    "sh2": "En av dessa stjärnor skulle bränna dig direkt",
+    "sh3": "De första stjärnorna levde bara miljoner år"
+   }
+  },
+  "tr": {
+   "title": "Webb ilk yıldızları mı buldu?",
+   "hook": "Webb, evrenin ilk yıldızlarını Hebe galaksisinde, Büyük Patlama'dan 440 milyon yıl sonra yakalamış olabilir. Kanıtlar ne gösteriyor, neler belirsiz?",
+   "shorts": {
+    "sh1": "Webb ilk yıldızları bulmuş olabilir",
+    "sh2": "Bu yıldızlardan biri seni anında yakardı",
+    "sh3": "İlk yıldızlar sadece birkaç milyon yıl yaşadı"
+   }
+  },
+  "ru": {
+   "title": "Нашёл ли Уэбб самые первые звёзды?",
+   "hook": "Уэбб, возможно, поймал первые звёзды Вселенной в галактике Хебе, через 440 млн лет после Большого взрыва. Что показывают данные и что остаётся неясным.",
+   "shorts": {
+    "sh1": "Уэбб мог найти самые первые звёзды",
+    "sh2": "Одна из этих звёзд сожгла бы вас мгновенно",
+    "sh3": "Первые звёзды жили лишь миллионы лет"
+   }
+  },
+  "uk": {
+   "title": "Чи знайшов Вебб найперші зорі?",
+   "hook": "Вебб, можливо, зафіксував перші зорі Всесвіту в галактиці Гебе, через 440 млн років після Великого вибуху. Що показують докази і що лишається невідомим.",
+   "shorts": {
+    "sh1": "Вебб міг знайти найперші зорі",
+    "sh2": "Одна з цих зір спалила б вас миттєво",
+    "sh3": "Перші зорі жили лише мільйони років"
+   }
+  },
+  "ar": {
+   "title": "هل وجد ويب أول النجوم على الإطلاق؟",
+   "hook": "ربما رصد تلسكوب ويب أولى نجوم الكون في مجرة هيبي، بعد 440 مليون سنة من الانفجار العظيم. ما الذي تُظهره الأدلة وما الذي لا يزال غير مؤكد.",
+   "shorts": {
+    "sh1": "ربما وجد ويب أولى النجوم",
+    "sh2": "إحدى هذه النجوم كانت ستحرقك فورًا",
+    "sh3": "عاشت أولى النجوم ملايين السنين فقط"
+   }
+  },
+  "hi": {
+   "title": "क्या वेब ने सबसे पहले तारे ढूंढ लिए?",
+   "hook": "वेब ने शायद हेबे गैलेक्सी में ब्रह्मांड के पहले तारे पकड़े हैं, बिग बैंग के 44 करोड़ साल बाद। सबूत क्या कहते हैं और क्या अब भी अनिश्चित है।",
+   "shorts": {
+    "sh1": "वेब को शायद पहले तारे मिल गए",
+    "sh2": "इनमें से एक तारा आपको पल में जला देता",
+    "sh3": "पहले तारे सिर्फ़ कुछ मिलियन साल जिए"
+   }
+  },
+  "id": {
+   "title": "Apakah Webb menemukan bintang-bintang pertama?",
+   "hook": "Webb mungkin menangkap bintang pertama alam semesta di galaksi Hebe, 440 juta tahun setelah Big Bang. Apa kata bukti dan apa yang masih belum pasti.",
+   "shorts": {
+    "sh1": "Webb mungkin menemukan bintang pertama",
+    "sh2": "Satu bintang ini akan membakarmu seketika",
+    "sh3": "Bintang pertama hanya hidup jutaan tahun"
+   }
+  },
+  "ja": {
+   "title": "ウェッブは最初の星を見つけたのか？",
+   "hook": "ウェッブは、ビッグバンから4億4000万年後の銀河ヘーベで、宇宙最初の星をとらえたかもしれません。証拠が示すことと、まだ不確かな点。",
+   "shorts": {
+    "sh1": "ウェッブが最初の星を見つけたかも",
+    "sh2": "この星の一つは一瞬であなたを焼く",
+    "sh3": "最初の星は数百万年しか生きなかった"
+   }
+  },
+  "ko": {
+   "title": "웹이 최초의 별을 찾아냈을까?",
+   "hook": "웹 망원경이 빅뱅 4억 4천만 년 뒤의 은하 헤베에서 우주 최초의 별을 포착했을지 모릅니다. 증거가 보여주는 것과 아직 불확실한 것.",
+   "shorts": {
+    "sh1": "웹이 최초의 별을 찾았을지도",
+    "sh2": "이 별 하나면 순식간에 화상을 입는다",
+    "sh3": "최초의 별은 수백만 년만 살았다"
+   }
+  },
+  "vi": {
+   "title": "Webb đã tìm thấy những ngôi sao đầu tiên?",
+   "hook": "Webb có thể đã bắt được những ngôi sao đầu tiên của vũ trụ trong thiên hà Hebe, 440 triệu năm sau Vụ Nổ Lớn. Bằng chứng cho thấy gì và điều gì còn chưa chắc.",
+   "shorts": {
+    "sh1": "Webb có thể đã thấy những ngôi sao đầu tiên",
+    "sh2": "Một ngôi sao như vậy sẽ thiêu bạn ngay lập tức",
+    "sh3": "Những ngôi sao đầu tiên chỉ sống vài triệu năm"
+   }
+  },
+  "th": {
+   "title": "เว็บบ์พบดาวฤกษ์ดวงแรกสุดแล้วหรือ?",
+   "hook": "เว็บบ์อาจจับภาพดาวฤกษ์ดวงแรกของจักรวาลในกาแล็กซีฮีบี 440 ล้านปีหลังบิกแบง หลักฐานบอกอะไร และอะไรยังไม่แน่นอน",
+   "shorts": {
+    "sh1": "เว็บบ์อาจพบดาวฤกษ์ดวงแรกสุด",
+    "sh2": "ดาวดวงนี้อาจเผาคุณทันที",
+    "sh3": "ดาวดวงแรกมีชีวิตแค่ไม่กี่ล้านปี"
+   }
+  }
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The James Webb Space Telescope may have just caught the first stars that ever lit up the universe. Stars with almost no heavy elements, maybe a hundred times heavier than our Sun. Stay, and you will learn how astronomers spotted them, and why they still say maybe.",
+   "queries": [
+    "James Webb Space Telescope",
+    "Webb telescope mirror",
+    "Early universe",
+    "Stars"
+   ],
+   "vqueries": [
+    "james webb telescope",
+    "stars night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "ping",
+     0
+    ],
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The galaxy called Hebe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December eighteenth, twenty twenty-six, NASA and ESA announced a result about a tiny galaxy named Hebe, after the Greek goddess of youth. We see it as it was when the universe was only four hundred and forty million years old. That is about three percent of cosmic history. So why does one faint galaxy matter so much?",
+   "queries": [
+    "Hubble Ultra Deep Field",
+    "Galaxy",
+    "Webb deep field",
+    "Big Bang timeline"
+   ],
+   "vqueries": [
+    "galaxy space",
+    "night sky timelapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Looking back in time",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, how can a telescope see a time before almost anything existed? Light takes time to travel. The light from Hebe left its stars more than thirteen billion years ago, and the stretching of space has pulled it from visible light into infrared, which is exactly what Webb is built to detect. Looking far away is looking back in time. Does that mean we are watching the past live?",
+   "queries": [
+    "Webb telescope mirror",
+    "Infrared",
+    "Redshift",
+    "Light"
+   ],
+   "vqueries": [
+    "telescope",
+    "stars night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "What a first star is",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Astronomers call the very first stars Population Three. They formed from hydrogen and helium left over from the Big Bang, and almost nothing else. Their metal content would be below point zero zero zero one percent. Nobody has ever seen one for certain. Everything we believed came from theory and computer simulations. What would those stars even look like?",
+   "queries": [
+    "Population III star",
+    "Hydrogen",
+    "Helium",
+    "Nebula"
+   ],
+   "vqueries": [
+    "nebula",
+    "stars night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Mesmerize.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Why Hebe is special",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Hebe was found in twenty twenty-four by Roberto Maiolino and Hannah Übler, using Webb. It sits in the halo of a much bigger galaxy called GN-z11, and may orbit it, a bit like small dwarf galaxies orbit the Milky Way. Before Webb, Hebe was completely undetectable. Its light has travelled for more than thirteen billion years to reach us.",
+   "queries": [
+    "GN-z11",
+    "GOODS North",
+    "Milky Way",
+    "Dwarf galaxy"
+   ],
+   "vqueries": [
+    "galaxy space",
+    "telescope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this is your kind of space news, subscribe. There is a new fact video every day. Now, the clue that made astronomers lean closer.",
+   "queries": [
+    "Space"
+   ],
+   "vqueries": [
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s07",
+   "chapter": "The dark era",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Back then, the universe was in a strange phase called the Era of Reionisation. The gas between galaxies was mostly neutral, and opaque to most kinds of light. Over hundreds of millions of years, starlight and radiation turned it transparent. So the first stars may have helped switch the lights on for everything that came later. Did they really do that?",
+   "queries": [
+    "Reionization",
+    "Cosmic microwave background",
+    "Early universe",
+    "Stars"
+   ],
+   "vqueries": [
+    "nebula",
+    "galaxy space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "The clue",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Webb split Hebe's light into a spectrum. It showed strong peaks from helium and hydrogen. But it did not show lines from neon or oxygen, the heavier elements that normal stars leave behind. No metals means no earlier generation of stars polluted that gas. Is that enough to call them the first stars?",
+   "queries": [
+    "Spectrum",
+    "Spectroscopy",
+    "Emission spectrum",
+    "Webb NIRSpec"
+   ],
+   "vqueries": [
+    "telescope",
+    "laboratory spectrum"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Deep_Haze.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Ruling out the alternatives",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Not yet. A good scientist asks what else could make that light. A famous kind of hot, massive star called a Wolf-Rayet would show a different helium signature. A small black hole eating gas would not be bright enough in helium and hydrogen. And the black hole in GN-z11 is too far from Hebe. The models of first stars fit best.",
+   "queries": [
+    "Wolf-Rayet star",
+    "Black hole accretion disk",
+    "Supernova remnant",
+    "Stars"
+   ],
+   "vqueries": [
+    "black hole",
+    "nebula"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "How big were they",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the twist. The team estimates that Hebe's stars may average more than one hundred times the mass of our Sun. Metals help gas cool and break into smaller pieces, so with no metals, stars can grow monstrous. Their ultraviolet light is so strong that swapping one in for the Sun would give us a deadly sunburn almost instantly. Did they shine alone?",
+   "queries": [
+    "Massive star",
+    "Sun",
+    "Ultraviolet",
+    "Star cluster"
+   ],
+   "vqueries": [
+    "sun",
+    "stars night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "Own maths: the weight",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Try this for scale. The Sun weighs about three hundred and thirty thousand Earths. A star of one hundred solar masses would weigh around thirty-three million Earths, all in one ball of hot gas. That is only an average, so some of Hebe's stars could be lighter or heavier. And yet this crowd of giants burned out long before our Sun was even a cloud of dust.",
+   "queries": [
+    "Sun",
+    "Earth Sun size comparison",
+    "Star size comparison",
+    "Giant star"
+   ],
+   "vqueries": [
+    "sun",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Born in clusters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "They did not. Two star clusters inside Hebe seem to be at least half Population Three stars each. Maiolino said most models predicted this, but there was no direct evidence until now. That means the first stars may have been born in groups, like crowds, not as lonely giants in the dark. Is that the end of the story?",
+   "queries": [
+    "Star cluster",
+    "Globular cluster",
+    "Pleiades",
+    "Stars"
+   ],
+   "vqueries": [
+    "star cluster",
+    "nebula"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Own maths: a short life",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a comparison nobody puts in the press release. Very massive stars burn fast. Population Three stars may live only a few million years. Our Sun will live about ten billion. So the Sun lasts thousands of times longer. That is why they vanished, and why only a telescope that looks back in time can still catch them.",
+   "queries": [
+    "Sun",
+    "Hourglass",
+    "Supernova",
+    "Timeline"
+   ],
+   "vqueries": [
+    "sun",
+    "time lapse clouds"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Why it matters for you",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why should you care? Because when those first giants exploded, they scattered the first oxygen and carbon into space. Later stars, planets and eventually living things were built from material that had been cooked inside stars. Finding the first generation is like finding the first chapter of the story of every atom in your body.",
+   "queries": [
+    "Supernova",
+    "Carbon",
+    "Oxygen",
+    "Earth"
+   ],
+   "vqueries": [
+    "supernova",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "What is still uncertain",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the honest part. The headline says Webb may have found them, and the words may and likely appear all through the papers. Three separate studies, in Astronomy and Astrophysics Letters, the Monthly Notices, and the Astrophysical Journal Letters, back the idea, but the evidence is indirect. Could another explanation still surprise us?",
+   "queries": [
+    "Peer review",
+    "Scientific journal",
+    "Telescope",
+    "Astronomy"
+   ],
+   "vqueries": [
+    "laboratory",
+    "telescope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what do we really know? A faint galaxy, four hundred and forty million years after the Big Bang, shows helium and hydrogen but no metals, and the best fit is the first stars. Not proof, but the strongest clue yet. The first light may have been found, and the oldest mystery just got sharper. If you want to go even further, watch this one next.",
+   "queries": [
+    "James Webb Space Telescope",
+    "Early universe",
+    "Stars",
+    "Hebe galaxy"
+   ],
+   "vqueries": [
+    "stars night sky",
+    "galaxy space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Webb May Have Found the First Stars",
+   "text": "Webb may have just found stars a hundred times heavier than our Sun. They sit in a galaxy called Hebe, seen only four hundred and forty million years after the Big Bang. Their light shows helium and hydrogen, but no metals at all. NASA and ESA say they may be the very first stars ever born. Stars a hundred times heavier than the Sun, from the dawn of time.",
+   "source_segs": [
+    "s06",
+    "s08"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "NASA and ESA say Webb may have seen the first stars in a galaxy called Hebe.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#jameswebb",
+    "#astronomy"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "One of These Stars Would Burn You Instantly",
+   "text": "Swap our Sun for one of the first stars, and you would get a deadly sunburn almost instantly. That is how strong their ultraviolet light may be. Webb's data from a galaxy called Hebe suggest they were giants, maybe over a hundred times the Sun's mass. With no metals to cool the gas, nothing stopped them growing. That is how one star could give you a deadly sunburn almost instantly.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Webb data hint that the first stars were monsters with extreme ultraviolet light.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#stars",
+    "#universe"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The First Stars Lived Only Millions of Years",
+   "text": "The first stars lived only a few million years. Our Sun will live about ten billion. Those giants burned so fast that they exploded and scattered the first oxygen and carbon into space. Later stars and planets were built from that kind of material. Astronomers think Webb just saw two clusters of them. The first stars lived only a few million years, and we may finally have seen them.",
+   "source_segs": [
+    "s10",
+    "s11"
+   ],
+   "music": "Deep_Haze.mp3",
+   "desc_line": "The first stars burned out within a few million years; Webb may have found their light.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#bigbang",
+    "#webb"
+   ]
+  }
+ ],
+ "status": "ready"
+}
