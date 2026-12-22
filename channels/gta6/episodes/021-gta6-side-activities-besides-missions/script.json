@@ -1,0 +1,487 @@
+{
+ "news": false,
+ "next_videos": [
+  {
+   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
+   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
+   "video_id": "XjVjJQCjwtM"
+  },
+  {
+   "thumb": "../007-gta6-fastest-cars-ranked/thumbnail.png",
+   "title": "GTA 6 Fastest Cars: Why Every Ranking Disagrees",
+   "video_id": "hxkdnWshm9E"
+  }
+ ],
+ "grade": "neutral",
+ "why": "Dec 2026: 'what to do in GTA 6 besides missions' is a top guide search; own value = separating confirmed from trailer-only items and a mood-based pick guide",
+ "title": "GTA 6 Side Activities: 6 Things to Do Besides Missions (Spoiler-Light)",
+ "title_options": [
+  "GTA 6 Side Activities: 6 Things to Do Besides Missions (Spoiler-Light)",
+  "What to Do in GTA 6 Besides Missions",
+  "GTA 6 Activities: 10, 20 or 33? What Is Real"
+ ],
+ "topic": "GTA 6 side activities: fishing (catch and release), basketball, scuba diving, water sports, racing, Focus rewards, count disagreement 10/20/33, unconfirmed trailer-only items",
+ "category": "tips",
+ "publish": {
+  "description_hook": "Six things to do in GTA 6 besides missions: fishing, basketball, diving, water sports and racing, plus which activity counts to trust. Early guide details, labelled as such. Spoiler-light.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 side activities",
+   "GTA 6 activities",
+   "GTA 6 things to do",
+   "GTA 6 fishing",
+   "GTA 6 basketball",
+   "Leonida",
+   "Rockstar Games",
+   "GTA 6 guide"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "countdown",
+ "style": "box",
+ "outro_text": "PICK YOUR MOOD",
+ "thumbnail": {
+  "image": "",
+  "headline": "DO THIS BESIDES MISSIONS",
+  "highlight": "BESIDES MISSIONS",
+  "badge": "GTA 6",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.gtabase.com/side-missions/gta-6/",
+  "https://www.gameleap.com/articles/gta-6-side-activities-businesses",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-side-activities/",
+  "https://beebom.com/gta-6-activities-list/amp/",
+  "https://www.sportskeeda.com/gta/all-10-gta-6-side-activities-noticed-so-far",
+  "https://www.altchar.com/game-news/gta-6-side-activities-and-mini-games-everything-confirmed-so-far-a7Bxd8l86IF8",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-activities-how-to-find-and-start-them/",
+  "https://fandomwire.com/gta-6-fun-side-activities-across-leonida-ranked/"
+ ],
+ "id": "021-gta6-side-activities-besides-missions",
+ "status": "ready",
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What is there to do in GTA six besides missions? Plenty, and guides count anything from ten to thirty-three activities. By the end you will know six of them, how they work, and which counts to trust. Spoiler-light. Which one first?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Optional by design",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, the basics. Guides say side activities are optional. You do not need them to finish the main story, and you can play them after the credits. But one guide warns that some optional missions can disappear for good if you advance too far in the story. So is it safe to ignore them?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The count problem",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the count. One guide says over thirty-three confirmed activities. Beebom counted twenty spotted in trailers and screenshots. A Sportskeeda list had ten. Why the gap? Many lists were written before launch and mix confirmed items with things only seen in trailers. So we will stick to what several guides agree on.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Number six: fishing",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number six, fishing. Guides say it is catch and release, so you cannot keep or sell the fish. Rewards are tied to challenges and collectibles instead. One guide says you can start by taking a rod from the small pier beside Jason's house in Key Lento. You can cast from shores, piers, boats and kayaks. Is it worth it?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Number five: basketball",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number five, basketball. Guides say hoops appear around the map, including one near Jason's house. One guide describes the controls on PlayStation: aim at the hoop, hold R2, and time your shot. It sounds simple, but timing is the whole game. Notice that this is a feel activity, not a money activity. Why does that matter?",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Number four: scuba diving",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number four, scuba diving. Guides describe shipwrecks, coral reefs and submerged caves to explore. One says the wrecks are tied to collectible trophies, and another notes that deeper dives come with lifelines. These come from guides, so check them against your own save. Which sounds better to you, a wreck or a cave?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Number three: water toys",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number three, the water toys. Guides list kayaking, jet skiing and airboating. They also list swimming and snorkelling. Leonida is built around water, so these are a natural fit. One guide says kayaks also work for fishing. Do you see how one activity can feed another? That is the real value of a small world.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Number two: Focus",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number two is not one activity. It is a reward. Several guides say shooting hoops, putting, pool, fishing and meditating all help your Focus. So your quiet hobbies are not wasted time, they feed a stat. Our own tip: if Focus is low, pick the calmest activity near you. Does that change how you pick a hobby?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Number one: racing",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Number one, racing. One guide says there are four racing categories, each with its own vehicles and tracks. Another list mentions street races, time trials and a mud club. Racing is also where a fast car pays off, which links to our ranking of the fastest cars. Which kind of race would you try first?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Not confirmed yet",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about the rest? Amusement parks, bike meets, boat meets and car meets show up on some lists. But GTABase and others say they were only spotted in trailers and screenshots, and are expected. Expected is not the same as confirmed. So until you see one in the game, treat them as a rumour.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Our own pick guide",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is our own pick guide, not an official one. Want a calm night? Fishing or a swim. Want competition? Racing or basketball. Want to explore? Scuba diving. Want a stat boost? Anything that raises Focus. Match the activity to your mood, and the open world stops feeling like a to-do list.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Why guides disagree",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why do the guides disagree so much? Three reasons. First, they count mini-activities differently. Second, trailer sightings get listed as confirmed. Third, unlock conditions come from early play and can change with patches. So when a guide gives an exact unlock, check the date. Is the guide older than the latest patch?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Safe habits",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A few safe habits. Save in a fresh slot before you commit to a long activity. Do not skip an optional mission just because it looks small. And keep notes of what you find, because early guides can be wrong. The best guide for your game is the one you write yourself, one evening at a time.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Our own time budget",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now a little maths of our own. Say one activity session takes about twenty minutes. That is our assumption, not a guide figure. Trying all six once would cost about two hours. An average story mission is about thirty-four minutes by our earlier calculation, so that is only three and a half missions. Is that a fair price for a week of variety?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "No grinding needed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One more thing. Guides describe fishing rewards as tied to challenges and collectibles, not to repeating the activity for cash. That matters, because it means you do not need to grind. Do each activity until you have seen what it offers, then move on. A small world is better when you leave before it gets boring. Did you ever stay too long in a mini-game?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "Order to try them",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you are new, here is a simple order. Start with a swim or a fishing trip near the first safehouse, because both are close and quiet. Then try basketball for the feel of the controls. Save diving and racing for when you have a boat and a fast car. Our suggestion, not a rule. Which order would you choose?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s17",
+   "chapter": "Final answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So, the honest answer. Besides missions, GTA six offers fishing, basketball, diving, water sports and racing for sure, and a longer list that is still being sorted out. Treat any exact total with suspicion. And if you want to keep going, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6 Fishing: You Can't Keep the Fish",
+   "text": "Can you keep the fish in GTA six? Guides say fishing is catch and release, so you cannot keep or sell them. Rewards come from challenges and collectibles instead. One guide says you start with a rod from a pier beside Jason's house. So why fish at all?",
+   "source_segs": [
+    "s04",
+    "s05"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Catch and release.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "How Many GTA 6 Activities? 10, 20 or 33?",
+   "text": "How many side activities does GTA six have? One guide says over thirty-three. Another counted twenty. A third had ten. Why? Many lists mix confirmed items with things only spotted in trailers. So how many did you actually find?",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Ten, twenty or thirty-three?",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "These GTA 6 Activities Boost Your Focus",
+   "text": "Which GTA six activities raise your Focus? Several guides say shooting hoops, putting, pool, fishing and meditating all help. So quiet hobbies are not wasted time. They feed a stat you can use later. Which one would you try first?",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Hobbies feed Focus.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "GTA 6 vedlejší aktivity: 6 věcí kromě misí (bez spoilerů)",
+   "hook": "Šest věcí, které dělat v GTA 6 mimo mise, a kterým počtům aktivit věřit.",
+   "shorts": {
+    "sh1": "GTA 6 rybaření: rybu si nechat nemůžeš",
+    "sh2": "Kolik aktivit má GTA 6? 10, 20 nebo 33?",
+    "sh3": "Tyhle aktivity v GTA 6 zvyšují Focus"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 vedľajšie aktivity: 6 vecí okrem misií (bez spoilerov)",
+   "hook": "Šesť vecí, ktoré robiť v GTA 6 mimo misií, a ktorým počtom aktivít veriť.",
+   "shorts": {
+    "sh1": "GTA 6 rybolov: rybu si nenecháš",
+    "sh2": "Koľko aktivít má GTA 6? 10, 20 alebo 33?",
+    "sh3": "Tieto aktivity v GTA 6 zvyšujú Focus"
+   }
+  },
+  "pl": {
+   "title": "Aktywności poboczne w GTA 6: 6 rzeczy poza misjami (bez spoilerów)",
+   "hook": "Sześć rzeczy do zrobienia w GTA 6 poza misjami i którym liczbom wierzyć.",
+   "shorts": {
+    "sh1": "Wędkowanie w GTA 6: ryby nie zatrzymasz",
+    "sh2": "Ile aktywności ma GTA 6? 10, 20 czy 33?",
+    "sh3": "Te aktywności w GTA 6 podnoszą Focus"
+   }
+  },
+  "de": {
+   "title": "GTA 6 Nebenaktivitäten: 6 Dinge außerhalb der Missionen (spoilerarm)",
+   "hook": "Sechs Dinge, die du in GTA 6 neben Missionen tun kannst, und welchen Zahlen du trauen kannst.",
+   "shorts": {
+    "sh1": "GTA 6 Angeln: Den Fisch darfst du nicht behalten",
+    "sh2": "Wie viele Aktivitäten hat GTA 6? 10, 20 oder 33?",
+    "sh3": "Diese GTA 6 Aktivitäten steigern deinen Focus"
+   }
+  },
+  "fr": {
+   "title": "Activités annexes GTA 6 : 6 choses hors missions (sans spoilers)",
+   "hook": "Six choses à faire dans GTA 6 en dehors des missions et quels chiffres croire.",
+   "shorts": {
+    "sh1": "Pêche dans GTA 6 : tu ne gardes pas le poisson",
+    "sh2": "Combien d'activités dans GTA 6 ? 10, 20 ou 33 ?",
+    "sh3": "Ces activités de GTA 6 augmentent ton Focus"
+   }
+  },
+  "es": {
+   "title": "Actividades secundarias de GTA 6: 6 cosas además de misiones (sin spoilers)",
+   "hook": "Seis cosas que hacer en GTA 6 además de las misiones y qué cifras creer.",
+   "shorts": {
+    "sh1": "Pesca en GTA 6: no puedes quedarte el pez",
+    "sh2": "¿Cuántas actividades tiene GTA 6? ¿10, 20 o 33?",
+    "sh3": "Estas actividades de GTA 6 suben tu Focus"
+   }
+  },
+  "pt": {
+   "title": "Atividades secundárias do GTA 6: 6 coisas além das missões (sem spoilers)",
+   "hook": "Seis coisas para fazer no GTA 6 além das missões e quais números são confiáveis.",
+   "shorts": {
+    "sh1": "Pesca no GTA 6: você não fica com o peixe",
+    "sh2": "Quantas atividades tem o GTA 6? 10, 20 ou 33?",
+    "sh3": "Essas atividades do GTA 6 aumentam seu Focus"
+   }
+  },
+  "it": {
+   "title": "Attività secondarie di GTA 6: 6 cose oltre alle missioni (senza spoiler)",
+   "hook": "Sei cose da fare in GTA 6 oltre alle missioni e di quali numeri fidarsi.",
+   "shorts": {
+    "sh1": "Pesca in GTA 6: il pesce non lo tieni",
+    "sh2": "Quante attività ha GTA 6? 10, 20 o 33?",
+    "sh3": "Queste attività di GTA 6 aumentano il Focus"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 nevenactiviteiten: 6 dingen naast missies (spoilerarm)",
+   "hook": "Zes dingen om te doen in GTA 6 naast missies en welke aantallen je kunt geloven.",
+   "shorts": {
+    "sh1": "GTA 6 vissen: je houdt de vis niet",
+    "sh2": "Hoeveel activiteiten heeft GTA 6? 10, 20 of 33?",
+    "sh3": "Deze GTA 6 activiteiten verhogen je Focus"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 sidoaktiviteter: 6 saker utöver uppdrag (spoilerfritt)",
+   "hook": "Sex saker att göra i GTA 6 utöver uppdrag och vilka siffror du kan lita på.",
+   "shorts": {
+    "sh1": "GTA 6 fiske: du får inte behålla fisken",
+    "sh2": "Hur många aktiviteter har GTA 6? 10, 20 eller 33?",
+    "sh3": "De här GTA 6 aktiviteterna höjer din Focus"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 yan aktiviteler: Görevler dışında 6 şey (spoiler az)",
+   "hook": "GTA 6'da görevler dışında yapılacak altı şey ve hangi sayılara güvenilir.",
+   "shorts": {
+    "sh1": "GTA 6 balıkçılık: Balığı saklayamazsın",
+    "sh2": "GTA 6'da kaç aktivite var? 10, 20 mi 33 mü?",
+    "sh3": "Bu GTA 6 aktiviteleri Focus'unu artırır"
+   }
+  },
+  "ru": {
+   "title": "Побочные занятия в GTA 6: 6 дел кроме миссий (без спойлеров)",
+   "hook": "Шесть занятий в GTA 6 кроме миссий и каким цифрам можно верить.",
+   "shorts": {
+    "sh1": "Рыбалка в GTA 6: рыбу оставить нельзя",
+    "sh2": "Сколько занятий в GTA 6? 10, 20 или 33?",
+    "sh3": "Эти занятия в GTA 6 повышают Focus"
+   }
+  },
+  "uk": {
+   "title": "Побічні заняття в GTA 6: 6 справ крім місій (без спойлерів)",
+   "hook": "Шість занять у GTA 6 крім місій і яким цифрам можна вірити.",
+   "shorts": {
+    "sh1": "Рибалка в GTA 6: рибу залишити не можна",
+    "sh2": "Скільки занять у GTA 6? 10, 20 чи 33?",
+    "sh3": "Ці заняття в GTA 6 підвищують Focus"
+   }
+  },
+  "ar": {
+   "title": "أنشطة GTA 6 الجانبية: 6 أشياء غير المهام (بدون حرق)",
+   "hook": "ست أشياء تفعلها في GTA 6 غير المهام وأي الأرقام يمكن تصديقها.",
+   "shorts": {
+    "sh1": "صيد السمك في GTA 6: لا تحتفظ بالسمكة",
+    "sh2": "كم نشاطاً في GTA 6؟ 10 أم 20 أم 33؟",
+    "sh3": "هذه الأنشطة في GTA 6 ترفع Focus"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 साइड एक्टिविटीज़: मिशनों के अलावा 6 चीज़ें (बिना स्पॉइलर)",
+   "hook": "GTA 6 में मिशन के अलावा छह चीज़ें और किन संख्याओं पर भरोसा करें।",
+   "shorts": {
+    "sh1": "GTA 6 में मछली पकड़ना: मछली रख नहीं सकते",
+    "sh2": "GTA 6 में कितनी एक्टिविटी? 10, 20 या 33?",
+    "sh3": "GTA 6 की ये एक्टिविटी Focus बढ़ाती हैं"
+   }
+  },
+  "id": {
+   "title": "Aktivitas Sampingan GTA 6: 6 Hal Selain Misi (Minim Spoiler)",
+   "hook": "Enam hal yang bisa dilakukan di GTA 6 selain misi dan angka mana yang bisa dipercaya.",
+   "shorts": {
+    "sh1": "Memancing di GTA 6: ikan tidak bisa disimpan",
+    "sh2": "Berapa aktivitas GTA 6? 10, 20, atau 33?",
+    "sh3": "Aktivitas GTA 6 ini menaikkan Focus"
+   }
+  },
+  "ja": {
+   "title": "GTA 6のサブ要素:ミッション以外の6つ(ネタバレ控えめ)",
+   "hook": "GTA 6でミッション以外にできる6つのことと、信頼できる数字はどれか。",
+   "shorts": {
+    "sh1": "GTA 6の釣り:魚は持ち帰れない",
+    "sh2": "GTA 6のアクティビティは10?20?33?",
+    "sh3": "フォーカスが上がるGTA 6のアクティビティ"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 서브 활동: 미션 말고 할 수 있는 6가지 (스포일러 최소)",
+   "hook": "GTA 6에서 미션 외에 할 수 있는 여섯 가지와 믿을 만한 숫자는 무엇인지.",
+   "shorts": {
+    "sh1": "GTA 6 낚시: 물고기는 가질 수 없다",
+    "sh2": "GTA 6 활동은 몇 개? 10, 20, 33?",
+    "sh3": "포커스를 올려주는 GTA 6 활동"
+   }
+  },
+  "vi": {
+   "title": "Hoạt động phụ GTA 6: 6 việc ngoài nhiệm vụ (ít spoiler)",
+   "hook": "Sáu việc làm được trong GTA 6 ngoài nhiệm vụ và con số nào đáng tin.",
+   "shorts": {
+    "sh1": "Câu cá GTA 6: không giữ được cá",
+    "sh2": "GTA 6 có bao nhiêu hoạt động? 10, 20 hay 33?",
+    "sh3": "Những hoạt động GTA 6 này tăng Focus"
+   }
+  },
+  "th": {
+   "title": "กิจกรรมเสริม GTA 6: 6 อย่างนอกจากภารกิจ (สปอยล์น้อย)",
+   "hook": "หกอย่างที่ทำได้ใน GTA 6 นอกจากภารกิจ และตัวเลขไหนเชื่อได้",
+   "shorts": {
+    "sh1": "ตกปลาใน GTA 6: เก็บปลาไม่ได้",
+    "sh2": "GTA 6 มีกิจกรรมกี่อย่าง? 10, 20 หรือ 33?",
+    "sh3": "กิจกรรม GTA 6 ที่เพิ่ม Focus"
+   }
+  }
+ }
+}
