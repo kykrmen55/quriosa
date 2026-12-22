@@ -1,0 +1,146 @@
+{
+ "id": "002-the-missing-phone",
+ "status": "ready",
+ "news": false,
+ "why": "Lost phone reveals a surprising connection between old friends.",
+ "title": "The Missing Phone",
+ "title_options": [
+  "Finding Old Friends",
+  "Unexpected Connections",
+  "A Call from the Past"
+ ],
+ "topic": "Lost Phone Triggers Reunion",
+ "category": "story",
+ "publish": {
+  "description_hook": "After losing her phone, Maya receives a call from an old friend, sparking a reunion. Can she trust the unexpected assistance?",
+  "tags": [
+   "reunion",
+   "lost phone",
+   "old friends"
+  ],
+  "playlist": "Relationship Twists"
+ },
+ "format": "journey",
+ "style": "classic",
+ "outro_text": "Sometimes, the past catches up in the most unexpected ways.",
+ "thumbnail": {
+  "headline": "The Missing Phone",
+  "highlight": "Unexpected Calls from the Past",
+  "badge": "Twist",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Chapter 1: Lost",
+   "vqueries": [
+    "woman looking at phone"
+   ],
+   "text": "Maya fumbled through her purse, her fingers brushing against an empty space where her old Android should have been. As she tried to dial, the line remained dead. 'It's just a lost phone,' she muttered to herself, trying to push away the sinking feeling in her stomach. Suddenly, a chilling breeze swept past her as she exited the grocery store, sending shivers up her spine. \"What if someone found it?\" she whispered, her bad feeling growing stronger with each step.",
+   "queries": [
+    "woman looking at phone",
+    "empty shopping cart",
+    "cold air"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Chapter 2: Call",
+   "vqueries": [
+    "man on phone",
+    "anxiety"
+   ],
+   "text": "Later that night, Maya’s phone buzzed, its soft glow casting eerie shadows across her room. Almost ignoring it, she hesitated, then picked it up. The caller ID showed an anonymous number, but something tugged at her heart—maybe it was the familiar tremor in her voice from ten years ago, when a shy high school senior used to confess his feelings to her. \"Hello? Is this Maya?\" he asked nervously. She recognized the voice immediately, the one who had once had a crush on her. \"Yes,\" she replied, feeling a mix of nostalgia and confusion. \"We need to talk,\" he said, his voice trembling as if he were standing right there in the dimly lit room.",
+   "queries": [
+    "man on phone",
+    "high school yearbook photo",
+    "anxiety"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Chapter 3: Surprise",
+   "vqueries": [
+    "girl reading letter",
+    "closed door"
+   ],
+   "text": "Maya hung up the phone, a letter tucked inside her shoe—addressed to her. It was from the same high school senior who had called. \"We met at the prom. You stood by the door the whole night. I've never forgotten that,\" it read. Her heart raced as she unfolded the paper. A strange mix of relief and anxiety washed over her. \"What if he’s trying to find me again after all these years?\" she wondered aloud, her voice barely a whisper.",
+   "queries": [
+    "girl reading letter",
+    "closed door",
+    "prom night"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Chapter 4: Trust",
+   "vqueries": [
+    "woman looking at old picture",
+    "empty room"
+   ],
+   "text": "Maya called back. 'Who are you really? You’re not who you say you are,' she challenged. 'Just meet me at the old café where we had our first kiss,' he replied, still nervous. She hesitated, but curiosity got the best of her. At the cafe, they hugged awkwardly. 'It’s me, Jason,' he finally said. 'I’ve missed you all these years.' She couldn’t believe it – the old Jason who had a crush on her all those years ago.",
+   "queries": [
+    "woman looking at old picture",
+    "empty room",
+    "first kiss location"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Chapter 5: Reunion",
+   "vqueries": [
+    "couple sitting together",
+    "sunrise"
+   ],
+   "text": "They sat by the old oak tree where they used to meet, talking for hours about the past and their lives since high school. Maya’s eyes widened as she realized she had been wrong about Jason all these years. 'I can’t believe we never saw each other,' she said, her voice tinged with surprise. ‘We should keep in touch,’ he suggested, his thumb gently brushing against her hand. ‘Definitely,’ she smiled, feeling a warmth she hadn’t felt in a long time. The sun was rising behind them, casting a golden glow on their reunion, making it feel like a brand new beginning.",
+   "queries": [
+    "couple sitting together",
+    "sunrise"
+   ],
+   "pauses": [],
+   "sfx": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "An Old Note in the Drawer",
+   "text": "Maya found an old note in the drawer, yellowed with age. It was from her former classmate. The words were faded but clear: 'Meet me at the old oak tree.' Panic surged as memories flooded back. She had always kept it secret. That night, she returned to the tree. Alone. His message awaited, unread. 'I'm sorry. We never should have ended like that.'",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Old Coins in a New Wallet",
+   "text": "He always left coins on her doorstep. Ten-year-old pennies, nickel-perfect stacks. One day, she noticed an older coin mixed in. It was from 1978. She turned it over. In faded ink, a child's drawing of a house and 'Mommy and Daddy miss you.'",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Lost & Found",
+   "text": "Maya received countless lost and found notices at work. Each time, she returned the items without a second thought. Today, she found an old smartphone with her name on it. As she held it, memories flooded back, forgotten. The message on the phone was from a high school senior asking for a reunion.",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

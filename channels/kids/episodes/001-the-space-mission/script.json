@@ -1,0 +1,207 @@
+{
+ "id": "001-the-space-mission",
+ "status": "uploaded",
+ "news": false,
+ "why": "After a series of calm, serene stories, this one brings a dark, unexpected twist to the mix, perfect for capturing the audience's attention.",
+ "title": "The Space Mission",
+ "title_options": [
+  "A Night of Revelations",
+  "The Hidden Plan",
+  "The Astronaut’s Secret"
+ ],
+ "topic": "Astronaut discovers a hidden agenda during a space mission",
+ "category": "story",
+ "publish": {
+  "description_hook": "An astronaut on a routine mission uncovers a hidden agenda that will change everything.",
+  "tags": [
+   "astronaut",
+   "space mission",
+   "hidden agenda",
+   "routine mission"
+  ],
+  "playlist": "Plot Twist Stories"
+ },
+ "format": "journey",
+ "style": "classic",
+ "outro_text": "The truth is not always as it seems.",
+ "thumbnail": {
+  "headline": "A Routine Mission Unveils a Hidden Agenda",
+  "highlight": "An astronaut's life changes forever.",
+  "badge": "Twist Ending",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Arrival",
+   "vqueries": [
+    "space shuttle launching"
+   ],
+   "text": "Commander Sarah stepped onto the Kennedy Space Center's dewy tarmac just before dawn, her boots making soft thuds against the concrete. The space shuttle gleamed in the nascent sunlight, its engines humming like distant thunder. She double-checked the manifest one last time, her hands steady despite the fluttering in her chest. \"Everything is in order, Sarah,\" she whispered to herself. A familiar sense of calm washed over her, but beneath the surface, a thrill of adrenaline raced through her veins. 'Just another day in space,' she mused, glancing up at the towering rocket, ready for liftoff at noon.",
+   "queries": [
+    "woman checking checklist",
+    "space shuttle launch site",
+    "morning sunrise"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": [
+    2
+   ]
+  },
+  {
+   "id": "s02",
+   "chapter": "Departure",
+   "vqueries": [
+    "astronaut boarding space shuttle"
+   ],
+   "text": "Sarah stepped onto the space shuttle, her heart racing with a mix of excitement and nervousness. She hugged her fellow crew members, their brief smiles and nods barely masking their own anxiety. \"'See you on the ISS!'\" They shouted, their voices filled with camaraderie and resolve. \"Let's go!\" she replied, her voice tinged with determination. As the shuttle ascended into the sky, Sarah felt a chill run down her spine, her unease deepening. \"Is everything alright?\" she whispered to her closest friend, her pulse quickening as she realized the feeling of something amiss was more than just nerves.",
+   "queries": [
+    "astronaut hugging friends",
+    "space shuttle taking off"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Rocket_Takeoff.mp3",
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [
+    0
+   ]
+  },
+  {
+   "id": "s03",
+   "chapter": "Routine Check",
+   "vqueries": [
+    "astronaut conducting routine checks"
+   ],
+   "text": "Inside the shuttle, Sarah conducted routine checks, her movements mechanical and precise. 'Everything looks good,' she reported to mission control. Suddenly, she paused, her hand hovering over a sensitive sensor. 'Did you run the diagnostics? They’re outdated,' a voice said sharply. Sarah turned to face her teammate, Alex, whose eyes glinted with a calculated intensity. 'Why would I do that?' she asked, her voice trembling slightly. Alex didn’t answer, just handed her a USB drive with a smirk.",
+   "queries": [
+    "astronaut checking sensors",
+    "teammate handing USB drive"
+   ],
+   "sfx": [
+    [
+     "click",
+     0.5
+    ]
+   ],
+   "pauses": [],
+   "pause_fx": "click",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "System_Diagnostics.mp3",
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "s04",
+   "chapter": "Mission Uncertainty",
+   "vqueries": [
+    "astronaut looking at USB drive"
+   ],
+   "text": "Sarah returned to her seat, her mind racing as she examined the USB drive. 'What’s on here?' she whispered to herself, her fingers fumbling over the data. Suddenly, she noticed a file labeled 'Emergency Backup Plan.' Her heart skipped a beat. 'Alex, what’s going on here?' she demanded, her voice steady despite the fear. Alex leaned in closer, his eyes never leaving hers. 'We can’t let anyone know,' he said, his tone cold. 'Not yet.'",
+   "queries": [
+    "astronaut examining file",
+    "teammate's cold gaze"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Whispering_Wind.mp3",
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s05",
+   "chapter": "The Revelation",
+   "vqueries": [
+    "astronaut in space station"
+   ],
+   "text": "Sarah stepped into the International Space Station, her steps measured and controlled. The weightlessness was familiar, but the silence was oppressive. She found Alex in the command center, both of them staring at the screen in front of them. 'We have a problem,' Alex said quietly. 'The mission isn’t about the science, Sarah. It’s about something much bigger.' Alex handed her a set of papers, their contents confirming her worst fears. 'They’ve been planning this for years,' she whispered, her voice breaking. 'And we’re the pawns.'",
+   "queries": [
+    "astronaut in command center",
+    "papers revealed"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Silent_Space.mp3",
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    3
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Last Inspection",
+   "text": "Commander Sarah checked every system, every sensor, until her hands ached. Just minutes before launch, she found a small, unmarked box. Inside, a note read, 'Trust the emergency plan, Sarah.'",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "The Perfect Bouquet",
+   "text": "He delivered a perfect bouquet every Valentine's Day for five years. She never met him, always suspecting a florist prank. One day, a note slipped inside: 'I've missed you too.' In her apartment, a letter revealed his identity—a silent neighbor who had lost his voice.",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Dawn's Mysterious Arrival",
+   "text": "Commander Sarah arrived at the Kennedy Space Center at first light. She always avoided the media scrum but today they blocked her path. An elderly man handed her a sealed envelope before stepping back. Inside was a childhood astronaut’s toy with a note: “Be brave; the stars are our guide.”",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../001-nighttime-star-hunt/thumbnail.png",
+   "title": "Nighttime Star Hunt",
+   "video_id": "hQDOi0zVMkc"
+  },
+  {
+   "thumb": "../002-the-secret-space-mission/thumbnail.png",
+   "title": "The Secret Space Mission",
+   "video_id": "RtvLC9pgzSE"
+  }
+ ]
+}

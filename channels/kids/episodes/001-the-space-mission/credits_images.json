@@ -1,0 +1,68 @@
+{
+ "s01": [
+  {
+   "title": "File:Space Shuttle Columbia launching.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Space_Shuttle_Columbia_launching.jpg/1920px-Space_Shuttle_Columbia_launching.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s01/00.jpg",
+   "query": "space shuttle launch site",
+   "clip_score": 0.309
+  },
+  {
+   "title": "File:STS-125 and STS-400 on Launch Pads.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/STS-125_and_STS-400_on_Launch_Pads.jpg/1920px-STS-125_and_STS-400_on_Launch_Pads.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:STS-125_and_STS-400_on_Launch_Pads.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Jack Pfaller",
+   "file": "img/s01/01.jpg",
+   "query": "space shuttle launch site",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:Shuttle external fuel tank jettisoned.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Shuttle_external_fuel_tank_jettisoned.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Shuttle_external_fuel_tank_jettisoned.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s01/02.jpg",
+   "query": "space shuttle launch site",
+   "clip_score": 0.26
+  },
+  {
+   "title": "File:Space shuttles Atlantis (STS-125) and Endeavour (STS-400) on launch pads.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Space_shuttles_Atlantis_%28STS-125%29_and_Endeavour_%28STS-400%29_on_launch_pads.jpg/1920px-Space_shuttles_Atlantis_%28STS-125%29_and_Endeavour_%28STS-400%29_on_launch_pads.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Space_shuttles_Atlantis_(STS-125)_and_Endeavour_(STS-400)_on_launch_pads.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Troy Cryder",
+   "file": "img/s01/03.jpg",
+   "query": "space shuttle launch site",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:Brightly lit STS-135 on launch pad 39a.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Brightly_lit_STS-135_on_launch_pad_39a.jpg/1920px-Brightly_lit_STS-135_on_launch_pad_39a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Brightly_lit_STS-135_on_launch_pad_39a.jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s01/04.jpg",
+   "query": "space shuttle launch site",
+   "clip_score": 0.306
+  },
+  {
+   "title": "File:STS 114 day before launch.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/STS_114_day_before_launch.jpg/1920px-STS_114_day_before_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:STS_114_day_before_launch.jpg",
+   "license": "Public domain",
+   "artist": "User:FEXX, from NASA photo.",
+   "file": "img/s01/05.jpg",
+   "query": "space shuttle launch site",
+   "clip_score": 0.321
+  }
+ ],
+ "s02": [],
+ "s03": [],
+ "s04": [],
+ "s05": []
+}
