@@ -1,0 +1,487 @@
+{
+ "news": false,
+ "next_videos": [
+  {
+   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
+   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+   "video_id": "VUVrCkYHX7o"
+  },
+  {
+   "thumb": "../012-gta6-online-where-is-it/thumbnail.png",
+   "title": "Where Is GTA 6 Online? What We Actually Know",
+   "video_id": "FPH8lvdyB-o"
+  }
+ ],
+ "grade": "neutral",
+ "why": "Dec 2026: 'GTA 6 radio stations' and 'how many songs' are top guide searches; guides disagree, own value = showing the counts can be reconciled and own song-time maths",
+ "title": "GTA 6 Radio Stations: How Many Are There and Who Hosts Them?",
+ "title_options": [
+  "GTA 6 Radio Stations: How Many Are There and Who Hosts Them?",
+  "How Many Radio Stations Are in GTA 6?",
+  "GTA 6 Radio: 20, 22 or 24 Stations?"
+ ],
+ "topic": "GTA 6 radio: station counts differ by guide (20, 21, 22, 23, 24), song counts 249 vs 700+, celebrity hosts play characters, secret Vault Radio, separate official album with 34 tracks",
+ "category": "records",
+ "publish": {
+  "description_hook": "How many radio stations GTA 6 has, why guides say anywhere from 20 to 24, how many songs play on them and what is only a rumour. Fan and press counts, labelled as such. Spoiler-free.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 radio",
+   "GTA 6 radio stations",
+   "GTA 6 soundtrack",
+   "GTA 6 songs",
+   "Leonida",
+   "Vice City",
+   "Rockstar Games",
+   "GTA 6 guide"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "mystery",
+ "style": "classic",
+ "outro_text": "COUNT THEM YOURSELF",
+ "thumbnail": {
+  "image": "",
+  "headline": "HOW MANY RADIO STATIONS?",
+  "highlight": "HOW MANY",
+  "badge": "GTA 6",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.digit.in/features/gaming/gta-6-radio-stations-full-list-of-channels-and-music-genres.html",
+  "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/",
+  "https://rankedboost.com/gta/radio-stations/",
+  "https://www.giga.de/games/gta-6-alle-radiosender-songs-soundtrack-die-komplette-liste--01KT1MQE8301Z8QCC9FC8DNMDD",
+  "https://spawningpoint.com/article/gta-6-radio-stations-soundtrack-tracklist-guide-2026",
+  "https://www.redbull.com/gb-en/gta-6-soundtrack-songs-music-radio",
+  "https://gtabase.com/gta-6/radio-stations/"
+ ],
+ "id": "020-gta6-radio-stations-how-many",
+ "status": "ready",
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The count",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How many radio stations does GTA six have? Depending on the guide, it is twenty, twenty-one, twenty-two or even twenty-four. By the end you will know why, and who hosts the big stations. So which number is right?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "What is official",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with a fair warning. In the guides we checked, there is no single official station count from Rockstar. One guide notes that Rockstar revealed hosts for six stations before launch, and that is about it. So every total you see is a fan or press tally, and we will label each one as we go.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The count, source by source",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here are the tallies. One guide lists twenty regular music stations, two hidden ones and two talk stations. Digit reports twenty-two. Rankedboost says twenty-one plus one secret station. A German site, Giga, says twenty-four, including two secret ones. Other fan wikis headline twenty-one and twenty-three. Why such a spread?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Our own reading",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is our own reading. Twenty music stations plus two hidden ones makes twenty-two. Add two talk stations and you get twenty-four. Twenty-one plus one secret is twenty-two again. So the guides may not disagree about the radio. They may simply be counting different things. That is our interpretation, not an official fact, but the sums fit.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "How many songs?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Songs are even messier. One guide counts two hundred and forty-nine songs across the twenty music stations. Giga and another guide say over seven hundred. Why the gap? One source says folding in DJ mixes lifts the longest playlist from thirty-four tracks to ninety-two. So the big number probably counts more than licensed songs.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Our own maths",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now some maths of our own. Two hundred and forty-nine songs over twenty stations is about twelve songs per station. If we assume three and a half minutes a song, which is our assumption, that is roughly fourteen and a half hours of music in total. Not a huge amount. Does that match how it feels in the car?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Celebrity hosts",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let us talk hosts. One guide says six stations have celebrity hosts, and they play characters rather than themselves. So the voice you hear between songs is part of the fiction. Which stations? The guides name a Latin music station, a hip-hop station and a retro Vice City pop station among them. The names are easy to look up in game.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Not just music",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Radio is not only music. One guide lists a classical station, Symphony FM, and a talk station called The Wipe, described as absurdist. Talk radio is where the satire lives. If the station count looks bigger than the music list, this is one reason. Do talk stations belong in the count at all?",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "The secret station",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the secret station. Guides say it is called The Vault Radio, with house and techno, hosted by a DJ as himself. One guide says you unlock it inside The Vault club in Vice City. Another mentions scanning a poster with your phone. We could not confirm that detail in a second place, so treat it as unconfirmed.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The official album",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is the soundtrack album the same as the radio? No. Rockstar released a separate album, Grand Theft Auto VI: The Album, with thirty-four original tracks, according to one guide dated to launch day. A Red Bull piece noted before launch that the album and the in-game radio are separate things. Always check the in-game menu.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Why numbers differ",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why do all these numbers disagree? Three reasons. First, people count talk and secret stations differently. Second, some totals include DJ mixes and score tracks. Third, many early guides were written fast, right after launch, and copy each other. Be careful with any figure that does not say how it was counted.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Longest playlist",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about the biggest station? One guide says the longest playlist is on a hip-hop station, with thirty-four songs. At three and a half minutes each, again our assumption, that is about two hours without a repeat. Past that point, you will start hearing songs you already know. Is that long enough for a drive?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "How to check yourself",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the practical part. Open the radio wheel in game, flick through it, and count the stations yourself. Then open the music or radio menu if your version has one. That count beats every guide, because it is your build of the game. Patches can also change station lists, so numbers can move.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "The counting trap",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a trap to avoid. Say you read twenty-two in one place and twenty-four in another. Do not average them. Ask what each author counted. If one includes talk radio and the other does not, both can be right. Write down the method first, then the number. That one habit saves you from most gaming misinformation, and it works far beyond radio. Does the source say how it counted?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Patches change things",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Another reason to stay humble is that games change. Rockstar has already shipped several patches since launch, and a guide written on day one may describe a version that no longer exists. Station lists, song lineups and unlock steps can all move. So if a number matters to you, check the date on the guide. Which is newer, your guide or the latest patch?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "What to try first",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what should you try first? Our own suggestion is three kinds of station. One music station you already love, one talk station for the satire, and the secret one, if you can find it. Together they show you the range of the whole radio, from a drive-time playlist to a joke that only works in this world. Which would you pick?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s17",
+   "chapter": "Final answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So, the honest answer. Expect about twenty music stations, a few talk and secret extras, and a total of twenty-two to twenty-four depending on what you count. Treat anything more precise with suspicion. And if you want to know what Rockstar has changed since launch, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6 Radio: 20, 22 or 24 Stations?",
+   "text": "How many radio stations does GTA six have? Guides say twenty, twenty-two, even twenty-four. But add twenty music stations, two hidden ones and two talk stations, and the sums fit. They may be counting different things. That is our reading, not an official fact. So how many do you count?",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The count fits.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "GTA 6 Has 249 Songs. Or 700?",
+   "text": "How many songs are on GTA six radio? One guide counts two hundred and forty-nine across the music stations. Others say over seven hundred. One source says DJ mixes lift one playlist from thirty-four tracks to ninety-two. So how many songs did you count?",
+   "source_segs": [
+    "s04",
+    "s05"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "249 or 700?",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "GTA 6's Secret Radio Station",
+   "text": "Does GTA six hide a radio station? Guides say yes, called The Vault Radio, playing house and techno. One says you unlock it inside a Vice City club. Another mentions a poster scan, which we could not confirm. So does your radio wheel have a station you never found?",
+   "source_segs": [
+    "s08",
+    "s12"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "A hidden station.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "GTA 6 rádia: kolik je stanic a kdo je moderuje?",
+   "hook": "Kolik rádiových stanic GTA 6 opravdu má a proč se průvodci liší od 20 do 24.",
+   "shorts": {
+    "sh1": "GTA 6 rádio: 20, 22 nebo 24 stanic?",
+    "sh2": "GTA 6 má 249 písní. Nebo 700?",
+    "sh3": "Tajná rozhlasová stanice v GTA 6"
+   }
+  },
+  "sk": {
+   "title": "GTA 6 rádiá: koľko je staníc a kto ich moderuje?",
+   "hook": "Koľko rádiových staníc GTA 6 naozaj má a prečo sa sprievodcovia líšia od 20 do 24.",
+   "shorts": {
+    "sh1": "GTA 6 rádio: 20, 22 alebo 24 staníc?",
+    "sh2": "GTA 6 má 249 piesní. Alebo 700?",
+    "sh3": "Tajná rozhlasová stanica v GTA 6"
+   }
+  },
+  "pl": {
+   "title": "Radio w GTA 6: ile jest stacji i kto je prowadzi?",
+   "hook": "Ile stacji radiowych ma GTA 6 i dlaczego poradniki podają od 20 do 24.",
+   "shorts": {
+    "sh1": "Radio w GTA 6: 20, 22 czy 24 stacje?",
+    "sh2": "GTA 6 ma 249 piosenek. A może 700?",
+    "sh3": "Sekretna stacja radiowa w GTA 6"
+   }
+  },
+  "de": {
+   "title": "GTA 6 Radiosender: Wie viele gibt es und wer moderiert sie?",
+   "hook": "Wie viele Radiosender GTA 6 wirklich hat und warum Guides 20 bis 24 nennen.",
+   "shorts": {
+    "sh1": "GTA 6 Radio: 20, 22 oder 24 Sender?",
+    "sh2": "GTA 6 hat 249 Songs. Oder 700?",
+    "sh3": "Der geheime Radiosender in GTA 6"
+   }
+  },
+  "fr": {
+   "title": "Radios de GTA 6 : combien de stations et qui les anime ?",
+   "hook": "Combien de stations GTA 6 a vraiment et pourquoi les guides disent de 20 à 24.",
+   "shorts": {
+    "sh1": "Radio GTA 6 : 20, 22 ou 24 stations ?",
+    "sh2": "GTA 6 a 249 titres. Ou 700 ?",
+    "sh3": "La station de radio secrète de GTA 6"
+   }
+  },
+  "es": {
+   "title": "Radios de GTA 6: ¿cuántas hay y quién las presenta?",
+   "hook": "Cuántas emisoras tiene GTA 6 de verdad y por qué las guías dicen de 20 a 24.",
+   "shorts": {
+    "sh1": "Radio de GTA 6: ¿20, 22 o 24 emisoras?",
+    "sh2": "GTA 6 tiene 249 canciones. ¿O 700?",
+    "sh3": "La emisora secreta de GTA 6"
+   }
+  },
+  "pt": {
+   "title": "Rádios do GTA 6: quantas são e quem apresenta?",
+   "hook": "Quantas rádios o GTA 6 realmente tem e por que os guias dizem de 20 a 24.",
+   "shorts": {
+    "sh1": "Rádio do GTA 6: 20, 22 ou 24 estações?",
+    "sh2": "GTA 6 tem 249 músicas. Ou 700?",
+    "sh3": "A rádio secreta do GTA 6"
+   }
+  },
+  "it": {
+   "title": "Radio di GTA 6: quante stazioni ci sono e chi le conduce?",
+   "hook": "Quante stazioni radio ha davvero GTA 6 e perché le guide dicono da 20 a 24.",
+   "shorts": {
+    "sh1": "Radio GTA 6: 20, 22 o 24 stazioni?",
+    "sh2": "GTA 6 ha 249 canzoni. O 700?",
+    "sh3": "La stazione radio segreta di GTA 6"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 radiozenders: hoeveel zijn het en wie presenteert ze?",
+   "hook": "Hoeveel radiozenders GTA 6 echt heeft en waarom gidsen 20 tot 24 noemen.",
+   "shorts": {
+    "sh1": "GTA 6 radio: 20, 22 of 24 zenders?",
+    "sh2": "GTA 6 heeft 249 nummers. Of 700?",
+    "sh3": "De geheime radiozender in GTA 6"
+   }
+  },
+  "sv": {
+   "title": "GTA 6 radiostationer: hur många finns och vem leder dem?",
+   "hook": "Hur många radiostationer GTA 6 verkligen har och varför guider säger 20 till 24.",
+   "shorts": {
+    "sh1": "GTA 6 radio: 20, 22 eller 24 stationer?",
+    "sh2": "GTA 6 har 249 låtar. Eller 700?",
+    "sh3": "Den hemliga radiostationen i GTA 6"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 radyoları: Kaç istasyon var, kimler sunuyor?",
+   "hook": "GTA 6'nın gerçekte kaç radyo istasyonu var ve rehberler neden 20 ile 24 arası diyor.",
+   "shorts": {
+    "sh1": "GTA 6 radyo: 20, 22 mi 24 mü istasyon?",
+    "sh2": "GTA 6'da 249 şarkı var. Yoksa 700 mü?",
+    "sh3": "GTA 6'nın gizli radyo istasyonu"
+   }
+  },
+  "ru": {
+   "title": "Радио GTA 6: сколько станций и кто их ведёт?",
+   "hook": "Сколько радиостанций в GTA 6 на самом деле и почему гайды называют от 20 до 24.",
+   "shorts": {
+    "sh1": "Радио GTA 6: 20, 22 или 24 станции?",
+    "sh2": "В GTA 6 249 песен. Или 700?",
+    "sh3": "Секретная радиостанция в GTA 6"
+   }
+  },
+  "uk": {
+   "title": "Радіо GTA 6: скільки станцій і хто їх веде?",
+   "hook": "Скільки радіостанцій у GTA 6 насправді і чому гайди називають від 20 до 24.",
+   "shorts": {
+    "sh1": "Радіо GTA 6: 20, 22 чи 24 станції?",
+    "sh2": "У GTA 6 249 пісень. Чи 700?",
+    "sh3": "Секретна радіостанція в GTA 6"
+   }
+  },
+  "ar": {
+   "title": "إذاعات GTA 6: كم عددها ومن يقدمها؟",
+   "hook": "كم إذاعة في GTA 6 فعلاً ولماذا تتراوح الأدلة بين 20 و24.",
+   "shorts": {
+    "sh1": "إذاعة GTA 6: 20 أم 22 أم 24 محطة؟",
+    "sh2": "GTA 6 فيها 249 أغنية. أم 700؟",
+    "sh3": "محطة الراديو السرية في GTA 6"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 रेडियो: कितने स्टेशन हैं और कौन होस्ट करता है?",
+   "hook": "GTA 6 में असल में कितने रेडियो स्टेशन हैं और गाइड 20 से 24 क्यों कहते हैं।",
+   "shorts": {
+    "sh1": "GTA 6 रेडियो: 20, 22 या 24 स्टेशन?",
+    "sh2": "GTA 6 में 249 गाने हैं। या 700?",
+    "sh3": "GTA 6 का सीक्रेट रेडियो स्टेशन"
+   }
+  },
+  "id": {
+   "title": "Radio GTA 6: Ada Berapa Stasiun dan Siapa Pembawanya?",
+   "hook": "Berapa stasiun radio GTA 6 sebenarnya dan mengapa panduan menyebut 20 sampai 24.",
+   "shorts": {
+    "sh1": "Radio GTA 6: 20, 22, atau 24 stasiun?",
+    "sh2": "GTA 6 punya 249 lagu. Atau 700?",
+    "sh3": "Stasiun radio rahasia di GTA 6"
+   }
+  },
+  "ja": {
+   "title": "GTA 6のラジオ局は何局?誰がDJをしている?",
+   "hook": "GTA 6のラジオ局は実際いくつあるのか、なぜ攻略情報は20〜24とバラバラなのか。",
+   "shorts": {
+    "sh1": "GTA 6のラジオ:20局?22局?24局?",
+    "sh2": "GTA 6の曲数は249曲?それとも700曲?",
+    "sh3": "GTA 6の秘密のラジオ局"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 라디오: 방송국은 몇 개이고 누가 진행할까?",
+   "hook": "GTA 6 라디오 방송국이 실제로 몇 개인지, 공략마다 20~24개로 다른 이유.",
+   "shorts": {
+    "sh1": "GTA 6 라디오: 20개, 22개, 24개?",
+    "sh2": "GTA 6 수록곡은 249곡? 아니면 700곡?",
+    "sh3": "GTA 6의 비밀 라디오 방송국"
+   }
+  },
+  "vi": {
+   "title": "Radio GTA 6: Có bao nhiêu đài và ai dẫn chương trình?",
+   "hook": "GTA 6 thực sự có bao nhiêu đài radio và vì sao các hướng dẫn nói từ 20 đến 24.",
+   "shorts": {
+    "sh1": "Radio GTA 6: 20, 22 hay 24 đài?",
+    "sh2": "GTA 6 có 249 bài hát. Hay 700?",
+    "sh3": "Đài radio bí mật trong GTA 6"
+   }
+  },
+  "th": {
+   "title": "วิทยุใน GTA 6 มีกี่สถานี ใครเป็นดีเจ?",
+   "hook": "GTA 6 มีสถานีวิทยุกี่แห่งจริง ๆ และทำไมคู่มือบอกต่างกันตั้งแต่ 20 ถึง 24",
+   "shorts": {
+    "sh1": "วิทยุ GTA 6: 20, 22 หรือ 24 สถานี?",
+    "sh2": "GTA 6 มี 249 เพลง หรือ 700?",
+    "sh3": "สถานีวิทยุลับใน GTA 6"
+   }
+  }
+ }
+}
