@@ -1,16 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **po 21. 12. 19:00** – Tianwen-2 Just Sampled an Asteroid That May Be From the Moon
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **út 22. 12. 17:00** – Winter Solstice 2026: Why Today Isn't the Earliest Sunset
+Připravených scénářů ve frontě: **1**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| po 14. 12. 14:00 | Short | A Jupiter-Sized Planet Just Vanished | https://youtu.be/xgkQ0vC0s8o |
-| po 14. 12. 16:00 | Short | Eight Days Around Its Star | https://youtu.be/Zp-MD2z4p2M |
-| po 14. 12. 17:00 | Video | A Giant Planet Vanished From View. It's Still Out There | https://youtu.be/HLP3yFfF5BA |
-| po 14. 12. 19:00 | Short | What If the Moon Were Not Tilted? | https://youtu.be/l6vPIQmUZd0 |
-| po 14. 12. 21:00 | Short | One Brick Every Four Seconds | https://youtu.be/pwINA-ugrLw |
-| po 14. 12. 23:00 | Video | He Built a 4,784-Piece Star Destroyer in Five Hours | https://youtu.be/bBTB26GLOV8 |
 | út 15. 12. 13:00 | Short | You Won't See 150 Meteors an Hour | https://youtu.be/cLPMasarqF4 |
 | út 15. 12. 15:00 | Short | The Asteroid That Sheds Dust | https://youtu.be/ryCSomXu5L0 |
 | út 15. 12. 18:00 | Video | Why You Won't See 150 Meteors an Hour (Geminids) | https://youtu.be/_E1u0caxkHw |
@@ -59,3 +53,7 @@ Připravených scénářů ve frontě: **2**
 | po 21. 12. 16:00 | Short | This Asteroid Follows Earth Around the Sun | https://youtu.be/gx8TlPXEhVo |
 | po 21. 12. 18:00 | Short | A Chunk of the Moon Is Orbiting the Sun? | https://youtu.be/WvDZUZT5PhI |
 | po 21. 12. 19:00 | Video | Tianwen-2 Just Sampled an Asteroid That May Be From the Moon | https://youtu.be/zTcIJjSvn54 |
+| út 22. 12. 14:00 | Short | The Shortest Day Isn't the Earliest Sunset | https://youtu.be/f5tVjCxpgp8 |
+| út 22. 12. 16:00 | Short | Earth Is Closest to the Sun in Winter | https://youtu.be/hMc4U4WryyM |
+| út 22. 12. 17:00 | Video | Winter Solstice 2026: Why Today Isn't the Earliest Sunset | https://youtu.be/Hjepxk-cfwI |
+| út 22. 12. 19:00 | Short | The Sun Stands Still Today, Almost | https://youtu.be/7OnR53EWaiQ |

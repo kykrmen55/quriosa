@@ -1,6 +1,6 @@
 {
  "id": "021-winter-solstice-2026",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Space/sky story of Dec 21, 2026: winter solstice at 3:50 p.m. EST; most-searched sky event of the day (Fox, RMG, Farmers' Almanac, NBC Chicago, Boston Globe, EarthSky)",
  "title": "Winter Solstice 2026: Why Today Isn't the Earliest Sunset",
@@ -246,9 +246,13 @@
     "snow landscape sunset"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    6
+   ],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    9
+   ]
   },
   {
    "id": "s02",
@@ -268,9 +272,15 @@
     "sun rising timelapse"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    2
+   ],
    "music": "Clean_Soul.mp3",
-   "bad_v": []
+   "bad_v": [
+    4,
+    6
+   ]
   },
   {
    "id": "s03",
@@ -314,9 +324,17 @@
     "cold winter city"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
    "music": "Dark_Fog.mp3",
-   "bad_v": []
+   "bad_v": [
+    8
+   ]
   },
   {
    "id": "s05",
@@ -360,9 +378,17 @@
     "clock face closeup"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    4
+   ],
    "music": "Clean_Soul.mp3",
-   "bad_v": []
+   "bad_v": [
+    0,
+    1,
+    8
+   ]
   },
   {
    "id": "s07",
@@ -385,7 +411,10 @@
    "subscribe": true,
    "bad": [],
    "music": "Lightless_Dawn.mp3",
-   "bad_v": []
+   "bad_v": [
+    6,
+    9
+   ]
   },
   {
    "id": "s08",
@@ -406,9 +435,17 @@
     "candle winter night"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3
+   ],
    "music": "Dark_Fog.mp3",
-   "bad_v": []
+   "bad_v": [
+    3,
+    5,
+    7
+   ]
   },
   {
    "id": "s09",
@@ -483,6 +520,18 @@
     "#space",
     "#history"
    ]
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  },
+  {
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
   }
  ]
 }
