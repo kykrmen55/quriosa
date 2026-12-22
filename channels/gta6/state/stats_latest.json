@@ -1,11 +1,11 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "days": 28,
  "channel": {
-  "viewCount": "14978",
+  "viewCount": "15473",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "46"
+  "videoCount": "50"
  },
  "videos": [
   {
@@ -54,26 +54,11 @@
    "total_views": 1052
   },
   {
-   "video": "txO21k7A9-o",
-   "views": 899,
-   "estimatedMinutesWatched": 183,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 84.74,
-   "subscribersGained": 0,
-   "likes": 11,
-   "shares": 0,
-   "title": "Three GTA 6 Patches in 19 Days #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T12:00:12Z",
-   "duration": "PT27S",
-   "total_views": 971
-  },
-  {
    "video": "Wcso95lXZPA",
-   "views": 853,
-   "estimatedMinutesWatched": 141,
+   "views": 1022,
+   "estimatedMinutesWatched": 168,
    "averageViewDuration": 16,
-   "averageViewPercentage": 59.42000000000001,
+   "averageViewPercentage": 59.48,
    "subscribersGained": 0,
    "likes": 14,
    "shares": 0,
@@ -84,12 +69,57 @@
    "total_views": 1021
   },
   {
+   "video": "txO21k7A9-o",
+   "views": 973,
+   "estimatedMinutesWatched": 194,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 83.47,
+   "subscribersGained": 0,
+   "likes": 11,
+   "shares": 0,
+   "title": "Three GTA 6 Patches in 19 Days #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T12:00:12Z",
+   "duration": "PT27S",
+   "total_views": 972
+  },
+  {
+   "video": "mrSpOKWEYmg",
+   "views": 891,
+   "estimatedMinutesWatched": 203,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 86.07,
+   "subscribersGained": 0,
+   "likes": 14,
+   "shares": 0,
+   "title": "A Nest on the Tallest Tower #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T03:00:09Z",
+   "duration": "PT24S",
+   "total_views": 892
+  },
+  {
+   "video": "syUNfQcFxH8",
+   "views": 766,
+   "estimatedMinutesWatched": 152,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 70.04,
+   "subscribersGained": 0,
+   "likes": 9,
+   "shares": 0,
+   "title": "GTA 6 Online Has No Release Date #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:15Z",
+   "duration": "PT27S",
+   "total_views": 766
+  },
+  {
    "video": "MGWm8gMBbwY",
-   "views": 720,
-   "estimatedMinutesWatched": 94,
+   "views": 715,
+   "estimatedMinutesWatched": 93,
    "averageViewDuration": 12,
-   "averageViewPercentage": 47.16,
-   "subscribersGained": 1,
+   "averageViewPercentage": 47.09,
+   "subscribersGained": 0,
    "likes": 7,
    "shares": 0,
    "title": "Bigfoot Lives in Leonida #shorts",
@@ -97,36 +127,6 @@
    "published": "2026-12-17T23:00:38Z",
    "duration": "PT27S",
    "total_views": 715
-  },
-  {
-   "video": "mrSpOKWEYmg",
-   "views": 720,
-   "estimatedMinutesWatched": 185,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 90.18,
-   "subscribersGained": 0,
-   "likes": 13,
-   "shares": 0,
-   "title": "A Nest on the Tallest Tower #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T03:00:09Z",
-   "duration": "PT24S",
-   "total_views": 891
-  },
-  {
-   "video": "syUNfQcFxH8",
-   "views": 703,
-   "estimatedMinutesWatched": 145,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 73.19,
-   "subscribersGained": 0,
-   "likes": 8,
-   "shares": 0,
-   "title": "GTA 6 Online Has No Release Date #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T20:00:15Z",
-   "duration": "PT27S",
-   "total_views": 766
   },
   {
    "video": "YVV-lAEhZLQ",
@@ -145,7 +145,7 @@
   },
   {
    "video": "_W03gY1uFJE",
-   "views": 621,
+   "views": 622,
    "estimatedMinutesWatched": 89,
    "averageViewDuration": 17,
    "averageViewPercentage": 66.48,
@@ -160,12 +160,12 @@
   },
   {
    "video": "qAuLdfimgXw",
-   "views": 557,
-   "estimatedMinutesWatched": 117,
+   "views": 608,
+   "estimatedMinutesWatched": 124,
    "averageViewDuration": 20,
-   "averageViewPercentage": 74.66,
+   "averageViewPercentage": 72.47,
    "subscribersGained": 0,
-   "likes": 10,
+   "likes": 11,
    "shares": 0,
    "title": "GTA 6 Won Eight of Nine Awards #shorts",
    "privacy": "public",
@@ -189,6 +189,21 @@
    "total_views": 550
   },
   {
+   "video": "Y1IVKx3ATFo",
+   "views": 544,
+   "estimatedMinutesWatched": 42,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 48.65,
+   "subscribersGained": 0,
+   "likes": 7,
+   "shares": 0,
+   "title": "Never Pay to Flip Your GTA 6 Car #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T03:00:32Z",
+   "duration": "PT20S",
+   "total_views": 706
+  },
+  {
    "video": "RnW_o4nnlEA",
    "views": 447,
    "estimatedMinutesWatched": 43,
@@ -204,6 +219,36 @@
    "total_views": 447
   },
   {
+   "video": "1PCD-Z7pkPE",
+   "views": 323,
+   "estimatedMinutesWatched": 34,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 52.05,
+   "subscribersGained": 1,
+   "likes": 7,
+   "shares": 0,
+   "title": "One GTA 6 Door Calls the Police #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T01:00:17Z",
+   "duration": "PT26S",
+   "total_views": 780
+  },
+  {
+   "video": "QnffNzhla5I",
+   "views": 317,
+   "estimatedMinutesWatched": 43,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 45.62,
+   "subscribersGained": 0,
+   "likes": 5,
+   "shares": 0,
+   "title": "GTA 6 Broke One Record, Missed Another #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T15:00:15Z",
+   "duration": "PT28S",
+   "total_views": 334
+  },
+  {
    "video": "A7dFJYFIKZs",
    "views": 306,
    "estimatedMinutesWatched": 33,
@@ -217,6 +262,21 @@
    "published": "2026-12-15T14:00:07Z",
    "duration": "PT20S",
    "total_views": 306
+  },
+  {
+   "video": "8JCv8PkfSUM",
+   "views": 277,
+   "estimatedMinutesWatched": 24,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 42.25,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "The Fastest Car Has Two Versions #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T14:00:17Z",
+   "duration": "PT24S",
+   "total_views": 303
   },
   {
    "video": "XW5otf2zu78",
@@ -235,10 +295,10 @@
   },
   {
    "video": "30LBVMTh8Sc",
-   "views": 238,
-   "estimatedMinutesWatched": 36,
+   "views": 248,
+   "estimatedMinutesWatched": 38,
    "averageViewDuration": 14,
-   "averageViewPercentage": 52.68000000000001,
+   "averageViewPercentage": 52.72,
    "subscribersGained": 0,
    "likes": 4,
    "shares": 0,
@@ -250,7 +310,7 @@
   },
   {
    "video": "HA0V7J8-9KU",
-   "views": 234,
+   "views": 235,
    "estimatedMinutesWatched": 64,
    "averageViewDuration": 44,
    "averageViewPercentage": 179.47,
@@ -264,19 +324,19 @@
    "total_views": 235
   },
   {
-   "video": "QnffNzhla5I",
-   "views": 234,
-   "estimatedMinutesWatched": 33,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 45.86,
+   "video": "DnGECJNvnpg",
+   "views": 206,
+   "estimatedMinutesWatched": 45,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 106.06,
    "subscribersGained": 0,
-   "likes": 4,
+   "likes": 2,
    "shares": 0,
-   "title": "GTA 6 Broke One Record, Missed Another #shorts",
+   "title": "Dark Blue Buildings Open in GTA 6 #shorts",
    "privacy": "public",
-   "published": "2026-12-18T15:00:15Z",
-   "duration": "PT28S",
-   "total_views": 334
+   "published": "2026-12-19T21:00:24Z",
+   "duration": "PT26S",
+   "total_views": 215
   },
   {
    "video": "EHNMM__shLw",
@@ -310,7 +370,7 @@
   },
   {
    "video": "jgEUqhN9Dok",
-   "views": 159,
+   "views": 163,
    "estimatedMinutesWatched": 25,
    "averageViewDuration": 19,
    "averageViewPercentage": 68.58,
@@ -322,6 +382,21 @@
    "published": "2026-12-18T18:00:00Z",
    "duration": "PT28S",
    "total_views": 163
+  },
+  {
+   "video": "CZ_jMFEX1Ys",
+   "views": 152,
+   "estimatedMinutesWatched": 12,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 39.31,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 2,
+   "title": "Fastest Bike? It Depends #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T19:00:01Z",
+   "duration": "PT28S",
+   "total_views": 180
   },
   {
    "video": "lW6wAoGdYCc",
@@ -339,11 +414,26 @@
    "total_views": 133
   },
   {
+   "video": "Ka-AoZvZSIA",
+   "views": 64,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 67.93,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "There Is No MPH in GTA 6 #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T12:00:12Z",
+   "duration": "PT24S",
+   "total_views": 75
+  },
+  {
    "video": "QEhuFZ3HlTQ",
-   "views": 46,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 47.94,
+   "views": 49,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 51.28,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -355,7 +445,7 @@
   },
   {
    "video": "KoLiS3LQlU4",
-   "views": 27,
+   "views": 28,
    "estimatedMinutesWatched": 2,
    "averageViewDuration": 16,
    "averageViewPercentage": 77.51,
@@ -399,6 +489,21 @@
    "total_views": 19
   },
   {
+   "video": "K1s7NJhE5AU",
+   "views": 13,
+   "estimatedMinutesWatched": 10,
+   "averageViewDuration": 55,
+   "averageViewPercentage": 11.31,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
+   "privacy": "public",
+   "published": "2026-12-15T17:00:31Z",
+   "duration": "PT8M8S",
+   "total_views": 13
+  },
+  {
    "video": "XjVjJQCjwtM",
    "views": 11,
    "estimatedMinutesWatched": 24,
@@ -411,6 +516,21 @@
    "privacy": "public",
    "published": "2026-12-14T00:00:21Z",
    "duration": "PT8M49S",
+   "total_views": 11
+  },
+  {
+   "video": "w357OUKYObA",
+   "views": 11,
+   "estimatedMinutesWatched": 31,
+   "averageViewDuration": 136,
+   "averageViewPercentage": 21.63,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "privacy": "public",
+   "published": "2026-12-13T18:00:08Z",
+   "duration": "PT10M33S",
    "total_views": 11
   },
   {
@@ -429,26 +549,11 @@
    "total_views": 10
   },
   {
-   "video": "K1s7NJhE5AU",
-   "views": 9,
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 74,
-   "averageViewPercentage": 15.289999999999997,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
-   "privacy": "public",
-   "published": "2026-12-15T17:00:31Z",
-   "duration": "PT8M8S",
-   "total_views": 13
-  },
-  {
    "video": "n1P4j6qZiXM",
-   "views": 9,
+   "views": 10,
    "estimatedMinutesWatched": 3,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 4.15,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 3.95,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -457,21 +562,6 @@
    "published": "2026-12-16T15:00:17Z",
    "duration": "PT8M56S",
    "total_views": 10
-  },
-  {
-   "video": "w357OUKYObA",
-   "views": 9,
-   "estimatedMinutesWatched": 31,
-   "averageViewDuration": 155,
-   "averageViewPercentage": 24.58,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
-   "privacy": "public",
-   "published": "2026-12-13T18:00:08Z",
-   "duration": "PT10M33S",
-   "total_views": 11
   },
   {
    "video": "oSvIwGoGn7c",
@@ -486,7 +576,7 @@
    "privacy": "public",
    "published": "2026-12-18T00:00:28Z",
    "duration": "PT8M51S",
-   "total_views": 7
+   "total_views": 8
   },
   {
    "video": "cpnGQo8cVvU",
@@ -561,6 +651,21 @@
    "privacy": "public",
    "published": "2026-12-16T21:00:03Z",
    "duration": "PT8M38S",
+   "total_views": 2
+  },
+  {
+   "video": "hxkdnWshm9E",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Fastest Cars: Why Every Ranking Disagrees",
+   "privacy": "public",
+   "published": "2026-12-19T17:00:08Z",
+   "duration": "PT8M32S",
    "total_views": 1
   },
   {
@@ -594,6 +699,70 @@
    "total_views": 0
   },
   {
+   "video": "vJNw6fLU29o",
+   "title": "8 GTA 6 Tricks Most Players Still Miss",
+   "privacy": "public",
+   "published": "2026-12-21T18:00:06Z",
+   "duration": "PT8M8S",
+   "total_views": 0
+  },
+  {
+   "video": "Q0yAlmZZb2Y",
+   "title": "Flip Overturned Cars In GTA 6 #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T17:00:17Z",
+   "duration": "PT24S",
+   "total_views": 8
+  },
+  {
+   "video": "8b5E1_BLyUg",
+   "title": "GTA 6 Hides Two Secret Radio Stations #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T15:00:30Z",
+   "duration": "PT25S",
+   "total_views": 30
+  },
+  {
+   "video": "8rJRMqOmLiU",
+   "title": "Hold This Button During A GTA 6 Robbery #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T12:00:28Z",
+   "duration": "PT24S",
+   "total_views": 301
+  },
+  {
+   "video": "i8PBtsx1jaQ",
+   "title": "GTA 6 Garage Limit Can Block You #shorts",
+   "privacy": "private",
+   "published": "2026-12-21T11:31:25Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "wh6fUOGUdmk",
+   "title": "This GTA 6 App Scans Cars First #shorts",
+   "privacy": "private",
+   "published": "2026-12-21T11:31:21Z",
+   "duration": "PT23S",
+   "total_views": 0
+  },
+  {
+   "video": "2OXeiM2qoUg",
+   "title": "Stealing A Car Does Not Mean You Keep It #shorts",
+   "privacy": "private",
+   "published": "2026-12-21T11:31:18Z",
+   "duration": "PT22S",
+   "total_views": 0
+  },
+  {
+   "video": "S-p5GDBg1pU",
+   "title": "A Stolen Car in GTA 6 Isn't Yours Yet. Here's How to Keep It",
+   "privacy": "private",
+   "published": "2026-12-21T11:31:00Z",
+   "duration": "PT8M17S",
+   "total_views": 0
+  },
+  {
    "video": "rN3l1ki35Yk",
    "title": "GTA 6 Has No Easy Mode… Except These 2 Settings",
    "privacy": "public",
@@ -607,55 +776,7 @@
    "privacy": "public",
    "published": "2026-12-20T13:00:27Z",
    "duration": "PT28S",
-   "total_views": 34
-  },
-  {
-   "video": "Q0yAlmZZb2Y",
-   "title": "Flip Overturned Cars In GTA 6 #shorts",
-   "privacy": "private",
-   "published": "2026-12-20T10:50:22Z",
-   "duration": "PT24S",
-   "total_views": 1
-  },
-  {
-   "video": "8b5E1_BLyUg",
-   "title": "GTA 6 Hides Two Secret Radio Stations #shorts",
-   "privacy": "private",
-   "published": "2026-12-20T10:50:20Z",
-   "duration": "PT25S",
-   "total_views": 1
-  },
-  {
-   "video": "8rJRMqOmLiU",
-   "title": "Hold This Button During A GTA 6 Robbery #shorts",
-   "privacy": "private",
-   "published": "2026-12-20T10:50:18Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "vJNw6fLU29o",
-   "title": "8 GTA 6 Tricks Most Players Still Miss",
-   "privacy": "private",
-   "published": "2026-12-20T10:50:09Z",
-   "duration": "PT8M8S",
-   "total_views": 0
-  },
-  {
-   "video": "Y1IVKx3ATFo",
-   "title": "Never Pay to Flip Your GTA 6 Car #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T03:00:32Z",
-   "duration": "PT20S",
-   "total_views": 653
-  },
-  {
-   "video": "1PCD-Z7pkPE",
-   "title": "One GTA 6 Door Calls the Police #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T01:00:17Z",
-   "duration": "PT26S",
-   "total_views": 746
+   "total_views": 40
   },
   {
    "video": "d7u41ltzu50",
@@ -663,47 +784,7 @@
    "privacy": "public",
    "published": "2026-12-19T23:00:38Z",
    "duration": "PT8M44S",
-   "total_views": 2
-  },
-  {
-   "video": "DnGECJNvnpg",
-   "title": "Dark Blue Buildings Open in GTA 6 #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T21:00:24Z",
-   "duration": "PT26S",
-   "total_views": 213
-  },
-  {
-   "video": "CZ_jMFEX1Ys",
-   "title": "Fastest Bike? It Depends #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T19:00:01Z",
-   "duration": "PT28S",
-   "total_views": 177
-  },
-  {
-   "video": "hxkdnWshm9E",
-   "title": "GTA 6 Fastest Cars: Why Every Ranking Disagrees",
-   "privacy": "public",
-   "published": "2026-12-19T17:00:08Z",
-   "duration": "PT8M32S",
-   "total_views": 1
-  },
-  {
-   "video": "8JCv8PkfSUM",
-   "title": "The Fastest Car Has Two Versions #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T14:00:17Z",
-   "duration": "PT24S",
-   "total_views": 301
-  },
-  {
-   "video": "Ka-AoZvZSIA",
-   "title": "There Is No MPH in GTA 6 #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T12:00:12Z",
-   "duration": "PT24S",
-   "total_views": 75
+   "total_views": 3
   },
   {
    "video": "FPH8lvdyB-o",
