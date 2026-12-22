@@ -229,8 +229,11 @@ def main_description(ep, sc):
     except Exception:
         pass
     pl = playlist_link(pb.get("playlist", ""))
-    parts.append(f"Subscribe to {CONFIG['name']} for {CONFIG['tagline']}."
+    tag = CONFIG["tagline"].rstrip(".")
+    parts.append(f"Subscribe to {CONFIG['name']} for {tag[:1].lower() + tag[1:]}."
                  + (f"\nMore like this: {pl}" if pl else ""))
+    if CONFIG.get("disclaimer"):            # e.g. fiction + AI narration disclosure (STRATEGY.md §2.7)
+        parts.append(CONFIG["disclaimer"])
     if sc.get("sources"):
         parts.append("Sources:\n" + "\n".join(sc["sources"]))
     tracks = []
@@ -258,12 +261,12 @@ def own_product(aff):
 
 
 def short_description(ep, sc, sh):
-    tags = sh.get("hashtags") or ["#shorts", "#facts"]
+    tags = sh.get("hashtags") or CONFIG.get("short_hashtags") or ["#shorts", "#facts"]
     if "#shorts" not in tags:
         tags = ["#shorts"] + tags
     shop = own_product(jload(STATE / "affiliate.json", {}))
     return "\n".join([sh.get("desc_line", sh["title"]), f"Full video on the channel → {CONFIG['handle']}",
-                      *([shop] if shop else []), "",
+                      *([shop] if shop else []), *([CONFIG["short_disclaimer"]] if CONFIG.get("short_disclaimer") else []), "",
                       credit([sh.get("music", "Dark_Fog.mp3")]), footage_line(ep), "", " ".join(tags[:5])])
 
 

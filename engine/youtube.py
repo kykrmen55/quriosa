@@ -302,6 +302,12 @@ def delete(vid):
     """Delete a video outright - only for a bad upload (e.g. a broken script) that never went public."""
     yt().videos().delete(id=vid).execute()
     print("deleted", vid, flush=True)
+    hp = STATE / "history.json"
+    if hp.exists():
+        hist = json.loads(hp.read_text(encoding="utf-8"))
+        keep = [x for x in hist if vid not in (x.get("video_ids") or {}).values()]
+        if len(keep) != len(hist):
+            hp.write_text(json.dumps(keep, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def playlist(name, vid):

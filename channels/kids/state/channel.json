@@ -12,5 +12,13 @@
  "long_per_day": 1,
  "min_main_sec": 150,
  "min_words": 350,
- "yt_category": "24"
+ "yt_category": "24",
+ "disclaimer": "All stories on this channel are original fiction, written and narrated with the help of AI. Any resemblance to real people or events is coincidental.",
+ "short_hashtags": [
+  "#shorts",
+  "#story",
+  "#plottwist",
+  "#fiction"
+ ],
+ "short_disclaimer": "Original fiction, narrated with AI."
 }

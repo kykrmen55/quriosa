@@ -1,57 +1,5 @@
 [
  {
-  "episode": "001-nighttime-star-hunt",
-  "date": "2026-12-19",
-  "topic": "Alex and Lily use a star map to locate different constellations in the night sky.",
-  "category": "kids",
-  "format": "journey",
-  "title": "Nighttime Star Hunt",
-  "video_ids": {
-   "main": "hQDOi0zVMkc",
-   "sh1": "jDJTMYACo6s"
-  },
-  "why": "Exploring the vastness of space fascinates children, and it's a great opportunity to teach them about stars and planets."
- },
- {
-  "episode": "002-the-secret-space-mission",
-  "date": "2026-12-19",
-  "topic": "Exploring the magical space world and uncovering hidden treasures.",
-  "category": "kids",
-  "format": "journey",
-  "title": "The Secret Space Mission",
-  "video_ids": {
-   "main": "RtvLC9pgzSE",
-   "sh1": "lXaUbhZtDn0"
-  },
-  "why": "Teaching children about the importance of teamwork and perseverance."
- },
- {
-  "episode": "003-alien-adventure-island",
-  "date": "2026-12-19",
-  "topic": "Exploring an alien island in space",
-  "category": "kids",
-  "format": "journey",
-  "title": "Alien Adventure Island",
-  "video_ids": {
-   "main": "DlGFBxlPeQs",
-   "sh1": "tj3E2MUPWTk"
-  },
-  "why": "Exploring space is a great way to inspire young minds to learn about the universe and its wonders."
- },
- {
-  "episode": "001-the-enigmatic-glow-in-the-magical-forest",
-  "date": "2026-12-19",
-  "topic": "Exploring the magical forest for unknown phenomena",
-  "category": "kids",
-  "format": "journey",
-  "title": "The Enigmatic Glow in the Magical Forest",
-  "video_ids": {
-   "main": "o_Olue4gw3c",
-   "sh1": "_VyamS0cMxY"
-  },
-  "why": "Curiosity drives Alex and Lily into new adventures in the magical forest."
- },
- {
   "episode": "001-the-space-mission",
   "date": "2026-12-22",
   "topic": "Astronaut discovers a hidden agenda during a space mission",

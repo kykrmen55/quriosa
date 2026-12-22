@@ -29,6 +29,11 @@ def sanitize(sc):
     literal word "word"). Drop or repair everything the engine would otherwise render as-is."""
     for k in ("hud", "grade", "next_videos", "loc", "sources", "affiliate", "rewrite_reasons"):
         sc.pop(k, None)
+    bad = r"\\ufffd"                       # U+FFFD as it appears in ASCII-escaped JSON
+    j = json.dumps(sc, ensure_ascii=True)
+    j = re.sub(r"(?<=[A-Za-z])" + bad + r"(?=(?:s|t|re|ll|ve|d|m)\b)", "'", j)   # What's, she'll
+    j = re.sub(r"(?<=[A-Za-z])" + bad + r"(?=[A-Za-z])", " - ", j)               # identity-a (a dash)
+    sc = json.loads(j.replace(bad.replace("\\\\", "\\"), "'"))                    # quote marks
     pub = sc.setdefault("publish", {})
     pub.pop("affiliate", None)
     if not pub.get("playlist") or pub["playlist"] in ("Space & Universe",):
