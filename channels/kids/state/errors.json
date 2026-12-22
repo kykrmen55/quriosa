@@ -51,6 +51,7 @@
   "error": "queue empty in catch-up run",
   "output_tail": [],
   "traceback": "NoneType: None\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "Queue now holds 002-the-missing-phone (writer fixed in 57de3ac: Shorts as plain-text prompts, good episodes kept); next run uploads it"
  }
 ]
