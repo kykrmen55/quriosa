@@ -367,5 +367,20 @@
    "sh3": "M62JLKHp9aU"
   },
   "why": "Topical (NASA/ESA release 2026-12-18): Webb may have seen Population III stars in galaxy Hebe. Space is Quriosa's proven subject; news-explainer format, violet style."
+ },
+ {
+  "episode": "029-bennu-sample-phosphorus",
+  "date": "2026-12-22",
+  "topic": "OSIRIS-REx Bennu sample: organic phosphorus compounds (Nature, Dec 2 2026) and triphosphate (Nature Astronomy, Dec 11 2026), NASA Science release",
+  "category": "space",
+  "format": "story",
+  "title": "What Did NASA Find in the Asteroid Bennu Sample?",
+  "video_ids": {
+   "main": "0FQR0Wv1aLk",
+   "sh1": "NEx0t2KbTPE",
+   "sh2": "LSN3zNBk4WY",
+   "sh3": "1hQ0UT3xs40"
+  },
+  "why": "Topical (NASA Science, Dec 11 2026; Nature Dec 2 and Nature Astronomy Dec 11): phosphorus/triphosphate in OSIRIS-REx Bennu sample. Search-style title, story format, clean style after violet."
  }
 ]

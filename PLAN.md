@@ -1,18 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **po 21. 12. 19:00** – The Fastest Animal on Earth Is Not the Cheetah
-Připravených scénářů ve frontě: **9**
+Další video vyjde: **út 22. 12. 17:00** – Did Webb Just Find the First Stars Ever Born?
+Připravených scénářů ve frontě: **8**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| po 14. 12. 14:00 | Short | A Planet Just Vanished | https://youtu.be/WRV6w9cR4K8 |
-| po 14. 12. 16:00 | Short | Sixty Stars Every Second | https://youtu.be/peO1AXWcuT4 |
-| po 14. 12. 17:00 | Video | 6 Space Stories This Week That Sound Made Up | https://youtu.be/DjWhh2xefwI |
-| po 14. 12. 19:00 | Short | The Sun Makes Sound | https://youtu.be/79w-97Pc4x8 |
-| po 14. 12. 21:00 | Short | The Insect Heavier Than a Sparrow | https://youtu.be/pEBowLZ8pnM |
-| po 14. 12. 23:00 | Video | How Scientists Brought Back One of Earth's Heaviest Insects | https://youtu.be/cH4zPHKwUB4 |
-| út 15. 12. 01:00 | Short | Twelve Insects Saved a Species | https://youtu.be/F0keFryf1zo |
-| út 15. 12. 03:00 | Short | Success Means Grandchildren | https://youtu.be/VV1emOmbd3k |
 | út 15. 12. 13:00 | Short | The First Flight Was Shorter Than a 747's Wings | https://youtu.be/WABwwOcEyU8 |
 | út 15. 12. 15:00 | Short | A Coin Toss Decided Who Flew First | https://youtu.be/Li7kdpV7stM |
 | út 15. 12. 18:00 | Video | The First Airplane Flight Was Shorter Than a 747's Wingspan | https://youtu.be/vgd9szoXQbw |
@@ -69,3 +61,7 @@ Připravených scénářů ve frontě: **9**
 | út 22. 12. 16:00 | Short | One of These Stars Would Burn You Instantly | https://youtu.be/uRHtN3ZAGiE |
 | út 22. 12. 17:00 | Video | Did Webb Just Find the First Stars Ever Born? | https://youtu.be/1pvTy4K1h7g |
 | út 22. 12. 19:00 | Short | The First Stars Lived Only Millions of Years | https://youtu.be/M62JLKHp9aU |
+| st 23. 12. 13:00 | Short | An Asteroid Held a Piece of ATP | https://youtu.be/NEx0t2KbTPE |
+| st 23. 12. 15:00 | Short | Scientists Made Tea From an Asteroid | https://youtu.be/LSN3zNBk4WY |
+| st 23. 12. 18:00 | Video | What Did NASA Find in the Asteroid Bennu Sample? | https://youtu.be/0FQR0Wv1aLk |
+| st 23. 12. 20:00 | Short | Bennu Has Life's Ingredients but No Life | https://youtu.be/1hQ0UT3xs40 |

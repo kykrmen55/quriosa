@@ -1,0 +1,844 @@
+{
+ "s01": [
+  {
+   "title": "File:Bennu mosaic OSIRIS-REx (square).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bennu_mosaic_OSIRIS-REx_%28square%29.png/1920px-Bennu_mosaic_OSIRIS-REx_%28square%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s01/00.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.337
+  },
+  {
+   "title": "File:OSIRIS-REx spacecraft model.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/OSIRIS-REx_spacecraft_model.png/1920px-OSIRIS-REx_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_spacecraft_model.png",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration (NASA) / Goddard Space Flight Center (GSFC) / University of Arizona / Lock",
+   "file": "img/s01/01.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.321
+  },
+  {
+   "title": "File:OSIRIS-REx SRC and Bennu.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/OSIRIS-REx_SRC_and_Bennu.png/1920px-OSIRIS-REx_SRC_and_Bennu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_SRC_and_Bennu.png",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona/Lockheed Martin",
+   "file": "img/s01/02.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:OSIRIS-REx Artist’s conception.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/OSIRIS-REx_Artist%E2%80%99s_conception.png/1920px-OSIRIS-REx_Artist%E2%80%99s_conception.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Artist%E2%80%99s_conception.png",
+   "license": "Public domain",
+   "artist": "NASA/GSFC",
+   "file": "img/s01/03.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:OSIRIS-REx Sample overhead - OREX A4.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/OSIRIS-REx_Sample_overhead_-_OREX_A4.jpg/1920px-OSIRIS-REx_Sample_overhead_-_OREX_A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Sample_overhead_-_OREX_A4.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Erika Blumenfeld &amp; Joseph Aebersold",
+   "file": "img/s01/04.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:OSIRIS-REx Curation Team -- jsc2023e048791.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/OSIRIS-REx_Curation_Team_--_jsc2023e048791.jpg/1920px-OSIRIS-REx_Curation_Team_--_jsc2023e048791.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Curation_Team_--_jsc2023e048791.jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center / James Blair - NASA - JSC",
+   "file": "img/s01/05.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.242
+  },
+  {
+   "title": "File:OSIRIS-REx Asteroid Sample in Touch-and-Go-Sample-Acquisition-Mechanism (TAGSAM) head (jsc2024e006057).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/OSIRIS-REx_Asteroid_Sample_in_Touch-and-Go-Sample-Acquisition-Mechanism_%28TAGSAM%29_head_%28jsc2024e006057%29.jpg/1920px-OSIRIS-REx_Asteroid_Sample_in_Touch-and-Go-Sample-Acquisition-Mechanism_%28TAGSAM%29_head_%28jsc2024e006057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Asteroid_Sample_in_Touch-and-Go-Sample-Acquisition-Mechanism_(TAGSAM)_head_(jsc2024e006057).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center / Erika Blumenfeld &amp; Joseph Aebersold",
+   "file": "img/s01/06.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.233
+  },
+  {
+   "title": "File:Sample of Asteroid Bennu (DSCN0130).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Sample_of_Asteroid_Bennu_%28DSCN0130%29.jpg/1920px-Sample_of_Asteroid_Bennu_%28DSCN0130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sample_of_Asteroid_Bennu_(DSCN0130).jpg",
+   "license": "Public domain",
+   "artist": "NASA Goddard Space Flight Center / Molly Wasser",
+   "file": "img/s01/07.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Vial with Asteroid Bennu Sample (jason2).png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Vial_with_Asteroid_Bennu_Sample_%28jason2%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Vial_with_Asteroid_Bennu_Sample_(jason2).png",
+   "license": "Public domain",
+   "artist": "NASA Goddard Space Flight Center / James Tralie",
+   "file": "img/s01/08.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.259
+  },
+  {
+   "title": "File:Vial with Sample of Asteroid Bennu (Bennu Sample2).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Vial_with_Sample_of_Asteroid_Bennu_%28Bennu_Sample2%29.jpg/1920px-Vial_with_Sample_of_Asteroid_Bennu_%28Bennu_Sample2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vial_with_Sample_of_Asteroid_Bennu_(Bennu_Sample2).jpg",
+   "license": "Public domain",
+   "artist": "NASA Goddard Space Flight Center",
+   "file": "img/s01/09.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.28
+  },
+  {
+   "title": "File:Jason Dworkin Examines Asteroid Bennu Sample (DSCN0135).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Jason_Dworkin_Examines_Asteroid_Bennu_Sample_%28DSCN0135%29.jpg/1920px-Jason_Dworkin_Examines_Asteroid_Bennu_Sample_%28DSCN0135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Dworkin_Examines_Asteroid_Bennu_Sample_(DSCN0135).jpg",
+   "license": "Public domain",
+   "artist": "NASA Goddard Space Flight Center / Molly Wasser",
+   "file": "img/s01/10.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.277
+  },
+  {
+   "title": "File:Worth the wait! NASA’s First Ever Sample From An Asteroid Just Days Away From Returning to Earth Live Shots (SVS14387).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Worth_the_wait%21_NASA%E2%80%99s_First_Ever_Sample_From_An_Asteroid_Just_Days_Away_From_Returning_to_Earth_Live_Shots_%28SVS14387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Worth_the_wait!_NASA%E2%80%99s_First_Ever_Sample_From_An_Asteroid_Just_Days_Away_From_Returning_to_Earth_Live_Shots_(SVS14387).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Kathleen Gaeta, Michael Randazzo, Angel Kumari, Maria-Jose Vinas Garcia, Michel",
+   "file": "img/s01/11.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.231
+  }
+ ],
+ "s02": [
+  {
+   "title": "File:Bennu mosaic OSIRIS-REx (square).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bennu_mosaic_OSIRIS-REx_%28square%29.png/1920px-Bennu_mosaic_OSIRIS-REx_%28square%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s02/00.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.327
+  },
+  {
+   "title": "File:OSIRIS-REx spacecraft model.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/OSIRIS-REx_spacecraft_model.png/1920px-OSIRIS-REx_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_spacecraft_model.png",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration (NASA) / Goddard Space Flight Center (GSFC) / University of Arizona / Lock",
+   "file": "img/s02/01.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.321
+  },
+  {
+   "title": "File:OSIRIS-REx SRC and Bennu.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/OSIRIS-REx_SRC_and_Bennu.png/1920px-OSIRIS-REx_SRC_and_Bennu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_SRC_and_Bennu.png",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona/Lockheed Martin",
+   "file": "img/s02/02.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:OSIRIS-REx Artist’s conception.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/OSIRIS-REx_Artist%E2%80%99s_conception.png/1920px-OSIRIS-REx_Artist%E2%80%99s_conception.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Artist%E2%80%99s_conception.png",
+   "license": "Public domain",
+   "artist": "NASA/GSFC",
+   "file": "img/s02/03.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:OSIRIS-REx Sample overhead - OREX A4.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/OSIRIS-REx_Sample_overhead_-_OREX_A4.jpg/1920px-OSIRIS-REx_Sample_overhead_-_OREX_A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Sample_overhead_-_OREX_A4.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Erika Blumenfeld &amp; Joseph Aebersold",
+   "file": "img/s02/04.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.275
+  },
+  {
+   "title": "File:OSIRIS-REx Curation Team -- jsc2023e048791.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/OSIRIS-REx_Curation_Team_--_jsc2023e048791.jpg/1920px-OSIRIS-REx_Curation_Team_--_jsc2023e048791.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Curation_Team_--_jsc2023e048791.jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center / James Blair - NASA - JSC",
+   "file": "img/s02/05.jpg",
+   "query": "OSIRIS-REx",
+   "clip_score": 0.242
+  },
+  {
+   "title": "File:BennuAsteroid.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/BennuAsteroid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BennuAsteroid.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s02/06.jpg",
+   "query": "Bennu",
+   "clip_score": 0.338
+  },
+  {
+   "title": "File:Bennu mosaic OSIRIS-REx.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bennu_mosaic_OSIRIS-REx.jpg/1920px-Bennu_mosaic_OSIRIS-REx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s02/07.jpg",
+   "query": "Bennu",
+   "clip_score": 0.334
+  },
+  {
+   "title": "File:Bennu global mosaic reduced size.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bennu_global_mosaic_reduced_size.png/1920px-Bennu_global_mosaic_reduced_size.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu_global_mosaic_reduced_size.png",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s02/08.jpg",
+   "query": "Bennu",
+   "clip_score": 0.291
+  },
+  {
+   "title": "File:Bennu Global Mosaic 20190319.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bennu_Global_Mosaic_20190319.png/1920px-Bennu_Global_Mosaic_20190319.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu_Global_Mosaic_20190319.png",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s02/09.jpg",
+   "query": "Bennu",
+   "clip_score": 0.328
+  },
+  {
+   "title": "File:Bennu-Particle-Ejection-Event-20190119.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Bennu-Particle-Ejection-Event-20190119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu-Particle-Ejection-Event-20190119.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona/Lockheed Martin",
+   "file": "img/s02/10.jpg",
+   "query": "Bennu",
+   "clip_score": 0.327
+  },
+  {
+   "title": "File:PIA23554-AsteroidBennu-EjectingParticles-20190106.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/PIA23554-AsteroidBennu-EjectingParticles-20190106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:PIA23554-AsteroidBennu-EjectingParticles-20190106.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona/Lockheed Martin",
+   "file": "img/s02/11.jpg",
+   "query": "Bennu",
+   "clip_score": 0.318
+  },
+  {
+   "title": "File:OSIRIS-REx Sample Return - Flickr - NASA Goddard Photo and Video.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/OSIRIS-REx_Sample_Return_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg/1920px-OSIRIS-REx_Sample_Return_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Sample_Return_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Keegan Barber",
+   "file": "img/s02/12.jpg",
+   "query": "Utah desert capsule",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:To Bennu and Back- Journey’s End (SVS14406 - Shot22 CapsuleLands Thumbnail).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/To_Bennu_and_Back-_Journey%E2%80%99s_End_%28SVS14406_-_Shot22_CapsuleLands_Thumbnail%29.png/1920px-To_Bennu_and_Back-_Journey%E2%80%99s_End_%28SVS14406_-_Shot22_CapsuleLands_Thumbnail%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:To_Bennu_and_Back-_Journey%E2%80%99s_End_(SVS14406_-_Shot22_CapsuleLands_Thumbnail).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Walt Feimer, Adriana Manrique Gutierrez, Angeles Miron, Jenny McElligott, Jonat",
+   "file": "img/s02/13.jpg",
+   "query": "Utah desert capsule",
+   "clip_score": 0.318
+  },
+  {
+   "title": "File:OSIRIS-REx Sample Return (NHQ202309240002).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/OSIRIS-REx_Sample_Return_%28NHQ202309240002%29.jpg/1920px-OSIRIS-REx_Sample_Return_%28NHQ202309240002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Sample_Return_(NHQ202309240002).jpg",
+   "license": "Public domain",
+   "artist": "NASA/Keegan Barber",
+   "file": "img/s02/14.jpg",
+   "query": "Utah desert capsule",
+   "clip_score": 0.301
+  },
+  {
+   "title": "File:To Bennu and Back- Journey’s End (SVS14406 - Shot21 FinalDescent Thumbnail).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/To_Bennu_and_Back-_Journey%E2%80%99s_End_%28SVS14406_-_Shot21_FinalDescent_Thumbnail%29.png/1920px-To_Bennu_and_Back-_Journey%E2%80%99s_End_%28SVS14406_-_Shot21_FinalDescent_Thumbnail%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:To_Bennu_and_Back-_Journey%E2%80%99s_End_(SVS14406_-_Shot21_FinalDescent_Thumbnail).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Walt Feimer, Adriana Manrique Gutierrez, Angeles Miron, Jenny McElligott, Jonat",
+   "file": "img/s02/15.jpg",
+   "query": "Utah desert capsule",
+   "clip_score": 0.272
+  },
+  {
+   "title": "File:OSIRIS-REx Sample Recovery- Field Rehearsal Two (SVS14384 - UTTR MAP OSIRIS ELLIPSE).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/OSIRIS-REx_Sample_Recovery-_Field_Rehearsal_Two_%28SVS14384_-_UTTR_MAP_OSIRIS_ELLIPSE%29.png/1920px-OSIRIS-REx_Sample_Recovery-_Field_Rehearsal_Two_%28SVS14384_-_UTTR_MAP_OSIRIS_ELLIPSE%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Sample_Recovery-_Field_Rehearsal_Two_(SVS14384_-_UTTR_MAP_OSIRIS_ELLIPSE).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - Jason Dworkin, Dan Gallagher, James Tralie, Michael Starobin, James Tralie, Dan",
+   "file": "img/s02/16.jpg",
+   "query": "Utah desert capsule",
+   "clip_score": 0.26
+  },
+  {
+   "title": "File:OSIRIS-REx Sample Return (NHQ202309240019).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/OSIRIS-REx_Sample_Return_%28NHQ202309240019%29.jpg/1920px-OSIRIS-REx_Sample_Return_%28NHQ202309240019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Sample_Return_(NHQ202309240019).jpg",
+   "license": "Public domain",
+   "artist": "NASA Headquarters / NASA/Keegan Barber",
+   "file": "img/s02/17.jpg",
+   "query": "Utah desert capsule",
+   "clip_score": 0.276
+  }
+ ],
+ "s03": [
+  {
+   "title": "File:Pioneer 10 Crosses the Asteroid Belt.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Pioneer_10_Crosses_the_Asteroid_Belt.jpg/1920px-Pioneer_10_Crosses_the_Asteroid_Belt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pioneer_10_Crosses_the_Asteroid_Belt.jpg",
+   "license": "Public domain",
+   "artist": "Rick Guidice",
+   "file": "img/s03/00.jpg",
+   "query": "Asteroid belt",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:Ghi chú tiểu hành tinh.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ghi_ch%C3%BA_ti%E1%BB%83u_h%C3%A0nh_tinh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ghi_ch%C3%BA_ti%E1%BB%83u_h%C3%A0nh_tinh.png",
+   "license": "CC0",
+   "artist": "WhatisMars",
+   "file": "img/s03/01.jpg",
+   "query": "Asteroid belt",
+   "clip_score": 0.275
+  },
+  {
+   "title": "File:Artist- Rick Guidice Pioneer 10 Crosses the Asteriod Belt- If spacecraft are to visit the outer Solar System, they must cross the asteroid belt between Mars and Jpiter (ARC-1974-AC73-9344).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Artist-_Rick_Guidice_Pioneer_10_Crosses_the_Asteriod_Belt-_If_spacecraft_are_to_visit_the_outer_Solar_System%2C_they_must_cross_the_asteroid_belt_between_Mars_and_Jpiter_%28ARC-1974-AC73-9344%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Artist-_Rick_Guidice_Pioneer_10_Crosses_the_Asteriod_Belt-_If_spacecraft_are_to_visit_the_outer_Solar_System,_they_must_cross_the_asteroid_belt_between_Mars_and_Jpiter_(ARC-1974-AC73-9344).jpg",
+   "license": "Public domain",
+   "artist": "NASA Ames Research Center",
+   "file": "img/s03/02.jpg",
+   "query": "Asteroid belt",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:Classical solar system surface density profiles 2.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Classical_solar_system_surface_density_profiles_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Classical_solar_system_surface_density_profiles_2.png",
+   "license": "CC0",
+   "artist": "Merikanto",
+   "file": "img/s03/03.jpg",
+   "query": "Solar system formation",
+   "clip_score": 0.219
+  },
+  {
+   "title": "File:Possible but some rare non solar system like planet systems that have super earths 1 1 1 1.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Possible_but_some_rare_non_solar_system_like_planet_systems_that_have_super_earths_1_1_1_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Possible_but_some_rare_non_solar_system_like_planet_systems_that_have_super_earths_1_1_1_1.png",
+   "license": "CC0",
+   "artist": "Merikanto",
+   "file": "img/s03/04.jpg",
+   "query": "Solar system formation",
+   "clip_score": 0.328
+  },
+  {
+   "title": "File:Pluto-01 Stern 03 Pluto Color TXT.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pluto-01_Stern_03_Pluto_Color_TXT.jpg/1920px-Pluto-01_Stern_03_Pluto_Color_TXT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pluto-01_Stern_03_Pluto_Color_TXT.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research Institute",
+   "file": "img/s03/05.jpg",
+   "query": "Solar system formation",
+   "clip_score": 0.267
+  },
+  {
+   "title": "File:DG Tau- Energetic Jets from a Budding Solar System (2008-dgtau - dgtau lg).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/DG_Tau-_Energetic_Jets_from_a_Budding_Solar_System_%282008-dgtau_-_dgtau_lg%29.jpg/1920px-DG_Tau-_Energetic_Jets_from_a_Budding_Solar_System_%282008-dgtau_-_dgtau_lg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:DG_Tau-_Energetic_Jets_from_a_Budding_Solar_System_(2008-dgtau_-_dgtau_lg).jpg",
+   "license": "Public domain",
+   "artist": "X-ray: NASA/CXC/ETH Zuerich/M.Guedel et al.; Illustration: NASA/CXC/M.Weiss",
+   "file": "img/s03/06.jpg",
+   "query": "Solar system formation",
+   "clip_score": 0.252
+  }
+ ],
+ "s04": [
+  {
+   "title": "File:NASA Finds Ingredients of Life in Fragments of Lost World (SVS14774 - Nucleobase-Turntable-Preview).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/NASA_Finds_Ingredients_of_Life_in_Fragments_of_Lost_World_%28SVS14774_-_Nucleobase-Turntable-Preview%29.jpg/1920px-NASA_Finds_Ingredients_of_Life_in_Fragments_of_Lost_World_%28SVS14774_-_Nucleobase-Turntable-Preview%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Finds_Ingredients_of_Life_in_Fragments_of_Lost_World_(SVS14774_-_Nucleobase-Turntable-Preview).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - eMITS/Dan Gallagher, NASA/GSFC/Daniel Glavin, Smithsonian Institution/Timothy M",
+   "file": "img/s04/00.jpg",
+   "query": "Nucleobase",
+   "clip_score": 0.287
+  },
+  {
+   "title": "File:Bases nitrogenadas cor.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bases_nitrogenadas_cor.png/1920px-Bases_nitrogenadas_cor.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bases_nitrogenadas_cor.png",
+   "license": "CC0",
+   "artist": "Science images",
+   "file": "img/s04/01.jpg",
+   "query": "Nucleobase",
+   "clip_score": 0.299
+  }
+ ],
+ "s05": [],
+ "s06": [
+  {
+   "title": "File:ATP-3D-sticks.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/ATP-3D-sticks.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:ATP-3D-sticks.png",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s06/00.jpg",
+   "query": "ATP molecule",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:ATP-3D-vdW.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/ATP-3D-vdW.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:ATP-3D-vdW.png",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s06/01.jpg",
+   "query": "ATP molecule",
+   "clip_score": 0.311
+  }
+ ],
+ "s07": [
+  {
+   "title": "File:Lipton-mug-tea.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Lipton-mug-tea.jpg/1920px-Lipton-mug-tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lipton-mug-tea.jpg",
+   "license": "Public domain",
+   "artist": "Evan-Amos",
+   "file": "img/s07/00.jpg",
+   "query": "Tea",
+   "clip_score": 0.293
+  },
+  {
+   "title": "File:Tea in different grade of fermentation.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tea_in_different_grade_of_fermentation.jpg/1920px-Tea_in_different_grade_of_fermentation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Tea_in_different_grade_of_fermentation.jpg",
+   "license": "Public domain",
+   "artist": "Haneburger",
+   "file": "img/s07/01.jpg",
+   "query": "Tea",
+   "clip_score": 0.283
+  },
+  {
+   "title": "File:Irani tea.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Irani_tea.jpg/1920px-Irani_tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Irani_tea.jpg",
+   "license": "CC0",
+   "artist": "Moniruj",
+   "file": "img/s07/02.jpg",
+   "query": "Tea",
+   "clip_score": 0.289
+  }
+ ],
+ "s08": [
+  {
+   "title": "File:Clean room.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Clean_room.jpg/1920px-Clean_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Clean_room.jpg",
+   "license": "Public domain",
+   "artist": "Uploaded by Duk 08:45, 16 Feb 2005 (UTC)",
+   "file": "img/s08/00.jpg",
+   "query": "Clean room",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Goddard's Clean Room (1994) (3818).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Goddard%27s_Clean_Room_%281994%29_%283818%29.jpg/1920px-Goddard%27s_Clean_Room_%281994%29_%283818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Goddard%27s_Clean_Room_(1994)_(3818).jpg",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s08/01.jpg",
+   "query": "Clean room",
+   "clip_score": 0.304
+  },
+  {
+   "title": "File:Reinraum BBS Automation Blaichach.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Reinraum_BBS_Automation_Blaichach.jpg/1920px-Reinraum_BBS_Automation_Blaichach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Reinraum_BBS_Automation_Blaichach.jpg",
+   "license": "CC0",
+   "artist": "Clemenspool",
+   "file": "img/s08/02.jpg",
+   "query": "Clean room",
+   "clip_score": 0.253
+  },
+  {
+   "title": "File:Thematic Mapper Clean Room Assembly.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Thematic_Mapper_Clean_Room_Assembly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Thematic_Mapper_Clean_Room_Assembly.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s08/03.jpg",
+   "query": "Clean room",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:OSIRIS-REx Asteroid Sample in Touch-and-Go-Sample-Acquisition-Mechanism (TAGSAM) head (jsc2024e006057).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/OSIRIS-REx_Asteroid_Sample_in_Touch-and-Go-Sample-Acquisition-Mechanism_%28TAGSAM%29_head_%28jsc2024e006057%29.jpg/1920px-OSIRIS-REx_Asteroid_Sample_in_Touch-and-Go-Sample-Acquisition-Mechanism_%28TAGSAM%29_head_%28jsc2024e006057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Asteroid_Sample_in_Touch-and-Go-Sample-Acquisition-Mechanism_(TAGSAM)_head_(jsc2024e006057).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center / Erika Blumenfeld &amp; Joseph Aebersold",
+   "file": "img/s08/04.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.252
+  },
+  {
+   "title": "File:Sample of Asteroid Bennu (DSCN0130).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Sample_of_Asteroid_Bennu_%28DSCN0130%29.jpg/1920px-Sample_of_Asteroid_Bennu_%28DSCN0130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sample_of_Asteroid_Bennu_(DSCN0130).jpg",
+   "license": "Public domain",
+   "artist": "NASA Goddard Space Flight Center / Molly Wasser",
+   "file": "img/s08/05.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Vial with Sample of Asteroid Bennu (Bennu Sample2).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Vial_with_Sample_of_Asteroid_Bennu_%28Bennu_Sample2%29.jpg/1920px-Vial_with_Sample_of_Asteroid_Bennu_%28Bennu_Sample2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vial_with_Sample_of_Asteroid_Bennu_(Bennu_Sample2).jpg",
+   "license": "Public domain",
+   "artist": "NASA Goddard Space Flight Center",
+   "file": "img/s08/06.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.28
+  },
+  {
+   "title": "File:Jason Dworkin Examines Asteroid Bennu Sample (DSCN0135).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Jason_Dworkin_Examines_Asteroid_Bennu_Sample_%28DSCN0135%29.jpg/1920px-Jason_Dworkin_Examines_Asteroid_Bennu_Sample_%28DSCN0135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Dworkin_Examines_Asteroid_Bennu_Sample_(DSCN0135).jpg",
+   "license": "Public domain",
+   "artist": "NASA Goddard Space Flight Center / Molly Wasser",
+   "file": "img/s08/07.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.277
+  },
+  {
+   "title": "File:A Box of Treasure from Asteroid Ryugu (SVS14089 - AsteroidRyuguOrganicsV4).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_Box_of_Treasure_from_Asteroid_Ryugu_%28SVS14089_-_AsteroidRyuguOrganicsV4%29.png/1920px-A_Box_of_Treasure_from_Asteroid_Ryugu_%28SVS14089_-_AsteroidRyuguOrganicsV4%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Box_of_Treasure_from_Asteroid_Ryugu_(SVS14089_-_AsteroidRyuguOrganicsV4).png",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Dan Gallagher, Advocates in Manpower Management, Inc./Jo",
+   "file": "img/s08/08.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.222
+  },
+  {
+   "title": "File:Bio-Essential Sugars Discovered in Samples from Asteroid Bennu (SVS14932 - Bennu-Sugars-Thumbnail).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Bio-Essential_Sugars_Discovered_in_Samples_from_Asteroid_Bennu_%28SVS14932_-_Bennu-Sugars-Thumbnail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Bio-Essential_Sugars_Discovered_in_Samples_from_Asteroid_Bennu_(SVS14932_-_Bennu-Sugars-Thumbnail).jpg",
+   "license": "Public domain",
+   "artist": "NASA's Scientific Visualization Studio - NASA/GSFC/Daniel Glavin, Tohoku University/Yoshihiro Furukawa, eMITS/Dan Gallag",
+   "file": "img/s08/09.jpg",
+   "query": "Asteroid sample",
+   "clip_score": 0.256
+  }
+ ],
+ "s09": [],
+ "s10": [
+  {
+   "title": "File:Adenosine-triphosphate-3D-balls.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Adenosine-triphosphate-3D-balls.png/1920px-Adenosine-triphosphate-3D-balls.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Adenosine-triphosphate-3D-balls.png",
+   "license": "CC0",
+   "artist": "Jynto (talk)",
+   "file": "img/s10/00.jpg",
+   "query": "Triphosphate",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:Adenosine-triphosphate-3D-spacefill.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Adenosine-triphosphate-3D-spacefill.png/1920px-Adenosine-triphosphate-3D-spacefill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Adenosine-triphosphate-3D-spacefill.png",
+   "license": "CC0",
+   "artist": "Jynto (talk)",
+   "file": "img/s10/01.jpg",
+   "query": "Triphosphate",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:ATP-3D-sticks.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/ATP-3D-sticks.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:ATP-3D-sticks.png",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s10/02.jpg",
+   "query": "Triphosphate",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:Adenosine-triphosphate-anion-3D-spacefill.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Adenosine-triphosphate-anion-3D-spacefill.png/1920px-Adenosine-triphosphate-anion-3D-spacefill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Adenosine-triphosphate-anion-3D-spacefill.png",
+   "license": "CC0",
+   "artist": "Jynto (talk)",
+   "file": "img/s10/03.jpg",
+   "query": "Triphosphate",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:Adenosine-triphosphate-anion-3D-balls.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Adenosine-triphosphate-anion-3D-balls.png/1920px-Adenosine-triphosphate-anion-3D-balls.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Adenosine-triphosphate-anion-3D-balls.png",
+   "license": "CC0",
+   "artist": "Jynto (talk)",
+   "file": "img/s10/04.jpg",
+   "query": "Triphosphate",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:Thiamine triphosphate structure.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Thiamine_triphosphate_structure.png/1920px-Thiamine_triphosphate_structure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Thiamine_triphosphate_structure.png",
+   "license": "Public domain",
+   "artist": "Ed (Edgar181)",
+   "file": "img/s10/05.jpg",
+   "query": "Triphosphate",
+   "clip_score": 0.314
+  },
+  {
+   "title": "File:ATP-3D-vdW.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/ATP-3D-vdW.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:ATP-3D-vdW.png",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s10/06.jpg",
+   "query": "ATP molecule",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Different Chemistry Textbooks.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Different_Chemistry_Textbooks.jpg/1920px-Different_Chemistry_Textbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Different_Chemistry_Textbooks.jpg",
+   "license": "CC0",
+   "artist": "Abdullah BinHaroon",
+   "file": "img/s10/07.jpg",
+   "query": "Chemistry",
+   "clip_score": 0.279
+  }
+ ],
+ "s11": [
+  {
+   "title": "File:ATP-3D-sticks.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/ATP-3D-sticks.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:ATP-3D-sticks.png",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s11/00.jpg",
+   "query": "ATP molecule",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:ATP-3D-vdW.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/ATP-3D-vdW.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:ATP-3D-vdW.png",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s11/01.jpg",
+   "query": "ATP molecule",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:Ingredients for comeback sauce.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ingredients_for_comeback_sauce.jpg/1920px-Ingredients_for_comeback_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ingredients_for_comeback_sauce.jpg",
+   "license": "CC0",
+   "artist": "Valereee",
+   "file": "img/s11/02.jpg",
+   "query": "Ingredients",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:Ingredients of a tomato sandwich.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ingredients_of_a_tomato_sandwich.jpg/1920px-Ingredients_of_a_tomato_sandwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ingredients_of_a_tomato_sandwich.jpg",
+   "license": "CC0",
+   "artist": "Valereee",
+   "file": "img/s11/03.jpg",
+   "query": "Ingredients",
+   "clip_score": 0.299
+  },
+  {
+   "title": "File:Ingredients for Cooking.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ingredients_for_Cooking.jpg/1920px-Ingredients_for_Cooking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ingredients_for_Cooking.jpg",
+   "license": "CC0",
+   "artist": "Alabama Extension",
+   "file": "img/s11/04.jpg",
+   "query": "Ingredients",
+   "clip_score": 0.268
+  },
+  {
+   "title": "File:Ingredients for Cooking - 50383814356.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Ingredients_for_Cooking_-_50383814356.jpg/1920px-Ingredients_for_Cooking_-_50383814356.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ingredients_for_Cooking_-_50383814356.jpg",
+   "license": "CC0",
+   "artist": "Alabama Extension",
+   "file": "img/s11/05.jpg",
+   "query": "Ingredients",
+   "clip_score": 0.28
+  },
+  {
+   "title": "File:Different Chemistry Textbooks.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Different_Chemistry_Textbooks.jpg/1920px-Different_Chemistry_Textbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Different_Chemistry_Textbooks.jpg",
+   "license": "CC0",
+   "artist": "Abdullah BinHaroon",
+   "file": "img/s11/06.jpg",
+   "query": "Chemistry",
+   "clip_score": 0.279
+  }
+ ],
+ "s12": [
+  {
+   "title": "File:Planetoid crashing into primordial Earth.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Planetoid_crashing_into_primordial_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Planetoid_crashing_into_primordial_Earth.jpg",
+   "license": "Public domain",
+   "artist": "Don Davis (work commissioned by NASA)",
+   "file": "img/s12/00.jpg",
+   "query": "Asteroid collision",
+   "clip_score": 0.312
+  },
+  {
+   "title": "File:A comparison of three simulated collisions of a projectile into asteroids of different kinds of porosity.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/A_comparison_of_three_simulated_collisions_of_a_projectile_into_asteroids_of_different_kinds_of_porosity.png/1920px-A_comparison_of_three_simulated_collisions_of_a_projectile_into_asteroids_of_different_kinds_of_porosity.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:A_comparison_of_three_simulated_collisions_of_a_projectile_into_asteroids_of_different_kinds_of_porosity.png",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins APL",
+   "file": "img/s12/01.jpg",
+   "query": "Asteroid collision",
+   "clip_score": 0.197
+  },
+  {
+   "title": "File:Aftermath of DART collision with Dimorphos captured by LICIACube.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Aftermath_of_DART_collision_with_Dimorphos_captured_by_LICIACube.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Aftermath_of_DART_collision_with_Dimorphos_captured_by_LICIACube.png",
+   "license": "Public domain",
+   "artist": "NASA and ASI (Italian Space Agency)",
+   "file": "img/s12/02.jpg",
+   "query": "Asteroid collision",
+   "clip_score": 0.265
+  },
+  {
+   "title": "File:Disintegration Scenario for Asteroid P-2013 R3.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Disintegration_Scenario_for_Asteroid_P-2013_R3.jpg/1920px-Disintegration_Scenario_for_Asteroid_P-2013_R3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Disintegration_Scenario_for_Asteroid_P-2013_R3.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, and A. Feild (STScI)",
+   "file": "img/s12/03.jpg",
+   "query": "Asteroid breakup",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:Bennu mosaic OSIRIS-REx (square).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bennu_mosaic_OSIRIS-REx_%28square%29.png/1920px-Bennu_mosaic_OSIRIS-REx_%28square%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s12/04.jpg",
+   "query": "Bennu",
+   "clip_score": 0.314
+  },
+  {
+   "title": "File:BennuAsteroid.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/BennuAsteroid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BennuAsteroid.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s12/05.jpg",
+   "query": "Bennu",
+   "clip_score": 0.321
+  },
+  {
+   "title": "File:Bennu mosaic OSIRIS-REx.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bennu_mosaic_OSIRIS-REx.jpg/1920px-Bennu_mosaic_OSIRIS-REx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s12/06.jpg",
+   "query": "Bennu",
+   "clip_score": 0.309
+  },
+  {
+   "title": "File:Bennu global mosaic reduced size.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bennu_global_mosaic_reduced_size.png/1920px-Bennu_global_mosaic_reduced_size.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu_global_mosaic_reduced_size.png",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s12/07.jpg",
+   "query": "Bennu",
+   "clip_score": 0.285
+  },
+  {
+   "title": "File:Bennu Global Mosaic 20190319.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bennu_Global_Mosaic_20190319.png/1920px-Bennu_Global_Mosaic_20190319.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bennu_Global_Mosaic_20190319.png",
+   "license": "Public domain",
+   "artist": "NASA/Goddard/University of Arizona",
+   "file": "img/s12/08.jpg",
+   "query": "Bennu",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:Solar System (1898).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Solar_System_%281898%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Solar_System_(1898).jpg",
+   "license": "Public domain",
+   "artist": "Картографическое заведение А. Ильина",
+   "file": "img/s12/09.jpg",
+   "query": "Early solar system",
+   "clip_score": 0.274
+  },
+  {
+   "title": "File:Chemical Element Place Names World & Solar System Map.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Chemical_Element_Place_Names_World_%26_Solar_System_Map.png/1920px-Chemical_Element_Place_Names_World_%26_Solar_System_Map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chemical_Element_Place_Names_World_%26_Solar_System_Map.png",
+   "license": "CC0",
+   "artist": "Tdadamemd",
+   "file": "img/s12/10.jpg",
+   "query": "Early solar system",
+   "clip_score": 0.218
+  },
+  {
+   "title": "File:The Solar System, with the orbits of 5 remarkable comets. LOC 2013593161 (cropped).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Solar_System%2C_with_the_orbits_of_5_remarkable_comets._LOC_2013593161_%28cropped%29.jpg/1920px-The_Solar_System%2C_with_the_orbits_of_5_remarkable_comets._LOC_2013593161_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Solar_System,_with_the_orbits_of_5_remarkable_comets._LOC_2013593161_(cropped).jpg",
+   "license": "Public domain",
+   "artist": "Bowen, Emanuel",
+   "file": "img/s12/11.jpg",
+   "query": "Early solar system",
+   "clip_score": 0.279
+  },
+  {
+   "title": "File:Top view of the rings of Saturn by Cassini - October 10, 2013.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg/1920px-Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech/SSI/Cornell",
+   "file": "img/s12/12.jpg",
+   "query": "Early solar system",
+   "clip_score": 0.26
+  }
+ ]
+}

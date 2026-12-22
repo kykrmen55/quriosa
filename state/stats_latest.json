@@ -1,16 +1,16 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "days": 28,
  "channel": {
-  "viewCount": "14759",
-  "subscriberCount": "14",
+  "viewCount": "15902",
+  "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "88"
+  "videoCount": "92"
  },
  "videos": [
   {
    "video": "u5NeCjJtCXI",
-   "views": 1493,
+   "views": 1494,
    "estimatedMinutesWatched": 312,
    "averageViewDuration": 22,
    "averageViewPercentage": 101.9,
@@ -160,7 +160,7 @@
   },
   {
    "video": "nOXJtdRh2M0",
-   "views": 620,
+   "views": 604,
    "estimatedMinutesWatched": 20,
    "averageViewDuration": 9,
    "averageViewPercentage": 34.74,
@@ -204,6 +204,21 @@
    "total_views": 452
   },
   {
+   "video": "ykVaRB1eTlY",
+   "views": 335,
+   "estimatedMinutesWatched": 61,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 62.71,
+   "subscribersGained": 0,
+   "likes": 3,
+   "shares": 0,
+   "title": "Why Does an F-15 Fly Next to It? #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T00:00:21Z",
+   "duration": "PT29S",
+   "total_views": 366
+  },
+  {
    "video": "BFtbFrSzBQM",
    "views": 319,
    "estimatedMinutesWatched": 33,
@@ -219,21 +234,6 @@
    "total_views": 319
   },
   {
-   "video": "ykVaRB1eTlY",
-   "views": 305,
-   "estimatedMinutesWatched": 57,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 62.71,
-   "subscribersGained": 0,
-   "likes": 3,
-   "shares": 0,
-   "title": "Why Does an F-15 Fly Next to It? #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T00:00:21Z",
-   "duration": "PT29S",
-   "total_views": 363
-  },
-  {
    "video": "yLuLpzOtohc",
    "views": 276,
    "estimatedMinutesWatched": 29,
@@ -247,6 +247,21 @@
    "published": "2026-12-11T00:00:28Z",
    "duration": "PT24S",
    "total_views": 276
+  },
+  {
+   "video": "aIyr2vCfIHI",
+   "views": 186,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 28.24,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Iron Rod Through His Head, Still Talking #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T21:00:34Z",
+   "duration": "PT24S",
+   "total_views": 178
   },
   {
    "video": "peO1AXWcuT4",
@@ -279,6 +294,36 @@
    "total_views": 144
   },
   {
+   "video": "w8etN2PVTmk",
+   "views": 128,
+   "estimatedMinutesWatched": 12,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 41.02,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "The Moon's Orbit Fits Inside the Sun #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T14:00:30Z",
+   "duration": "PT27S",
+   "total_views": 133
+  },
+  {
+   "video": "aGqh2p_zYzk",
+   "views": 126,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 39.19,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Supersonic Jet That Does Not Boom #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:25Z",
+   "duration": "PT30S",
+   "total_views": 192
+  },
+  {
    "video": "T2wLjshQMig",
    "views": 120,
    "estimatedMinutesWatched": 14,
@@ -306,7 +351,22 @@
    "privacy": "public",
    "published": "2026-12-15T21:00:11Z",
    "duration": "PT23S",
-   "total_views": 96
+   "total_views": 98
+  },
+  {
+   "video": "yI5DzycqybI",
+   "views": 90,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 57.70000000000001,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "1.3 Million Earths Fit Inside #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T12:00:24Z",
+   "duration": "PT25S",
+   "total_views": 92
   },
   {
    "video": "79w-97Pc4x8",
@@ -322,6 +382,21 @@
    "published": "2026-12-14T18:00:19Z",
    "duration": "PT25S",
    "total_views": 89
+  },
+  {
+   "video": "VVjgIMlPjWo",
+   "views": 74,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 34.36,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Rod Is Still at Harvard #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T03:00:30Z",
+   "duration": "PT25S",
+   "total_views": 72
   },
   {
    "video": "w7QbOZwYtxw",
@@ -340,7 +415,7 @@
   },
   {
    "video": "7qMNGtBVKEY",
-   "views": 70,
+   "views": 67,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 8,
    "averageViewPercentage": 32.78,
@@ -399,6 +474,21 @@
    "total_views": 56
   },
   {
+   "video": "uc1dMM-OJ6o",
+   "views": 56,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 75.83,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "Corals Spawn by Moonlight #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T02:00:19Z",
+   "duration": "PT25S",
+   "total_views": 56
+  },
+  {
    "video": "-Hs-pAsPaWI",
    "views": 55,
    "estimatedMinutesWatched": 3,
@@ -414,19 +504,19 @@
    "total_views": 55
   },
   {
-   "video": "uc1dMM-OJ6o",
-   "views": 55,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 75.83,
+   "video": "MUmQsRylbcc",
+   "views": 46,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 124.53,
    "subscribersGained": 0,
-   "likes": 2,
+   "likes": 0,
    "shares": 0,
-   "title": "Corals Spawn by Moonlight #shorts",
+   "title": "Sunlight Is Thousands of Years Old #shorts",
    "privacy": "public",
-   "published": "2026-12-17T02:00:19Z",
-   "duration": "PT25S",
-   "total_views": 56
+   "published": "2026-12-19T19:00:23Z",
+   "duration": "PT27S",
+   "total_views": 49
   },
   {
    "video": "F0keFryf1zo",
@@ -456,22 +546,7 @@
    "privacy": "public",
    "published": "2026-12-16T03:00:06Z",
    "duration": "PT27S",
-   "total_views": 31
-  },
-  {
-   "video": "aGqh2p_zYzk",
-   "views": 24,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 49.88,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "A Supersonic Jet That Does Not Boom #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T20:00:25Z",
-   "duration": "PT30S",
-   "total_views": 192
+   "total_views": 34
   },
   {
    "video": "oSbJQUe5ifs",
@@ -489,6 +564,36 @@
    "total_views": 18
   },
   {
+   "video": "L8HNxgxvNDc",
+   "views": 17,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 52.53,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Math Check: Mach 1.4 Is 924 mph #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T02:00:24Z",
+   "duration": "PT31S",
+   "total_views": 17
+  },
+  {
+   "video": "wsyu-ujcxYw",
+   "views": 17,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 29.28,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "The Gage Legend Is Mostly Wrong #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T01:00:15Z",
+   "duration": "PT28S",
+   "total_views": 26
+  },
+  {
    "video": "dKp_71Tjg6o",
    "views": 16,
    "estimatedMinutesWatched": 1,
@@ -504,19 +609,19 @@
    "total_views": 16
   },
   {
-   "video": "L8HNxgxvNDc",
+   "video": "VMtvPvzwagE",
    "views": 13,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 58.35,
+   "estimatedMinutesWatched": 40,
+   "averageViewDuration": 241,
+   "averageViewPercentage": 40.19,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Math Check: Mach 1.4 Is 924 mph #shorts",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
    "privacy": "public",
-   "published": "2026-12-19T02:00:24Z",
-   "duration": "PT31S",
-   "total_views": 17
+   "published": "2026-12-11T17:00:35Z",
+   "duration": "PT10M1S",
+   "total_views": 16
   },
   {
    "video": "JYzb9cdZnIk",
@@ -531,22 +636,7 @@
    "privacy": "public",
    "published": "2026-12-08T22:10:38Z",
    "duration": "PT8M2S",
-   "total_views": 13
-  },
-  {
-   "video": "VMtvPvzwagE",
-   "views": 11,
-   "estimatedMinutesWatched": 31,
-   "averageViewDuration": 236,
-   "averageViewPercentage": 39.34,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
-   "privacy": "public",
-   "published": "2026-12-11T17:00:35Z",
-   "duration": "PT10M1S",
-   "total_views": 14
+   "total_views": 15
   },
   {
    "video": "FLhqrc_yMmI",
@@ -624,6 +714,21 @@
    "total_views": 7
   },
   {
+   "video": "k7qyq3Ac7bI",
+   "views": 6,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 48.06,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Sun Has an Invisible Shield #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T13:00:16Z",
+   "duration": "PT31S",
+   "total_views": 7
+  },
+  {
    "video": "_2L8AOcb788",
    "views": 5,
    "estimatedMinutesWatched": 2,
@@ -684,6 +789,36 @@
    "total_views": 5
   },
   {
+   "video": "sDKpQOfvTAs",
+   "views": 5,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 36.21,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Belt That Was Never a Belt #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T15:00:19Z",
+   "duration": "PT28S",
+   "total_views": 5
+  },
+  {
+   "video": "6cMvZ5l3yUk",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 25.09,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "We Live Where Two Clouds Overlap #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T18:00:30Z",
+   "duration": "PT28S",
+   "total_views": 4
+  },
+  {
    "video": "GD6QCzvM_dI",
    "views": 4,
    "estimatedMinutesWatched": 0,
@@ -697,21 +832,6 @@
    "published": "2026-12-09T17:00:12Z",
    "duration": "PT34S",
    "total_views": 4
-  },
-  {
-   "video": "k7qyq3Ac7bI",
-   "views": 4,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 48.06,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Sun Has an Invisible Shield #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T13:00:16Z",
-   "duration": "PT31S",
-   "total_views": 7
   },
   {
    "video": "m_Y1F8lp2mg",
@@ -729,21 +849,6 @@
    "total_views": 4
   },
   {
-   "video": "6cMvZ5l3yUk",
-   "views": 3,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 7,
-   "averageViewPercentage": 25.09,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "We Live Where Two Clouds Overlap #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T18:00:30Z",
-   "duration": "PT28S",
-   "total_views": 4
-  },
-  {
    "video": "Li7kdpV7stM",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -751,7 +856,12 @@
    "averageViewPercentage": 22.58,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0
+   "shares": 0,
+   "title": "A Coin Toss Decided Who Flew First #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T14:00:26Z",
+   "duration": "PT26S",
+   "total_views": 3
   },
   {
    "video": "NDr1dBb0eUo",
@@ -769,19 +879,34 @@
    "total_views": 3
   },
   {
-   "video": "sDKpQOfvTAs",
+   "video": "VxcHjDQ636Q",
    "views": 3,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 43.18,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 2.04,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "A Belt That Was Never a Belt #shorts",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
    "privacy": "public",
-   "published": "2026-12-18T15:00:19Z",
-   "duration": "PT28S",
-   "total_views": 5
+   "published": "2026-12-12T15:00:26Z",
+   "duration": "PT8M21S",
+   "total_views": 3
+  },
+  {
+   "video": "weXqT7mTq8U",
+   "views": 3,
+   "estimatedMinutesWatched": 18,
+   "averageViewDuration": 407,
+   "averageViewPercentage": 82.44,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "What If All the Gold Ever Mined Were in One Place?",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:04Z",
+   "duration": "PT8M14S",
+   "total_views": 4
   },
   {
    "video": "KCkZvoqsbM4",
@@ -796,21 +921,6 @@
    "privacy": "public",
    "published": "2026-12-16T18:00:36Z",
    "duration": "PT27S",
-   "total_views": 2
-  },
-  {
-   "video": "VxcHjDQ636Q",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 3.84,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
-   "privacy": "public",
-   "published": "2026-12-12T15:00:26Z",
-   "duration": "PT8M21S",
    "total_views": 3
   },
   {
@@ -826,6 +936,21 @@
    "privacy": "public",
    "published": "2026-12-14T13:00:31Z",
    "duration": "PT27S",
+   "total_views": 2
+  },
+  {
+   "video": "_HA-qfzXy4s",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "This New Telescope Did a Month of Work in 9 Hours",
+   "privacy": "public",
+   "published": "2026-12-17T18:00:08Z",
+   "duration": "PT8M34S",
    "total_views": 2
   },
   {
@@ -919,6 +1044,85 @@
    "total_views": 1
   },
   {
+   "video": "DpuPw6Zu0y4",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Man Who Survived an Iron Rod Through His Skull",
+   "privacy": "public",
+   "published": "2026-12-19T23:00:22Z",
+   "duration": "PT8M38S",
+   "total_views": 1
+  },
+  {
+   "video": "6WsWK7vUfUQ",
+   "title": "The Fastest Animal on Earth Is Not the Cheetah",
+   "privacy": "public",
+   "published": "2026-12-21T18:00:11Z",
+   "duration": "PT8M25S",
+   "total_views": 0
+  },
+  {
+   "video": "lQsQSA5pVFo",
+   "title": "A Punch Faster Than Your Blink #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T17:00:30Z",
+   "duration": "PT28S",
+   "total_views": 9
+  },
+  {
+   "video": "Xkv3dnsO4Ns",
+   "title": "The Sailfish Record Is Probably a Myth #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T15:00:13Z",
+   "duration": "PT28S",
+   "total_views": 86
+  },
+  {
+   "video": "QPE-Y-yw2aw",
+   "title": "The Fastest Animal Is Not the Cheetah #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T12:00:21Z",
+   "duration": "PT31S",
+   "total_views": 957
+  },
+  {
+   "video": "M62JLKHp9aU",
+   "title": "The First Stars Lived Only Millions of Years #shorts",
+   "privacy": "private",
+   "published": "2026-12-21T11:14:50Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "uRHtN3ZAGiE",
+   "title": "One of These Stars Would Burn You Instantly #shorts",
+   "privacy": "private",
+   "published": "2026-12-21T11:14:47Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "qrYfKdfMQnw",
+   "title": "Webb May Have Found the First Stars #shorts",
+   "privacy": "private",
+   "published": "2026-12-21T11:14:44Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "1pvTy4K1h7g",
+   "title": "Did Webb Just Find the First Stars Ever Born?",
+   "privacy": "private",
+   "published": "2026-12-21T11:14:16Z",
+   "duration": "PT6M32S",
+   "total_views": 0
+  },
+  {
    "video": "ZD4bkJ4PKJw",
    "title": "Seven Eiffel Towers of Rock Above You #shorts",
    "privacy": "public",
@@ -940,7 +1144,7 @@
    "privacy": "public",
    "published": "2026-12-20T22:00:16Z",
    "duration": "PT27S",
-   "total_views": 46
+   "total_views": 48
   },
   {
    "video": "jw4uWBH0TyQ",
@@ -956,7 +1160,7 @@
    "privacy": "public",
    "published": "2026-12-20T18:00:28Z",
    "duration": "PT25S",
-   "total_views": 58
+   "total_views": 66
   },
   {
    "video": "V2AJU8IPFeM",
@@ -964,7 +1168,7 @@
    "privacy": "public",
    "published": "2026-12-20T16:00:29Z",
    "duration": "PT25S",
-   "total_views": 93
+   "total_views": 95
   },
   {
    "video": "rfXeQW3KgAQ",
@@ -972,7 +1176,7 @@
    "privacy": "public",
    "published": "2026-12-20T15:00:23Z",
    "duration": "PT9M1S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "hY9ht0WDb9w",
@@ -980,79 +1184,7 @@
    "privacy": "public",
    "published": "2026-12-20T13:00:21Z",
    "duration": "PT26S",
-   "total_views": 56
-  },
-  {
-   "video": "lQsQSA5pVFo",
-   "title": "A Punch Faster Than Your Blink #shorts",
-   "privacy": "private",
-   "published": "2026-12-20T10:56:09Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "Xkv3dnsO4Ns",
-   "title": "The Sailfish Record Is Probably a Myth #shorts",
-   "privacy": "private",
-   "published": "2026-12-20T10:56:06Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "QPE-Y-yw2aw",
-   "title": "The Fastest Animal Is Not the Cheetah #shorts",
-   "privacy": "private",
-   "published": "2026-12-20T10:56:03Z",
-   "duration": "PT31S",
-   "total_views": 0
-  },
-  {
-   "video": "6WsWK7vUfUQ",
-   "title": "The Fastest Animal on Earth Is Not the Cheetah",
-   "privacy": "private",
-   "published": "2026-12-20T10:55:46Z",
-   "duration": "PT8M25S",
-   "total_views": 0
-  },
-  {
-   "video": "VVjgIMlPjWo",
-   "title": "The Rod Is Still at Harvard #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T03:00:30Z",
-   "duration": "PT25S",
-   "total_views": 72
-  },
-  {
-   "video": "wsyu-ujcxYw",
-   "title": "The Gage Legend Is Mostly Wrong #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T01:00:15Z",
-   "duration": "PT28S",
-   "total_views": 26
-  },
-  {
-   "video": "DpuPw6Zu0y4",
-   "title": "The Man Who Survived an Iron Rod Through His Skull",
-   "privacy": "public",
-   "published": "2026-12-19T23:00:22Z",
-   "duration": "PT8M38S",
-   "total_views": 1
-  },
-  {
-   "video": "aIyr2vCfIHI",
-   "title": "Iron Rod Through His Head, Still Talking #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T21:00:34Z",
-   "duration": "PT24S",
-   "total_views": 178
-  },
-  {
-   "video": "MUmQsRylbcc",
-   "title": "Sunlight Is Thousands of Years Old #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T19:00:23Z",
-   "duration": "PT27S",
-   "total_views": 49
+   "total_views": 59
   },
   {
    "video": "IYjEPEemunE",
@@ -1063,28 +1195,12 @@
    "total_views": 0
   },
   {
-   "video": "w8etN2PVTmk",
-   "title": "The Moon's Orbit Fits Inside the Sun #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T14:00:30Z",
-   "duration": "PT27S",
-   "total_views": 133
-  },
-  {
-   "video": "yI5DzycqybI",
-   "title": "1.3 Million Earths Fit Inside #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T12:00:24Z",
-   "duration": "PT25S",
-   "total_views": 92
-  },
-  {
    "video": "dLbuqoWAvMQ",
    "title": "NASA Built a Supersonic Jet That Does Not Boom",
    "privacy": "public",
    "published": "2026-12-18T22:00:07Z",
    "duration": "PT9M2S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "CFpXSGE-4lI",
@@ -1100,15 +1216,7 @@
    "privacy": "public",
    "published": "2026-12-18T00:00:02Z",
    "duration": "PT9M6S",
-   "total_views": 0
-  },
-  {
-   "video": "_HA-qfzXy4s",
-   "title": "This New Telescope Did a Month of Work in 9 Hours",
-   "privacy": "public",
-   "published": "2026-12-17T18:00:08Z",
-   "duration": "PT8M34S",
-   "total_views": 2
+   "total_views": 1
   },
   {
    "video": "z0wR9eaL70A",
@@ -1132,15 +1240,7 @@
    "privacy": "public",
    "published": "2026-12-16T15:00:11Z",
    "duration": "PT9M46S",
-   "total_views": 0
-  },
-  {
-   "video": "weXqT7mTq8U",
-   "title": "What If All the Gold Ever Mined Were in One Place?",
-   "privacy": "public",
-   "published": "2026-12-15T23:00:04Z",
-   "duration": "PT8M14S",
-   "total_views": 3
+   "total_views": 1
   },
   {
    "video": "vgd9szoXQbw",
