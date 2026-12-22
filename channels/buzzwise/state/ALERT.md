@@ -1,5 +1,6 @@
-# Upozornění (2026-12-21, psací běh Buzzwise)
+# Upozornění (2026-12-22, psací běh Buzzwise)
 
-Dnes napsány 2 epizody (021 zimní slunovrat, 022 Ursidy). Cloudové prostředí ale stále blokuje většinu zpravodajských webů (space.com, nasa.gov, fox5ny.com, rmg.co.uk aj.), funguje jen WebSearch s výtahy a pár webů. Ověřování zdrojů je proto omezené a nejde napsat víc aktuálních zpráv.
-- Řešení: v nastavení sítě cloudového prostředí povolit nasa.gov, science.nasa.gov, space.com, esawebb.org, earthsky.org, rmg.co.uk, almanac.com, phys.org, eurekalert.org.
-- Epizoda 022 (Ursidy) zmiňuje kometu Tuttle jako zdroj roje (běžně známý fakt, v hledání nepotvrzený druhým zdrojem) – případně zkontrolovat.
+Dnes jsem nenapsal žádnou novou epizodu: vyhledávání vrací jen agregátory a newslettery, žádné dva spolehlivé zdroje (Reuters, AP, BBC, NASA, Nature) k aktuálním tématům. Raději nic než neověřená fakta.
+- Ve frontě jsou stále 2 hotové epizody (021 slunovrat, 022 Ursidy) a limit je 1 dlouhé video denně, takže publikování dnes neselže. Epizoda 021 už je ale věcně zastaralá (slunovrat byl 21. 12.).
+- Řešení: v síti cloudového prostředí povolit nasa.gov, science.nasa.gov, esa.int, space.com, reuters.com, apnews.com, bbc.com, nature.com, phys.org.
+- Epizoda 022 zmiňuje kometu Tuttle bez druhého zdroje – zkontrolovat.
