@@ -103,37 +103,47 @@ def extract_json(text):
     return sc
 
 
-SHORTS_SYSTEM = ("You write YouTube Shorts scripts for a story channel. Output ONLY a JSON array, no commentary. "
-                 "Inside JSON strings write dialogue with single quotes ('like this'), never double quotes.")
+SHORTS_SYSTEM = ("You write narration for YouTube Shorts on a story channel. Plain text only, no JSON, no "
+                 "markdown, no labels other than the two asked for.")
+SHORT_EX = ("TITLE: He Waved Every Morning For 11 Years\n"
+            "STORY: Her neighbor waved at her every single morning for eleven years. She never learned his name, and "
+            "he never once crossed the street to talk. The day he moved away, he left a small envelope on her porch. "
+            "Inside was an old photo of a baby girl asleep in his arms. On the back, in her mother's handwriting: "
+            "'Thank you for watching over her.'")
+ANGLES = ["the same premise told from a different character's point of view",
+          "a smaller, everyday version of the same kind of secret",
+          "what happened right before the story started"]
+
+
+def write_short(story, angle):
+    """A 7B model ignores word counts but follows sentence counts, so ask for exactly 5 sentences as plain text."""
+    user = (f"Story premise:\n{story}\n\nWrite ONE new YouTube Short narration inspired by it: {angle}. Rules: exactly "
+            f"5 sentences, each 8-14 words. Sentence 1 is a hook, sentences 2-4 build tension with concrete details, "
+            f"sentence 5 is a surprising twist. New names are fine. Reply in exactly this format:\n{SHORT_EX}")
+    for attempt in range(5):
+        raw = ask(SHORTS_SYSTEM, user, max_new=400).replace("*", "")
+        t = re.search(r"TITLE:\s*(.+)", raw)
+        m = re.search(r"STORY:\s*(.+)", raw, flags=re.S)
+        text = re.sub(r"\s+", " ", m.group(1)).strip().replace('"', "'") if m else ""
+        words = len(text.split())
+        ex = set(SHORT_EX.lower().split())
+        copied = words and sum(w in ex for w in text.lower().split()) / words > 0.6   # just echoed the example
+        if t and 30 <= words <= 75 and not copied:
+            return {"title": t.group(1).strip().strip('"*')[:80], "text": text}
+        print(f"  short attempt {attempt + 1}: {words} words{' (copied example)' if copied else ''}", flush=True)
+    return None
 
 
 def write_shorts(sc):
-    """A 7B model writes one-line Shorts when they are a small part of a big JSON, so ask for them separately:
-    3 standalone 35-50 word mini-stories (~15-25 s read aloud) spun off the episode's premise."""
-    story = " ".join(s.get("text", "") for s in sc.get("segments", []))[:2500]
+    story = " ".join(s.get("text", "") for s in sc.get("segments", []))[:2000]
     ids = [s["id"] for s in sc.get("segments", [])]
-    ex = ("Her neighbor waved at her every single morning for eleven years. She never knew his name. The day he "
-          "moved out, he left an envelope on her porch. Inside was a photo of her as a baby, in his arms, and a note: "
-          "'Your mother asked me to watch over you.'")
-    user = (f"Story:\n{story}\n\nWrite exactly 3 different Shorts inspired by this story's premise (new characters "
-            f"or angles are fine). Each: a hook first sentence, then build-up, and a twist in the LAST sentence. "
-            f"Each text MUST be 35-50 words - count them. Example of the right length and shape ({len(ex.split())} "
-            f"words): {json.dumps(ex)}\nFormat: "
-            f'[{{"id": "sh1", "title": "4-8 word hook title", "text": "..."}}, {{"id": "sh2", ...}}, {{"id": "sh3", ...}}]')
-    for attempt in range(4):
-        try:
-            arr = parse_json(ask(SHORTS_SYSTEM, user, max_new=900), "[", "]")
-            good = [x for x in arr if isinstance(x, dict) and 28 <= len(str(x.get("text", "")).split()) <= 70
-                    and x.get("title")]
-            if len(good) >= 2:
-                for k, x in enumerate(good[:3], 1):
-                    x["id"] = f"sh{k}"
-                    x["source_segs"] = ids[(k - 1) * 2:(k - 1) * 2 + 2] or ids[:2]
-                return good[:3]
-            print(f"  shorts attempt {attempt + 1}: lengths {[len(str(x.get('text', '')).split()) for x in arr if isinstance(x, dict)]}", flush=True)
-        except Exception as e:
-            print(f"  shorts attempt {attempt + 1} failed: {e!r}", flush=True)
-    raise ValueError("could not get 2+ Shorts of 28+ words")
+    good = [x for x in (write_short(story, a) for a in ANGLES) if x]
+    if len(good) < 2:
+        raise ValueError("could not get 2+ Shorts of 30+ words")
+    for k, x in enumerate(good, 1):
+        x["id"] = f"sh{k}"
+        x["source_segs"] = ids[(k - 1) * 2:(k - 1) * 2 + 2] or ids[:2]
+    return good
 
 
 SYSTEM = (
@@ -164,7 +174,14 @@ for i in range(N_EPISODES):
         try:
             raw = ask(SYSTEM, user)
             sc = extract_json(raw)
-            sc["shorts"] = write_shorts(sc)
+            for _ in range(2):              # a good episode is kept; only its Shorts are retried
+                try:
+                    sc["shorts"] = write_shorts(sc)
+                    break
+                except ValueError as e:
+                    print(f"  {e} - retrying Shorts only", flush=True)
+            else:
+                raise ValueError("Shorts failed twice for a good episode")
             sc["category"] = "story"
             sc["id"] = f"story-{n:02d}"
             json.dump(sc, open(f"stories/story_{n:02d}.json", "w"), ensure_ascii=False, indent=1)
