@@ -1,0 +1,184 @@
+{
+ "id": "004-he-left-but-did-he-forget",
+ "status": "ready",
+ "news": false,
+ "why": "The unexpected turn of events during a passionate love affair.",
+ "title": "He Left, But Did He Forget?",
+ "title_options": [
+  "A Love Note Vanishes",
+  "Secret Messages, Hidden Truths",
+  "Love's Unseen Footprints"
+ ],
+ "topic": "Unrequited Love",
+ "category": "story",
+ "publish": {
+  "description_hook": "Discover the shocking truth behind his farewell note and the hidden messages.",
+  "tags": [
+   "love note",
+   "goodbye note",
+   "secret messages",
+   "unrequited love",
+   "final sentence"
+  ],
+  "playlist": "Love and Betrayal"
+ },
+ "format": "journey",
+ "style": "classic",
+ "outro_text": "Will she ever understand the depths of his feelings?",
+ "thumbnail": {
+  "headline": "He left, but did he forget?",
+  "highlight": "Unseen footprints in love",
+  "badge": "Love and Betrayal",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The Departure",
+   "vqueries": [
+    "man packing suitcase",
+    "love letter on desk"
+   ],
+   "text": "Rachel found the note tucked into the frame of their family portrait. \"It's over,\" it said with a coldness that made her heart ache. She felt a pang of betrayal as she watched him gather his clothes, each item adding to the finality of it all. But the last line twisted her gut: 'Remember, my love, we still have secrets.' The words echoed in her mind, a haunting reminder of the lies woven into their shared past.",
+   "queries": [
+    "family portrait",
+    "closed suitcase",
+    "love letter on desk"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.1,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Eternal_Gaze.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "The Mystery",
+   "vqueries": [
+    "love letter under pillow",
+    "man whispering",
+    "woman looking confused"
+   ],
+   "text": "One evening, she found a love letter under her pillow with a note that read, \"Meet me after midnight.\" Curiosity flared like a flame in her eyes. She paced the room, the minutes ticking by agonizingly slow. Suddenly, she heard him whisper in the dark, 'Did you find the clues?' His voice held an almost childlike excitement, yet carried the weight of unspoken promises and deep-seated desires. She waited, her heart pounding, the air thick with anticipation and uncertainty.",
+   "queries": [
+    "love letter under pillow",
+    "man whispering",
+    "woman looking confused"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Midnight_Secrets.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The Revelation",
+   "vqueries": [
+    "man's secret hideaway",
+    "woman's confused face",
+    "love letter in secret spot"
+   ],
+   "text": "Rachel entered his study, her heart racing, and found a hidden compartment under his desk. He stood before her, clutching a small leather-bound box. \"Every word I've ever said to you, every secret I've shared,\" he whispered, unfolding the lid to reveal a stack of crumpled letters and notes. \"They're all here, Rachel. You're the most important person in my life,\" he confessed, his eyes locking onto hers. Her face was a whirlwind of shock and joy, a mix of emotions she couldn't contain.",
+   "queries": [
+    "man's secret hideaway",
+    "woman's confused face",
+    "love letter in secret spot"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Heart_Lit_Again.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The Final Sentence",
+   "vqueries": [
+    "woman's tearful smile",
+    "man's regretful sigh",
+    "love letter on old photo"
+   ],
+   "text": "In the end, it was the final sentence that held the key. \"Remember, my love, we still have secrets,\" she realized, her heart racing. It wasn't a goodbye, but a promise to keep their love alive. As tears streamed down her cheeks, she whispered, \"We'll always have our secrets.\" He took her in his arms, embracing her fully, as if to seal their secret bond. The world seemed to pause for their moment of revelation, the only sound the soft beating of their hearts.",
+   "queries": [
+    "woman's tearful smile",
+    "man's regretful sigh",
+    "love letter on old photo"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Bittersweet_Tears.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The Aftermath",
+   "vqueries": [
+    "couple holding hands",
+    "man looking thoughtful",
+    "woman smiling"
+   ],
+   "text": "From then on, their relationship deepened, marked by a newfound understanding and trust. The note hadn’t led to separation but to a deeper connection. 'It’s over' had been the catalyst for something new. They both knew they would always have secrets, but now they shared everything.",
+   "queries": [
+    "couple holding hands",
+    "man looking thoughtful",
+    "woman smiling"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.1,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Future_Hope.mp3",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Forgotten Letter",
+   "text": "She received a faded love letter under her pillow one stormy night. Each word stabbed at her heart, penned in sorrowful ink. She traced the signature at the bottom—his familiar scrawl. The date matched the night they parted ways. Then, she noticed the hidden compartment. Inside lay a single yellowed note. It simply said, “I never meant to hurt you.”",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "A Missing Piece",
+   "text": "She noticed the tiny puzzle piece missing from the wall every time she passed by. The hole matched no new pieces she’d bought. One day, she saw her son fitting in the last piece behind the couch. Inside was a note: ‘Mom, it was you who left it out. Love, Dad.’",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "A Midnight Visit",
+   "text": "For three weeks, Sarah received cryptic notes with midnight rendezvous requests. Each note ended with, 'Remember, our love has secrets.' On the fourth night, she met him under the willow tree. When she opened his gift, there were no clues—just a locket and a note inside: 'You're the only one who knows us.'",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

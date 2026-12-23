@@ -1,0 +1,144 @@
+{
+ "id": "003-the-promised-gift",
+ "status": "ready",
+ "news": false,
+ "why": "After a week of hard work, a deserving employee faces a surprising outcome.",
+ "title": "The Promised Gift",
+ "title_options": [
+  "A Surprising Outcome",
+  "Twisted Reward",
+  "Employee's Surprise"
+ ],
+ "topic": "Workplace Drama",
+ "category": "story",
+ "publish": {
+  "description_hook": "A devoted employee works extra hours, only to find a twist in her reward.",
+  "tags": [
+   "workplace drama",
+   "employee",
+   "promotion",
+   "twist ending"
+  ],
+  "playlist": "Workplace Drama"
+ },
+ "format": "journey",
+ "style": "classic",
+ "outro_text": "Her dream job turned into a twist she never saw coming.",
+ "thumbnail": {
+  "headline": "She worked overtime for a week, but was she the right person for the promotion?",
+  "highlight": "Twisted Reward",
+  "badge": "Workplace Drama",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Waiting for the Announcement",
+   "vqueries": [
+    "office meeting room"
+   ],
+   "text": "Aubrey had stayed late every day for a week to finish a crucial project. She believed it would secure her a well-deserved promotion. As the manager entered the meeting room, Aubrey’s heart raced. Everyone sat quietly, waiting for the announcement. 'Today, we have a special reward for one of our team members,' the manager said, looking straight at Aubrey. 'Congratulations!' Aubrey stood up, trying to hide her excitement. 'But there's a catch.' The manager continued, his smile growing wider. 'This gift is for everyone who worked extra hours this week, including you.'",
+   "queries": [
+    "waiting for reward",
+    "manager's announcement",
+    "team's reaction"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Unpacking the Gift",
+   "vqueries": [
+    "desk at office"
+   ],
+   "text": "Back at her desk, Aubrey opened the small box. Inside lay a stack of thank-you cards addressed to every member of the team. She felt a mix of joy and disappointment. 'You're a valued part of the team,' someone whispered next to her. Aubrey looked around, no one meeting her gaze. As the realization hit her, she dropped the cards, feeling a sharp pain in her chest. She had expected a personal gift for her dedication, but this? It felt hollow.",
+   "queries": [
+    "thank-you cards",
+    "unmet expectations",
+    "team's response"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The Hidden Agenda",
+   "vqueries": [
+    "manager talking privately"
+   ],
+   "text": "That evening, Aubrey overheard the manager discussing the decision with HR. 'We need to motivate everyone,' the manager explained. 'If we give something to the team as a whole, it’s less about rewards and more about appreciation. And it’s cheaper too.' The mention of 'cheaper' stung her. She realized the true nature of her reward and the hidden agenda behind it. 'It's not about me anymore,' she thought. 'They just wanted to show everyone they cared about teamwork.'",
+   "queries": [
+    "manager and HR talk",
+    "hidden agenda",
+    "cheaper rewards"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The Twist",
+   "vqueries": [
+    "team working together"
+   ],
+   "text": "At the following team meeting, Aubrey was surprised when everyone stood up and sang the company song. 'Happy birthday, Aubrey! We’ve been celebrating your five-year anniversary with the team,' a colleague said. Aubrey’s eyes widened with surprise and happiness. She had no idea anyone remembered her birthday until this moment. The team had pulled this off without her knowledge. Her tears welled up as she joined in, feeling a deep sense of belonging and a genuine connection.",
+   "queries": [
+    "birthday celebration",
+    "team unity",
+    "unexpected twist"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Realizing the Gift",
+   "vqueries": [
+    "surprised friends hugging"
+   ],
+   "text": "For the first time, Aubrey realized that her colleagues had seen beyond the surface. They had recognized her effort and appreciated her work not just for her, but for the entire team. The small gifts and thank-you notes were a clever way to keep everyone motivated and united. Aubrey hugged her closest friends, overwhelmed with gratitude. The twist wasn’t what she expected, but it was a far greater reward than she imagined. Her dream job turned into a heartfelt community that she wouldn’t trade for the world.",
+   "queries": [
+    "team hugs",
+    "gratitude",
+    "unexpected gift"
+   ],
+   "pauses": [],
+   "sfx": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "A Secret Birthday Celebration",
+   "text": "Aubrey’s colleague planned her birthday celebration for weeks. Aubrey barely noticed the small hints at work. On her actual birthday, everyone sang ‘Happy Birthday!’ Aubrey felt shocked and grateful until she learned it was a team effort. She was touched, but wondered why no one had told her earlier.",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Her Coffee Always Melted",
+   "text": "She always found her morning coffee half-melted for weeks. No note, no explanation. One stormy day, she found her mug empty—and a paper crane inside. It read, 'Sorry for the cold.'",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "The Night Before",
+   "text": "She toiled late into the night, every day for a week. Files piled high, eyes strained, deadline looming near. The next morning, she found a card beside her coffee, written in a familiar yet unfamiliar script.",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

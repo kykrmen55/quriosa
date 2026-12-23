@@ -13,5 +13,20 @@
    "sh3": "fa5A7-Finac"
   },
   "why": "After a series of calm, serene stories, this one brings a dark, unexpected twist to the mix, perfect for capturing the audience's attention."
+ },
+ {
+  "episode": "002-the-missing-phone",
+  "date": "2026-12-23",
+  "topic": "Lost Phone Triggers Reunion",
+  "category": "story",
+  "format": "journey",
+  "title": "The Missing Phone",
+  "video_ids": {
+   "main": "VOji_rWhjP0",
+   "sh1": "bO3FOUu_Lk4",
+   "sh2": "iF5BB4o2eLg",
+   "sh3": "iCUHHfw7YqI"
+  },
+  "why": "Lost phone reveals a surprising connection between old friends."
  }
 ]

@@ -1,6 +1,6 @@
 {
  "id": "002-the-missing-phone",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Lost phone reveals a surprising connection between old friends.",
  "title": "The Missing Phone",
@@ -43,7 +43,8 @@
     "cold air"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": []
   },
   {
    "id": "s02",
@@ -59,7 +60,14 @@
     "anxiety"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -75,7 +83,20 @@
     "prom night"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "bad_v": [
+    0,
+    1,
+    3,
+    6,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -91,7 +112,17 @@
     "first kiss location"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [
+    0,
+    6,
+    7
+   ],
+   "bad_v": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "s05",
@@ -106,7 +137,16 @@
     "sunrise"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [
+    0
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3
+   ]
   }
  ],
  "shorts": [
@@ -141,6 +181,13 @@
    ],
    "picks": [],
    "hits": []
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../001-the-space-mission/thumbnail.png",
+   "title": "The Space Mission",
+   "video_id": "qGE6eE3vmFk"
   }
  ]
 }
