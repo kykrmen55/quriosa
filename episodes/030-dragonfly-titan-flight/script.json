@@ -44,9 +44,9 @@
    "video_id": "_2L8AOcb788"
   },
   {
-   "thumb": "../023-imap-solar-edge/thumbnail.png",
-   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
-   "video_id": "CFpXSGE-4lI"
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
   }
  ],
  "thumbnail": {
@@ -263,7 +263,10 @@
     "saturn",
     "drone flying"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    4
+   ],
    "sfx": [
     [
      "ping",
@@ -274,7 +277,13 @@
      "end"
     ]
    ],
-   "music": "Dark_Walk.mp3"
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    2,
+    3,
+    6,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -293,14 +302,23 @@
     "saturn",
     "space planet"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Walk.mp3"
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    2,
+    3,
+    5,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -319,14 +337,25 @@
     "drone flying",
     "helicopter"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3,
+    6,
+    7
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Walk.mp3"
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    2,
+    3,
+    5,
+    6
+   ]
   },
   {
    "id": "s04",
@@ -352,7 +381,13 @@
      "end"
     ]
    ],
-   "music": "Dark_Walk.mp3"
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    2,
+    3,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -371,14 +406,23 @@
     "mars",
     "helicopter"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    5,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Walk.mp3"
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -401,7 +445,11 @@
     ]
    ],
    "music": "Dark_Walk.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    1,
+    3
+   ]
   },
   {
    "id": "s07",
@@ -427,7 +475,13 @@
      "end"
     ]
    ],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    2,
+    3,
+    5,
+    6
+   ]
   },
   {
    "id": "s08",
@@ -446,14 +500,24 @@
     "laboratory",
     "space"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "s09",
@@ -472,14 +536,28 @@
     "clock time lapse",
     "map"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    1,
+    3,
+    4,
+    7
+   ]
   },
   {
    "id": "s10",
@@ -505,7 +583,16 @@
      "end"
     ]
    ],
-   "music": "Run_Amok.mp3"
+   "music": "Run_Amok.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s11",
@@ -524,14 +611,24 @@
     "ice",
     "laboratory"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Run_Amok.mp3"
+   "music": "Run_Amok.mp3",
+   "bad_v": [
+    0,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s12",
@@ -550,14 +647,26 @@
     "laboratory",
     "atom"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Run_Amok.mp3"
+   "music": "Run_Amok.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s13",
@@ -576,14 +685,24 @@
     "ice",
     "desert dunes"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    0,
+    3
+   ]
   },
   {
    "id": "s14",
@@ -609,7 +728,10 @@
      "end"
     ]
    ],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s15",
@@ -628,14 +750,21 @@
     "astronaut",
     "space"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    3,
+    7
+   ]
   },
   {
    "id": "s16",
@@ -654,14 +783,28 @@
     "saturn",
     "drone flying"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Walk.mp3"
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    2,
+    3,
+    6,
+    7
+   ]
   }
  ],
  "shorts": [
@@ -716,5 +859,5 @@
    ]
   }
  ],
- "status": "ready"
+ "status": "uploaded"
 }

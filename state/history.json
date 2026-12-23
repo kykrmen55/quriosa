@@ -382,5 +382,20 @@
    "sh3": "1hQ0UT3xs40"
   },
   "why": "Topical (NASA Science, Dec 11 2026; Nature Dec 2 and Nature Astronomy Dec 11): phosphorus/triphosphate in OSIRIS-REx Bennu sample. Search-style title, story format, clean style after violet."
+ },
+ {
+  "episode": "030-dragonfly-titan-flight",
+  "date": "2026-12-23",
+  "topic": "NASA Dragonfly rotorcraft for Titan, launch July 2028, arrival late 2034, DraGNS spectrometer integrated Nov 2026, why flight is easy on Titan",
+  "category": "space",
+  "format": "how-it-works",
+  "title": "How Will NASA's Dragonfly Fly on Titan?",
+  "video_ids": {
+   "main": "bizdd6q-bTk",
+   "sh1": "qGBeNR5QLF4",
+   "sh2": "MsDpEXNkCtk",
+   "sh3": "jlMSEANDcpo"
+  },
+  "why": "Topical (NASA Science, Dec 18 2026: Dragonfly gets its DraGNS element-mapping instrument). Space probe subject = Quriosa top performer; how-it-works format, punch style."
  }
 ]

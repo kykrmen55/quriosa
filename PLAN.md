@@ -1,18 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **út 22. 12. 17:00** – Did Webb Just Find the First Stars Ever Born?
-Připravených scénářů ve frontě: **8**
+Další video vyjde: **st 23. 12. 18:00** – What Did NASA Find in the Asteroid Bennu Sample?
+Připravených scénářů ve frontě: **9**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| út 15. 12. 13:00 | Short | The First Flight Was Shorter Than a 747's Wings | https://youtu.be/WABwwOcEyU8 |
-| út 15. 12. 15:00 | Short | A Coin Toss Decided Who Flew First | https://youtu.be/Li7kdpV7stM |
-| út 15. 12. 18:00 | Video | The First Airplane Flight Was Shorter Than a 747's Wingspan | https://youtu.be/vgd9szoXQbw |
-| út 15. 12. 20:00 | Short | A Piece of the First Airplane Is on Mars | https://youtu.be/FLhqrc_yMmI |
-| út 15. 12. 22:00 | Short | All Gold Ever Mined Fits One Cube | https://youtu.be/BgSCTpPJN8M |
-| st 16. 12. 00:00 | Video | What If All the Gold Ever Mined Were in One Place? | https://youtu.be/weXqT7mTq8U |
-| st 16. 12. 02:00 | Short | Fort Knox Gold Costs $42 an Ounce | https://youtu.be/e5KBq9VQzQU |
-| st 16. 12. 04:00 | Short | Gold Was Born in Dead Stars | https://youtu.be/MDGKwZ7TSPs |
 | st 16. 12. 14:00 | Short | The Coldest Place Ever Measured | https://youtu.be/dKp_71Tjg6o |
 | st 16. 12. 16:00 | Video | Arctic vs Antarctica: Which Pole Is Really in Trouble? | https://youtu.be/UuANbQbX_cI |
 | st 16. 12. 17:00 | Short | Polar Bears and Penguins Never Meet | https://youtu.be/l9Ym0KPCY24 |
@@ -65,3 +57,7 @@ Připravených scénářů ve frontě: **8**
 | st 23. 12. 15:00 | Short | Scientists Made Tea From an Asteroid | https://youtu.be/LSN3zNBk4WY |
 | st 23. 12. 18:00 | Video | What Did NASA Find in the Asteroid Bennu Sample? | https://youtu.be/0FQR0Wv1aLk |
 | st 23. 12. 20:00 | Short | Bennu Has Life's Ingredients but No Life | https://youtu.be/1hQ0UT3xs40 |
+| čt 24. 12. 14:00 | Short | NASA Is Sending a Drone to Saturn's Moon | https://youtu.be/qGBeNR5QLF4 |
+| čt 24. 12. 16:00 | Video | How Will NASA's Dragonfly Fly on Titan? | https://youtu.be/bizdd6q-bTk |
+| čt 24. 12. 17:00 | Short | Flying Is 40 Times Easier on Titan | https://youtu.be/MsDpEXNkCtk |
+| čt 24. 12. 19:00 | Short | Dragonfly Has to Bring Its Own Neutrons | https://youtu.be/jlMSEANDcpo |
