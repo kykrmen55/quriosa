@@ -1,0 +1,741 @@
+{
+ "id": "036-panama-canal-ships-climb-hill",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen engineering subject with a US link (Panama Canal built by the US); search-style how-it-works title; rotates away from space.",
+ "title": "How Does the Panama Canal Work? Ships Climb a Hill",
+ "title_options": [
+  "How Does the Panama Canal Work? Ships Climb a Hill",
+  "How Do Ships Climb a Hill in the Panama Canal?",
+  "The Panama Canal Lifts Ships 85 Feet With No Pumps"
+ ],
+ "topic": "Panama Canal locks: Gatun Lake 26 m above sea, gravity-fed locks, mules, Culebra Cut, Neopanamax",
+ "category": "engineering & megaprojects",
+ "publish": {
+  "description_hook": "The Panama Canal lifts huge ships 85 feet using only gravity from a lake high above the sea. Here is how the locks, the lake and the electric mules actually work.",
+  "tags": [
+   "panama canal",
+   "how does the panama canal work",
+   "panama canal locks",
+   "gatun lake",
+   "engineering",
+   "megaprojects",
+   "neopanamax"
+  ],
+  "playlist": "Engineering & Megaprojects",
+  "affiliate": [
+   {
+    "label": "Panama Canal book",
+    "q": "panama canal history book"
+   },
+   {
+    "label": "Model ship kit",
+    "q": "model ship kit"
+   }
+  ]
+ },
+ "format": "how-it-works",
+ "style": "punch",
+ "grade": "warm",
+ "outro_text": "GRAVITY DOES THE WORK",
+ "next_videos": [
+  {
+   "thumb": "../018-gotthard-ride/thumbnail.png",
+   "title": "Ride Through the Longest Railway Tunnel on Earth",
+   "video_id": "jw4uWBH0TyQ"
+  },
+  {
+   "thumb": "../024-nasa-quiet-supersonic/thumbnail.png",
+   "title": "NASA Built a Supersonic Jet That Does Not Boom",
+   "video_id": "dLbuqoWAvMQ"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s04/01.jpg",
+  "headline": "SHIPS CLIMB HILLS",
+  "highlight": "CLIMB",
+  "badge": "85 FT",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Panama_Canal",
+  "https://en.wikipedia.org/wiki/Panama_canal_mule",
+  "https://www.uflib.ufl.edu/spec/pcm/InterestingFacts.pdf",
+  "https://webarchive.library.unt.edu/web/20090506171050/http://www.pancanal.com/eng/general/asi-es-el-canal.html"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Every day, huge ships climb a hill in Panama, and no pump lifts them. Stay, and you will learn how the Panama Canal raises a ship eighty-five feet using only gravity, and what the strange metal mules on the walls actually do.",
+   "queries": [
+    "Panama Canal",
+    "Gatun Locks",
+    "Panama Canal ship",
+    "Panama Canal locks"
+   ],
+   "vqueries": [
+    "ship canal",
+    "cargo ship"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The problem",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why would anyone dig through a continent? Because the Isthmus of Panama is a narrow strip of land between the Atlantic and the Pacific, only about eighty-two kilometres, or fifty-one miles, along the canal route. Ships once had to sail the long way around South America. The question was how to cut across without a deadly mountain in the way.",
+   "queries": [
+    "Isthmus of Panama",
+    "Panama Canal map",
+    "Panama Canal construction",
+    "Culebra Cut"
+   ],
+   "vqueries": [
+    "ship canal",
+    "jungle river"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "The big idea",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The French tried to dig a canal at sea level in the eighteen-eighties, and the effort ended in disaster, with an estimated twenty-two thousand deaths. The American plan was different. Instead of digging the land down, lift the ships up. A huge artificial lake would sit twenty-six metres, eighty-five feet, above the sea. Gatun Lake became that high road.",
+   "queries": [
+    "Gatun Lake",
+    "Panama Canal construction 1913",
+    "Gatun Dam",
+    "Panama Canal French"
+   ],
+   "vqueries": [
+    "lake aerial",
+    "jungle river"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Three steps up",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How do you get a ship up eighty-five feet? In three steps. Each side of the canal has three locks, so a ship goes up three, crosses the lake, then goes down three. Own maths: eighty-five feet divided by three is about twenty-eight feet a step, like lifting a ship to the top of a three-storey building, three times in a row.",
+   "queries": [
+    "Gatun Locks",
+    "Panama Canal lock chamber",
+    "Panama Canal ship in lock",
+    "Miraflores Locks"
+   ],
+   "vqueries": [
+    "ship canal",
+    "cargo ship"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "How a lock works",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the trick. A lock is a giant watertight box, one hundred and ten feet wide and about one thousand and fifty feet long. A ship sails in, the gates close behind it, and water flows in from the lake. Where does the water come from? Straight from Gatun Lake, through tunnels under the floor. No pumps. Just gravity, pulling water downhill.",
+   "queries": [
+    "Panama Canal lock chamber",
+    "Panama Canal lock gates",
+    "Gatun Locks",
+    "Panama Canal culvert"
+   ],
+   "vqueries": [
+    "canal lock",
+    "water flowing"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "The speed",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How fast does it happen? A lock chamber can fill in as little as ten minutes. That means a ship can rise several storeys, with nothing but water pouring in through the floor, in less time than it takes to watch a short TV episode. And the huge gates that hold all that water are opened by machinery, not by hand, while the next chamber is already waiting.",
+   "queries": [
+    "Panama Canal lock gates",
+    "Panama Canal gate",
+    "Gatun Locks construction",
+    "Panama Canal lock filling"
+   ],
+   "vqueries": [
+    "canal lock",
+    "water flowing"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The mules",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what holds a giant ship steady? Not animals. The canal uses electric locomotives called mules, which run on rails along the lock walls. A large ship uses eight of them, two at the front and two at the back on each side. They keep it centred with cables, while the ship moves forward on its own engines. The name comes from the animals that once carried goods across the isthmus.",
+   "queries": [
+    "Panama Canal mule locomotive",
+    "Panama Canal tow locomotive",
+    "Panama Canal ship in lock",
+    "Miraflores Locks"
+   ],
+   "vqueries": [
+    "cargo ship",
+    "canal lock"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If big engineering is your thing, subscribe. There is a new fact video every day. Now, back to the ships.",
+   "queries": [
+    "Space"
+   ],
+   "vqueries": [
+    "ship canal"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s09",
+   "chapter": "The Culebra Cut",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One more problem: the middle. To connect the lake to the Pacific, workers had to cut a path through the continental divide, the high ground separating the two oceans' rivers. That slice is called the Culebra Cut. It was the hardest digging on the project. Without that cut, the lake would have had no way to reach the ocean at the other end.",
+   "queries": [
+    "Culebra Cut",
+    "Gaillard Cut",
+    "Panama Canal construction",
+    "Panama Canal steam shovel"
+   ],
+   "vqueries": [
+    "jungle river",
+    "construction excavator"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The price",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What did it cost? The United States spent almost five hundred million dollars, about sixteen billion dollars in today's money, according to a 2025 conversion. The canal opened on August fifteenth, nineteen fourteen. Around five thousand six hundred people died during the American construction years, a reminder that this was one of the most dangerous building sites in history.",
+   "queries": [
+    "Panama Canal 1914 opening",
+    "SS Ancon Panama Canal",
+    "Panama Canal construction workers",
+    "Panama Canal history"
+   ],
+   "vqueries": [
+    "ship canal",
+    "cargo ship"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "A journey in numbers",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How long does the trip take? In twenty seventeen, ships averaged about eleven and a half hours to pass between the two outer locks. Own maths: eighty-two kilometres in eleven and a half hours is about seven kilometres an hour. A ship crosses a continent at roughly the speed of a casual jog.",
+   "queries": [
+    "Panama Canal transit",
+    "Panama Canal ship",
+    "Gatun Lake ship",
+    "Panama Canal Gatun"
+   ],
+   "vqueries": [
+    "cargo ship",
+    "lake aerial"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Traffic then and now",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How busy is it? In nineteen fourteen, about one thousand ships used it. By two thousand eight, the count had passed fourteen thousand vessels. That is about fourteen times more, from the same basic idea of lifting ships up a staircase of water. Few machines built in the early twentieth century still do their original job at that scale.",
+   "queries": [
+    "Panama Canal traffic",
+    "Panama Canal container ship",
+    "Panama Canal Miraflores",
+    "Panama Canal ships"
+   ],
+   "vqueries": [
+    "cargo ship",
+    "container ship"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "A map surprise",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a fact that surprises almost everyone: on a map, the Pacific end of the canal is actually farther east than the Atlantic end. Why? Because Panama curves in an S shape, so ships travelling from the Atlantic to the Pacific sail southeast, not west. Most people picture the trip heading toward sunset. It really heads toward sunrise.",
+   "queries": [
+    "Panama map",
+    "Isthmus of Panama",
+    "Panama Canal map",
+    "Panama Canal route"
+   ],
+   "vqueries": [
+    "ship canal",
+    "aerial coast"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Why a lake",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does the whole plan depend on a lake? Because a lake is free height. Instead of building a tall water tower, engineers dammed a river to flood a valley, and the water itself became the staircase landing. Every ship is lifted by water that rain put there. Own view: the canal is less a ditch than a very patient water machine.",
+   "queries": [
+    "Gatun Dam",
+    "Gatun Lake",
+    "Chagres River",
+    "Panama rainforest"
+   ],
+   "vqueries": [
+    "lake aerial",
+    "rain jungle"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "Bigger ships",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What happened when ships got too big? The original locks are thirty-three and a half metres wide. A newer set of locks, opened on June twenty-sixth, twenty sixteen, lets in ships up to forty-nine metres wide. That is almost half again as wide. Ships built to squeeze through the old locks are called Panamax, and the new size is called Neopanamax.",
+   "queries": [
+    "Neopanamax locks",
+    "Agua Clara Locks",
+    "Panama Canal expansion",
+    "Cocoli Locks"
+   ],
+   "vqueries": [
+    "container ship",
+    "cargo ship"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "A new chapter",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One date shows how much this place has changed hands in a century. At noon on December thirty-first, nineteen ninety-nine, full control passed to Panama, and the waterway has been run by Panama ever since. A technology designed in the nineteen-hundreds, gravity and gates, still moves the ships.",
+   "queries": [
+    "Panama Canal Authority",
+    "Panama Canal flag",
+    "Panama Canal ship",
+    "Panama City skyline"
+   ],
+   "vqueries": [
+    "ship canal",
+    "cargo ship"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s17",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So that is the Panama Canal: a lake in the sky, six steps of gravity, mules on rails, and a continent crossed at jogging speed. No pumps, no tricks, just water running downhill. If you want to go even further, watch this one next.",
+   "queries": [
+    "Panama Canal",
+    "Gatun Locks",
+    "Panama Canal ship",
+    "Panama Canal locks"
+   ],
+   "vqueries": [
+    "ship canal",
+    "cargo ship"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Ships Climb an Eighty-Five-Foot Hill Here",
+   "text": "Ships climb an eighty-five-foot hill here, and nothing pumps them up. The Panama Canal sits on a lake high above the sea. Water flows into each lock from that lake, downhill, through tunnels under the floor. Gravity does all the lifting. And that is how ships climb an eighty-five-foot hill.",
+   "source_segs": [
+    "s03",
+    "s04",
+    "s05"
+   ],
+   "music": "Crossing_the_Chasm.mp3",
+   "desc_line": "The Panama Canal lifts ships 85 feet with gravity, not pumps.",
+   "hashtags": [
+    "#shorts",
+    "#engineering",
+    "#panamacanal",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Metal Mules Hold Giant Ships In Place",
+   "text": "Eight metal mules hold this giant ship in place. They are electric locomotives running on rails along the lock walls. Two at the front and two at the back on each side keep it centred with cables. The ship uses its own engines to move. Eight metal mules hold giant ships in place.",
+   "source_segs": [
+    "s07"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Panama Canal mules are electric locomotives that keep ships centred.",
+   "hashtags": [
+    "#shorts",
+    "#engineering",
+    "#panamacanal",
+    "#ships"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "This Canal Crosses a Continent at Jogging Speed",
+   "text": "This canal crosses a continent at jogging speed. In twenty seventeen, ships averaged about eleven and a half hours to pass eighty-two kilometres. That is only about seven kilometres an hour. A casual jog, with a ship the size of a building. This canal crosses a continent at jogging speed.",
+   "source_segs": [
+    "s11"
+   ],
+   "music": "Long_Road_Ahead.mp3",
+   "desc_line": "A Panama Canal transit averaged about 11.4 hours in 2017.",
+   "hashtags": [
+    "#shorts",
+    "#engineering",
+    "#panamacanal",
+    "#geography"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Jak funguje Panamský průplav? Lodě stoupají do kopce",
+   "hook": "Panamský průplav zvedá lodě o 26 metrů jen díky gravitaci, bez čerpadel. Ukážeme jak.",
+   "shorts": {
+    "sh1": "Lodě tu šplhají do kopce vysokého 26 metrů",
+    "sh2": "Kovoví „mulové“ drží obří lodě na místě",
+    "sh3": "Tento průplav překoná kontinent tempem běžce"
+   }
+  },
+  "sk": {
+   "title": "Ako funguje Panamský prieplav? Lode stúpajú do kopca",
+   "hook": "Panamský prieplav dvíha lode o 26 metrov len gravitáciou, bez púmp. Ukážeme ako.",
+   "shorts": {
+    "sh1": "Lode tu šplhajú do kopca vysokého 26 metrov",
+    "sh2": "Kovoví „muly“ držia obrovské lode na mieste",
+    "sh3": "Tento prieplav prejde kontinent tempom bežca"
+   }
+  },
+  "pl": {
+   "title": "Jak działa Kanał Panamski? Statki wspinają się pod górę",
+   "hook": "Kanał Panamski podnosi statki o 26 metrów samą grawitacją, bez pomp. Pokazujemy jak.",
+   "shorts": {
+    "sh1": "Statki wspinają się tu na 26-metrowe wzgórze",
+    "sh2": "Metalowe „muły” trzymają ogromne statki w miejscu",
+    "sh3": "Ten kanał przecina kontynent tempem biegacza"
+   }
+  },
+  "de": {
+   "title": "Wie funktioniert der Panamakanal? Schiffe steigen bergauf",
+   "hook": "Der Panamakanal hebt Schiffe 26 Meter hoch, nur mit Schwerkraft, ohne Pumpen. So geht das.",
+   "shorts": {
+    "sh1": "Hier klettern Schiffe einen 26-Meter-Hügel hinauf",
+    "sh2": "Metall-„Maultiere“ halten riesige Schiffe an Ort und Stelle",
+    "sh3": "Dieser Kanal quert einen Kontinent im Joggingtempo"
+   }
+  },
+  "fr": {
+   "title": "Comment fonctionne le canal de Panama ? Les navires gravissent une colline",
+   "hook": "Le canal de Panama élève les navires de 26 mètres avec la seule gravité, sans pompes. Voici comment.",
+   "shorts": {
+    "sh1": "Ici, les navires grimpent une colline de 26 mètres",
+    "sh2": "Des « mules » en métal retiennent d'énormes navires",
+    "sh3": "Ce canal traverse un continent à vitesse de jogging"
+   }
+  },
+  "es": {
+   "title": "¿Cómo funciona el Canal de Panamá? Los barcos suben una colina",
+   "hook": "El Canal de Panamá eleva los barcos 26 metros solo con gravedad, sin bombas. Así lo hace.",
+   "shorts": {
+    "sh1": "Aquí los barcos suben una colina de 26 metros",
+    "sh2": "Mulas de metal sujetan barcos gigantes en su sitio",
+    "sh3": "Este canal cruza un continente a ritmo de trote"
+   }
+  },
+  "pt": {
+   "title": "Como funciona o Canal do Panamá? Navios sobem uma colina",
+   "hook": "O Canal do Panamá eleva navios 26 metros só com gravidade, sem bombas. Veja como.",
+   "shorts": {
+    "sh1": "Aqui os navios sobem uma colina de 26 metros",
+    "sh2": "Mulas de metal seguram navios gigantes no lugar",
+    "sh3": "Este canal cruza um continente em ritmo de corrida leve"
+   }
+  },
+  "it": {
+   "title": "Come funziona il Canale di Panama? Le navi salgono una collina",
+   "hook": "Il Canale di Panama solleva le navi di 26 metri con la sola gravità, senza pompe. Ecco come.",
+   "shorts": {
+    "sh1": "Qui le navi salgono una collina di 26 metri",
+    "sh2": "Mule di metallo tengono ferme navi gigantesche",
+    "sh3": "Questo canale attraversa un continente a passo di corsa"
+   }
+  },
+  "nl": {
+   "title": "Hoe werkt het Panamakanaal? Schepen klimmen een heuvel op",
+   "hook": "Het Panamakanaal tilt schepen 26 meter op met alleen zwaartekracht, zonder pompen. Zo werkt het.",
+   "shorts": {
+    "sh1": "Hier klimmen schepen een heuvel van 26 meter op",
+    "sh2": "Metalen „muilezels” houden reuzenschepen op hun plek",
+    "sh3": "Dit kanaal kruist een continent op joggingtempo"
+   }
+  },
+  "sv": {
+   "title": "Hur fungerar Panamakanalen? Fartyg klättrar uppför en kulle",
+   "hook": "Panamakanalen lyfter fartyg 26 meter med bara tyngdkraft, utan pumpar. Så går det till.",
+   "shorts": {
+    "sh1": "Här klättrar fartyg uppför en 26 meter hög kulle",
+    "sh2": "Metallmulor håller jättelika fartyg på plats",
+    "sh3": "Den här kanalen korsar en kontinent i joggingtempo"
+   }
+  },
+  "tr": {
+   "title": "Panama Kanalı nasıl çalışır? Gemiler tepeye tırmanıyor",
+   "hook": "Panama Kanalı gemileri sadece yerçekimiyle, pompasız 26 metre yükseltir. İşte nasıl.",
+   "shorts": {
+    "sh1": "Burada gemiler 26 metrelik bir tepeye tırmanıyor",
+    "sh2": "Metal “katırlar” dev gemileri yerinde tutuyor",
+    "sh3": "Bu kanal bir kıtayı jogging hızıyla geçiyor"
+   }
+  },
+  "ru": {
+   "title": "Как работает Панамский канал? Корабли поднимаются на холм",
+   "hook": "Панамский канал поднимает корабли на 26 метров только силой тяжести, без насосов. Вот как.",
+   "shorts": {
+    "sh1": "Здесь корабли поднимаются на холм в 26 метров",
+    "sh2": "Металлические «мулы» удерживают огромные корабли",
+    "sh3": "Этот канал пересекает континент со скоростью бега трусцой"
+   }
+  },
+  "uk": {
+   "title": "Як працює Панамський канал? Кораблі підіймаються на пагорб",
+   "hook": "Панамський канал піднімає кораблі на 26 метрів лише силою тяжіння, без насосів. Ось як.",
+   "shorts": {
+    "sh1": "Тут кораблі підіймаються на пагорб у 26 метрів",
+    "sh2": "Металеві «мули» утримують величезні кораблі",
+    "sh3": "Цей канал перетинає континент зі швидкістю підтюпцем"
+   }
+  },
+  "ar": {
+   "title": "كيف تعمل قناة بنما؟ السفن تتسلق تلًّا",
+   "hook": "ترفع قناة بنما السفن 26 مترًا بالجاذبية وحدها دون مضخات. إليكم كيف.",
+   "shorts": {
+    "sh1": "هنا تتسلق السفن تلًّا بارتفاع 26 مترًا",
+    "sh2": "«بغال» معدنية تثبّت السفن العملاقة في مكانها",
+    "sh3": "هذه القناة تعبر قارة بسرعة الركض الخفيف"
+   }
+  },
+  "hi": {
+   "title": "पनामा नहर कैसे काम करती है? जहाज़ पहाड़ी चढ़ते हैं",
+   "hook": "पनामा नहर जहाज़ों को सिर्फ गुरुत्वाकर्षण से 26 मीटर ऊपर उठाती है, बिना पंप के। देखें कैसे।",
+   "shorts": {
+    "sh1": "यहाँ जहाज़ 26 मीटर ऊँची पहाड़ी चढ़ते हैं",
+    "sh2": "धातु के “खच्चर” विशाल जहाज़ों को थामे रखते हैं",
+    "sh3": "यह नहर जॉगिंग की रफ्तार से महाद्वीप पार करती है"
+   }
+  },
+  "id": {
+   "title": "Bagaimana Terusan Panama bekerja? Kapal mendaki bukit",
+   "hook": "Terusan Panama mengangkat kapal 26 meter hanya dengan gravitasi, tanpa pompa. Begini caranya.",
+   "shorts": {
+    "sh1": "Di sini kapal mendaki bukit setinggi 26 meter",
+    "sh2": "“Keledai” logam menahan kapal raksasa di tempatnya",
+    "sh3": "Terusan ini melintasi benua dengan kecepatan jogging"
+   }
+  },
+  "ja": {
+   "title": "パナマ運河のしくみ:船が丘を登る",
+   "hook": "パナマ運河は、ポンプなしで重力だけを使い、船を26メートル持ち上げます。そのしくみを解説します。",
+   "shorts": {
+    "sh1": "ここでは船が26メートルの丘を登る",
+    "sh2": "金属の「ラバ」が巨大な船を支えている",
+    "sh3": "この運河はジョギング並みの速さで大陸を横断する"
+   }
+  },
+  "ko": {
+   "title": "파나마 운하는 어떻게 작동할까? 배가 언덕을 오른다",
+   "hook": "파나마 운하는 펌프 없이 중력만으로 배를 26m 들어 올립니다. 그 원리를 알아봅니다.",
+   "shorts": {
+    "sh1": "이곳에서는 배가 26m 언덕을 오른다",
+    "sh2": "금속 ‘노새’가 거대한 배를 붙잡는다",
+    "sh3": "이 운하는 조깅 속도로 대륙을 건넌다"
+   }
+  },
+  "vi": {
+   "title": "Kênh đào Panama hoạt động thế nào? Tàu leo đồi",
+   "hook": "Kênh đào Panama nâng tàu lên 26 mét chỉ bằng trọng lực, không dùng bơm. Cùng xem cách làm.",
+   "shorts": {
+    "sh1": "Ở đây tàu leo một ngọn đồi cao 26 mét",
+    "sh2": "“Con la” bằng kim loại giữ những con tàu khổng lồ",
+    "sh3": "Kênh đào này vượt một lục địa với tốc độ chạy bộ"
+   }
+  },
+  "th": {
+   "title": "คลองปานามาทำงานอย่างไร? เรือปีนเนินเขา",
+   "hook": "คลองปานามายกเรือสูง 26 เมตรด้วยแรงโน้มถ่วงอย่างเดียว ไม่ใช้ปั๊ม ไปดูกันว่าทำได้อย่างไร",
+   "shorts": {
+    "sh1": "ที่นี่เรือปีนเนินสูง 26 เมตร",
+    "sh2": "“ล่อ” โลหะยึดเรือยักษ์ให้อยู่กับที่",
+    "sh3": "คลองนี้ข้ามทวีปด้วยความเร็วระดับจ็อกกิ้ง"
+   }
+  }
+ }
+}
