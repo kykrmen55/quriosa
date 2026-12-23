@@ -1,0 +1,582 @@
+{
+ "id": "023-starship-flight-16-double-catch",
+ "status": "ready",
+ "news": true,
+ "why": "Space story of Dec 21-22, 2026: Starship Flight 16, first catch of both Super Heavy V3 booster (Dec 21) and Ship 43 (Dec 22) by the Starbase tower; verified via Space.com, Fox Weather, Teslarati, Gizmodo, Motley Fool",
+ "title": "Starship Flight 16: SpaceX Caught the Ship and Booster",
+ "title_options": [
+  "Starship Flight 16: SpaceX Caught the Ship and Booster",
+  "SpaceX Caught a Starship Out of the Sky. What Happens Now?",
+  "Starship Double Catch Explained: What It Proves and What It Doesn't"
+ ],
+ "topic": "SpaceX Starship Flight 16: tower catch of Booster 23 (Dec 21, 2026) and Ship 43 after 22.5 h in orbit (Dec 22, 2026), first full recovery of an orbital rocket",
+ "category": "space",
+ "publish": {
+  "description_hook": "On December 21 and 22, 2026, SpaceX caught Starship's Super Heavy booster and then its ship with the Starbase launch tower. Here is what happened, what it proves, and what is still unproven.",
+  "tags": [
+   "Starship",
+   "Starship Flight 16",
+   "SpaceX",
+   "Starship catch",
+   "double catch",
+   "Super Heavy",
+   "Starlink",
+   "space news",
+   "explained"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "story",
+ "style": "punch",
+ "grade": "space",
+ "outro_text": "THE SHIP HAS BEEN CAUGHT",
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "CAUGHT TWICE",
+  "highlight": "TWICE",
+  "badge": "STARSHIP",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+  "https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster",
+  "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
+  "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204",
+  "https://www.fool.com/investing/2026/12/22/spacexs-starship-flight-16-catches-super-heavy-booster-for-first-time/",
+  "https://en.wikipedia.org/wiki/Falcon_9_first-stage_landing_tests"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The catch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December twenty-second, twenty twenty-six, a steel tower caught a falling spaceship out of the sky. By the end, you'll know what happened, why it's a big deal, and what could still go wrong. So how do you catch something that tall?",
+   "queries": [
+    "Starship",
+    "Starbase Texas",
+    "SpaceX launch tower"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "launch tower rocket",
+    "rocket night"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s02",
+   "chapter": "The booster",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the story in order. Starship's sixteenth test flight lifted off from Starbase, in South Texas. About six and a half minutes later, on December twenty-first, the giant Super Heavy booster came back to the launch site. The tower's two huge arms, nicknamed chopsticks, closed around it. It was the first time one of the new Version Three boosters had been caught that way. But the booster was only half the plan. So what about the ship?",
+   "queries": [
+    "Super Heavy booster",
+    "Starship launch",
+    "Starbase"
+   ],
+   "vqueries": [
+    "rocket booster landing",
+    "rocket launch",
+    "rocket engines fire"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The ship",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The ship, called Ship forty-three, kept going. It reached orbit and released twenty-four Starlink satellites, the Version Three kind. Then it did something rockets almost never do. It stayed up there, circling Earth, for about twenty-two and a half hours. After that it fell back through the atmosphere, steered toward the tower at Starbase, and on Tuesday, December twenty-second, the two arms caught it. Why is that such a huge moment?",
+   "queries": [
+    "Starship in orbit",
+    "Starlink satellites",
+    "Earth from orbit"
+   ],
+   "vqueries": [
+    "satellite orbit earth",
+    "earth from space",
+    "spacecraft reentry"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Why catch it",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Think about how almost every other orbital rocket works. It flies once and gets thrown away, like an airliner scrapped after every trip. SpaceX's Falcon nine already lands its boosters, but its upper stage is always lost. Starship's ship is different: it's the part that actually goes to orbit, and it's the most complex piece. SpaceX has said that catching vehicles with the tower lets it skip heavy landing legs. Does that really matter? When every pound counts, yes.",
+   "queries": [
+    "Falcon 9 landing",
+    "rocket reuse",
+    "launch tower arms"
+   ],
+   "vqueries": [
+    "rocket landing",
+    "airplane landing",
+    "launch pad"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "How a catch works",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How does a catch actually work? The tower at Starbase has two huge steel arms. The returning vehicle slows almost to a hover right beside the tower, the arms close around it and take its full weight, and then the engines shut down. It is like catching a falling skyscraper with a pair of forks. The whole stack is about four hundred feet tall, taller than the Statue of Liberty, so the aim has to be exact. And that is only the start.",
+   "queries": [
+    "Statue of Liberty",
+    "launch tower arms",
+    "Starship stack"
+   ],
+   "vqueries": [
+    "rocket landing",
+    "crane lifting steel",
+    "launch tower"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Scale check",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's put one number in perspective. The ship stayed in orbit for twenty-two and a half hours. That is nearly a full day, which is roughly fifteen laps around Earth at the speed spacecraft usually travel, by my own estimate. Then it came back and found one specific spot of ground, with arms waiting for it. Landing on a runway is hard. Meeting a tower in the air is harder. So how did that change the story?",
+   "queries": [
+    "Earth from orbit",
+    "Starship",
+    "Starbase tower"
+   ],
+   "vqueries": [
+    "earth orbit timelapse",
+    "spacecraft reentry",
+    "launch tower"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Eleven years",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a connection you might not have noticed. The first time an orbital rocket's first stage landed upright was on December twenty-first, twenty fifteen, a Falcon nine at Cape Canaveral. The booster catch this week happened on December twenty-first, twenty twenty-six. That is eleven years to the day. In just over a decade, the idea went from a booster can land, to a tower can catch a spaceship. If you like stories explained this clearly, subscribe. There is a new one every day. But what has actually been proven?",
+   "queries": [
+    "Falcon 9 first landing 2015",
+    "Cape Canaveral",
+    "Landing Zone 1"
+   ],
+   "vqueries": [
+    "rocket landing night",
+    "Cape Canaveral",
+    "rocket launch"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Full recovery",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Space.com calls this the first full recovery of an orbital rocket. Let's be precise about that. Both stages came back and were caught within one mission. That is different from flying them again. Elon Musk wrote on X that the ship and booster are in good shape and will be reflown. Until that actually happens, reuse is a promise, not a result. So what is proven, and what isn't?",
+   "queries": [
+    "Starship",
+    "SpaceX Starbase",
+    "rocket stage"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "engineers control room",
+    "rocket engines"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s09",
+   "chapter": "What's proven",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Three things are proven. First, a ship coming back from orbit can steer precisely enough to meet a tower. Second, a Version Three booster can do the same. Third, the same launch site can handle both catches in one mission. What is not proven is that these exact vehicles can fly again quickly and cheaply. Airlines make money because a plane flies many times a day. Rockets haven't earned that yet. Will Starship?",
+   "queries": [
+    "Starship",
+    "airliner",
+    "airport runway"
+   ],
+   "vqueries": [
+    "airplane takeoff",
+    "airport",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Why you'd care",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why should an ordinary person care? Because launch cost shapes what gets built in space. This one flight put twenty-four Starlink satellites into orbit, and Starlink is internet from space. Cheaper launches could mean more satellites, more coverage in remote places, and more science missions. NASA has also chosen a version of Starship as a Moon lander for astronauts. If it works, it changes the price of going to space. If it doesn't, those plans slip.",
+   "queries": [
+    "Starlink",
+    "Moon lander Starship HLS",
+    "Artemis"
+   ],
+   "vqueries": [
+    "satellite dish",
+    "moon surface",
+    "astronaut space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "What could go wrong",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the honest part. Catching is hard, but reuse is harder. A ship that comes back from orbit goes through extreme heat, and its heat shield has to survive it. Engineers will have to inspect everything before any second flight. How much work each ship needs between flights is the key unknown, and it decides the cost. As of December twenty-third, I found no announced date for the next flight. So what should you watch for next?",
+   "queries": [
+    "Starship heat shield tiles",
+    "spacecraft reentry",
+    "Starship"
+   ],
+   "vqueries": [
+    "spacecraft reentry",
+    "fire plasma",
+    "engineers inspecting"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What to watch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Watch for three things. First, whether Booster twenty-three or Ship forty-three actually fly again. Second, whether catches start to look routine, flight after flight. Third, a test called orbital refueling, where one Starship fills another with fuel in orbit. NASA's Moon plans depend on it. Each of these is a clear yes-or-no checkpoint, and none has been passed yet. That is why this week matters, and why it is not the finish line.",
+   "queries": [
+    "Starship refueling",
+    "Moon",
+    "Starship"
+   ],
+   "vqueries": [
+    "moon",
+    "rocket launch",
+    "space station orbit"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Final score",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the score. In two days, SpaceX caught a booster and a spaceship with the same tower. It is a first in rocket history, and a real step toward reuse. It is not yet proof of cheap spaceflight. That proof comes only when a caught ship flies again. If you want another space story from this week, watch the next one: after more than a month of silence, a spacecraft sixteen billion miles away is talking again.",
+   "queries": [
+    "Starship",
+    "launch tower",
+    "Starbase night"
+   ],
+   "vqueries": [
+    "rocket launch night",
+    "stars timelapse",
+    "rocket"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "SpaceX Caught Both Halves of Starship",
+   "text": "SpaceX just caught a booster and a spaceship with the same tower. The booster came back about six and a half minutes after liftoff on December twenty-first. The ship followed on December twenty-second, after twenty-two and a half hours in orbit. Two giant arms closed around each one. It's the first full recovery of an orbital rocket. SpaceX caught both halves of Starship.",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "SpaceX caught Starship's booster (Dec 21) and ship (Dec 22, 2026) with its launch tower.",
+   "hashtags": [
+    "#shorts",
+    "#spacex",
+    "#starship",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "This Spaceship Flew 22 Hours Then Got Caught",
+   "text": "A spaceship circled Earth for twenty-two and a half hours, then flew back to the tower it left from. Ship forty-three dropped off twenty-four Starlink satellites first. Then it fell through the atmosphere, steered itself, and two steel arms grabbed it out of the air on December twenty-second. No landing legs at all. A spaceship flew twenty-two hours, then it got caught.",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "Ship 43 orbited ~22.5 hours and was caught by the Starbase tower on Dec 22, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#spacex",
+    "#starship",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Eleven Years to the Day",
+   "text": "On December twenty-first, twenty fifteen, an orbital rocket landed upright for the first time. Exactly eleven years later, on December twenty-first, twenty twenty-six, a tower caught a Starship booster. In one decade, we went from can a booster land, to can a tower catch a spaceship. That is eleven years to the day. And now a ship has been caught too, which is where this starts.",
+   "source_segs": [
+    "s07"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "Falcon 9 landed Dec 21, 2015; a Starship V3 booster was caught Dec 21, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#spacex",
+    "#starship",
+    "#space"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Starship Flight 16: SpaceX chytilo loď i booster",
+   "hook": "21. a 22. prosince 2026 SpaceX věží chytilo booster Super Heavy a pak i loď Starship. Co se stalo a co to znamená.",
+   "shorts": {
+    "sh1": "SpaceX chytilo obě půlky Starshipu",
+    "sh2": "Loď letěla 22 hodin a pak ji chytili",
+    "sh3": "Přesně po jedenácti letech"
+   }
+  },
+  "sk": {
+   "title": "Starship Flight 16: SpaceX chytilo loď aj booster",
+   "hook": "21. a 22. decembra 2026 SpaceX vežou chytilo booster Super Heavy a potom aj loď Starship. Čo sa stalo a čo to znamená.",
+   "shorts": {
+    "sh1": "SpaceX chytilo obe polovice Starshipu",
+    "sh2": "Loď letela 22 hodín a potom ju chytili",
+    "sh3": "Presne po jedenástich rokoch"
+   }
+  },
+  "pl": {
+   "title": "Starship Flight 16: SpaceX złapało statek i booster",
+   "hook": "21 i 22 grudnia 2026 SpaceX złapało wieżą booster Super Heavy, a potem statek Starship. Co się stało i co to znaczy.",
+   "shorts": {
+    "sh1": "SpaceX złapało obie połowy Starshipa",
+    "sh2": "Statek leciał 22 godziny, potem go złapali",
+    "sh3": "Dokładnie 11 lat później"
+   }
+  },
+  "de": {
+   "title": "Starship Flug 16: SpaceX fängt Schiff und Booster",
+   "hook": "Am 21. und 22. Dezember 2026 fing SpaceX erst den Super-Heavy-Booster und dann das Starship mit dem Turm. Was passiert ist und was es bedeutet.",
+   "shorts": {
+    "sh1": "SpaceX fing beide Hälften von Starship",
+    "sh2": "22 Stunden im Orbit, dann aufgefangen",
+    "sh3": "Auf den Tag genau elf Jahre"
+   }
+  },
+  "fr": {
+   "title": "Starship vol 16 : SpaceX rattrape vaisseau et booster",
+   "hook": "Les 21 et 22 décembre 2026, SpaceX a rattrapé avec sa tour le booster Super Heavy puis le vaisseau Starship. Ce qui s'est passé et ce que ça change.",
+   "shorts": {
+    "sh1": "SpaceX a rattrapé les deux moitiés de Starship",
+    "sh2": "22 heures en orbite, puis rattrapé",
+    "sh3": "Onze ans jour pour jour"
+   }
+  },
+  "es": {
+   "title": "Starship Vuelo 16: SpaceX atrapa nave y propulsor",
+   "hook": "El 21 y 22 de diciembre de 2026, SpaceX atrapó con su torre el propulsor Super Heavy y después la nave Starship. Qué pasó y qué significa.",
+   "shorts": {
+    "sh1": "SpaceX atrapó las dos mitades de Starship",
+    "sh2": "Una nave voló 22 horas y la atraparon",
+    "sh3": "Once años exactos después"
+   }
+  },
+  "pt": {
+   "title": "Starship Voo 16: SpaceX pega nave e propulsor",
+   "hook": "Em 21 e 22 de dezembro de 2026, a SpaceX pegou com a torre o propulsor Super Heavy e depois a nave Starship. O que houve e o que significa.",
+   "shorts": {
+    "sh1": "SpaceX pegou as duas metades da Starship",
+    "sh2": "Nave voou 22 horas e foi capturada",
+    "sh3": "Onze anos exatos depois"
+   }
+  },
+  "it": {
+   "title": "Starship Volo 16: SpaceX cattura nave e booster",
+   "hook": "Il 21 e 22 dicembre 2026 SpaceX ha catturato con la torre il booster Super Heavy e poi la nave Starship. Cosa è successo e cosa significa.",
+   "shorts": {
+    "sh1": "SpaceX ha preso entrambe le metà di Starship",
+    "sh2": "Una nave in orbita 22 ore, poi catturata",
+    "sh3": "Undici anni esatti dopo"
+   }
+  },
+  "nl": {
+   "title": "Starship vlucht 16: SpaceX vangt schip en booster",
+   "hook": "Op 21 en 22 december 2026 ving SpaceX met de toren de Super Heavy-booster en daarna het Starship-schip. Wat er gebeurde en wat het betekent.",
+   "shorts": {
+    "sh1": "SpaceX ving beide helften van Starship",
+    "sh2": "22 uur in een baan, toen gevangen",
+    "sh3": "Precies elf jaar later"
+   }
+  },
+  "sv": {
+   "title": "Starship flygning 16: SpaceX fångade skepp och booster",
+   "hook": "Den 21 och 22 december 2026 fångade SpaceX med tornet först boostern Super Heavy och sedan skeppet Starship. Vad hände och vad betyder det?",
+   "shorts": {
+    "sh1": "SpaceX fångade båda halvorna av Starship",
+    "sh2": "22 timmar i omloppsbana, sedan fångad",
+    "sh3": "Exakt elva år senare"
+   }
+  },
+  "tr": {
+   "title": "Starship Uçuş 16: SpaceX gemiyi ve boosteri yakaladı",
+   "hook": "21 ve 22 Aralık 2026'da SpaceX kuleyle önce Super Heavy boosterini, sonra Starship gemisini yakaladı. Ne oldu, ne anlama geliyor?",
+   "shorts": {
+    "sh1": "SpaceX Starship'in iki yarısını da yakaladı",
+    "sh2": "22 saat yörüngede, sonra yakalandı",
+    "sh3": "Tam on bir yıl sonra"
+   }
+  },
+  "ru": {
+   "title": "Starship, полёт 16: SpaceX поймала корабль и ускоритель",
+   "hook": "21 и 22 декабря 2026 года SpaceX поймала башней ускоритель Super Heavy, а затем корабль Starship. Что произошло и что это значит.",
+   "shorts": {
+    "sh1": "SpaceX поймала обе половины Starship",
+    "sh2": "Корабль летал 22 часа, и его поймали",
+    "sh3": "Ровно через одиннадцать лет"
+   }
+  },
+  "uk": {
+   "title": "Starship, політ 16: SpaceX впіймала корабель і booster",
+   "hook": "21 і 22 грудня 2026 року SpaceX впіймала вежею booster Super Heavy, а потім корабель Starship. Що сталося і що це означає.",
+   "shorts": {
+    "sh1": "SpaceX впіймала обидві половини Starship",
+    "sh2": "Корабель літав 22 години, і його впіймали",
+    "sh3": "Рівно через одинадцять років"
+   }
+  },
+  "ar": {
+   "title": "ستارشيب الرحلة 16: سبيس إكس تلتقط المركبة والصاروخ",
+   "hook": "في 21 و22 ديسمبر 2026 التقطت سبيس إكس بالبرج الصاروخ سوبر هيفي ثم مركبة ستارشيب. ماذا حدث وماذا يعني ذلك؟",
+   "shorts": {
+    "sh1": "سبيس إكس التقطت نصفي ستارشيب",
+    "sh2": "مركبة دارت 22 ساعة ثم التُقطت",
+    "sh3": "بعد أحد عشر عامًا بالضبط"
+   }
+  },
+  "hi": {
+   "title": "स्टारशिप फ़्लाइट 16: स्पेसएक्स ने जहाज़ और बूस्टर पकड़े",
+   "hook": "21 और 22 दिसंबर 2026 को स्पेसएक्स ने टावर से पहले सुपर हेवी बूस्टर और फिर स्टारशिप जहाज़ को पकड़ा। क्या हुआ और इसका क्या मतलब है।",
+   "shorts": {
+    "sh1": "स्पेसएक्स ने स्टारशिप के दोनों हिस्से पकड़े",
+    "sh2": "22 घंटे ऑर्बिट में, फिर पकड़ा गया",
+    "sh3": "ठीक ग्यारह साल बाद"
+   }
+  },
+  "id": {
+   "title": "Starship Penerbangan 16: SpaceX tangkap kapal dan booster",
+   "hook": "Pada 21 dan 22 Desember 2026, SpaceX menangkap booster Super Heavy lalu kapal Starship dengan menara. Apa yang terjadi dan artinya.",
+   "shorts": {
+    "sh1": "SpaceX tangkap kedua bagian Starship",
+    "sh2": "22 jam di orbit, lalu ditangkap",
+    "sh3": "Tepat sebelas tahun kemudian"
+   }
+  },
+  "ja": {
+   "title": "スターシップ第16回飛行：SpaceXが機体とブースターを捕獲",
+   "hook": "2026年12月21日と22日、SpaceXは発射タワーでスーパーヘビーとスターシップを捕獲しました。何が起き、何が変わるのか。",
+   "shorts": {
+    "sh1": "SpaceXがスターシップの両方を捕獲",
+    "sh2": "22時間周回して捕獲された宇宙船",
+    "sh3": "ちょうど11年後"
+   }
+  },
+  "ko": {
+   "title": "스타십 16차 비행: 스페이스X, 우주선과 부스터 포획",
+   "hook": "2026년 12월 21일과 22일, 스페이스X는 발사탑으로 슈퍼 헤비 부스터와 스타십 우주선을 차례로 붙잡았습니다. 무슨 일이고 무슨 의미일까요?",
+   "shorts": {
+    "sh1": "스페이스X가 스타십 둘 다 붙잡았다",
+    "sh2": "22시간 비행 후 붙잡힌 우주선",
+    "sh3": "정확히 11년 뒤"
+   }
+  },
+  "vi": {
+   "title": "Starship chuyến 16: SpaceX bắt được tàu và tên lửa đẩy",
+   "hook": "Ngày 21 và 22/12/2026, SpaceX dùng tháp bắt tên lửa Super Heavy rồi tàu Starship. Chuyện gì xảy ra và ý nghĩa ra sao.",
+   "shorts": {
+    "sh1": "SpaceX bắt cả hai nửa của Starship",
+    "sh2": "Bay 22 giờ rồi bị bắt giữa trời",
+    "sh3": "Đúng mười một năm sau"
+   }
+  },
+  "th": {
+   "title": "สตาร์ชิปเที่ยวบิน 16: สเปซเอ็กซ์จับทั้งยานและบูสเตอร์",
+   "hook": "วันที่ 21 และ 22 ธันวาคม 2026 สเปซเอ็กซ์ใช้หอจับบูสเตอร์ Super Heavy แล้วจับยานสตาร์ชิป เกิดอะไรขึ้นและหมายความว่าอะไร",
+   "shorts": {
+    "sh1": "สเปซเอ็กซ์จับสตาร์ชิปได้ทั้งสองส่วน",
+    "sh2": "ยานบิน 22 ชั่วโมงแล้วถูกจับ",
+    "sh3": "ครบ 11 ปีพอดี"
+   }
+  }
+ }
+}
