@@ -1,16 +1,16 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "days": 28,
  "channel": {
-  "viewCount": "15902",
+  "viewCount": "15921",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "92"
+  "videoCount": "96"
  },
  "videos": [
   {
    "video": "u5NeCjJtCXI",
-   "views": 1494,
+   "views": 1497,
    "estimatedMinutesWatched": 312,
    "averageViewDuration": 22,
    "averageViewPercentage": 101.9,
@@ -145,10 +145,10 @@
   },
   {
    "video": "3fcuBH7sFvY",
-   "views": 621,
+   "views": 622,
    "estimatedMinutesWatched": 67,
    "averageViewDuration": 15,
-   "averageViewPercentage": 68.32,
+   "averageViewPercentage": 68.24,
    "subscribersGained": 1,
    "likes": 13,
    "shares": 0,
@@ -205,12 +205,12 @@
   },
   {
    "video": "ykVaRB1eTlY",
-   "views": 335,
-   "estimatedMinutesWatched": 61,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 62.71,
+   "views": 364,
+   "estimatedMinutesWatched": 65,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 61.49,
    "subscribersGained": 0,
-   "likes": 3,
+   "likes": 4,
    "shares": 0,
    "title": "Why Does an F-15 Fly Next to It? #shorts",
    "privacy": "public",
@@ -247,6 +247,21 @@
    "published": "2026-12-11T00:00:28Z",
    "duration": "PT24S",
    "total_views": 276
+  },
+  {
+   "video": "aGqh2p_zYzk",
+   "views": 192,
+   "estimatedMinutesWatched": 14,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 41.9,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "A Supersonic Jet That Does Not Boom #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:25Z",
+   "duration": "PT30S",
+   "total_views": 192
   },
   {
    "video": "aIyr2vCfIHI",
@@ -295,10 +310,10 @@
   },
   {
    "video": "w8etN2PVTmk",
-   "views": 128,
-   "estimatedMinutesWatched": 12,
+   "views": 135,
+   "estimatedMinutesWatched": 13,
    "averageViewDuration": 11,
-   "averageViewPercentage": 41.02,
+   "averageViewPercentage": 42.21,
    "subscribersGained": 0,
    "likes": 2,
    "shares": 0,
@@ -307,21 +322,6 @@
    "published": "2026-12-19T14:00:30Z",
    "duration": "PT27S",
    "total_views": 133
-  },
-  {
-   "video": "aGqh2p_zYzk",
-   "views": 126,
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 39.19,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "A Supersonic Jet That Does Not Boom #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T20:00:25Z",
-   "duration": "PT30S",
-   "total_views": 192
   },
   {
    "video": "T2wLjshQMig",
@@ -351,11 +351,26 @@
    "privacy": "public",
    "published": "2026-12-15T21:00:11Z",
    "duration": "PT23S",
-   "total_views": 98
+   "total_views": 99
+  },
+  {
+   "video": "V2AJU8IPFeM",
+   "views": 93,
+   "estimatedMinutesWatched": 8,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 52.239999999999995,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Honey Pulls Water From Bacteria #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T16:00:29Z",
+   "duration": "PT25S",
+   "total_views": 95
   },
   {
    "video": "yI5DzycqybI",
-   "views": 90,
+   "views": 92,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 14,
    "averageViewPercentage": 57.70000000000001,
@@ -385,10 +400,10 @@
   },
   {
    "video": "VVjgIMlPjWo",
-   "views": 74,
+   "views": 75,
    "estimatedMinutesWatched": 2,
    "averageViewDuration": 8,
-   "averageViewPercentage": 34.36,
+   "averageViewPercentage": 32.72,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -444,6 +459,21 @@
    "total_views": 66
   },
   {
+   "video": "iJJenfuDapY",
+   "views": 58,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 28.88,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Crystallized Honey Is Not Spoiled #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T18:00:28Z",
+   "duration": "PT25S",
+   "total_views": 66
+  },
+  {
    "video": "HKBsIh9hTio",
    "views": 56,
    "estimatedMinutesWatched": 4,
@@ -472,6 +502,21 @@
    "published": "2026-12-16T01:00:01Z",
    "duration": "PT28S",
    "total_views": 56
+  },
+  {
+   "video": "hY9ht0WDb9w",
+   "views": 56,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 54.36,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "One Jar, Five Hundred Bees #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T13:00:21Z",
+   "duration": "PT26S",
+   "total_views": 59
   },
   {
    "video": "uc1dMM-OJ6o",
@@ -505,10 +550,10 @@
   },
   {
    "video": "MUmQsRylbcc",
-   "views": 46,
+   "views": 49,
    "estimatedMinutesWatched": 11,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 124.53,
+   "averageViewDuration": 34,
+   "averageViewPercentage": 126.95999999999998,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -517,6 +562,21 @@
    "published": "2026-12-19T19:00:23Z",
    "duration": "PT27S",
    "total_views": 49
+  },
+  {
+   "video": "cVETOA2_zlw",
+   "views": 46,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 37.1,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "Seventeen Years Dug, Seventeen Minutes Ridden #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T22:00:16Z",
+   "duration": "PT27S",
+   "total_views": 48
   },
   {
    "video": "F0keFryf1zo",
@@ -549,6 +609,21 @@
    "total_views": 34
   },
   {
+   "video": "wsyu-ujcxYw",
+   "views": 26,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 32.72,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "The Gage Legend Is Mostly Wrong #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T01:00:15Z",
+   "duration": "PT28S",
+   "total_views": 26
+  },
+  {
    "video": "oSbJQUe5ifs",
    "views": 18,
    "estimatedMinutesWatched": 2,
@@ -579,21 +654,6 @@
    "total_views": 17
   },
   {
-   "video": "wsyu-ujcxYw",
-   "views": 17,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 29.28,
-   "subscribersGained": 0,
-   "likes": 1,
-   "shares": 0,
-   "title": "The Gage Legend Is Mostly Wrong #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T01:00:15Z",
-   "duration": "PT28S",
-   "total_views": 26
-  },
-  {
    "video": "dKp_71Tjg6o",
    "views": 16,
    "estimatedMinutesWatched": 1,
@@ -610,10 +670,10 @@
   },
   {
    "video": "VMtvPvzwagE",
-   "views": 13,
-   "estimatedMinutesWatched": 40,
-   "averageViewDuration": 241,
-   "averageViewPercentage": 40.19,
+   "views": 15,
+   "estimatedMinutesWatched": 41,
+   "averageViewDuration": 204,
+   "averageViewPercentage": 34.09,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -621,11 +681,11 @@
    "privacy": "public",
    "published": "2026-12-11T17:00:35Z",
    "duration": "PT10M1S",
-   "total_views": 16
+   "total_views": 20
   },
   {
    "video": "JYzb9cdZnIk",
-   "views": 12,
+   "views": 13,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 22,
    "averageViewPercentage": 4.75,
@@ -715,7 +775,7 @@
   },
   {
    "video": "k7qyq3Ac7bI",
-   "views": 6,
+   "views": 7,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 14,
    "averageViewPercentage": 48.06,
@@ -726,6 +786,21 @@
    "privacy": "public",
    "published": "2026-12-18T13:00:16Z",
    "duration": "PT31S",
+   "total_views": 7
+  },
+  {
+   "video": "ZD4bkJ4PKJw",
+   "views": 6,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 56.8,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Seven Eiffel Towers of Rock Above You #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T02:00:31Z",
+   "duration": "PT25S",
    "total_views": 7
   },
   {
@@ -894,6 +969,21 @@
    "total_views": 3
   },
   {
+   "video": "iF3daIZFbok",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Rock That Squeezes Like Toothpaste #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T00:00:15Z",
+   "duration": "PT26S",
+   "total_views": 3
+  },
+  {
    "video": "weXqT7mTq8U",
    "views": 3,
    "estimatedMinutesWatched": 18,
@@ -909,6 +999,21 @@
    "total_views": 4
   },
   {
+   "video": "DjWhh2xefwI",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "6 Space Stories This Week That Sound Made Up",
+   "privacy": "public",
+   "published": "2026-12-14T16:00:21Z",
+   "duration": "PT11M37S",
+   "total_views": 2
+  },
+  {
    "video": "KCkZvoqsbM4",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -921,7 +1026,7 @@
    "privacy": "public",
    "published": "2026-12-16T18:00:36Z",
    "duration": "PT27S",
-   "total_views": 3
+   "total_views": 2
   },
   {
    "video": "WRV6w9cR4K8",
@@ -936,6 +1041,21 @@
    "privacy": "public",
    "published": "2026-12-14T13:00:31Z",
    "duration": "PT27S",
+   "total_views": 2
+  },
+  {
+   "video": "Ygd50xnJtjY",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 2.53,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "What Happens to Earth If the Moon Disappears Tonight?",
+   "privacy": "public",
+   "published": "2026-12-16T21:00:14Z",
+   "duration": "PT8M17S",
    "total_views": 2
   },
   {
@@ -1059,6 +1179,70 @@
    "total_views": 1
   },
   {
+   "video": "M62JLKHp9aU",
+   "title": "The First Stars Lived Only Millions of Years #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T18:00:12Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "1pvTy4K1h7g",
+   "title": "Did Webb Just Find the First Stars Ever Born?",
+   "privacy": "public",
+   "published": "2026-12-22T16:00:26Z",
+   "duration": "PT6M32S",
+   "total_views": 0
+  },
+  {
+   "video": "uRHtN3ZAGiE",
+   "title": "One of These Stars Would Burn You Instantly #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T15:00:11Z",
+   "duration": "PT27S",
+   "total_views": 2
+  },
+  {
+   "video": "qrYfKdfMQnw",
+   "title": "Webb May Have Found the First Stars #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:10Z",
+   "duration": "PT26S",
+   "total_views": 2
+  },
+  {
+   "video": "1hQ0UT3xs40",
+   "title": "Bennu Has Life's Ingredients but No Life #shorts",
+   "privacy": "private",
+   "published": "2026-12-22T11:18:08Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "LSN3zNBk4WY",
+   "title": "Scientists Made Tea From an Asteroid #shorts",
+   "privacy": "private",
+   "published": "2026-12-22T11:18:06Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "NEx0t2KbTPE",
+   "title": "An Asteroid Held a Piece of ATP #shorts",
+   "privacy": "private",
+   "published": "2026-12-22T11:18:03Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "0FQR0Wv1aLk",
+   "title": "What Did NASA Find in the Asteroid Bennu Sample?",
+   "privacy": "private",
+   "published": "2026-12-22T11:17:53Z",
+   "duration": "PT6M38S",
+   "total_views": 0
+  },
+  {
    "video": "6WsWK7vUfUQ",
    "title": "The Fastest Animal on Earth Is Not the Cheetah",
    "privacy": "public",
@@ -1072,7 +1256,7 @@
    "privacy": "public",
    "published": "2026-12-21T17:00:30Z",
    "duration": "PT28S",
-   "total_views": 9
+   "total_views": 5
   },
   {
    "video": "Xkv3dnsO4Ns",
@@ -1080,7 +1264,7 @@
    "privacy": "public",
    "published": "2026-12-21T15:00:13Z",
    "duration": "PT28S",
-   "total_views": 86
+   "total_views": 59
   },
   {
    "video": "QPE-Y-yw2aw",
@@ -1088,63 +1272,7 @@
    "privacy": "public",
    "published": "2026-12-21T12:00:21Z",
    "duration": "PT31S",
-   "total_views": 957
-  },
-  {
-   "video": "M62JLKHp9aU",
-   "title": "The First Stars Lived Only Millions of Years #shorts",
-   "privacy": "private",
-   "published": "2026-12-21T11:14:50Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "uRHtN3ZAGiE",
-   "title": "One of These Stars Would Burn You Instantly #shorts",
-   "privacy": "private",
-   "published": "2026-12-21T11:14:47Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "qrYfKdfMQnw",
-   "title": "Webb May Have Found the First Stars #shorts",
-   "privacy": "private",
-   "published": "2026-12-21T11:14:44Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "1pvTy4K1h7g",
-   "title": "Did Webb Just Find the First Stars Ever Born?",
-   "privacy": "private",
-   "published": "2026-12-21T11:14:16Z",
-   "duration": "PT6M32S",
-   "total_views": 0
-  },
-  {
-   "video": "ZD4bkJ4PKJw",
-   "title": "Seven Eiffel Towers of Rock Above You #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T02:00:31Z",
-   "duration": "PT25S",
-   "total_views": 7
-  },
-  {
-   "video": "iF3daIZFbok",
-   "title": "Rock That Squeezes Like Toothpaste #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T00:00:15Z",
-   "duration": "PT26S",
-   "total_views": 3
-  },
-  {
-   "video": "cVETOA2_zlw",
-   "title": "Seventeen Years Dug, Seventeen Minutes Ridden #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T22:00:16Z",
-   "duration": "PT27S",
-   "total_views": 48
+   "total_views": 962
   },
   {
    "video": "jw4uWBH0TyQ",
@@ -1155,36 +1283,12 @@
    "total_views": 0
   },
   {
-   "video": "iJJenfuDapY",
-   "title": "Crystallized Honey Is Not Spoiled #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T18:00:28Z",
-   "duration": "PT25S",
-   "total_views": 66
-  },
-  {
-   "video": "V2AJU8IPFeM",
-   "title": "Honey Pulls Water From Bacteria #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T16:00:29Z",
-   "duration": "PT25S",
-   "total_views": 95
-  },
-  {
    "video": "rfXeQW3KgAQ",
    "title": "Does Honey Really Never Spoil? 5 Myths Tested",
    "privacy": "public",
    "published": "2026-12-20T15:00:23Z",
    "duration": "PT9M1S",
    "total_views": 1
-  },
-  {
-   "video": "hY9ht0WDb9w",
-   "title": "One Jar, Five Hundred Bees #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T13:00:21Z",
-   "duration": "PT26S",
-   "total_views": 59
   },
   {
    "video": "IYjEPEemunE",
@@ -1227,14 +1331,6 @@
    "total_views": 0
   },
   {
-   "video": "Ygd50xnJtjY",
-   "title": "What Happens to Earth If the Moon Disappears Tonight?",
-   "privacy": "public",
-   "published": "2026-12-16T21:00:14Z",
-   "duration": "PT8M17S",
-   "total_views": 2
-  },
-  {
    "video": "UuANbQbX_cI",
    "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
    "privacy": "public",
@@ -1249,14 +1345,6 @@
    "published": "2026-12-15T17:00:31Z",
    "duration": "PT8M28S",
    "total_views": 0
-  },
-  {
-   "video": "DjWhh2xefwI",
-   "title": "6 Space Stories This Week That Sound Made Up",
-   "privacy": "public",
-   "published": "2026-12-14T16:00:21Z",
-   "duration": "PT11M37S",
-   "total_views": 2
   },
   {
    "video": "NwTzPIkgpR4",

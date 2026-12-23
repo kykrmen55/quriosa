@@ -1,0 +1,717 @@
+{
+ "id": "035-webb-launch-five-years",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: Webb's 5th launch anniversary is 2026-12-25. Space is our proven subject; story format, search-style title.",
+ "title": "What Almost Went Wrong With the James Webb Telescope Launch?",
+ "title_options": [
+  "What Almost Went Wrong With the James Webb Telescope Launch?",
+  "James Webb Telescope: 344 Ways the Launch Could Have Failed",
+  "How Did the James Webb Telescope Unfold in Space?"
+ ],
+ "topic": "James Webb Space Telescope launch Dec 25 2021: 344 single points of failure, deployment, five years later",
+ "category": "space",
+ "publish": {
+  "description_hook": "The James Webb Space Telescope launched on December 25, 2021 with 344 single points of failure and nobody able to repair it. Five years later, here is what had to go right and what it has found.",
+  "tags": [
+   "james webb space telescope",
+   "jwst launch",
+   "webb telescope",
+   "nasa",
+   "webb anniversary",
+   "space telescope",
+   "how webb unfolded"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Webb telescope book",
+    "q": "james webb space telescope book"
+   },
+   {
+    "label": "Telescope for beginners",
+    "q": "beginner telescope"
+   }
+  ]
+ },
+ "format": "story",
+ "style": "classic",
+ "grade": "space",
+ "outro_text": "IT ALL WORKED",
+ "next_videos": [
+  {
+   "thumb": "../029-bennu-sample-phosphorus/thumbnail.png",
+   "title": "What Did NASA Find in the Asteroid Bennu Sample?",
+   "video_id": "0FQR0Wv1aLk"
+  },
+  {
+   "thumb": "../028-first-stars-hebe/thumbnail.png",
+   "title": "Did Webb Just Find the First Stars Ever Born?",
+   "video_id": "1pvTy4K1h7g"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s04/01.jpg",
+  "headline": "344 WAYS TO FAIL",
+  "highlight": "FAIL",
+  "badge": "5 YEARS",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+  "https://science.nasa.gov/mission/webb/deployment",
+  "https://science.nasa.gov/mission/webb/",
+  "https://ntrs.nasa.gov/api/citations/20220011964/downloads/2022%2008%2015%20JWST%20Paper%20-Pre-final%20to%20RAMS-2023%20R2-jl-clean.docx.pdf"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On Christmas Day, twenty twenty-one, a telescope worth nearly ten billion dollars sat on a rocket with three hundred and forty-four ways to fail. Stay, and you will learn what had to go right, and why it still matters five years later.",
+   "queries": [
+    "James Webb Space Telescope",
+    "Webb telescope launch",
+    "Ariane 5 launch",
+    "Webb mirror"
+   ],
+   "vqueries": [
+    "rocket launch night",
+    "space telescope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Why this launch was different",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why was this launch so risky? Most spacecraft get a second chance. Astronauts repaired Hubble five times. Webb flew about one and a half million kilometres away, nearly four times as far as the Moon. Nobody can reach it. An independent review counted three hundred and forty-four single points of failure, places where one stuck part could end the whole mission.",
+   "queries": [
+    "James Webb Space Telescope",
+    "Hubble Space Telescope servicing",
+    "Webb orbit L2",
+    "Webb telescope"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Liftoff",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December twenty-fifth, twenty twenty-one, at about twelve-twenty UTC, an Ariane five rocket lifted off from French Guiana in South America. Then came the first good surprise. The launch was so precise that Webb needed less fuel for course corrections than planned. Why does fuel matter so much? Hold that thought, because the answer comes near the end.",
+   "queries": [
+    "Ariane 5 VA256",
+    "Kourou launch site",
+    "Guiana Space Centre",
+    "Webb launch"
+   ],
+   "vqueries": [
+    "rocket launch night",
+    "rocket liftoff"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Folded like origami",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why did Webb have to be folded? Its main mirror is six and a half metres across, made of eighteen gold-coated hexagons. Hubble's mirror is two point four metres. No rocket nose cone is wide enough for that, so engineers folded the mirror like origami, to unfold in space after launch.",
+   "queries": [
+    "James Webb primary mirror",
+    "Webb mirror segments",
+    "Webb mirror gold",
+    "Hubble mirror"
+   ],
+   "vqueries": [
+    "telescope mirror",
+    "gold mirror"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "The sunshield",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Next, the sunshield. It has five layers, each about as thin as a human hair, and opens to about twenty-one metres long and fourteen wide. Why build a giant umbrella? Because Webb sees faint infrared heat from the earliest galaxies, so the telescope must stay colder than minus two hundred and twenty-three degrees Celsius, or its own warmth would blind it.",
+   "queries": [
+    "Webb sunshield",
+    "James Webb sunshield deployment",
+    "Webb sunshield layers",
+    "Webb cold side"
+   ],
+   "vqueries": [
+    "space telescope",
+    "sun in space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "The two-week unfolding",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the scary part: could a machine unfold itself without human hands? NASA lists more than fifty major deployments and one hundred and seventy-eight release mechanisms, and all of them had to work. The unfolding took about two weeks. That is roughly thirteen separate releases every single day, with nobody able to fix a thing.",
+   "queries": [
+    "Webb deployment",
+    "Webb unfolding",
+    "Webb sunshield tensioning",
+    "Webb mission operations"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "space station"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Three days in",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The sunshield began opening on December twenty-eighth, three days after launch, and took several days. One NASA engineer said about eighty percent of the single points of failure were tied to deployment. Think of it like a very long row of dominoes. If one stuck, the rest would not matter. Every one had to stand up on its own, in the cold, in the dark, while teams on Earth could only watch the data and wait.",
+   "queries": [
+    "Webb sunshield",
+    "Webb deployment day",
+    "Webb sunshield test",
+    "Webb engineers"
+   ],
+   "vqueries": [
+    "space telescope",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If space engineering is your thing, subscribe. There is a new fact video every day. Now, back to the nerve-racking part.",
+   "queries": [
+    "Space"
+   ],
+   "vqueries": [
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s09",
+   "chapter": "The mirror wings",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In the second week, the folded mirror finally opened. A tripod lifted the small secondary mirror into place, and the two side wings of the main mirror swung out. Was that the end of the danger? Not yet. The mirror still had to be lined up, one hexagon at a time, to a tiny fraction of the width of a light wave. A mirror that is perfectly made but badly lined up gives only a blur.",
+   "queries": [
+    "Webb mirror wing deployment",
+    "Webb secondary mirror",
+    "Webb mirror alignment",
+    "Webb mirror segments"
+   ],
+   "vqueries": [
+    "telescope mirror",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Reaching L2",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On January twenty-fourth, twenty twenty-two, about thirty days after launch, Webb reached its destination, a point called L2. What is L2? It is a place where the pull of the Sun and Earth together lets a spacecraft keep pace with Earth. Webb circles it in a halo orbit. It is far, but it keeps the Sun and Earth on one side, behind the shield.",
+   "queries": [
+    "Webb L2 orbit",
+    "Lagrange point",
+    "Webb halo orbit",
+    "Earth and Sun"
+   ],
+   "vqueries": [
+    "earth from space",
+    "sun in space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "A common mistake",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a mistake almost everyone makes: Webb does not orbit Earth like Hubble. Hubble circles only about five hundred and fifty kilometres up. Webb is nearly three thousand times farther. That distance is the whole point, because near Earth, our planet's own heat and light would flood a telescope built to feel the faintest warmth in the universe.",
+   "queries": [
+    "Hubble Space Telescope orbit",
+    "Earth from space",
+    "Webb L2 orbit",
+    "Hubble"
+   ],
+   "vqueries": [
+    "earth from space",
+    "space telescope"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The first pictures",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The first photons were announced on February third, twenty twenty-two. Mirror alignment began, and the first full-colour images were released in July twenty twenty-two. How big was the leap? Webb's mirror is more than two and a half times wider than Hubble's, so it collects much more light. That is why it can see so much fainter, and so much farther. One careful note: a bigger mirror alone is not the whole story. Webb also looks in infrared light, which passes through dust that hides many young galaxies from Hubble's mostly visible-light view.",
+   "queries": [
+    "Webb first image",
+    "Webb deep field",
+    "Webb SMACS 0723",
+    "Webb galaxy"
+   ],
+   "vqueries": [
+    "galaxy",
+    "stars night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What it found",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Five years on, what has Webb shown us? NASA reports that an object called Hebe, in the halo of the galaxy GN-z11, existed only four hundred and forty million years after the Big Bang, and may hold some of the first stars ever formed. And a galaxy named JADES-GS-z14-zero was seen about two hundred and ninety million years after it. The universe is thirteen point eight billion years old, so Webb is looking at its infancy. Scientists still debate how such galaxies grew so fast, and that open question is exactly why Webb keeps being asked for more observing time.",
+   "queries": [
+    "JADES-GS-z14-0",
+    "Webb earliest galaxies",
+    "Webb deep field",
+    "GN-z11"
+   ],
+   "vqueries": [
+    "galaxy",
+    "nebula"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "The money question",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Was it worth it? In nineteen ninety-six, the idea was a bigger-mirror concept with an estimated cost of about five hundred million dollars. The final bill was about nine point seven billion dollars including five years of operations. That is nearly twenty times more. But look at what the extra years bought: a telescope that could not simply be rebuilt.",
+   "queries": [
+    "Webb cost",
+    "Webb telescope assembly",
+    "Webb Goddard cleanroom",
+    "Webb Northrop Grumman"
+   ],
+   "vqueries": [
+    "space telescope",
+    "rocket launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "The fuel payoff",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Back to the fuel. Webb was designed to carry fuel for ten years. Thanks to that precise launch and an early course correction, it may keep its orbit for about twenty years. So at five years old, the telescope is only a quarter of the way through its possible life. Most of what it will tell us is still ahead. My own maths: five years of twenty is twenty-five percent. For every year Webb has already worked, three more could follow. That is what a flawless Christmas Day launch bought.",
+   "queries": [
+    "Webb fuel",
+    "Webb orbit maintenance",
+    "Webb telescope",
+    "Webb anniversary"
+   ],
+   "vqueries": [
+    "space telescope",
+    "stars night sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So that is Webb: three hundred and forty-four ways to fail, a folded mirror, a sunshield, a thirty day trip, and a window into the first galaxies. It all worked. If you want to go even further, watch this one next.",
+   "queries": [
+    "James Webb Space Telescope",
+    "Webb telescope",
+    "Webb mirror",
+    "Webb deep field"
+   ],
+   "vqueries": [
+    "space telescope",
+    "galaxy"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "344 Things Could Have Killed This Telescope",
+   "text": "Three hundred and forty-four things could have killed this telescope. Each was a single point of failure, where one stuck part ends everything. It launched on Christmas Day, twenty twenty-one. It sits about one and a half million kilometres away, so nobody can fix it. And every single one had to work. This telescope had three hundred and forty-four things that could have killed it.",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Webb had 344 single points of failure and nobody could repair it.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#jameswebb",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Webb Unfolded Itself Like Origami",
+   "text": "A telescope unfolded itself like origami, nobody touching it. The mirror is six and a half metres wide, too big for any rocket, so it was folded up. Eighteen gold hexagons, and a sunshield with five layers as thin as hair. That is more than one hundred and seventy release mechanisms, all working alone. The telescope unfolded itself like origami.",
+   "source_segs": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "desc_line": "Webb's giant mirror and sunshield had to unfold on their own after launch.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#jameswebb",
+    "#engineering"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Webb Will Last Twice As Long As Planned",
+   "text": "This telescope may last twice as long as planned. It was designed for ten years of fuel. But the launch was so precise that it may keep its orbit for about twenty years. That is five years done, and three quarters still to go. A flawless launch is why this telescope may last twice as long as planned.",
+   "source_segs": [
+    "s03",
+    "s15"
+   ],
+   "music": "Dreams_Become_Real.mp3",
+   "desc_line": "A precise launch may give Webb about twenty years of fuel instead of ten.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#jameswebb",
+    "#science"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Co mohlo selhat při startu teleskopu Jamese Webba?",
+   "hook": "Webb startoval 25. 12. 2021 s 344 možnými body selhání. Pět let poté se podíváme, co všechno muselo vyjít.",
+   "shorts": {
+    "sh1": "344 věcí mohlo zničit tento teleskop",
+    "sh2": "Teleskop se sám rozložil jako origami",
+    "sh3": "Tento teleskop možná vydrží dvakrát déle"
+   }
+  },
+  "sk": {
+   "title": "Čo mohlo zlyhať pri štarte teleskopu Jamesa Webba?",
+   "hook": "Webb štartoval 25. 12. 2021 s 344 možnými bodmi zlyhania. Päť rokov po tom sa pozrieme, čo všetko muselo vyjsť.",
+   "shorts": {
+    "sh1": "344 vecí mohlo zničiť tento teleskop",
+    "sh2": "Teleskop sa sám rozložil ako origami",
+    "sh3": "Tento teleskop možno vydrží dvakrát dlhšie"
+   }
+  },
+  "pl": {
+   "title": "Co mogło pójść nie tak przy starcie teleskopu Webba?",
+   "hook": "Webb wystartował 25.12.2021 z 344 potencjalnymi punktami awarii. Pięć lat później sprawdzamy, co musiało się udać.",
+   "shorts": {
+    "sh1": "344 rzeczy mogły zniszczyć ten teleskop",
+    "sh2": "Teleskop sam rozłożył się jak origami",
+    "sh3": "Ten teleskop może działać dwa razy dłużej"
+   }
+  },
+  "de": {
+   "title": "Was hätte beim Start des James-Webb-Teleskops schiefgehen können?",
+   "hook": "Webb startete am 25.12.2021 mit 344 möglichen Ausfallpunkten. Fünf Jahre später: was alles klappen musste.",
+   "shorts": {
+    "sh1": "344 Dinge hätten dieses Teleskop zerstören können",
+    "sh2": "Dieses Teleskop faltete sich selbst wie Origami auf",
+    "sh3": "Dieses Teleskop hält vielleicht doppelt so lange"
+   }
+  },
+  "fr": {
+   "title": "Qu'est-ce qui aurait pu échouer au lancement du télescope Webb ?",
+   "hook": "Webb a décollé le 25/12/2021 avec 344 points de défaillance possibles. Cinq ans après, ce qui devait fonctionner.",
+   "shorts": {
+    "sh1": "344 choses pouvaient détruire ce télescope",
+    "sh2": "Ce télescope s'est déplié seul comme un origami",
+    "sh3": "Ce télescope pourrait durer deux fois plus longtemps"
+   }
+  },
+  "es": {
+   "title": "¿Qué pudo salir mal en el lanzamiento del telescopio James Webb?",
+   "hook": "Webb despegó el 25/12/2021 con 344 posibles puntos de fallo. Cinco años después, lo que tuvo que salir bien.",
+   "shorts": {
+    "sh1": "344 cosas pudieron destruir este telescopio",
+    "sh2": "Este telescopio se desplegó solo como un origami",
+    "sh3": "Este telescopio podría durar el doble"
+   }
+  },
+  "pt": {
+   "title": "O que podia dar errado no lançamento do telescópio James Webb?",
+   "hook": "O Webb partiu em 25/12/2021 com 344 possíveis pontos de falha. Cinco anos depois, o que precisou dar certo.",
+   "shorts": {
+    "sh1": "344 coisas podiam destruir este telescópio",
+    "sh2": "Este telescópio se abriu sozinho como origami",
+    "sh3": "Este telescópio pode durar o dobro do previsto"
+   }
+  },
+  "it": {
+   "title": "Cosa poteva andare storto al lancio del telescopio James Webb?",
+   "hook": "Webb è partito il 25/12/2021 con 344 possibili punti di guasto. Cinque anni dopo, cosa doveva andare bene.",
+   "shorts": {
+    "sh1": "344 cose potevano distruggere questo telescopio",
+    "sh2": "Questo telescopio si è aperto da solo come un origami",
+    "sh3": "Questo telescopio potrebbe durare il doppio"
+   }
+  },
+  "nl": {
+   "title": "Wat kon er misgaan bij de lancering van de James Webb-telescoop?",
+   "hook": "Webb vertrok op 25-12-2021 met 344 mogelijke faalpunten. Vijf jaar later: wat er allemaal goed moest gaan.",
+   "shorts": {
+    "sh1": "344 dingen konden deze telescoop vernietigen",
+    "sh2": "Deze telescoop vouwde zichzelf open als origami",
+    "sh3": "Deze telescoop gaat misschien twee keer zo lang mee"
+   }
+  },
+  "sv": {
+   "title": "Vad kunde gå fel vid uppskjutningen av James Webb-teleskopet?",
+   "hook": "Webb sköts upp 25 december 2021 med 344 möjliga felpunkter. Fem år senare: vad som måste gå rätt.",
+   "shorts": {
+    "sh1": "344 saker kunde ha förstört det här teleskopet",
+    "sh2": "Teleskopet vek ut sig självt som origami",
+    "sh3": "Det här teleskopet kan hålla dubbelt så länge"
+   }
+  },
+  "tr": {
+   "title": "James Webb teleskobunun fırlatılışında ne ters gidebilirdi?",
+   "hook": "Webb 25.12.2021'de 344 olası arıza noktasıyla fırlatıldı. Beş yıl sonra neyin doğru gitmesi gerektiğine bakıyoruz.",
+   "shorts": {
+    "sh1": "Bu teleskobu 344 şey yok edebilirdi",
+    "sh2": "Bu teleskop kendi kendine origami gibi açıldı",
+    "sh3": "Bu teleskop planlanandan iki kat uzun dayanabilir"
+   }
+  },
+  "ru": {
+   "title": "Что могло пойти не так при запуске телескопа Джеймса Уэбба?",
+   "hook": "Уэбб стартовал 25.12.2021 с 344 возможными точками отказа. Спустя пять лет — что должно было сработать.",
+   "shorts": {
+    "sh1": "344 вещи могли уничтожить этот телескоп",
+    "sh2": "Этот телескоп сам раскрылся, как оригами",
+    "sh3": "Этот телескоп может прослужить вдвое дольше"
+   }
+  },
+  "uk": {
+   "title": "Що могло піти не так під час запуску телескопа Джеймса Вебба?",
+   "hook": "Вебб стартував 25.12.2021 з 344 можливими точками відмови. Через п'ять років — що мало спрацювати.",
+   "shorts": {
+    "sh1": "344 речі могли знищити цей телескоп",
+    "sh2": "Цей телескоп сам розкрився, як орігамі",
+    "sh3": "Цей телескоп може прослужити вдвічі довше"
+   }
+  },
+  "ar": {
+   "title": "ما الذي كان يمكن أن يفشل في إطلاق تلسكوب جيمس ويب؟",
+   "hook": "أُطلق ويب في 25 ديسمبر 2021 مع 344 نقطة فشل محتملة. بعد خمس سنوات: ما الذي كان يجب أن ينجح.",
+   "shorts": {
+    "sh1": "344 شيئًا كان يمكن أن يدمّر هذا التلسكوب",
+    "sh2": "هذا التلسكوب فتح نفسه مثل الأوريغامي",
+    "sh3": "قد يعمل هذا التلسكوب ضعف المدة المخططة"
+   }
+  },
+  "hi": {
+   "title": "जेम्स वेब टेलीस्कोप के लॉन्च में क्या गलत हो सकता था?",
+   "hook": "वेब 25 दिसंबर 2021 को 344 संभावित विफलता बिंदुओं के साथ लॉन्च हुआ। पाँच साल बाद: क्या-क्या सही होना ज़रूरी था।",
+   "shorts": {
+    "sh1": "344 चीज़ें इस टेलीस्कोप को खत्म कर सकती थीं",
+    "sh2": "यह टेलीस्कोप ओरिगामी की तरह खुद खुल गया",
+    "sh3": "यह टेलीस्कोप दोगुना लंबा चल सकता है"
+   }
+  },
+  "id": {
+   "title": "Apa yang bisa gagal saat peluncuran teleskop James Webb?",
+   "hook": "Webb meluncur 25/12/2021 dengan 344 titik kegagalan. Lima tahun kemudian: apa saja yang harus berhasil.",
+   "shorts": {
+    "sh1": "344 hal bisa menghancurkan teleskop ini",
+    "sh2": "Teleskop ini membuka sendiri seperti origami",
+    "sh3": "Teleskop ini mungkin bertahan dua kali lebih lama"
+   }
+  },
+  "ja": {
+   "title": "ジェームズ・ウェッブ宇宙望遠鏡の打ち上げで何が失敗し得たのか?",
+   "hook": "ウェッブは2021年12月25日、344の単一故障点を抱えて打ち上げられました。5年後、何がうまくいく必要があったのかを見ます。",
+   "shorts": {
+    "sh1": "この望遠鏡を壊し得たものは344個あった",
+    "sh2": "この望遠鏡は折り紙のように自力で広がった",
+    "sh3": "この望遠鏡は予定の2倍もつかもしれない"
+   }
+  },
+  "ko": {
+   "title": "제임스 웹 망원경 발사에서 무엇이 잘못될 수 있었을까?",
+   "hook": "웹은 2021년 12월 25일 344개의 단일 고장 지점을 안고 발사됐습니다. 5년 뒤, 무엇이 성공해야 했는지 살펴봅니다.",
+   "shorts": {
+    "sh1": "이 망원경을 망칠 수 있던 것이 344가지였다",
+    "sh2": "이 망원경은 종이접기처럼 스스로 펼쳐졌다",
+    "sh3": "이 망원경은 계획보다 두 배 오래갈 수 있다"
+   }
+  },
+  "vi": {
+   "title": "Điều gì có thể hỏng khi phóng kính viễn vọng James Webb?",
+   "hook": "Webb phóng ngày 25/12/2021 với 344 điểm có thể hỏng. Năm năm sau: những gì đã phải thành công.",
+   "shorts": {
+    "sh1": "344 thứ có thể phá hỏng chiếc kính này",
+    "sh2": "Chiếc kính này tự mở ra như origami",
+    "sh3": "Chiếc kính này có thể bền gấp đôi dự kiến"
+   }
+  },
+  "th": {
+   "title": "อะไรอาจพลาดได้ตอนปล่อยกล้องเจมส์ เวบบ์?",
+   "hook": "เวบบ์ถูกปล่อยเมื่อ 25 ธ.ค. 2021 พร้อมจุดที่อาจล้มเหลว 344 จุด ห้าปีต่อมา สิ่งที่ต้องสำเร็จคืออะไร",
+   "shorts": {
+    "sh1": "มี 344 อย่างที่ทำลายกล้องนี้ได้",
+    "sh2": "กล้องนี้คลี่ตัวเองเหมือนโอริกามิ",
+    "sh3": "กล้องนี้อาจอยู่ได้นานเป็นสองเท่า"
+   }
+  }
+ }
+}
