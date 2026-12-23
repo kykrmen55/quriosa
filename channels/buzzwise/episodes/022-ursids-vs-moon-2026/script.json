@@ -1,6 +1,6 @@
 {
  "id": "022-ursids-vs-moon-2026",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Sky story of Dec 21-22, 2026: Ursid meteor shower peaks under a nearly full Moon (EarthSky, Star Walk, Fox 5, Royal Museums Greenwich)",
  "title": "Ursid Meteor Shower 2026: Can You See It Under a Full Moon?",
@@ -246,7 +246,12 @@
    "subscribe": false,
    "bad": [],
    "music": "Lightless_Dawn.mp3",
-   "bad_v": []
+   "bad_v": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "s02",
@@ -292,7 +297,10 @@
    "subscribe": false,
    "bad": [],
    "music": "Clean_Soul.mp3",
-   "bad_v": []
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s04",
@@ -315,7 +323,11 @@
    "subscribe": false,
    "bad": [],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    0,
+    3,
+    4
+   ]
   },
   {
    "id": "s05",
@@ -338,7 +350,12 @@
    "subscribe": true,
    "bad": [],
    "music": "Lightless_Dawn.mp3",
-   "bad_v": []
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -361,7 +378,10 @@
    "subscribe": false,
    "bad": [],
    "music": "Dark_Fog.mp3",
-   "bad_v": []
+   "bad_v": [
+    1,
+    5
+   ]
   },
   {
    "id": "s07",
@@ -384,7 +404,10 @@
    "subscribe": false,
    "bad": [],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    1,
+    3
+   ]
   },
   {
    "id": "s08",
@@ -405,9 +428,21 @@
     "night sky stars"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3
+   ],
    "music": "Lightless_Dawn.mp3",
-   "bad_v": []
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
   },
   {
    "id": "s09",
@@ -430,7 +465,9 @@
    "subscribe": false,
    "bad": [],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s10",
@@ -451,7 +488,10 @@
     "stars winter"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    2
+   ],
    "music": "Clean_Soul.mp3",
    "bad_v": []
   }
@@ -505,6 +545,18 @@
     "#comet",
     "#stars"
    ]
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  },
+  {
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
   }
  ]
 }

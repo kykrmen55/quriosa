@@ -1,18 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **út 22. 12. 17:00** – Winter Solstice 2026: Why Today Isn't the Earliest Sunset
-Připravených scénářů ve frontě: **1**
+Další video vyjde: **st 23. 12. 18:00** – Ursid Meteor Shower 2026: Can You See It Under a Full Moon?
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| út 15. 12. 13:00 | Short | You Won't See 150 Meteors an Hour | https://youtu.be/cLPMasarqF4 |
-| út 15. 12. 15:00 | Short | The Asteroid That Sheds Dust | https://youtu.be/ryCSomXu5L0 |
-| út 15. 12. 18:00 | Video | Why You Won't See 150 Meteors an Hour (Geminids) | https://youtu.be/_E1u0caxkHw |
-| út 15. 12. 20:00 | Short | Coast to Coast in Two Minutes | https://youtu.be/jVoFy0MFOOs |
-| út 15. 12. 22:00 | Short | Six Hundred Balloons Lifted a House | https://youtu.be/Mg9sBaSNY1s |
-| st 16. 12. 00:00 | Video | How 600 Balloons Lifted a House Into the Sky | https://youtu.be/v2aUvZKjEwY |
-| st 16. 12. 02:00 | Short | Ten Times More Balloons Than His Record | https://youtu.be/m2ciyrkIkks |
-| st 16. 12. 04:00 | Short | Nobody Can Steer a Balloon House | https://youtu.be/Y6ktMOp3hO8 |
 | st 16. 12. 14:00 | Short | Google AI Now Edits Just One Object | https://youtu.be/Gjkmi7O2wX0 |
 | st 16. 12. 16:00 | Video | Google's AI Can Now Split Any Image Into Layers | https://youtu.be/7jFAgkRM5L8 |
 | st 16. 12. 17:00 | Short | Eight K Costs Ten Times, Gives Thirty-Two | https://youtu.be/8g-_lMZlM5A |
@@ -57,3 +49,7 @@ Připravených scénářů ve frontě: **1**
 | út 22. 12. 16:00 | Short | Earth Is Closest to the Sun in Winter | https://youtu.be/hMc4U4WryyM |
 | út 22. 12. 17:00 | Video | Winter Solstice 2026: Why Today Isn't the Earliest Sunset | https://youtu.be/Hjepxk-cfwI |
 | út 22. 12. 19:00 | Short | The Sun Stands Still Today, Almost | https://youtu.be/7OnR53EWaiQ |
+| st 23. 12. 13:00 | Short | One Meteor Every Ten Minutes Tonight | https://youtu.be/2gYZZQGnjeU |
+| st 23. 12. 15:00 | Short | A Nearly Full Moon vs the Ursids | https://youtu.be/7s8M8RDnfxk |
+| st 23. 12. 18:00 | Video | Ursid Meteor Shower 2026: Can You See It Under a Full Moon? | https://youtu.be/ORrblBt7h1A |
+| st 23. 12. 20:00 | Short | The Meteor Shower Hiding in the Little Dipper | https://youtu.be/Z0k4QebY7vw |

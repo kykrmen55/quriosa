@@ -1,27 +1,27 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "days": 28,
  "channel": {
-  "viewCount": "24947",
+  "viewCount": "26737",
   "subscriberCount": "29",
   "hiddenSubscriberCount": false,
-  "videoCount": "75"
+  "videoCount": "79"
  },
  "videos": [
   {
    "video": "3Cn0es6ph-U",
-   "views": 1176,
-   "estimatedMinutesWatched": 173,
+   "views": 1280,
+   "estimatedMinutesWatched": 188,
    "averageViewDuration": 15,
-   "averageViewPercentage": 62.01,
-   "subscribersGained": 0,
-   "likes": 7,
+   "averageViewPercentage": 61.809999999999995,
+   "subscribersGained": 1,
+   "likes": 8,
    "shares": 0,
    "title": "The Engine Is on Top of This Jet #shorts",
    "privacy": "public",
    "published": "2026-12-20T01:00:23Z",
    "duration": "PT25S",
-   "total_views": 1279
+   "total_views": 1300
   },
   {
    "video": "FQCGZNl-uBU",
@@ -39,11 +39,26 @@
    "total_views": 1087
   },
   {
+   "video": "LiGeHMVI9ds",
+   "views": 1044,
+   "estimatedMinutesWatched": 142,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 51.35000000000001,
+   "subscribersGained": 0,
+   "likes": 8,
+   "shares": 0,
+   "title": "This Jet Has No Front Window #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T21:00:32Z",
+   "duration": "PT27S",
+   "total_views": 1047
+  },
+  {
    "video": "oBDJEhJ2R-8",
-   "views": 1025,
-   "estimatedMinutesWatched": 165,
+   "views": 1026,
+   "estimatedMinutesWatched": 166,
    "averageViewDuration": 15,
-   "averageViewPercentage": 54.56999999999999,
+   "averageViewPercentage": 54.559999999999995,
    "subscribersGained": 0,
    "likes": 8,
    "shares": 0,
@@ -54,41 +69,11 @@
    "total_views": 1028
   },
   {
-   "video": "tvZmNpL9S2I",
-   "views": 1018,
-   "estimatedMinutesWatched": 173,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 82.63,
-   "subscribersGained": 0,
-   "likes": 7,
-   "shares": 0,
-   "title": "The Moon Has A Two-Week Night #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T00:00:08Z",
-   "duration": "PT26S",
-   "total_views": 999
-  },
-  {
-   "video": "lDM6i5wqmZc",
-   "views": 1003,
-   "estimatedMinutesWatched": 123,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 58.24,
-   "subscribersGained": 0,
-   "likes": 11,
-   "shares": 0,
-   "title": "Three Moons Around A Newborn Giant? #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T13:00:11Z",
-   "duration": "PT26S",
-   "total_views": 1000
-  },
-  {
    "video": "HQgmJtHSalo",
-   "views": 1002,
+   "views": 1009,
    "estimatedMinutesWatched": 78,
    "averageViewDuration": 11,
-   "averageViewPercentage": 44.2,
+   "averageViewPercentage": 43.96,
    "subscribersGained": 1,
    "likes": 9,
    "shares": 0,
@@ -97,6 +82,21 @@
    "published": "2026-12-18T18:00:07Z",
    "duration": "PT26S",
    "total_views": 1005
+  },
+  {
+   "video": "14TsVV4CbZE",
+   "views": 1007,
+   "estimatedMinutesWatched": 124,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 52.68999999999999,
+   "subscribersGained": 1,
+   "likes": 17,
+   "shares": 0,
+   "title": "NASA Wants A Nuclear Reactor On The Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:25Z",
+   "duration": "PT25S",
+   "total_views": 1009
   },
   {
    "video": "YPi3DYYcGgs",
@@ -114,19 +114,64 @@
    "total_views": 1002
   },
   {
-   "video": "14TsVV4CbZE",
+   "video": "lDM6i5wqmZc",
    "views": 1000,
    "estimatedMinutesWatched": 123,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 52.83,
-   "subscribersGained": 1,
-   "likes": 17,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 58.24,
+   "subscribersGained": 0,
+   "likes": 11,
    "shares": 0,
-   "title": "NASA Wants A Nuclear Reactor On The Moon #shorts",
+   "title": "Three Moons Around A Newborn Giant? #shorts",
    "privacy": "public",
-   "published": "2026-12-18T20:00:25Z",
-   "duration": "PT25S",
-   "total_views": 1006
+   "published": "2026-12-18T13:00:11Z",
+   "duration": "PT26S",
+   "total_views": 1000
+  },
+  {
+   "video": "tvZmNpL9S2I",
+   "views": 1000,
+   "estimatedMinutesWatched": 170,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 82.63,
+   "subscribersGained": 0,
+   "likes": 7,
+   "shares": 0,
+   "title": "The Moon Has A Two-Week Night #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T00:00:08Z",
+   "duration": "PT26S",
+   "total_views": 999
+  },
+  {
+   "video": "DQPUHX6QUyo",
+   "views": 971,
+   "estimatedMinutesWatched": 86,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 52.5,
+   "subscribersGained": 1,
+   "likes": 10,
+   "shares": 0,
+   "title": "Fifteen Miles a Minute, Almost Silent #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T03:00:07Z",
+   "duration": "PT28S",
+   "total_views": 954
+  },
+  {
+   "video": "5TnnY0nj6eo",
+   "views": 963,
+   "estimatedMinutesWatched": 79,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 52.87,
+   "subscribersGained": 1,
+   "likes": 4,
+   "shares": 0,
+   "title": "A Moon Eleven Times Wider Than Ours #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T15:00:00Z",
+   "duration": "PT27S",
+   "total_views": 962
   },
   {
    "video": "EYCuyg1sdOY",
@@ -135,7 +180,7 @@
    "averageViewDuration": 17,
    "averageViewPercentage": 60.99,
    "subscribersGained": 0,
-   "likes": 15,
+   "likes": 14,
    "shares": 0,
    "title": "They Photographed the Spacecraft Itself #shorts",
    "privacy": "public",
@@ -144,19 +189,49 @@
    "total_views": 961
   },
   {
-   "video": "LiGeHMVI9ds",
-   "views": 900,
-   "estimatedMinutesWatched": 120,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 51.51,
-   "subscribersGained": 0,
+   "video": "RGF9herRLqE",
+   "views": 959,
+   "estimatedMinutesWatched": 92,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 53.33,
+   "subscribersGained": 1,
+   "likes": 10,
+   "shares": 0,
+   "title": "A Brand-New US Mammal Just Appeared #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T13:00:27Z",
+   "duration": "PT24S",
+   "total_views": 1005
+  },
+  {
+   "video": "aJnRmj1me3k",
+   "views": 912,
+   "estimatedMinutesWatched": 74,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 51.28,
+   "subscribersGained": 1,
    "likes": 8,
    "shares": 0,
-   "title": "This Jet Has No Front Window #shorts",
+   "title": "Its Name Means Tiny In Ute #shorts",
    "privacy": "public",
-   "published": "2026-12-19T21:00:32Z",
+   "published": "2026-12-20T18:00:17Z",
+   "duration": "PT21S",
+   "total_views": 999
+  },
+  {
+   "video": "AiGKCr2XjVk",
+   "views": 867,
+   "estimatedMinutesWatched": 66,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 51.86999999999999,
+   "subscribersGained": 2,
+   "likes": 13,
+   "shares": 0,
+   "title": "Stone Tools Just Got 20,000 Years Older #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T12:00:12Z",
    "duration": "PT27S",
-   "total_views": 1046
+   "total_views": 887
   },
   {
    "video": "xgkQ0vC0s8o",
@@ -165,7 +240,7 @@
    "averageViewDuration": 17,
    "averageViewPercentage": 61.17,
    "subscribersGained": 4,
-   "likes": 27,
+   "likes": 26,
    "shares": 0,
    "title": "A Jupiter-Sized Planet Just Vanished #shorts",
    "privacy": "public",
@@ -189,49 +264,19 @@
    "total_views": 853
   },
   {
-   "video": "AiGKCr2XjVk",
-   "views": 844,
-   "estimatedMinutesWatched": 63,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 51.73,
-   "subscribersGained": 2,
-   "likes": 12,
+   "video": "N8NM44ZMCDc",
+   "views": 831,
+   "estimatedMinutesWatched": 433,
+   "averageViewDuration": 52,
+   "averageViewPercentage": 248.15999999999997,
+   "subscribersGained": 0,
+   "likes": 2,
    "shares": 0,
-   "title": "Stone Tools Just Got 20,000 Years Older #shorts",
+   "title": "Only Nine Of These Shrews Found #shorts",
    "privacy": "public",
-   "published": "2026-12-19T12:00:12Z",
-   "duration": "PT27S",
-   "total_views": 887
-  },
-  {
-   "video": "5TnnY0nj6eo",
-   "views": 828,
-   "estimatedMinutesWatched": 67,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 53.38,
-   "subscribersGained": 1,
-   "likes": 4,
-   "shares": 0,
-   "title": "A Moon Eleven Times Wider Than Ours #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T15:00:00Z",
-   "duration": "PT27S",
-   "total_views": 963
-  },
-  {
-   "video": "DQPUHX6QUyo",
-   "views": 815,
-   "estimatedMinutesWatched": 60,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 41.88,
-   "subscribersGained": 1,
-   "likes": 7,
-   "shares": 0,
-   "title": "Fifteen Miles a Minute, Almost Silent #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T03:00:07Z",
-   "duration": "PT28S",
-   "total_views": 955
+   "published": "2026-12-20T16:00:01Z",
+   "duration": "PT21S",
+   "total_views": 988
   },
   {
    "video": "9wzqcs6ynWo",
@@ -250,7 +295,7 @@
   },
   {
    "video": "_fNCymY-szI",
-   "views": 742,
+   "views": 732,
    "estimatedMinutesWatched": 53,
    "averageViewDuration": 9,
    "averageViewPercentage": 39.78,
@@ -270,7 +315,7 @@
    "averageViewDuration": 15,
    "averageViewPercentage": 54.16,
    "subscribersGained": 1,
-   "likes": 10,
+   "likes": 9,
    "shares": 0,
    "title": "A Navigation Camera Took This Photo #shorts",
    "privacy": "public",
@@ -280,10 +325,10 @@
   },
   {
    "video": "snQY3oFqn4A",
-   "views": 467,
-   "estimatedMinutesWatched": 36,
+   "views": 473,
+   "estimatedMinutesWatched": 37,
    "averageViewDuration": 12,
-   "averageViewPercentage": 46.89,
+   "averageViewPercentage": 46.64,
    "subscribersGained": 1,
    "likes": 3,
    "shares": 0,
@@ -376,12 +421,7 @@
    "averageViewPercentage": 211.35000000000002,
    "subscribersGained": 0,
    "likes": 2,
-   "shares": 0,
-   "title": "The Asteroid That Sheds Dust #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T14:00:40Z",
-   "duration": "PT27S",
-   "total_views": 176
+   "shares": 0
   },
   {
    "video": "l6vPIQmUZd0",
@@ -390,7 +430,7 @@
    "averageViewDuration": 15,
    "averageViewPercentage": 66.11,
    "subscribersGained": 0,
-   "likes": 2,
+   "likes": 1,
    "shares": 0,
    "title": "What If the Moon Were Not Tilted? #shorts",
    "privacy": "public",
@@ -405,7 +445,7 @@
    "averageViewDuration": 39,
    "averageViewPercentage": 151.06,
    "subscribersGained": 0,
-   "likes": 4,
+   "likes": 3,
    "shares": 0,
    "title": "You Won't See 150 Meteors an Hour #shorts",
    "privacy": "public",
@@ -444,11 +484,26 @@
    "total_views": 117
   },
   {
+   "video": "7Jg-q4GGXxM",
+   "views": 63,
+   "estimatedMinutesWatched": 125,
+   "averageViewDuration": 107,
+   "averageViewPercentage": 20.57,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "NASA's Quiet Supersonic Jet Just Flew Fifty Times",
+   "privacy": "public",
+   "published": "2026-12-19T23:00:24Z",
+   "duration": "PT8M45S",
+   "total_views": 68
+  },
+  {
    "video": "WMkNP-5hUQg",
-   "views": 55,
+   "views": 56,
    "estimatedMinutesWatched": 43,
-   "averageViewDuration": 91,
-   "averageViewPercentage": 17.62,
+   "averageViewDuration": 88,
+   "averageViewPercentage": 16.9,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -460,7 +515,7 @@
   },
   {
    "video": "m2ciyrkIkks",
-   "views": 54,
+   "views": 55,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 10,
    "averageViewPercentage": 37.11,
@@ -472,21 +527,6 @@
    "published": "2026-12-16T01:00:23Z",
    "duration": "PT27S",
    "total_views": 55
-  },
-  {
-   "video": "7Jg-q4GGXxM",
-   "views": 50,
-   "estimatedMinutesWatched": 109,
-   "averageViewDuration": 117,
-   "averageViewPercentage": 22.39,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "NASA's Quiet Supersonic Jet Just Flew Fifty Times",
-   "privacy": "public",
-   "published": "2026-12-19T23:00:24Z",
-   "duration": "PT8M45S",
-   "total_views": 66
   },
   {
    "video": "B1gFYpyOUgA",
@@ -502,6 +542,21 @@
    "published": "2026-12-13T18:00:18Z",
    "duration": "PT9M5S",
    "total_views": 48
+  },
+  {
+   "video": "Xs3EcOF56xg",
+   "views": 32,
+   "estimatedMinutesWatched": 17,
+   "averageViewDuration": 91,
+   "averageViewPercentage": 23.08,
+   "subscribersGained": 0,
+   "likes": 3,
+   "shares": 0,
+   "title": "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
+   "privacy": "public",
+   "published": "2026-12-20T15:00:01Z",
+   "duration": "PT6M38S",
+   "total_views": 111
   },
   {
    "video": "jVoFy0MFOOs",
@@ -580,7 +635,7 @@
   },
   {
    "video": "7PR1pABCFbM",
-   "views": 11,
+   "views": 12,
    "estimatedMinutesWatched": 8,
    "averageViewDuration": 47,
    "averageViewPercentage": 8.78,
@@ -669,8 +724,23 @@
    "total_views": 8
   },
   {
+   "video": "v2aUvZKjEwY",
+   "views": 8,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 2.6,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How 600 Balloons Lifted a House Into the Sky",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:30Z",
+   "duration": "PT8M44S",
+   "total_views": 9
+  },
+  {
    "video": "PoRJVX4EYMk",
-   "views": 6,
+   "views": 7,
    "estimatedMinutesWatched": 2,
    "averageViewDuration": 32,
    "averageViewPercentage": 5.85,
@@ -699,19 +769,19 @@
    "total_views": 6
   },
   {
-   "video": "v2aUvZKjEwY",
-   "views": 6,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
+   "video": "F-2rAUvBJBQ",
+   "views": 5,
+   "estimatedMinutesWatched": 14,
+   "averageViewDuration": 280,
+   "averageViewPercentage": 50.74000000000001,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "How 600 Balloons Lifted a House Into the Sky",
+   "title": "Webb May Have Found the First Moons Beyond Our Solar System",
    "privacy": "public",
-   "published": "2026-12-15T23:00:30Z",
-   "duration": "PT8M44S",
-   "total_views": 8
+   "published": "2026-12-18T16:00:10Z",
+   "duration": "PT9M13S",
+   "total_views": 5
   },
   {
    "video": "3ViCzBGnVgY",
@@ -742,21 +812,6 @@
    "published": "2026-12-17T15:00:49Z",
    "duration": "PT28S",
    "total_views": 3
-  },
-  {
-   "video": "F-2rAUvBJBQ",
-   "views": 3,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 144,
-   "averageViewPercentage": 26.16,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Webb May Have Found the First Moons Beyond Our Solar System",
-   "privacy": "public",
-   "published": "2026-12-18T16:00:10Z",
-   "duration": "PT9M13S",
-   "total_views": 5
   },
   {
    "video": "rY-BVYSkw14",
@@ -801,6 +856,21 @@
    "privacy": "public",
    "published": "2026-12-16T13:00:38Z",
    "duration": "PT24S",
+   "total_views": 2
+  },
+  {
+   "video": "UMYfQ4Pm9s4",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 2.51,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
+   "privacy": "public",
+   "published": "2026-12-17T18:00:25Z",
+   "duration": "PT9M40S",
    "total_views": 2
   },
   {
@@ -876,21 +946,6 @@
    "privacy": "public",
    "published": "2026-12-18T22:00:33Z",
    "duration": "PT9M",
-   "total_views": 1
-  },
-  {
-   "video": "UMYfQ4Pm9s4",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 2.19,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "AI Says It Solved Math's $1 Million Mystery. Is It True?",
-   "privacy": "public",
-   "published": "2026-12-17T18:00:25Z",
-   "duration": "PT9M40S",
    "total_views": 2
   },
   {
@@ -939,12 +994,44 @@
    "total_views": 0
   },
   {
+   "video": "7OnR53EWaiQ",
+   "title": "The Sun Stands Still Today, Almost #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T18:00:05Z",
+   "duration": "PT27S",
+   "total_views": 890
+  },
+  {
+   "video": "Hjepxk-cfwI",
+   "title": "Winter Solstice 2026: Why Today Isn't the Earliest Sunset",
+   "privacy": "public",
+   "published": "2026-12-22T16:00:09Z",
+   "duration": "PT6M25S",
+   "total_views": 0
+  },
+  {
+   "video": "hMc4U4WryyM",
+   "title": "Earth Is Closest to the Sun in Winter #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T15:00:29Z",
+   "duration": "PT26S",
+   "total_views": 799
+  },
+  {
+   "video": "f5tVjCxpgp8",
+   "title": "The Shortest Day Isn't the Earliest Sunset #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:12Z",
+   "duration": "PT28S",
+   "total_views": 50
+  },
+  {
    "video": "zTcIJjSvn54",
    "title": "Tianwen-2 Just Sampled an Asteroid That May Be From the Moon",
    "privacy": "public",
    "published": "2026-12-21T18:00:22Z",
    "duration": "PT6M40S",
-   "total_views": 4
+   "total_views": 5
   },
   {
    "video": "WvDZUZT5PhI",
@@ -952,7 +1039,7 @@
    "privacy": "public",
    "published": "2026-12-21T17:00:26Z",
    "duration": "PT25S",
-   "total_views": 845
+   "total_views": 923
   },
   {
    "video": "gx8TlPXEhVo",
@@ -960,7 +1047,7 @@
    "privacy": "public",
    "published": "2026-12-21T15:00:31Z",
    "duration": "PT23S",
-   "total_views": 337
+   "total_views": 334
   },
   {
    "video": "XisZDBB7GlI",
@@ -968,39 +1055,7 @@
    "privacy": "public",
    "published": "2026-12-21T12:00:04Z",
    "duration": "PT24S",
-   "total_views": 1008
-  },
-  {
-   "video": "aJnRmj1me3k",
-   "title": "Its Name Means Tiny In Ute #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T18:00:17Z",
-   "duration": "PT21S",
-   "total_views": 998
-  },
-  {
-   "video": "N8NM44ZMCDc",
-   "title": "Only Nine Of These Shrews Found #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T16:00:01Z",
-   "duration": "PT21S",
-   "total_views": 831
-  },
-  {
-   "video": "Xs3EcOF56xg",
-   "title": "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
-   "privacy": "public",
-   "published": "2026-12-20T15:00:01Z",
-   "duration": "PT6M38S",
-   "total_views": 85
-  },
-  {
-   "video": "RGF9herRLqE",
-   "title": "A Brand-New US Mammal Just Appeared #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T13:00:27Z",
-   "duration": "PT24S",
-   "total_views": 987
+   "total_views": 1007
   },
   {
    "video": "4NhOXHyB8_Y",
