@@ -1,0 +1,579 @@
+{
+ "id": "024-voyager-1-science-data-returns",
+ "status": "ready",
+ "news": true,
+ "why": "Space story of Dec 19-22, 2026: NASA's Voyager 1 returns science data after going silent Nov 14 (NASA Science blog Dec 22; Gizmodo, MyNewsLA, Space and Sky)",
+ "title": "Voyager 1 Is Talking Again: What Went Wrong and What's Next",
+ "title_options": [
+  "Voyager 1 Is Talking Again: What Went Wrong and What's Next",
+  "Voyager 1 Went Silent for 35 Days. Here's What Happened",
+  "How NASA Fixed Voyager 1 From 16 Billion Miles Away"
+ ],
+ "topic": "NASA Voyager 1 science data returned Dec 19, 2026 after the Nov 14 data stop; flight data subsystem settings restored Dec 8; remaining clock and pointing fixes in early 2027",
+ "category": "space",
+ "publish": {
+  "description_hook": "After more than a month without science data, NASA's Voyager 1 is sending it again from 16.1 billion miles away. Here is what broke, how it was fixed, and what is still unknown.",
+  "tags": [
+   "Voyager 1",
+   "NASA Voyager",
+   "Voyager 1 update",
+   "interstellar space",
+   "space news",
+   "Deep Space Network",
+   "explained"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "mystery",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "STILL TALKING",
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "IT'S TALKING AGAIN",
+  "highlight": "AGAIN",
+  "badge": "VOYAGER 1",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+  "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+  "https://gizmodo.com/voyager-1-has-finally-started-communicating-with-nasa-again-2000851746",
+  "https://mynewsla.com/life/2026/12/22/voyager-1-resumes-sending-science-data-to-earth/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The silence",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "For thirty-five days, the farthest spacecraft ever built stopped sending usable data. Then, on December nineteenth, Voyager one's science data reached Earth again. By the end, you'll know what broke, how it was fixed, and the one question still unanswered. How do you repair a computer sixteen billion miles away?",
+   "queries": [
+    "Voyager 1",
+    "Voyager spacecraft",
+    "Deep Space Network"
+   ],
+   "vqueries": [
+    "space stars",
+    "radio antenna dish",
+    "deep space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Timeline",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the timeline, straight from NASA. On November fourteenth, Voyager one stopped sending both science and engineering data, although its radio carrier signal kept coming. On December eighth, engineering data came back after the team restored normal settings in an onboard computer called the flight data subsystem. On December seventeenth, engineers told the spacecraft to restart science. And on December nineteenth, the first science data reached Earth. So what exactly went wrong?",
+   "queries": [
+    "Voyager 1",
+    "NASA JPL",
+    "Deep Space Network antenna"
+   ],
+   "vqueries": [
+    "radio telescope dish",
+    "control room engineers",
+    "stars night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The computer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Voyager one carries three main computers. The one that failed to behave is the flight data subsystem, which collects the readings from the instruments and packages them for transmission. Think of it as the spacecraft's postal clerk. When its settings went wrong, the signal still arrived, but the letters inside were gone. The probe was alive, yet it couldn't say anything useful. Which raises the real puzzle. What changed those settings?",
+   "queries": [
+    "Voyager computer",
+    "Voyager 1 instruments",
+    "spacecraft electronics"
+   ],
+   "vqueries": [
+    "circuit board",
+    "computer chip",
+    "spacecraft"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Was it lost?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A common worry is that a silent Voyager means a dead Voyager. That's not what happened. Throughout the gap, the spacecraft's carrier signal kept arriving, which is a bare radio tone proving the probe was still there and still pointed at us. What vanished was the data riding on that tone. It's like hearing a phone ring through static but getting no words. That difference is why engineers never had to hunt for it. So how far is it, really?",
+   "queries": [
+    "Voyager 1",
+    "radio signal",
+    "Deep Space Network"
+   ],
+   "vqueries": [
+    "radio waves",
+    "radio telescope dish",
+    "static signal"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Two days",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the part that makes this repair so strange. Voyager one is just over one light-day from Earth, about sixteen point one billion miles, or twenty-five point nine billion kilometers. A command takes a full day to get there, and the answer takes another day to come back. So every question and answer takes about two days. Sunlight reaches Earth in eight minutes. A message to Voyager takes a whole day. Imagine fixing a laptop where each keystroke shows up forty-eight hours later.",
+   "queries": [
+    "Voyager 1",
+    "Solar System distance",
+    "light travel"
+   ],
+   "vqueries": [
+    "sun light rays",
+    "space stars timelapse",
+    "clock time"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "How far is far",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's make sixteen point one billion miles feel real. Earth is about ninety-three million miles from the Sun. Voyager one is roughly one hundred seventy-three times farther out than that, by my own calculation. So the light from the Sun that reaches us in eight minutes needs a full day to get there. Every picture of the Solar System you have seen is, from Voyager's view, a tiny neighborhood far behind it. What does that mean for repairs?",
+   "queries": [
+    "Solar System",
+    "Neptune",
+    "Voyager 1"
+   ],
+   "vqueries": [
+    "solar system planets",
+    "space stars",
+    "sun rays"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The open question",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the honest open question. NASA says it is still investigating what misconfigured the flight data subsystem's settings. That means the fix worked, but the cause isn't confirmed. Is it aging hardware, a stray particle in interstellar space, or something in the software? Nobody outside the team can say, and NASA hasn't said. If you like stories explained this clearly, subscribe. There is a new one every day. But what did the probe send back?",
+   "queries": [
+    "Voyager 1",
+    "interstellar space",
+    "spacecraft glitch"
+   ],
+   "vqueries": [
+    "deep space stars",
+    "cosmic particles",
+    "nebula"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "The black box",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Along with the science data, Voyager sent something rarer: full memory readouts from two of its three computers. Engineers will study both over the coming week. It's like getting the black box from an airplane that is still flying. The third computer, the computer command subsystem, will be read out later. Those readouts could show exactly what happened inside the machine on November fourteenth. Is the problem fully solved, then?",
+   "queries": [
+    "flight recorder",
+    "Voyager 1",
+    "computer memory"
+   ],
+   "vqueries": [
+    "data servers",
+    "engineers analyzing data",
+    "computer code screen"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Dark_Fog.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Not finished",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Not quite. NASA expects the clock in that third computer to be out of sync with the flight data subsystem. A timing test will be sent up to check whether the clock needs a reset. The stored sequence that controls the antenna's pointing also needs its timing corrected. Both fixes are planned for the first few weeks of the new year. Why do these small clock problems matter so much?",
+   "queries": [
+    "Voyager antenna",
+    "spacecraft clock",
+    "Voyager 1"
+   ],
+   "vqueries": [
+    "clock gears",
+    "satellite dish",
+    "space antenna"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The antenna",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Because the antenna has to point at Earth, from a distance where Earth is a faint dot. NASA says it can still point accurately enough to communicate. But fully fine-tuning its aim could take several months, because adjustments go up in groups that take several weeks each. So for now Voyager one is talking, but it isn't back to perfect. And remember, each step takes two days to confirm. Just how old is this machine?",
+   "queries": [
+    "Voyager high-gain antenna",
+    "Earth from space",
+    "Pale Blue Dot"
+   ],
+   "vqueries": [
+    "satellite dish",
+    "earth from space",
+    "stars night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Inspired.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "A very old machine",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Voyager one launched in nineteen seventy-seven, so it is about forty-nine years old. It's traveling at about thirty-eight thousand miles per hour. It entered interstellar space in twenty twelve, and its twin, Voyager two, crossed the same boundary in twenty eighteen. Both still measure the space between the stars, but Voyager one is farther out. No other human-made object has gone this far. So what's at stake each time something breaks?",
+   "queries": [
+    "Voyager launch 1977",
+    "Voyager 2",
+    "Golden Record"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "stars timelapse",
+    "vintage space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "It matters because Voyager one is the only probe taking measurements from this far out. Every day it works is data nobody can replace, since no other spacecraft will reach that distance soon. Each repair is also a lesson in keeping old machines alive across enormous gaps. The honest limit is that it has finite power, and engineers have been switching things off for years. So nobody can say how long it will last. But this week it spoke again.",
+   "queries": [
+    "Voyager 1",
+    "interstellar space",
+    "Milky Way"
+   ],
+   "vqueries": [
+    "milky way timelapse",
+    "stars night sky",
+    "deep space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Clean_Soul.mp3",
+   "bad_v": []
+  },
+  {
+   "id": "s13",
+   "chapter": "What next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what happens next? Engineers will analyze the memory readouts, run the timing test, and fix the pointing sequence in early twenty twenty-seven. If you want another space story from this week, watch the next one: SpaceX just caught a falling spaceship with a steel tower. Voyager one reminds us that space machines can last decades. That one shows how we might build many more of them. Between the two stories, you get the past and the possible future of spaceflight in one week.",
+   "queries": [
+    "Voyager 1",
+    "Deep Space Network",
+    "stars"
+   ],
+   "vqueries": [
+    "stars timelapse",
+    "radio antenna dish",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Voyager 1 Went Silent for 35 Days",
+   "text": "Voyager one went quiet on November fourteenth. Its radio signal kept coming, but the data inside it was gone. The cause was a computer's settings, and NASA is still investigating why. Engineers restored them on December eighth and science data returned on December nineteenth. Voyager one went silent for thirty-five days, and nobody yet knows why.",
+   "source_segs": [
+    "s02",
+    "s07"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Voyager 1 stopped sending data Nov 14, 2026; first science data returned Dec 19.",
+   "hashtags": [
+    "#shorts",
+    "#voyager",
+    "#nasa",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Every Voyager Command Takes Two Days",
+   "text": "If you send Voyager one a command, it takes a whole day to arrive. Then the reply takes another day to come back. That means every question and answer takes about two days. Engineers fixed a computer this way, one slow step at a time. Imagine typing on a laptop where every key shows up forty-eight hours later. Every command takes two days, and they fixed it anyway.",
+   "source_segs": [
+    "s05"
+   ],
+   "music": "Clean_Soul.mp3",
+   "desc_line": "Voyager 1 is just over one light-day away, so a command and reply take about two days.",
+   "hashtags": [
+    "#shorts",
+    "#voyager",
+    "#nasa",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Voyager 1 Is One Light-Day Away",
+   "text": "Sunlight takes eight minutes to reach Earth. A message to Voyager one takes a full day. The spacecraft is about sixteen point one billion miles away, traveling at thirty-eight thousand miles per hour. It launched in nineteen seventy-seven. It's the farthest human-made object there is. Eight minutes for the Sun, a whole day for Voyager one.",
+   "source_segs": [
+    "s05",
+    "s11"
+   ],
+   "music": "Inspired.mp3",
+   "desc_line": "Voyager 1 is ~16.1 billion miles away, just over one light-day (NASA, Dec 22, 2026).",
+   "hashtags": [
+    "#shorts",
+    "#voyager",
+    "#nasa",
+    "#space"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Voyager 1 zase mluví: co se stalo a co bude dál",
+   "hook": "Po více než měsíci bez vědeckých dat posílá Voyager 1 z 16,1 miliardy mil znovu data. Co se pokazilo, jak to opravili a co zůstává záhadou.",
+   "shorts": {
+    "sh1": "Voyager 1 mlčel 35 dní",
+    "sh2": "Každý příkaz pro Voyager trvá dva dny",
+    "sh3": "Voyager 1 je jeden světelný den daleko"
+   }
+  },
+  "sk": {
+   "title": "Voyager 1 opäť hovorí: čo sa stalo a čo bude ďalej",
+   "hook": "Po viac než mesiaci bez vedeckých dát posiela Voyager 1 zo 16,1 miliardy míľ opäť dáta. Čo sa pokazilo, ako to opravili a čo ostáva záhadou.",
+   "shorts": {
+    "sh1": "Voyager 1 mlčal 35 dní",
+    "sh2": "Každý príkaz pre Voyager trvá dva dni",
+    "sh3": "Voyager 1 je jeden svetelný deň ďaleko"
+   }
+  },
+  "pl": {
+   "title": "Voyager 1 znów mówi: co się stało i co dalej",
+   "hook": "Po ponad miesiącu bez danych naukowych Voyager 1 z 16,1 mld mil znów je przesyła. Co się zepsuło, jak naprawiono i co wciąż nie jest jasne.",
+   "shorts": {
+    "sh1": "Voyager 1 milczał 35 dni",
+    "sh2": "Każde polecenie dla Voyagera trwa dwa dni",
+    "sh3": "Voyager 1 jest o jeden dzień świetlny stąd"
+   }
+  },
+  "de": {
+   "title": "Voyager 1 spricht wieder: Was schiefging und wie es weitergeht",
+   "hook": "Nach über einem Monat ohne Messdaten sendet Voyager 1 aus 16,1 Milliarden Meilen wieder Daten. Was kaputtging, wie es repariert wurde und was offen bleibt.",
+   "shorts": {
+    "sh1": "Voyager 1 schwieg 35 Tage lang",
+    "sh2": "Jeder Befehl an Voyager dauert zwei Tage",
+    "sh3": "Voyager 1 ist einen Lichttag entfernt"
+   }
+  },
+  "fr": {
+   "title": "Voyager 1 parle de nouveau : la panne et la suite",
+   "hook": "Après plus d'un mois sans données scientifiques, Voyager 1 en renvoie depuis 26 milliards de km. Ce qui a lâché, la réparation et ce qu'on ignore encore.",
+   "shorts": {
+    "sh1": "Voyager 1 est resté muet 35 jours",
+    "sh2": "Chaque ordre à Voyager prend deux jours",
+    "sh3": "Voyager 1 est à un jour-lumière"
+   }
+  },
+  "es": {
+   "title": "Voyager 1 vuelve a hablar: qué falló y qué sigue",
+   "hook": "Tras más de un mes sin datos científicos, Voyager 1 vuelve a enviarlos desde 16.100 millones de millas. Qué falló, cómo se arregló y qué sigue sin respuesta.",
+   "shorts": {
+    "sh1": "Voyager 1 estuvo mudo 35 días",
+    "sh2": "Cada orden a Voyager tarda dos días",
+    "sh3": "Voyager 1 está a un día luz"
+   }
+  },
+  "pt": {
+   "title": "Voyager 1 voltou a falar: o que falhou e o que vem",
+   "hook": "Após mais de um mês sem dados científicos, a Voyager 1 voltou a enviá-los de 16,1 bilhões de milhas. O que falhou, como foi consertado e o que segue sem resposta.",
+   "shorts": {
+    "sh1": "Voyager 1 ficou muda por 35 dias",
+    "sh2": "Cada comando à Voyager leva dois dias",
+    "sh3": "Voyager 1 está a um dia-luz"
+   }
+  },
+  "it": {
+   "title": "Voyager 1 parla di nuovo: cosa è successo e cosa segue",
+   "hook": "Dopo oltre un mese senza dati scientifici, Voyager 1 li invia di nuovo da 16,1 miliardi di miglia. Cosa si è rotto, come è stato riparato e cosa resta ignoto.",
+   "shorts": {
+    "sh1": "Voyager 1 è rimasta muta 35 giorni",
+    "sh2": "Ogni comando a Voyager richiede due giorni",
+    "sh3": "Voyager 1 dista un giorno luce"
+   }
+  },
+  "nl": {
+   "title": "Voyager 1 praat weer: wat misging en wat nu",
+   "hook": "Na ruim een maand zonder wetenschappelijke data stuurt Voyager 1 weer gegevens vanaf 16,1 miljard mijl. Wat er misging, hoe het is opgelost en wat onbekend blijft.",
+   "shorts": {
+    "sh1": "Voyager 1 zweeg 35 dagen",
+    "sh2": "Elk commando aan Voyager duurt twee dagen",
+    "sh3": "Voyager 1 is één lichtdag ver"
+   }
+  },
+  "sv": {
+   "title": "Voyager 1 pratar igen: vad gick fel och vad händer nu",
+   "hook": "Efter drygt en månad utan vetenskapliga data skickar Voyager 1 data igen från 16,1 miljarder miles. Vad som gick sönder, hur det lagades och vad som är oklart.",
+   "shorts": {
+    "sh1": "Voyager 1 var tyst i 35 dagar",
+    "sh2": "Varje kommando till Voyager tar två dagar",
+    "sh3": "Voyager 1 är en ljusdag bort"
+   }
+  },
+  "tr": {
+   "title": "Voyager 1 yeniden konuşuyor: ne bozuldu, sırada ne var",
+   "hook": "Bir aydan uzun süre bilimsel veri göndermeyen Voyager 1, 16,1 milyar mil öteden yine veri yolluyor. Ne bozuldu, nasıl onarıldı, neler belirsiz?",
+   "shorts": {
+    "sh1": "Voyager 1 35 gün sessiz kaldı",
+    "sh2": "Voyager'a her komut iki gün sürüyor",
+    "sh3": "Voyager 1 bir ışık günü uzakta"
+   }
+  },
+  "ru": {
+   "title": "Voyager 1 снова выходит на связь: что сломалось и что дальше",
+   "hook": "После месяца без научных данных Voyager 1 снова шлёт их с расстояния 16,1 млрд миль. Что сломалось, как починили и что пока неизвестно.",
+   "shorts": {
+    "sh1": "Voyager 1 молчал 35 дней",
+    "sh2": "Любая команда для Voyager идёт два дня",
+    "sh3": "Voyager 1 — в одном световом дне от нас"
+   }
+  },
+  "uk": {
+   "title": "Voyager 1 знову на зв'язку: що зламалось і що далі",
+   "hook": "Після місяця без наукових даних Voyager 1 знову надсилає їх з відстані 16,1 млрд миль. Що зламалось, як полагодили і що досі невідомо.",
+   "shorts": {
+    "sh1": "Voyager 1 мовчав 35 днів",
+    "sh2": "Кожна команда для Voyager іде два дні",
+    "sh3": "Voyager 1 — за один світловий день"
+   }
+  },
+  "ar": {
+   "title": "فوياجر 1 تتحدث من جديد: ما الذي تعطّل وما التالي",
+   "hook": "بعد أكثر من شهر بلا بيانات علمية، عادت فوياجر 1 لإرسالها من مسافة 16.1 مليار ميل. ما الذي تعطّل وكيف أُصلح وما الذي ما زال مجهولًا.",
+   "shorts": {
+    "sh1": "فوياجر 1 صمتت 35 يومًا",
+    "sh2": "كل أمر إلى فوياجر يستغرق يومين",
+    "sh3": "فوياجر 1 على بعد يوم ضوئي"
+   }
+  },
+  "hi": {
+   "title": "वॉयेजर 1 फिर बोल रहा है: क्या बिगड़ा और आगे क्या",
+   "hook": "एक महीने से ज़्यादा बिना वैज्ञानिक डेटा के बाद वॉयेजर 1 फिर 16.1 अरब मील दूर से डेटा भेज रहा है। क्या बिगड़ा, कैसे ठीक हुआ और क्या अब भी अज्ञात है।",
+   "shorts": {
+    "sh1": "वॉयेजर 1 35 दिन चुप रहा",
+    "sh2": "वॉयेजर को हर कमांड में दो दिन लगते हैं",
+    "sh3": "वॉयेजर 1 एक प्रकाश-दिन दूर है"
+   }
+  },
+  "id": {
+   "title": "Voyager 1 bicara lagi: apa yang rusak dan apa selanjutnya",
+   "hook": "Setelah lebih dari sebulan tanpa data sains, Voyager 1 kembali mengirimkannya dari jarak 16,1 miliar mil. Apa yang rusak, cara perbaikannya, dan yang masih misteri.",
+   "shorts": {
+    "sh1": "Voyager 1 diam selama 35 hari",
+    "sh2": "Setiap perintah ke Voyager butuh dua hari",
+    "sh3": "Voyager 1 berjarak satu hari cahaya"
+   }
+  },
+  "ja": {
+   "title": "ボイジャー1号が再び通信：何が壊れ、次は何か",
+   "hook": "1か月以上科学データが途絶えた後、ボイジャー1号が161億マイルの彼方から再びデータを送り始めました。何が起き、どう直したのか。",
+   "shorts": {
+    "sh1": "ボイジャー1号は35日間沈黙した",
+    "sh2": "ボイジャーへの命令は往復2日",
+    "sh3": "ボイジャー1号は1光日の距離"
+   }
+  },
+  "ko": {
+   "title": "보이저 1호가 다시 말한다: 무엇이 고장 났고 다음은?",
+   "hook": "한 달 넘게 과학 데이터가 끊겼던 보이저 1호가 161억 마일 밖에서 다시 데이터를 보내고 있습니다. 무엇이 문제였고 어떻게 고쳤을까요?",
+   "shorts": {
+    "sh1": "보이저 1호는 35일간 침묵했다",
+    "sh2": "보이저 명령은 왕복 이틀 걸린다",
+    "sh3": "보이저 1호는 1광일 거리에 있다"
+   }
+  },
+  "vi": {
+   "title": "Voyager 1 lại lên tiếng: hỏng gì và tiếp theo là gì",
+   "hook": "Sau hơn một tháng không có dữ liệu khoa học, Voyager 1 lại gửi dữ liệu từ cách xa 16,1 tỷ dặm. Hỏng gì, sửa ra sao và điều gì còn bí ẩn.",
+   "shorts": {
+    "sh1": "Voyager 1 im lặng 35 ngày",
+    "sh2": "Mỗi lệnh gửi Voyager mất hai ngày",
+    "sh3": "Voyager 1 cách ta một ngày ánh sáng"
+   }
+  },
+  "th": {
+   "title": "ยานวอยเอเจอร์ 1 กลับมาพูดอีกครั้ง: อะไรพัง และต่อไปคืออะไร",
+   "hook": "หลังเงียบข้อมูลวิทยาศาสตร์นานกว่าหนึ่งเดือน วอยเอเจอร์ 1 ส่งข้อมูลกลับมาจากระยะ 16.1 พันล้านไมล์ อะไรพัง ซ่อมอย่างไร และอะไรยังเป็นปริศนา",
+   "shorts": {
+    "sh1": "วอยเอเจอร์ 1 เงียบไป 35 วัน",
+    "sh2": "ทุกคำสั่งถึงวอยเอเจอร์ใช้เวลาสองวัน",
+    "sh3": "วอยเอเจอร์ 1 อยู่ห่างหนึ่งวันแสง"
+   }
+  }
+ }
+}
