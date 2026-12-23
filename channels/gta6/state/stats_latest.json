@@ -1,11 +1,11 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "days": 28,
  "channel": {
-  "viewCount": "15473",
+  "viewCount": "15627",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "50"
+  "videoCount": "54"
  },
  "videos": [
   {
@@ -55,7 +55,7 @@
   },
   {
    "video": "Wcso95lXZPA",
-   "views": 1022,
+   "views": 1021,
    "estimatedMinutesWatched": 168,
    "averageViewDuration": 16,
    "averageViewPercentage": 59.48,
@@ -100,7 +100,7 @@
   },
   {
    "video": "syUNfQcFxH8",
-   "views": 766,
+   "views": 762,
    "estimatedMinutesWatched": 152,
    "averageViewDuration": 18,
    "averageViewPercentage": 70.04,
@@ -111,7 +111,22 @@
    "privacy": "public",
    "published": "2026-12-18T20:00:15Z",
    "duration": "PT27S",
-   "total_views": 766
+   "total_views": 767
+  },
+  {
+   "video": "1PCD-Z7pkPE",
+   "views": 754,
+   "estimatedMinutesWatched": 87,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 49.29,
+   "subscribersGained": 1,
+   "likes": 12,
+   "shares": 0,
+   "title": "One GTA 6 Door Calls the Police #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T01:00:17Z",
+   "duration": "PT26S",
+   "total_views": 779
   },
   {
    "video": "MGWm8gMBbwY",
@@ -127,6 +142,21 @@
    "published": "2026-12-17T23:00:38Z",
    "duration": "PT27S",
    "total_views": 715
+  },
+  {
+   "video": "Y1IVKx3ATFo",
+   "views": 667,
+   "estimatedMinutesWatched": 53,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 49.27,
+   "subscribersGained": 0,
+   "likes": 6,
+   "shares": 0,
+   "title": "Never Pay to Flip Your GTA 6 Car #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T03:00:32Z",
+   "duration": "PT20S",
+   "total_views": 704
   },
   {
    "video": "YVV-lAEhZLQ",
@@ -160,10 +190,10 @@
   },
   {
    "video": "qAuLdfimgXw",
-   "views": 608,
-   "estimatedMinutesWatched": 124,
+   "views": 614,
+   "estimatedMinutesWatched": 126,
    "averageViewDuration": 20,
-   "averageViewPercentage": 72.47,
+   "averageViewPercentage": 72.58,
    "subscribersGained": 0,
    "likes": 11,
    "shares": 0,
@@ -189,21 +219,6 @@
    "total_views": 550
   },
   {
-   "video": "Y1IVKx3ATFo",
-   "views": 544,
-   "estimatedMinutesWatched": 42,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 48.65,
-   "subscribersGained": 0,
-   "likes": 7,
-   "shares": 0,
-   "title": "Never Pay to Flip Your GTA 6 Car #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T03:00:32Z",
-   "duration": "PT20S",
-   "total_views": 706
-  },
-  {
    "video": "RnW_o4nnlEA",
    "views": 447,
    "estimatedMinutesWatched": 43,
@@ -219,26 +234,11 @@
    "total_views": 447
   },
   {
-   "video": "1PCD-Z7pkPE",
-   "views": 323,
-   "estimatedMinutesWatched": 34,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 52.05,
-   "subscribersGained": 1,
-   "likes": 7,
-   "shares": 0,
-   "title": "One GTA 6 Door Calls the Police #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T01:00:17Z",
-   "duration": "PT26S",
-   "total_views": 780
-  },
-  {
    "video": "QnffNzhla5I",
-   "views": 317,
-   "estimatedMinutesWatched": 43,
+   "views": 334,
+   "estimatedMinutesWatched": 46,
    "averageViewDuration": 12,
-   "averageViewPercentage": 45.62,
+   "averageViewPercentage": 45.67,
    "subscribersGained": 0,
    "likes": 5,
    "shares": 0,
@@ -256,21 +256,16 @@
    "averageViewPercentage": 64.96,
    "subscribersGained": 0,
    "likes": 3,
-   "shares": 0,
-   "title": "Why Red Stars Are A Trap #shorts",
-   "privacy": "public",
-   "published": "2026-12-15T14:00:07Z",
-   "duration": "PT20S",
-   "total_views": 306
+   "shares": 0
   },
   {
    "video": "8JCv8PkfSUM",
-   "views": 277,
-   "estimatedMinutesWatched": 24,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 42.25,
+   "views": 298,
+   "estimatedMinutesWatched": 26,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 41.02,
    "subscribersGained": 0,
-   "likes": 1,
+   "likes": 2,
    "shares": 0,
    "title": "The Fastest Car Has Two Versions #shorts",
    "privacy": "public",
@@ -325,10 +320,10 @@
   },
   {
    "video": "DnGECJNvnpg",
-   "views": 206,
+   "views": 214,
    "estimatedMinutesWatched": 45,
    "averageViewDuration": 27,
-   "averageViewPercentage": 106.06,
+   "averageViewPercentage": 105.30999999999999,
    "subscribersGained": 0,
    "likes": 2,
    "shares": 0,
@@ -352,6 +347,21 @@
    "published": "2026-12-16T18:00:07Z",
    "duration": "PT25S",
    "total_views": 187
+  },
+  {
+   "video": "CZ_jMFEX1Ys",
+   "views": 178,
+   "estimatedMinutesWatched": 15,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 42.52,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 2,
+   "title": "Fastest Bike? It Depends #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T19:00:01Z",
+   "duration": "PT28S",
+   "total_views": 180
   },
   {
    "video": "DcGw3ck_dVk",
@@ -384,21 +394,6 @@
    "total_views": 163
   },
   {
-   "video": "CZ_jMFEX1Ys",
-   "views": 152,
-   "estimatedMinutesWatched": 12,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 39.31,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 2,
-   "title": "Fastest Bike? It Depends #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T19:00:01Z",
-   "duration": "PT28S",
-   "total_views": 180
-  },
-  {
    "video": "lW6wAoGdYCc",
    "views": 133,
    "estimatedMinutesWatched": 9,
@@ -415,10 +410,10 @@
   },
   {
    "video": "Ka-AoZvZSIA",
-   "views": 64,
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 67.93,
+   "views": 75,
+   "estimatedMinutesWatched": 8,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 64.05,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -426,7 +421,7 @@
    "privacy": "public",
    "published": "2026-12-19T12:00:12Z",
    "duration": "PT24S",
-   "total_views": 75
+   "total_views": 76
   },
   {
    "video": "QEhuFZ3HlTQ",
@@ -442,6 +437,21 @@
    "published": "2026-12-17T20:00:28Z",
    "duration": "PT26S",
    "total_views": 49
+  },
+  {
+   "video": "_7fsbDbf5DA",
+   "views": 34,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 39.11,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Has A Hidden Easy Mode #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T13:00:27Z",
+   "duration": "PT28S",
+   "total_views": 42
   },
   {
    "video": "KoLiS3LQlU4",
@@ -475,10 +485,10 @@
   },
   {
    "video": "VUVrCkYHX7o",
-   "views": 18,
-   "estimatedMinutesWatched": 53,
-   "averageViewDuration": 201,
-   "averageViewPercentage": 38.89,
+   "views": 19,
+   "estimatedMinutesWatched": 61,
+   "averageViewDuration": 215,
+   "averageViewPercentage": 41.54,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 0,
@@ -561,7 +571,7 @@
    "privacy": "public",
    "published": "2026-12-16T15:00:17Z",
    "duration": "PT8M56S",
-   "total_views": 10
+   "total_views": 11
   },
   {
    "video": "oSvIwGoGn7c",
@@ -594,6 +604,21 @@
    "total_views": 6
   },
   {
+   "video": "rN3l1ki35Yk",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Has No Easy Mode… Except These 2 Settings",
+   "privacy": "public",
+   "published": "2026-12-20T15:00:14Z",
+   "duration": "PT8M44S",
+   "total_views": 3
+  },
+  {
    "video": "MJu3RVqQxJk",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -622,6 +647,36 @@
    "published": "2026-12-18T16:00:03Z",
    "duration": "PT8M44S",
    "total_views": 2
+  },
+  {
+   "video": "d7u41ltzu50",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 2.05,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "9 GTA 6 Hidden Mechanics: Myth or Fact?",
+   "privacy": "public",
+   "published": "2026-12-19T23:00:38Z",
+   "duration": "PT8M44S",
+   "total_views": 4
+  },
+  {
+   "video": "8b5E1_BLyUg",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 22.68,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Hides Two Secret Radio Stations #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T15:00:30Z",
+   "duration": "PT25S",
+   "total_views": 40
   },
   {
    "video": "G673gWGBVK0",
@@ -684,6 +739,21 @@
    "total_views": 1
   },
   {
+   "video": "Q0yAlmZZb2Y",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Flip Overturned Cars In GTA 6 #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T17:00:17Z",
+   "duration": "PT24S",
+   "total_views": 10
+  },
+  {
    "video": "vbZl0tqvL5I",
    "views": 0,
    "estimatedMinutesWatched": 0,
@@ -699,6 +769,70 @@
    "total_views": 0
   },
   {
+   "video": "i8PBtsx1jaQ",
+   "title": "GTA 6 Garage Limit Can Block You #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T18:00:37Z",
+   "duration": "PT25S",
+   "total_views": 36
+  },
+  {
+   "video": "S-p5GDBg1pU",
+   "title": "A Stolen Car in GTA 6 Isn't Yours Yet. Here's How to Keep It",
+   "privacy": "public",
+   "published": "2026-12-22T16:00:32Z",
+   "duration": "PT8M17S",
+   "total_views": 0
+  },
+  {
+   "video": "wh6fUOGUdmk",
+   "title": "This GTA 6 App Scans Cars First #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T15:00:22Z",
+   "duration": "PT23S",
+   "total_views": 12
+  },
+  {
+   "video": "2OXeiM2qoUg",
+   "title": "Stealing A Car Does Not Mean You Keep It #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:12Z",
+   "duration": "PT22S",
+   "total_views": 46
+  },
+  {
+   "video": "xo8K4FgrMk0",
+   "title": "GTA 6 Has Three Fitness Stats, Not One #shorts",
+   "privacy": "private",
+   "published": "2026-12-22T11:11:24Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "JFHf8uUq1ig",
+   "title": "Quit A GTA 6 Workout, Lose The Gains #shorts",
+   "privacy": "private",
+   "published": "2026-12-22T11:11:21Z",
+   "duration": "PT23S",
+   "total_views": 0
+  },
+  {
+   "video": "rubdlt9bxAc",
+   "title": "Jason Starts GTA 6 With One Strong Stat #shorts",
+   "privacy": "private",
+   "published": "2026-12-22T11:11:17Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "DyY-jOI_7Eg",
+   "title": "GTA 6 Fitness Explained: Strength, Cardio and Focus",
+   "privacy": "private",
+   "published": "2026-12-22T11:11:08Z",
+   "duration": "PT7M8S",
+   "total_views": 0
+  },
+  {
    "video": "vJNw6fLU29o",
    "title": "8 GTA 6 Tricks Most Players Still Miss",
    "privacy": "public",
@@ -707,84 +841,12 @@
    "total_views": 0
   },
   {
-   "video": "Q0yAlmZZb2Y",
-   "title": "Flip Overturned Cars In GTA 6 #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T17:00:17Z",
-   "duration": "PT24S",
-   "total_views": 8
-  },
-  {
-   "video": "8b5E1_BLyUg",
-   "title": "GTA 6 Hides Two Secret Radio Stations #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T15:00:30Z",
-   "duration": "PT25S",
-   "total_views": 30
-  },
-  {
    "video": "8rJRMqOmLiU",
    "title": "Hold This Button During A GTA 6 Robbery #shorts",
    "privacy": "public",
    "published": "2026-12-21T12:00:28Z",
    "duration": "PT24S",
-   "total_views": 301
-  },
-  {
-   "video": "i8PBtsx1jaQ",
-   "title": "GTA 6 Garage Limit Can Block You #shorts",
-   "privacy": "private",
-   "published": "2026-12-21T11:31:25Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "wh6fUOGUdmk",
-   "title": "This GTA 6 App Scans Cars First #shorts",
-   "privacy": "private",
-   "published": "2026-12-21T11:31:21Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "2OXeiM2qoUg",
-   "title": "Stealing A Car Does Not Mean You Keep It #shorts",
-   "privacy": "private",
-   "published": "2026-12-21T11:31:18Z",
-   "duration": "PT22S",
-   "total_views": 0
-  },
-  {
-   "video": "S-p5GDBg1pU",
-   "title": "A Stolen Car in GTA 6 Isn't Yours Yet. Here's How to Keep It",
-   "privacy": "private",
-   "published": "2026-12-21T11:31:00Z",
-   "duration": "PT8M17S",
-   "total_views": 0
-  },
-  {
-   "video": "rN3l1ki35Yk",
-   "title": "GTA 6 Has No Easy Mode… Except These 2 Settings",
-   "privacy": "public",
-   "published": "2026-12-20T15:00:14Z",
-   "duration": "PT8M44S",
-   "total_views": 3
-  },
-  {
-   "video": "_7fsbDbf5DA",
-   "title": "GTA 6 Has A Hidden Easy Mode #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T13:00:27Z",
-   "duration": "PT28S",
-   "total_views": 40
-  },
-  {
-   "video": "d7u41ltzu50",
-   "title": "9 GTA 6 Hidden Mechanics: Myth or Fact?",
-   "privacy": "public",
-   "published": "2026-12-19T23:00:38Z",
-   "duration": "PT8M44S",
-   "total_views": 3
+   "total_views": 314
   },
   {
    "video": "FPH8lvdyB-o",
