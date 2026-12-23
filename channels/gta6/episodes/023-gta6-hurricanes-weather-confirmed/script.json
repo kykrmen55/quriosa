@@ -1,0 +1,485 @@
+{
+ "news": false,
+ "next_videos": [
+  {
+   "thumb": "../003-gta6-wanted-system-explained/thumbnail.png",
+   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
+   "video_id": "K1s7NJhE5AU"
+  },
+  {
+   "thumb": "../004-leonida-vs-real-florida/thumbnail.png",
+   "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
+   "video_id": "SxmdEt6LoDQ"
+  }
+ ],
+ "grade": "neutral",
+ "why": "Dec 2026: players ask how GTA 6 hurricanes and weather work; own value = confirmed/unknown split, real-season link, driving/boat test plan",
+ "title": "GTA 6 Hurricanes and Weather: What Rockstar Actually Confirmed",
+ "title_options": [
+  "GTA 6 Hurricanes and Weather: What Rockstar Actually Confirmed",
+  "How GTA 6 Weather Works: Hurricanes, Wind and Rain",
+  "GTA 6 Hurricanes: What We Know and What We Don't"
+ ],
+ "topic": "GTA 6 weather: tropical storms and seasonal hurricanes (Game Informer cover story Sept 29), localized persistent weather, puddles, wind, boats, aircraft, pedestrians, real hurricane scale, unknowns, self-test plan",
+ "category": "map",
+ "publish": {
+  "description_hook": "Rockstar confirmed tropical storms and hurricanes in GTA 6. Here is what is confirmed about weather, what is still unknown, and how to test it yourself.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 hurricanes",
+   "GTA 6 weather",
+   "GTA 6 storms",
+   "GTA 6 rain",
+   "Leonida",
+   "Florida hurricane season",
+   "Rockstar Games",
+   "GTA 6 guide"
+  ],
+  "playlist": "Leonida vs Real Life",
+  "affiliate": []
+ },
+ "format": "how-it-works",
+ "style": "clean",
+ "outro_text": "ALWAYS CHECK THE SKY",
+ "thumbnail": {
+  "image": "",
+  "headline": "HURRICANES: WHAT'S REAL",
+  "highlight": "WHAT'S REAL",
+  "badge": "GTA 6",
+  "side": "left"
+ },
+ "sources": [
+  "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-features-tropical-storms-and-hurricanes",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-weather-is-completely-re-engineered-from-red-dead-redemption-2-and-it-has-hurricanes-rainbows-proper-cloud-formations-and-more/",
+  "https://www.dexerto.com/gta/gta-6s-weather-system-revealed-with-hurricanes-tropical-storms-dynamic-wind-3413591/",
+  "https://www.dexerto.com/gta/storm-chaser-praises-gta-6s-realistic-hurricanes-after-finally-experiencing-advanced-weather-3431680/",
+  "https://www.nhc.noaa.gov/climo/"
+ ],
+ "id": "023-gta6-hurricanes-weather-confirmed",
+ "status": "ready",
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How do hurricanes work in GTA six? Rockstar confirmed tropical storms and seasonal hurricanes in Leonida. By the end you will know what is confirmed, what is still unknown, and how to test the weather yourself. Is it more than a visual effect?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "What is confirmed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with the firm part. In its Game Informer cover story, reported September twenty ninth, Rockstar described tropical storms and seasonal hurricanes for Leonida, with heavy clouds, strong wind and a lot of rain. Most details here come from coverage of that story. What else did Rockstar say?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Real Florida season",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why hurricanes? Because the map is modeled on Florida, and in real life the Atlantic hurricane season runs from June first to November thirtieth. Our own connection: GTA six launched on November nineteenth, eleven days before that real season ends. That is a coincidence, not a confirmed design choice. So how does the weather behave?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Step one: it is local",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step one. Rockstar calls the weather localized and persistent. Coverage describes standing in sunshine while watching a storm in the distance. So weather is not one switch for the whole map. Is that only a nice view? Possibly more, because it means where you drive may decide what you meet.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Step two: puddles stay",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step two. Rain leaves a mark. Reports say puddles linger on the road after a storm passes, so the world does not reset the second the clouds clear. Our takeaway: a storm is something you can see the aftermath of, which makes the world feel like it has a past. What moves next? Not just the puddles, because the next detail is wind.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Step three: wind",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step three, wind. Coverage says wind moves trees, clouds and waves, and one report adds characters' hair. Other coverage mentions offshore breezes after sunset and wind reacting to buildings. These details come from secondary reports of the cover story, so treat them as reported. What does wind do to water?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Step four: boats",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step four, boats. Reports say islands and buildings shelter some stretches of water. So a boat can skim across calm water in one place and get rocked in open water in another. If you are subscribed already, thank you, and if not, subscribe for a new GTA six video every day. What about the sky?",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Step five: aircraft",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step five, the sky. Coverage says storms buffet planes and helicopters, and aircraft can take light damage if they stay in severe conditions. The word is light, and it is reported rather than measured. So a quick flight in a storm should not be a death sentence. But is it smart? Probably not, because severe conditions are exactly where the damage is reported.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Step six: people",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Step six, people. Pedestrians seek cover as the weather worsens. One outlet adds that some might lose their balance while hurrying for shelter, but we found that in only one place, so call it unconfirmed. The simple version is that the city reacts to the weather, not only you.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Real storm scale",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What counts as a hurricane in real life? According to the National Hurricane Center, a tropical storm has sustained winds of thirty nine to seventy three miles per hour. A hurricane starts at seventy four miles per hour, about one hundred nineteen kilometers per hour. Rockstar has not said the game uses those numbers, so treat this as real-world context only. Does it?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Unknown one: how often",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the honest gaps. Unknown number one: how often big storms happen. Coverage says the frequency of the larger, more violent storms is still unknown. We do not know if a hurricane is a rare event, a seasonal cycle, or tied to missions. Anyone giving you a schedule is guessing.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Unknown two: driving",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Unknown number two: driving. Does rain change traction or braking? Sources say it is unclear whether weather changes vehicle handling. Many players assume it does, but an assumption is not a confirmation. Stay with us, because we will show you how to test it yourself. What else is missing?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Unknown three: damage",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Unknown number three: damage and story. Whether storms can permanently change the world, flood streets or wreck buildings is not confirmed. Some sites speculate a hurricane could ground flights or become a story set piece. That is speculation. One report even says weather has no bearing on the story beyond the effect itself.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "One storm chaser",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What do real storm experts think? One outlet, Dexerto, reported that a storm chaser praised the game's hurricanes after experiencing them. That is one person's opinion, not proof of accuracy, and we are not naming anyone. Still, it hints that the storms look convincing. Can you check it yourself?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Test it yourself",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Yes. Our own three-step test. One, pick a straight road and a car, and note how far it takes to stop in dry weather. Two, repeat in heavy rain. Three, compare, and do the same in a calm bay and open water with a boat. Write down what you see, with the car, the road and the weather. Would your result match the guides?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "What it means for you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean in practice? Since weather is local and reportedly affects boats and aircraft, glance at the sky before a long boat or flight trip. It costs nothing and might save a lost vehicle. And since persistent puddles are reported, rain is worth noticing, not ignoring. If you find a clear difference, you have just learned something most guides still list as unknown.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s17",
+   "chapter": "Final answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So, the honest answer. Rockstar confirmed tropical storms and hurricanes, local and persistent weather, and wind that touches water and aircraft. How often they happen and how they change driving are still open. And if you want to keep going, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6 Has Hurricanes. Here Is What Is Confirmed",
+   "text": "Rockstar confirmed hurricanes in GTA six. Tropical storms too, with heavy clouds, strong wind and a lot of rain. What nobody has confirmed is how often they happen. So anyone giving you a hurricane schedule is guessing. Rockstar confirmed hurricanes in GTA six, and that is about all.",
+   "source_segs": [
+    "s02",
+    "s11"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Hurricanes are confirmed.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "GTA 6 Rain Leaves Puddles Behind",
+   "text": "In GTA six, rain does not vanish. Reports say puddles stay on the road after a storm passes. And the weather is local, so one street can be sunny while another is soaked. So is weather just decoration? In GTA six, rain does not vanish.",
+   "source_segs": [
+    "s04",
+    "s05"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Puddles stay.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Does Rain Change Driving in GTA 6?",
+   "text": "Does rain change how cars drive in GTA six? Sources say it is unclear. Many players assume it does, but that is not confirmed. You can test it: brake on a dry road, then in rain, and compare. So does rain change how cars drive in GTA six? Test it.",
+   "source_segs": [
+    "s12",
+    "s15"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Test it yourself.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Hurikány a počasí v GTA 6: co Rockstar opravdu potvrdil",
+   "hook": "Co je o počasí a hurikánech v GTA 6 potvrzeno, co ne a jak si to otestovat.",
+   "shorts": {
+    "sh1": "GTA 6 má hurikány: co je potvrzeno",
+    "sh2": "Déšť v GTA 6 nechává louže",
+    "sh3": "Mění déšť v GTA 6 jízdu?"
+   }
+  },
+  "sk": {
+   "title": "Hurikány a počasie v GTA 6: čo Rockstar potvrdil",
+   "hook": "Čo je o počasí a hurikánoch v GTA 6 potvrdené, čo nie a ako si to otestovať.",
+   "shorts": {
+    "sh1": "GTA 6 má hurikány: čo je potvrdené",
+    "sh2": "Dážď v GTA 6 necháva mláky",
+    "sh3": "Mení dážď v GTA 6 jazdu?"
+   }
+  },
+  "pl": {
+   "title": "Huragany i pogoda w GTA 6: co potwierdził Rockstar",
+   "hook": "Co potwierdzono o pogodzie i huraganach w GTA 6, czego nie wiemy i jak to sprawdzić.",
+   "shorts": {
+    "sh1": "GTA 6 ma huragany: co jest potwierdzone",
+    "sh2": "Deszcz w GTA 6 zostawia kałuże",
+    "sh3": "Czy deszcz zmienia jazdę w GTA 6?"
+   }
+  },
+  "de": {
+   "title": "GTA 6 Hurrikane und Wetter: Was Rockstar bestätigt hat",
+   "hook": "Was zum Wetter und zu den Hurrikanen in GTA 6 bestätigt ist, was offen bleibt und wie du es testest.",
+   "shorts": {
+    "sh1": "GTA 6 hat Hurrikane: Das ist bestätigt",
+    "sh2": "Regen in GTA 6 hinterlässt Pfützen",
+    "sh3": "Ändert Regen das Fahren in GTA 6?"
+   }
+  },
+  "fr": {
+   "title": "Ouragans et météo de GTA 6 : ce que Rockstar a confirmé",
+   "hook": "Ce qui est confirmé sur la météo et les ouragans de GTA 6, ce qui reste inconnu et comment le tester.",
+   "shorts": {
+    "sh1": "GTA 6 a des ouragans : ce qui est confirmé",
+    "sh2": "La pluie de GTA 6 laisse des flaques",
+    "sh3": "La pluie change-t-elle la conduite dans GTA 6 ?"
+   }
+  },
+  "es": {
+   "title": "Huracanes y clima en GTA 6: lo que Rockstar confirmó",
+   "hook": "Qué está confirmado sobre el clima y los huracanes de GTA 6, qué falta saber y cómo probarlo.",
+   "shorts": {
+    "sh1": "GTA 6 tiene huracanes: qué está confirmado",
+    "sh2": "La lluvia de GTA 6 deja charcos",
+    "sh3": "¿La lluvia cambia la conducción en GTA 6?"
+   }
+  },
+  "pt": {
+   "title": "Furacões e clima no GTA 6: o que a Rockstar confirmou",
+   "hook": "O que está confirmado sobre o clima e os furacões do GTA 6, o que falta saber e como testar.",
+   "shorts": {
+    "sh1": "GTA 6 tem furacões: o que é confirmado",
+    "sh2": "A chuva do GTA 6 deixa poças",
+    "sh3": "A chuva muda a direção no GTA 6?"
+   }
+  },
+  "it": {
+   "title": "Uragani e meteo in GTA 6: cosa ha confermato Rockstar",
+   "hook": "Cosa è confermato sul meteo e sugli uragani di GTA 6, cosa manca e come provarlo.",
+   "shorts": {
+    "sh1": "GTA 6 ha gli uragani: cosa è confermato",
+    "sh2": "La pioggia di GTA 6 lascia pozzanghere",
+    "sh3": "La pioggia cambia la guida in GTA 6?"
+   }
+  },
+  "nl": {
+   "title": "GTA 6 orkanen en weer: wat Rockstar bevestigde",
+   "hook": "Wat is bevestigd over het weer en de orkanen in GTA 6, wat is nog onbekend en hoe test je het.",
+   "shorts": {
+    "sh1": "GTA 6 heeft orkanen: dit is bevestigd",
+    "sh2": "Regen in GTA 6 laat plassen achter",
+    "sh3": "Verandert regen het rijden in GTA 6?"
+   }
+  },
+  "sv": {
+   "title": "Orkaner och väder i GTA 6: vad Rockstar bekräftat",
+   "hook": "Vad som är bekräftat om vädret och orkanerna i GTA 6, vad som är okänt och hur du testar det.",
+   "shorts": {
+    "sh1": "GTA 6 har orkaner: det här är bekräftat",
+    "sh2": "Regn i GTA 6 lämnar pölar",
+    "sh3": "Ändrar regn körningen i GTA 6?"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 kasırgalar ve hava durumu: Rockstar neyi doğruladı",
+   "hook": "GTA 6 hava durumu ve kasırgalar hakkında doğrulananlar, bilinmeyenler ve nasıl test edeceğin.",
+   "shorts": {
+    "sh1": "GTA 6'da kasırga var: doğrulananlar",
+    "sh2": "GTA 6'da yağmur su birikintisi bırakıyor",
+    "sh3": "Yağmur GTA 6'da sürüşü değiştirir mi?"
+   }
+  },
+  "ru": {
+   "title": "Ураганы и погода в GTA 6: что подтвердила Rockstar",
+   "hook": "Что подтверждено о погоде и ураганах в GTA 6, что неизвестно и как это проверить.",
+   "shorts": {
+    "sh1": "В GTA 6 есть ураганы: что подтверждено",
+    "sh2": "Дождь в GTA 6 оставляет лужи",
+    "sh3": "Меняет ли дождь езду в GTA 6?"
+   }
+  },
+  "uk": {
+   "title": "Урагани й погода в GTA 6: що підтвердила Rockstar",
+   "hook": "Що підтверджено про погоду й урагани в GTA 6, що невідомо і як це перевірити.",
+   "shorts": {
+    "sh1": "У GTA 6 є урагани: що підтверджено",
+    "sh2": "Дощ у GTA 6 лишає калюжі",
+    "sh3": "Чи змінює дощ їзду в GTA 6?"
+   }
+  },
+  "ar": {
+   "title": "أعاصير وطقس GTA 6: ما الذي أكدته روكستار",
+   "hook": "ما المؤكد عن الطقس والأعاصير في GTA 6، وما المجهول، وكيف تختبره بنفسك.",
+   "shorts": {
+    "sh1": "GTA 6 فيها أعاصير: ما المؤكد",
+    "sh2": "مطر GTA 6 يترك برك ماء",
+    "sh3": "هل يغيّر المطر القيادة في GTA 6؟"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 के तूफ़ान और मौसम: Rockstar ने क्या पुष्टि की",
+   "hook": "GTA 6 के मौसम और हरिकेन के बारे में क्या पक्का है, क्या अज्ञात है और खुद कैसे टेस्ट करें।",
+   "shorts": {
+    "sh1": "GTA 6 में हरिकेन हैं: क्या पक्का है",
+    "sh2": "GTA 6 में बारिश गड्ढों में पानी छोड़ती है",
+    "sh3": "क्या बारिश GTA 6 की ड्राइविंग बदलती है?"
+   }
+  },
+  "id": {
+   "title": "Badai dan cuaca GTA 6: yang dikonfirmasi Rockstar",
+   "hook": "Apa yang sudah dikonfirmasi soal cuaca dan badai GTA 6, apa yang belum diketahui, dan cara mengujinya.",
+   "shorts": {
+    "sh1": "GTA 6 punya badai: ini yang dikonfirmasi",
+    "sh2": "Hujan di GTA 6 meninggalkan genangan",
+    "sh3": "Apakah hujan mengubah cara menyetir di GTA 6?"
+   }
+  },
+  "ja": {
+   "title": "GTA 6のハリケーンと天候：Rockstarが確認したこと",
+   "hook": "GTA 6の天候とハリケーンで確認済みのこと、未確認のこと、自分で試す方法。",
+   "shorts": {
+    "sh1": "GTA 6にはハリケーンがある：確認済みの内容",
+    "sh2": "GTA 6の雨は水たまりを残す",
+    "sh3": "GTA 6では雨で運転が変わる？"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 허리케인과 날씨: 록스타가 확인한 것",
+   "hook": "GTA 6 날씨와 허리케인에 대해 확인된 것, 아직 모르는 것, 직접 테스트하는 방법.",
+   "shorts": {
+    "sh1": "GTA 6에는 허리케인이 있다: 확인된 내용",
+    "sh2": "GTA 6의 비는 물웅덩이를 남긴다",
+    "sh3": "GTA 6에서 비가 운전을 바꿀까?"
+   }
+  },
+  "vi": {
+   "title": "Bão và thời tiết GTA 6: Rockstar đã xác nhận gì",
+   "hook": "Điều đã xác nhận về thời tiết và bão trong GTA 6, điều chưa biết và cách tự kiểm tra.",
+   "shorts": {
+    "sh1": "GTA 6 có bão: điều đã xác nhận",
+    "sh2": "Mưa trong GTA 6 để lại vũng nước",
+    "sh3": "Mưa có đổi cách lái trong GTA 6 không?"
+   }
+  },
+  "th": {
+   "title": "พายุเฮอริเคนและสภาพอากาศใน GTA 6: สิ่งที่ Rockstar ยืนยัน",
+   "hook": "สิ่งที่ยืนยันแล้วเรื่องอากาศและเฮอริเคนใน GTA 6 สิ่งที่ยังไม่รู้ และวิธีทดสอบเอง",
+   "shorts": {
+    "sh1": "GTA 6 มีเฮอริเคน: สิ่งที่ยืนยันแล้ว",
+    "sh2": "ฝนใน GTA 6 ทิ้งแอ่งน้ำไว้",
+    "sh3": "ฝนเปลี่ยนการขับรถใน GTA 6 ไหม?"
+   }
+  }
+ }
+}
