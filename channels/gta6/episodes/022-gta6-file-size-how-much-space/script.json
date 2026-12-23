@@ -1,0 +1,483 @@
+{
+ "news": false,
+ "next_videos": [
+  {
+   "thumb": "../013-gta6-easy-mode-and-saving/thumbnail.png",
+   "title": "GTA 6 Has No Easy Mode… Except These 2 Settings",
+   "video_id": "rN3l1ki35Yk"
+  },
+  {
+   "thumb": "../014-gta6-eight-tricks-most-players-miss/thumbnail.png",
+   "title": "8 GTA 6 Tricks Most Players Still Miss",
+   "video_id": "vJNw6fLU29o"
+  }
+ ],
+ "grade": "neutral",
+ "why": "Dec 2026: 'GTA 6 file size' is a top storage/install search; own value = myth checks, download-time math, free-space margin math",
+ "title": "How Much Space Does GTA 6 Need? File Size on PS5 and Xbox",
+ "title_options": [
+  "How Much Space Does GTA 6 Need? File Size on PS5 and Xbox",
+  "GTA 6 File Size: 4 Myths vs the Real Number",
+  "How Big Is GTA 6 on PS5 and Xbox?"
+ ],
+ "topic": "GTA 6 file size: Rockstar's up to 212 GB figure, PlayStation 212 GB free-space requirement, Xbox listing ~209.86 GB, four size myths (750 GB, under 200 GB, giant day-one patch, 212 is enough), own download-time math",
+ "category": "guide",
+ "publish": {
+  "description_hook": "How much space GTA 6 needs on PS5 and Xbox: Rockstar's up to 212 GB figure, four size myths checked, download-time math and how much space to free.",
+  "tags": [
+   "GTA 6",
+   "GTA VI",
+   "GTA 6 file size",
+   "GTA 6 size",
+   "GTA 6 storage",
+   "GTA 6 PS5",
+   "GTA 6 Xbox",
+   "GTA 6 download",
+   "Leonida",
+   "Rockstar Games"
+  ],
+  "playlist": "GTA 6 Tips & Guides",
+  "affiliate": []
+ },
+ "format": "myth-vs-fact",
+ "style": "punch",
+ "outro_text": "DO THE MATH",
+ "thumbnail": {
+  "image": "",
+  "headline": "212 GB: FREE MORE SPACE",
+  "highlight": "FREE MORE SPACE",
+  "badge": "GTA 6",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.gamespot.com/articles/gta-6-file-size-revealed-and-its-massive/",
+  "https://overclock3d.net/news/software/its-huge-gta-6s-storage-requirements-have-been-revealed/",
+  "https://gamersnet.gg/guides/gta-6-file-size/",
+  "https://www.tweaktown.com/articles/11710/heres-how-much-free-space-gta-6-needs-on-ps5-and-xbox-series-x-s/index.html",
+  "https://www.ibtimes.co.uk/gta-6-file-size-dividing-fans-estimates-range-150gb-300gb-ahead-november-release-1821010"
+ ],
+ "id": "022-gta6-file-size-how-much-space",
+ "status": "ready",
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How much space does GTA six need? Up to two hundred twelve gigabytes, according to Rockstar. By the end you will know the real numbers, four size myths that were wrong, and how much space to free up. Is two hundred twelve really enough?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "The official number",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Rockstar's Newswire post from November third gave one figure: up to two hundred twelve gigabytes, depending on the device. There is no split between PlayStation and Xbox. The PlayStation Store page asks for at least two hundred twelve gigabytes free on PS5. So is that the whole story? Not quite.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Xbox is close, not identical",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On Xbox, one guide's table shows a store listing of about two hundred nine point eight six gigabytes, as Xbox counts storage. That is a secondary source, not Rockstar, and some reports put the installed size closer to two hundred twenty five. Which is right? Until Microsoft publishes an install size, treat the Xbox number as approximate.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Myth one: seven hundred fifty",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number one. Before launch, one guide mentioned a rumor that GTA six could reach seven hundred fifty gigabytes, and even that guide called it extremely unlikely. The real figure is under a third of the rumor. Our math: two hundred twelve divided by seven hundred fifty is about twenty eight percent. Was there ever a chance?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Myth two: under two hundred",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number two. Older guides guessed a download between one hundred fifty and just under two hundred gigabytes, and fans argued over anything from one hundred fifty to three hundred. The real figure landed inside the wide range but above the lowest guesses. Lesson: a pre-launch file size guess is only a guess.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Myth three: a giant day-one patch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number three. Does GTA six need a huge extra download on day one? Reports so far describe small updates, single-digit gigabytes. Rockstar publishes patch notes but not download sizes, so those numbers come from the press and dataminers, and outlets differ on the totals. Treat exact patch sizes as unofficial.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Myth four: two hundred twelve is enough",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Myth number four. Two hundred twelve gigabytes free is enough. It is the minimum to install, not a comfortable margin. Guides suggest keeping two hundred thirty to two hundred fifty free so updates have room. That margin is a guide's advice, not a Rockstar rule. Our math: two hundred fifty minus two hundred twelve leaves thirty eight gigabytes, about eighteen percent of the game.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Quick recap",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So far: the official figure is up to two hundred twelve. Xbox listings look similar. Three loud size claims were wrong or unproven. If this saved you a trip to your storage menu, subscribe, because there is a new GTA six video every day. Next question: how long does two hundred twelve gigabytes take to download?",
+   "subscribe": true,
+   "bad": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Download time math",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is our own math, best case, with no overhead. Two hundred twelve gigabytes is about sixteen hundred ninety six gigabits. On a twenty five megabit connection that is about nineteen hours. At one hundred megabits, nearly five hours. At five hundred megabits, under an hour. Where does your line land?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Scale comparison",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does two hundred twelve gigabytes look like? Our comparison: about eight and a half single-layer Blu-ray discs, at twenty five gigabytes each. Or roughly two hundred twelve thousand megabytes. It is a lot of data, which is why a slow connection and a full drive are the real problems, not the game itself.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Why so big?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why is it so big? Rockstar has not explained it. Big maps, high-quality audio and many cutscenes are common reasons for large games, but that is a general explanation, not a Rockstar statement. We will not pretend to know. What we can say is that the size is official and the reasons are not.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What to delete first",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So where do you find the space? Open your console's storage menu and sort by size. Delete or archive games you have not touched in months, since most can be downloaded again. Do this before you start the download, not after it fails halfway. A failed download wastes hours.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s13",
+   "chapter": "External drives",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Can you play from an external drive? Check your own console's rules before buying anything. Many consoles only run new-generation games from internal storage or special expansion storage, and plain external drives may only store them. Read your platform's support page first, and never assume. Buying a drive for a game you cannot run from it is the most expensive way to learn that lesson.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s14",
+   "chapter": "What about PC?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about a PC size? Rockstar has not announced a PC version, so any PC file size you see is a guess. And any site offering a free GTA six PC download is fake. Install only from your console's official store, and never run a file from a random website. Fake installers are a classic way to lose an account or a device,",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Will it grow?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Will the size grow? Probably, because patches add files, and Rockstar has not said whether future updates will be large. Nothing is announced about expansions either. So leave margin. Think of the margin as insurance against a future update, not as wasted space.",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s16",
+   "chapter": "Your checklist",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a simple checklist from our own advice. One, check your free space. Two, aim for two hundred fifty free. Three, install on internal storage. Four, pause other big downloads while it installs. Five, keep your console plugged in. Which step will you do first?",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s17",
+   "chapter": "Final answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So, the honest answer. GTA six needs up to two hundred twelve gigabytes, by Rockstar's own figure, and a little more room for updates. Ignore the seven hundred fifty rumor and any fake PC download. And if you want to keep going, watch the next video on screen.",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "GTA 6 Needs 212 GB. Free Up More.",
+   "text": "GTA six needs up to two hundred twelve gigabytes. That is Rockstar's own figure. But guides say free two hundred fifty, because updates need room. That is thirty eight extra gigabytes you may have to find. So how much space does GTA six need? Up to two hundred twelve gigabytes.",
+   "source_segs": [
+    "s02",
+    "s07"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Official size, real margin.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The 750 GB GTA 6 Was Only a Rumor",
+   "text": "A seven hundred fifty gigabyte GTA six was a rumor. The real figure is two hundred twelve. That is under a third. Even the guide that mentioned the rumor called it extremely unlikely. So never trust a size guess before launch. That is why a seven hundred fifty gigabyte GTA six was only a rumor.",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Rumor versus real size.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "GTA 6 Download Time on Slow Internet",
+   "text": "On a twenty five megabit line, GTA six takes about nineteen hours to download. At one hundred megabits, nearly five. At five hundred, under an hour. That is our best case math, with no overhead. So what is your speed? Because on a twenty five megabit line, GTA six takes about nineteen hours.",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Best-case download math.",
+   "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gaming",
+    "#gtatips"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Kolik místa potřebuje GTA 6? Velikost na PS5 a Xboxu",
+   "hook": "Až 212 GB podle Rockstaru, čtyři mýty o velikosti a kolik místa uvolnit.",
+   "shorts": {
+    "sh1": "GTA 6 chce 212 GB – uvolni víc",
+    "sh2": "GTA 6 o 750 GB byla jen fáma",
+    "sh3": "Stahování GTA 6 na pomalém netu"
+   }
+  },
+  "sk": {
+   "title": "Koľko miesta potrebuje GTA 6? Veľkosť na PS5 a Xboxe",
+   "hook": "Až 212 GB podľa Rockstaru, štyri mýty o veľkosti a koľko miesta uvoľniť.",
+   "shorts": {
+    "sh1": "GTA 6 chce 212 GB – uvoľni viac",
+    "sh2": "GTA 6 so 750 GB bola len fáma",
+    "sh3": "Sťahovanie GTA 6 na pomalom nete"
+   }
+  },
+  "pl": {
+   "title": "Ile miejsca potrzebuje GTA 6? Rozmiar na PS5 i Xbox",
+   "hook": "Do 212 GB według Rockstara, cztery mity o rozmiarze i ile miejsca zwolnić.",
+   "shorts": {
+    "sh1": "GTA 6 potrzebuje 212 GB – zwolnij więcej",
+    "sh2": "GTA 6 o 750 GB to była plotka",
+    "sh3": "Pobieranie GTA 6 na wolnym necie"
+   }
+  },
+  "de": {
+   "title": "Wie viel Speicher braucht GTA 6? Dateigröße auf PS5 und Xbox",
+   "hook": "Bis zu 212 GB laut Rockstar, vier Größen-Mythen und wie viel Platz du freimachen solltest.",
+   "shorts": {
+    "sh1": "GTA 6 braucht 212 GB – mach mehr frei",
+    "sh2": "GTA 6 mit 750 GB war nur ein Gerücht",
+    "sh3": "GTA 6 laden mit langsamem Internet"
+   }
+  },
+  "fr": {
+   "title": "Quelle taille fait GTA 6 ? Espace requis sur PS5 et Xbox",
+   "hook": "Jusqu'à 212 Go selon Rockstar, quatre mythes sur la taille et combien d'espace libérer.",
+   "shorts": {
+    "sh1": "GTA 6 demande 212 Go – libère plus",
+    "sh2": "Un GTA 6 de 750 Go n'était qu'une rumeur",
+    "sh3": "Télécharger GTA 6 avec un internet lent"
+   }
+  },
+  "es": {
+   "title": "¿Cuánto espacio necesita GTA 6? Tamaño en PS5 y Xbox",
+   "hook": "Hasta 212 GB según Rockstar, cuatro mitos sobre el tamaño y cuánto espacio liberar.",
+   "shorts": {
+    "sh1": "GTA 6 necesita 212 GB: libera más",
+    "sh2": "El GTA 6 de 750 GB solo era un rumor",
+    "sh3": "Descargar GTA 6 con internet lento"
+   }
+  },
+  "pt": {
+   "title": "Quanto espaço o GTA 6 precisa? Tamanho no PS5 e Xbox",
+   "hook": "Até 212 GB segundo a Rockstar, quatro mitos sobre o tamanho e quanto espaço liberar.",
+   "shorts": {
+    "sh1": "GTA 6 precisa de 212 GB: libere mais",
+    "sh2": "GTA 6 de 750 GB era só boato",
+    "sh3": "Baixar GTA 6 com internet lenta"
+   }
+  },
+  "it": {
+   "title": "Quanto spazio serve a GTA 6? Dimensioni su PS5 e Xbox",
+   "hook": "Fino a 212 GB secondo Rockstar, quattro miti sulle dimensioni e quanto spazio liberare.",
+   "shorts": {
+    "sh1": "GTA 6 vuole 212 GB: libera di più",
+    "sh2": "GTA 6 da 750 GB era solo una voce",
+    "sh3": "Scaricare GTA 6 con internet lento"
+   }
+  },
+  "nl": {
+   "title": "Hoeveel ruimte heeft GTA 6 nodig? Bestandsgrootte op PS5 en Xbox",
+   "hook": "Tot 212 GB volgens Rockstar, vier mythes over de grootte en hoeveel ruimte je moet vrijmaken.",
+   "shorts": {
+    "sh1": "GTA 6 vraagt 212 GB: maak meer vrij",
+    "sh2": "GTA 6 van 750 GB was maar een gerucht",
+    "sh3": "GTA 6 downloaden met traag internet"
+   }
+  },
+  "sv": {
+   "title": "Hur mycket plats behöver GTA 6? Filstorlek på PS5 och Xbox",
+   "hook": "Upp till 212 GB enligt Rockstar, fyra myter om storleken och hur mycket plats du bör frigöra.",
+   "shorts": {
+    "sh1": "GTA 6 vill ha 212 GB – frigör mer",
+    "sh2": "GTA 6 på 750 GB var bara ett rykte",
+    "sh3": "Ladda ner GTA 6 med långsamt internet"
+   }
+  },
+  "tr": {
+   "title": "GTA 6 ne kadar yer kaplıyor? PS5 ve Xbox dosya boyutu",
+   "hook": "Rockstar'a göre en fazla 212 GB, boyutla ilgili dört yanlış ve ne kadar yer açmalısın.",
+   "shorts": {
+    "sh1": "GTA 6 212 GB istiyor: daha çok yer aç",
+    "sh2": "750 GB'lık GTA 6 sadece söylentiydi",
+    "sh3": "Yavaş internetle GTA 6 indirme"
+   }
+  },
+  "ru": {
+   "title": "Сколько места нужно GTA 6? Размер на PS5 и Xbox",
+   "hook": "До 212 ГБ по данным Rockstar, четыре мифа о размере и сколько места освободить.",
+   "shorts": {
+    "sh1": "GTA 6 нужно 212 ГБ – освободи больше",
+    "sh2": "GTA 6 на 750 ГБ была лишь слухом",
+    "sh3": "Скачивание GTA 6 на медленном интернете"
+   }
+  },
+  "uk": {
+   "title": "Скільки місця потрібно GTA 6? Розмір на PS5 і Xbox",
+   "hook": "До 212 ГБ за даними Rockstar, чотири міфи про розмір і скільки місця звільнити.",
+   "shorts": {
+    "sh1": "GTA 6 потрібно 212 ГБ – звільни більше",
+    "sh2": "GTA 6 на 750 ГБ була лише чутка",
+    "sh3": "Завантаження GTA 6 на повільному інтернеті"
+   }
+  },
+  "ar": {
+   "title": "كم مساحة تحتاج GTA 6؟ الحجم على PS5 وXbox",
+   "hook": "حتى 212 غيغابايت بحسب روكستار، أربع خرافات عن الحجم وكم مساحة تحرر.",
+   "shorts": {
+    "sh1": "GTA 6 تحتاج 212 غيغابايت – حرّر أكثر",
+    "sh2": "GTA 6 بحجم 750 غيغابايت كانت مجرد إشاعة",
+    "sh3": "تحميل GTA 6 بإنترنت بطيء"
+   }
+  },
+  "hi": {
+   "title": "GTA 6 को कितनी जगह चाहिए? PS5 और Xbox पर साइज़",
+   "hook": "Rockstar के मुताबिक 212 GB तक, साइज़ के चार मिथक और कितनी जगह खाली करें।",
+   "shorts": {
+    "sh1": "GTA 6 को 212 GB चाहिए – ज़्यादा जगह बनाओ",
+    "sh2": "750 GB वाला GTA 6 सिर्फ अफ़वाह थी",
+    "sh3": "धीमे इंटरनेट पर GTA 6 डाउनलोड"
+   }
+  },
+  "id": {
+   "title": "Berapa ruang yang dibutuhkan GTA 6? Ukuran di PS5 dan Xbox",
+   "hook": "Hingga 212 GB menurut Rockstar, empat mitos ukuran dan berapa ruang yang harus dikosongkan.",
+   "shorts": {
+    "sh1": "GTA 6 butuh 212 GB – kosongkan lebih",
+    "sh2": "GTA 6 750 GB hanya rumor",
+    "sh3": "Unduh GTA 6 dengan internet lambat"
+   }
+  },
+  "ja": {
+   "title": "GTA 6の容量はどれくらい？PS5とXboxのサイズ",
+   "hook": "Rockstarによると最大212GB。サイズにまつわる4つの誤解と空けるべき容量。",
+   "shorts": {
+    "sh1": "GTA 6は212GB必要、もっと空けて",
+    "sh2": "750GBのGTA 6はただの噂だった",
+    "sh3": "遅い回線でGTA 6をダウンロード"
+   }
+  },
+  "ko": {
+   "title": "GTA 6 용량은 얼마? PS5·Xbox 파일 크기",
+   "hook": "Rockstar 기준 최대 212GB, 용량 관련 4가지 오해와 비워야 할 공간.",
+   "shorts": {
+    "sh1": "GTA 6은 212GB 필요, 더 비우세요",
+    "sh2": "750GB GTA 6은 그냥 소문이었다",
+    "sh3": "느린 인터넷에서 GTA 6 다운로드"
+   }
+  },
+  "vi": {
+   "title": "GTA 6 cần bao nhiêu dung lượng? Kích thước trên PS5 và Xbox",
+   "hook": "Tối đa 212 GB theo Rockstar, bốn lầm tưởng về dung lượng và nên trống bao nhiêu.",
+   "shorts": {
+    "sh1": "GTA 6 cần 212 GB – hãy dọn thêm",
+    "sh2": "GTA 6 750 GB chỉ là tin đồn",
+    "sh3": "Tải GTA 6 khi mạng chậm"
+   }
+  },
+  "th": {
+   "title": "GTA 6 ใช้พื้นที่เท่าไร? ขนาดไฟล์บน PS5 และ Xbox",
+   "hook": "สูงสุด 212 GB ตาม Rockstar พร้อม 4 ความเชื่อผิดเรื่องขนาดและพื้นที่ที่ควรเคลียร์",
+   "shorts": {
+    "sh1": "GTA 6 ใช้ 212 GB เคลียร์เพิ่มด้วย",
+    "sh2": "GTA 6 ขนาด 750 GB เป็นแค่ข่าวลือ",
+    "sh3": "โหลด GTA 6 ด้วยเน็ตช้า"
+   }
+  }
+ }
+}
