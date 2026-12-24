@@ -1,18 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **st 23. 12. 18:00** – Ursid Meteor Shower 2026: Can You See It Under a Full Moon?
+Další video vyjde: **čt 24. 12. 16:00** – Starship Flight 16: SpaceX Caught the Ship and Booster
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| st 16. 12. 14:00 | Short | Google AI Now Edits Just One Object | https://youtu.be/Gjkmi7O2wX0 |
-| st 16. 12. 16:00 | Video | Google's AI Can Now Split Any Image Into Layers | https://youtu.be/7jFAgkRM5L8 |
-| st 16. 12. 17:00 | Short | Eight K Costs Ten Times, Gives Thirty-Two | https://youtu.be/8g-_lMZlM5A |
-| st 16. 12. 19:00 | Short | AI Images Now Carry A Hidden Label | https://youtu.be/C6jPb9Z_8vw |
-| st 16. 12. 22:00 | Video | Two Spacecraft Just Split Apart Above Mercury | https://youtu.be/3T9BODp_yJU |
-| st 16. 12. 23:00 | Short | Two Spacecraft Just Split Above Mercury | https://youtu.be/Zq8wfdoy4Cs |
-| čt 17. 12. 01:00 | Short | A Glitch Almost Ruined an Eight-Year Trip | https://youtu.be/T1_i3DWXMDM |
-| čt 17. 12. 03:00 | Short | Why It Took Nine Flybys To Reach Mercury | https://youtu.be/tthahko_1ns |
 | čt 17. 12. 13:00 | Short | AI Says It Solved Math's Biggest Puzzle | https://youtu.be/XnBoGTlm3KM |
 | čt 17. 12. 16:00 | Short | A Proof Nobody Can Read | https://youtu.be/4yEc-Vm2JzA |
 | čt 17. 12. 18:00 | Short | OpenAI Posted Twelve Math Papers At Once | https://youtu.be/vSTQmoEcVO4 |
@@ -53,3 +45,7 @@ Připravených scénářů ve frontě: **2**
 | st 23. 12. 15:00 | Short | A Nearly Full Moon vs the Ursids | https://youtu.be/7s8M8RDnfxk |
 | st 23. 12. 18:00 | Video | Ursid Meteor Shower 2026: Can You See It Under a Full Moon? | https://youtu.be/ORrblBt7h1A |
 | st 23. 12. 20:00 | Short | The Meteor Shower Hiding in the Little Dipper | https://youtu.be/Z0k4QebY7vw |
+| čt 24. 12. 14:00 | Short | SpaceX Caught Both Halves of Starship | https://youtu.be/Ct9YnY3rzH8 |
+| čt 24. 12. 16:00 | Video | Starship Flight 16: SpaceX Caught the Ship and Booster | https://youtu.be/zevX-t2D7Gc |
+| čt 24. 12. 17:00 | Short | This Spaceship Flew 22 Hours Then Got Caught | https://youtu.be/JnSCJxTiknI |
+| čt 24. 12. 19:00 | Short | Eleven Years to the Day | https://youtu.be/f5Hg3yqi-ZU |

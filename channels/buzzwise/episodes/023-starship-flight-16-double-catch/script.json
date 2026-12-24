@@ -1,6 +1,6 @@
 {
  "id": "023-starship-flight-16-double-catch",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Space story of Dec 21-22, 2026: Starship Flight 16, first catch of both Super Heavy V3 booster (Dec 21) and Ship 43 (Dec 22) by the Starbase tower; verified via Space.com, Fox Weather, Teslarati, Gizmodo, Motley Fool",
  "title": "Starship Flight 16: SpaceX Caught the Ship and Booster",
@@ -67,7 +67,14 @@
    "subscribe": false,
    "bad": [],
    "music": "Lightless_Dawn.mp3",
-   "bad_v": []
+   "bad_v": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    8
+   ]
   },
   {
    "id": "s02",
@@ -90,7 +97,16 @@
    "subscribe": false,
    "bad": [],
    "music": "Dark_Fog.mp3",
-   "bad_v": []
+   "bad_v": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -111,9 +127,15 @@
     "spacecraft reentry"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    4,
+    6
+   ],
    "music": "Clean_Soul.mp3",
-   "bad_v": []
+   "bad_v": [
+    9
+   ]
   },
   {
    "id": "s04",
@@ -134,9 +156,22 @@
     "launch pad"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    4,
+    6,
+    7,
+    11
+   ],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s05",
@@ -159,7 +194,9 @@
    "subscribe": false,
    "bad": [],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    0
+   ]
   },
   {
    "id": "s06",
@@ -180,7 +217,15 @@
     "launch tower"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
    "music": "Clean_Soul.mp3",
    "bad_v": []
   },
@@ -203,7 +248,10 @@
     "rocket launch"
    ],
    "subscribe": true,
-   "bad": [],
+   "bad": [
+    1,
+    2
+   ],
    "music": "Lightless_Dawn.mp3",
    "bad_v": []
   },
@@ -226,7 +274,14 @@
     "rocket engines"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
    "music": "Dark_Fog.mp3",
    "bad_v": []
   },
@@ -272,7 +327,11 @@
     "astronaut space"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    7
+   ],
    "music": "Inspired.mp3",
    "bad_v": []
   },
@@ -578,5 +637,17 @@
     "sh3": "ครบ 11 ปีพอดี"
    }
   }
- }
+ },
+ "next_videos": [
+  {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  },
+  {
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
+  }
+ ]
 }
