@@ -2,7 +2,7 @@
  "date": "2026-12-24",
  "days": 28,
  "channel": {
-  "viewCount": "15951",
+  "viewCount": "15978",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
   "videoCount": "100"
@@ -36,7 +36,7 @@
    "privacy": "public",
    "published": "2026-12-09T11:00:36Z",
    "duration": "PT39S",
-   "total_views": 1410
+   "total_views": 1412
   },
   {
    "video": "O9qx0-cp_cE",
@@ -1293,7 +1293,7 @@
    "privacy": "public",
    "published": "2026-12-23T12:00:24Z",
    "duration": "PT28S",
-   "total_views": 2
+   "total_views": 3
   },
   {
    "video": "jlMSEANDcpo",
@@ -1333,7 +1333,7 @@
    "privacy": "public",
    "published": "2026-12-22T18:00:12Z",
    "duration": "PT27S",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "1pvTy4K1h7g",
@@ -1381,7 +1381,7 @@
    "privacy": "public",
    "published": "2026-12-19T17:00:08Z",
    "duration": "PT9M2S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "dLbuqoWAvMQ",

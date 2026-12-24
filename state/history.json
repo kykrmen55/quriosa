@@ -397,5 +397,20 @@
    "sh3": "jlMSEANDcpo"
   },
   "why": "Topical (NASA Science, Dec 18 2026: Dragonfly gets its DraGNS element-mapping instrument). Space probe subject = Quriosa top performer; how-it-works format, punch style."
+ },
+ {
+  "episode": "033-apollo-8-moon-orbit",
+  "date": "2026-12-24",
+  "topic": "Apollo 8 (Dec 21-27, 1968): changed to a Moon-orbit mission, first crewed Saturn V, Earthrise, Genesis broadcast",
+  "category": "space",
+  "format": "journey",
+  "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
+  "video_ids": {
+   "main": "AA9jF7kF5YM",
+   "sh1": "CUmBQtumGcA",
+   "sh2": "WiaI5j8skno",
+   "sh3": "Ik-tHua_Pz0"
+  },
+  "why": "Topical anniversary: Apollo 8 launched 2026-12-21 (58 years ago this week), Earthrise 12-24. Space journey format with HUD distance counter, clean style."
  }
 ]

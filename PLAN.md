@@ -1,18 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **st 23. 12. 18:00** – What Did NASA Find in the Asteroid Bennu Sample?
+Další video vyjde: **čt 24. 12. 16:00** – How Will NASA's Dragonfly Fly on Titan?
 Připravených scénářů ve frontě: **9**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| st 16. 12. 14:00 | Short | The Coldest Place Ever Measured | https://youtu.be/dKp_71Tjg6o |
-| st 16. 12. 16:00 | Video | Arctic vs Antarctica: Which Pole Is Really in Trouble? | https://youtu.be/UuANbQbX_cI |
-| st 16. 12. 17:00 | Short | Polar Bears and Penguins Never Meet | https://youtu.be/l9Ym0KPCY24 |
-| st 16. 12. 19:00 | Short | Antarctica's Ice Grows Seven Times Bigger | https://youtu.be/KCkZvoqsbM4 |
-| st 16. 12. 22:00 | Video | What Happens to Earth If the Moon Disappears Tonight? | https://youtu.be/Ygd50xnJtjY |
-| st 16. 12. 23:00 | Short | The Moon Is Escaping Earth | https://youtu.be/bO55uO986bQ |
-| čt 17. 12. 01:00 | Short | If the Moon Vanished, Tides Would Shrink | https://youtu.be/NDr1dBb0eUo |
-| čt 17. 12. 03:00 | Short | Corals Spawn by Moonlight | https://youtu.be/uc1dMM-OJ6o |
 | čt 17. 12. 13:00 | Short | A Month of Work in Nine Hours | https://youtu.be/z0wR9eaL70A |
 | čt 17. 12. 16:00 | Short | Three Hundred Million Stars, One Photo | https://youtu.be/YNXt4gWEWbM |
 | čt 17. 12. 18:00 | Short | The Telescope That Deletes Stars | https://youtu.be/m_Y1F8lp2mg |
@@ -61,3 +53,7 @@ Připravených scénářů ve frontě: **9**
 | čt 24. 12. 16:00 | Video | How Will NASA's Dragonfly Fly on Titan? | https://youtu.be/bizdd6q-bTk |
 | čt 24. 12. 17:00 | Short | Flying Is 40 Times Easier on Titan | https://youtu.be/MsDpEXNkCtk |
 | čt 24. 12. 19:00 | Short | Dragonfly Has to Bring Its Own Neutrons | https://youtu.be/jlMSEANDcpo |
+| pá 25. 12. 13:00 | Short | Apollo 8 Was Never Meant to Go to the Moon | https://youtu.be/CUmBQtumGcA |
+| pá 25. 12. 16:00 | Short | They Were Faster Than Any Human Before | https://youtu.be/WiaI5j8skno |
+| pá 25. 12. 18:00 | Short | The Famous Photo of Earth Was Taken at the Moon | https://youtu.be/Ik-tHua_Pz0 |
+| pá 25. 12. 19:00 | Video | Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago | https://youtu.be/AA9jF7kF5YM |
