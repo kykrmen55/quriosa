@@ -1,0 +1,634 @@
+{
+ "id": "025-curiosity-longest-mars-rover",
+ "status": "ready",
+ "news": true,
+ "why": "Space story of Dec 23, 2026: Curiosity reaches 5,112 sols and passes Opportunity's 5,111 to become the longest-operating surface mission (NASA Mars rovers year-end release, Space.com)",
+ "title": "Curiosity Is Now the Longest-Lasting Rover on Mars",
+ "title_options": [
+  "Curiosity Is Now the Longest-Lasting Rover on Mars",
+  "Curiosity Just Broke Opportunity's Mars Record",
+  "How Long Has Curiosity Been on Mars? A New Record"
+ ],
+ "topic": "Curiosity rover passes Opportunity's 5,111 sols on Dec 23, 2026 to become the longest-operating spacecraft on another planet's surface",
+ "category": "space",
+ "publish": {
+  "description_hook": "On December 23, 2026, NASA's Curiosity rover passed Opportunity's 5,111-sol record to become the longest-operating spacecraft on another planet. Here is what it beat, what it found, and what comes next.",
+  "tags": [
+   "Curiosity rover",
+   "Mars rover",
+   "Opportunity rover",
+   "Mars record",
+   "NASA Curiosity",
+   "Perseverance",
+   "space news",
+   "explained"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "scale",
+ "style": "clean",
+ "grade": "space",
+ "outro_text": "ONE SOL AT A TIME",
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "NEW MARS RECORD",
+  "highlight": "RECORD",
+  "badge": "5,112 SOLS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-mars-rovers-close-out-year-of-records-new-science/",
+  "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+  "https://science.nasa.gov/solar-system/curiosity-blog-sols-4682-4688-seven-mars-years",
+  "https://www.jpl.nasa.gov/news/nasas-mars-rovers-set-surface-longevity-record/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The record",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December twenty-third, a car-sized robot on Mars quietly did something no machine has ever done. Curiosity just became the longest-operating spacecraft ever to work on the surface of another planet. By the end of this video you'll know what it beat, how it survived, and what it's doing next.",
+   "queries": [
+    "Curiosity rover",
+    "Mars rover selfie",
+    "Gale Crater"
+   ],
+   "vqueries": [
+    "mars surface",
+    "rover wheels",
+    "red planet"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The numbers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here are the numbers, from NASA. On December twenty-third, 2026, Curiosity reached its five thousand, one hundred and twelfth Martian day, called a sol. The old record belonged to the rover Opportunity, at five thousand, one hundred and eleven sols. So Curiosity won by exactly one sol. But why does a single day matter so much?",
+   "queries": [
+    "Curiosity rover",
+    "Opportunity rover",
+    "Mars Exploration Rover"
+   ],
+   "vqueries": [
+    "mars rover",
+    "planet mars",
+    "space stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Sols vs days",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A sol is a Mars day, and it lasts about twenty-four hours and thirty-nine minutes. So five thousand, one hundred and twelve sols is roughly five thousand, two hundred and fifty Earth days. That's my own math, and it comes out to more than fourteen years. Curiosity landed in Gale Crater in August twenty twelve, and it's still driving today.",
+   "queries": [
+    "Gale Crater",
+    "Curiosity landing",
+    "Mars sunrise"
+   ],
+   "vqueries": [
+    "sunrise timelapse",
+    "calendar pages",
+    "mars landscape"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Opportunity",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So who was Opportunity? It landed on Mars in two thousand four, built for a mission meant to last about three months. It kept going for years, and it set the surface record. Its mission was declared over in February twenty nineteen, after a huge dust storm cut its power. Why did it fall silent, and why did Curiosity last? We'll get to the answer in a moment.",
+   "queries": [
+    "Opportunity rover",
+    "Mars dust storm",
+    "Endurance crater"
+   ],
+   "vqueries": [
+    "dust storm",
+    "solar panels",
+    "desert dunes"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Sun vs plutonium",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's a difference nobody mentions in the headlines. Opportunity ran on solar panels, so when dust blocked the Sun, it starved. Curiosity carries a nuclear power source that runs on plutonium-two-thirty-eight, so dust storms can't switch it off. The catch is that the plutonium slowly decays, so its power fades with time. One rover was killed by the sky, and the other is being slowly worn down by physics.",
+   "queries": [
+    "Curiosity RTG",
+    "Opportunity solar panels",
+    "Mars rover power"
+   ],
+   "vqueries": [
+    "solar panel",
+    "nuclear energy",
+    "dust storm"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Viking",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's the thing: the record before Opportunity was far older. In twenty ten, NASA said Opportunity was about to pass the Viking one lander, which worked for six years and one hundred and sixteen days after landing in July nineteen seventy-six. Every record on Mars has been passed by a machine built after it. Each generation learned from the last.",
+   "queries": [
+    "Viking 1 lander",
+    "Viking Mars lander",
+    "Mars Viking"
+   ],
+   "vqueries": [
+    "vintage space footage",
+    "mars rock",
+    "old machine"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like stories where a machine outlives everyone's expectations, subscribe. There's a new story every day. Now, back to Mars, because the best part of Curiosity's year isn't the record at all.",
+   "queries": [
+    "Curiosity rover",
+    "Mars panorama",
+    "Mount Sharp"
+   ],
+   "vqueries": [
+    "mars landscape",
+    "stars night sky",
+    "rover"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Mount Sharp",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Curiosity isn't just surviving. It's climbing. It landed at the bottom of a three-mile-high mountain called Mount Sharp, and on August twenty-sixth it gained one kilometer, or point six two miles, of elevation. Every layer higher is a younger chapter of Mars history. So what is the mountain telling us?",
+   "queries": [
+    "Mount Sharp",
+    "Mars mountain",
+    "Gale Crater layers"
+   ],
+   "vqueries": [
+    "mountain climbing",
+    "rock layers",
+    "mars terrain"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Lakes and dunes",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "NASA says the lower layers of Mount Sharp formed as mud at the bottom of ancient lakes. The higher layers formed as sand dunes in a drier climate. In other words, you can read the end of Mars's wet era by driving uphill. And yet, signs of water keep showing up even in the dry layers.",
+   "queries": [
+    "Mars ancient lake",
+    "Mount Sharp layers",
+    "Mars sedimentary rock"
+   ],
+   "vqueries": [
+    "lake shore",
+    "sand dunes",
+    "rock layers"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The strange rock",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's the surprise. Curiosity found a rock covered in rice-sized flakes with no shine, unlike pure crystals. The team thinks a mineral grew around grains of sediment before the rock hardened. On Earth, similar shapes grow under dry lakebeds as water evaporates. Project scientist Ashwin Vasavada said the start of Mars's drier era was surprisingly wet.",
+   "queries": [
+    "Mars rock",
+    "Curiosity drill hole",
+    "Mars mineral"
+   ],
+   "vqueries": [
+    "crystal macro",
+    "rock close up",
+    "dry lakebed"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Drilling",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "To read rocks like that, Curiosity drills into them. On November seventh, it made a hole nicknamed Nazca. That was its forty-ninth successful drill hole. Think about that for a second. A robot with one arm and no repair crew has drilled forty-nine times, on a planet more than thirty-three million miles away at its closest.",
+   "queries": [
+    "Curiosity drill",
+    "Mars drill hole",
+    "Curiosity robotic arm"
+   ],
+   "vqueries": [
+    "drilling rock",
+    "robot arm",
+    "laboratory machine"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Perseverance",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Meanwhile, a second rover is chasing a different record. On October eleventh, Perseverance's odometer hit twenty-eight point one zero miles, passing Opportunity's twenty-eight point oh six. Perseverance did it in about five and a half years. Opportunity needed nearly fifteen. So who's winning, the long-lived rover or the fast one?",
+   "queries": [
+    "Perseverance rover",
+    "Jezero Crater",
+    "Mars rover tracks"
+   ],
+   "vqueries": [
+    "rover driving",
+    "mars tracks",
+    "race finish line"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Mars weather station",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And Curiosity does more than drive. Its weather station has recorded conditions almost every hour since twenty twelve. Its radiation detector has measured the surface for more than a full solar cycle, and the team has filmed over three thousand cloud movies. That's the closest thing humans have to a weather report from another world. Why does that long record matter?",
+   "queries": [
+    "Curiosity REMS",
+    "Mars clouds",
+    "Mars atmosphere"
+   ],
+   "vqueries": [
+    "clouds timelapse",
+    "weather station",
+    "mars sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Dust season",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Because Mars seasons repeat, and long records reveal the pattern. In October twenty twenty-five, NASA's team said Mars was moving into its dusty season, with more dust devils expected. They were watching for a possible global dust storm, the first since twenty eighteen. That's the storm that ended Opportunity. So Curiosity is also a sentry for the next one.",
+   "queries": [
+    "Mars dust devil",
+    "Mars global dust storm",
+    "Mars dust"
+   ],
+   "vqueries": [
+    "dust devil",
+    "storm clouds",
+    "desert wind"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's what this means for you. A longer mission means more data from one single place, season after season. Scientists can compare the same layers across many Mars years, and plan better missions to bring samples home. Curiosity has completed seven full Mars years, each lasting six hundred and eighty-seven Earth days.",
+   "queries": [
+    "Mars seasons",
+    "Curiosity rover",
+    "Mars weather"
+   ],
+   "vqueries": [
+    "seasons timelapse",
+    "weather clouds",
+    "calendar"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s16",
+   "chapter": "What's next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So will it keep going? NASA says Curiosity will reach a band of wind-carved cliffs called yardangs within about eighteen months. Nobody knows how they formed, though one idea is ancient volcanic ash. The rover's nuclear power source slowly fades, so nobody can promise how long it lasts. But the next record is already ticking, one sol at a time. So if you want to see what a robot does with extra time, watch this one next. The record is one sol old, and the mountain is still waiting.",
+   "queries": [
+    "Mars yardangs",
+    "Mars cliffs",
+    "Curiosity rover"
+   ],
+   "vqueries": [
+    "wind erosion cliffs",
+    "desert cliffs",
+    "mars sunset"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Curiosity Beat Opportunity by One Day",
+   "text": "Curiosity just beat a Mars record by exactly one day. On December twenty-third, it reached its five thousand, one hundred and twelfth sol. Opportunity had five thousand, one hundred and eleven. That makes Curiosity the longest-operating spacecraft ever on another planet. It landed in twenty twelve, and it's still climbing a mountain. Curiosity beat a Mars record by exactly one day.",
+   "source_segs": [
+    "s02"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Curiosity passed Opportunity's 5,111-sol record on Dec 23, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#mars",
+    "#nasa",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Mars Rover Has Drilled 49 Holes",
+   "text": "A robot on Mars has drilled forty-nine holes. The latest, nicknamed Nazca, was on November seventh. Nobody is there to fix it, and it's more than thirty-three million miles away at best. Each hole is a rock sample read for ancient water. That's how Curiosity reads the story of a mountain. A robot on Mars has drilled forty-nine holes.",
+   "source_segs": [
+    "s11"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Curiosity's 49th drill hole, Nazca, was made Nov 7, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#curiosity",
+    "#mars",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Perseverance Out-Drove Opportunity Fast",
+   "text": "One Mars rover took nearly fifteen years to drive twenty-eight miles. Another did it faster. On October eleventh, Perseverance passed Opportunity's distance record in about five and a half years. Its self-driving software handled more than ninety percent of the route. That's how fast robots are learning. One Mars rover took nearly fifteen years to drive twenty-eight miles.",
+   "source_segs": [
+    "s12"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Perseverance passed Opportunity's 28.06-mile driving record on Oct 11, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#perseverance",
+    "#mars",
+    "#nasa"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Curiosity je nejdéle fungující rover na Marsu",
+   "hook": "23. prosince 2026 překonal Curiosity rekord Opportunity a stal se nejdéle fungující sondou na povrchu jiné planety. Co překonal a co objevil.",
+   "shorts": {
+    "sh1": "Curiosity porazil Opportunity o jediný den",
+    "sh2": "Rover na Marsu vyvrtal 49 děr",
+    "sh3": "Perseverance předjel Opportunity za 5 let"
+   }
+  },
+  "sk": {
+   "title": "Curiosity je najdlhšie fungujúci rover na Marse",
+   "hook": "Dňa 23. decembra 2026 prekonal Curiosity rekord Opportunity a stal sa najdlhšie fungujúcou sondou na povrchu inej planéty.",
+   "shorts": {
+    "sh1": "Curiosity predbehol Opportunity o jediný deň",
+    "sh2": "Rover na Marse vyvŕtal 49 dier",
+    "sh3": "Perseverance predbehol Opportunity za 5 rokov"
+   }
+  },
+  "pl": {
+   "title": "Curiosity to najdłużej działający łazik na Marsie",
+   "hook": "23 grudnia 2026 Curiosity pobił rekord Opportunity i został najdłużej działającą sondą na powierzchni innej planety.",
+   "shorts": {
+    "sh1": "Curiosity pokonał Opportunity o jeden dzień",
+    "sh2": "Łazik na Marsie wywiercił 49 otworów",
+    "sh3": "Perseverance wyprzedził Opportunity w 5 lat"
+   }
+  },
+  "de": {
+   "title": "Curiosity ist jetzt der langlebigste Rover auf dem Mars",
+   "hook": "Am 23. Dezember 2026 überholte Curiosity den Rekord von Opportunity und ist damit das am längsten arbeitende Raumfahrzeug auf einem anderen Planeten.",
+   "shorts": {
+    "sh1": "Curiosity schlug Opportunity um einen Tag",
+    "sh2": "Ein Mars-Rover bohrte 49 Löcher",
+    "sh3": "Perseverance überholte Opportunity in 5 Jahren"
+   }
+  },
+  "fr": {
+   "title": "Curiosity est le rover le plus endurant de Mars",
+   "hook": "Le 23 décembre 2026, Curiosity a battu le record d'Opportunity et devient l'engin le plus durable à la surface d'une autre planète.",
+   "shorts": {
+    "sh1": "Curiosity bat Opportunity d'un seul jour",
+    "sh2": "Un rover martien a percé 49 trous",
+    "sh3": "Perseverance dépasse Opportunity en 5 ans"
+   }
+  },
+  "es": {
+   "title": "Curiosity es ya el róver más longevo de Marte",
+   "hook": "El 23 de diciembre de 2026, Curiosity superó el récord de Opportunity y es la nave que más tiempo ha operado en la superficie de otro planeta.",
+   "shorts": {
+    "sh1": "Curiosity superó a Opportunity por un solo día",
+    "sh2": "Un róver en Marte ha hecho 49 perforaciones",
+    "sh3": "Perseverance superó a Opportunity en 5 años"
+   }
+  },
+  "pt": {
+   "title": "Curiosity é agora o rover mais longevo de Marte",
+   "hook": "Em 23 de dezembro de 2026, Curiosity superou o recorde da Opportunity e virou a nave que mais tempo operou na superfície de outro planeta.",
+   "shorts": {
+    "sh1": "Curiosity superou a Opportunity por um dia",
+    "sh2": "Um rover em Marte fez 49 furos",
+    "sh3": "Perseverance passou a Opportunity em 5 anos"
+   }
+  },
+  "it": {
+   "title": "Curiosity è il rover più longevo su Marte",
+   "hook": "Il 23 dicembre 2026 Curiosity ha battuto il record di Opportunity ed è il veicolo più longevo sulla superficie di un altro pianeta.",
+   "shorts": {
+    "sh1": "Curiosity ha battuto Opportunity per un giorno",
+    "sh2": "Un rover su Marte ha fatto 49 fori",
+    "sh3": "Perseverance ha superato Opportunity in 5 anni"
+   }
+  },
+  "nl": {
+   "title": "Curiosity is nu de langstlevende rover op Mars",
+   "hook": "Op 23 december 2026 versloeg Curiosity het record van Opportunity en werd het langst werkende ruimtevaartuig op een andere planeet.",
+   "shorts": {
+    "sh1": "Curiosity versloeg Opportunity met één dag",
+    "sh2": "Een Mars-rover boorde 49 gaten",
+    "sh3": "Perseverance haalde Opportunity in 5 jaar in"
+   }
+  },
+  "sv": {
+   "title": "Curiosity är nu Mars mest långlivade rover",
+   "hook": "Den 23 december 2026 slog Curiosity Opportunitys rekord och är nu farkosten som arbetat längst på en annan planet.",
+   "shorts": {
+    "sh1": "Curiosity slog Opportunity med en enda dag",
+    "sh2": "En Mars-rover har borrat 49 hål",
+    "sh3": "Perseverance gick om Opportunity på 5 år"
+   }
+  },
+  "tr": {
+   "title": "Curiosity artık Mars'ın en uzun ömürlü gezgini",
+   "hook": "23 Aralık 2026'da Curiosity, Opportunity'nin rekorunu kırdı ve başka bir gezegenin yüzeyinde en uzun çalışan araç oldu.",
+   "shorts": {
+    "sh1": "Curiosity, Opportunity'yi sadece bir günle geçti",
+    "sh2": "Mars gezgini 49 delik açtı",
+    "sh3": "Perseverance, Opportunity'yi 5 yılda geçti"
+   }
+  },
+  "ru": {
+   "title": "Curiosity — самый долгоживущий ровер на Марсе",
+   "hook": "23 декабря 2026 года Curiosity побил рекорд Opportunity и стал аппаратом, дольше всех работающим на поверхности другой планеты.",
+   "shorts": {
+    "sh1": "Curiosity обогнал Opportunity ровно на один день",
+    "sh2": "Марсоход просверлил 49 отверстий",
+    "sh3": "Perseverance обогнал Opportunity за 5 лет"
+   }
+  },
+  "uk": {
+   "title": "Curiosity — найдовговічніший ровер на Марсі",
+   "hook": "23 грудня 2026 року Curiosity побив рекорд Opportunity і став апаратом, що найдовше працює на поверхні іншої планети.",
+   "shorts": {
+    "sh1": "Curiosity обійшов Opportunity рівно на один день",
+    "sh2": "Марсохід просвердлив 49 отворів",
+    "sh3": "Perseverance випередив Opportunity за 5 років"
+   }
+  },
+  "ar": {
+   "title": "كيوريوسيتي أصبح أطول المركبات عمراً على المريخ",
+   "hook": "في 23 ديسمبر 2026 كسر كيوريوسيتي رقم أوبورتيونيتي وأصبح أطول مركبة عملت على سطح كوكب آخر.",
+   "shorts": {
+    "sh1": "كيوريوسيتي يتفوق على أوبورتيونيتي بيوم واحد",
+    "sh2": "مركبة على المريخ حفرت 49 ثقباً",
+    "sh3": "برسيفرانس تجاوزت أوبورتيونيتي في 5 سنوات"
+   }
+  },
+  "hi": {
+   "title": "क्यूरियोसिटी अब मंगल का सबसे लंबे समय तक चलने वाला रोवर है",
+   "hook": "23 दिसंबर 2026 को क्यूरियोसिटी ने अपॉर्च्युनिटी का रिकॉर्ड तोड़ा और दूसरे ग्रह पर सबसे लंबे समय तक काम करने वाला यान बन गया।",
+   "shorts": {
+    "sh1": "क्यूरियोसिटी ने अपॉर्च्युनिटी को सिर्फ एक दिन से हराया",
+    "sh2": "मंगल के रोवर ने 49 छेद किए",
+    "sh3": "परसिवरेंस ने 5 साल में अपॉर्च्युनिटी को पीछे छोड़ा"
+   }
+  },
+  "id": {
+   "title": "Curiosity Kini Rover Mars Paling Awet",
+   "hook": "Pada 23 Desember 2026, Curiosity memecahkan rekor Opportunity dan menjadi wahana yang paling lama beroperasi di permukaan planet lain.",
+   "shorts": {
+    "sh1": "Curiosity kalahkan Opportunity hanya dengan satu hari",
+    "sh2": "Rover Mars telah mengebor 49 lubang",
+    "sh3": "Perseverance salip Opportunity dalam 5 tahun"
+   }
+  },
+  "ja": {
+   "title": "キュリオシティが火星で最も長く活動するローバーに",
+   "hook": "2026年12月23日、キュリオシティはオポチュニティの記録を抜き、他の惑星の表面で最も長く活動する探査機になりました。",
+   "shorts": {
+    "sh1": "キュリオシティ、オポチュニティをたった1日差で更新",
+    "sh2": "火星ローバーが49個の穴を掘った",
+    "sh3": "パーセベランス、5年でオポチュニティを追い抜く"
+   }
+  },
+  "ko": {
+   "title": "큐리오시티, 화성에서 가장 오래 활동한 로버가 되다",
+   "hook": "2026년 12월 23일 큐리오시티가 오퍼튜니티의 기록을 넘어 다른 행성 표면에서 가장 오래 작동한 탐사선이 되었습니다.",
+   "shorts": {
+    "sh1": "큐리오시티, 오퍼튜니티를 단 하루 차이로 넘다",
+    "sh2": "화성 로버가 구멍을 49개 뚫었다",
+    "sh3": "퍼서비어런스, 5년 만에 오퍼튜니티를 추월"
+   }
+  },
+  "vi": {
+   "title": "Curiosity là xe tự hành bền nhất trên sao Hỏa",
+   "hook": "Ngày 23/12/2026, Curiosity phá kỷ lục của Opportunity và trở thành tàu hoạt động lâu nhất trên bề mặt một hành tinh khác.",
+   "shorts": {
+    "sh1": "Curiosity vượt Opportunity chỉ một ngày",
+    "sh2": "Xe tự hành sao Hỏa đã khoan 49 lỗ",
+    "sh3": "Perseverance vượt Opportunity sau 5 năm"
+   }
+  },
+  "th": {
+   "title": "คิวริออซิตีคือโรเวอร์ที่อยู่รอดนานที่สุดบนดาวอังคาร",
+   "hook": "วันที่ 23 ธันวาคม 2026 คิวริออซิตีทำลายสถิติของออปพอร์ทูนิตี และกลายเป็นยานที่ทำงานบนพื้นผิวดาวดวงอื่นนานที่สุด",
+   "shorts": {
+    "sh1": "คิวริออซิตีเอาชนะออปพอร์ทูนิตีเพียงหนึ่งวัน",
+    "sh2": "โรเวอร์บนดาวอังคารเจาะไปแล้ว 49 หลุม",
+    "sh3": "เพอร์เซเวียแรนซ์แซงออปพอร์ทูนิตีใน 5 ปี"
+   }
+  }
+ }
+}
