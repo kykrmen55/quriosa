@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "days": 28,
  "channel": {
-  "viewCount": "15627",
+  "viewCount": "15858",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "54"
+  "videoCount": "58"
  },
  "videos": [
   {
@@ -70,10 +70,10 @@
   },
   {
    "video": "txO21k7A9-o",
-   "views": 973,
+   "views": 972,
    "estimatedMinutesWatched": 194,
    "averageViewDuration": 22,
-   "averageViewPercentage": 83.47,
+   "averageViewPercentage": 83.57,
    "subscribersGained": 0,
    "likes": 11,
    "shares": 0,
@@ -85,7 +85,7 @@
   },
   {
    "video": "mrSpOKWEYmg",
-   "views": 891,
+   "views": 892,
    "estimatedMinutesWatched": 203,
    "averageViewDuration": 20,
    "averageViewPercentage": 86.07,
@@ -99,26 +99,11 @@
    "total_views": 892
   },
   {
-   "video": "syUNfQcFxH8",
-   "views": 762,
-   "estimatedMinutesWatched": 152,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 70.04,
-   "subscribersGained": 0,
-   "likes": 9,
-   "shares": 0,
-   "title": "GTA 6 Online Has No Release Date #shorts",
-   "privacy": "public",
-   "published": "2026-12-18T20:00:15Z",
-   "duration": "PT27S",
-   "total_views": 767
-  },
-  {
    "video": "1PCD-Z7pkPE",
-   "views": 754,
-   "estimatedMinutesWatched": 87,
+   "views": 779,
+   "estimatedMinutesWatched": 91,
    "averageViewDuration": 12,
-   "averageViewPercentage": 49.29,
+   "averageViewPercentage": 49.38,
    "subscribersGained": 1,
    "likes": 12,
    "shares": 0,
@@ -127,6 +112,21 @@
    "published": "2026-12-20T01:00:17Z",
    "duration": "PT26S",
    "total_views": 779
+  },
+  {
+   "video": "syUNfQcFxH8",
+   "views": 767,
+   "estimatedMinutesWatched": 153,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 70.25,
+   "subscribersGained": 0,
+   "likes": 9,
+   "shares": 0,
+   "title": "GTA 6 Online Has No Release Date #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T20:00:15Z",
+   "duration": "PT27S",
+   "total_views": 767
   },
   {
    "video": "MGWm8gMBbwY",
@@ -145,12 +145,12 @@
   },
   {
    "video": "Y1IVKx3ATFo",
-   "views": 667,
-   "estimatedMinutesWatched": 53,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 49.27,
+   "views": 704,
+   "estimatedMinutesWatched": 57,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 50.14999999999999,
    "subscribersGained": 0,
-   "likes": 6,
+   "likes": 7,
    "shares": 0,
    "title": "Never Pay to Flip Your GTA 6 Car #shorts",
    "privacy": "public",
@@ -256,14 +256,19 @@
    "averageViewPercentage": 64.96,
    "subscribersGained": 0,
    "likes": 3,
-   "shares": 0
+   "shares": 0,
+   "title": "Why Red Stars Are A Trap #shorts",
+   "privacy": "public",
+   "published": "2026-12-15T14:00:07Z",
+   "duration": "PT20S",
+   "total_views": 306
   },
   {
    "video": "8JCv8PkfSUM",
-   "views": 298,
-   "estimatedMinutesWatched": 26,
+   "views": 303,
+   "estimatedMinutesWatched": 27,
    "averageViewDuration": 9,
-   "averageViewPercentage": 41.02,
+   "averageViewPercentage": 40.83,
    "subscribersGained": 0,
    "likes": 2,
    "shares": 0,
@@ -272,6 +277,21 @@
    "published": "2026-12-19T14:00:17Z",
    "duration": "PT24S",
    "total_views": 303
+  },
+  {
+   "video": "8rJRMqOmLiU",
+   "views": 301,
+   "estimatedMinutesWatched": 32,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 60.14000000000001,
+   "subscribersGained": 0,
+   "likes": 5,
+   "shares": 0,
+   "title": "Hold This Button During A GTA 6 Robbery #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T12:00:28Z",
+   "duration": "PT24S",
+   "total_views": 314
   },
   {
    "video": "XW5otf2zu78",
@@ -290,10 +310,10 @@
   },
   {
    "video": "30LBVMTh8Sc",
-   "views": 248,
+   "views": 249,
    "estimatedMinutesWatched": 38,
    "averageViewDuration": 14,
-   "averageViewPercentage": 52.72,
+   "averageViewPercentage": 52.49,
    "subscribersGained": 0,
    "likes": 4,
    "shares": 0,
@@ -320,10 +340,10 @@
   },
   {
    "video": "DnGECJNvnpg",
-   "views": 214,
-   "estimatedMinutesWatched": 45,
+   "views": 215,
+   "estimatedMinutesWatched": 46,
    "averageViewDuration": 27,
-   "averageViewPercentage": 105.30999999999999,
+   "averageViewPercentage": 104.95999999999998,
    "subscribersGained": 0,
    "likes": 2,
    "shares": 0,
@@ -350,10 +370,10 @@
   },
   {
    "video": "CZ_jMFEX1Ys",
-   "views": 178,
+   "views": 180,
    "estimatedMinutesWatched": 15,
    "averageViewDuration": 11,
-   "averageViewPercentage": 42.52,
+   "averageViewPercentage": 42.07,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 2,
@@ -440,10 +460,10 @@
   },
   {
    "video": "_7fsbDbf5DA",
-   "views": 34,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 39.11,
+   "views": 41,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 41.72,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -452,6 +472,21 @@
    "published": "2026-12-20T13:00:27Z",
    "duration": "PT28S",
    "total_views": 42
+  },
+  {
+   "video": "8b5E1_BLyUg",
+   "views": 30,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 47.73,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Hides Two Secret Radio Stations #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T15:00:30Z",
+   "duration": "PT25S",
+   "total_views": 41
   },
   {
    "video": "KoLiS3LQlU4",
@@ -574,11 +609,26 @@
    "total_views": 11
   },
   {
+   "video": "Q0yAlmZZb2Y",
+   "views": 8,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 20.25,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Flip Overturned Cars In GTA 6 #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T17:00:17Z",
+   "duration": "PT24S",
+   "total_views": 10
+  },
+  {
    "video": "oSvIwGoGn7c",
-   "views": 7,
+   "views": 8,
    "estimatedMinutesWatched": 1,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 4.12,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 4.56,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -604,6 +654,21 @@
    "total_views": 6
   },
   {
+   "video": "d7u41ltzu50",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 1.9900000000000002,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "9 GTA 6 Hidden Mechanics: Myth or Fact?",
+   "privacy": "public",
+   "published": "2026-12-19T23:00:38Z",
+   "duration": "PT8M44S",
+   "total_views": 6
+  },
+  {
    "video": "rN3l1ki35Yk",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -616,7 +681,7 @@
    "privacy": "public",
    "published": "2026-12-20T15:00:14Z",
    "duration": "PT8M44S",
-   "total_views": 3
+   "total_views": 5
   },
   {
    "video": "MJu3RVqQxJk",
@@ -631,6 +696,21 @@
    "privacy": "private",
    "published": "2026-12-12T22:23:19Z",
    "duration": "PT33S",
+   "total_views": 2
+  },
+  {
+   "video": "SxmdEt6LoDQ",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 2.38,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
+   "privacy": "public",
+   "published": "2026-12-16T21:00:03Z",
+   "duration": "PT8M38S",
    "total_views": 2
   },
   {
@@ -649,36 +729,6 @@
    "total_views": 2
   },
   {
-   "video": "d7u41ltzu50",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 2.05,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "9 GTA 6 Hidden Mechanics: Myth or Fact?",
-   "privacy": "public",
-   "published": "2026-12-19T23:00:38Z",
-   "duration": "PT8M44S",
-   "total_views": 4
-  },
-  {
-   "video": "8b5E1_BLyUg",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 5,
-   "averageViewPercentage": 22.68,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "GTA 6 Hides Two Secret Radio Stations #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T15:00:30Z",
-   "duration": "PT25S",
-   "total_views": 40
-  },
-  {
    "video": "G673gWGBVK0",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -692,21 +742,6 @@
    "published": "2026-12-12T22:23:23Z",
    "duration": "PT33S",
    "total_views": 1
-  },
-  {
-   "video": "SxmdEt6LoDQ",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 3.5000000000000004,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
-   "privacy": "public",
-   "published": "2026-12-16T21:00:03Z",
-   "duration": "PT8M38S",
-   "total_views": 2
   },
   {
    "video": "hxkdnWshm9E",
@@ -739,21 +774,6 @@
    "total_views": 1
   },
   {
-   "video": "Q0yAlmZZb2Y",
-   "views": 0,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Flip Overturned Cars In GTA 6 #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T17:00:17Z",
-   "duration": "PT24S",
-   "total_views": 10
-  },
-  {
    "video": "vbZl0tqvL5I",
    "views": 0,
    "estimatedMinutesWatched": 0,
@@ -769,12 +789,76 @@
    "total_views": 0
   },
   {
+   "video": "xo8K4FgrMk0",
+   "title": "GTA 6 Has Three Fitness Stats, Not One #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T19:00:24Z",
+   "duration": "PT24S",
+   "total_views": 64
+  },
+  {
+   "video": "DyY-jOI_7Eg",
+   "title": "GTA 6 Fitness Explained: Strength, Cardio and Focus",
+   "privacy": "public",
+   "published": "2026-12-23T17:00:37Z",
+   "duration": "PT7M8S",
+   "total_views": 8
+  },
+  {
+   "video": "JFHf8uUq1ig",
+   "title": "Quit A GTA 6 Workout, Lose The Gains #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T14:00:17Z",
+   "duration": "PT23S",
+   "total_views": 14
+  },
+  {
+   "video": "rubdlt9bxAc",
+   "title": "Jason Starts GTA 6 With One Strong Stat #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T12:00:38Z",
+   "duration": "PT26S",
+   "total_views": 121
+  },
+  {
+   "video": "2ePJYEmwx_g",
+   "title": "GTA 6 Has 24 Ammu-Nation Stores #shorts",
+   "privacy": "private",
+   "published": "2026-12-23T11:22:56Z",
+   "duration": "PT23S",
+   "total_views": 0
+  },
+  {
+   "video": "o_wcZx75P9w",
+   "title": "GTA 6 Never Truly Loses Your Guns #shorts",
+   "privacy": "private",
+   "published": "2026-12-23T11:22:52Z",
+   "duration": "PT23S",
+   "total_views": 0
+  },
+  {
+   "video": "rGqQLSwWV00",
+   "title": "A Gun You Pick Up Can't Be Upgraded #shorts",
+   "privacy": "private",
+   "published": "2026-12-23T11:22:50Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "b7cONs0QKdc",
+   "title": "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
+   "privacy": "private",
+   "published": "2026-12-23T11:22:37Z",
+   "duration": "PT6M34S",
+   "total_views": 0
+  },
+  {
    "video": "i8PBtsx1jaQ",
    "title": "GTA 6 Garage Limit Can Block You #shorts",
    "privacy": "public",
    "published": "2026-12-22T18:00:37Z",
    "duration": "PT25S",
-   "total_views": 36
+   "total_views": 34
   },
   {
    "video": "S-p5GDBg1pU",
@@ -790,7 +874,7 @@
    "privacy": "public",
    "published": "2026-12-22T15:00:22Z",
    "duration": "PT23S",
-   "total_views": 12
+   "total_views": 23
   },
   {
    "video": "2OXeiM2qoUg",
@@ -798,39 +882,7 @@
    "privacy": "public",
    "published": "2026-12-22T13:00:12Z",
    "duration": "PT22S",
-   "total_views": 46
-  },
-  {
-   "video": "xo8K4FgrMk0",
-   "title": "GTA 6 Has Three Fitness Stats, Not One #shorts",
-   "privacy": "private",
-   "published": "2026-12-22T11:11:24Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "JFHf8uUq1ig",
-   "title": "Quit A GTA 6 Workout, Lose The Gains #shorts",
-   "privacy": "private",
-   "published": "2026-12-22T11:11:21Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "rubdlt9bxAc",
-   "title": "Jason Starts GTA 6 With One Strong Stat #shorts",
-   "privacy": "private",
-   "published": "2026-12-22T11:11:17Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "DyY-jOI_7Eg",
-   "title": "GTA 6 Fitness Explained: Strength, Cardio and Focus",
-   "privacy": "private",
-   "published": "2026-12-22T11:11:08Z",
-   "duration": "PT7M8S",
-   "total_views": 0
+   "total_views": 51
   },
   {
    "video": "vJNw6fLU29o",
@@ -839,14 +891,6 @@
    "published": "2026-12-21T18:00:06Z",
    "duration": "PT8M8S",
    "total_views": 0
-  },
-  {
-   "video": "8rJRMqOmLiU",
-   "title": "Hold This Button During A GTA 6 Robbery #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T12:00:28Z",
-   "duration": "PT24S",
-   "total_views": 314
   },
   {
    "video": "FPH8lvdyB-o",

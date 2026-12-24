@@ -1,18 +1,10 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **st 23. 12. 18:00** – GTA 6 Fitness Explained: Strength, Cardio and Focus
-Připravených scénářů ve frontě: **6**
+Další video vyjde: **čt 24. 12. 16:00** – GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know
+Připravených scénářů ve frontě: **5**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| st 16. 12. 14:00 | Short | GTA 6 Critics Say 99, Users Say 6 | https://youtu.be/y_0_ctWoSnQ |
-| st 16. 12. 16:00 | Video | 5 GTA 6 Headlines: Confirmed, Reported or Guess? | https://youtu.be/n1P4j6qZiXM |
-| st 16. 12. 17:00 | Short | Xbox Banned Players For an Achievement | https://youtu.be/_W03gY1uFJE |
-| st 16. 12. 19:00 | Short | GTA 6 Online: Fact vs Report | https://youtu.be/EHNMM__shLw |
-| st 16. 12. 22:00 | Video | Leonida vs Real Florida: Where Did the Rest of the State Go? | https://youtu.be/SxmdEt6LoDQ |
-| st 16. 12. 23:00 | Short | Leonida Is Tiny Compared To Florida | https://youtu.be/RnW_o4nnlEA |
-| čt 17. 12. 01:00 | Short | Rockstar Put A Mountain In Florida | https://youtu.be/HA0V7J8-9KU |
-| čt 17. 12. 03:00 | Short | Grassrivers Is Really The Everglades | https://youtu.be/KoLiS3LQlU4 |
 | čt 17. 12. 13:00 | Short | Three GTA 6 Patches in 19 Days | https://youtu.be/txO21k7A9-o |
 | čt 17. 12. 16:00 | Short | No GTA 6 Patch Added New Content | https://youtu.be/Wcso95lXZPA |
 | čt 17. 12. 18:00 | Short | Rockstar's GTA 6 Patch Notes Skip Things | https://youtu.be/30LBVMTh8Sc |
@@ -53,3 +45,7 @@ Připravených scénářů ve frontě: **6**
 | čt 24. 12. 16:00 | Video | GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know | https://youtu.be/b7cONs0QKdc |
 | čt 24. 12. 17:00 | Short | GTA 6 Never Truly Loses Your Guns | https://youtu.be/o_wcZx75P9w |
 | čt 24. 12. 19:00 | Short | GTA 6 Has 24 Ammu-Nation Stores | https://youtu.be/2ePJYEmwx_g |
+| pá 25. 12. 13:00 | Short | GTA 6 Cash in Your Pocket Isn't Safe | https://youtu.be/ykwDsvCv8xk |
+| pá 25. 12. 16:00 | Short | The Boring GTA 6 Money Habit | https://youtu.be/n2QR6yACelc |
+| pá 25. 12. 18:00 | Short | The Safest Money in GTA 6 | https://youtu.be/LgLz5xHVIwI |
+| pá 25. 12. 19:00 | Video | How to Make Money in GTA 6 Without Glitches: 4 Methods Compared | https://youtu.be/LUNRWjh_pJ8 |
