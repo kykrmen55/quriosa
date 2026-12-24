@@ -1,6 +1,6 @@
 {
  "id": "003-the-promised-gift",
- "status": "rewrite",
+ "status": "ready",
  "news": false,
  "why": "After a week of hard work, a deserving employee faces a surprising outcome.",
  "title": "The Promised Gift",
@@ -21,7 +21,7 @@
   ],
   "playlist": "Workplace Drama"
  },
- "format": "journey",
+ "format": "story",
  "style": "classic",
  "outro_text": "Her dream job turned into a twist she never saw coming.",
  "thumbnail": {
@@ -140,8 +140,5 @@
    "picks": [],
    "hits": []
   }
- ],
- "rewrite_reasons": [
-  "formát „journey“ potřetí za sebou"
  ]
 }

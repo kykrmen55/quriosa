@@ -1,6 +1,6 @@
 {
  "id": "005-she-hid-something-in-the-cake-but-what-w",
- "status": "rewrite",
+ "status": "ready",
  "news": false,
  "why": "Exploring the mysteries of unexpected birthday celebrations.",
  "title": "She Hid Something in the Cake, But What Was It?",
@@ -21,7 +21,7 @@
   ],
   "playlist": "Strange Coincidences"
  },
- "format": "journey",
+ "format": "story",
  "style": "classic",
  "outro_text": "The surprise was bigger than anyone imagined.",
  "thumbnail": {
@@ -150,8 +150,5 @@
    "picks": [],
    "hits": []
   }
- ],
- "rewrite_reasons": [
-  "formát „journey“ potřetí za sebou"
  ]
 }

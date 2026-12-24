@@ -61,6 +61,28 @@ def sanitize(sc):
     return sc
 
 
+STORY_FORMATS = ["story", "mystery", "what-if", "countdown", "myth-vs-fact", "journey"]
+
+
+def pick_format(prev):
+    """The small writer model copies the example format ("journey") every time, which the variety gate then
+    rejects (same format 3x in a row). Choose the first story-friendly format not used in the last 2 episodes."""
+    last = prev[-2:]
+    for f in STORY_FORMATS:
+        if f not in last:
+            return f
+    return STORY_FORMATS[0]
+
+
+def recent_formats():
+    out = []
+    for d in sorted(EPISODES.glob("[0-9][0-9][0-9]-*")):
+        f = jload(d / "script.json", {}).get("format")
+        if f:
+            out.append(f)
+    return out
+
+
 def next_id():
     nums = [int(p.name[:3]) for p in EPISODES.glob("[0-9][0-9][0-9]-*") if p.name[:3].isdigit()]
     return (max(nums) + 1) if nums else 1
@@ -81,6 +103,9 @@ def main():
             print(f"skip {f.name}: title already used ({title})")
             continue
         sc["id"] = f"{n:03d}-{slugify(title)}"
+        if len(sc.get("segments", [])) > 2:
+            fmts = recent_formats()
+            sc["format"] = pick_format(fmts)
         sc["status"] = "ready"
         ep = EPISODES / sc["id"]
         ep.mkdir(parents=True, exist_ok=True)

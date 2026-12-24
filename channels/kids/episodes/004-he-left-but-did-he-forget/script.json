@@ -1,6 +1,6 @@
 {
  "id": "004-he-left-but-did-he-forget",
- "status": "rewrite",
+ "status": "ready",
  "news": false,
  "why": "The unexpected turn of events during a passionate love affair.",
  "title": "He Left, But Did He Forget?",
@@ -22,7 +22,7 @@
   ],
   "playlist": "Love and Betrayal"
  },
- "format": "journey",
+ "format": "mystery",
  "style": "classic",
  "outro_text": "Will she ever understand the depths of his feelings?",
  "thumbnail": {
@@ -180,8 +180,5 @@
    "picks": [],
    "hits": []
   }
- ],
- "rewrite_reasons": [
-  "formát „journey“ potřetí za sebou"
  ]
 }

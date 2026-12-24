@@ -62,6 +62,7 @@
   "error": "queue empty in catch-up run",
   "output_tail": [],
   "traceback": "NoneType: None\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "Queue was empty because the variety gate rejected 003-006 (format 'journey' 3x in a row, writer always copies it); set varied formats, episodes ready again, and kids_import.py now rotates the format automatically"
  }
 ]

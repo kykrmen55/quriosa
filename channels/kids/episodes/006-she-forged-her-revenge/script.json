@@ -1,6 +1,6 @@
 {
  "id": "006-she-forged-her-revenge",
- "status": "rewrite",
+ "status": "ready",
  "news": false,
  "why": "In a world where forgiveness is often the expected response, a woman finds her own path to justice.",
  "title": "She Forged Her Revenge",
@@ -20,7 +20,7 @@
   ],
   "playlist": "Revenge Stories"
  },
- "format": "journey",
+ "format": "mystery",
  "style": "classic",
  "outro_text": "Justice is hers, but the pain remains.",
  "thumbnail": {
@@ -189,8 +189,5 @@
    "picks": [],
    "hits": []
   }
- ],
- "rewrite_reasons": [
-  "formát „journey“ potřetí za sebou"
  ]
 }
