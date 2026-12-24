@@ -1,0 +1,525 @@
+{
+ "id": "037-bepicolombo-mercury-two-orbiters",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: ESA/JAXA BepiColombo orbiters separated at Mercury on 2026-12-09 (news this month). Space is our proven subject; news-explainer format, search-style title.",
+ "title": "BepiColombo at Mercury: Why Send Two Spacecraft?",
+ "title_options": [
+  "BepiColombo at Mercury: Why Send Two Spacecraft?",
+  "What Is BepiColombo Doing at Mercury?",
+  "Why Did It Take Eight Years to Reach Mercury?"
+ ],
+ "topic": "BepiColombo orbiters MPO and Mio separate at Mercury, why two spacecraft, eight-year cruise, heat, ice and open questions",
+ "category": "space",
+ "publish": {
+  "description_hook": "After eight years in space, ESA's and JAXA's BepiColombo separated into two orbiters at Mercury on 9 December 2026. Here is why two spacecraft were needed and what they are looking for.",
+  "tags": [
+   "bepicolombo",
+   "mercury",
+   "mercury mission",
+   "esa",
+   "jaxa",
+   "mio",
+   "mercury planetary orbiter",
+   "space news"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Solar system book",
+    "q": "solar system book"
+   },
+   {
+    "label": "Telescope for beginners",
+    "q": "beginner telescope"
+   }
+  ]
+ },
+ "format": "news-explainer",
+ "style": "clean",
+ "grade": "space",
+ "outro_text": "TWO EYES ON MERCURY",
+ "next_videos": [
+  {
+   "thumb": "../029-bennu-sample-phosphorus/thumbnail.png",
+   "title": "What Did NASA Find in the Asteroid Bennu Sample?",
+   "video_id": "0FQR0Wv1aLk"
+  },
+  {
+   "thumb": "../028-first-stars-hebe/thumbnail.png",
+   "title": "Did Webb Just Find the First Stars Ever Born?",
+   "video_id": "1pvTy4K1h7g"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "TWO ARRIVE",
+  "highlight": "TWO",
+  "badge": "8 YEARS",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
+  "https://en.wikipedia.org/wiki/BepiColombo",
+  "https://www.sciencedaily.com/news/space_time/nasa"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Two spacecraft just separated at Mercury after an eight-year trip, and no mission has ever orbited the planet this way. Stay, and you will learn why Europe and Japan sent two, and what they are hunting.",
+   "queries": [
+    "BepiColombo",
+    "Mercury planet",
+    "Ariane 5 launch"
+   ],
+   "vqueries": [
+    "rocket launch night",
+    "planet mercury"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The split",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On the night of the ninth of December, twenty twenty-six, a spacecraft stack called BepiColombo came apart. It had left Earth on an Ariane 5 rocket on the twentieth of October, twenty eighteen, weighing about four thousand one hundred kilograms. Inside were two orbiters. One is the Mercury Planetary Orbiter, built by the European Space Agency. The other is Mio, built by Japan's space agency, JAXA. Each now heads for its own orbit. That makes BepiColombo the first mission to orbit Mercury with two spacecraft at the same time. A planet that small, and two spacecraft? Why?",
+   "queries": [
+    "BepiColombo",
+    "Mercury Planetary Orbiter",
+    "Mio spacecraft JAXA"
+   ],
+   "vqueries": [
+    "spacecraft in space",
+    "satellite orbit earth"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Why two?",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the problem. Mercury has a magnetic field, and it is wrapped in a bubble of charged particles that changes fast. Scientists say it shifts quickly in both space and time. Imagine one weather station. If the wind changes, did the weather change, or did you just move the station? You cannot tell. With two stations, you can. That is the idea. The European orbiter flies low, planned at about four hundred eighty by fifteen hundred kilometres up, to map the surface. Mio flies far out, planned at about five hundred ninety by eleven thousand six hundred forty kilometres, to watch the magnetic bubble. One is a close-up camera. The other is a wide-angle lens. But why did it take eight years to get there?",
+   "queries": [
+    "Mercury magnetosphere",
+    "Mercury planet MESSENGER",
+    "magnetic field earth"
+   ],
+   "vqueries": [
+    "magnetic field",
+    "planet mercury"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Eight-year trip",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Mercury sounds close, but it sits deep inside the Sun's gravity well. A spacecraft falling toward the Sun speeds up, and then it must slow down enough to be caught by a planet that has almost no air to help. So BepiColombo used gravity like a brake. Its route included nine planetary flybys: one at Earth, two at Venus and six at Mercury itself. The plan was a cruise of seven years and one month. The real trip lasted eight years and one month, about a year longer. Patience is a strange thing to need in a spacecraft. And what does it do once it is finally there?",
+   "queries": [
+    "BepiColombo flyby Mercury",
+    "Venus planet",
+    "Earth from space"
+   ],
+   "vqueries": [
+    "venus planet",
+    "solar system"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Not the first visit",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Remember, this is not Mercury's first visitor. NASA's MESSENGER spacecraft orbited the planet from twenty eleven to twenty fifteen, and it changed what we know. Mercury is small, about four thousand eight hundred eighty kilometres wide, only a bit larger than our Moon at three thousand four hundred seventy-four. It goes around the Sun in just eighty-eight days. So why go back? Because one orbiter gave us a great map, but it could not see the planet and its magnetic bubble from two places at once. Think of it like watching a football match from a single seat. You see the play, but you miss what is happening behind you. A second viewpoint turns a snapshot into a story. And that story is about to get very hot.",
+   "queries": [
+    "MESSENGER spacecraft",
+    "Mercury planet MESSENGER",
+    "Moon"
+   ],
+   "vqueries": [
+    "moon surface",
+    "planet mercury"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Crossing_the_Chasm.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If space engineering is your thing, subscribe. There is a new fact video every day. Now, back to the hottest part of this story.",
+   "queries": [
+    "Space"
+   ],
+   "vqueries": [
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s07",
+   "chapter": "The heat",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Mercury is brutal. Its surface can reach about four hundred fifty degrees Celsius, or eight hundred forty-two Fahrenheit. That is roughly the heat of a pizza oven, but for a planet. The orbiter's solar array has to stay below two hundred degrees Celsius, about three hundred ninety Fahrenheit, even while it faces the Sun. So the engineers tilt the panels away from the light on purpose. Think of it like standing near a fire and turning your hand sideways so it does not burn. The trick is simple but vital: the panels catch enough light for power, and no more. Too much light, and the very thing that feeds the spacecraft would cook it. Yet the same planet has ice. How is that possible?",
+   "queries": [
+    "Mercury surface",
+    "Mercury crater",
+    "Sun"
+   ],
+   "vqueries": [
+    "sun heat",
+    "volcano lava"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Ice and mysteries",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This is one of the big questions for the mission: why is there ice in craters at Mercury's poles? Probably because some crater floors never see the Sun, so they stay cold. But the details are still being worked out. There are two more puzzles. Why does Mercury have a magnetic field at all? A planet that small should have cooled long ago. And what are the strange hollows on its surface, bright shallow pits no one has fully explained? A 2020 article from the European Space Agency also notes that Mercury seems to have an unusually large inner core for its size. If that is right, it could tell us how small rocky planets are built, which is a question that reaches far beyond Mercury. The mission is designed to attack all of these puzzles together, with the close orbiter and the far orbiter comparing notes. So scientists still disagree on many answers. Now, when will they get them?",
+   "queries": [
+    "Mercury hollows",
+    "Mercury north pole",
+    "Mercury craters MESSENGER"
+   ],
+   "vqueries": [
+    "planet surface",
+    "ice crater"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "What comes next",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the payoff. The orbiters are still on their way to their final orbits. According to the European Space Agency, routine science operations are scheduled to start in April twenty twenty-seven. The main mission is planned to run until about April twenty twenty-eight, with an extension possible after that. For you, the meaning is simple. When news says two spacecraft are at Mercury, you now know it is not a duplicate. It is a pair of eyes, one close and one far. So the best data has not even arrived yet. The first time two spacecraft watch one small, scorched planet together is only beginning. If you want to go even further out, watch the next video on this channel, where we leave the Sun behind and head for the edge of the solar system.",
+   "queries": [
+    "BepiColombo",
+    "Mercury planet",
+    "solar system planets"
+   ],
+   "vqueries": [
+    "planet mercury",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Two Spacecraft Just Reached Mercury",
+   "text": "Two spacecraft just reached Mercury together, and that has never happened before. One is European. One is Japanese. They left Earth in twenty eighteen and separated on the ninth of December, twenty twenty-six. One flies low to map the surface. The other watches the magnetic bubble. Why two? Because one alone cannot tell if the weather changed or if it just moved. Two spacecraft just reached Mercury together.",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "BepiColombo is the first mission to orbit Mercury with two spacecraft.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#mercury",
+    "#bepicolombo"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Getting to Mercury Took Eight Years",
+   "text": "Eight years. That is how long this spacecraft needed to reach the planet next to the Sun. It was planned to take seven. It flew past Earth once, Venus twice and Mercury six times, using gravity as a brake. Mercury is close, but falling toward the Sun makes you fast, and stopping is the hard part. Eight years. That is how long it took.",
+   "source_segs": [
+    "s04"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "BepiColombo needed eight years and nine flybys to reach Mercury.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#mercury",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Mercury Is Scorching, Yet Has Ice",
+   "text": "This planet can reach four hundred fifty degrees Celsius, and it still has ice. Some craters at Mercury's poles never see sunlight, so they stay cold. The orbiters will study why that ice is there. Their solar panels must stay under two hundred degrees, so engineers tilt them away from the Sun. A planet hot enough to melt lead, with ice. This planet can reach four hundred fifty degrees Celsius.",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "Mercury reaches about 450 C but has ice in permanently shadowed craters.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#mercury",
+    "#facts"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "BepiColombo u Merkuru: proč poslat dvě sondy?",
+   "hook": "Dvě sondy se u Merkuru oddělily po osmi letech cesty. Proč jich Evropa a Japonsko poslaly dvě a co hledají?",
+   "shorts": {
+    "sh1": "Dvě sondy právě dorazily k Merkuru",
+    "sh2": "Cesta k Merkuru trvala osm let",
+    "sh3": "Merkur žhne a přesto má led"
+   }
+  },
+  "sk": {
+   "title": "BepiColombo pri Merkúre: prečo dve sondy?",
+   "hook": "Dve sondy sa pri Merkúre oddelili po ôsmich rokoch letu. Prečo ich Európa a Japonsko poslali dve a čo hľadajú?",
+   "shorts": {
+    "sh1": "Dve sondy práve dorazili k Merkúru",
+    "sh2": "Cesta k Merkúru trvala osem rokov",
+    "sh3": "Merkúr žeravý, a predsa má ľad"
+   }
+  },
+  "pl": {
+   "title": "BepiColombo przy Merkurym: po co dwie sondy?",
+   "hook": "Dwie sondy rozdzieliły się przy Merkurym po ośmiu latach lotu. Dlaczego Europa i Japonia wysłały dwie i czego szukają?",
+   "shorts": {
+    "sh1": "Dwie sondy właśnie dotarły do Merkurego",
+    "sh2": "Lot na Merkurego trwał osiem lat",
+    "sh3": "Merkury płonie, a ma lód"
+   }
+  },
+  "de": {
+   "title": "BepiColombo am Merkur: Warum zwei Raumsonden?",
+   "hook": "Nach acht Jahren Flug haben sich zwei Sonden am Merkur getrennt. Warum schicken Europa und Japan zwei, und wonach suchen sie?",
+   "shorts": {
+    "sh1": "Zwei Sonden sind gerade am Merkur angekommen",
+    "sh2": "Der Flug zum Merkur dauerte acht Jahre",
+    "sh3": "Der Merkur glüht und hat trotzdem Eis"
+   }
+  },
+  "fr": {
+   "title": "BepiColombo à Mercure : pourquoi deux sondes ?",
+   "hook": "Après huit ans de voyage, deux sondes se sont séparées près de Mercure. Pourquoi l'Europe et le Japon en ont-ils envoyé deux, et que cherchent-elles ?",
+   "shorts": {
+    "sh1": "Deux sondes viennent d'arriver à Mercure",
+    "sh2": "Il a fallu huit ans pour atteindre Mercure",
+    "sh3": "Mercure brûle, et pourtant elle a de la glace"
+   }
+  },
+  "es": {
+   "title": "BepiColombo en Mercurio: ¿por qué dos sondas?",
+   "hook": "Tras ocho años de viaje, dos sondas se separaron en Mercurio. ¿Por qué Europa y Japón enviaron dos y qué buscan?",
+   "shorts": {
+    "sh1": "Dos sondas acaban de llegar a Mercurio",
+    "sh2": "Llegar a Mercurio tardó ocho años",
+    "sh3": "Mercurio abrasa y aun así tiene hielo"
+   }
+  },
+  "pt": {
+   "title": "BepiColombo em Mercúrio: por que duas sondas?",
+   "hook": "Depois de oito anos de viagem, duas sondas se separaram em Mercúrio. Por que a Europa e o Japão enviaram duas e o que procuram?",
+   "shorts": {
+    "sh1": "Duas sondas acabaram de chegar a Mercúrio",
+    "sh2": "Chegar a Mercúrio levou oito anos",
+    "sh3": "Mercúrio queima e mesmo assim tem gelo"
+   }
+  },
+  "it": {
+   "title": "BepiColombo su Mercurio: perché due sonde?",
+   "hook": "Dopo otto anni di viaggio, due sonde si sono separate presso Mercurio. Perché Europa e Giappone ne hanno mandate due e cosa cercano?",
+   "shorts": {
+    "sh1": "Due sonde sono appena arrivate su Mercurio",
+    "sh2": "Arrivare a Mercurio ha richiesto otto anni",
+    "sh3": "Mercurio è rovente, eppure ha il ghiaccio"
+   }
+  },
+  "nl": {
+   "title": "BepiColombo bij Mercurius: waarom twee sondes?",
+   "hook": "Na acht jaar reizen scheidden twee sondes bij Mercurius. Waarom stuurden Europa en Japan er twee, en wat zoeken ze?",
+   "shorts": {
+    "sh1": "Twee sondes zijn net bij Mercurius aangekomen",
+    "sh2": "De reis naar Mercurius duurde acht jaar",
+    "sh3": "Mercurius gloeit en heeft toch ijs"
+   }
+  },
+  "sv": {
+   "title": "BepiColombo vid Merkurius: varför två rymdsonder?",
+   "hook": "Efter åtta års resa skildes två sonder åt vid Merkurius. Varför skickade Europa och Japan två, och vad letar de efter?",
+   "shorts": {
+    "sh1": "Två sonder har precis nått Merkurius",
+    "sh2": "Resan till Merkurius tog åtta år",
+    "sh3": "Merkurius är glödhet men har ändå is"
+   }
+  },
+  "tr": {
+   "title": "BepiColombo Merkür'de: Neden iki uzay aracı?",
+   "hook": "Sekiz yıllık yolculuğun ardından iki uzay aracı Merkür'de ayrıldı. Avrupa ve Japonya neden iki araç gönderdi, neyin peşindeler?",
+   "shorts": {
+    "sh1": "İki uzay aracı az önce Merkür'e ulaştı",
+    "sh2": "Merkür'e varmak sekiz yıl sürdü",
+    "sh3": "Merkür kavruluyor ama buzu var"
+   }
+  },
+  "ru": {
+   "title": "BepiColombo у Меркурия: зачем два аппарата?",
+   "hook": "После восьми лет полёта два аппарата разделились у Меркурия. Зачем Европа и Япония отправили два и что они ищут?",
+   "shorts": {
+    "sh1": "Два аппарата только что долетели до Меркурия",
+    "sh2": "Путь к Меркурию занял восемь лет",
+    "sh3": "Меркурий раскалён, но во льду"
+   }
+  },
+  "uk": {
+   "title": "BepiColombo біля Меркурія: навіщо два апарати?",
+   "hook": "Після восьми років польоту два апарати розділилися біля Меркурія. Навіщо Європа та Японія відправили два і що вони шукають?",
+   "shorts": {
+    "sh1": "Два апарати щойно долетіли до Меркурія",
+    "sh2": "Дорога до Меркурія тривала вісім років",
+    "sh3": "Меркурій розпечений, але має лід"
+   }
+  },
+  "ar": {
+   "title": "بيبيكولومبو عند عطارد: لماذا مركبتان؟",
+   "hook": "بعد ثماني سنوات من الرحلة انفصلت مركبتان عند عطارد. لماذا أرسلت أوروبا واليابان مركبتين وماذا تبحثان عنه؟",
+   "shorts": {
+    "sh1": "مركبتان وصلتا للتو إلى عطارد",
+    "sh2": "الوصول إلى عطارد استغرق ثماني سنوات",
+    "sh3": "عطارد يشتعل ومع ذلك فيه جليد"
+   }
+  },
+  "hi": {
+   "title": "बुध ग्रह पर बेपिकोलंबो: दो यान क्यों?",
+   "hook": "आठ साल की यात्रा के बाद दो यान बुध के पास अलग हुए। यूरोप और जापान ने दो यान क्यों भेजे और वे क्या खोज रहे हैं?",
+   "shorts": {
+    "sh1": "दो यान अभी बुध ग्रह पहुँचे हैं",
+    "sh2": "बुध तक पहुँचने में आठ साल लगे",
+    "sh3": "बुध तपता है, फिर भी वहाँ बर्फ है"
+   }
+  },
+  "id": {
+   "title": "BepiColombo di Merkurius: kenapa dua wahana?",
+   "hook": "Setelah delapan tahun perjalanan, dua wahana berpisah di Merkurius. Mengapa Eropa dan Jepang mengirim dua, dan apa yang dicari?",
+   "shorts": {
+    "sh1": "Dua wahana baru saja tiba di Merkurius",
+    "sh2": "Mencapai Merkurius butuh delapan tahun",
+    "sh3": "Merkurius membara tapi punya es"
+   }
+  },
+  "ja": {
+   "title": "水星のベピコロンボ：なぜ探査機は2機？",
+   "hook": "8年の旅の末、2機の探査機が水星で分離しました。なぜ欧州と日本は2機を送り、何を探すのでしょう？",
+   "shorts": {
+    "sh1": "2機の探査機が水星に到着した",
+    "sh2": "水星到着まで8年かかった",
+    "sh3": "灼熱の水星に氷がある"
+   }
+  },
+  "ko": {
+   "title": "수성의 베피콜롬보: 왜 탐사선이 두 대일까?",
+   "hook": "8년의 여정 끝에 두 탐사선이 수성에서 분리됐습니다. 유럽과 일본은 왜 두 대를 보냈고 무엇을 찾을까요?",
+   "shorts": {
+    "sh1": "탐사선 두 대가 막 수성에 도착했다",
+    "sh2": "수성까지 가는 데 8년이 걸렸다",
+    "sh3": "수성은 펄펄 끓는데 얼음이 있다"
+   }
+  },
+  "vi": {
+   "title": "BepiColombo ở Sao Thủy: vì sao cần hai tàu?",
+   "hook": "Sau tám năm bay, hai tàu vũ trụ đã tách nhau tại Sao Thủy. Vì sao châu Âu và Nhật gửi hai tàu và họ tìm gì?",
+   "shorts": {
+    "sh1": "Hai tàu vũ trụ vừa tới Sao Thủy",
+    "sh2": "Đến Sao Thủy mất tám năm",
+    "sh3": "Sao Thủy nóng rực mà vẫn có băng"
+   }
+  },
+  "th": {
+   "title": "เบปีโคลอมโบที่ดาวพุธ: ทำไมต้องสองยาน?",
+   "hook": "หลังเดินทางแปดปี ยานสองลำแยกตัวที่ดาวพุธ ทำไมยุโรปและญี่ปุ่นส่งไปสองลำ และกำลังค้นหาอะไร?",
+   "shorts": {
+    "sh1": "ยานสองลำเพิ่งถึงดาวพุธ",
+    "sh2": "เดินทางไปดาวพุธนานแปดปี",
+    "sh3": "ดาวพุธร้อนจัดแต่กลับมีน้ำแข็ง"
+   }
+  }
+ }
+}
