@@ -53,5 +53,15 @@
   "traceback": "NoneType: None\n",
   "fixed": true,
   "fix": "Queue now holds 002-the-missing-phone (writer fixed in 57de3ac: Shorts as plain-text prompts, good episodes kept); next run uploads it"
+ },
+ {
+  "time": "2026-12-24T13:48:44Z",
+  "channel": "kids",
+  "episode": "-",
+  "step": "fronta scénářů",
+  "error": "queue empty in catch-up run",
+  "output_tail": [],
+  "traceback": "NoneType: None\n",
+  "fixed": false
  }
 ]
