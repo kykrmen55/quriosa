@@ -1,6 +1,6 @@
 {
  "id": "003-the-promised-gift",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "After a week of hard work, a deserving employee faces a surprising outcome.",
  "title": "The Promised Gift",
@@ -44,7 +44,12 @@
     "team's reaction"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    0,
+    3
+   ]
   },
   {
    "id": "s02",
@@ -59,7 +64,13 @@
     "team's response"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    3
+   ]
   },
   {
    "id": "s03",
@@ -74,7 +85,13 @@
     "cheaper rewards"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    3
+   ]
   },
   {
    "id": "s04",
@@ -89,7 +106,12 @@
     "unexpected twist"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    1,
+    3
+   ]
   },
   {
    "id": "s05",
@@ -104,7 +126,13 @@
     "unexpected gift"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    3
+   ]
   }
  ],
  "shorts": [
@@ -139,6 +167,18 @@
    ],
    "picks": [],
    "hits": []
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../001-the-space-mission/thumbnail.png",
+   "title": "The Space Mission",
+   "video_id": "qGE6eE3vmFk"
+  },
+  {
+   "thumb": "../002-the-missing-phone/thumbnail.png",
+   "title": "The Missing Phone",
+   "video_id": "VOji_rWhjP0"
   }
  ]
 }

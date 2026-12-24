@@ -1,7 +1,7 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **st 23. 12. 18:00** – The Missing Phone
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **pá 25. 12. 19:00** – The Promised Gift
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -15,3 +15,7 @@ Připravených scénářů ve frontě: **2**
 | st 23. 12. 15:00 | Short | Old Coins in a New Wallet | https://youtu.be/iF5BB4o2eLg |
 | st 23. 12. 18:00 | Video | The Missing Phone | https://youtu.be/VOji_rWhjP0 |
 | st 23. 12. 20:00 | Short | Lost & Found | https://youtu.be/iCUHHfw7YqI |
+| pá 25. 12. 13:00 | Short | A Secret Birthday Celebration | https://youtu.be/BI-d4yq8LKQ |
+| pá 25. 12. 16:00 | Short | Her Coffee Always Melted | https://youtu.be/CQur9Ako_ds |
+| pá 25. 12. 18:00 | Short | The Night Before | https://youtu.be/9nROPG2vC4U |
+| pá 25. 12. 19:00 | Video | The Promised Gift | https://youtu.be/LKCM8OAf78k |
