@@ -1,6 +1,6 @@
 {
  "id": "003-the-promised-gift",
- "status": "ready",
+ "status": "rewrite",
  "news": false,
  "why": "After a week of hard work, a deserving employee faces a surprising outcome.",
  "title": "The Promised Gift",
@@ -140,5 +140,8 @@
    "picks": [],
    "hits": []
   }
+ ],
+ "rewrite_reasons": [
+  "formát „journey“ potřetí za sebou"
  ]
 }

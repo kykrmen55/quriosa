@@ -1,0 +1,157 @@
+{
+ "id": "005-she-hid-something-in-the-cake-but-what-w",
+ "status": "rewrite",
+ "news": false,
+ "why": "Exploring the mysteries of unexpected birthday celebrations.",
+ "title": "She Hid Something in the Cake, But What Was It?",
+ "title_options": [
+  "The Surprise in the Cake",
+  "A Birthday Mystery Unveiled",
+  "Her Secret Revealed"
+ ],
+ "topic": "Strange Coincidences",
+ "category": "story",
+ "publish": {
+  "description_hook": "A best friend's birthday celebration takes an unexpected turn when a hidden note changes everything.",
+  "tags": [
+   "birthday celebration",
+   "unexpected surprises",
+   "best friends",
+   "hidden surprises"
+  ],
+  "playlist": "Strange Coincidences"
+ },
+ "format": "journey",
+ "style": "classic",
+ "outro_text": "The surprise was bigger than anyone imagined.",
+ "thumbnail": {
+  "headline": "She Hid Something in the Cake, But What Was It?",
+  "highlight": "Unexpected Surprises",
+  "badge": "Mystery Unveiled",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Preparing the Cake",
+   "vqueries": [
+    "baking a cake",
+    "woman in kitchen",
+    "happy birthday"
+   ],
+   "text": "Lena had meticulously planned her best friend’s birthday party for weeks. Today, she baked the centerpiece: a decadent chocolate cake layered with her friend’s favorite fruits, the kitchen scenting the air with sweet promise. Lena’s hands trembled as she placed the final layer on the cake, her knuckles white from gripping the spatula tightly. 'I want to make this perfect,' she whispered, placing a small, delicate gift under the fruit layer, hidden from sight.",
+   "queries": [
+    "baking a cake",
+    "woman in kitchen",
+    "happy birthday"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s02",
+   "chapter": "The Party Begins",
+   "vqueries": [
+    "party starts",
+    "people gather",
+    "birthday candles lit"
+   ],
+   "text": "The party's jovial energy filled the room, with guests laughing and chatting merrily. As Lena turned to blow out the candles, she felt a knot of nervousness in her stomach. 'Ready, girls? One for the wish!' she chirped, her voice slightly shaky. Everyone gathered around the cake except for her best friend, Sarah, who looked genuinely confused. Lena's heart sank as she realized the cake wasn't even lit. \"Did we forget to order a cake?\" Sarah asked, her tone of bewilderment making Lena's cheeks flush with embarrassment.",
+   "queries": [
+    "party starts",
+    "people gather",
+    "birthday candles lit"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The Hidden Note",
+   "vqueries": [
+    "note on cake",
+    "surprise note",
+    "friend looks shocked"
+   ],
+   "text": "'Happy birthday! But here’s your gift —' Lena started, only to watch as her friend’s eyes widened when she saw the note. 'What’s this? What does it mean?' Lena could only smile awkwardly, her mind racing with possible explanations.",
+   "queries": [
+    "note on cake",
+    "surprise note",
+    "friend looks shocked"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The Note’s Contents",
+   "vqueries": [
+    "note with message",
+    "friend reads note",
+    "surprise revealed"
+   ],
+   "text": "The note read, \"Do you remember our secret?\" Lena's friend's face flushed red. \"It’s been 10 years since we promised to tell, but I didn’t forget. Read it yourself.\" Lena's heart raced as she took the folded paper and unfolded it. Her eyes widened as she read the list of embarrassing teenage antics they had sworn to keep secret. “You trickster!” Lena exclaimed, laughing and hugging her friend. Realizing how close they still were, Lena felt a warm embrace of nostalgia and friendship.",
+   "queries": [
+    "note with message",
+    "friend reads note",
+    "surprise revealed"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The Twist",
+   "vqueries": [
+    "revelation at party",
+    "best friends laughing",
+    "mystery solved"
+   ],
+   "text": "The note was followed by another, sealed in a small envelope. It read: ‘Now, it’s your turn. I hid something in the cake. Open it yourself.’ Lena’s friend giggled, handing her the envelope. Lena opened it, finding a key to the basement. Lena’s eyes met her friend’s with a mix of curiosity and excitement. They both descended into the basement, where Lena found a box with their old yearbooks and photos. Together, they shared memories and laughed about their teenage years, the party taking an unexpected yet cherished turn.",
+   "queries": [
+    "revelation at party",
+    "best friends laughing",
+    "mystery solved"
+   ],
+   "pauses": [],
+   "sfx": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Hidden Cake Note",
+   "text": "Lena baked a cake with a secret message for her friend's birthday. She carefully placed it under the fruit layer, hoping for a perfect surprise. When Sarah didn’t react, Lena felt a knot in her stomach. Finally, Sarah’s face flushed, holding up a crumpled note. “Do you remember our secret?”",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "The Hidden Gift in His Coffee",
+   "text": "He always bought her the first cup of coffee every Tuesday. She never knew why or who he was. One Tuesday, he forgot his change and left a folded note. It was a ticket to a long-ago movie they both loved. Surprised, she scanned the venue: 'Come find me there tonight.' She met him in the cinema’s darkened seats, where a box of chocolates read, 'For the memory of our first date.'",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "The Hidden Cake's Secret",
+   "text": "Lena baked a cake for her best friend’s birthday weeks in advance. She added a surprise under the frosting, hidden carefully. As Lena placed the final layer, she heard a faint noise upstairs. Heart pounding, she peeked into Sarah's room. A box was left, addressed just to Sarah.",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ],
+ "rewrite_reasons": [
+  "formát „journey“ potřetí za sebou"
+ ]
+}

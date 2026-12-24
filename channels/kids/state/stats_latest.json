@@ -1,20 +1,52 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "days": 28,
  "channel": {
-  "viewCount": "933",
+  "viewCount": "965",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "4"
+  "videoCount": "8"
  },
  "videos": [
+  {
+   "video": "iCUHHfw7YqI",
+   "title": "Lost & Found #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T19:00:00Z",
+   "duration": "PT22S",
+   "total_views": 24
+  },
+  {
+   "video": "VOji_rWhjP0",
+   "title": "The Missing Phone",
+   "privacy": "public",
+   "published": "2026-12-23T17:00:19Z",
+   "duration": "PT3M5S",
+   "total_views": 0
+  },
+  {
+   "video": "iF5BB4o2eLg",
+   "title": "Old Coins in a New Wallet #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T14:00:04Z",
+   "duration": "PT19S",
+   "total_views": 0
+  },
+  {
+   "video": "bO3FOUu_Lk4",
+   "title": "An Old Note in the Drawer #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T12:00:29Z",
+   "duration": "PT25S",
+   "total_views": 135
+  },
   {
    "video": "fa5A7-Finac",
    "title": "Dawn's Mysterious Arrival #shorts",
    "privacy": "public",
    "published": "2026-12-22T18:00:06Z",
    "duration": "PT21S",
-   "total_views": 71
+   "total_views": 73
   },
   {
    "video": "qGE6eE3vmFk",
@@ -22,7 +54,7 @@
    "privacy": "public",
    "published": "2026-12-22T16:00:22Z",
    "duration": "PT3M14S",
-   "total_views": 2
+   "total_views": 0
   },
   {
    "video": "TtJ9RYH0lWQ",
@@ -30,7 +62,7 @@
    "privacy": "public",
    "published": "2026-12-22T15:00:35Z",
    "duration": "PT20S",
-   "total_views": 233
+   "total_views": 128
   },
   {
    "video": "Mjse0geTY4c",
@@ -38,7 +70,7 @@
    "privacy": "public",
    "published": "2026-12-22T13:00:32Z",
    "duration": "PT15S",
-   "total_views": 630
+   "total_views": 623
   }
  ]
 }

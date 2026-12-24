@@ -1,0 +1,196 @@
+{
+ "id": "006-she-forged-her-revenge",
+ "status": "rewrite",
+ "news": false,
+ "why": "In a world where forgiveness is often the expected response, a woman finds her own path to justice.",
+ "title": "She Forged Her Revenge",
+ "title_options": [
+  "Vengeful Women",
+  "The Woman’s Secret Weapon",
+  "The Perfect Plan"
+ ],
+ "topic": "She Forged Her Revenge",
+ "category": "story",
+ "publish": {
+  "description_hook": "A woman spends six years planning the perfect revenge on the man who wronged her. Will he ever see it coming?",
+  "tags": [
+   "revenge",
+   "love gone wrong",
+   "unexpected consequence"
+  ],
+  "playlist": "Revenge Stories"
+ },
+ "format": "journey",
+ "style": "classic",
+ "outro_text": "Justice is hers, but the pain remains.",
+ "thumbnail": {
+  "headline": "She had waited six years for this moment.",
+  "highlight": "A woman's quest for justice",
+  "badge": "Revenge Stories",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The Hook",
+   "vqueries": [
+    "woman looking out window",
+    "empty apartment",
+    "man walking away"
+   ],
+   "text": "She had watched him leave six years ago without saying goodbye. \"You didn't even wait for my stuff,\" she thought, a mix of anger and resignation flooding her heart. She had meticulously packed every item—except for one box, which she left on the floor, untouched. As she turned to leave, the echo of his footsteps fading into silence, she forced a smile. She had planned this for a long time, knowing every move, every detail, leaving no trace behind.",
+   "queries": [
+    "woman looking out window",
+    "empty apartment",
+    "man walking away"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Rising Complication",
+   "vqueries": [
+    "sheep farm",
+    "watching the sunset",
+    "writing notes"
+   ],
+   "text": "She bought a sheep farm on the outskirts of town, its vast, unyielding fields stretching out like an open wound. Every evening, she stood by the barn, watching the golden light bleed from the sky, a stark reminder of his absence. ‘If only you had stayed,’ she whispered, her voice catching in her throat. In her spare time, she scribbled furiously, crafting notes that mapped out every detail of the perfect, inevitable rendezvous to make amends—or retribution, she couldn’t decide.",
+   "queries": [
+    "sheep farm",
+    "watching the sunset",
+    "writing notes"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "More Complications",
+   "vqueries": [
+    "secret messages",
+    "phone call",
+    "hidden camera"
+   ],
+   "text": "Secret messages started appearing on his phone late one evening. \"Meet me at the old barn tonight,\" the messages read. His heart raced as he realized she had installed hidden cameras all over his house, catching his every move. Every time she pretended to sleep, he would watch from the shadows. 'Are you watching me now?' she whispered, peeking out from behind the curtains, her eyes glowing with curiosity and challenge. She knew he was watching, but she played along, refusing to show her hand just yet.",
+   "queries": [
+    "secret messages",
+    "phone call",
+    "hidden camera"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Twist",
+   "vqueries": [
+    "man in old barn",
+    "stormy night",
+    "sheep farming equipment"
+   ],
+   "text": "On a stormy night, he arrived at the dilapidated barn, the wind howling like an angry wolf. She had prepared everything—sheep farming equipment, hidden cameras, and a letter that had sent him back years. \"Why would I want to farm sheep?\" he asked, his voice trembling. \"It’s your family business,\" she replied, showing him the concealed cameras. He stared, disbelief etched on his face. Then, slowly, he understood. \"'You knew all along, didn’t you? You were waiting for me to come back to this trap!'\" He slammed his fist against the barn door, tears mixing with rain.",
+   "queries": [
+    "man in old barn",
+    "stormy night",
+    "sheep farming equipment"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Landing Line",
+   "vqueries": [
+    "woman standing triumphantly",
+    "empty barn",
+    "sheep farming equipment"
+   ],
+   "text": "He stared at her, realization dawning on his face. 'I should have known,' he whispered. 'But why did you do it? Why didn’t you forgive me?' 'Because I deserved better than to be left in the dark. And you deserved to face the consequences of your actions. You took my life, but now, it’s mine to reclaim.' She stood triumphantly, facing the empty barn and the sheep farming equipment that had become her weapon.",
+   "queries": [
+    "woman standing triumphantly",
+    "empty barn",
+    "sheep farming equipment"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Lightless_Dawn.mp3",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Perfect Note",
+   "text": "He bought the sheep farm next to hers, hoping for a chance to reconcile. Every night, he left notes confessing his love and guilt. She kept them, planning her response. One windy evening, she left a note in reply. He found it, then disappeared into the night.",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "The Forgotten Box",
+   "text": "She had watched him walk away with a box six years ago. Each evening, she’d sit by the fireplace, the box untouched beside her. One stormy night, she found a note inside. “Why did you leave?” He signed it, “Sorry.” She cried, never expecting his return.",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Six Years Of Silence",
+   "text": "She had watched him leave six years ago without saying goodbye. Every item was packed except for one box left on the floor. Each evening, she stood by the barn, watching the golden light bleed from the sky. One stormy night, he arrived at the dilapidated barn, only to find it empty. Inside the box was a note: 'I was always watching.'",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ],
+ "rewrite_reasons": [
+  "formát „journey“ potřetí za sebou"
+ ]
+}

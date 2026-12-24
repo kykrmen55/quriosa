@@ -1,6 +1,6 @@
 {
  "id": "004-he-left-but-did-he-forget",
- "status": "ready",
+ "status": "rewrite",
  "news": false,
  "why": "The unexpected turn of events during a passionate love affair.",
  "title": "He Left, But Did He Forget?",
@@ -180,5 +180,8 @@
    "picks": [],
    "hits": []
   }
+ ],
+ "rewrite_reasons": [
+  "formát „journey“ potřetí za sebou"
  ]
 }
