@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "days": 28,
  "channel": {
-  "viewCount": "15902",
+  "viewCount": "15951",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "96"
+  "videoCount": "100"
  },
  "videos": [
   {
@@ -61,12 +61,7 @@
    "averageViewPercentage": 72.71,
    "subscribersGained": 3,
    "likes": 20,
-   "shares": 0,
-   "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive #shorts",
-   "privacy": "public",
-   "published": "2026-12-09T14:00:00Z",
-   "duration": "PT40S",
-   "total_views": 1176
+   "shares": 0
   },
   {
    "video": "hM3qrDdJ9PA",
@@ -96,7 +91,22 @@
    "privacy": "public",
    "published": "2026-12-13T02:00:00Z",
    "duration": "PT25S",
-   "total_views": 965
+   "total_views": 966
+  },
+  {
+   "video": "QPE-Y-yw2aw",
+   "views": 955,
+   "estimatedMinutesWatched": 160,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 52.95000000000001,
+   "subscribersGained": 3,
+   "likes": 12,
+   "shares": 0,
+   "title": "The Fastest Animal Is Not the Cheetah #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T12:00:21Z",
+   "duration": "PT31S",
+   "total_views": 1008
   },
   {
    "video": "EpY-YBuMs2c",
@@ -205,10 +215,10 @@
   },
   {
    "video": "ykVaRB1eTlY",
-   "views": 364,
+   "views": 366,
    "estimatedMinutesWatched": 65,
    "averageViewDuration": 17,
-   "averageViewPercentage": 61.49,
+   "averageViewPercentage": 60.699999999999996,
    "subscribersGained": 0,
    "likes": 4,
    "shares": 0,
@@ -265,7 +275,7 @@
   },
   {
    "video": "aIyr2vCfIHI",
-   "views": 186,
+   "views": 178,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 6,
    "averageViewPercentage": 28.24,
@@ -310,7 +320,7 @@
   },
   {
    "video": "w8etN2PVTmk",
-   "views": 135,
+   "views": 133,
    "estimatedMinutesWatched": 13,
    "averageViewDuration": 11,
    "averageViewPercentage": 42.21,
@@ -340,10 +350,10 @@
   },
   {
    "video": "BgSCTpPJN8M",
-   "views": 96,
-   "estimatedMinutesWatched": 5,
+   "views": 98,
+   "estimatedMinutesWatched": 6,
    "averageViewDuration": 13,
-   "averageViewPercentage": 56.76,
+   "averageViewPercentage": 60.42000000000001,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -355,7 +365,7 @@
   },
   {
    "video": "V2AJU8IPFeM",
-   "views": 93,
+   "views": 95,
    "estimatedMinutesWatched": 8,
    "averageViewDuration": 13,
    "averageViewPercentage": 52.239999999999995,
@@ -366,7 +376,7 @@
    "privacy": "public",
    "published": "2026-12-20T16:00:29Z",
    "duration": "PT25S",
-   "total_views": 95
+   "total_views": 96
   },
   {
    "video": "yI5DzycqybI",
@@ -399,21 +409,6 @@
    "total_views": 89
   },
   {
-   "video": "VVjgIMlPjWo",
-   "views": 75,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 32.72,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Rod Is Still at Harvard #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T03:00:30Z",
-   "duration": "PT25S",
-   "total_views": 72
-  },
-  {
    "video": "w7QbOZwYtxw",
    "views": 74,
    "estimatedMinutesWatched": 11,
@@ -427,6 +422,21 @@
    "published": "2026-12-12T18:00:42Z",
    "duration": "PT25S",
    "total_views": 74
+  },
+  {
+   "video": "VVjgIMlPjWo",
+   "views": 72,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 32.72,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Rod Is Still at Harvard #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T03:00:30Z",
+   "duration": "PT25S",
+   "total_views": 72
   },
   {
    "video": "7qMNGtBVKEY",
@@ -460,10 +470,10 @@
   },
   {
    "video": "iJJenfuDapY",
-   "views": 58,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 7,
-   "averageViewPercentage": 28.88,
+   "views": 66,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 48.59,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -472,6 +482,36 @@
    "published": "2026-12-20T18:00:28Z",
    "duration": "PT25S",
    "total_views": 66
+  },
+  {
+   "video": "Xkv3dnsO4Ns",
+   "views": 60,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 40.52,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Sailfish Record Is Probably a Myth #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T15:00:13Z",
+   "duration": "PT28S",
+   "total_views": 59
+  },
+  {
+   "video": "hY9ht0WDb9w",
+   "views": 59,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 55.669999999999995,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "One Jar, Five Hundred Bees #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T13:00:21Z",
+   "duration": "PT26S",
+   "total_views": 59
   },
   {
    "video": "HKBsIh9hTio",
@@ -504,21 +544,6 @@
    "total_views": 60
   },
   {
-   "video": "hY9ht0WDb9w",
-   "views": 56,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 54.36,
-   "subscribersGained": 0,
-   "likes": 1,
-   "shares": 0,
-   "title": "One Jar, Five Hundred Bees #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T13:00:21Z",
-   "duration": "PT26S",
-   "total_views": 59
-  },
-  {
    "video": "uc1dMM-OJ6o",
    "views": 56,
    "estimatedMinutesWatched": 4,
@@ -531,7 +556,7 @@
    "privacy": "public",
    "published": "2026-12-17T02:00:19Z",
    "duration": "PT25S",
-   "total_views": 56
+   "total_views": 61
   },
   {
    "video": "-Hs-pAsPaWI",
@@ -565,7 +590,7 @@
   },
   {
    "video": "cVETOA2_zlw",
-   "views": 46,
+   "views": 48,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 10,
    "averageViewPercentage": 37.1,
@@ -595,10 +620,10 @@
   },
   {
    "video": "MDGKwZ7TSPs",
-   "views": 31,
+   "views": 34,
    "estimatedMinutesWatched": 3,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 58.97,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 54.22,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -621,7 +646,7 @@
    "privacy": "public",
    "published": "2026-12-20T01:00:15Z",
    "duration": "PT28S",
-   "total_views": 26
+   "total_views": 27
   },
   {
    "video": "oSbJQUe5ifs",
@@ -654,6 +679,21 @@
    "total_views": 17
   },
   {
+   "video": "VMtvPvzwagE",
+   "views": 16,
+   "estimatedMinutesWatched": 41,
+   "averageViewDuration": 190,
+   "averageViewPercentage": 31.66,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "privacy": "public",
+   "published": "2026-12-11T17:00:35Z",
+   "duration": "PT10M1S",
+   "total_views": 21
+  },
+  {
    "video": "dKp_71Tjg6o",
    "views": 16,
    "estimatedMinutesWatched": 1,
@@ -669,26 +709,11 @@
    "total_views": 16
   },
   {
-   "video": "VMtvPvzwagE",
-   "views": 15,
-   "estimatedMinutesWatched": 41,
-   "averageViewDuration": 204,
-   "averageViewPercentage": 34.09,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
-   "privacy": "public",
-   "published": "2026-12-11T17:00:35Z",
-   "duration": "PT10M1S",
-   "total_views": 20
-  },
-  {
    "video": "JYzb9cdZnIk",
-   "views": 13,
-   "estimatedMinutesWatched": 3,
+   "views": 15,
+   "estimatedMinutesWatched": 4,
    "averageViewDuration": 22,
-   "averageViewPercentage": 4.75,
+   "averageViewPercentage": 4.59,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -759,6 +784,21 @@
    "total_views": 9
   },
   {
+   "video": "ZD4bkJ4PKJw",
+   "views": 8,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 38.46,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Seven Eiffel Towers of Rock Above You #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T02:00:31Z",
+   "duration": "PT25S",
+   "total_views": 7
+  },
+  {
    "video": "WABwwOcEyU8",
    "views": 7,
    "estimatedMinutesWatched": 0,
@@ -786,21 +826,6 @@
    "privacy": "public",
    "published": "2026-12-18T13:00:16Z",
    "duration": "PT31S",
-   "total_views": 7
-  },
-  {
-   "video": "ZD4bkJ4PKJw",
-   "views": 6,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 56.8,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Seven Eiffel Towers of Rock Above You #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T02:00:31Z",
-   "duration": "PT25S",
    "total_views": 7
   },
   {
@@ -846,6 +871,21 @@
    "privacy": "public",
    "published": "2026-12-10T22:00:24Z",
    "duration": "PT10M19S",
+   "total_views": 5
+  },
+  {
+   "video": "lQsQSA5pVFo",
+   "views": 5,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 22.73,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Punch Faster Than Your Blink #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T17:00:30Z",
+   "duration": "PT28S",
    "total_views": 5
   },
   {
@@ -921,7 +961,37 @@
    "privacy": "public",
    "published": "2026-12-17T17:00:22Z",
    "duration": "PT27S",
+   "total_views": 7
+  },
+  {
+   "video": "weXqT7mTq8U",
+   "views": 4,
+   "estimatedMinutesWatched": 20,
+   "averageViewDuration": 306,
+   "averageViewPercentage": 62.03999999999999,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "What If All the Gold Ever Mined Were in One Place?",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:04Z",
+   "duration": "PT8M14S",
    "total_views": 4
+  },
+  {
+   "video": "KCkZvoqsbM4",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 77.11,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Antarctica's Ice Grows Seven Times Bigger #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:36Z",
+   "duration": "PT27S",
+   "total_views": 2
   },
   {
    "video": "Li7kdpV7stM",
@@ -984,21 +1054,6 @@
    "total_views": 3
   },
   {
-   "video": "weXqT7mTq8U",
-   "views": 3,
-   "estimatedMinutesWatched": 18,
-   "averageViewDuration": 407,
-   "averageViewPercentage": 82.44,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "What If All the Gold Ever Mined Were in One Place?",
-   "privacy": "public",
-   "published": "2026-12-15T23:00:04Z",
-   "duration": "PT8M14S",
-   "total_views": 4
-  },
-  {
    "video": "DjWhh2xefwI",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1011,21 +1066,6 @@
    "privacy": "public",
    "published": "2026-12-14T16:00:21Z",
    "duration": "PT11M37S",
-   "total_views": 2
-  },
-  {
-   "video": "KCkZvoqsbM4",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 26,
-   "averageViewPercentage": 99.07,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Antarctica's Ice Grows Seven Times Bigger #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T18:00:36Z",
-   "duration": "PT27S",
    "total_views": 2
   },
   {
@@ -1179,12 +1219,121 @@
    "total_views": 1
   },
   {
+   "video": "UuANbQbX_cI",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 1.8399999999999999,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
+   "privacy": "public",
+   "published": "2026-12-16T15:00:11Z",
+   "duration": "PT9M46S",
+   "total_views": 1
+  },
+  {
+   "video": "rfXeQW3KgAQ",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Does Honey Really Never Spoil? 5 Myths Tested",
+   "privacy": "public",
+   "published": "2026-12-20T15:00:23Z",
+   "duration": "PT9M1S",
+   "total_views": 1
+  },
+  {
+   "video": "sbWGtWYTLy0",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "This 11,500-Year-Old Temple Still Has No Explanation",
+   "privacy": "public",
+   "published": "2026-12-18T00:00:02Z",
+   "duration": "PT9M6S",
+   "total_views": 1
+  },
+  {
+   "video": "1hQ0UT3xs40",
+   "title": "Bennu Has Life's Ingredients but No Life #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T19:00:29Z",
+   "duration": "PT28S",
+   "total_views": 4
+  },
+  {
+   "video": "0FQR0Wv1aLk",
+   "title": "What Did NASA Find in the Asteroid Bennu Sample?",
+   "privacy": "public",
+   "published": "2026-12-23T17:00:19Z",
+   "duration": "PT6M38S",
+   "total_views": 0
+  },
+  {
+   "video": "LSN3zNBk4WY",
+   "title": "Scientists Made Tea From an Asteroid #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T14:00:38Z",
+   "duration": "PT27S",
+   "total_views": 8
+  },
+  {
+   "video": "NEx0t2KbTPE",
+   "title": "An Asteroid Held a Piece of ATP #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T12:00:24Z",
+   "duration": "PT28S",
+   "total_views": 2
+  },
+  {
+   "video": "jlMSEANDcpo",
+   "title": "Dragonfly Has to Bring Its Own Neutrons #shorts",
+   "privacy": "private",
+   "published": "2026-12-23T10:40:34Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "MsDpEXNkCtk",
+   "title": "Flying Is 40 Times Easier on Titan #shorts",
+   "privacy": "private",
+   "published": "2026-12-23T10:40:31Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "qGBeNR5QLF4",
+   "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
+   "privacy": "private",
+   "published": "2026-12-23T10:40:29Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "bizdd6q-bTk",
+   "title": "How Will NASA's Dragonfly Fly on Titan?",
+   "privacy": "private",
+   "published": "2026-12-23T10:40:20Z",
+   "duration": "PT7M",
+   "total_views": 0
+  },
+  {
    "video": "M62JLKHp9aU",
    "title": "The First Stars Lived Only Millions of Years #shorts",
    "privacy": "public",
    "published": "2026-12-22T18:00:12Z",
    "duration": "PT27S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "1pvTy4K1h7g",
@@ -1211,38 +1360,6 @@
    "total_views": 3
   },
   {
-   "video": "1hQ0UT3xs40",
-   "title": "Bennu Has Life's Ingredients but No Life #shorts",
-   "privacy": "private",
-   "published": "2026-12-22T11:18:08Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "LSN3zNBk4WY",
-   "title": "Scientists Made Tea From an Asteroid #shorts",
-   "privacy": "private",
-   "published": "2026-12-22T11:18:06Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "NEx0t2KbTPE",
-   "title": "An Asteroid Held a Piece of ATP #shorts",
-   "privacy": "private",
-   "published": "2026-12-22T11:18:03Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "0FQR0Wv1aLk",
-   "title": "What Did NASA Find in the Asteroid Bennu Sample?",
-   "privacy": "private",
-   "published": "2026-12-22T11:17:53Z",
-   "duration": "PT6M38S",
-   "total_views": 0
-  },
-  {
    "video": "6WsWK7vUfUQ",
    "title": "The Fastest Animal on Earth Is Not the Cheetah",
    "privacy": "public",
@@ -1251,44 +1368,12 @@
    "total_views": 0
   },
   {
-   "video": "lQsQSA5pVFo",
-   "title": "A Punch Faster Than Your Blink #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T17:00:30Z",
-   "duration": "PT28S",
-   "total_views": 5
-  },
-  {
-   "video": "Xkv3dnsO4Ns",
-   "title": "The Sailfish Record Is Probably a Myth #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T15:00:13Z",
-   "duration": "PT28S",
-   "total_views": 59
-  },
-  {
-   "video": "QPE-Y-yw2aw",
-   "title": "The Fastest Animal Is Not the Cheetah #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T12:00:21Z",
-   "duration": "PT31S",
-   "total_views": 1002
-  },
-  {
    "video": "jw4uWBH0TyQ",
    "title": "Ride Through the Longest Railway Tunnel on Earth",
    "privacy": "public",
    "published": "2026-12-20T21:00:30Z",
    "duration": "PT8M44S",
    "total_views": 0
-  },
-  {
-   "video": "rfXeQW3KgAQ",
-   "title": "Does Honey Really Never Spoil? 5 Myths Tested",
-   "privacy": "public",
-   "published": "2026-12-20T15:00:23Z",
-   "duration": "PT9M1S",
-   "total_views": 1
   },
   {
    "video": "IYjEPEemunE",
@@ -1315,28 +1400,12 @@
    "total_views": 0
   },
   {
-   "video": "sbWGtWYTLy0",
-   "title": "This 11,500-Year-Old Temple Still Has No Explanation",
-   "privacy": "public",
-   "published": "2026-12-18T00:00:02Z",
-   "duration": "PT9M6S",
-   "total_views": 1
-  },
-  {
    "video": "z0wR9eaL70A",
    "title": "A Month of Work in Nine Hours #shorts",
    "privacy": "public",
    "published": "2026-12-17T12:00:16Z",
    "duration": "PT30S",
    "total_views": 0
-  },
-  {
-   "video": "UuANbQbX_cI",
-   "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
-   "privacy": "public",
-   "published": "2026-12-16T15:00:11Z",
-   "duration": "PT9M46S",
-   "total_views": 1
   },
   {
    "video": "vgd9szoXQbw",
