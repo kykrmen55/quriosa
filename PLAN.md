@@ -1,18 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **čt 24. 12. 16:00** – How Will NASA's Dragonfly Fly on Titan?
+Další video vyjde: **pá 25. 12. 19:00** – Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago
 Připravených scénářů ve frontě: **9**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| čt 17. 12. 13:00 | Short | A Month of Work in Nine Hours | https://youtu.be/z0wR9eaL70A |
-| čt 17. 12. 16:00 | Short | Three Hundred Million Stars, One Photo | https://youtu.be/YNXt4gWEWbM |
-| čt 17. 12. 18:00 | Short | The Telescope That Deletes Stars | https://youtu.be/m_Y1F8lp2mg |
-| čt 17. 12. 19:00 | Video | This New Telescope Did a Month of Work in 9 Hours | https://youtu.be/_HA-qfzXy4s |
-| čt 17. 12. 21:00 | Short | A Temple Older Than Pottery | https://youtu.be/nOXJtdRh2M0 |
-| pá 18. 12. 00:00 | Short | Carved Predators, Eaten Gazelle | https://youtu.be/-Hs-pAsPaWI |
-| pá 18. 12. 01:00 | Video | This 11,500-Year-Old Temple Still Has No Explanation | https://youtu.be/sbWGtWYTLy0 |
-| pá 18. 12. 04:00 | Short | Ninety Percent Is Still Buried | https://youtu.be/7qMNGtBVKEY |
 | pá 18. 12. 14:00 | Short | The Sun Has an Invisible Shield | https://youtu.be/k7qyq3Ac7bI |
 | pá 18. 12. 16:00 | Short | A Belt That Was Never a Belt | https://youtu.be/sDKpQOfvTAs |
 | pá 18. 12. 17:00 | Video | Something Strange Was Just Found at the Edge of Our Solar System | https://youtu.be/CFpXSGE-4lI |
@@ -57,3 +49,7 @@ Připravených scénářů ve frontě: **9**
 | pá 25. 12. 16:00 | Short | They Were Faster Than Any Human Before | https://youtu.be/WiaI5j8skno |
 | pá 25. 12. 18:00 | Short | The Famous Photo of Earth Was Taken at the Moon | https://youtu.be/Ik-tHua_Pz0 |
 | pá 25. 12. 19:00 | Video | Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago | https://youtu.be/AA9jF7kF5YM |
+| so 26. 12. 14:00 | Short | 344 Things Could Have Killed This Telescope | https://youtu.be/_U7hkRNW5bU |
+| so 26. 12. 16:00 | Short | Webb Unfolded Itself Like Origami | https://youtu.be/V2fQtrP_-0w |
+| so 26. 12. 17:00 | Video | What Almost Went Wrong With the James Webb Telescope Launch? | https://youtu.be/xZi2lMFJReM |
+| so 26. 12. 19:00 | Short | Webb Will Last Twice As Long As Planned | https://youtu.be/_VaXqmiEoSs |

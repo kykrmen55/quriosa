@@ -1,11 +1,11 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "days": 28,
  "channel": {
-  "viewCount": "15978",
+  "viewCount": "16016",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "100"
+  "videoCount": "104"
  },
  "videos": [
   {
@@ -36,7 +36,7 @@
    "privacy": "public",
    "published": "2026-12-09T11:00:36Z",
    "duration": "PT39S",
-   "total_views": 1412
+   "total_views": 1413
   },
   {
    "video": "O9qx0-cp_cE",
@@ -61,7 +61,27 @@
    "averageViewPercentage": 72.71,
    "subscribersGained": 3,
    "likes": 20,
-   "shares": 0
+   "shares": 0,
+   "title": "Voyager 1 Is So Far Away, Messages Take a Day to Arrive #shorts",
+   "privacy": "public",
+   "published": "2026-12-09T14:00:00Z",
+   "duration": "PT40S",
+   "total_views": 1176
+  },
+  {
+   "video": "QPE-Y-yw2aw",
+   "views": 1004,
+   "estimatedMinutesWatched": 168,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 52.629999999999995,
+   "subscribersGained": 3,
+   "likes": 12,
+   "shares": 0,
+   "title": "The Fastest Animal Is Not the Cheetah #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T12:00:21Z",
+   "duration": "PT31S",
+   "total_views": 1013
   },
   {
    "video": "hM3qrDdJ9PA",
@@ -92,21 +112,6 @@
    "published": "2026-12-13T02:00:00Z",
    "duration": "PT25S",
    "total_views": 966
-  },
-  {
-   "video": "QPE-Y-yw2aw",
-   "views": 955,
-   "estimatedMinutesWatched": 160,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 52.95000000000001,
-   "subscribersGained": 3,
-   "likes": 12,
-   "shares": 0,
-   "title": "The Fastest Animal Is Not the Cheetah #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T12:00:21Z",
-   "duration": "PT31S",
-   "total_views": 1008
   },
   {
    "video": "EpY-YBuMs2c",
@@ -151,7 +156,7 @@
    "privacy": "public",
    "published": "2026-12-09T00:00:20Z",
    "duration": "PT40S",
-   "total_views": 682
+   "total_views": 684
   },
   {
    "video": "3fcuBH7sFvY",
@@ -196,7 +201,7 @@
    "privacy": "public",
    "published": "2026-12-13T17:00:20Z",
    "duration": "PT25S",
-   "total_views": 506
+   "total_views": 507
   },
   {
    "video": "4rUG_OwKAmQ",
@@ -350,7 +355,7 @@
   },
   {
    "video": "BgSCTpPJN8M",
-   "views": 98,
+   "views": 99,
    "estimatedMinutesWatched": 6,
    "averageViewDuration": 13,
    "averageViewPercentage": 60.42000000000001,
@@ -499,6 +504,21 @@
    "total_views": 59
   },
   {
+   "video": "e5KBq9VQzQU",
+   "views": 60,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 51.09,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T01:00:01Z",
+   "duration": "PT28S",
+   "total_views": 60
+  },
+  {
    "video": "hY9ht0WDb9w",
    "views": 59,
    "estimatedMinutesWatched": 4,
@@ -527,21 +547,6 @@
    "published": "2026-12-13T15:00:19Z",
    "duration": "PT25S",
    "total_views": 56
-  },
-  {
-   "video": "e5KBq9VQzQU",
-   "views": 56,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 42.89,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T01:00:01Z",
-   "duration": "PT28S",
-   "total_views": 60
   },
   {
    "video": "uc1dMM-OJ6o",
@@ -649,6 +654,21 @@
    "total_views": 27
   },
   {
+   "video": "VMtvPvzwagE",
+   "views": 20,
+   "estimatedMinutesWatched": 52,
+   "averageViewDuration": 187,
+   "averageViewPercentage": 31.14,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "privacy": "public",
+   "published": "2026-12-11T17:00:35Z",
+   "duration": "PT10M1S",
+   "total_views": 23
+  },
+  {
    "video": "oSbJQUe5ifs",
    "views": 18,
    "estimatedMinutesWatched": 2,
@@ -679,19 +699,19 @@
    "total_views": 17
   },
   {
-   "video": "VMtvPvzwagE",
+   "video": "JYzb9cdZnIk",
    "views": 16,
-   "estimatedMinutesWatched": 41,
-   "averageViewDuration": 190,
-   "averageViewPercentage": 31.66,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 4.59,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
    "privacy": "public",
-   "published": "2026-12-11T17:00:35Z",
-   "duration": "PT10M1S",
-   "total_views": 21
+   "published": "2026-12-08T22:10:38Z",
+   "duration": "PT8M2S",
+   "total_views": 16
   },
   {
    "video": "dKp_71Tjg6o",
@@ -706,21 +726,6 @@
    "privacy": "public",
    "published": "2026-12-16T13:00:34Z",
    "duration": "PT28S",
-   "total_views": 16
-  },
-  {
-   "video": "JYzb9cdZnIk",
-   "views": 15,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 4.59,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
-   "privacy": "public",
-   "published": "2026-12-08T22:10:38Z",
-   "duration": "PT8M2S",
    "total_views": 16
   },
   {
@@ -776,27 +781,7 @@
    "averageViewPercentage": 74.12,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0,
-   "title": "Three Hundred Million Stars, One Photo #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T15:00:44Z",
-   "duration": "PT28S",
-   "total_views": 9
-  },
-  {
-   "video": "ZD4bkJ4PKJw",
-   "views": 8,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 38.46,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Seven Eiffel Towers of Rock Above You #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T02:00:31Z",
-   "duration": "PT25S",
-   "total_views": 7
+   "shares": 0
   },
   {
    "video": "WABwwOcEyU8",
@@ -811,6 +796,21 @@
    "privacy": "public",
    "published": "2026-12-15T12:00:21Z",
    "duration": "PT30S",
+   "total_views": 7
+  },
+  {
+   "video": "ZD4bkJ4PKJw",
+   "views": 7,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 38.46,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Seven Eiffel Towers of Rock Above You #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T02:00:31Z",
+   "duration": "PT25S",
    "total_views": 7
   },
   {
@@ -976,7 +976,7 @@
    "privacy": "public",
    "published": "2026-12-15T23:00:04Z",
    "duration": "PT8M14S",
-   "total_views": 4
+   "total_views": 6
   },
   {
    "video": "KCkZvoqsbM4",
@@ -1174,6 +1174,36 @@
    "total_views": 2
   },
   {
+   "video": "qrYfKdfMQnw",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 46.6,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Webb May Have Found the First Stars #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:10Z",
+   "duration": "PT26S",
+   "total_views": 3
+  },
+  {
+   "video": "uRHtN3ZAGiE",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 25.56,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "One of These Stars Would Burn You Instantly #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T15:00:11Z",
+   "duration": "PT27S",
+   "total_views": 2
+  },
+  {
    "video": "4dyZY5njCy4",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1234,6 +1264,21 @@
    "total_views": 1
   },
   {
+   "video": "dLbuqoWAvMQ",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 2.34,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "NASA Built a Supersonic Jet That Does Not Boom",
+   "privacy": "public",
+   "published": "2026-12-18T22:00:07Z",
+   "duration": "PT9M2S",
+   "total_views": 1
+  },
+  {
    "video": "rfXeQW3KgAQ",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1264,6 +1309,70 @@
    "total_views": 1
   },
   {
+   "video": "jlMSEANDcpo",
+   "title": "Dragonfly Has to Bring Its Own Neutrons #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T18:00:25Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "MsDpEXNkCtk",
+   "title": "Flying Is 40 Times Easier on Titan #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T16:00:23Z",
+   "duration": "PT25S",
+   "total_views": 5
+  },
+  {
+   "video": "bizdd6q-bTk",
+   "title": "How Will NASA's Dragonfly Fly on Titan?",
+   "privacy": "public",
+   "published": "2026-12-24T15:00:06Z",
+   "duration": "PT7M",
+   "total_views": 1
+  },
+  {
+   "video": "qGBeNR5QLF4",
+   "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T13:00:31Z",
+   "duration": "PT25S",
+   "total_views": 14
+  },
+  {
+   "video": "Ik-tHua_Pz0",
+   "title": "The Famous Photo of Earth Was Taken at the Moon #shorts",
+   "privacy": "private",
+   "published": "2026-12-24T10:44:58Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "WiaI5j8skno",
+   "title": "They Were Faster Than Any Human Before #shorts",
+   "privacy": "private",
+   "published": "2026-12-24T10:44:55Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "CUmBQtumGcA",
+   "title": "Apollo 8 Was Never Meant to Go to the Moon #shorts",
+   "privacy": "private",
+   "published": "2026-12-24T10:44:52Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "AA9jF7kF5YM",
+   "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
+   "privacy": "private",
+   "published": "2026-12-24T10:44:37Z",
+   "duration": "PT6M22S",
+   "total_views": 0
+  },
+  {
    "video": "1hQ0UT3xs40",
    "title": "Bennu Has Life's Ingredients but No Life #shorts",
    "privacy": "public",
@@ -1285,7 +1394,7 @@
    "privacy": "public",
    "published": "2026-12-23T14:00:38Z",
    "duration": "PT27S",
-   "total_views": 8
+   "total_views": 7
   },
   {
    "video": "NEx0t2KbTPE",
@@ -1294,38 +1403,6 @@
    "published": "2026-12-23T12:00:24Z",
    "duration": "PT28S",
    "total_views": 3
-  },
-  {
-   "video": "jlMSEANDcpo",
-   "title": "Dragonfly Has to Bring Its Own Neutrons #shorts",
-   "privacy": "private",
-   "published": "2026-12-23T10:40:34Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "MsDpEXNkCtk",
-   "title": "Flying Is 40 Times Easier on Titan #shorts",
-   "privacy": "private",
-   "published": "2026-12-23T10:40:31Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "qGBeNR5QLF4",
-   "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
-   "privacy": "private",
-   "published": "2026-12-23T10:40:29Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "bizdd6q-bTk",
-   "title": "How Will NASA's Dragonfly Fly on Titan?",
-   "privacy": "private",
-   "published": "2026-12-23T10:40:20Z",
-   "duration": "PT7M",
-   "total_views": 0
   },
   {
    "video": "M62JLKHp9aU",
@@ -1342,22 +1419,6 @@
    "published": "2026-12-22T16:00:26Z",
    "duration": "PT6M32S",
    "total_views": 0
-  },
-  {
-   "video": "uRHtN3ZAGiE",
-   "title": "One of These Stars Would Burn You Instantly #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T15:00:11Z",
-   "duration": "PT27S",
-   "total_views": 2
-  },
-  {
-   "video": "qrYfKdfMQnw",
-   "title": "Webb May Have Found the First Stars #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T13:00:10Z",
-   "duration": "PT26S",
-   "total_views": 3
   },
   {
    "video": "6WsWK7vUfUQ",
@@ -1380,14 +1441,6 @@
    "title": "How Big Is the Sun Really? It Gets Absurd Fast",
    "privacy": "public",
    "published": "2026-12-19T17:00:08Z",
-   "duration": "PT9M2S",
-   "total_views": 1
-  },
-  {
-   "video": "dLbuqoWAvMQ",
-   "title": "NASA Built a Supersonic Jet That Does Not Boom",
-   "privacy": "public",
-   "published": "2026-12-18T22:00:07Z",
    "duration": "PT9M2S",
    "total_views": 1
   },

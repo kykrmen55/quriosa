@@ -1,6 +1,6 @@
 {
  "id": "035-webb-launch-five-years",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical: Webb's 5th launch anniversary is 2026-12-25. Space is our proven subject; story format, search-style title.",
  "title": "What Almost Went Wrong With the James Webb Telescope Launch?",
@@ -40,14 +40,14 @@
  "outro_text": "IT ALL WORKED",
  "next_videos": [
   {
-   "thumb": "../029-bennu-sample-phosphorus/thumbnail.png",
-   "title": "What Did NASA Find in the Asteroid Bennu Sample?",
-   "video_id": "0FQR0Wv1aLk"
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
   },
   {
-   "thumb": "../028-first-stars-hebe/thumbnail.png",
-   "title": "Did Webb Just Find the First Stars Ever Born?",
-   "video_id": "1pvTy4K1h7g"
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
   }
  ],
  "thumbnail": {
@@ -88,7 +88,15 @@
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -107,14 +115,20 @@
     "rocket launch",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    1
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    2
+   ]
   },
   {
    "id": "s03",
@@ -133,14 +147,27 @@
     "rocket launch night",
     "rocket liftoff"
    ],
-   "bad": [],
+   "bad": [
+    6,
+    10,
+    11
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -159,14 +186,27 @@
     "telescope mirror",
     "gold mirror"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    0,
+    3,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -185,14 +225,26 @@
     "space telescope",
     "sun in space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    8
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    0,
+    4,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -218,7 +270,15 @@
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s07",
@@ -237,14 +297,24 @@
     "space telescope",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dreams_Become_Real.mp3"
+   "music": "Dreams_Become_Real.mp3",
+   "bad_v": [
+    0
+   ]
   },
   {
    "id": "s08",
@@ -267,7 +337,11 @@
     ]
    ],
    "music": "Echoes_of_Time_v2.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    1,
+    3
+   ]
   },
   {
    "id": "s09",
@@ -286,14 +360,25 @@
     "telescope mirror",
     "space"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dreams_Become_Real.mp3"
+   "music": "Dreams_Become_Real.mp3",
+   "bad_v": [
+    0,
+    5,
+    7
+   ]
   },
   {
    "id": "s10",
@@ -312,14 +397,26 @@
     "earth from space",
     "sun in space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dreams_Become_Real.mp3"
+   "music": "Dreams_Become_Real.mp3",
+   "bad_v": [
+    4,
+    7
+   ]
   },
   {
    "id": "s11",
@@ -338,14 +435,26 @@
     "earth from space",
     "space telescope"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    8,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dreams_Become_Real.mp3"
+   "music": "Dreams_Become_Real.mp3",
+   "bad_v": [
+    4,
+    7
+   ]
   },
   {
    "id": "s12",
@@ -364,7 +473,12 @@
     "galaxy",
     "stars night sky"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -390,7 +504,11 @@
     "galaxy",
     "nebula"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
@@ -416,14 +534,21 @@
     "space telescope",
     "rocket launch"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    3,
+    6
+   ]
   },
   {
    "id": "s15",
@@ -442,14 +567,28 @@
     "space telescope",
     "stars night sky"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    9,
+    10,
+    13,
+    14
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    3
+   ]
   },
   {
    "id": "s16",
@@ -468,14 +607,33 @@
     "space telescope",
     "galaxy"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0
+   ]
   }
  ],
  "shorts": [
