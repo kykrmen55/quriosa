@@ -1,0 +1,591 @@
+{
+ "id": "038-ulfberht-viking-swords",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen ancient-technology mystery (proven Quriosa subject: Antikythera, Roman concrete, Lycurgus). Mystery format, violet style, search-style title; Ulfberht also in the news this month.",
+ "title": "Ulfberht Swords: Why Were These Viking Blades So Strong?",
+ "title_options": [
+  "Ulfberht Swords: Why Were These Viking Blades So Strong?",
+  "What Are Viking Ulfberht Swords Made Of?",
+  "The Viking Sword With a Name Nobody Can Explain"
+ ],
+ "topic": "Ulfberht swords: Frankish-name blades found in Viking graves, high-carbon crucible steel, origin debate, fakes",
+ "category": "ancient history & engineering",
+ "loc": {
+  "cs": {
+   "title": "Meče Ulfberht: proč byly vikinské čepele tak pevné?",
+   "hook": "Meče s jménem Ulfberht patří k největším záhadám raného středověku. Z čeho byly a odkud se vzala jejich ocel?",
+   "shorts": {
+    "sh1": "Vikinský meč s franským jménem",
+    "sh2": "Některé meče Ulfberht byly padělky",
+    "sh3": "Odkud se vzala vikinská superocel?"
+   }
+  },
+  "sk": {
+   "title": "Meče Ulfberht: prečo boli vikingské čepele také pevné?",
+   "hook": "Meče s menom Ulfberht patria k veľkým záhadám včasného stredoveku. Z čoho boli a odkiaľ pochádzala ich oceľ?",
+   "shorts": {
+    "sh1": "Vikingský meč s franským menom",
+    "sh2": "Niektoré meče Ulfberht boli falzifikáty",
+    "sh3": "Odkiaľ pochádzala vikingská superoceľ?"
+   }
+  },
+  "pl": {
+   "title": "Miecze Ulfberht: dlaczego wikińskie ostrza były tak wytrzymałe?",
+   "hook": "Miecze z imieniem Ulfberht to jedna z zagadek wczesnego średniowiecza. Z czego powstały i skąd pochodziła ich stal?",
+   "shorts": {
+    "sh1": "Wikiński miecz z frankijskim imieniem",
+    "sh2": "Część mieczy Ulfberht to fałszywki",
+    "sh3": "Skąd wzięła się wikińska superstal?"
+   }
+  },
+  "de": {
+   "title": "Ulfberht-Schwerter: Warum waren Wikingerklingen so stark?",
+   "hook": "Schwerter mit dem Namen Ulfberht gehören zu den Rätseln des frühen Mittelalters. Woraus bestanden sie und woher kam ihr Stahl?",
+   "shorts": {
+    "sh1": "Ein Wikingerschwert mit fränkischem Namen",
+    "sh2": "Manche Ulfberht-Schwerter waren Fälschungen",
+    "sh3": "Woher kam der Wikinger-Superstahl?"
+   }
+  },
+  "fr": {
+   "title": "Épées Ulfberht : pourquoi les lames vikings étaient-elles si solides ?",
+   "hook": "Les épées portant le nom Ulfberht sont une énigme du haut Moyen Âge. En quoi étaient-elles faites et d'où venait leur acier ?",
+   "shorts": {
+    "sh1": "Une épée viking au nom franc",
+    "sh2": "Certaines épées Ulfberht étaient des faux",
+    "sh3": "D'où venait le super-acier viking ?"
+   }
+  },
+  "es": {
+   "title": "Espadas Ulfberht: ¿por qué eran tan resistentes las hojas vikingas?",
+   "hook": "Las espadas con el nombre Ulfberht son un enigma de la Alta Edad Media. ¿De qué estaban hechas y de dónde venía su acero?",
+   "shorts": {
+    "sh1": "Una espada vikinga con nombre franco",
+    "sh2": "Algunas espadas Ulfberht eran falsas",
+    "sh3": "¿De dónde venía el superacero vikingo?"
+   }
+  },
+  "pt": {
+   "title": "Espadas Ulfberht: por que as lâminas vikings eram tão fortes?",
+   "hook": "As espadas com o nome Ulfberht são um enigma da Alta Idade Média. Do que eram feitas e de onde vinha o seu aço?",
+   "shorts": {
+    "sh1": "Uma espada viking com nome franco",
+    "sh2": "Algumas espadas Ulfberht eram falsas",
+    "sh3": "De onde veio o superaço viking?"
+   }
+  },
+  "it": {
+   "title": "Spade Ulfberht: perché le lame vichinghe erano così resistenti?",
+   "hook": "Le spade con il nome Ulfberht sono un enigma dell'alto Medioevo. Di cosa erano fatte e da dove veniva il loro acciaio?",
+   "shorts": {
+    "sh1": "Una spada vichinga con nome franco",
+    "sh2": "Alcune spade Ulfberht erano false",
+    "sh3": "Da dove veniva il super acciaio vichingo?"
+   }
+  },
+  "nl": {
+   "title": "Ulfberht-zwaarden: waarom waren Vikingzwaarden zo sterk?",
+   "hook": "Zwaarden met de naam Ulfberht zijn een raadsel uit de vroege middeleeuwen. Waarvan waren ze gemaakt en waar kwam hun staal vandaan?",
+   "shorts": {
+    "sh1": "Een Vikingzwaard met een Frankische naam",
+    "sh2": "Sommige Ulfberht-zwaarden waren vervalsingen",
+    "sh3": "Waar kwam het Vikingstaal vandaan?"
+   }
+  },
+  "sv": {
+   "title": "Ulfberht-svärd: varför var vikingarnas klingor så starka?",
+   "hook": "Svärd med namnet Ulfberht är en gåta från tidig medeltid. Vad var de gjorda av och varifrån kom stålet?",
+   "shorts": {
+    "sh1": "Ett vikingasvärd med frankiskt namn",
+    "sh2": "Vissa Ulfberht-svärd var förfalskningar",
+    "sh3": "Varifrån kom vikingarnas superstål?"
+   }
+  },
+  "tr": {
+   "title": "Ulfberht kılıçları: Viking bıçakları neden bu kadar sağlamdı?",
+   "hook": "Ulfberht adını taşıyan kılıçlar erken Orta Çağ'ın gizemlerinden biri. Neyden yapılmışlardı ve çelikleri nereden geldi?",
+   "shorts": {
+    "sh1": "Frank adı taşıyan bir Viking kılıcı",
+    "sh2": "Bazı Ulfberht kılıçları sahteydi",
+    "sh3": "Viking süper çeliği nereden geldi?"
+   }
+  },
+  "ru": {
+   "title": "Мечи Ульфберт: почему клинки викингов были такими прочными?",
+   "hook": "Мечи с именем Ульфберт — загадка раннего Средневековья. Из чего они сделаны и откуда взялась их сталь?",
+   "shorts": {
+    "sh1": "Меч викинга с франкским именем",
+    "sh2": "Некоторые мечи Ульфберт были подделками",
+    "sh3": "Откуда взялась сверхсталь викингов?"
+   }
+  },
+  "uk": {
+   "title": "Мечі Ульфберт: чому клинки вікінгів були такими міцними?",
+   "hook": "Мечі з іменем Ульфберт — загадка раннього Середньовіччя. З чого вони зроблені і звідки взялася їхня сталь?",
+   "shorts": {
+    "sh1": "Меч вікінга з франкським ім'ям",
+    "sh2": "Деякі мечі Ульфберт були підробками",
+    "sh3": "Звідки взялася суперсталь вікінгів?"
+   }
+  },
+  "ar": {
+   "title": "سيوف أولفبرهت: لماذا كانت نصال الفايكنج قوية إلى هذا الحد؟",
+   "hook": "سيوف تحمل اسم أولفبرهت لغز من العصور الوسطى المبكرة. مم صُنعت ومن أين جاء فولاذها؟",
+   "shorts": {
+    "sh1": "سيف فايكنغ باسم فرنجي",
+    "sh2": "بعض سيوف أولفبرهت كانت مزيفة",
+    "sh3": "من أين جاء فولاذ الفايكنج الخارق؟"
+   }
+  },
+  "hi": {
+   "title": "उल्फबर्ट तलवारें: वाइकिंग ब्लेड इतने मज़बूत क्यों थे?",
+   "hook": "उल्फबर्ट नाम वाली तलवारें शुरुआती मध्य युग की पहेली हैं। वे किससे बनी थीं और उनका स्टील कहाँ से आया?",
+   "shorts": {
+    "sh1": "फ्रैंक नाम वाली वाइकिंग तलवार",
+    "sh2": "कुछ उल्फबर्ट तलवारें नकली थीं",
+    "sh3": "वाइकिंग सुपर स्टील कहाँ से आया?"
+   }
+  },
+  "id": {
+   "title": "Pedang Ulfberht: Mengapa Bilah Viking Sekuat Itu?",
+   "hook": "Pedang bernama Ulfberht adalah misteri Abad Pertengahan awal. Terbuat dari apa dan dari mana baja mereka berasal?",
+   "shorts": {
+    "sh1": "Pedang Viking dengan nama Frank",
+    "sh2": "Beberapa pedang Ulfberht ternyata palsu",
+    "sh3": "Dari mana baja super Viking berasal?"
+   }
+  },
+  "ja": {
+   "title": "ウルフバート剣:なぜヴァイキングの刃はこれほど強かったのか?",
+   "hook": "ウルフバートの名を刻んだ剣は、中世初期の謎です。何でできていて、その鋼はどこから来たのでしょうか?",
+   "shorts": {
+    "sh1": "フランク人の名を持つヴァイキングの剣",
+    "sh2": "偽物だったウルフバート剣もある",
+    "sh3": "ヴァイキングの超鋼はどこから来た?"
+   }
+  },
+  "ko": {
+   "title": "울프베르트 검: 바이킹 칼날은 왜 그렇게 강했을까?",
+   "hook": "울프베르트라는 이름이 새겨진 검은 중세 초기의 수수께끼입니다. 무엇으로 만들었고 강철은 어디서 왔을까요?",
+   "shorts": {
+    "sh1": "프랑크 이름을 가진 바이킹 검",
+    "sh2": "일부 울프베르트 검은 가짜였다",
+    "sh3": "바이킹의 슈퍼 강철은 어디서 왔을까?"
+   }
+  },
+  "vi": {
+   "title": "Kiếm Ulfberht: Vì sao lưỡi kiếm Viking bền đến thế?",
+   "hook": "Những thanh kiếm mang tên Ulfberht là bí ẩn của đầu thời Trung Cổ. Chúng làm từ gì và thép đến từ đâu?",
+   "shorts": {
+    "sh1": "Thanh kiếm Viking mang tên Frank",
+    "sh2": "Một số kiếm Ulfberht là hàng giả",
+    "sh3": "Thép siêu cấp của Viking từ đâu ra?"
+   }
+  },
+  "th": {
+   "title": "ดาบอุลฟ์เบิร์ต: ทำไมดาบไวกิ้งถึงแกร่งนัก?",
+   "hook": "ดาบที่จารึกชื่ออุลฟ์เบิร์ตเป็นปริศนาแห่งยุคกลางตอนต้น ทำจากอะไร และเหล็กมาจากไหน?",
+   "shorts": {
+    "sh1": "ดาบไวกิ้งที่มีชื่อแบบแฟรงก์",
+    "sh2": "ดาบอุลฟ์เบิร์ตบางเล่มเป็นของปลอม",
+    "sh3": "เหล็กกล้าไวกิ้งมาจากไหน?"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "About 170 medieval swords carry the inlaid name Ulfberht. The best of them used cleaner, higher-carbon steel than was normal, but where that steel came from is still debated, and some of the swords were copies.",
+  "tags": [
+   "ulfberht",
+   "ulfberht sword",
+   "viking sword",
+   "viking swords",
+   "crucible steel",
+   "ancient technology",
+   "history mysteries",
+   "medieval sword"
+  ],
+  "playlist": "History Mysteries",
+  "affiliate": [
+   {
+    "label": "Viking history book",
+    "q": "viking history book"
+   },
+   {
+    "label": "Blacksmithing book",
+    "q": "blacksmithing book"
+   }
+  ]
+ },
+ "format": "mystery",
+ "style": "violet",
+ "grade": "warm",
+ "outro_text": "A NAME ON A BLADE",
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "VIKING SUPER STEEL?",
+  "highlight": "STEEL",
+  "badge": "170",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ulfberht_swords",
+  "https://en.wikipedia.org/wiki/Crucible_steel",
+  "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/backbone/rb_4_3.html",
+  "https://gladius.revistas.csic.es/index.php/gladius/article/download/218/222/226",
+  "https://en.wikipedia.org/wiki/Viking_Age_arms_and_armour"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Around a thousand years ago, someone carved one name into about a hundred and seventy sword blades. Stay, and you will learn why those swords are famous, what they were made of, and the question experts still argue about.",
+   "queries": [
+    "Ulfberht sword",
+    "Viking sword",
+    "Viking Age sword museum"
+   ],
+   "vqueries": [
+    "sword forging",
+    "viking ship"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The name",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The name is Ulfberht, and it is spelled with a cross at each end, like a tiny frame around the word. It is inlaid in the iron of the blade. Archaeologists have found about one hundred and seventy of these swords, mostly around the Baltic Sea and in Scandinavia, and they date from the ninth to the eleventh century. Here is the strange part. Ulfberht is not a Viking name. It looks like a Frankish one, from the land that is now Germany and France. So why are Viking graves full of swords with a Frankish signature?",
+   "queries": [
+    "Ulfberht sword inscription",
+    "Germanisches Nationalmuseum sword",
+    "Rhine river Mannheim"
+   ],
+   "vqueries": [
+    "old sword museum",
+    "medieval sword"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Size",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, how big is one? An average Ulfberht blade is about ninety-one centimetres long, thirty-six inches, and five centimetres wide. The whole sword weighs about one point two kilograms, two point seven pounds. That is lighter than most people expect. It is about the weight of a big bottle of cooking oil. A fighter could swing it all day. Light, balanced, and sharp is a hard mix to get in iron. And that brings us to the real question. What was inside the blade?",
+   "queries": [
+    "Viking sword",
+    "sword blade close up",
+    "sword and shield Viking"
+   ],
+   "vqueries": [
+    "viking sword",
+    "blacksmith hammering"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Iron vs steel",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Think of steel as iron with a pinch of carbon. Too little carbon, and the blade is soft and bends. Too much, and it can snap. Most swords of that time were made by welding strips of iron and steel together, then twisting and forging them into patterns. The iron of the day was full of tiny bits of glassy waste called slag, like grit inside a cake. Those bits are weak spots. So what if a smith had cleaner steel, with more carbon and almost no grit?",
+   "queries": [
+    "pattern welded sword",
+    "Damascus steel pattern",
+    "slag iron microscope"
+   ],
+   "vqueries": [
+    "blacksmith forge",
+    "molten metal pour"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like history puzzles with real evidence, subscribe. There is a new one every day.",
+   "queries": [
+    "ancient forge"
+   ],
+   "vqueries": [
+    "forge fire"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The best blades",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the twist. When metallurgist Alan Williams tested fifty-six blades, he found that some Ulfberhts had high carbon and very little slag. That is the mark of crucible steel, steel melted in a sealed pot until it is clean and even. Crucible steel is usually around one point two percent carbon, far above the soft iron most smiths worked with. Why does that matter? Because a blade like that can be hard, sharp and still springy. In a world of gritty iron, these were the luxury models.",
+   "queries": [
+    "crucible steel",
+    "metallurgy microscope steel",
+    "sword blade polished"
+   ],
+   "vqueries": [
+    "crucible molten steel",
+    "steel foundry"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The big debate",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So where did that steel come from? One idea says the steel was imported from Central Asia, where crucible steel was a known craft, and then forged into swords in the Frankish lands. Another says no import was needed. Later tests show that Europeans could also make steel with high carbon and low slag. So the raw material may well have come from Europe. Which is right? Honestly, experts still do not agree, and no single test has settled it. The sword keeps its secret.",
+   "queries": [
+    "Silk Road trade route",
+    "Central Asia crucible steel",
+    "Frankish Empire map"
+   ],
+   "vqueries": [
+    "silk road desert caravan",
+    "old map"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Making one",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Imagine making one. A smith gets a lump of crucible steel, a cake of metal that came out of a sealed pot. It is hard and risky to forge. Heat it too much and it crumbles. Hit it wrong and it cracks. So the smith works it at lower temperatures, with patience. Why bother? Because the reward is an edge that stays sharp and a blade that flexes without breaking. That skill, kept in a few workshops, is probably why the name on the blade meant something.",
+   "queries": [
+    "blacksmith forging sword",
+    "crucible steel ingot",
+    "sword edge sharp"
+   ],
+   "vqueries": [
+    "blacksmith hammering",
+    "sparks forge"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Not all equal",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the part that surprises people. Not every Ulfberht is a super sword. Studies found a wide spectrum. Some are made of excellent high-carbon steel. Others are ordinary, and a few are close to soft iron. Why would that be? Because Ulfberht looks like a brand name. And any brand gets copied. Researchers think some swords carrying the name were contemporary fakes. So the inscription is not a guarantee. It is a label, and sometimes the label was a lie.",
+   "queries": [
+    "Ulfberht sword",
+    "sword hilt Viking",
+    "museum sword display"
+   ],
+   "vqueries": [
+    "museum artifact",
+    "blacksmith forge"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Why so many in the north",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One more puzzle. If the swords came from the Frankish lands, why do we find so many in Norway? Count it: about one hundred and seventy swords over roughly three hundred years is only one found for every two years. That is what survived, not what was made. In pagan Scandinavia, warriors were buried with their weapons, which preserves swords. In the Frankish lands, swords mostly turn up as lone finds in rivers. And Frankish law tried to stop swords being sold to foreigners. So perhaps they left as loot, ransom, or smuggled goods. Which sounds like a better story?",
+   "queries": [
+    "Viking grave sword",
+    "Norway burial",
+    "Carolingian sword"
+   ],
+   "vqueries": [
+    "viking burial",
+    "river bank old"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "What it means",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is what this means for you. A name on a product has always been a promise, and promises have always been faked. Ulfberht is maybe the oldest brand story we can still hold in a museum. It also shows how archaeology works. One test on one blade proves little. Fifty-six blades, and then more tests, and the story changes. Which part do you think is more likely? Asian steel travelling thousands of kilometres, or Europeans mastering it at home?",
+   "queries": [
+    "museum visitors sword",
+    "Viking Age museum",
+    "medieval market"
+   ],
+   "vqueries": [
+    "museum exhibit",
+    "old market"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The ending",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So, why were Ulfberht swords so good? The best of them used cleaner, higher-carbon steel than most smiths of the time could get. Some were average, and some were copies. What nobody can say for sure is whether that steel was imported from Asia or made in Europe. That is the honest answer, and it is better than a legend. A name on a blade, a thousand years old, still starting an argument. If you want another ancient puzzle about forgotten technology, watch this one next.",
+   "queries": [
+    "Ulfberht sword",
+    "Viking sword museum",
+    "sword blade inscription"
+   ],
+   "vqueries": [
+    "old sword museum",
+    "sunset sea viking"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Clean_Soul.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Viking Sword With a Frankish Name",
+   "text": "About one hundred and seventy swords carry the same name, Ulfberht, and it is not a Viking name. It looks Frankish, from what is now Germany and France. Yet most were found in Scandinavian graves. So how did a foreign brand end up in so many Viking hands? Loot, ransom, or smuggling are the best guesses. About one hundred and seventy swords carry the same name.",
+   "source_segs": [
+    "s02",
+    "s10"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "About 170 Ulfberht swords carry a Frankish name but were found mostly in Scandinavia.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#vikings",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Some Ulfberht Swords Were Fakes",
+   "text": "Some swords with a famous name on the blade were copies. Ulfberht works like a brand. The best blades used high-carbon steel with very little slag. But researchers found others made of ordinary iron, with the same inscription. So the name was never a guarantee. A thousand years ago, someone was already faking luxury brands. Some swords with a famous name on the blade were copies.",
+   "source_segs": [
+    "s06",
+    "s09"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Ulfberht swords vary from top steel to ordinary iron, and some were fakes.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#vikings",
+    "#mystery"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Where Did Viking Super Steel Come From?",
+   "text": "Where did the steel come from? One theory says Central Asia, where crucible steel was made. Another says Europe could do it too. Experts still do not agree. The best blades had about one percent carbon or more and almost no slag, far cleaner than normal iron. A thousand years later, the answer is still open. Where did the steel come from?",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "Experts still debate whether Ulfberht steel came from Central Asia or Europe.",
+   "hashtags": [
+    "#shorts",
+    "#history",
+    "#science",
+    "#mystery"
+   ]
+  }
+ ]
+}
