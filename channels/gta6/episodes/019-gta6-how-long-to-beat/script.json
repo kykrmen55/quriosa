@@ -2,14 +2,14 @@
  "news": false,
  "next_videos": [
   {
-   "thumb": "../002-gta6-beginner-tips/thumbnail.png",
-   "title": "GTA 6 Beginner Tips: 8 Things to Do First (Spoiler-Light)",
-   "video_id": "XjVjJQCjwtM"
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
   },
   {
-   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
-   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
-   "video_id": "VUVrCkYHX7o"
+   "thumb": "../011-gta6-game-awards-by-the-numbers/thumbnail.png",
+   "title": "GTA 6 Won 8 Game Awards: What the Numbers Really Mean",
+   "video_id": "ZXQkYKWDGh0"
   }
  ],
  "grade": "neutral",
@@ -58,7 +58,7 @@
   "https://www.sportskeeda.com/gta/will-gta-6-100-hours-content-possibilities-explored"
  ],
  "id": "019-gta6-how-long-to-beat",
- "status": "ready",
+ "status": "uploaded",
  "segments": [
   {
    "id": "s01",

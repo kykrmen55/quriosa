@@ -1,18 +1,10 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **čt 24. 12. 16:00** – GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know
-Připravených scénářů ve frontě: **5**
+Další video vyjde: **pá 25. 12. 19:00** – How to Make Money in GTA 6 Without Glitches: 4 Methods Compared
+Připravených scénářů ve frontě: **4**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| čt 17. 12. 13:00 | Short | Three GTA 6 Patches in 19 Days | https://youtu.be/txO21k7A9-o |
-| čt 17. 12. 16:00 | Short | No GTA 6 Patch Added New Content | https://youtu.be/Wcso95lXZPA |
-| čt 17. 12. 18:00 | Short | Rockstar's GTA 6 Patch Notes Skip Things | https://youtu.be/30LBVMTh8Sc |
-| čt 17. 12. 19:00 | Video | Every GTA 6 Patch So Far: What Rockstar Actually Fixed | https://youtu.be/VUVrCkYHX7o |
-| čt 17. 12. 21:00 | Short | A Portal to Tommy Vercetti's Era | https://youtu.be/QEhuFZ3HlTQ |
-| pá 18. 12. 00:00 | Short | Bigfoot Lives in Leonida | https://youtu.be/MGWm8gMBbwY |
-| pá 18. 12. 01:00 | Video | GTA 6 Easter Eggs: 7 Secrets Players Found (Real or Rumor?) | https://youtu.be/oSvIwGoGn7c |
-| pá 18. 12. 04:00 | Short | A Nest on the Tallest Tower | https://youtu.be/mrSpOKWEYmg |
 | pá 18. 12. 14:00 | Short | GTA 6 Won Eight of Nine Awards | https://youtu.be/qAuLdfimgXw |
 | pá 18. 12. 16:00 | Short | GTA 6 Broke One Record, Missed Another | https://youtu.be/QnffNzhla5I |
 | pá 18. 12. 17:00 | Video | GTA 6 Won 8 Game Awards: What the Numbers Really Mean | https://youtu.be/ZXQkYKWDGh0 |
@@ -49,3 +41,7 @@ Připravených scénářů ve frontě: **5**
 | pá 25. 12. 16:00 | Short | The Boring GTA 6 Money Habit | https://youtu.be/n2QR6yACelc |
 | pá 25. 12. 18:00 | Short | The Safest Money in GTA 6 | https://youtu.be/LgLz5xHVIwI |
 | pá 25. 12. 19:00 | Video | How to Make Money in GTA 6 Without Glitches: 4 Methods Compared | https://youtu.be/LUNRWjh_pJ8 |
+| so 26. 12. 14:00 | Short | GTA 6's Story Length, in Nights | https://youtu.be/TgNdIzEPUJU |
+| so 26. 12. 16:00 | Short | Is GTA 6 Eighty Hours Long? | https://youtu.be/AYq_uDA0wXQ |
+| so 26. 12. 17:00 | Video | How Long Is GTA 6? Story Length and 100% Time Explained | https://youtu.be/tW7C1FZ2qK0 |
+| so 26. 12. 19:00 | Short | Every GTA 6 Mission Takes This Long | https://youtu.be/v4_tAZL-O-E |

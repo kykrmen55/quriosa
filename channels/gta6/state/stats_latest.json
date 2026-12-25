@@ -1,11 +1,11 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "days": 28,
  "channel": {
-  "viewCount": "15858",
+  "viewCount": "16107",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "58"
+  "videoCount": "62"
  },
  "videos": [
   {
@@ -249,6 +249,21 @@
    "total_views": 334
   },
   {
+   "video": "8rJRMqOmLiU",
+   "views": 314,
+   "estimatedMinutesWatched": 34,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 60.02000000000001,
+   "subscribersGained": 0,
+   "likes": 5,
+   "shares": 0,
+   "title": "Hold This Button During A GTA 6 Robbery #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T12:00:28Z",
+   "duration": "PT24S",
+   "total_views": 314
+  },
+  {
    "video": "A7dFJYFIKZs",
    "views": 306,
    "estimatedMinutesWatched": 33,
@@ -277,21 +292,6 @@
    "published": "2026-12-19T14:00:17Z",
    "duration": "PT24S",
    "total_views": 303
-  },
-  {
-   "video": "8rJRMqOmLiU",
-   "views": 301,
-   "estimatedMinutesWatched": 32,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 60.14000000000001,
-   "subscribersGained": 0,
-   "likes": 5,
-   "shares": 0,
-   "title": "Hold This Button During A GTA 6 Robbery #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T12:00:28Z",
-   "duration": "PT24S",
-   "total_views": 314
   },
   {
    "video": "XW5otf2zu78",
@@ -336,7 +336,7 @@
    "privacy": "public",
    "published": "2026-12-17T00:00:10Z",
    "duration": "PT25S",
-   "total_views": 235
+   "total_views": 236
   },
   {
    "video": "DnGECJNvnpg",
@@ -411,7 +411,7 @@
    "privacy": "public",
    "published": "2026-12-18T18:00:00Z",
    "duration": "PT28S",
-   "total_views": 163
+   "total_views": 166
   },
   {
    "video": "lW6wAoGdYCc",
@@ -430,7 +430,7 @@
   },
   {
    "video": "Ka-AoZvZSIA",
-   "views": 75,
+   "views": 76,
    "estimatedMinutesWatched": 8,
    "averageViewDuration": 15,
    "averageViewPercentage": 64.05,
@@ -459,8 +459,23 @@
    "total_views": 49
   },
   {
+   "video": "2OXeiM2qoUg",
+   "views": 46,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 49.96,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Stealing A Car Does Not Mean You Keep It #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:12Z",
+   "duration": "PT22S",
+   "total_views": 53
+  },
+  {
    "video": "_7fsbDbf5DA",
-   "views": 41,
+   "views": 42,
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 11,
    "averageViewPercentage": 41.72,
@@ -475,10 +490,10 @@
   },
   {
    "video": "8b5E1_BLyUg",
-   "views": 30,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 47.73,
+   "views": 40,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 57.31,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -487,6 +502,21 @@
    "published": "2026-12-21T15:00:30Z",
    "duration": "PT25S",
    "total_views": 41
+  },
+  {
+   "video": "i8PBtsx1jaQ",
+   "views": 34,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 63.22,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Garage Limit Can Block You #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T18:00:37Z",
+   "duration": "PT25S",
+   "total_views": 34
   },
   {
    "video": "KoLiS3LQlU4",
@@ -546,7 +576,22 @@
    "privacy": "public",
    "published": "2026-12-15T17:00:31Z",
    "duration": "PT8M8S",
-   "total_views": 13
+   "total_views": 14
+  },
+  {
+   "video": "wh6fUOGUdmk",
+   "views": 12,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 41.27,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "This GTA 6 App Scans Cars First #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T15:00:22Z",
+   "duration": "PT23S",
+   "total_views": 23
   },
   {
    "video": "XjVjJQCjwtM",
@@ -561,6 +606,21 @@
    "privacy": "public",
    "published": "2026-12-14T00:00:21Z",
    "duration": "PT8M49S",
+   "total_views": 11
+  },
+  {
+   "video": "n1P4j6qZiXM",
+   "views": 11,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 3.95,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
+   "privacy": "public",
+   "published": "2026-12-16T15:00:17Z",
+   "duration": "PT8M56S",
    "total_views": 11
   },
   {
@@ -579,6 +639,21 @@
    "total_views": 11
   },
   {
+   "video": "Q0yAlmZZb2Y",
+   "views": 10,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 40.54,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Flip Overturned Cars In GTA 6 #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T17:00:17Z",
+   "duration": "PT24S",
+   "total_views": 10
+  },
+  {
    "video": "_SaLco7hEJ4",
    "views": 10,
    "estimatedMinutesWatched": 1,
@@ -591,36 +666,6 @@
    "privacy": "public",
    "published": "2026-12-16T03:00:22Z",
    "duration": "PT28S",
-   "total_views": 10
-  },
-  {
-   "video": "n1P4j6qZiXM",
-   "views": 10,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 3.95,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "5 GTA 6 Headlines: Confirmed, Reported or Guess?",
-   "privacy": "public",
-   "published": "2026-12-16T15:00:17Z",
-   "duration": "PT8M56S",
-   "total_views": 11
-  },
-  {
-   "video": "Q0yAlmZZb2Y",
-   "views": 8,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 4,
-   "averageViewPercentage": 20.25,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Flip Overturned Cars In GTA 6 #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T17:00:17Z",
-   "duration": "PT24S",
    "total_views": 10
   },
   {
@@ -655,7 +700,7 @@
   },
   {
    "video": "d7u41ltzu50",
-   "views": 3,
+   "views": 4,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 10,
    "averageViewPercentage": 1.9900000000000002,
@@ -681,7 +726,7 @@
    "privacy": "public",
    "published": "2026-12-20T15:00:14Z",
    "duration": "PT8M44S",
-   "total_views": 5
+   "total_views": 6
   },
   {
    "video": "MJu3RVqQxJk",
@@ -789,6 +834,70 @@
    "total_views": 0
   },
   {
+   "video": "2ePJYEmwx_g",
+   "title": "GTA 6 Has 24 Ammu-Nation Stores #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T18:00:26Z",
+   "duration": "PT23S",
+   "total_views": 24
+  },
+  {
+   "video": "o_wcZx75P9w",
+   "title": "GTA 6 Never Truly Loses Your Guns #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T16:00:19Z",
+   "duration": "PT23S",
+   "total_views": 97
+  },
+  {
+   "video": "b7cONs0QKdc",
+   "title": "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
+   "privacy": "public",
+   "published": "2026-12-24T15:00:29Z",
+   "duration": "PT6M34S",
+   "total_views": 10
+  },
+  {
+   "video": "rGqQLSwWV00",
+   "title": "A Gun You Pick Up Can't Be Upgraded #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T13:00:15Z",
+   "duration": "PT27S",
+   "total_views": 233
+  },
+  {
+   "video": "LgLz5xHVIwI",
+   "title": "The Safest Money in GTA 6 #shorts",
+   "privacy": "private",
+   "published": "2026-12-24T11:22:29Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "n2QR6yACelc",
+   "title": "The Boring GTA 6 Money Habit #shorts",
+   "privacy": "private",
+   "published": "2026-12-24T11:22:27Z",
+   "duration": "PT23S",
+   "total_views": 0
+  },
+  {
+   "video": "ykwDsvCv8xk",
+   "title": "GTA 6 Cash in Your Pocket Isn't Safe #shorts",
+   "privacy": "private",
+   "published": "2026-12-24T11:22:25Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "LUNRWjh_pJ8",
+   "title": "How to Make Money in GTA 6 Without Glitches: 4 Methods Compared",
+   "privacy": "private",
+   "published": "2026-12-24T11:22:16Z",
+   "duration": "PT6M39S",
+   "total_views": 0
+  },
+  {
    "video": "xo8K4FgrMk0",
    "title": "GTA 6 Has Three Fitness Stats, Not One #shorts",
    "privacy": "public",
@@ -802,7 +911,7 @@
    "privacy": "public",
    "published": "2026-12-23T17:00:37Z",
    "duration": "PT7M8S",
-   "total_views": 8
+   "total_views": 15
   },
   {
    "video": "JFHf8uUq1ig",
@@ -810,7 +919,7 @@
    "privacy": "public",
    "published": "2026-12-23T14:00:17Z",
    "duration": "PT23S",
-   "total_views": 14
+   "total_views": 17
   },
   {
    "video": "rubdlt9bxAc",
@@ -821,68 +930,12 @@
    "total_views": 121
   },
   {
-   "video": "2ePJYEmwx_g",
-   "title": "GTA 6 Has 24 Ammu-Nation Stores #shorts",
-   "privacy": "private",
-   "published": "2026-12-23T11:22:56Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "o_wcZx75P9w",
-   "title": "GTA 6 Never Truly Loses Your Guns #shorts",
-   "privacy": "private",
-   "published": "2026-12-23T11:22:52Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "rGqQLSwWV00",
-   "title": "A Gun You Pick Up Can't Be Upgraded #shorts",
-   "privacy": "private",
-   "published": "2026-12-23T11:22:50Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "b7cONs0QKdc",
-   "title": "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
-   "privacy": "private",
-   "published": "2026-12-23T11:22:37Z",
-   "duration": "PT6M34S",
-   "total_views": 0
-  },
-  {
-   "video": "i8PBtsx1jaQ",
-   "title": "GTA 6 Garage Limit Can Block You #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T18:00:37Z",
-   "duration": "PT25S",
-   "total_views": 34
-  },
-  {
    "video": "S-p5GDBg1pU",
    "title": "A Stolen Car in GTA 6 Isn't Yours Yet. Here's How to Keep It",
    "privacy": "public",
    "published": "2026-12-22T16:00:32Z",
    "duration": "PT8M17S",
    "total_views": 0
-  },
-  {
-   "video": "wh6fUOGUdmk",
-   "title": "This GTA 6 App Scans Cars First #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T15:00:22Z",
-   "duration": "PT23S",
-   "total_views": 23
-  },
-  {
-   "video": "2OXeiM2qoUg",
-   "title": "Stealing A Car Does Not Mean You Keep It #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T13:00:12Z",
-   "duration": "PT22S",
-   "total_views": 51
   },
   {
    "video": "vJNw6fLU29o",
