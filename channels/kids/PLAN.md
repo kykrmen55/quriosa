@@ -1,7 +1,7 @@
 # Plán vydávání – Plot Twist Stories
 
 Další video vyjde: **pá 25. 12. 19:00** – The Promised Gift
-Připravených scénářů ve frontě: **3**
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -19,3 +19,7 @@ Připravených scénářů ve frontě: **3**
 | pá 25. 12. 16:00 | Short | Her Coffee Always Melted | https://youtu.be/CQur9Ako_ds |
 | pá 25. 12. 18:00 | Short | The Night Before | https://youtu.be/9nROPG2vC4U |
 | pá 25. 12. 19:00 | Video | The Promised Gift | https://youtu.be/LKCM8OAf78k |
+| so 26. 12. 14:00 | Short | The Forgotten Letter | https://youtu.be/6aRLj7XOlRE |
+| so 26. 12. 16:00 | Short | A Missing Piece | https://youtu.be/wGrMhe7a3rA |
+| so 26. 12. 17:00 | Video | He Left, But Did He Forget? | https://youtu.be/dcuIFNdU-zY |
+| so 26. 12. 19:00 | Short | A Midnight Visit | https://youtu.be/sJLcnGWwcB8 |

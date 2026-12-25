@@ -1,6 +1,6 @@
 {
  "id": "004-he-left-but-did-he-forget",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "The unexpected turn of events during a passionate love affair.",
  "title": "He Left, But Did He Forget?",
@@ -52,7 +52,13 @@
    "pause_caption": "",
    "music": "Eternal_Gaze.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    1,
+    3,
+    6,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -75,7 +81,16 @@
    "pause_caption": "",
    "music": "Midnight_Secrets.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -98,7 +113,13 @@
    "pause_caption": "",
    "music": "Heart_Lit_Again.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    3,
+    5,
+    6,
+    8
+   ]
   },
   {
    "id": "s04",
@@ -121,7 +142,17 @@
    "pause_caption": "",
    "music": "Bittersweet_Tears.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s05",
@@ -144,7 +175,10 @@
    "pause_caption": "",
    "music": "Future_Hope.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    6
+   ]
   }
  ],
  "shorts": [
@@ -179,6 +213,18 @@
    ],
    "picks": [],
    "hits": []
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../001-the-space-mission/thumbnail.png",
+   "title": "The Space Mission",
+   "video_id": "qGE6eE3vmFk"
+  },
+  {
+   "thumb": "../002-the-missing-phone/thumbnail.png",
+   "title": "The Missing Phone",
+   "video_id": "VOji_rWhjP0"
   }
  ]
 }

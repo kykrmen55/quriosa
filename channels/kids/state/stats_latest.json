@@ -1,13 +1,90 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "days": 28,
  "channel": {
-  "viewCount": "986",
+  "viewCount": "985",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
   "videoCount": "8"
  },
  "videos": [
+  {
+   "video": "Mjse0geTY4c",
+   "views": 628,
+   "estimatedMinutesWatched": 39,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 79.63,
+   "subscribersGained": 1,
+   "likes": 2,
+   "shares": 0,
+   "title": "The Last Inspection #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:32Z",
+   "duration": "PT15S",
+   "total_views": 623
+  },
+  {
+   "video": "TtJ9RYH0lWQ",
+   "views": 128,
+   "estimatedMinutesWatched": 18,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 131.21,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "The Perfect Bouquet #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T15:00:35Z",
+   "duration": "PT20S",
+   "total_views": 129
+  },
+  {
+   "video": "fa5A7-Finac",
+   "views": 71,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 54.97,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Dawn's Mysterious Arrival #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T18:00:06Z",
+   "duration": "PT21S",
+   "total_views": 73
+  },
+  {
+   "video": "9nROPG2vC4U",
+   "title": "The Night Before #shorts",
+   "privacy": "private",
+   "published": "2026-12-24T19:54:56Z",
+   "duration": "PT16S",
+   "total_views": 0
+  },
+  {
+   "video": "CQur9Ako_ds",
+   "title": "Her Coffee Always Melted #shorts",
+   "privacy": "private",
+   "published": "2026-12-24T19:54:54Z",
+   "duration": "PT15S",
+   "total_views": 0
+  },
+  {
+   "video": "BI-d4yq8LKQ",
+   "title": "A Secret Birthday Celebration #shorts",
+   "privacy": "private",
+   "published": "2026-12-24T19:54:53Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "LKCM8OAf78k",
+   "title": "The Promised Gift",
+   "privacy": "private",
+   "published": "2026-12-24T19:54:49Z",
+   "duration": "PT3M3S",
+   "total_views": 0
+  },
   {
    "video": "iCUHHfw7YqI",
    "title": "Lost & Found #shorts",
@@ -38,15 +115,7 @@
    "privacy": "public",
    "published": "2026-12-23T12:00:29Z",
    "duration": "PT25S",
-   "total_views": 134
-  },
-  {
-   "video": "fa5A7-Finac",
-   "title": "Dawn's Mysterious Arrival #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T18:00:06Z",
-   "duration": "PT21S",
-   "total_views": 73
+   "total_views": 136
   },
   {
    "video": "qGE6eE3vmFk",
@@ -55,22 +124,6 @@
    "published": "2026-12-22T16:00:22Z",
    "duration": "PT3M14S",
    "total_views": 0
-  },
-  {
-   "video": "TtJ9RYH0lWQ",
-   "title": "The Perfect Bouquet #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T15:00:35Z",
-   "duration": "PT20S",
-   "total_views": 129
-  },
-  {
-   "video": "Mjse0geTY4c",
-   "title": "The Last Inspection #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T13:00:32Z",
-   "duration": "PT15S",
-   "total_views": 623
   }
  ]
 }
