@@ -1,19 +1,19 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "days": 28,
  "channel": {
-  "viewCount": "29172",
-  "subscriberCount": "29",
+  "viewCount": "32350",
+  "subscriberCount": "31",
   "hiddenSubscriberCount": false,
-  "videoCount": "83"
+  "videoCount": "87"
  },
  "videos": [
   {
    "video": "3Cn0es6ph-U",
-   "views": 1280,
-   "estimatedMinutesWatched": 189,
+   "views": 1300,
+   "estimatedMinutesWatched": 193,
    "averageViewDuration": 15,
-   "averageViewPercentage": 61.64000000000001,
+   "averageViewPercentage": 61.919999999999995,
    "subscribersGained": 1,
    "likes": 8,
    "shares": 0,
@@ -40,7 +40,7 @@
   },
   {
    "video": "LiGeHMVI9ds",
-   "views": 1046,
+   "views": 1047,
    "estimatedMinutesWatched": 142,
    "averageViewDuration": 13,
    "averageViewPercentage": 51.46000000000001,
@@ -70,10 +70,10 @@
   },
   {
    "video": "14TsVV4CbZE",
-   "views": 1008,
+   "views": 1009,
    "estimatedMinutesWatched": 125,
    "averageViewDuration": 13,
-   "averageViewPercentage": 52.73,
+   "averageViewPercentage": 52.64,
    "subscribersGained": 1,
    "likes": 17,
    "shares": 0,
@@ -81,26 +81,11 @@
    "privacy": "public",
    "published": "2026-12-18T20:00:25Z",
    "duration": "PT25S",
-   "total_views": 1009
-  },
-  {
-   "video": "RGF9herRLqE",
-   "views": 1007,
-   "estimatedMinutesWatched": 97,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 53.11,
-   "subscribersGained": 1,
-   "likes": 10,
-   "shares": 0,
-   "title": "A Brand-New US Mammal Just Appeared #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T13:00:27Z",
-   "duration": "PT24S",
-   "total_views": 1005
+   "total_views": 1010
   },
   {
    "video": "XisZDBB7GlI",
-   "views": 1007,
+   "views": 1008,
    "estimatedMinutesWatched": 131,
    "averageViewDuration": 14,
    "averageViewPercentage": 60.91,
@@ -111,22 +96,7 @@
    "privacy": "public",
    "published": "2026-12-21T12:00:04Z",
    "duration": "PT24S",
-   "total_views": 1008
-  },
-  {
-   "video": "aJnRmj1me3k",
-   "views": 1006,
-   "estimatedMinutesWatched": 82,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 49.47,
-   "subscribersGained": 1,
-   "likes": 9,
-   "shares": 0,
-   "title": "Its Name Means Tiny In Ute #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T18:00:17Z",
-   "duration": "PT21S",
-   "total_views": 1003
+   "total_views": 1010
   },
   {
    "video": "HQgmJtHSalo",
@@ -144,6 +114,21 @@
    "total_views": 1005
   },
   {
+   "video": "RGF9herRLqE",
+   "views": 1005,
+   "estimatedMinutesWatched": 96,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 53.15,
+   "subscribersGained": 1,
+   "likes": 10,
+   "shares": 0,
+   "title": "A Brand-New US Mammal Just Appeared #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T13:00:27Z",
+   "duration": "PT24S",
+   "total_views": 1005
+  },
+  {
    "video": "YPi3DYYcGgs",
    "views": 1002,
    "estimatedMinutesWatched": 182,
@@ -157,6 +142,21 @@
    "published": "2026-12-13T15:00:20Z",
    "duration": "PT26S",
    "total_views": 1002
+  },
+  {
+   "video": "aJnRmj1me3k",
+   "views": 1000,
+   "estimatedMinutesWatched": 82,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 49.44,
+   "subscribersGained": 1,
+   "likes": 9,
+   "shares": 0,
+   "title": "Its Name Means Tiny In Ute #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T18:00:17Z",
+   "duration": "PT21S",
+   "total_views": 1005
   },
   {
    "video": "lDM6i5wqmZc",
@@ -187,6 +187,21 @@
    "published": "2026-12-19T00:00:08Z",
    "duration": "PT26S",
    "total_views": 999
+  },
+  {
+   "video": "N8NM44ZMCDc",
+   "views": 989,
+   "estimatedMinutesWatched": 457,
+   "averageViewDuration": 45,
+   "averageViewPercentage": 217.08000000000004,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "Only Nine Of These Shrews Found #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T16:00:01Z",
+   "duration": "PT21S",
+   "total_views": 987
   },
   {
    "video": "5TnnY0nj6eo",
@@ -220,7 +235,7 @@
   },
   {
    "video": "DQPUHX6QUyo",
-   "views": 955,
+   "views": 953,
    "estimatedMinutesWatched": 86,
    "averageViewDuration": 14,
    "averageViewPercentage": 52.47999999999999,
@@ -232,6 +247,36 @@
    "published": "2026-12-20T03:00:07Z",
    "duration": "PT28S",
    "total_views": 953
+  },
+  {
+   "video": "WvDZUZT5PhI",
+   "views": 948,
+   "estimatedMinutesWatched": 89,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 59.85,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "A Chunk of the Moon Is Orbiting the Sun? #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T17:00:26Z",
+   "duration": "PT25S",
+   "total_views": 957
+  },
+  {
+   "video": "7OnR53EWaiQ",
+   "views": 887,
+   "estimatedMinutesWatched": 99,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 58.82999999999999,
+   "subscribersGained": 1,
+   "likes": 12,
+   "shares": 0,
+   "title": "The Sun Stands Still Today, Almost #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T18:00:05Z",
+   "duration": "PT27S",
+   "total_views": 991
   },
   {
    "video": "AiGKCr2XjVk",
@@ -279,34 +324,19 @@
    "total_views": 853
   },
   {
-   "video": "WvDZUZT5PhI",
-   "views": 844,
-   "estimatedMinutesWatched": 80,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 59.97,
+   "video": "hMc4U4WryyM",
+   "views": 793,
+   "estimatedMinutesWatched": 48,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 46.22,
    "subscribersGained": 0,
-   "likes": 1,
+   "likes": 9,
    "shares": 0,
-   "title": "A Chunk of the Moon Is Orbiting the Sun? #shorts",
+   "title": "Earth Is Closest to the Sun in Winter #shorts",
    "privacy": "public",
-   "published": "2026-12-21T17:00:26Z",
-   "duration": "PT25S",
-   "total_views": 958
-  },
-  {
-   "video": "N8NM44ZMCDc",
-   "views": 834,
-   "estimatedMinutesWatched": 433,
-   "averageViewDuration": 51,
-   "averageViewPercentage": 246.57,
-   "subscribersGained": 0,
-   "likes": 2,
-   "shares": 0,
-   "title": "Only Nine Of These Shrews Found #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T16:00:01Z",
-   "duration": "PT21S",
-   "total_views": 987
+   "published": "2026-12-22T15:00:29Z",
+   "duration": "PT26S",
+   "total_views": 794
   },
   {
    "video": "9wzqcs6ynWo",
@@ -390,7 +420,7 @@
    "averageViewDuration": 15,
    "averageViewPercentage": 66.02,
    "subscribersGained": 1,
-   "likes": 2,
+   "likes": 1,
    "shares": 0,
    "title": "This Asteroid Follows Earth Around the Sun #shorts",
    "privacy": "public",
@@ -535,10 +565,10 @@
   },
   {
    "video": "Xs3EcOF56xg",
-   "views": 89,
-   "estimatedMinutesWatched": 55,
-   "averageViewDuration": 100,
-   "averageViewPercentage": 25.239999999999995,
+   "views": 114,
+   "estimatedMinutesWatched": 65,
+   "averageViewDuration": 96,
+   "averageViewPercentage": 24.31,
    "subscribersGained": 0,
    "likes": 3,
    "shares": 0,
@@ -546,14 +576,14 @@
    "privacy": "public",
    "published": "2026-12-20T15:00:01Z",
    "duration": "PT6M38S",
-   "total_views": 153
+   "total_views": 180
   },
   {
    "video": "7Jg-q4GGXxM",
-   "views": 66,
-   "estimatedMinutesWatched": 130,
-   "averageViewDuration": 109,
-   "averageViewPercentage": 20.89,
+   "views": 68,
+   "estimatedMinutesWatched": 132,
+   "averageViewDuration": 108,
+   "averageViewPercentage": 20.68,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -606,7 +636,22 @@
    "privacy": "public",
    "published": "2026-12-13T18:00:18Z",
    "duration": "PT9M5S",
-   "total_views": 48
+   "total_views": 49
+  },
+  {
+   "video": "f5tVjCxpgp8",
+   "views": 48,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 31.2,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Shortest Day Isn't the Earliest Sunset #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:12Z",
+   "duration": "PT28S",
+   "total_views": 55
   },
   {
    "video": "jVoFy0MFOOs",
@@ -696,7 +741,7 @@
    "privacy": "public",
    "published": "2026-12-12T15:00:35Z",
    "duration": "PT9M",
-   "total_views": 12
+   "total_views": 14
   },
   {
    "video": "HLP3yFfF5BA",
@@ -744,6 +789,21 @@
    "total_views": 9
   },
   {
+   "video": "v2aUvZKjEwY",
+   "views": 9,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 1.76,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How 600 Balloons Lifted a House Into the Sky",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:30Z",
+   "duration": "PT8M44S",
+   "total_views": 8
+  },
+  {
    "video": "emc2s9_ZZso",
    "views": 8,
    "estimatedMinutesWatched": 2,
@@ -771,21 +831,6 @@
    "privacy": "public",
    "published": "2026-12-19T17:00:17Z",
    "duration": "PT9M5S",
-   "total_views": 8
-  },
-  {
-   "video": "v2aUvZKjEwY",
-   "views": 8,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 2.6,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "How 600 Balloons Lifted a House Into the Sky",
-   "privacy": "public",
-   "published": "2026-12-15T23:00:30Z",
-   "duration": "PT8M44S",
    "total_views": 8
   },
   {
@@ -906,7 +951,7 @@
    "privacy": "public",
    "published": "2026-12-16T15:00:21Z",
    "duration": "PT9M37S",
-   "total_views": 2
+   "total_views": 4
   },
   {
    "video": "C6jPb9Z_8vw",
@@ -936,6 +981,21 @@
    "privacy": "public",
    "published": "2026-12-16T13:00:38Z",
    "duration": "PT24S",
+   "total_views": 2
+  },
+  {
+   "video": "QgeXlSQSSgg",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 3.66,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
+   "privacy": "public",
+   "published": "2026-12-18T22:00:33Z",
+   "duration": "PT9M",
    "total_views": 2
   },
   {
@@ -1014,21 +1074,6 @@
    "total_views": 1
   },
   {
-   "video": "QgeXlSQSSgg",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 4.35,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
-   "privacy": "public",
-   "published": "2026-12-18T22:00:33Z",
-   "duration": "PT9M",
-   "total_views": 2
-  },
-  {
    "video": "X8VRATv8qFQ",
    "views": 1,
    "estimatedMinutesWatched": 11,
@@ -1074,12 +1119,44 @@
    "total_views": 0
   },
   {
+   "video": "f5Hg3yqi-ZU",
+   "title": "Eleven Years to the Day #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T18:00:33Z",
+   "duration": "PT26S",
+   "total_views": 899
+  },
+  {
+   "video": "JnSCJxTiknI",
+   "title": "This Spaceship Flew 22 Hours Then Got Caught #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T16:00:13Z",
+   "duration": "PT25S",
+   "total_views": 893
+  },
+  {
+   "video": "zevX-t2D7Gc",
+   "title": "Starship Flight 16: SpaceX Caught the Ship and Booster",
+   "privacy": "public",
+   "published": "2026-12-24T15:00:31Z",
+   "duration": "PT6M27S",
+   "total_views": 10
+  },
+  {
+   "video": "Ct9YnY3rzH8",
+   "title": "SpaceX Caught Both Halves of Starship #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T13:00:25Z",
+   "duration": "PT26S",
+   "total_views": 1040
+  },
+  {
    "video": "Z0k4QebY7vw",
    "title": "The Meteor Shower Hiding in the Little Dipper #shorts",
    "privacy": "public",
    "published": "2026-12-23T19:00:09Z",
    "duration": "PT26S",
-   "total_views": 445
+   "total_views": 648
   },
   {
    "video": "ORrblBt7h1A",
@@ -1087,7 +1164,7 @@
    "privacy": "public",
    "published": "2026-12-23T17:00:34Z",
    "duration": "PT6M2S",
-   "total_views": 2
+   "total_views": 8
   },
   {
    "video": "7s8M8RDnfxk",
@@ -1095,7 +1172,7 @@
    "privacy": "public",
    "published": "2026-12-23T14:00:08Z",
    "duration": "PT27S",
-   "total_views": 799
+   "total_views": 798
   },
   {
    "video": "2gYZZQGnjeU",
@@ -1103,15 +1180,7 @@
    "privacy": "public",
    "published": "2026-12-23T12:00:25Z",
    "duration": "PT24S",
-   "total_views": 803
-  },
-  {
-   "video": "7OnR53EWaiQ",
-   "title": "The Sun Stands Still Today, Almost #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T18:00:05Z",
-   "duration": "PT27S",
-   "total_views": 911
+   "total_views": 799
   },
   {
    "video": "Hjepxk-cfwI",
@@ -1120,22 +1189,6 @@
    "published": "2026-12-22T16:00:09Z",
    "duration": "PT6M25S",
    "total_views": 0
-  },
-  {
-   "video": "hMc4U4WryyM",
-   "title": "Earth Is Closest to the Sun in Winter #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T15:00:29Z",
-   "duration": "PT26S",
-   "total_views": 794
-  },
-  {
-   "video": "f5tVjCxpgp8",
-   "title": "The Shortest Day Isn't the Earliest Sunset #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T13:00:12Z",
-   "duration": "PT28S",
-   "total_views": 53
   },
   {
    "video": "4NhOXHyB8_Y",
@@ -1167,7 +1220,7 @@
    "privacy": "public",
    "published": "2026-12-15T17:00:17Z",
    "duration": "PT8M47S",
-   "total_views": 0
+   "total_views": 4
   }
  ]
 }

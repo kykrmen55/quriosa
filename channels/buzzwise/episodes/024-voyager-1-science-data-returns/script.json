@@ -1,6 +1,6 @@
 {
  "id": "024-voyager-1-science-data-returns",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Space story of Dec 19-22, 2026: NASA's Voyager 1 returns science data after going silent Nov 14 (NASA Science blog Dec 22; Gizmodo, MyNewsLA, Space and Sky)",
  "title": "Voyager 1 Is Talking Again: What Went Wrong and What's Next",
@@ -61,9 +61,17 @@
     "deep space"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
    "music": "Lightless_Dawn.mp3",
-   "bad_v": []
+   "bad_v": [
+    9
+   ]
   },
   {
    "id": "s02",
@@ -86,7 +94,12 @@
    "subscribe": false,
    "bad": [],
    "music": "Dark_Fog.mp3",
-   "bad_v": []
+   "bad_v": [
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -109,7 +122,10 @@
    "subscribe": false,
    "bad": [],
    "music": "Clean_Soul.mp3",
-   "bad_v": []
+   "bad_v": [
+    1,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -130,9 +146,18 @@
     "static signal"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
    "music": "Clean_Soul.mp3",
-   "bad_v": []
+   "bad_v": [
+    1,
+    2
+   ]
   },
   {
    "id": "s05",
@@ -155,7 +180,10 @@
    "subscribe": false,
    "bad": [],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    8,
+    9
+   ]
   },
   {
    "id": "s06",
@@ -178,7 +206,9 @@
    "subscribe": false,
    "bad": [],
    "music": "Inspired.mp3",
-   "bad_v": []
+   "bad_v": [
+    1
+   ]
   },
   {
    "id": "s07",
@@ -201,7 +231,9 @@
    "subscribe": true,
    "bad": [],
    "music": "Lightless_Dawn.mp3",
-   "bad_v": []
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s08",
@@ -222,7 +254,9 @@
     "computer code screen"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0
+   ],
    "music": "Dark_Fog.mp3",
    "bad_v": []
   },
@@ -245,7 +279,10 @@
     "space antenna"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1
+   ],
    "music": "Clean_Soul.mp3",
    "bad_v": []
   },
@@ -291,7 +328,12 @@
     "vintage space"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4,
+    5
+   ],
    "music": "Lightless_Dawn.mp3",
    "bad_v": []
   },
@@ -314,7 +356,13 @@
     "deep space"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
    "music": "Clean_Soul.mp3",
    "bad_v": []
   },
@@ -337,7 +385,19 @@
     "rocket launch"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
    "music": "Lightless_Dawn.mp3",
    "bad_v": []
   }
@@ -575,5 +635,17 @@
     "sh3": "วอยเอเจอร์ 1 อยู่ห่างหนึ่งวันแสง"
    }
   }
- }
+ },
+ "next_videos": [
+  {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  },
+  {
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
+  }
+ ]
 }

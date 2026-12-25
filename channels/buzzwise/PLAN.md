@@ -1,18 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **čt 24. 12. 16:00** – Starship Flight 16: SpaceX Caught the Ship and Booster
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **pá 25. 12. 19:00** – Voyager 1 Is Talking Again: What Went Wrong and What's Next
+Připravených scénářů ve frontě: **1**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| čt 17. 12. 13:00 | Short | AI Says It Solved Math's Biggest Puzzle | https://youtu.be/XnBoGTlm3KM |
-| čt 17. 12. 16:00 | Short | A Proof Nobody Can Read | https://youtu.be/4yEc-Vm2JzA |
-| čt 17. 12. 18:00 | Short | OpenAI Posted Twelve Math Papers At Once | https://youtu.be/vSTQmoEcVO4 |
-| čt 17. 12. 19:00 | Video | AI Says It Solved Math's $1 Million Mystery. Is It True? | https://youtu.be/UMYfQ4Pm9s4 |
-| čt 17. 12. 21:00 | Short | Asteroid Dust Holds A Piece Of Life's Recipe | https://youtu.be/CCGLK35m7OM |
-| pá 18. 12. 00:00 | Short | Twenty Milligrams Held The Clue | https://youtu.be/Ba6KIVTRvzc |
-| pá 18. 12. 01:00 | Video | Asteroid Samples Just Revealed a Piece of Life's Recipe | https://youtu.be/3ViCzBGnVgY |
-| pá 18. 12. 04:00 | Short | No, They Did Not Find Alien Life | https://youtu.be/oBDJEhJ2R-8 |
 | pá 18. 12. 14:00 | Short | Three Moons Around A Newborn Giant? | https://youtu.be/lDM6i5wqmZc |
 | pá 18. 12. 16:00 | Short | A Moon Eleven Times Wider Than Ours | https://youtu.be/5TnnY0nj6eo |
 | pá 18. 12. 17:00 | Video | Webb May Have Found the First Moons Beyond Our Solar System | https://youtu.be/F-2rAUvBJBQ |
@@ -49,3 +41,7 @@ Připravených scénářů ve frontě: **2**
 | čt 24. 12. 16:00 | Video | Starship Flight 16: SpaceX Caught the Ship and Booster | https://youtu.be/zevX-t2D7Gc |
 | čt 24. 12. 17:00 | Short | This Spaceship Flew 22 Hours Then Got Caught | https://youtu.be/JnSCJxTiknI |
 | čt 24. 12. 19:00 | Short | Eleven Years to the Day | https://youtu.be/f5Hg3yqi-ZU |
+| pá 25. 12. 13:00 | Short | Voyager 1 Went Silent for 35 Days | https://youtu.be/WJZpuobiFvg |
+| pá 25. 12. 16:00 | Short | Every Voyager Command Takes Two Days | https://youtu.be/zFlUt9RiFEM |
+| pá 25. 12. 18:00 | Short | Voyager 1 Is One Light-Day Away | https://youtu.be/ioJ05jsuJjw |
+| pá 25. 12. 19:00 | Video | Voyager 1 Is Talking Again: What Went Wrong and What's Next | https://youtu.be/X7Nx8ORjxq4 |
