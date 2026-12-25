@@ -1,3 +1,3 @@
-# Upozornění (2026-12-24)
-Dnešní psaní scénářů pro GTA 6 Moments se nepodařilo dokončit: ověření faktů selhalo (weby jako dexerto.com a pcguide.com jsou v síti tohoto běhu zablokované, vyhledávání vrací jen útržky a protichůdné údaje). Nechtěl jsem psát nové díly z neověřených faktů.
-Ve frontě je přitom 6 hotových dílů (018–023), takže publikování pokračuje bez přerušení zhruba 6 dní. Stačí povolit tyto weby v nastavení sítě prostředí, nebo počkat na další běh.
+# Upozornění (2026-12-25)
+Ani dnes se nepodařilo napsat nové scénáře pro GTA 6 Moments: vyhledávání vrací jen staré, nedatované útržky a fakta o aktuálním dění nejde ověřit. Nechtěl jsem psát díly z neověřených údajů.
+Ve frontě je 5 hotových dílů (019–023), publikování tedy pokračuje zhruba 5 dní. Pomůže povolit herní zpravodajské weby (IGN, GameSpot, Rockstar Newswire…) v síti prostředí, nebo počkat na další běh.
