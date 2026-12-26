@@ -275,5 +275,20 @@
    "sh3": "v4_tAZL-O-E"
   },
   "why": "Dec 2026: 'how long to beat GTA 6' is a top search; numbers conflict (45-80 h), so own value = sample-size warning, per-mission and per-night maths"
+ },
+ {
+  "episode": "020-gta6-radio-stations-how-many",
+  "date": "2026-12-26",
+  "topic": "GTA 6 radio: station counts differ by guide (20, 21, 22, 23, 24), song counts 249 vs 700+, celebrity hosts play characters, secret Vault Radio, separate official album with 34 tracks",
+  "category": "records",
+  "format": "mystery",
+  "title": "GTA 6 Radio Stations: How Many Are There and Who Hosts Them?",
+  "video_ids": {
+   "main": "e9uDlhfHc8I",
+   "sh1": "doCvb0fGgGw",
+   "sh2": "od0ouZ5-qec",
+   "sh3": "A5bL7m6kSi4"
+  },
+  "why": "Dec 2026: 'GTA 6 radio stations' and 'how many songs' are top guide searches; guides disagree, own value = showing the counts can be reconciled and own song-time maths"
  }
 ]

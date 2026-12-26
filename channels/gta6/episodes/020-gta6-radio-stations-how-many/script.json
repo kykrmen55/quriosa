@@ -2,14 +2,14 @@
  "news": false,
  "next_videos": [
   {
-   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
-   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
-   "video_id": "VUVrCkYHX7o"
+   "thumb": "../001-gta6-launch-day-math/thumbnail.png",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's the Math",
+   "video_id": "w357OUKYObA"
   },
   {
-   "thumb": "../012-gta6-online-where-is-it/thumbnail.png",
-   "title": "Where Is GTA 6 Online? What We Actually Know",
-   "video_id": "FPH8lvdyB-o"
+   "thumb": "../011-gta6-game-awards-by-the-numbers/thumbnail.png",
+   "title": "GTA 6 Won 8 Game Awards: What the Numbers Really Mean",
+   "video_id": "ZXQkYKWDGh0"
   }
  ],
  "grade": "neutral",
@@ -59,7 +59,7 @@
   "https://gtabase.com/gta-6/radio-stations/"
  ],
  "id": "020-gta6-radio-stations-how-many",
- "status": "ready",
+ "status": "uploaded",
  "segments": [
   {
    "id": "s01",

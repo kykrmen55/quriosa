@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "days": 28,
  "channel": {
-  "viewCount": "16107",
+  "viewCount": "16448",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "62"
+  "videoCount": "66"
  },
  "videos": [
   {
@@ -81,7 +81,7 @@
    "privacy": "public",
    "published": "2026-12-17T12:00:12Z",
    "duration": "PT27S",
-   "total_views": 972
+   "total_views": 974
   },
   {
    "video": "mrSpOKWEYmg",
@@ -141,7 +141,7 @@
    "privacy": "public",
    "published": "2026-12-17T23:00:38Z",
    "duration": "PT27S",
-   "total_views": 715
+   "total_views": 716
   },
   {
    "video": "Y1IVKx3ATFo",
@@ -181,12 +181,7 @@
    "averageViewPercentage": 66.48,
    "subscribersGained": 0,
    "likes": 7,
-   "shares": 0,
-   "title": "Xbox Banned Players For an Achievement #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T16:00:12Z",
-   "duration": "PT26S",
-   "total_views": 622
+   "shares": 0
   },
   {
    "video": "qAuLdfimgXw",
@@ -361,12 +356,7 @@
    "averageViewPercentage": 174.54,
    "subscribersGained": 1,
    "likes": 1,
-   "shares": 0,
-   "title": "GTA 6 Online: Fact vs Report #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T18:00:07Z",
-   "duration": "PT25S",
-   "total_views": 187
+   "shares": 0
   },
   {
    "video": "CZ_jMFEX1Ys",
@@ -429,6 +419,21 @@
    "total_views": 133
   },
   {
+   "video": "rubdlt9bxAc",
+   "views": 120,
+   "estimatedMinutesWatched": 27,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 79.62,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Jason Starts GTA 6 With One Strong Stat #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T12:00:38Z",
+   "duration": "PT26S",
+   "total_views": 121
+  },
+  {
    "video": "Ka-AoZvZSIA",
    "views": 76,
    "estimatedMinutesWatched": 8,
@@ -444,6 +449,36 @@
    "total_views": 76
   },
   {
+   "video": "xo8K4FgrMk0",
+   "views": 54,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 64.36,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Has Three Fitness Stats, Not One #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T19:00:24Z",
+   "duration": "PT24S",
+   "total_views": 68
+  },
+  {
+   "video": "2OXeiM2qoUg",
+   "views": 51,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 52.32,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Stealing A Car Does Not Mean You Keep It #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:12Z",
+   "duration": "PT22S",
+   "total_views": 53
+  },
+  {
    "video": "QEhuFZ3HlTQ",
    "views": 49,
    "estimatedMinutesWatched": 4,
@@ -457,21 +492,6 @@
    "published": "2026-12-17T20:00:28Z",
    "duration": "PT26S",
    "total_views": 49
-  },
-  {
-   "video": "2OXeiM2qoUg",
-   "views": 46,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 49.96,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Stealing A Car Does Not Mean You Keep It #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T13:00:12Z",
-   "duration": "PT22S",
-   "total_views": 53
   },
   {
    "video": "_7fsbDbf5DA",
@@ -490,10 +510,10 @@
   },
   {
    "video": "8b5E1_BLyUg",
-   "views": 40,
+   "views": 41,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 14,
-   "averageViewPercentage": 57.31,
+   "averageViewPercentage": 56.81,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -516,7 +536,7 @@
    "privacy": "public",
    "published": "2026-12-22T18:00:37Z",
    "duration": "PT25S",
-   "total_views": 34
+   "total_views": 36
   },
   {
    "video": "KoLiS3LQlU4",
@@ -549,6 +569,21 @@
    "total_views": 26
   },
   {
+   "video": "wh6fUOGUdmk",
+   "views": 23,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 59.68,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "This GTA 6 App Scans Cars First #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T15:00:22Z",
+   "duration": "PT23S",
+   "total_views": 23
+  },
+  {
    "video": "VUVrCkYHX7o",
    "views": 19,
    "estimatedMinutesWatched": 61,
@@ -564,6 +599,21 @@
    "total_views": 19
   },
   {
+   "video": "JFHf8uUq1ig",
+   "views": 13,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 68.22,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Quit A GTA 6 Workout, Lose The Gains #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T14:00:17Z",
+   "duration": "PT23S",
+   "total_views": 17
+  },
+  {
    "video": "K1s7NJhE5AU",
    "views": 13,
    "estimatedMinutesWatched": 10,
@@ -577,21 +627,6 @@
    "published": "2026-12-15T17:00:31Z",
    "duration": "PT8M8S",
    "total_views": 14
-  },
-  {
-   "video": "wh6fUOGUdmk",
-   "views": 12,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 41.27,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "This GTA 6 App Scans Cars First #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T15:00:22Z",
-   "duration": "PT23S",
-   "total_views": 23
   },
   {
    "video": "XjVjJQCjwtM",
@@ -669,6 +704,21 @@
    "total_views": 10
   },
   {
+   "video": "DyY-jOI_7Eg",
+   "views": 8,
+   "estimatedMinutesWatched": 13,
+   "averageViewDuration": 112,
+   "averageViewPercentage": 26.25,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Fitness Explained: Strength, Cardio and Focus",
+   "privacy": "public",
+   "published": "2026-12-23T17:00:37Z",
+   "duration": "PT7M8S",
+   "total_views": 14
+  },
+  {
    "video": "oSvIwGoGn7c",
    "views": 8,
    "estimatedMinutesWatched": 1,
@@ -700,7 +750,7 @@
   },
   {
    "video": "d7u41ltzu50",
-   "views": 4,
+   "views": 6,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 10,
    "averageViewPercentage": 1.9900000000000002,
@@ -715,10 +765,10 @@
   },
   {
    "video": "rN3l1ki35Yk",
-   "views": 3,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
+   "views": 5,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 92,
+   "averageViewPercentage": 17.66,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -756,7 +806,7 @@
    "privacy": "public",
    "published": "2026-12-16T21:00:03Z",
    "duration": "PT8M38S",
-   "total_views": 2
+   "total_views": 3
   },
   {
    "video": "ZXQkYKWDGh0",
@@ -834,12 +884,76 @@
    "total_views": 0
   },
   {
+   "video": "LUNRWjh_pJ8",
+   "title": "How to Make Money in GTA 6 Without Glitches: 4 Methods Compared",
+   "privacy": "public",
+   "published": "2026-12-25T18:00:13Z",
+   "duration": "PT6M39S",
+   "total_views": 5
+  },
+  {
+   "video": "LgLz5xHVIwI",
+   "title": "The Safest Money in GTA 6 #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T17:00:38Z",
+   "duration": "PT21S",
+   "total_views": 14
+  },
+  {
+   "video": "n2QR6yACelc",
+   "title": "The Boring GTA 6 Money Habit #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T15:00:37Z",
+   "duration": "PT23S",
+   "total_views": 24
+  },
+  {
+   "video": "ykwDsvCv8xk",
+   "title": "GTA 6 Cash in Your Pocket Isn't Safe #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:21Z",
+   "duration": "PT25S",
+   "total_views": 34
+  },
+  {
+   "video": "v4_tAZL-O-E",
+   "title": "Every GTA 6 Mission Takes This Long #shorts",
+   "privacy": "private",
+   "published": "2026-12-25T11:09:55Z",
+   "duration": "PT22S",
+   "total_views": 0
+  },
+  {
+   "video": "AYq_uDA0wXQ",
+   "title": "Is GTA 6 Eighty Hours Long? #shorts",
+   "privacy": "private",
+   "published": "2026-12-25T11:09:53Z",
+   "duration": "PT23S",
+   "total_views": 0
+  },
+  {
+   "video": "TgNdIzEPUJU",
+   "title": "GTA 6's Story Length, in Nights #shorts",
+   "privacy": "private",
+   "published": "2026-12-25T11:09:51Z",
+   "duration": "PT22S",
+   "total_views": 0
+  },
+  {
+   "video": "tW7C1FZ2qK0",
+   "title": "How Long Is GTA 6? Story Length and 100% Time Explained",
+   "privacy": "private",
+   "published": "2026-12-25T11:09:43Z",
+   "duration": "PT6M34S",
+   "total_views": 0
+  },
+  {
    "video": "2ePJYEmwx_g",
    "title": "GTA 6 Has 24 Ammu-Nation Stores #shorts",
    "privacy": "public",
    "published": "2026-12-24T18:00:26Z",
    "duration": "PT23S",
-   "total_views": 24
+   "total_views": 29
   },
   {
    "video": "o_wcZx75P9w",
@@ -847,7 +961,7 @@
    "privacy": "public",
    "published": "2026-12-24T16:00:19Z",
    "duration": "PT23S",
-   "total_views": 97
+   "total_views": 209
   },
   {
    "video": "b7cONs0QKdc",
@@ -855,7 +969,7 @@
    "privacy": "public",
    "published": "2026-12-24T15:00:29Z",
    "duration": "PT6M34S",
-   "total_views": 10
+   "total_views": 22
   },
   {
    "video": "rGqQLSwWV00",
@@ -863,71 +977,7 @@
    "privacy": "public",
    "published": "2026-12-24T13:00:15Z",
    "duration": "PT27S",
-   "total_views": 233
-  },
-  {
-   "video": "LgLz5xHVIwI",
-   "title": "The Safest Money in GTA 6 #shorts",
-   "privacy": "private",
-   "published": "2026-12-24T11:22:29Z",
-   "duration": "PT21S",
-   "total_views": 0
-  },
-  {
-   "video": "n2QR6yACelc",
-   "title": "The Boring GTA 6 Money Habit #shorts",
-   "privacy": "private",
-   "published": "2026-12-24T11:22:27Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "ykwDsvCv8xk",
-   "title": "GTA 6 Cash in Your Pocket Isn't Safe #shorts",
-   "privacy": "private",
-   "published": "2026-12-24T11:22:25Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "LUNRWjh_pJ8",
-   "title": "How to Make Money in GTA 6 Without Glitches: 4 Methods Compared",
-   "privacy": "private",
-   "published": "2026-12-24T11:22:16Z",
-   "duration": "PT6M39S",
-   "total_views": 0
-  },
-  {
-   "video": "xo8K4FgrMk0",
-   "title": "GTA 6 Has Three Fitness Stats, Not One #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T19:00:24Z",
-   "duration": "PT24S",
-   "total_views": 64
-  },
-  {
-   "video": "DyY-jOI_7Eg",
-   "title": "GTA 6 Fitness Explained: Strength, Cardio and Focus",
-   "privacy": "public",
-   "published": "2026-12-23T17:00:37Z",
-   "duration": "PT7M8S",
-   "total_views": 15
-  },
-  {
-   "video": "JFHf8uUq1ig",
-   "title": "Quit A GTA 6 Workout, Lose The Gains #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T14:00:17Z",
-   "duration": "PT23S",
-   "total_views": 17
-  },
-  {
-   "video": "rubdlt9bxAc",
-   "title": "Jason Starts GTA 6 With One Strong Stat #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T12:00:38Z",
-   "duration": "PT26S",
-   "total_views": 121
+   "total_views": 322
   },
   {
    "video": "S-p5GDBg1pU",

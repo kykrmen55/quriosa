@@ -1,16 +1,10 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **pá 25. 12. 19:00** – How to Make Money in GTA 6 Without Glitches: 4 Methods Compared
-Připravených scénářů ve frontě: **4**
+Další video vyjde: **so 26. 12. 17:00** – How Long Is GTA 6? Story Length and 100% Time Explained
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 18. 12. 14:00 | Short | GTA 6 Won Eight of Nine Awards | https://youtu.be/qAuLdfimgXw |
-| pá 18. 12. 16:00 | Short | GTA 6 Broke One Record, Missed Another | https://youtu.be/QnffNzhla5I |
-| pá 18. 12. 17:00 | Video | GTA 6 Won 8 Game Awards: What the Numbers Really Mean | https://youtu.be/ZXQkYKWDGh0 |
-| pá 18. 12. 19:00 | Short | GTA 6 Sales Per Second, Estimated | https://youtu.be/jgEUqhN9Dok |
-| pá 18. 12. 21:00 | Short | GTA 6 Online Has No Release Date | https://youtu.be/syUNfQcFxH8 |
-| pá 18. 12. 23:00 | Video | Where Is GTA 6 Online? What We Actually Know | https://youtu.be/FPH8lvdyB-o |
 | so 19. 12. 13:00 | Short | There Is No MPH in GTA 6 | https://youtu.be/Ka-AoZvZSIA |
 | so 19. 12. 15:00 | Short | The Fastest Car Has Two Versions | https://youtu.be/8JCv8PkfSUM |
 | so 19. 12. 18:00 | Video | GTA 6 Fastest Cars: Why Every Ranking Disagrees | https://youtu.be/hxkdnWshm9E |
@@ -45,3 +39,7 @@ Připravených scénářů ve frontě: **4**
 | so 26. 12. 16:00 | Short | Is GTA 6 Eighty Hours Long? | https://youtu.be/AYq_uDA0wXQ |
 | so 26. 12. 17:00 | Video | How Long Is GTA 6? Story Length and 100% Time Explained | https://youtu.be/tW7C1FZ2qK0 |
 | so 26. 12. 19:00 | Short | Every GTA 6 Mission Takes This Long | https://youtu.be/v4_tAZL-O-E |
+| ne 27. 12. 13:00 | Short | GTA 6 Radio: 20, 22 or 24 Stations? | https://youtu.be/doCvb0fGgGw |
+| ne 27. 12. 15:00 | Short | GTA 6 Has 249 Songs. Or 700? | https://youtu.be/od0ouZ5-qec |
+| ne 27. 12. 18:00 | Video | GTA 6 Radio Stations: How Many Are There and Who Hosts Them? | https://youtu.be/e9uDlhfHc8I |
+| ne 27. 12. 20:00 | Short | GTA 6's Secret Radio Station | https://youtu.be/A5bL7m6kSi4 |
