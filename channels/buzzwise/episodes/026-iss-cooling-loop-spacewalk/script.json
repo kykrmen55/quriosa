@@ -1,0 +1,592 @@
+{
+ "id": "026-iss-cooling-loop-spacewalk",
+ "status": "ready",
+ "news": true,
+ "why": "Space story of Dec 21-24, 2026: ISS cooling Loop B shut down; spacewalk 102 stopped by a stuck clamp (NASA advisory M26-098, NASA station blog, Al Jazeera, CBS News, Interesting Engineering)",
+ "title": "ISS Cooling Failure: Why the Christmas Eve Spacewalk Stalled",
+ "title_options": [
+  "ISS Cooling Failure: Why the Christmas Eve Spacewalk Stalled",
+  "Space Station Spacewalk: Why the Pump Repair Stopped",
+  "What Happened to the ISS Cooling Pump?"
+ ],
+ "topic": "ISS Loop B cooling pump failure (Dec 21, 2026) and the Dec 24, 2026 spacewalk by Menon and Kutryk stopped by a stuck clamp",
+ "category": "space",
+ "publish": {
+  "description_hook": "On December 24, 2026, two astronauts spent 6 hours 20 minutes outside the ISS trying to replace a failed cooling pump, and a stuck clamp stopped the job. Here's how the cooling system works, what broke, and when NASA will try again.",
+  "tags": [
+   "ISS",
+   "space station",
+   "spacewalk",
+   "NASA",
+   "cooling system",
+   "Menon",
+   "Kutryk",
+   "space news"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "how-it-works",
+ "style": "box",
+ "grade": "space",
+ "outro_text": "ONE STUCK CLAMP",
+ "thumbnail": {
+  "image": "img/s01/01.jpg",
+  "headline": "STUCK IN SPACE",
+  "highlight": "STUCK",
+  "badge": "6H 20M",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+  "https://www.nasa.gov/blogs/spacestation/",
+  "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+  "https://cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair",
+  "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The stalled repair",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Two astronauts spent six hours outside the space station on Christmas Eve, and the broken pump is still stuck there. You'll learn what broke, why one clamp stopped the job, and what's next. And that matters, because a failure like this can look small from the ground and still be a very big deal for the people living up there.",
+   "queries": [
+    "International Space Station",
+    "ISS truss",
+    "space station Earth"
+   ],
+   "vqueries": [
+    "space station",
+    "astronaut spacewalk",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "What broke",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "It started on December twenty-first. NASA says one of the station's two outside cooling loops, Loop B, shut down unexpectedly. The crew is safe, and the station is stable, running on Loop A, which works normally. So here's the real question: why does a space station even need a cooling system? NASA's own advisory, issued on December twenty-second, describes the plan in plain terms: fix the thermal issue by replacing one pump module.",
+   "queries": [
+    "International Space Station",
+    "ISS cooling radiator",
+    "ISS truss"
+   ],
+   "vqueries": [
+    "space station",
+    "server room",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Heat",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In space there is no air to carry heat away. Crew, computers and lab equipment all make heat, and it has nowhere to go. The station moves it with pumped loops of liquid ammonia out to radiators, which shed it into space. Think of a car's radiator, but with no air to blow through it. And there are two loops, so one can back up the other. What happens when one pump quits? Without that cooling, electronics would slowly overheat, which is why engineers treat the loops as vital, not optional. Station designers build in two so that no single failure ends the mission.",
+   "queries": [
+    "ISS radiator",
+    "International Space Station",
+    "ISS Zarya Unity"
+   ],
+   "vqueries": [
+    "radiator",
+    "space station",
+    "orbit earth"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The cause",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Reports say the pump on Loop B stopped after a remote power controller tripped on a voltage spike, and restart attempts failed. NASA's answer is simple: swap the faulty pump module for a spare that's already aboard the station. Restoring both loops means redundancy, which is how every critical system on the station is built. It's a good reminder that even a spare part sitting a few yards away is useless until someone can physically install it.",
+   "queries": [
+    "circuit breaker",
+    "spare pump",
+    "ISS truss"
+   ],
+   "vqueries": [
+    "electric spark",
+    "machine pump",
+    "space station"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The crew",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The job fell to two spacewalkers. NASA astronaut Anil Menon, on his sixth spacewalk, and Canadian Space Agency astronaut Joshua Kutryk, on his third. It's called spacewalk one hundred and two. They left through the Quest airlock on Thursday, December twenty-fourth, with a plan: disconnect the fluid and electrical connections from the faulty pump, install jumper cables, and prepare the spare. Spacewalks are planned down to the minute, with a team in Houston watching every step, because every hour in a suit takes real energy and focus.",
+   "queries": [
+    "Quest airlock",
+    "spacewalk astronaut",
+    "NASA astronaut spacewalk"
+   ],
+   "vqueries": [
+    "astronaut spacewalk",
+    "airlock",
+    "space suit"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Six hours",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "They started at seven twenty-two a.m. Eastern time and finished at one forty-two p.m. That's six hours and twenty minutes outside. The station circles Earth about every ninety minutes, so by my math that's roughly four laps of the planet in a bulky suit, over four sunrises and four sunsets. Did they get the pump out? No. That's a long shift in a spacesuit. And the trouble wasn't the clock. It was one stubborn part.",
+   "queries": [
+    "spacewalk",
+    "astronaut Earth",
+    "ISS sunrise"
+   ],
+   "vqueries": [
+    "astronaut spacewalk",
+    "sunrise earth orbit",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The progress",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's what they did finish. Reports say they removed two of the pump's four quick-disconnect fluid lines. They disconnected three of its five electrical connectors, and they loosened the bolts on both the failed pump and the spare. That's half the fluid lines and sixty percent of the connectors. So what stopped them? That's real progress, and it matters, because the next crew time outside won't start from zero. Much of the groundwork is already done.",
+   "queries": [
+    "ISS truss",
+    "spacewalk tools",
+    "NASA astronaut spacewalk"
+   ],
+   "vqueries": [
+    "astronaut spacewalk",
+    "tools",
+    "space station"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "The clamp",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A stuck clamp on an ammonia line. Reports say it blocked the two remaining fluid lines. Kutryk told Mission Control in Houston that two parts of the clamp looked as if they were welded together. If you've ever fought a jar lid that won't turn, imagine it in a pressurized suit, on a pipe full of ammonia, about two hundred and fifty miles above Earth. This is the detail that makes the story worth telling. A big, expensive station was held up by something as ordinary as a clamp.",
+   "queries": [
+    "pipe clamp",
+    "ISS truss",
+    "space station Earth"
+   ],
+   "vqueries": [
+    "metal clamp",
+    "astronaut spacewalk",
+    "space station"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like space stories explained before they turn into old news, subscribe. There's a new one every day, and we check every fact against reputable sources.",
+   "queries": [
+    "International Space Station",
+    "Earth from space",
+    "ISS truss"
+   ],
+   "vqueries": [
+    "earth from space",
+    "space station",
+    "stars"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Why not force it",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why not just pull harder? NASA hasn't said what it will try next, so anything beyond that would be a guess. What we do know is that these are fluid lines under real stress, with crew in suits, and nobody on the ground can reach out and help. That's why spacewalk repairs look slow. Slow is how you avoid creating a second problem.",
+   "queries": [
+    "spacewalk astronaut",
+    "Mission Control Houston",
+    "ISS truss"
+   ],
+   "vqueries": [
+    "mission control",
+    "astronaut spacewalk",
+    "space station"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Is it an emergency?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is anyone in danger? NASA says the crew is safe and the station is stable. This is a repair job, not an evacuation. The point is redundancy: two loops mean one can fail without trouble. Right now the station is running with one. NASA's two planned repair walks are numbered two hundred and eighty-seven and two hundred and eighty-eight for station assembly and maintenance. This is what the crew trains for. For viewers, here's the plain-English bottom line: no one is stranded, the station is working, and the repair is just taking more than one try.",
+   "queries": [
+    "International Space Station",
+    "Mission Control Houston",
+    "NASA astronaut"
+   ],
+   "vqueries": [
+    "space station",
+    "control room",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What's next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "NASA's current plan: spacewalk one hundred and three, no earlier than Sunday, December twenty-seventh. The earlier plan had it on Saturday, December twenty-sixth, so the schedule has already moved. If all goes well, two spacewalkers will remove the failed pump, stow it, and install the spare with bolts and electrical connectors. A fourth walk may finish the cleanup. Dates and crew can still change. Even if everything goes perfectly, it may take several days before engineers can say that the cooling system is fully back to normal.",
+   "queries": [
+    "Quest airlock",
+    "International Space Station",
+    "NASA astronaut"
+   ],
+   "vqueries": [
+    "astronaut spacewalk",
+    "space station",
+    "calendar"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Three things to watch",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's what to watch next. First, does the crew free that clamp? Second, does the spare pump go in? Third, does Loop B restart, and is the station back to two working loops? Any of those could change the schedule again. Check NASA's space station blog for updates, and treat any date, including mine, as a plan, not a promise.",
+   "queries": [
+    "ISS truss",
+    "International Space Station",
+    "NASA astronaut spacewalk"
+   ],
+   "vqueries": [
+    "space station",
+    "earth from space",
+    "astronaut spacewalk"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The big lesson is that the station isn't a finished machine. It's a house in orbit that's been repaired from the outside for decades, and each repair teaches NASA how to keep far-away spacecraft alive. Those lessons matter for the Moon and beyond. If you want another space story from this week, watch this one next.",
+   "queries": [
+    "International Space Station",
+    "Moon surface",
+    "Earth from space"
+   ],
+   "vqueries": [
+    "space station",
+    "moon surface",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Stuck Clamp Stopped a Six-Hour Spacewalk",
+   "text": "A stuck clamp just stopped a six-hour spacewalk. On December twenty-fourth, two astronauts went outside the space station to swap a broken cooling pump. Reports say they removed two of four fluid lines. Then a clamp wouldn't move. One of them said two parts looked as if they were welded together. The old pump is still there. That's how a stuck clamp stopped a six-hour spacewalk.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Menon and Kutryk's Dec 24, 2026 spacewalk was stopped by a stuck clamp.",
+   "hashtags": [
+    "#shorts",
+    "#iss",
+    "#nasa",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Space Station Lost One Cooling Loop",
+   "text": "The space station lost half of its outside cooling on December twenty-first. NASA says one of its two cooling loops shut down unexpectedly. The crew is safe, because the other loop works normally. The point of having two is that one can fail. Space has no air to carry heat away, so ammonia pumped through radiators does the job. The space station lost half of its outside cooling.",
+   "source_segs": [
+    "s02",
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "NASA says ISS cooling Loop B shut down on Dec 21, 2026; Loop A works normally.",
+   "hashtags": [
+    "#shorts",
+    "#iss",
+    "#space",
+    "#engineering"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Spacewalk That Lasted Four Orbits",
+   "text": "This spacewalk lasted about four laps around Earth. On Christmas Eve, two astronauts spent six hours and twenty minutes outside the space station. It circles Earth about every ninety minutes. That's four sunrises while wearing a suit. And the pump they came to replace is still there. The spacewalk lasted about four laps around Earth.",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Dec 24, 2026 spacewalk lasted 6 h 20 min (NASA); my orbit math is approximate.",
+   "hashtags": [
+    "#shorts",
+    "#spacewalk",
+    "#nasa",
+    "#space"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Kosmická stanice ISS: proč opravu chladicí smyčky zastavila zaseklá svorka",
+   "hook": "24. prosince 2026 dva astronauti šest hodin opravovali chladicí systém ISS – a čerpadlo zůstalo na místě.",
+   "shorts": {
+    "sh1": "Zaseklá svorka zastavila šestihodinový výstup",
+    "sh2": "ISS přišla o jednu chladicí smyčku",
+    "sh3": "Výstup trval čtyři oběhy kolem Země"
+   }
+  },
+  "sk": {
+   "title": "Vesmírna stanica ISS: prečo opravu chladiaceho okruhu zastavila zaseknutá svorka",
+   "hook": "24. decembra 2026 dvaja astronauti šesť hodín opravovali chladenie ISS – a čerpadlo ostalo na mieste.",
+   "shorts": {
+    "sh1": "Zaseknutá svorka zastavila šesťhodinový výstup",
+    "sh2": "ISS prišla o jeden chladiaci okruh",
+    "sh3": "Výstup trval štyri obehy okolo Zeme"
+   }
+  },
+  "pl": {
+   "title": "Stacja ISS: dlaczego zablokowana zapinka zatrzymała naprawę chłodzenia",
+   "hook": "24 grudnia 2026 dwóch astronautów przez sześć godzin naprawiało chłodzenie ISS – a pompa wciąż tam tkwi.",
+   "shorts": {
+    "sh1": "Zacięta zapinka zatrzymała sześciogodzinny spacer",
+    "sh2": "ISS straciła jedną pętlę chłodzenia",
+    "sh3": "Spacer kosmiczny trwał cztery okrążenia Ziemi"
+   }
+  },
+  "de": {
+   "title": "ISS-Kühlsystem: Warum eine festsitzende Klemme den Außeneinsatz stoppte",
+   "hook": "Am 24. Dezember 2026 reparierten zwei Astronauten sechs Stunden lang die ISS-Kühlung – die Pumpe sitzt noch immer fest.",
+   "shorts": {
+    "sh1": "Eine festsitzende Klemme stoppte den Außeneinsatz",
+    "sh2": "Die ISS hat eine Kühlschleife verloren",
+    "sh3": "Ein Außeneinsatz über vier Erdumrundungen"
+   }
+  },
+  "fr": {
+   "title": "ISS : pourquoi un collier coincé a stoppé la réparation du refroidissement",
+   "hook": "Le 24 décembre 2026, deux astronautes ont réparé six heures le refroidissement de l'ISS – la pompe est toujours en place.",
+   "shorts": {
+    "sh1": "Un collier coincé a arrêté une sortie de six heures",
+    "sh2": "L'ISS a perdu une boucle de refroidissement",
+    "sh3": "Une sortie de quatre orbites autour de la Terre"
+   }
+  },
+  "es": {
+   "title": "ISS: por qué una abrazadera atascada detuvo la reparación del enfriamiento",
+   "hook": "El 24 de diciembre de 2026 dos astronautas trabajaron seis horas en el enfriamiento de la ISS, y la bomba sigue ahí.",
+   "shorts": {
+    "sh1": "Una abrazadera atascada frenó un paseo de seis horas",
+    "sh2": "La ISS perdió uno de sus circuitos de enfriamiento",
+    "sh3": "Un paseo espacial de cuatro órbitas"
+   }
+  },
+  "pt": {
+   "title": "ISS: por que uma braçadeira emperrada parou o reparo do resfriamento",
+   "hook": "Em 24 de dezembro de 2026, dois astronautas passaram seis horas consertando o resfriamento da ISS – e a bomba continua lá.",
+   "shorts": {
+    "sh1": "Uma braçadeira emperrada parou uma caminhada de seis horas",
+    "sh2": "A ISS perdeu um circuito de resfriamento",
+    "sh3": "Uma caminhada espacial de quatro órbitas"
+   }
+  },
+  "it": {
+   "title": "ISS: perché un morsetto bloccato ha fermato la riparazione del raffreddamento",
+   "hook": "Il 24 dicembre 2026 due astronauti hanno lavorato sei ore al raffreddamento della ISS – e la pompa è ancora lì.",
+   "shorts": {
+    "sh1": "Un morsetto bloccato ha fermato sei ore di passeggiata",
+    "sh2": "La ISS ha perso un circuito di raffreddamento",
+    "sh3": "Una passeggiata spaziale di quattro orbite"
+   }
+  },
+  "nl": {
+   "title": "ISS-koeling: waarom een vastzittende klem de ruimtewandeling stopte",
+   "hook": "Op 24 december 2026 repareerden twee astronauten zes uur lang de koeling van het ISS – de pomp zit er nog.",
+   "shorts": {
+    "sh1": "Een vastzittende klem stopte een ruimtewandeling van zes uur",
+    "sh2": "Het ISS verloor een koelkring",
+    "sh3": "Een ruimtewandeling van vier banen om de aarde"
+   }
+  },
+  "sv": {
+   "title": "ISS kylsystem: därför stoppade ett fastnat clips rymdpromenaden",
+   "hook": "Den 24 december 2026 reparerade två astronauter ISS-kylningen i sex timmar – och pumpen sitter kvar.",
+   "shorts": {
+    "sh1": "Ett fastnat clips stoppade en sex timmar lång rymdpromenad",
+    "sh2": "ISS förlorade en kylslinga",
+    "sh3": "En rymdpromenad på fyra varv runt jorden"
+   }
+  },
+  "tr": {
+   "title": "ISS soğutma arızası: Takılı kalan kelepçe uzay yürüyüşünü neden durdurdu",
+   "hook": "24 Aralık 2026'da iki astronot ISS soğutmasını altı saat onardı – pompa hâlâ yerinde.",
+   "shorts": {
+    "sh1": "Takılan bir kelepçe altı saatlik yürüyüşü durdurdu",
+    "sh2": "ISS bir soğutma döngüsünü kaybetti",
+    "sh3": "Dünya çevresinde dört tur süren uzay yürüyüşü"
+   }
+  },
+  "ru": {
+   "title": "Охлаждение МКС: почему застрявший хомут остановил выход в космос",
+   "hook": "24 декабря 2026 года двое астронавтов шесть часов чинили охлаждение МКС – насос так и остался на месте.",
+   "shorts": {
+    "sh1": "Застрявший хомут остановил шестичасовой выход",
+    "sh2": "МКС потеряла один контур охлаждения",
+    "sh3": "Выход в космос длиной в четыре витка"
+   }
+  },
+  "uk": {
+   "title": "Охолодження МКС: чому застряглий хомут зупинив вихід у космос",
+   "hook": "24 грудня 2026 року двоє астронавтів шість годин лагодили охолодження МКС – насос досі на місці.",
+   "shorts": {
+    "sh1": "Застряглий хомут зупинив шестигодинний вихід",
+    "sh2": "МКС втратила один контур охолодження",
+    "sh3": "Вихід у космос завдовжки чотири витки"
+   }
+  },
+  "ar": {
+   "title": "تبريد محطة الفضاء: لماذا أوقف مشبك عالق مهمة الإصلاح",
+   "hook": "في 24 ديسمبر 2026 أمضى رائدان ست ساعات في إصلاح تبريد المحطة الدولية، وما زالت المضخة في مكانها.",
+   "shorts": {
+    "sh1": "مشبك عالق أوقف سيرًا فضائيًا لست ساعات",
+    "sh2": "المحطة الدولية فقدت حلقة تبريد",
+    "sh3": "سير فضائي استمر أربع دورات حول الأرض"
+   }
+  },
+  "hi": {
+   "title": "ISS कूलिंग: अटके क्लैंप ने स्पेसवॉक की मरम्मत क्यों रोकी",
+   "hook": "24 दिसंबर 2026 को दो अंतरिक्ष यात्रियों ने छह घंटे ISS की कूलिंग ठीक की – पंप अब भी वहीं है।",
+   "shorts": {
+    "sh1": "अटके क्लैंप ने छह घंटे का स्पेसवॉक रोका",
+    "sh2": "ISS ने एक कूलिंग लूप खो दिया",
+    "sh3": "पृथ्वी के चार चक्कर लंबा स्पेसवॉक"
+   }
+  },
+  "id": {
+   "title": "Pendingin ISS: Mengapa Klem Macet Menghentikan Perbaikan Jalan Antariksa",
+   "hook": "Pada 24 Desember 2026 dua astronaut memperbaiki pendingin ISS selama enam jam – pompanya masih di sana.",
+   "shorts": {
+    "sh1": "Klem macet hentikan jalan antariksa enam jam",
+    "sh2": "ISS kehilangan satu jalur pendingin",
+    "sh3": "Jalan antariksa selama empat orbit"
+   }
+  },
+  "ja": {
+   "title": "ISSの冷却装置修理は、なぜ固着したクランプで止まったのか",
+   "hook": "2026年12月24日、宇宙飛行士2人が6時間かけてISSの冷却系を修理――ポンプはまだそのままです。",
+   "shorts": {
+    "sh1": "固着したクランプが6時間の船外活動を止めた",
+    "sh2": "ISSは冷却ループを1つ失った",
+    "sh3": "地球を4周する船外活動"
+   }
+  },
+  "ko": {
+   "title": "ISS 냉각 수리: 끼어 버린 클램프가 우주 유영을 멈춘 이유",
+   "hook": "2026년 12월 24일 우주비행사 두 명이 6시간 동안 ISS 냉각 장치를 수리했지만 펌프는 그대로입니다.",
+   "shorts": {
+    "sh1": "끼어 버린 클램프가 6시간 우주 유영을 멈췄다",
+    "sh2": "ISS가 냉각 루프 하나를 잃었다",
+    "sh3": "지구를 네 바퀴 도는 동안의 우주 유영"
+   }
+  },
+  "vi": {
+   "title": "Làm mát ISS: Vì sao một chiếc kẹp kẹt làm dừng cuộc sửa chữa ngoài không gian",
+   "hook": "Ngày 24/12/2026, hai phi hành gia sửa hệ thống làm mát ISS sáu giờ – bơm vẫn còn nguyên đó.",
+   "shorts": {
+    "sh1": "Chiếc kẹp kẹt làm dừng chuyến đi bộ 6 giờ",
+    "sh2": "ISS mất một vòng làm mát",
+    "sh3": "Chuyến đi bộ ngoài không gian dài bốn vòng quỹ đạo"
+   }
+  },
+  "th": {
+   "title": "ระบบระบายความร้อน ISS: ทำไมแคลมป์ที่ติดจึงหยุดการซ่อม",
+   "hook": "วันที่ 24 ธันวาคม 2026 นักบินอวกาศสองคนซ่อมระบบระบายความร้อน ISS นานหกชั่วโมง แต่ปั๊มยังอยู่ที่เดิม",
+   "shorts": {
+    "sh1": "แคลมป์ติดหยุดการเดินในอวกาศหกชั่วโมง",
+    "sh2": "ISS เสียวงจรระบายความร้อนไปหนึ่งวง",
+    "sh3": "เดินอวกาศนานเท่าสี่รอบโลก"
+   }
+  }
+ }
+}
