@@ -1,0 +1,570 @@
+{
+ "id": "027-hubble-star-siphons-planet-atmosphere",
+ "status": "ready",
+ "news": true,
+ "why": "Space story of Dec 24, 2026: Hubble shows hydrogen from DS Tuc A b falling toward its star, explained by magnetic siphoning (NASA Hubble release; Space and Sky, Around Prague, MLQ, TechHelp)",
+ "title": "Hubble Saw a Star Siphoning a Planet's Atmosphere",
+ "title_options": [
+  "Hubble Saw a Star Siphoning a Planet's Atmosphere",
+  "Can a Star Suck the Air Off Its Planet? Hubble Says Yes",
+  "DS Tucanae A b: The Planet Losing Its Air to Its Star"
+ ],
+ "topic": "Hubble finds magnetic siphoning of planet DS Tucanae A b's atmosphere into its young Sun-like star (NASA, Dec 24, 2026, Nature Astronomy)",
+ "category": "space",
+ "publish": {
+  "description_hook": "On December 24, 2026, NASA said Hubble saw gas from the planet DS Tucanae A b flowing toward its star, not away. Astronomers think the star's magnetic field is siphoning the planet's atmosphere.",
+  "tags": [
+   "Hubble",
+   "exoplanet",
+   "DS Tucanae A b",
+   "magnetic siphoning",
+   "NASA",
+   "astronomy",
+   "space news"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "myth-vs-fact",
+ "style": "violet",
+ "grade": "space",
+ "outro_text": "A STAR'S HIDDEN PULL",
+ "thumbnail": {
+  "image": "img/s03/01.jpg",
+  "headline": "STAR EATS AIR",
+  "highlight": "EATS",
+  "badge": "HUBBLE",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+  "https://spaceandsky.com/hubble-ds-tuc-a-b-star-siphons-planet-atmosphere/",
+  "https://aroundprague.cz/en/news/science/hubble-sees-a-young-star-siphoning-a-planet-s-atmosphere-for-the-first-time",
+  "https://mlq.ai/news/nasas-hubble-spots-young-star-siphoning-exoplanets-atmosphere-at-250-miles-per-second/",
+  "https://techhelp.ca/hubble-star-siphoning-planet-atmosphere/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The claim",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Everyone assumes a star simply blows a planet's atmosphere away. Hubble just caught a star doing something stranger. Stay to the end and you'll know what it saw, why astronomers didn't expect it, and what it means for this planet's future. That's the question behind a new result from NASA's Hubble Space Telescope, and the answer is a surprise.",
+   "queries": [
+    "Hubble Space Telescope",
+    "exoplanet artist concept",
+    "star Sun-like"
+   ],
+   "vqueries": [
+    "star surface",
+    "space telescope",
+    "nebula"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The announcement",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December twenty-fourth, 2026, NASA announced that astronomers using the Hubble Space Telescope found a planet whose atmosphere is being blown off and also pulled toward its star by the star's magnetic field. The team calls it magnetic siphoning, and says nobody has seen it like this before. The study was published in Nature Astronomy. It's worth saying that the discovery was made with an old workhorse. Hubble has been observing the universe for decades, and it still finds things nobody expected.",
+   "queries": [
+    "Hubble Space Telescope",
+    "NASA Goddard",
+    "exoplanet"
+   ],
+   "vqueries": [
+    "space telescope",
+    "observatory",
+    "star surface"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The planet",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The planet is DS Tucanae A b, a warm world about the size of Neptune. It orbits every eight days, less than eight million miles, or thirteen million kilometers, from its star. For comparison, Mercury is about thirty-six million miles from our Sun, and Earth is about ninety-three million. This planet sits more than four times closer than Mercury. Why would that matter? That's a hot, tight, fast orbit, a year that lasts just eight days. Any atmosphere there is under constant attack.",
+   "queries": [
+    "Neptune",
+    "Mercury planet",
+    "exoplanet artist concept"
+   ],
+   "vqueries": [
+    "planet orbit",
+    "neptune",
+    "sun surface"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The star",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The star, DS Tuc A, is young and Sun-like, about one hundred and forty light-years away. NASA's TESS satellite found the planet in twenty nineteen by watching for tiny dips in the star's light when the planet crossed its face. A close orbit around an active young star made it a perfect place to study a planet losing its air. Astronomers like young stars for this kind of study because they are more active, with stronger winds and magnetism than older stars like our Sun is today.",
+   "queries": [
+    "TESS satellite",
+    "Tucana constellation",
+    "star Sun-like"
+   ],
+   "vqueries": [
+    "star field",
+    "telescope",
+    "night sky stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The old picture",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's the usual picture. A star's wind and ultraviolet light heat a close-in planet's upper air, and the gas escapes into space. Hubble has seen that happen at other planets, like AU Mic b, in a NASA release from March twenty twenty-five. In that picture the gas always flows away from the star. So what did Hubble see this time? Scientists have long modeled escaping atmospheres as one-way streets, with gas leaving the planet and never coming back.",
+   "queries": [
+    "AU Mic",
+    "Hubble Space Telescope",
+    "exoplanet artist concept"
+   ],
+   "vqueries": [
+    "solar wind",
+    "star flare",
+    "space telescope"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "The surprise",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Lead author Leonardo dos Santos, of the Space Telescope Science Institute, first observed the system in twenty twenty. Hubble's ultraviolet spectra let the team track escaping hydrogen. And the hydrogen was moving toward the star, at one hundred to four hundred kilometers per second. That's sixty to two hundred and fifty miles per second. Stellar winds should have pushed it the other way. In other words, the signal wasn't just about gas escaping. The gas was heading in the wrong direction for the old explanation.",
+   "queries": [
+    "Hubble ultraviolet spectrum",
+    "Hubble Space Telescope",
+    "star Sun-like"
+   ],
+   "vqueries": [
+    "spectrum light",
+    "space telescope",
+    "star surface"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Scale",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's put that speed in perspective. Two hundred and fifty miles per second works out to about nine hundred thousand miles per hour. That's my own conversion, at the top of the range. At that speed you could cross the United States in under fifteen seconds. Gas falling into a star isn't strange by itself. Falling in against the wind is. That's a reminder of how violent the neighborhood around a young star can be.",
+   "queries": [
+    "United States map",
+    "speed",
+    "star"
+   ],
+   "vqueries": [
+    "fast motion",
+    "star surface",
+    "sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "The explanation",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Co-author Andres Presa, at Leiden University, built models suggesting the gas gets caught by the star's complex magnetic field lines and funneled along them into the star. Picture iron filings tracing a magnet, except the filings are planet air and the magnet is a young star. Big caveat: this explanation comes from modeling, so follow-up observations matter. So the star isn't just a bully pushing the air away. It may also be a vacuum cleaner with a magnet inside.",
+   "queries": [
+    "magnetic field lines",
+    "iron filings magnet",
+    "Sun magnetic field"
+   ],
+   "vqueries": [
+    "magnetic field",
+    "magnet",
+    "star surface"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Subscribe",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you want space science explained the day it happens, subscribe. There's a new story every day, checked against reputable sources.",
+   "queries": [
+    "Hubble Space Telescope",
+    "nebula",
+    "galaxy"
+   ],
+   "vqueries": [
+    "nebula",
+    "galaxy",
+    "stars"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The planet's future",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What happens to the planet? The team says it may lose more than four Earth masses of material per billion years. Its mass is under fifteen Earth masses, so over a few billion years that adds up. Eventually its atmosphere could evaporate, leaving a rocky core. NASA says the loss should slow as the star ages and calms down. That's slow on a human scale, and quick on a cosmic one. Billions of years is a long time, but the universe has had plenty of it.",
+   "queries": [
+    "rocky planet core",
+    "Neptune",
+    "exoplanet artist concept"
+   ],
+   "vqueries": [
+    "planet",
+    "evaporation",
+    "star surface"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Not a one-off?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is this just one weird planet? Co-author Parke Loyd says early results suggest many planets may have escaping atmospheres like this. The team has a new Hubble program to search other systems. If it's common, astronomers can't judge whether a planet keeps its air by looking at the star's wind alone. Its magnetism could matter too. It also changes what we ask about exoplanets. Instead of only asking how big a planet is, we may need to ask how its star behaves.",
+   "queries": [
+    "Hubble Space Telescope",
+    "exoplanet artist concept",
+    "galaxy"
+   ],
+   "vqueries": [
+    "space telescope",
+    "nebula",
+    "stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What we don't know",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So how sure are scientists? Here's what's still open. The magnetic explanation is the best model so far, not a proven fact. Reports say the authors suggest looking for helium and heavier elements escaping too, and running three-dimensional simulations. A young star like this will calm down over time, but nobody has watched that happen to a planet yet. That's the honest state of science: a strong clue, a good model, and a lot of work left to do.",
+   "queries": [
+    "helium",
+    "computer simulation",
+    "star Sun-like"
+   ],
+   "vqueries": [
+    "computer simulation",
+    "star surface",
+    "observatory"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Why it matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "For us, this doesn't change anything about Earth's air. But our Sun was young once, with fiercer winds and flares. Studying DS Tucanae A b shows how a star can strip, shape and even feed on a planet's atmosphere. That's useful when astronomers decide which distant worlds could keep an atmosphere. If you want another space story, watch this one next.",
+   "queries": [
+    "Sun",
+    "Earth from space",
+    "Hubble Space Telescope"
+   ],
+   "vqueries": [
+    "sun surface",
+    "earth from space",
+    "space telescope"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Star Is Siphoning Its Planet's Air",
+   "text": "A star is pulling air off its own planet. NASA announced on December twenty-fourth that Hubble caught gas from the planet DS Tucanae A b moving toward its star, not away. Winds should push it out. Astronomers think the star's magnetic field catches the gas and funnels it in. A star is pulling air off its own planet.",
+   "source_segs": [
+    "s02",
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Hubble found gas from DS Tuc A b moving toward its star (NASA, Dec 24, 2026).",
+   "hashtags": [
+    "#shorts",
+    "#hubble",
+    "#space",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Gas Falling at 900,000 Miles Per Hour",
+   "text": "Gas is falling into a star at up to nine hundred thousand miles per hour. Hubble measured hydrogen moving toward DS Tuc A at one hundred to four hundred kilometers per second. At the top speed, that's about two hundred and fifty miles per second. That's my own conversion. And it moves against the stellar wind. Gas is falling into a star at nine hundred thousand miles per hour.",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Hydrogen moves toward DS Tuc A at 100–400 km/s (NASA); mph is my conversion.",
+   "hashtags": [
+    "#shorts",
+    "#hubble",
+    "#astronomy",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "This Planet May End Up a Bare Core",
+   "text": "This planet could end up as a bare rocky core. DS Tucanae A b is about the size of Neptune and orbits its star every eight days. Hubble data suggest it loses more than four Earth masses of material per billion years. Its mass is under fifteen Earth masses. Eventually its atmosphere could evaporate. This planet could end up a bare rocky core.",
+   "source_segs": [
+    "s10"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "DS Tuc A b may lose over 4 Earth masses per billion years (NASA, Dec 24, 2026).",
+   "hashtags": [
+    "#shorts",
+    "#exoplanet",
+    "#hubble",
+    "#space"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Hubble spatřil hvězdu, která vysává atmosféru planety",
+   "hook": "24. prosince 2026 NASA oznámila: plyn z planety DS Tucanae A b padá zpět do hvězdy – a magnetismus je hlavní podezřelý.",
+   "shorts": {
+    "sh1": "Hvězda vysává vzduch z vlastní planety",
+    "sh2": "Vodík padá rychlostí až 900 000 mil za hodinu",
+    "sh3": "Tahle planeta může skončit jako holé jádro"
+   }
+  },
+  "sk": {
+   "title": "Hubble zachytil hviezdu, ktorá vysáva atmosféru planéty",
+   "hook": "24. decembra 2026 NASA oznámila: plyn z planéty DS Tucanae A b padá späť do hviezdy – a magnetizmus je hlavný podozrivý.",
+   "shorts": {
+    "sh1": "Hviezda vysáva vzduch z vlastnej planéty",
+    "sh2": "Vodík padá rýchlosťou až 900 000 míľ za hodinu",
+    "sh3": "Táto planéta môže skončiť ako holé jadro"
+   }
+  },
+  "pl": {
+   "title": "Hubble zobaczył gwiazdę zasysającą atmosferę planety",
+   "hook": "24 grudnia 2026 NASA ogłosiła: gaz z planety DS Tucanae A b spada do gwiazdy – głównym podejrzanym jest magnetyzm.",
+   "shorts": {
+    "sh1": "Gwiazda zasysa powietrze własnej planety",
+    "sh2": "Wodór spada z prędkością do 900 000 mil na godzinę",
+    "sh3": "Ta planeta może skończyć jako nagie jądro"
+   }
+  },
+  "de": {
+   "title": "Hubble sieht, wie ein Stern die Atmosphäre eines Planeten einsaugt",
+   "hook": "Am 24. Dezember 2026 meldete die NASA: Gas vom Planeten DS Tucanae A b fällt in seinen Stern – Magnetismus ist der Hauptverdächtige.",
+   "shorts": {
+    "sh1": "Ein Stern saugt die Luft seines Planeten ab",
+    "sh2": "Wasserstoff fällt mit bis zu 900.000 Meilen pro Stunde",
+    "sh3": "Dieser Planet könnte als nackter Kern enden"
+   }
+  },
+  "fr": {
+   "title": "Hubble observe une étoile qui aspire l'atmosphère de sa planète",
+   "hook": "Le 24 décembre 2026, la NASA annonce que le gaz de la planète DS Tucanae A b tombe vers son étoile – le magnétisme est le suspect n°1.",
+   "shorts": {
+    "sh1": "Une étoile aspire l'air de sa propre planète",
+    "sh2": "De l'hydrogène tombe jusqu'à 900 000 miles par heure",
+    "sh3": "Cette planète pourrait finir en noyau nu"
+   }
+  },
+  "es": {
+   "title": "Hubble ve a una estrella absorber la atmósfera de su planeta",
+   "hook": "El 24 de diciembre de 2026 la NASA anunció que el gas del planeta DS Tucanae A b cae hacia su estrella; el magnetismo es el principal sospechoso.",
+   "shorts": {
+    "sh1": "Una estrella absorbe el aire de su propio planeta",
+    "sh2": "Hidrógeno cayendo a hasta 900.000 millas por hora",
+    "sh3": "Este planeta podría quedar como un núcleo desnudo"
+   }
+  },
+  "pt": {
+   "title": "Hubble vê uma estrela sugando a atmosfera do seu planeta",
+   "hook": "Em 24 de dezembro de 2026, a NASA anunciou: gás do planeta DS Tucanae A b cai na estrela – o magnetismo é o principal suspeito.",
+   "shorts": {
+    "sh1": "Uma estrela suga o ar do próprio planeta",
+    "sh2": "Hidrogênio caindo a até 900.000 milhas por hora",
+    "sh3": "Este planeta pode virar um núcleo nu"
+   }
+  },
+  "it": {
+   "title": "Hubble vede una stella che risucchia l'atmosfera del suo pianeta",
+   "hook": "Il 24 dicembre 2026 la NASA ha annunciato: il gas del pianeta DS Tucanae A b cade sulla stella – il magnetismo è il principale indiziato.",
+   "shorts": {
+    "sh1": "Una stella risucchia l'aria del suo pianeta",
+    "sh2": "Idrogeno in caduta fino a 900.000 miglia orarie",
+    "sh3": "Questo pianeta potrebbe finire come nucleo nudo"
+   }
+  },
+  "nl": {
+   "title": "Hubble ziet een ster de atmosfeer van zijn planeet opzuigen",
+   "hook": "Op 24 december 2026 meldde NASA: gas van planeet DS Tucanae A b valt naar zijn ster – magnetisme is de hoofdverdachte.",
+   "shorts": {
+    "sh1": "Een ster zuigt de lucht van zijn eigen planeet op",
+    "sh2": "Waterstof valt met tot 900.000 mijl per uur",
+    "sh3": "Deze planeet eindigt misschien als kale kern"
+   }
+  },
+  "sv": {
+   "title": "Hubble ser en stjärna suga i sig sin planets atmosfär",
+   "hook": "Den 24 december 2026 meddelade NASA: gas från planeten DS Tucanae A b faller mot stjärnan – magnetism är huvudmisstänkt.",
+   "shorts": {
+    "sh1": "En stjärna suger i sig luften från sin egen planet",
+    "sh2": "Väte faller i upp till 900 000 miles i timmen",
+    "sh3": "Den här planeten kan sluta som en naken kärna"
+   }
+  },
+  "tr": {
+   "title": "Hubble bir yıldızın gezegeninin atmosferini emdiğini gördü",
+   "hook": "24 Aralık 2026'da NASA duyurdu: DS Tucanae A b gezegeninin gazı yıldızına düşüyor – baş şüpheli manyetizma.",
+   "shorts": {
+    "sh1": "Bir yıldız kendi gezegeninin havasını emiyor",
+    "sh2": "Hidrojen saatte 900.000 mile varan hızla düşüyor",
+    "sh3": "Bu gezegen çıplak bir çekirdeğe dönüşebilir"
+   }
+  },
+  "ru": {
+   "title": "Хаббл увидел, как звезда высасывает атмосферу своей планеты",
+   "hook": "24 декабря 2026 года NASA сообщило: газ планеты DS Tucanae A b падает на звезду – главный подозреваемый магнетизм.",
+   "shorts": {
+    "sh1": "Звезда высасывает воздух своей планеты",
+    "sh2": "Водород падает со скоростью до 900 000 миль в час",
+    "sh3": "Эта планета может стать голым ядром"
+   }
+  },
+  "uk": {
+   "title": "Габбл побачив, як зоря висмоктує атмосферу своєї планети",
+   "hook": "24 грудня 2026 року NASA повідомило: газ планети DS Tucanae A b падає на зорю – головний підозрюваний магнетизм.",
+   "shorts": {
+    "sh1": "Зоря висмоктує повітря власної планети",
+    "sh2": "Водень падає зі швидкістю до 900 000 миль на годину",
+    "sh3": "Ця планета може стати голим ядром"
+   }
+  },
+  "ar": {
+   "title": "هابل يرصد نجمًا يمتص غلاف كوكبه الجوي",
+   "hook": "في 24 ديسمبر 2026 أعلنت ناسا أن غاز الكوكب DS Tucanae A b يسقط نحو نجمه، والمغنطيسية هي المشتبه الأول.",
+   "shorts": {
+    "sh1": "نجم يمتص هواء كوكبه",
+    "sh2": "هيدروجين يسقط بسرعة تصل إلى 900 ألف ميل في الساعة",
+    "sh3": "هذا الكوكب قد ينتهي كلبّ عارٍ"
+   }
+  },
+  "hi": {
+   "title": "हबल ने देखा: तारा अपने ग्रह का वायुमंडल खींच रहा है",
+   "hook": "24 दिसंबर 2026 को NASA ने बताया कि ग्रह DS Tucanae A b की गैस तारे में गिर रही है – चुंबकत्व मुख्य संदिग्ध है।",
+   "shorts": {
+    "sh1": "तारा अपने ही ग्रह की हवा खींच रहा है",
+    "sh2": "हाइड्रोजन 9 लाख मील प्रति घंटे तक की गति से गिर रही है",
+    "sh3": "यह ग्रह सिर्फ़ नंगा कोर बनकर रह सकता है"
+   }
+  },
+  "id": {
+   "title": "Hubble Melihat Bintang Menyedot Atmosfer Planetnya",
+   "hook": "Pada 24 Desember 2026 NASA mengumumkan gas planet DS Tucanae A b jatuh ke bintangnya – magnetisme jadi tersangka utama.",
+   "shorts": {
+    "sh1": "Bintang menyedot udara planetnya sendiri",
+    "sh2": "Hidrogen jatuh hingga 900.000 mil per jam",
+    "sh3": "Planet ini bisa berakhir sebagai inti telanjang"
+   }
+  },
+  "ja": {
+   "title": "ハッブルが捉えた、惑星の大気を吸い込む恒星",
+   "hook": "2026年12月24日、NASAは惑星DS Tucanae A bのガスが恒星へ落ちていると発表。最有力の原因は磁場です。",
+   "shorts": {
+    "sh1": "恒星が自分の惑星の大気を吸い込んでいた",
+    "sh2": "水素が最大時速90万マイルで落下",
+    "sh3": "この惑星はむき出しの核になるかもしれない"
+   }
+  },
+  "ko": {
+   "title": "허블이 포착한 행성 대기를 빨아들이는 별",
+   "hook": "2026년 12월 24일 NASA는 행성 DS Tucanae A b의 가스가 별로 떨어지고 있다고 발표했습니다. 주범은 자기장입니다.",
+   "shorts": {
+    "sh1": "별이 자기 행성의 대기를 빨아들이고 있다",
+    "sh2": "수소가 시속 90만 마일까지 떨어진다",
+    "sh3": "이 행성은 맨 핵만 남을 수도 있다"
+   }
+  },
+  "vi": {
+   "title": "Hubble thấy một ngôi sao hút bầu khí quyển của hành tinh",
+   "hook": "Ngày 24/12/2026, NASA công bố khí từ hành tinh DS Tucanae A b rơi vào sao chủ – từ trường là nghi phạm chính.",
+   "shorts": {
+    "sh1": "Một ngôi sao hút không khí của chính hành tinh nó",
+    "sh2": "Hydro rơi với tốc độ tới 900.000 dặm/giờ",
+    "sh3": "Hành tinh này có thể chỉ còn lại lõi trần"
+   }
+  },
+  "th": {
+   "title": "ฮับเบิลเห็นดาวฤกษ์ดูดชั้นบรรยากาศของดาวเคราะห์ตัวเอง",
+   "hook": "วันที่ 24 ธันวาคม 2026 NASA แถลงว่าแก๊สจากดาว DS Tucanae A b ตกเข้าหาดาวฤกษ์ โดยสนามแม่เหล็กเป็นผู้ต้องสงสัยหลัก",
+   "shorts": {
+    "sh1": "ดาวฤกษ์ดูดอากาศของดาวเคราะห์ตัวเอง",
+    "sh2": "ไฮโดรเจนตกด้วยความเร็วสูงสุด 900,000 ไมล์ต่อชั่วโมง",
+    "sh3": "ดาวเคราะห์ดวงนี้อาจเหลือแต่แกนเปล่า"
+   }
+  }
+ }
+}
