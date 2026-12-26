@@ -1,0 +1,188 @@
+{
+ "id": "008-the-lost-jewel",
+ "status": "ready",
+ "news": false,
+ "why": "The unexpected twist of a long-held family secret brings to light a hidden truth.",
+ "title": "The Lost Jewel",
+ "title_options": [
+  "Finding the Truth",
+  "A Family Secret Revealed",
+  "Hereditary Enigma"
+ ],
+ "topic": "Family Mystery",
+ "category": "story",
+ "publish": {
+  "description_hook": "On Inheritance Day, a missing family heirloom sets off a journey of lies and revelations.",
+  "tags": [
+   "family mystery",
+   "inheritance",
+   "lost jewelry"
+  ],
+  "playlist": "Family Secrets & Lies"
+ },
+ "format": "story",
+ "style": "classic",
+ "outro_text": "The truth is out, but can they trust each other with it?",
+ "thumbnail": {
+  "headline": "Inheritance Day",
+  "highlight": "a necklace disappeared, setting off a family drama",
+  "badge": "Family Secrets",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The Inheritance Day",
+   "vqueries": [
+    "family gathering",
+    "greeting card"
+   ],
+   "text": "On the day of the annual family gathering, Emily searched her father’s coat pocket and found a weathered greeting card. As she unfolded it, her heart raced. “This can’t be happening,” she whispered. Inside, the card revealed the location of their family’s treasured, missing necklace, passed down through generations. Her hands trembled as she read, a sense of urgency flooding her. She knew it was her turn to honor their legacy, and she had to act now.",
+   "queries": [
+    "family gathering",
+    "greeting card",
+    "necklace location",
+    "legacy honor"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Heartbeat_Pulse.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "The Search Begins",
+   "vqueries": [
+    "searching room",
+    "cluttered closet"
+   ],
+   "text": "Emily methodically sifted through her mother’s belongings, each drawer and box filled with cherished memories and hidden secrets. Sarah joined her, a bittersweet blend of nostalgia and apprehension coursing through her veins. In the cluttered closet, Sarah froze, her hand gesturing towards a hidden compartment. \"That's where Mom kept the necklace when she thought it was lost forever,\" she whispered, her voice trembling. Tears welled up in her eyes as the weight of these forgotten moments hit them both.",
+   "queries": [
+    "searching room",
+    "cluttered closet",
+    "hidden compartment",
+    "nostalgia and dread"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.1,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Search_Motif.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The Unveiling",
+   "vqueries": [
+    "finding necklace",
+    "revealing secret"
+   ],
+   "text": "Together, they opened the compartment, and the necklace fell to the floor. In that moment, they both felt a deep connection. As they stood there, staring at the necklace, they realized the true depth of their family history. 'It’s not just a piece of jewelry,' Emily said softly, 'it’s a piece of our family.' Their parents, now grown, entered the room, surprised and curious. 'We know the secret,' Emily announced, her voice steady. The room filled with tension as everyone tried to process the revelation.",
+   "queries": [
+    "finding necklace",
+    "revealing secret",
+    "family connection",
+    "tension filled room"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.05,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Revelation_Motif.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The Aftermath",
+   "vqueries": [
+    "family dinner",
+    "conflicting emotions"
+   ],
+   "text": "At dinner, the family gathered again, but the air was thick with unspoken words. Sarah’s father looked at her with pride, while her mother struggled to hold back tears. 'It’s part of who we are,' Emily stated, trying to bridge the gap. 'And together, we can keep it alive.' But inside, she felt the weight of the secret and the potential betrayal. 'We can choose how this story ends,' she added, her voice cracking slightly. The table was silent, and for a moment, it seemed like everything they knew was turned upside down.",
+   "queries": [
+    "family dinner",
+    "conflicting emotions",
+    "secret weight",
+    "betrayal"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Resolution_Motif.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The Revelation",
+   "vqueries": [
+    "unexpected reunion",
+    "truth unveiled"
+   ],
+   "text": "As the night wore on, an unexpected visitor arrived. Emily’s uncle, whom they hadn’t seen in years, walked through the door. His face was a mask of surprise, but his eyes held a glint of recognition. 'I knew there was something I needed to find,' he said, reaching into his bag and pulling out a small box. Inside was a similar necklace, identical in every way. 'This was my father’s, and now it’s yours,' he handed it to Emily, who clutched it tightly. 'The truth can heal if we face it together.'",
+   "queries": [
+    "unexpected reunion",
+    "truth unveiled",
+    "identical necklace",
+    "healing"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_fx": "ping",
+   "pause_music": 0.05,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Truth_Herald.mp3",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Hidden Compartment",
+   "text": "She found a hidden compartment under the bed. Dusty trinkets and old photographs lay scattered within. Among them, she discovered a necklace, tarnished yet beautiful. Torn letters revealed a long-ago family secret. The next day, the family gathered; she stood before them with the necklace, revealing the truth.",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "A Forgotten Box Under Her Bed",
+   "text": "She always found a small, locked box under her bed as a child. Curiosity piqued, she never dared open it. One evening, alone, she finally unlocked its secret. Inside lay an old diary, bound in worn leather. Each entry detailed a family mystery. The last line read, 'Now it’s your turn, dear niece.'",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "An Unexpected Discovery",
+   "text": "She always thought the old trunk belonged to her grandmother. It sat unopened in the attic for decades, gathering dust. The day before the family gathering, her cousin hinted about its contents. Inside, she found a letter addressed to her great-grandfather, sealed and untouched. It was from a distant relative, signed with a name she couldn't recognize.",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **pá 25. 12. 19:00** – The Promised Gift
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **so 26. 12. 17:00** – He Left, But Did He Forget?
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -23,3 +23,7 @@ Připravených scénářů ve frontě: **2**
 | so 26. 12. 16:00 | Short | A Missing Piece | https://youtu.be/wGrMhe7a3rA |
 | so 26. 12. 17:00 | Video | He Left, But Did He Forget? | https://youtu.be/dcuIFNdU-zY |
 | so 26. 12. 19:00 | Short | A Midnight Visit | https://youtu.be/sJLcnGWwcB8 |
+| ne 27. 12. 13:00 | Short | The Hidden Cake Note | https://youtu.be/UXo_GiFGwfg |
+| ne 27. 12. 15:00 | Short | The Hidden Gift in His Coffee | https://youtu.be/HDXbiafqcgU |
+| ne 27. 12. 18:00 | Video | She Hid Something in the Cake, But What Was It? | https://youtu.be/xP7b3ldFQVE |
+| ne 27. 12. 20:00 | Short | The Hidden Cake's Secret | https://youtu.be/AU8xSrZU0yA |

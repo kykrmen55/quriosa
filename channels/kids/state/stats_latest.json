@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "days": 28,
  "channel": {
-  "viewCount": "985",
+  "viewCount": "1099",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "8"
+  "videoCount": "12"
  },
  "videos": [
   {
@@ -21,7 +21,22 @@
    "privacy": "public",
    "published": "2026-12-22T13:00:32Z",
    "duration": "PT15S",
-   "total_views": 623
+   "total_views": 624
+  },
+  {
+   "video": "bO3FOUu_Lk4",
+   "views": 135,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 43.08,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "An Old Note in the Drawer #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T12:00:29Z",
+   "duration": "PT25S",
+   "total_views": 142
   },
   {
    "video": "TtJ9RYH0lWQ",
@@ -36,14 +51,14 @@
    "privacy": "public",
    "published": "2026-12-22T15:00:35Z",
    "duration": "PT20S",
-   "total_views": 129
+   "total_views": 130
   },
   {
    "video": "fa5A7-Finac",
-   "views": 71,
+   "views": 74,
    "estimatedMinutesWatched": 6,
    "averageViewDuration": 11,
-   "averageViewPercentage": 54.97,
+   "averageViewPercentage": 56.879999999999995,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -54,44 +69,98 @@
    "total_views": 73
   },
   {
+   "video": "iCUHHfw7YqI",
+   "views": 25,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 86,
+   "averageViewPercentage": 395.24,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Lost & Found #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T19:00:00Z",
+   "duration": "PT22S",
+   "total_views": 25
+  },
+  {
+   "video": "iF5BB4o2eLg",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 98.12,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Old Coins in a New Wallet #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T14:00:04Z",
+   "duration": "PT19S",
+   "total_views": 1
+  },
+  {
+   "video": "LKCM8OAf78k",
+   "title": "The Promised Gift",
+   "privacy": "public",
+   "published": "2026-12-25T18:00:24Z",
+   "duration": "PT3M3S",
+   "total_views": 0
+  },
+  {
    "video": "9nROPG2vC4U",
    "title": "The Night Before #shorts",
-   "privacy": "private",
-   "published": "2026-12-24T19:54:56Z",
+   "privacy": "public",
+   "published": "2026-12-25T17:00:32Z",
    "duration": "PT16S",
    "total_views": 0
   },
   {
    "video": "CQur9Ako_ds",
    "title": "Her Coffee Always Melted #shorts",
-   "privacy": "private",
-   "published": "2026-12-24T19:54:54Z",
+   "privacy": "public",
+   "published": "2026-12-25T15:00:22Z",
    "duration": "PT15S",
-   "total_views": 0
+   "total_views": 61
   },
   {
    "video": "BI-d4yq8LKQ",
    "title": "A Secret Birthday Celebration #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:38Z",
+   "duration": "PT21S",
+   "total_views": 57
+  },
+  {
+   "video": "sJLcnGWwcB8",
+   "title": "A Midnight Visit #shorts",
    "privacy": "private",
-   "published": "2026-12-24T19:54:53Z",
+   "published": "2026-12-25T08:18:29Z",
    "duration": "PT21S",
    "total_views": 0
   },
   {
-   "video": "LKCM8OAf78k",
-   "title": "The Promised Gift",
+   "video": "wGrMhe7a3rA",
+   "title": "A Missing Piece #shorts",
    "privacy": "private",
-   "published": "2026-12-24T19:54:49Z",
-   "duration": "PT3M3S",
+   "published": "2026-12-25T08:18:27Z",
+   "duration": "PT19S",
    "total_views": 0
   },
   {
-   "video": "iCUHHfw7YqI",
-   "title": "Lost & Found #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T19:00:00Z",
-   "duration": "PT22S",
-   "total_views": 25
+   "video": "6aRLj7XOlRE",
+   "title": "The Forgotten Letter #shorts",
+   "privacy": "private",
+   "published": "2026-12-25T08:18:25Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "dcuIFNdU-zY",
+   "title": "He Left, But Did He Forget?",
+   "privacy": "private",
+   "published": "2026-12-25T08:18:20Z",
+   "duration": "PT2M40S",
+   "total_views": 0
   },
   {
    "video": "VOji_rWhjP0",
@@ -100,22 +169,6 @@
    "published": "2026-12-23T17:00:19Z",
    "duration": "PT3M5S",
    "total_views": 0
-  },
-  {
-   "video": "iF5BB4o2eLg",
-   "title": "Old Coins in a New Wallet #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T14:00:04Z",
-   "duration": "PT19S",
-   "total_views": 1
-  },
-  {
-   "video": "bO3FOUu_Lk4",
-   "title": "An Old Note in the Drawer #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T12:00:29Z",
-   "duration": "PT25S",
-   "total_views": 136
   },
   {
    "video": "qGE6eE3vmFk",

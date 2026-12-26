@@ -1,0 +1,148 @@
+{
+ "id": "007-the-secret-behind-the-mars-mission",
+ "status": "ready",
+ "news": false,
+ "why": "The recent Mars mission failure has caught everyone's attention, making this story about a space crew's secret especially intriguing.",
+ "title": "The Secret Behind the Mars Mission",
+ "title_options": [
+  "The Hidden Truth of Mars",
+  "Mission Failed: A Secret Unveiled",
+  "The Mars Mission's Dark Side"
+ ],
+ "topic": "Space Exploration, Secrets, Team Dynamics, Dramatic Reveal",
+ "category": "story",
+ "publish": {
+  "description_hook": "Three astronauts return from Mars with a secret that threatens to tear their team apart. Can the truth survive the weight of lies?",
+  "tags": [
+   "Space Exploration",
+   "Teamwork",
+   "Drama",
+   "Revelation"
+  ],
+  "playlist": "Plot Twist Stories"
+ },
+ "format": "what-if",
+ "style": "classic",
+ "outro_text": "In the universe, sometimes the greatest secrets lie right under our noses.",
+ "thumbnail": {
+  "headline": "The Secret Behind the Mars Mission",
+  "highlight": "Unveiling the Hidden Truth",
+  "badge": "Space Secrets",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Preparation",
+   "vqueries": [
+    "astronauts training"
+   ],
+   "text": "For months, the three astronauts had meticulously prepared for the Mars mission, living in a harsh, sealed environment that mirrored Martian conditions. 'I can't wait for this mission,' Maya said, her voice tinged with a hint of desperation, as she stared into the dimly lit room where her crewmates stood by a life-sized replica of the Martian landscape. 'We've put in so much time and effort,' she added, though inside, a gnawing dread gnawed at her. She wondered if their rigorous training could truly prepare them for the unknown horrors that awaited on the red planet.",
+   "queries": [
+    "astronauts training",
+    "sealed room",
+    "Mars mission preparation"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Mission",
+   "vqueries": [
+    "Mars surface",
+    "space suit"
+   ],
+   "text": "When their rocket touched down on the red Martian soil, every step felt like a triumph. The team's hearts soared as they surveyed the landscape—a perfect replica of mission simulations. 'Everything is going according to plan,' Dr. Patel declared confidently. 'We're ahead of schedule.' Maya, though, sensed an underlying tension, a subtle whisper of something amiss. 'Is there any sign of water?' she asked, her voice barely above a whisper. Dr. Patel's smile faltered ever so slightly, but he assured her, 'Not yet, but that's expected.'",
+   "queries": [
+    "Mars surface",
+    "space suit",
+    "crew working"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Discovery",
+   "vqueries": [
+    "Mars cave",
+    "astronauts finding secret"
+   ],
+   "text": "On their third day on Mars, Maya discovered an old cave entrance. They entered cautiously, finding a hidden room filled with documents and a strange device. 'What is this?' she asked, looking at the device. 'It looks like something we shouldn't have found.' Dr. Patel and Alex exchanged a wary glance.",
+   "queries": [
+    "Mars cave",
+    "astronauts finding secret",
+    "hidden room"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Confrontation",
+   "vqueries": [
+    "astronauts arguing",
+    "secret revealed"
+   ],
+   "text": "Back in their habitat, the air was thick with tension. \"Who authorized this?\" Maya demanded, her voice shaking. \"You knew about it, didn’t you?\" she accused Dr. Patel, her eyes burning with anger and disappointment. \"This is unethical! We need to tell NASA,\" she declared. Dr. Patel’s face paled as he defended himself, \"We had our reasons. The device could have saved lives if it worked properly.\" Maya countered, feeling the weight of their actions. \"But at what cost?\" she asked, the gravity of their decision pressing down on her.",
+   "queries": [
+    "astronauts arguing",
+    "secret revealed",
+    "unethical actions"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Betrayal",
+   "vqueries": [
+    "astronauts leaving Mars",
+    "crew breaking up"
+   ],
+   "text": "In the last minutes before departure, the crew stood before the ship, each feeling a mix of guilt and fear. Maya’s eyes welled with tears as she whispered, \"I can't believe this.\" Dr. Patel, meeting her stare, his face set in cold resignation, replied, \"The greater good.\" The room was silent as the truth of their deception weighed heavily on them, and one by one, they stepped aboard the ship, knowing they had betrayed trust for a higher cause.",
+   "queries": [
+    "astronauts leaving Mars",
+    "crew breaking up",
+    "betrayal"
+   ],
+   "pauses": [],
+   "sfx": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Echoes of Silence",
+   "text": "Alex always kept the lights low, fearing the darkness. Every night, Maya whispered into the void, no one responded. The third night, a faint echo answered her, barely audible. 'Maybe... it’s not real?' Maya’s heart raced as she realized the echo was coming from inside the hidden room.",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Midnight Bites",
+   "text": "He sneaked into her room nightly, leaving crumbs behind. For weeks, she watched, never suspecting anything. Then she noticed a tiny note on her pillow. 'Sorry, couldn't resist those cookies.' Underneath, her own lipstick mark.",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Shadows in the Habitat",
+   "text": "Three astronauts lived in silence for months, preparing for Mars. Each night, Maya heard whispers echoing through the sealed habitat. Then, the day they landed, a chilling note was found inside a hidden device. It read, 'Watch your dreams—they may come true.'",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}
