@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "days": 28,
  "channel": {
-  "viewCount": "16016",
+  "viewCount": "16019",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "104"
+  "videoCount": "108"
  },
  "videos": [
   {
@@ -25,10 +25,10 @@
   },
   {
    "video": "_srqfGJs84I",
-   "views": 1410,
-   "estimatedMinutesWatched": 316,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 58.97,
+   "views": 1412,
+   "estimatedMinutesWatched": 317,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 59.08,
    "subscribersGained": 1,
    "likes": 15,
    "shares": 0,
@@ -70,10 +70,10 @@
   },
   {
    "video": "QPE-Y-yw2aw",
-   "views": 1004,
-   "estimatedMinutesWatched": 168,
+   "views": 1010,
+   "estimatedMinutesWatched": 169,
    "averageViewDuration": 16,
-   "averageViewPercentage": 52.629999999999995,
+   "averageViewPercentage": 52.73,
    "subscribersGained": 3,
    "likes": 12,
    "shares": 0,
@@ -81,7 +81,7 @@
    "privacy": "public",
    "published": "2026-12-21T12:00:21Z",
    "duration": "PT31S",
-   "total_views": 1013
+   "total_views": 1012
   },
   {
    "video": "hM3qrDdJ9PA",
@@ -100,8 +100,8 @@
   },
   {
    "video": "7U3FrHte9Tc",
-   "views": 965,
-   "estimatedMinutesWatched": 107,
+   "views": 966,
+   "estimatedMinutesWatched": 108,
    "averageViewDuration": 14,
    "averageViewPercentage": 58.489999999999995,
    "subscribersGained": 1,
@@ -126,7 +126,7 @@
    "privacy": "public",
    "published": "2026-12-11T12:00:29Z",
    "duration": "PT24S",
-   "total_views": 709
+   "total_views": 710
   },
   {
    "video": "wfiGfz6rBB4",
@@ -370,7 +370,7 @@
   },
   {
    "video": "V2AJU8IPFeM",
-   "views": 95,
+   "views": 96,
    "estimatedMinutesWatched": 8,
    "averageViewDuration": 13,
    "averageViewPercentage": 52.239999999999995,
@@ -489,19 +489,19 @@
    "total_views": 66
   },
   {
-   "video": "Xkv3dnsO4Ns",
-   "views": 60,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 40.52,
+   "video": "uc1dMM-OJ6o",
+   "views": 61,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 87.15,
    "subscribersGained": 0,
-   "likes": 0,
+   "likes": 2,
    "shares": 0,
-   "title": "The Sailfish Record Is Probably a Myth #shorts",
+   "title": "Corals Spawn by Moonlight #shorts",
    "privacy": "public",
-   "published": "2026-12-21T15:00:13Z",
-   "duration": "PT28S",
-   "total_views": 59
+   "published": "2026-12-17T02:00:19Z",
+   "duration": "PT25S",
+   "total_views": 61
   },
   {
    "video": "e5KBq9VQzQU",
@@ -515,6 +515,21 @@
    "title": "Fort Knox Gold Costs $42 an Ounce #shorts",
    "privacy": "public",
    "published": "2026-12-16T01:00:01Z",
+   "duration": "PT28S",
+   "total_views": 60
+  },
+  {
+   "video": "Xkv3dnsO4Ns",
+   "views": 59,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 40.52,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Sailfish Record Is Probably a Myth #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T15:00:13Z",
    "duration": "PT28S",
    "total_views": 60
   },
@@ -547,21 +562,6 @@
    "published": "2026-12-13T15:00:19Z",
    "duration": "PT25S",
    "total_views": 56
-  },
-  {
-   "video": "uc1dMM-OJ6o",
-   "views": 56,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 75.83,
-   "subscribersGained": 0,
-   "likes": 2,
-   "shares": 0,
-   "title": "Corals Spawn by Moonlight #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T02:00:19Z",
-   "duration": "PT25S",
-   "total_views": 61
   },
   {
    "video": "-Hs-pAsPaWI",
@@ -640,7 +640,7 @@
   },
   {
    "video": "wsyu-ujcxYw",
-   "views": 26,
+   "views": 27,
    "estimatedMinutesWatched": 1,
    "averageViewDuration": 9,
    "averageViewPercentage": 32.72,
@@ -655,10 +655,10 @@
   },
   {
    "video": "VMtvPvzwagE",
-   "views": 20,
+   "views": 21,
    "estimatedMinutesWatched": 52,
-   "averageViewDuration": 187,
-   "averageViewPercentage": 31.14,
+   "averageViewDuration": 176,
+   "averageViewPercentage": 29.330000000000002,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -784,6 +784,21 @@
    "shares": 0
   },
   {
+   "video": "LSN3zNBk4WY",
+   "views": 8,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Scientists Made Tea From an Asteroid #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T14:00:38Z",
+   "duration": "PT27S",
+   "total_views": 7
+  },
+  {
    "video": "WABwwOcEyU8",
    "views": 7,
    "estimatedMinutesWatched": 0,
@@ -827,6 +842,16 @@
    "published": "2026-12-18T13:00:16Z",
    "duration": "PT31S",
    "total_views": 7
+  },
+  {
+   "video": "m_Y1F8lp2mg",
+   "views": 7,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 28.52,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0
   },
   {
    "video": "_2L8AOcb788",
@@ -949,21 +974,6 @@
    "total_views": 4
   },
   {
-   "video": "m_Y1F8lp2mg",
-   "views": 4,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 7,
-   "averageViewPercentage": 28.52,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Telescope That Deletes Stars #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T17:00:22Z",
-   "duration": "PT27S",
-   "total_views": 7
-  },
-  {
    "video": "weXqT7mTq8U",
    "views": 4,
    "estimatedMinutesWatched": 20,
@@ -976,22 +986,22 @@
    "privacy": "public",
    "published": "2026-12-15T23:00:04Z",
    "duration": "PT8M14S",
-   "total_views": 6
+   "total_views": 7
   },
   {
-   "video": "KCkZvoqsbM4",
+   "video": "1hQ0UT3xs40",
    "views": 3,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 77.11,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 15.36,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Antarctica's Ice Grows Seven Times Bigger #shorts",
+   "title": "Bennu Has Life's Ingredients but No Life #shorts",
    "privacy": "public",
-   "published": "2026-12-16T18:00:36Z",
-   "duration": "PT27S",
-   "total_views": 2
+   "published": "2026-12-23T19:00:29Z",
+   "duration": "PT28S",
+   "total_views": 4
   },
   {
    "video": "Li7kdpV7stM",
@@ -1021,6 +1031,21 @@
    "privacy": "public",
    "published": "2026-12-17T00:00:12Z",
    "duration": "PT26S",
+   "total_views": 3
+  },
+  {
+   "video": "NEx0t2KbTPE",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "An Asteroid Held a Piece of ATP #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T12:00:24Z",
+   "duration": "PT28S",
    "total_views": 3
   },
   {
@@ -1054,6 +1079,21 @@
    "total_views": 3
   },
   {
+   "video": "qrYfKdfMQnw",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 46.38,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Webb May Have Found the First Stars #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:10Z",
+   "duration": "PT26S",
+   "total_views": 3
+  },
+  {
    "video": "DjWhh2xefwI",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1066,6 +1106,36 @@
    "privacy": "public",
    "published": "2026-12-14T16:00:21Z",
    "duration": "PT11M37S",
+   "total_views": 2
+  },
+  {
+   "video": "KCkZvoqsbM4",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 99.07,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Antarctica's Ice Grows Seven Times Bigger #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:36Z",
+   "duration": "PT27S",
+   "total_views": 2
+  },
+  {
+   "video": "M62JLKHp9aU",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 29.630000000000003,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The First Stars Lived Only Millions of Years #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T18:00:12Z",
+   "duration": "PT27S",
    "total_views": 2
   },
   {
@@ -1174,21 +1244,6 @@
    "total_views": 2
   },
   {
-   "video": "qrYfKdfMQnw",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 46.6,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Webb May Have Found the First Stars #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T13:00:10Z",
-   "duration": "PT26S",
-   "total_views": 3
-  },
-  {
    "video": "uRHtN3ZAGiE",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1246,6 +1301,21 @@
    "privacy": "public",
    "published": "2026-12-19T23:00:22Z",
    "duration": "PT8M38S",
+   "total_views": 1
+  },
+  {
+   "video": "IYjEPEemunE",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How Big Is the Sun Really? It Gets Absurd Fast",
+   "privacy": "public",
+   "published": "2026-12-19T17:00:08Z",
+   "duration": "PT9M2S",
    "total_views": 1
   },
   {
@@ -1309,12 +1379,76 @@
    "total_views": 1
   },
   {
+   "video": "AA9jF7kF5YM",
+   "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
+   "privacy": "public",
+   "published": "2026-12-25T18:00:04Z",
+   "duration": "PT6M22S",
+   "total_views": 0
+  },
+  {
+   "video": "Ik-tHua_Pz0",
+   "title": "The Famous Photo of Earth Was Taken at the Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T17:00:07Z",
+   "duration": "PT27S",
+   "total_views": 9
+  },
+  {
+   "video": "WiaI5j8skno",
+   "title": "They Were Faster Than Any Human Before #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T15:00:16Z",
+   "duration": "PT25S",
+   "total_views": 1
+  },
+  {
+   "video": "CUmBQtumGcA",
+   "title": "Apollo 8 Was Never Meant to Go to the Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:23Z",
+   "duration": "PT24S",
+   "total_views": 29
+  },
+  {
+   "video": "_VaXqmiEoSs",
+   "title": "Webb Will Last Twice As Long As Planned #shorts",
+   "privacy": "private",
+   "published": "2026-12-25T10:50:05Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "V2fQtrP_-0w",
+   "title": "Webb Unfolded Itself Like Origami #shorts",
+   "privacy": "private",
+   "published": "2026-12-25T10:50:02Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "_U7hkRNW5bU",
+   "title": "344 Things Could Have Killed This Telescope #shorts",
+   "privacy": "private",
+   "published": "2026-12-25T10:50:00Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "xZi2lMFJReM",
+   "title": "What Almost Went Wrong With the James Webb Telescope Launch?",
+   "privacy": "private",
+   "published": "2026-12-25T10:49:43Z",
+   "duration": "PT7M1S",
+   "total_views": 0
+  },
+  {
    "video": "jlMSEANDcpo",
    "title": "Dragonfly Has to Bring Its Own Neutrons #shorts",
    "privacy": "public",
    "published": "2026-12-24T18:00:25Z",
    "duration": "PT25S",
-   "total_views": 0
+   "total_views": 3
   },
   {
    "video": "MsDpEXNkCtk",
@@ -1322,7 +1456,7 @@
    "privacy": "public",
    "published": "2026-12-24T16:00:23Z",
    "duration": "PT25S",
-   "total_views": 5
+   "total_views": 6
   },
   {
    "video": "bizdd6q-bTk",
@@ -1338,47 +1472,7 @@
    "privacy": "public",
    "published": "2026-12-24T13:00:31Z",
    "duration": "PT25S",
-   "total_views": 14
-  },
-  {
-   "video": "Ik-tHua_Pz0",
-   "title": "The Famous Photo of Earth Was Taken at the Moon #shorts",
-   "privacy": "private",
-   "published": "2026-12-24T10:44:58Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "WiaI5j8skno",
-   "title": "They Were Faster Than Any Human Before #shorts",
-   "privacy": "private",
-   "published": "2026-12-24T10:44:55Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "CUmBQtumGcA",
-   "title": "Apollo 8 Was Never Meant to Go to the Moon #shorts",
-   "privacy": "private",
-   "published": "2026-12-24T10:44:52Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "AA9jF7kF5YM",
-   "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
-   "privacy": "private",
-   "published": "2026-12-24T10:44:37Z",
-   "duration": "PT6M22S",
-   "total_views": 0
-  },
-  {
-   "video": "1hQ0UT3xs40",
-   "title": "Bennu Has Life's Ingredients but No Life #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T19:00:29Z",
-   "duration": "PT28S",
-   "total_views": 4
+   "total_views": 16
   },
   {
    "video": "0FQR0Wv1aLk",
@@ -1387,30 +1481,6 @@
    "published": "2026-12-23T17:00:19Z",
    "duration": "PT6M38S",
    "total_views": 0
-  },
-  {
-   "video": "LSN3zNBk4WY",
-   "title": "Scientists Made Tea From an Asteroid #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T14:00:38Z",
-   "duration": "PT27S",
-   "total_views": 7
-  },
-  {
-   "video": "NEx0t2KbTPE",
-   "title": "An Asteroid Held a Piece of ATP #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T12:00:24Z",
-   "duration": "PT28S",
-   "total_views": 3
-  },
-  {
-   "video": "M62JLKHp9aU",
-   "title": "The First Stars Lived Only Millions of Years #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T18:00:12Z",
-   "duration": "PT27S",
-   "total_views": 2
   },
   {
    "video": "1pvTy4K1h7g",
@@ -1435,14 +1505,6 @@
    "published": "2026-12-20T21:00:30Z",
    "duration": "PT8M44S",
    "total_views": 0
-  },
-  {
-   "video": "IYjEPEemunE",
-   "title": "How Big Is the Sun Really? It Gets Absurd Fast",
-   "privacy": "public",
-   "published": "2026-12-19T17:00:08Z",
-   "duration": "PT9M2S",
-   "total_views": 1
   },
   {
    "video": "CFpXSGE-4lI",
