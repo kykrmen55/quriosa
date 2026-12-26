@@ -1,18 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **pá 25. 12. 19:00** – Voyager 1 Is Talking Again: What Went Wrong and What's Next
-Připravených scénářů ve frontě: **1**
+Další video vyjde: **so 26. 12. 17:00** – Curiosity Is Now the Longest-Lasting Rover on Mars
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 18. 12. 14:00 | Short | Three Moons Around A Newborn Giant? | https://youtu.be/lDM6i5wqmZc |
-| pá 18. 12. 16:00 | Short | A Moon Eleven Times Wider Than Ours | https://youtu.be/5TnnY0nj6eo |
-| pá 18. 12. 17:00 | Video | Webb May Have Found the First Moons Beyond Our Solar System | https://youtu.be/F-2rAUvBJBQ |
-| pá 18. 12. 19:00 | Short | This Light Left Around The Year 526 | https://youtu.be/HQgmJtHSalo |
-| pá 18. 12. 21:00 | Short | NASA Wants A Nuclear Reactor On The Moon | https://youtu.be/14TsVV4CbZE |
-| pá 18. 12. 23:00 | Video | NASA Wants a Nuclear Reactor on the Moon. Here's Why | https://youtu.be/QgeXlSQSSgg |
-| so 19. 12. 01:00 | Short | The Moon Has A Two-Week Night | https://youtu.be/tvZmNpL9S2I |
-| so 19. 12. 03:00 | Short | Sun Versus Atom On The Moon | https://youtu.be/_fNCymY-szI |
 | so 19. 12. 13:00 | Short | Stone Tools Just Got 20,000 Years Older | https://youtu.be/AiGKCr2XjVk |
 | so 19. 12. 15:00 | Short | How Do You Date a Rock? | https://youtu.be/4NhOXHyB8_Y |
 | so 19. 12. 18:00 | Video | Ice Age Tools in China Are Older Than Anyone Thought | https://youtu.be/hBFVXUGYOUE |
@@ -45,3 +37,7 @@ Připravených scénářů ve frontě: **1**
 | pá 25. 12. 16:00 | Short | Every Voyager Command Takes Two Days | https://youtu.be/zFlUt9RiFEM |
 | pá 25. 12. 18:00 | Short | Voyager 1 Is One Light-Day Away | https://youtu.be/ioJ05jsuJjw |
 | pá 25. 12. 19:00 | Video | Voyager 1 Is Talking Again: What Went Wrong and What's Next | https://youtu.be/X7Nx8ORjxq4 |
+| so 26. 12. 14:00 | Short | Curiosity Beat Opportunity by One Day | https://youtu.be/cDYuIKpIbg0 |
+| so 26. 12. 16:00 | Short | A Mars Rover Has Drilled 49 Holes | https://youtu.be/frOiI2nR2J8 |
+| so 26. 12. 17:00 | Video | Curiosity Is Now the Longest-Lasting Rover on Mars | https://youtu.be/7iVmlQJsUCk |
+| so 26. 12. 19:00 | Short | Perseverance Out-Drove Opportunity Fast | https://youtu.be/tvxno6iJKBw |

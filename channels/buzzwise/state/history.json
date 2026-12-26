@@ -380,5 +380,20 @@
    "sh3": "ioJ05jsuJjw"
   },
   "why": "Space story of Dec 19-22, 2026: NASA's Voyager 1 returns science data after going silent Nov 14 (NASA Science blog Dec 22; Gizmodo, MyNewsLA, Space and Sky)"
+ },
+ {
+  "episode": "025-curiosity-longest-mars-rover",
+  "date": "2026-12-26",
+  "topic": "Curiosity rover passes Opportunity's 5,111 sols on Dec 23, 2026 to become the longest-operating spacecraft on another planet's surface",
+  "category": "space",
+  "format": "scale",
+  "title": "Curiosity Is Now the Longest-Lasting Rover on Mars",
+  "video_ids": {
+   "main": "7iVmlQJsUCk",
+   "sh1": "cDYuIKpIbg0",
+   "sh2": "frOiI2nR2J8",
+   "sh3": "tvxno6iJKBw"
+  },
+  "why": "Space story of Dec 23, 2026: Curiosity reaches 5,112 sols and passes Opportunity's 5,111 to become the longest-operating surface mission (NASA Mars rovers year-end release, Space.com)"
  }
 ]

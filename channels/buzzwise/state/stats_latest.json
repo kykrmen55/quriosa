@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "days": 28,
  "channel": {
-  "viewCount": "32350",
-  "subscriberCount": "31",
+  "viewCount": "33709",
+  "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "87"
+  "videoCount": "91"
  },
  "videos": [
   {
@@ -21,7 +21,7 @@
    "privacy": "public",
    "published": "2026-12-20T01:00:23Z",
    "duration": "PT25S",
-   "total_views": 1300
+   "total_views": 1304
   },
   {
    "video": "FQCGZNl-uBU",
@@ -88,7 +88,7 @@
    "views": 1008,
    "estimatedMinutesWatched": 131,
    "averageViewDuration": 14,
-   "averageViewPercentage": 60.91,
+   "averageViewPercentage": 60.75000000000001,
    "subscribersGained": 2,
    "likes": 14,
    "shares": 0,
@@ -111,7 +111,7 @@
    "privacy": "public",
    "published": "2026-12-18T18:00:07Z",
    "duration": "PT26S",
-   "total_views": 1005
+   "total_views": 1008
   },
   {
    "video": "RGF9herRLqE",
@@ -129,6 +129,21 @@
    "total_views": 1005
   },
   {
+   "video": "aJnRmj1me3k",
+   "views": 1003,
+   "estimatedMinutesWatched": 82,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 49.6,
+   "subscribersGained": 1,
+   "likes": 9,
+   "shares": 0,
+   "title": "Its Name Means Tiny In Ute #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T18:00:17Z",
+   "duration": "PT21S",
+   "total_views": 1005
+  },
+  {
    "video": "YPi3DYYcGgs",
    "views": 1002,
    "estimatedMinutesWatched": 182,
@@ -142,21 +157,6 @@
    "published": "2026-12-13T15:00:20Z",
    "duration": "PT26S",
    "total_views": 1002
-  },
-  {
-   "video": "aJnRmj1me3k",
-   "views": 1000,
-   "estimatedMinutesWatched": 82,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 49.44,
-   "subscribersGained": 1,
-   "likes": 9,
-   "shares": 0,
-   "title": "Its Name Means Tiny In Ute #shorts",
-   "privacy": "public",
-   "published": "2026-12-20T18:00:17Z",
-   "duration": "PT21S",
-   "total_views": 1005
   },
   {
    "video": "lDM6i5wqmZc",
@@ -201,7 +201,7 @@
    "privacy": "public",
    "published": "2026-12-20T16:00:01Z",
    "duration": "PT21S",
-   "total_views": 987
+   "total_views": 988
   },
   {
    "video": "5TnnY0nj6eo",
@@ -220,10 +220,10 @@
   },
   {
    "video": "EYCuyg1sdOY",
-   "views": 961,
-   "estimatedMinutesWatched": 149,
+   "views": 962,
+   "estimatedMinutesWatched": 150,
    "averageViewDuration": 17,
-   "averageViewPercentage": 60.99,
+   "averageViewPercentage": 60.980000000000004,
    "subscribersGained": 0,
    "likes": 14,
    "shares": 0,
@@ -232,6 +232,21 @@
    "published": "2026-12-13T00:00:39Z",
    "duration": "PT29S",
    "total_views": 962
+  },
+  {
+   "video": "WvDZUZT5PhI",
+   "views": 957,
+   "estimatedMinutesWatched": 90,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 59.61,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "A Chunk of the Moon Is Orbiting the Sun? #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T17:00:26Z",
+   "duration": "PT25S",
+   "total_views": 957
   },
   {
    "video": "DQPUHX6QUyo",
@@ -249,34 +264,19 @@
    "total_views": 953
   },
   {
-   "video": "WvDZUZT5PhI",
-   "views": 948,
-   "estimatedMinutesWatched": 89,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 59.85,
-   "subscribersGained": 0,
-   "likes": 2,
-   "shares": 0,
-   "title": "A Chunk of the Moon Is Orbiting the Sun? #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T17:00:26Z",
-   "duration": "PT25S",
-   "total_views": 957
-  },
-  {
    "video": "7OnR53EWaiQ",
-   "views": 887,
-   "estimatedMinutesWatched": 99,
+   "views": 939,
+   "estimatedMinutesWatched": 105,
    "averageViewDuration": 15,
-   "averageViewPercentage": 58.82999999999999,
+   "averageViewPercentage": 58.660000000000004,
    "subscribersGained": 1,
-   "likes": 12,
+   "likes": 11,
    "shares": 0,
    "title": "The Sun Stands Still Today, Almost #shorts",
    "privacy": "public",
    "published": "2026-12-22T18:00:05Z",
    "duration": "PT27S",
-   "total_views": 991
+   "total_views": 988
   },
   {
    "video": "AiGKCr2XjVk",
@@ -321,14 +321,44 @@
    "privacy": "public",
    "published": "2026-12-14T20:00:10Z",
    "duration": "PT28S",
+   "total_views": 855
+  },
+  {
+   "video": "2gYZZQGnjeU",
+   "views": 802,
+   "estimatedMinutesWatched": 77,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 69.28,
+   "subscribersGained": 0,
+   "likes": 11,
+   "shares": 0,
+   "title": "One Meteor Every Ten Minutes Tonight #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T12:00:25Z",
+   "duration": "PT24S",
    "total_views": 853
   },
   {
+   "video": "7s8M8RDnfxk",
+   "views": 797,
+   "estimatedMinutesWatched": 69,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 47.28,
+   "subscribersGained": 0,
+   "likes": 11,
+   "shares": 0,
+   "title": "A Nearly Full Moon vs the Ursids #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T14:00:08Z",
+   "duration": "PT27S",
+   "total_views": 799
+  },
+  {
    "video": "hMc4U4WryyM",
-   "views": 793,
+   "views": 796,
    "estimatedMinutesWatched": 48,
    "averageViewDuration": 12,
-   "averageViewPercentage": 46.22,
+   "averageViewPercentage": 46.66,
    "subscribersGained": 0,
    "likes": 9,
    "shares": 0,
@@ -399,6 +429,21 @@
    "total_views": 470
   },
   {
+   "video": "Z0k4QebY7vw",
+   "views": 448,
+   "estimatedMinutesWatched": 27,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 45.41,
+   "subscribersGained": 1,
+   "likes": 4,
+   "shares": 0,
+   "title": "The Meteor Shower Hiding in the Little Dipper #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T19:00:09Z",
+   "duration": "PT26S",
+   "total_views": 744
+  },
+  {
    "video": "H9m2XaxJU4M",
    "views": 345,
    "estimatedMinutesWatched": 33,
@@ -415,7 +460,7 @@
   },
   {
    "video": "gx8TlPXEhVo",
-   "views": 336,
+   "views": 335,
    "estimatedMinutesWatched": 24,
    "averageViewDuration": 15,
    "averageViewPercentage": 66.02,
@@ -534,6 +579,21 @@
    "total_views": 161
   },
   {
+   "video": "Xs3EcOF56xg",
+   "views": 153,
+   "estimatedMinutesWatched": 84,
+   "averageViewDuration": 88,
+   "averageViewPercentage": 22.31,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
+   "privacy": "public",
+   "published": "2026-12-20T15:00:01Z",
+   "duration": "PT6M38S",
+   "total_views": 190
+  },
+  {
    "video": "Y6ktMOp3hO8",
    "views": 124,
    "estimatedMinutesWatched": 6,
@@ -562,21 +622,6 @@
    "published": "2026-12-11T14:00:05Z",
    "duration": "PT26S",
    "total_views": 117
-  },
-  {
-   "video": "Xs3EcOF56xg",
-   "views": 114,
-   "estimatedMinutesWatched": 65,
-   "averageViewDuration": 96,
-   "averageViewPercentage": 24.31,
-   "subscribersGained": 0,
-   "likes": 3,
-   "shares": 0,
-   "title": "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
-   "privacy": "public",
-   "published": "2026-12-20T15:00:01Z",
-   "duration": "PT6M38S",
-   "total_views": 180
   },
   {
    "video": "7Jg-q4GGXxM",
@@ -609,6 +654,21 @@
    "total_views": 56
   },
   {
+   "video": "f5tVjCxpgp8",
+   "views": 56,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 29.270000000000003,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Shortest Day Isn't the Earliest Sunset #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:12Z",
+   "duration": "PT28S",
+   "total_views": 57
+  },
+  {
    "video": "m2ciyrkIkks",
    "views": 55,
    "estimatedMinutesWatched": 3,
@@ -625,7 +685,7 @@
   },
   {
    "video": "B1gFYpyOUgA",
-   "views": 48,
+   "views": 49,
    "estimatedMinutesWatched": 31,
    "averageViewDuration": 120,
    "averageViewPercentage": 22.07,
@@ -637,21 +697,6 @@
    "published": "2026-12-13T18:00:18Z",
    "duration": "PT9M5S",
    "total_views": 49
-  },
-  {
-   "video": "f5tVjCxpgp8",
-   "views": 48,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 31.2,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Shortest Day Isn't the Earliest Sunset #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T13:00:12Z",
-   "duration": "PT28S",
-   "total_views": 55
   },
   {
    "video": "jVoFy0MFOOs",
@@ -745,10 +790,10 @@
   },
   {
    "video": "HLP3yFfF5BA",
-   "views": 10,
-   "estimatedMinutesWatched": 16,
-   "averageViewDuration": 111,
-   "averageViewPercentage": 19.9,
+   "views": 11,
+   "estimatedMinutesWatched": 17,
+   "averageViewDuration": 104,
+   "averageViewPercentage": 18.53,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -804,6 +849,21 @@
    "total_views": 8
   },
   {
+   "video": "PoRJVX4EYMk",
+   "views": 8,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 5.67,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
+   "privacy": "public",
+   "published": "2026-12-10T16:00:28Z",
+   "duration": "PT9M10S",
+   "total_views": 8
+  },
+  {
    "video": "emc2s9_ZZso",
    "views": 8,
    "estimatedMinutesWatched": 2,
@@ -831,21 +891,6 @@
    "privacy": "public",
    "published": "2026-12-19T17:00:17Z",
    "duration": "PT9M5S",
-   "total_views": 8
-  },
-  {
-   "video": "PoRJVX4EYMk",
-   "views": 7,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 32,
-   "averageViewPercentage": 5.85,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Amazon's Stair-Climbing Delivery Robots, Explained",
-   "privacy": "public",
-   "published": "2026-12-10T16:00:28Z",
-   "duration": "PT9M10S",
    "total_views": 8
   },
   {
@@ -924,6 +969,21 @@
    "total_views": 3
   },
   {
+   "video": "ORrblBt7h1A",
+   "views": 3,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 99,
+   "averageViewPercentage": 27.55,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Ursid Meteor Shower 2026: Can You See It Under a Full Moon?",
+   "privacy": "public",
+   "published": "2026-12-23T17:00:34Z",
+   "duration": "PT6M2S",
+   "total_views": 9
+  },
+  {
    "video": "rY-BVYSkw14",
    "views": 3,
    "estimatedMinutesWatched": 4,
@@ -936,7 +996,7 @@
    "privacy": "public",
    "published": "2026-12-11T17:00:33Z",
    "duration": "PT9M7S",
-   "total_views": 3
+   "total_views": 4
   },
   {
    "video": "7jFAgkRM5L8",
@@ -951,7 +1011,7 @@
    "privacy": "public",
    "published": "2026-12-16T15:00:21Z",
    "duration": "PT9M37S",
-   "total_views": 4
+   "total_views": 5
   },
   {
    "video": "C6jPb9Z_8vw",
@@ -961,12 +1021,7 @@
    "averageViewPercentage": 0,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0,
-   "title": "AI Images Now Carry A Hidden Label #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T18:00:37Z",
-   "duration": "PT27S",
-   "total_views": 2
+   "shares": 0
   },
   {
    "video": "Gjkmi7O2wX0",
@@ -1011,6 +1066,21 @@
    "privacy": "public",
    "published": "2026-12-17T18:00:25Z",
    "duration": "PT9M40S",
+   "total_views": 2
+  },
+  {
+   "video": "bBTB26GLOV8",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 1,
+   "averageViewPercentage": 0.38,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "He Built a 4,784-Piece Star Destroyer in Five Hours",
+   "privacy": "public",
+   "published": "2026-12-14T22:00:32Z",
+   "duration": "PT8M30S",
    "total_views": 2
   },
   {
@@ -1059,6 +1129,16 @@
    "total_views": 1
   },
   {
+   "video": "8g-_lMZlM5A",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 74.42,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0
+  },
+  {
    "video": "CCGLK35m7OM",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1089,21 +1169,6 @@
    "total_views": 1
   },
   {
-   "video": "bBTB26GLOV8",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 1,
-   "averageViewPercentage": 0.38,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "He Built a 4,784-Piece Star Destroyer in Five Hours",
-   "privacy": "public",
-   "published": "2026-12-14T22:00:32Z",
-   "duration": "PT8M30S",
-   "total_views": 2
-  },
-  {
    "video": "dmN35buHQVg",
    "views": 0,
    "estimatedMinutesWatched": 0,
@@ -1119,12 +1184,44 @@
    "total_views": 0
   },
   {
+   "video": "X7Nx8ORjxq4",
+   "title": "Voyager 1 Is Talking Again: What Went Wrong and What's Next",
+   "privacy": "public",
+   "published": "2026-12-25T18:00:18Z",
+   "duration": "PT6M37S",
+   "total_views": 4
+  },
+  {
+   "video": "ioJ05jsuJjw",
+   "title": "Voyager 1 Is One Light-Day Away #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T17:00:02Z",
+   "duration": "PT25S",
+   "total_views": 187
+  },
+  {
+   "video": "zFlUt9RiFEM",
+   "title": "Every Voyager Command Takes Two Days #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T15:00:10Z",
+   "duration": "PT26S",
+   "total_views": 110
+  },
+  {
+   "video": "WJZpuobiFvg",
+   "title": "Voyager 1 Went Silent for 35 Days #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:27Z",
+   "duration": "PT27S",
+   "total_views": 886
+  },
+  {
    "video": "f5Hg3yqi-ZU",
    "title": "Eleven Years to the Day #shorts",
    "privacy": "public",
    "published": "2026-12-24T18:00:33Z",
    "duration": "PT26S",
-   "total_views": 899
+   "total_views": 998
   },
   {
    "video": "JnSCJxTiknI",
@@ -1132,7 +1229,7 @@
    "privacy": "public",
    "published": "2026-12-24T16:00:13Z",
    "duration": "PT25S",
-   "total_views": 893
+   "total_views": 1002
   },
   {
    "video": "zevX-t2D7Gc",
@@ -1140,7 +1237,7 @@
    "privacy": "public",
    "published": "2026-12-24T15:00:31Z",
    "duration": "PT6M27S",
-   "total_views": 10
+   "total_views": 12
   },
   {
    "video": "Ct9YnY3rzH8",
@@ -1148,39 +1245,7 @@
    "privacy": "public",
    "published": "2026-12-24T13:00:25Z",
    "duration": "PT26S",
-   "total_views": 1040
-  },
-  {
-   "video": "Z0k4QebY7vw",
-   "title": "The Meteor Shower Hiding in the Little Dipper #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T19:00:09Z",
-   "duration": "PT26S",
-   "total_views": 648
-  },
-  {
-   "video": "ORrblBt7h1A",
-   "title": "Ursid Meteor Shower 2026: Can You See It Under a Full Moon?",
-   "privacy": "public",
-   "published": "2026-12-23T17:00:34Z",
-   "duration": "PT6M2S",
-   "total_views": 8
-  },
-  {
-   "video": "7s8M8RDnfxk",
-   "title": "A Nearly Full Moon vs the Ursids #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T14:00:08Z",
-   "duration": "PT27S",
-   "total_views": 798
-  },
-  {
-   "video": "2gYZZQGnjeU",
-   "title": "One Meteor Every Ten Minutes Tonight #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T12:00:25Z",
-   "duration": "PT24S",
-   "total_views": 799
+   "total_views": 1048
   },
   {
    "video": "Hjepxk-cfwI",
@@ -1205,14 +1270,6 @@
    "published": "2026-12-17T00:00:04Z",
    "duration": "PT25S",
    "total_views": 0
-  },
-  {
-   "video": "8g-_lMZlM5A",
-   "title": "Eight K Costs Ten Times, Gives Thirty-Two #shorts",
-   "privacy": "public",
-   "published": "2026-12-16T16:00:09Z",
-   "duration": "PT26S",
-   "total_views": 1
   },
   {
    "video": "_E1u0caxkHw",

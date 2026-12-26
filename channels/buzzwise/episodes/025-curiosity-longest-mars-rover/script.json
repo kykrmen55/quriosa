@@ -1,6 +1,6 @@
 {
  "id": "025-curiosity-longest-mars-rover",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Space story of Dec 23, 2026: Curiosity reaches 5,112 sols and passes Opportunity's 5,111 to become the longest-operating surface mission (NASA Mars rovers year-end release, Space.com)",
  "title": "Curiosity Is Now the Longest-Lasting Rover on Mars",
@@ -62,8 +62,21 @@
     "red planet"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": [],
+   "bad": [
+    1,
+    3,
+    6,
+    8,
+    9
+   ],
+   "bad_v": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -85,7 +98,14 @@
     "space stars"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    3,
+    8,
+    9,
+    10,
+    11
+   ],
    "bad_v": []
   },
   {
@@ -107,8 +127,20 @@
     "mars landscape"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": []
+   "bad": [
+    0,
+    2,
+    3,
+    6,
+    9,
+    16,
+    17
+   ],
+   "bad_v": [
+    4,
+    7,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -129,7 +161,13 @@
     "desert dunes"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4,
+    5,
+    9
+   ],
    "bad_v": []
   },
   {
@@ -151,8 +189,16 @@
     "dust storm"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": []
+   "bad": [
+    0,
+    1,
+    2
+   ],
+   "bad_v": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -174,7 +220,14 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
   },
   {
    "id": "s07",
@@ -195,8 +248,14 @@
     "rover"
    ],
    "subscribe": true,
-   "bad": [],
-   "bad_v": []
+   "bad": [
+    1,
+    3
+   ],
+   "bad_v": [
+    1,
+    3
+   ]
   },
   {
    "id": "s08",
@@ -217,7 +276,11 @@
     "mars terrain"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    4,
+    9,
+    11
+   ],
    "bad_v": [],
    "music": "Dark_Fog.mp3"
   },
@@ -240,7 +303,10 @@
     "rock layers"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    3,
+    4
+   ],
    "bad_v": []
   },
   {
@@ -630,5 +696,17 @@
     "sh3": "เพอร์เซเวียแรนซ์แซงออปพอร์ทูนิตีใน 5 ปี"
    }
   }
- }
+ },
+ "next_videos": [
+  {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  },
+  {
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
+  }
+ ]
 }
