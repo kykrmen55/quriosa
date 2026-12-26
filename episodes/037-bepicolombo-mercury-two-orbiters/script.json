@@ -1,6 +1,6 @@
 {
  "id": "037-bepicolombo-mercury-two-orbiters",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical: ESA/JAXA BepiColombo orbiters separated at Mercury on 2026-12-09 (news this month). Space is our proven subject; news-explainer format, search-style title.",
  "title": "BepiColombo at Mercury: Why Send Two Spacecraft?",
@@ -41,14 +41,14 @@
  "outro_text": "TWO EYES ON MERCURY",
  "next_videos": [
   {
-   "thumb": "../029-bennu-sample-phosphorus/thumbnail.png",
-   "title": "What Did NASA Find in the Asteroid Bennu Sample?",
-   "video_id": "0FQR0Wv1aLk"
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
   },
   {
-   "thumb": "../028-first-stars-hebe/thumbnail.png",
-   "title": "Did Webb Just Find the First Stars Ever Born?",
-   "video_id": "1pvTy4K1h7g"
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
   }
  ],
  "thumbnail": {
@@ -80,14 +80,25 @@
     "rocket launch night",
     "planet mercury"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -112,7 +123,12 @@
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    0,
+    3,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -130,14 +146,28 @@
     "magnetic field",
     "planet mercury"
    ],
-   "bad": [],
+   "bad": [
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -162,7 +192,11 @@
      "end"
     ]
    ],
-   "music": "Dreams_Become_Real.mp3"
+   "music": "Dreams_Become_Real.mp3",
+   "bad_v": [
+    2,
+    5
+   ]
   },
   {
    "id": "s05",
@@ -180,14 +214,21 @@
     "moon surface",
     "planet mercury"
    ],
-   "bad": [],
+   "bad": [
+    4,
+    11
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Crossing_the_Chasm.mp3"
+   "music": "Crossing_the_Chasm.mp3",
+   "bad_v": [
+    5,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -202,7 +243,13 @@
    "vqueries": [
     "space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -210,7 +257,11 @@
     ]
    ],
    "music": "Echoes_of_Time_v2.mp3",
-   "subscribe": true
+   "subscribe": true,
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s07",
@@ -228,14 +279,21 @@
     "sun heat",
     "volcano lava"
    ],
-   "bad": [],
+   "bad": [
+    5,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Walk.mp3"
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    1,
+    3
+   ]
   },
   {
    "id": "s08",
@@ -253,14 +311,19 @@
     "planet surface",
     "ice crater"
    ],
-   "bad": [],
+   "bad": [
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    4
+   ]
   },
   {
    "id": "s09",
@@ -278,14 +341,23 @@
     "planet mercury",
     "space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    6,
+    8
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lost_Frontier.mp3"
+   "music": "Lost_Frontier.mp3",
+   "bad_v": [
+    1,
+    3,
+    7
+   ]
   }
  ],
  "shorts": [

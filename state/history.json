@@ -427,5 +427,20 @@
    "sh3": "_VaXqmiEoSs"
   },
   "why": "Topical: Webb's 5th launch anniversary is 2026-12-25. Space is our proven subject; story format, search-style title."
+ },
+ {
+  "episode": "037-bepicolombo-mercury-two-orbiters",
+  "date": "2026-12-26",
+  "topic": "BepiColombo orbiters MPO and Mio separate at Mercury, why two spacecraft, eight-year cruise, heat, ice and open questions",
+  "category": "space",
+  "format": "news-explainer",
+  "title": "BepiColombo at Mercury: Why Send Two Spacecraft?",
+  "video_ids": {
+   "main": "sSr9Fv-DvpQ",
+   "sh1": "KS2Vr07PHe8",
+   "sh2": "vWPFUDrLNXo",
+   "sh3": "D1LWXCjG6W8"
+  },
+  "why": "Topical: ESA/JAXA BepiColombo orbiters separated at Mercury on 2026-12-09 (news this month). Space is our proven subject; news-explainer format, search-style title."
  }
 ]

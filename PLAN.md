@@ -1,18 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **pá 25. 12. 19:00** – Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago
+Další video vyjde: **so 26. 12. 17:00** – What Almost Went Wrong With the James Webb Telescope Launch?
 Připravených scénářů ve frontě: **9**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 18. 12. 14:00 | Short | The Sun Has an Invisible Shield | https://youtu.be/k7qyq3Ac7bI |
-| pá 18. 12. 16:00 | Short | A Belt That Was Never a Belt | https://youtu.be/sDKpQOfvTAs |
-| pá 18. 12. 17:00 | Video | Something Strange Was Just Found at the Edge of Our Solar System | https://youtu.be/CFpXSGE-4lI |
-| pá 18. 12. 19:00 | Short | We Live Where Two Clouds Overlap | https://youtu.be/6cMvZ5l3yUk |
-| pá 18. 12. 21:00 | Short | A Supersonic Jet That Does Not Boom | https://youtu.be/aGqh2p_zYzk |
-| pá 18. 12. 23:00 | Video | NASA Built a Supersonic Jet That Does Not Boom | https://youtu.be/dLbuqoWAvMQ |
-| so 19. 12. 01:00 | Short | Why Does an F-15 Fly Next to It? | https://youtu.be/ykVaRB1eTlY |
-| so 19. 12. 03:00 | Short | Math Check: Mach 1.4 Is 924 mph | https://youtu.be/L8HNxgxvNDc |
 | so 19. 12. 13:00 | Short | 1.3 Million Earths Fit Inside | https://youtu.be/yI5DzycqybI |
 | so 19. 12. 15:00 | Short | The Moon's Orbit Fits Inside the Sun | https://youtu.be/w8etN2PVTmk |
 | so 19. 12. 18:00 | Video | How Big Is the Sun Really? It Gets Absurd Fast | https://youtu.be/IYjEPEemunE |
@@ -53,3 +45,7 @@ Připravených scénářů ve frontě: **9**
 | so 26. 12. 16:00 | Short | Webb Unfolded Itself Like Origami | https://youtu.be/V2fQtrP_-0w |
 | so 26. 12. 17:00 | Video | What Almost Went Wrong With the James Webb Telescope Launch? | https://youtu.be/xZi2lMFJReM |
 | so 26. 12. 19:00 | Short | Webb Will Last Twice As Long As Planned | https://youtu.be/_VaXqmiEoSs |
+| ne 27. 12. 13:00 | Short | Two Spacecraft Just Reached Mercury | https://youtu.be/KS2Vr07PHe8 |
+| ne 27. 12. 15:00 | Short | Getting to Mercury Took Eight Years | https://youtu.be/vWPFUDrLNXo |
+| ne 27. 12. 18:00 | Video | BepiColombo at Mercury: Why Send Two Spacecraft? | https://youtu.be/sSr9Fv-DvpQ |
+| ne 27. 12. 20:00 | Short | Mercury Is Scorching, Yet Has Ice | https://youtu.be/D1LWXCjG6W8 |

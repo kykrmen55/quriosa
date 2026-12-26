@@ -1,0 +1,759 @@
+{
+ "s01": [
+  {
+   "title": "File:BepiColombo spacecraft model.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/BepiColombo_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration (NASA)",
+   "file": "img/s01/00.jpg",
+   "query": "BepiColombo",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:Mercury in color - Prockter07 centered.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercury_in_color_-_Prockter07_centered.jpg/1920px-Mercury_in_color_-_Prockter07_centered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington. Edited version of Image:Mer",
+   "file": "img/s01/01.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Mercury in color - Prockter07-edit1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercury_in_color_-_Prockter07-edit1.jpg/1920px-Mercury_in_color_-_Prockter07-edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution o",
+   "file": "img/s01/02.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.312
+  },
+  {
+   "title": "File:Mercury render with Blender 02.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mercury_render_with_Blender_02.png/1920px-Mercury_render_with_Blender_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_render_with_Blender_02.png",
+   "license": "CC0",
+   "artist": "Wikideas1",
+   "file": "img/s01/03.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.326
+  },
+  {
+   "title": "File:Mercury render with Blender 01.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mercury_render_with_Blender_01.png/1920px-Mercury_render_with_Blender_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_render_with_Blender_01.png",
+   "license": "CC0",
+   "artist": "Wikideas1",
+   "file": "img/s01/04.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Mercury Globe-MESSENGER mosaic centered at 0degN-0degE.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg/1920px-Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JHUAPL",
+   "file": "img/s01/05.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.351
+  },
+  {
+   "title": "File:Unmasking the Secrets of Mercury.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Unmasking_the_Secrets_of_Mercury.jpg/1920px-Unmasking_the_Secrets_of_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Unmasking_the_Secrets_of_Mercury.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "file": "img/s01/06.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:Ariane 5 with James Webb Space Telescope Prelaunch. (NHQ202112230013).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ariane_5_with_James_Webb_Space_Telescope_Prelaunch._%28NHQ202112230013%29.jpg/1920px-Ariane_5_with_James_Webb_Space_Telescope_Prelaunch._%28NHQ202112230013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ariane_5_with_James_Webb_Space_Telescope_Prelaunch._(NHQ202112230013).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s01/07.jpg",
+   "query": "Ariane 5 launch",
+   "clip_score": 0.321
+  },
+  {
+   "title": "File:Ariane 5 Rollout with James Webb Space Telescope (NHQ202112230001).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ariane_5_Rollout_with_James_Webb_Space_Telescope_%28NHQ202112230001%29.jpg/1920px-Ariane_5_Rollout_with_James_Webb_Space_Telescope_%28NHQ202112230001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ariane_5_Rollout_with_James_Webb_Space_Telescope_(NHQ202112230001).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s01/08.jpg",
+   "query": "Ariane 5 launch",
+   "clip_score": 0.258
+  },
+  {
+   "title": "File:Ariane 5 with James Webb Space Telescope Prelaunch (NHQ202112230015).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%28NHQ202112230015%29.jpg/1920px-Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%28NHQ202112230015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_(NHQ202112230015).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s01/09.jpg",
+   "query": "Ariane 5 launch",
+   "clip_score": 0.306
+  },
+  {
+   "title": "File:Ariane 5 with James Webb Space Telescope Prelaunch (NHQ202112230018).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%28NHQ202112230018%29.jpg/1920px-Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%28NHQ202112230018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_(NHQ202112230018).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s01/10.jpg",
+   "query": "Ariane 5 launch",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:Ariane 5 Rollout with James Webb Space Telescope (NHQ202112230002).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Ariane_5_Rollout_with_James_Webb_Space_Telescope_%28NHQ202112230002%29.jpg/1920px-Ariane_5_Rollout_with_James_Webb_Space_Telescope_%28NHQ202112230002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ariane_5_Rollout_with_James_Webb_Space_Telescope_(NHQ202112230002).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s01/11.jpg",
+   "query": "Ariane 5 launch",
+   "clip_score": 0.286
+  },
+  {
+   "title": "File:Ariane 5 with James Webb Space Telescope Prelaunch (NHQ202112230014).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%28NHQ202112230014%29.jpg/1920px-Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%28NHQ202112230014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_(NHQ202112230014).jpg",
+   "license": "Public domain",
+   "artist": "Bill Ingalls",
+   "file": "img/s01/12.jpg",
+   "query": "Ariane 5 launch",
+   "clip_score": 0.245
+  }
+ ],
+ "s02": [
+  {
+   "title": "File:BepiColombo spacecraft model.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/BepiColombo_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration (NASA)",
+   "file": "img/s02/00.jpg",
+   "query": "BepiColombo",
+   "clip_score": 0.307
+  }
+ ],
+ "s03": [
+  {
+   "title": "File:Mercury in color - Prockter07 centered.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercury_in_color_-_Prockter07_centered.jpg/1920px-Mercury_in_color_-_Prockter07_centered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington. Edited version of Image:Mer",
+   "file": "img/s03/00.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.327
+  },
+  {
+   "title": "File:Mercury in color - Prockter07-edit1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercury_in_color_-_Prockter07-edit1.jpg/1920px-Mercury_in_color_-_Prockter07-edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution o",
+   "file": "img/s03/01.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.328
+  },
+  {
+   "title": "File:Sobkou Planitia.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sobkou_Planitia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sobkou_Planitia.png",
+   "license": "Public domain",
+   "artist": "NASA / JPL / Johns Hopkins University",
+   "file": "img/s03/02.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.299
+  },
+  {
+   "title": "File:Gravity Anomalies on Mercury.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gravity_Anomalies_on_Mercury.jpg/1920px-Gravity_Anomalies_on_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gravity_Anomalies_on_Mercury.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard Space Flight Center Science Visualization Studio/Johns Hopkins University Applied Physics Laboratory/Carneg",
+   "file": "img/s03/03.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:MESSENGER - spacecraft at mercury - atmercury lg.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg/1920px-MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg",
+   "license": "Public domain",
+   "artist": "NASA / JHU/APL",
+   "file": "img/s03/04.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:MESSENGER.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/MESSENGER.jpg/1920px-MESSENGER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MESSENGER.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s03/05.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.287
+  },
+  {
+   "title": "File:World Magnetic Field Model Inclination.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/World_Magnetic_Field_Model_Inclination.jpg/1920px-World_Magnetic_Field_Model_Inclination.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:World_Magnetic_Field_Model_Inclination.jpg",
+   "license": "Public domain",
+   "artist": "https://www.ncei.noaa.gov/",
+   "file": "img/s03/06.jpg",
+   "query": "magnetic field earth",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:World Magnetic Field Model 2025.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/World_Magnetic_Field_Model_2025.jpg/1920px-World_Magnetic_Field_Model_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:World_Magnetic_Field_Model_2025.jpg",
+   "license": "Public domain",
+   "artist": "https://www.ncei.noaa.gov/",
+   "file": "img/s03/07.jpg",
+   "query": "magnetic field earth",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:World Magnetic Field Model Total Intensity.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/World_Magnetic_Field_Model_Total_Intensity.jpg/1920px-World_Magnetic_Field_Model_Total_Intensity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:World_Magnetic_Field_Model_Total_Intensity.jpg",
+   "license": "Public domain",
+   "artist": "https://www.ncei.noaa.gov/",
+   "file": "img/s03/08.jpg",
+   "query": "magnetic field earth",
+   "clip_score": 0.294
+  },
+  {
+   "title": "File:C.A. Young - Wolf sunspot numbers and earth magnetic activity 1770-1880, 1884.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/C.A._Young_-_Wolf_sunspot_numbers_and_earth_magnetic_activity_1770-1880%2C_1884.jpg/1920px-C.A._Young_-_Wolf_sunspot_numbers_and_earth_magnetic_activity_1770-1880%2C_1884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:C.A._Young_-_Wolf_sunspot_numbers_and_earth_magnetic_activity_1770-1880,_1884.jpg",
+   "license": "Public domain",
+   "artist": "Charles Augustus Young (1834-1908)",
+   "file": "img/s03/09.jpg",
+   "query": "magnetic field earth",
+   "clip_score": 0.257
+  },
+  {
+   "title": "File:PSM V34 D307 Variability of the earth magnetic force.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/PSM_V34_D307_Variability_of_the_earth_magnetic_force.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:PSM_V34_D307_Variability_of_the_earth_magnetic_force.jpg",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "file": "img/s03/10.jpg",
+   "query": "magnetic field earth",
+   "clip_score": 0.3
+  }
+ ],
+ "s04": [],
+ "s05": [
+  {
+   "title": "File:Mercury in color - Prockter07 centered.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercury_in_color_-_Prockter07_centered.jpg/1920px-Mercury_in_color_-_Prockter07_centered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington. Edited version of Image:Mer",
+   "file": "img/s05/00.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.327
+  },
+  {
+   "title": "File:Mercury in color - Prockter07-edit1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercury_in_color_-_Prockter07-edit1.jpg/1920px-Mercury_in_color_-_Prockter07-edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution o",
+   "file": "img/s05/01.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.328
+  },
+  {
+   "title": "File:Sobkou Planitia.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sobkou_Planitia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sobkou_Planitia.png",
+   "license": "Public domain",
+   "artist": "NASA / JPL / Johns Hopkins University",
+   "file": "img/s05/02.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Gravity Anomalies on Mercury.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gravity_Anomalies_on_Mercury.jpg/1920px-Gravity_Anomalies_on_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gravity_Anomalies_on_Mercury.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard Space Flight Center Science Visualization Studio/Johns Hopkins University Applied Physics Laboratory/Carneg",
+   "file": "img/s05/03.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:MESSENGER - spacecraft at mercury - atmercury lg.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg/1920px-MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg",
+   "license": "Public domain",
+   "artist": "NASA / JHU/APL",
+   "file": "img/s05/04.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:MESSENGER.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/MESSENGER.jpg/1920px-MESSENGER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MESSENGER.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s05/05.jpg",
+   "query": "Mercury planet MESSENGER",
+   "clip_score": 0.287
+  },
+  {
+   "title": "File:Aldrin Apollo 11.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Aldrin_Apollo_11.jpg/1920px-Aldrin_Apollo_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+   "license": "Public domain",
+   "artist": "Neil A. Armstrong",
+   "file": "img/s05/06.jpg",
+   "query": "Moon",
+   "clip_score": 0.271
+  },
+  {
+   "title": "File:Full moon partially obscured by atmosphere.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Full_moon_partially_obscured_by_atmosphere.jpg/1920px-Full_moon_partially_obscured_by_atmosphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Full_moon_partially_obscured_by_atmosphere.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s05/07.jpg",
+   "query": "Moon",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:A New View of the Moon.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/A_New_View_of_the_Moon.jpg/1920px-A_New_View_of_the_Moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:A_New_View_of_the_Moon.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s05/08.jpg",
+   "query": "Moon",
+   "clip_score": 0.318
+  },
+  {
+   "title": "File:Waxing half moon over Brofjorden 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Waxing_half_moon_over_Brofjorden_1.jpg/1920px-Waxing_half_moon_over_Brofjorden_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Waxing_half_moon_over_Brofjorden_1.jpg",
+   "license": "CC0",
+   "artist": "W.carter",
+   "file": "img/s05/09.jpg",
+   "query": "Moon",
+   "clip_score": 0.248
+  },
+  {
+   "title": "File:Erechtheum Acropolis Athens evening moon.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Erechtheum_Acropolis_Athens_evening_moon.jpg/1920px-Erechtheum_Acropolis_Athens_evening_moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens_evening_moon.jpg",
+   "license": "CC0",
+   "artist": "Jebulon",
+   "file": "img/s05/10.jpg",
+   "query": "Moon",
+   "clip_score": 0.24
+  },
+  {
+   "title": "File:Apollo 15 flag, rover, LM, Irwin.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg/1920px-Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_flag,_rover,_LM,_Irwin.jpg",
+   "license": "Public domain",
+   "artist": "Astronaut David R. Scott, Apollo 15 commander.",
+   "file": "img/s05/11.jpg",
+   "query": "Moon",
+   "clip_score": 0.281
+  }
+ ],
+ "s06": [
+  {
+   "title": "File:Hubble ultra deep field.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/1920px-Hubble_ultra_deep_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+   "license": "Public domain",
+   "artist": "NASA and the European Space Agency.",
+   "file": "img/s06/00.jpg",
+   "query": "Space",
+   "clip_score": 0.302
+  },
+  {
+   "title": "File:CMB Timeline300 no WMAP.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/CMB_Timeline300_no_WMAP.jpg/1920px-CMB_Timeline300_no_WMAP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:CMB_Timeline300_no_WMAP.jpg",
+   "license": "Public domain",
+   "artist": "NASA/WMAP Science Team",
+   "file": "img/s06/01.jpg",
+   "query": "Space",
+   "clip_score": 0.253
+  },
+  {
+   "title": "File:NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg/1920px-NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg",
+   "license": "Public domain",
+   "artist": "NASA, ESA, H. Teplitz and M. Rafelski (IPAC/Caltech), A. Koekemoer (STScI), R. Windhorst (Arizona State University), and",
+   "file": "img/s06/02.jpg",
+   "query": "Space",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:Michael Gernhardt in space during STS-69 in 1995.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Michael_Gernhardt_in_space_during_STS-69_in_1995.jpg/1920px-Michael_Gernhardt_in_space_during_STS-69_in_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Gernhardt_in_space_during_STS-69_in_1995.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s06/03.jpg",
+   "query": "Space",
+   "clip_score": 0.26
+  },
+  {
+   "title": "File:Good Morning From the International Space Station.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Good_Morning_From_the_International_Space_Station.jpg/1920px-Good_Morning_From_the_International_Space_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Good_Morning_From_the_International_Space_Station.jpg",
+   "license": "Public domain",
+   "artist": "Scott Kelly",
+   "file": "img/s06/04.jpg",
+   "query": "Space",
+   "clip_score": 0.272
+  },
+  {
+   "title": "File:NGC2207+IC2163.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/NGC2207%2BIC2163.jpg/1920px-NGC2207%2BIC2163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC2207%2BIC2163.jpg",
+   "license": "Public domain",
+   "artist": "NASA/ESA and The Hubble Heritage Team (STScI)",
+   "file": "img/s06/05.jpg",
+   "query": "Space",
+   "clip_score": 0.276
+  }
+ ],
+ "s07": [
+  {
+   "title": "File:Mercury in color - Prockter07 centered.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercury_in_color_-_Prockter07_centered.jpg/1920px-Mercury_in_color_-_Prockter07_centered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington. Edited version of Image:Mer",
+   "file": "img/s07/00.jpg",
+   "query": "Mercury surface",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:Mercury in color - Prockter07-edit1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercury_in_color_-_Prockter07-edit1.jpg/1920px-Mercury_in_color_-_Prockter07-edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution o",
+   "file": "img/s07/01.jpg",
+   "query": "Mercury surface",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Surface of Mercury (14433689302).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Surface_of_Mercury_%2814433689302%29.jpg/1920px-Surface_of_Mercury_%2814433689302%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Surface_of_Mercury_(14433689302).jpg",
+   "license": "Public domain",
+   "artist": "UCL Mathematical &amp; Physical Sciences from London, UK",
+   "file": "img/s07/02.jpg",
+   "query": "Mercury surface",
+   "clip_score": 0.33
+  },
+  {
+   "title": "File:Gravity Anomalies on Mercury.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gravity_Anomalies_on_Mercury.jpg/1920px-Gravity_Anomalies_on_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gravity_Anomalies_on_Mercury.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard Space Flight Center Science Visualization Studio/Johns Hopkins University Applied Physics Laboratory/Carneg",
+   "file": "img/s07/03.jpg",
+   "query": "Mercury surface",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:Mercury in color - Prockter07.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mercury_in_color_-_Prockter07.jpg/1920px-Mercury_in_color_-_Prockter07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "file": "img/s07/04.jpg",
+   "query": "Mercury surface",
+   "clip_score": 0.314
+  },
+  {
+   "title": "File:MESSENGER - spacecraft at mercury - atmercury lg.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg/1920px-MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg",
+   "license": "Public domain",
+   "artist": "NASA / JHU/APL",
+   "file": "img/s07/05.jpg",
+   "query": "Mercury surface",
+   "clip_score": 0.263
+  },
+  {
+   "title": "File:Mercury, Caduceata region.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Mercury%2C_Caduceata_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury,_Caduceata_region.jpg",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s07/06.jpg",
+   "query": "Mercury crater",
+   "clip_score": 0.287
+  },
+  {
+   "title": "File:Homer and Dominici craters on Mercury.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Homer_and_Dominici_craters_on_Mercury.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Homer_and_Dominici_craters_on_Mercury.png",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "file": "img/s07/07.jpg",
+   "query": "Mercury crater",
+   "clip_score": 0.347
+  },
+  {
+   "title": "File:Hawthorne crater region MESSENGER WAC IGF to RGB.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Hawthorne_crater_region_MESSENGER_WAC_IGF_to_RGB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Hawthorne_crater_region_MESSENGER_WAC_IGF_to_RGB.jpg",
+   "license": "Public domain",
+   "artist": "James Stuby based on NASA images",
+   "file": "img/s07/08.jpg",
+   "query": "Mercury crater",
+   "clip_score": 0.333
+  },
+  {
+   "title": "File:Amaral crater Heaney crater MESSENGER WAC IGF to RGB.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Amaral_crater_Heaney_crater_MESSENGER_WAC_IGF_to_RGB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Amaral_crater_Heaney_crater_MESSENGER_WAC_IGF_to_RGB.jpg",
+   "license": "Public domain",
+   "artist": "James Stuby based on NASA images",
+   "file": "img/s07/09.jpg",
+   "query": "Mercury crater",
+   "clip_score": 0.343
+  },
+  {
+   "title": "File:Craters on Mercury (PIA10938).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Craters_on_Mercury_%28PIA10938%29.jpg/1920px-Craters_on_Mercury_%28PIA10938%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Craters_on_Mercury_(PIA10938).jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "file": "img/s07/10.jpg",
+   "query": "Mercury crater",
+   "clip_score": 0.29
+  },
+  {
+   "title": "File:Degas crater MESSENGER NAC sequence.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Degas_crater_MESSENGER_NAC_sequence.jpg/1920px-Degas_crater_MESSENGER_NAC_sequence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Degas_crater_MESSENGER_NAC_sequence.jpg",
+   "license": "Public domain",
+   "artist": "James Stuby based on NASA images",
+   "file": "img/s07/11.jpg",
+   "query": "Mercury crater",
+   "clip_score": 0.282
+  }
+ ],
+ "s08": [
+  {
+   "title": "File:North pole of Mercury -- NASA.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/North_pole_of_Mercury_--_NASA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:North_pole_of_Mercury_--_NASA.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s08/00.jpg",
+   "query": "Mercury north pole",
+   "clip_score": 0.335
+  },
+  {
+   "title": "File:Radar-bright Deposits near Mercury's North Pole messenger orbit image20120322.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Radar-bright_Deposits_near_Mercury%27s_North_Pole_messenger_orbit_image20120322.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Radar-bright_Deposits_near_Mercury%27s_North_Pole_messenger_orbit_image20120322.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "file": "img/s08/01.jpg",
+   "query": "Mercury north pole",
+   "clip_score": 0.317
+  },
+  {
+   "title": "File:Mosaics of Mercury's North and South Poles.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mosaics_of_Mercury%27s_North_and_South_Poles.png/1920px-Mosaics_of_Mercury%27s_North_and_South_Poles.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mosaics_of_Mercury%27s_North_and_South_Poles.png",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "file": "img/s08/02.jpg",
+   "query": "Mercury north pole",
+   "clip_score": 0.34
+  },
+  {
+   "title": "File:Gravity Anomalies on Mercury.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gravity_Anomalies_on_Mercury.jpg/1920px-Gravity_Anomalies_on_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gravity_Anomalies_on_Mercury.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Goddard Space Flight Center Science Visualization Studio/Johns Hopkins University Applied Physics Laboratory/Carneg",
+   "file": "img/s08/03.jpg",
+   "query": "Mercury north pole",
+   "clip_score": 0.325
+  },
+  {
+   "title": "File:Mercury in color - Prockter07 centered.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercury_in_color_-_Prockter07_centered.jpg/1920px-Mercury_in_color_-_Prockter07_centered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington. Edited version of Image:Mer",
+   "file": "img/s08/04.jpg",
+   "query": "Mercury craters MESSENGER",
+   "clip_score": 0.33
+  },
+  {
+   "title": "File:Mercury in color - Prockter07-edit1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercury_in_color_-_Prockter07-edit1.jpg/1920px-Mercury_in_color_-_Prockter07-edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution o",
+   "file": "img/s08/05.jpg",
+   "query": "Mercury craters MESSENGER",
+   "clip_score": 0.336
+  },
+  {
+   "title": "File:PIA19421-Mercury-Craters-MunchSanderPoe-20150416.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/PIA19421-Mercury-Craters-MunchSanderPoe-20150416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:PIA19421-Mercury-Craters-MunchSanderPoe-20150416.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "file": "img/s08/06.jpg",
+   "query": "Mercury craters MESSENGER",
+   "clip_score": 0.326
+  },
+  {
+   "title": "File:Hawthorne crater region MESSENGER WAC IGF to RGB.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Hawthorne_crater_region_MESSENGER_WAC_IGF_to_RGB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Hawthorne_crater_region_MESSENGER_WAC_IGF_to_RGB.jpg",
+   "license": "Public domain",
+   "artist": "James Stuby based on NASA images",
+   "file": "img/s08/07.jpg",
+   "query": "Mercury craters MESSENGER",
+   "clip_score": 0.324
+  },
+  {
+   "title": "File:Degas crater MESSENGER NAC sequence.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Degas_crater_MESSENGER_NAC_sequence.jpg/1920px-Degas_crater_MESSENGER_NAC_sequence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Degas_crater_MESSENGER_NAC_sequence.jpg",
+   "license": "Public domain",
+   "artist": "James Stuby based on NASA images",
+   "file": "img/s08/08.jpg",
+   "query": "Mercury craters MESSENGER",
+   "clip_score": 0.297
+  },
+  {
+   "title": "File:Nāwahī crater MESSENGER NAC mosaic.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/N%C4%81wah%C4%AB_crater_MESSENGER_NAC_mosaic.jpg/1920px-N%C4%81wah%C4%AB_crater_MESSENGER_NAC_mosaic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C4%81wah%C4%AB_crater_MESSENGER_NAC_mosaic.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "file": "img/s08/09.jpg",
+   "query": "Mercury craters MESSENGER",
+   "clip_score": 0.313
+  }
+ ],
+ "s09": [
+  {
+   "title": "File:BepiColombo spacecraft model.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/BepiColombo_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration (NASA)",
+   "file": "img/s09/00.jpg",
+   "query": "BepiColombo",
+   "clip_score": 0.307
+  },
+  {
+   "title": "File:Mercury in color - Prockter07 centered.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercury_in_color_-_Prockter07_centered.jpg/1920px-Mercury_in_color_-_Prockter07_centered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington. Edited version of Image:Mer",
+   "file": "img/s09/01.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Mercury in color - Prockter07-edit1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercury_in_color_-_Prockter07-edit1.jpg/1920px-Mercury_in_color_-_Prockter07-edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg",
+   "license": "Public domain",
+   "artist": "National Aeronautics and Space Administration/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution o",
+   "file": "img/s09/02.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.312
+  },
+  {
+   "title": "File:Mercury render with Blender 02.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mercury_render_with_Blender_02.png/1920px-Mercury_render_with_Blender_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_render_with_Blender_02.png",
+   "license": "CC0",
+   "artist": "Wikideas1",
+   "file": "img/s09/03.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.326
+  },
+  {
+   "title": "File:Mercury render with Blender 01.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mercury_render_with_Blender_01.png/1920px-Mercury_render_with_Blender_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_render_with_Blender_01.png",
+   "license": "CC0",
+   "artist": "Wikideas1",
+   "file": "img/s09/04.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.313
+  },
+  {
+   "title": "File:Mercury Globe-MESSENGER mosaic centered at 0degN-0degE.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg/1920px-Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JHUAPL",
+   "file": "img/s09/05.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.351
+  },
+  {
+   "title": "File:Unmasking the Secrets of Mercury.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Unmasking_the_Secrets_of_Mercury.jpg/1920px-Unmasking_the_Secrets_of_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Unmasking_the_Secrets_of_Mercury.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "file": "img/s09/06.jpg",
+   "query": "Mercury planet",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:Moons of solar system v7.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Moons_of_solar_system_v7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Moons_of_solar_system_v7.jpg",
+   "license": "Public domain",
+   "artist": "Originally uploaded from NASA by Bricktop; edited by Deuar, KFP, TotoBaggins",
+   "file": "img/s09/07.jpg",
+   "query": "solar system planets",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Hubble's Decade-Long Views of the Outer Solar System Planets (2024-010).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hubble%27s_Decade-Long_Views_of_the_Outer_Solar_System_Planets_%282024-010%29.png/1920px-Hubble%27s_Decade-Long_Views_of_the_Outer_Solar_System_Planets_%282024-010%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hubble%27s_Decade-Long_Views_of_the_Outer_Solar_System_Planets_(2024-010).png",
+   "license": "Public domain",
+   "artist": "Science NASA, ESA, Amy Simon (NASA-GSFC), Michael H. Wong (UC Berkeley) Image Processing: Joseph DePasquale (STScI)",
+   "file": "img/s09/08.jpg",
+   "query": "solar system planets",
+   "clip_score": 0.302
+  }
+ ]
+}
