@@ -1,0 +1,551 @@
+{
+ "id": "039-artemis-ii-distance-record",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: NASA's 2026 year-end recaps name Artemis II (first crewed Moon flyby since Apollo) as the year's top milestone; strong 'record' hook. Versus format (Apollo 13 vs Artemis II) with own maths, box style.",
+ "title": "How Far Did Artemis II Go? It Beat Apollo 13's Record",
+ "title_options": [
+  "How Far Did Artemis II Go? It Beat Apollo 13's Record",
+  "Artemis II vs Apollo 13: Who Went Farther From Earth?",
+  "How Much Farther Than Apollo 13 Did Artemis II Fly?"
+ ],
+ "topic": "Artemis II (April 2026) vs Apollo 13: distance record margin, flyby geometry, scoreboard, tests, reentry, laps around Earth",
+ "category": "space",
+ "publish": {
+  "description_hook": "In April 2026, Artemis II carried four astronauts farther from Earth than any humans had ever been, beating a record Apollo 13 set by accident in 1970. Here is by how much, and why the margin is smaller than you think.",
+  "tags": [
+   "artemis ii",
+   "apollo 13",
+   "moon mission",
+   "distance record",
+   "orion",
+   "nasa",
+   "space news",
+   "moon flyby"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Moon book",
+    "q": "moon exploration book"
+   },
+   {
+    "label": "Telescope for beginners",
+    "q": "beginner telescope"
+   }
+  ]
+ },
+ "format": "versus",
+ "style": "box",
+ "grade": "space",
+ "outro_text": "BY DESIGN, NOT BY ACCIDENT",
+ "next_videos": [
+  {
+   "thumb": "../033-apollo-8-moon-orbit/thumbnail.png",
+   "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
+   "video_id": "AA9jF7kF5YM"
+  },
+  {
+   "thumb": "../035-webb-launch-five-years/thumbnail.png",
+   "title": "What Almost Went Wrong With the James Webb Telescope Launch?",
+   "video_id": "xZi2lMFJReM"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "6,600 KM FARTHER",
+  "highlight": "6,600",
+  "badge": "RECORD",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Artemis_II",
+  "https://www.nasa.gov/mission/artemis-ii/",
+  "https://www.nasa.gov/missions/nasa-answers-your-most-pressing-artemis-ii-questions/",
+  "https://en.wikipedia.org/wiki/Apollo_13"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Apollo thirteen held the record for the farthest humans from Earth for fifty-six years, and it set that record by accident. In April twenty twenty-six, a new crew beat it on purpose. By how much? The answer is smaller than you would guess, and the reason is stranger.",
+   "queries": [
+    "Artemis II",
+    "Orion spacecraft",
+    "Moon far side"
+   ],
+   "vqueries": [
+    "moon",
+    "rocket launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The old record",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start in April nineteen seventy. Apollo thirteen was meant to land on the Moon. Instead, an oxygen tank exploded, and the crew had to loop around the far side and come straight home, using the lunar lander as a lifeboat. On that loop they reached four hundred thousand, one hundred seventy-one kilometres from Earth, about two hundred forty-eight thousand miles. Nobody planned a record. It was a rescue that happened to go far. And it stood for fifty-six years. So who finally broke it?",
+   "queries": [
+    "Apollo 13",
+    "Apollo 13 crew",
+    "Apollo lunar module"
+   ],
+   "vqueries": [
+    "nasa archive",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Artemis II",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Artemis two lifted off from Florida on the first of April, twenty twenty-six, on NASA's Space Launch System. Four astronauts rode inside an Orion capsule: three from NASA and one from the Canadian Space Agency. It was not a landing mission. It was a test flight with people, a loop around the Moon to check that Orion works with a crew inside. On the sixth of April, Orion swung behind the Moon, passing about six thousand, five hundred forty-five kilometres above the far side. At its farthest point it was four hundred six thousand, seven hundred seventy-one kilometres from Earth. That is about two hundred fifty-two thousand, seven hundred fifty-six miles.",
+   "queries": [
+    "Space Launch System",
+    "Orion spacecraft",
+    "Kennedy Space Center"
+   ],
+   "vqueries": [
+    "rocket launch night",
+    "spacecraft in space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dreams_Become_Real.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "Own maths",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now let us do the maths nobody put in the headlines. Four hundred six thousand, seven hundred seventy-one, minus four hundred thousand, one hundred seventy-one, equals six thousand, six hundred kilometres. That is the whole margin. Earth is about twelve thousand, seven hundred forty kilometres wide, so Artemis two beat the old record by roughly half the width of our planet. In percentage terms, it is less than two percent farther. After fifty-six years, the record moved by a rounding error on a trip to the Moon. So why so close?",
+   "queries": [
+    "Earth from space",
+    "Moon and Earth",
+    "Apollo 13"
+   ],
+   "vqueries": [
+    "earth from space",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Investigations.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "Why so close",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Because distance record is not what the flight was built for, and because of geometry. Look at the numbers again. The Moon sits, on average, about three hundred eighty-four thousand, four hundred kilometres away. Orion went about twenty-two thousand kilometres beyond that average, because it looped around the far side of the Moon rather than stopping in front of it. The farthest point is behind the Moon. And the Moon's distance changes as it moves around its orbit, so the date of the flyby decides how far the record can reach. Same idea in nineteen seventy and twenty twenty-six. A record set by the calendar as much as by the rocket. And inside that capsule, what actually happened?",
+   "queries": [
+    "Moon far side",
+    "Moon orbit diagram",
+    "Orion spacecraft"
+   ],
+   "vqueries": [
+    "moon",
+    "space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Hidden_Agenda.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "Scoreboard",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is the scoreboard. Apollo thirteen: three astronauts, a flight of five days, twenty-two hours and fifty-four minutes, a landing cancelled by an explosion, a record set in an emergency. Artemis two: four astronauts, nine days, one hour and thirty-two minutes, a flyby planned from the start, a record set on schedule. The old crew survived by improvising. The new crew succeeded by testing. One flight is a story of rescue, the other a story of rehearsal. Neither is better. They answer different questions. So what did the new crew test?",
+   "queries": [
+    "Apollo 13",
+    "Orion spacecraft",
+    "Artemis II crew"
+   ],
+   "vqueries": [
+    "nasa archive",
+    "spacecraft in space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "The tests",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A lot of it was ordinary jobs done in an extraordinary place. The pilot flew Orion by hand for about seventy minutes, steering around the spent upper stage of the rocket. Two other astronauts tested the thruster controls for forty-one minutes. The crew checked the water dispenser, the toilet, the fire masks and the exercise gear. A laser communication system sent data back at up to two hundred sixty megabits per second. And when Orion passed behind the Moon, the Sun was blocked for nearly an hour, an eclipse in which the crew saw the Sun's corona and even tiny flashes on the dark side of the Moon. Then came the dangerous part: coming home.",
+   "queries": [
+    "Orion cockpit",
+    "Solar eclipse corona",
+    "Moon far side"
+   ],
+   "vqueries": [
+    "solar eclipse",
+    "moon"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "Coming home",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Orion hit Earth's atmosphere at about twenty-four thousand, six hundred sixty-four miles an hour, nearly thirty-nine thousand, seven hundred kilometres an hour. NASA describes that as nearly thirty-five times the speed of sound, with the heat shield reaching about three thousand degrees Fahrenheit. My own calculation: at eleven kilometres a second, you could cross the Atlantic from New York to London in about eight and a half minutes. The heat shield had been a worry after the uncrewed Artemis one flight showed unexpected erosion, so NASA chose a steeper entry for this one. The parachutes opened, and Orion splashed down in the Pacific off San Diego, slowed to about twenty miles an hour.",
+   "queries": [
+    "Orion splashdown",
+    "Heat shield",
+    "Pacific Ocean"
+   ],
+   "vqueries": [
+    "ocean waves",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Long_Road_Ahead.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The big picture",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Add it all up. The whole trip covered about one million, one hundred twenty-seven thousand kilometres. Divide by the length of the equator, about forty thousand kilometres, and you get roughly twenty-eight laps around the Earth, in nine days. The capsule left the launch pad weighing about thirty-five thousand kilograms, and came home at about nine thousand, three hundred. Most of the difference was fuel and the service module, which are discarded before landing. And now the honest open question. NASA says it plans design changes to the heat shield for Artemis three, the next flight in the programme. The record is a headline. The real goal is landing people on the Moon again.",
+   "queries": [
+    "Artemis program",
+    "Earth from space",
+    "Moon surface"
+   ],
+   "vqueries": [
+    "earth from space",
+    "moon surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lost_Frontier.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "What it means",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is what it means for you. When you read that a crew broke the distance record, you now know the margin was about six thousand, six hundred kilometres, less than two percent, and that the real achievement was a crew flying a capsule around the Moon and coming back safely. A record by accident in nineteen seventy, a record by design in twenty twenty-six. If you like the history behind this, watch the next video on this channel, where the first crew ever to orbit the Moon almost did not go at all.",
+   "queries": [
+    "Apollo 8",
+    "Earthrise",
+    "Moon and Earth"
+   ],
+   "vqueries": [
+    "moon",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A Record Set by Accident Lasted 56 Years",
+   "text": "The record for the farthest humans from Earth was set by accident. In April nineteen seventy, an oxygen tank exploded on Apollo thirteen. The crew had to loop around the Moon and come straight home. On that rescue route they reached four hundred thousand kilometres from Earth. No crew went farther for fifty-six years. A record set by an emergency, not a plan.",
+   "source_segs": [
+    "s02"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Apollo 13's distance record was an accident of its emergency route home.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#apollo13",
+    "#nasa"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Orion Re-entered at Nearly 35 Times Sound's Speed",
+   "text": "A capsule came back from the Moon at nearly thirty-five times the speed of sound. Orion hit the atmosphere at about twenty-four thousand, six hundred sixty-four miles an hour. At that speed, you could cross the Atlantic from New York to London in about eight and a half minutes. The heat shield faced about three thousand degrees Fahrenheit. Then parachutes slowed it to twenty miles an hour.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Hidden_Agenda.mp3",
+   "desc_line": "Artemis II's Orion capsule returned at about 24,664 mph.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#artemis2",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Nine Days in Space Equal 28 Trips Around Earth",
+   "text": "Nine days in space can be twenty-eight trips around the Earth. Artemis two covered about one million, one hundred twenty-seven thousand kilometres. The equator is about forty thousand kilometres long. Divide, and you get roughly twenty-eight laps. It launched at thirty-five thousand kilograms and came home at about nine thousand, three hundred. Nine days, twenty-eight laps.",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "desc_line": "Artemis II flew about 1.13 million km, roughly 28 laps around Earth.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#moon",
+    "#facts"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Jak daleko se dostala Artemis II? Překonala rekord Apolla 13",
+   "hook": "V dubnu 2026 odletěla Artemis II s čtyřmi astronauty dál od Země než kdokoli předtím. Překonala rekord, který Apollo 13 nechtěně vytvořilo v roce 1970. O kolik, a proč o tak málo?",
+   "shorts": {
+    "sh1": "Rekord vzniklý omylem vydržel 56 let",
+    "sh2": "Orion vletěl do atmosféry rychlostí 35× zvuku",
+    "sh3": "Devět dní letu se rovná 28 obletům Země"
+   }
+  },
+  "sk": {
+   "title": "Ako ďaleko sa dostala Artemis II? Prekonala rekord Apolla 13",
+   "hook": "V apríli 2026 odletela Artemis II so štyrmi astronautmi ďalej od Zeme než ktokoľvek predtým. Prekonala rekord, ktorý Apollo 13 nechtiac vytvorilo v roku 1970. O koľko, a prečo o tak málo?",
+   "shorts": {
+    "sh1": "Rekord vzniknutý omylom vydržal 56 rokov",
+    "sh2": "Orion vletel do atmosféry rýchlosťou 35× zvuku",
+    "sh3": "Deväť dní letu sa rovná 28 obletom Zeme"
+   }
+  },
+  "pl": {
+   "title": "Jak daleko poleciała Artemis II? Pobiła rekord Apollo 13",
+   "hook": "W kwietniu 2026 roku Artemis II zabrała czterech astronautów dalej od Ziemi niż ktokolwiek wcześniej. Pobiła rekord, który Apollo 13 ustanowiło przypadkiem w 1970 roku. O ile i dlaczego tak niewiele?",
+   "shorts": {
+    "sh1": "Rekord ustanowiony przez przypadek przetrwał 56 lat",
+    "sh2": "Orion wleciał w atmosferę z prędkością 35 razy większą od dźwięku",
+    "sh3": "Dziewięć dni lotu to 28 okrążeń Ziemi"
+   }
+  },
+  "de": {
+   "title": "Wie weit flog Artemis II? Sie brach den Rekord von Apollo 13",
+   "hook": "Im April 2026 brachte Artemis II vier Astronauten weiter von der Erde weg als je zuvor Menschen. Sie brach einen Rekord, den Apollo 13 1970 aus Versehen aufgestellt hatte. Um wie viel, und warum so knapp?",
+   "shorts": {
+    "sh1": "Ein Zufallsrekord hielt 56 Jahre lang",
+    "sh2": "Orion traf mit 35-facher Schallgeschwindigkeit auf die Atmosphäre",
+    "sh3": "Neun Tage Flug entsprechen 28 Erdumrundungen"
+   }
+  },
+  "fr": {
+   "title": "Jusqu'où est allée Artemis II ? Elle a battu le record d'Apollo 13",
+   "hook": "En avril 2026, Artemis II a emmené quatre astronautes plus loin de la Terre que quiconque avant eux. Elle a battu un record établi par hasard par Apollo 13 en 1970. De combien, et pourquoi si peu ?",
+   "shorts": {
+    "sh1": "Un record battu par accident a tenu 56 ans",
+    "sh2": "Orion est rentré dans l'atmosphère à 35 fois la vitesse du son",
+    "sh3": "Neuf jours de vol, c'est 28 fois le tour de la Terre"
+   }
+  },
+  "es": {
+   "title": "¿Hasta dónde llegó Artemis II? Batió el récord del Apolo 13",
+   "hook": "En abril de 2026, Artemis II llevó a cuatro astronautas más lejos de la Tierra que nadie antes. Batió un récord que el Apolo 13 logró por accidente en 1970. ¿Por cuánto, y por qué tan poco?",
+   "shorts": {
+    "sh1": "Un récord logrado por accidente duró 56 años",
+    "sh2": "Orion entró en la atmósfera a 35 veces la velocidad del sonido",
+    "sh3": "Nueve días de vuelo equivalen a 28 vueltas a la Tierra"
+   }
+  },
+  "pt": {
+   "title": "Até onde foi a Artemis II? Ela quebrou o recorde da Apollo 13",
+   "hook": "Em abril de 2026, a Artemis II levou quatro astronautas mais longe da Terra do que qualquer pessoa antes. Quebrou um recorde que a Apollo 13 fez por acidente em 1970. Por quanto, e por que tão pouco?",
+   "shorts": {
+    "sh1": "Um recorde feito por acaso durou 56 anos",
+    "sh2": "A Orion entrou na atmosfera a 35 vezes a velocidade do som",
+    "sh3": "Nove dias de voo equivalem a 28 voltas na Terra"
+   }
+  },
+  "it": {
+   "title": "Quanto è andata lontano Artemis II? Ha battuto il record di Apollo 13",
+   "hook": "Nell'aprile 2026 Artemis II ha portato quattro astronauti più lontano dalla Terra di chiunque prima. Ha battuto un record che Apollo 13 aveva stabilito per caso nel 1970. Di quanto, e perché così poco?",
+   "shorts": {
+    "sh1": "Un record nato per caso è durato 56 anni",
+    "sh2": "Orion è rientrata a 35 volte la velocità del suono",
+    "sh3": "Nove giorni di volo equivalgono a 28 giri intorno alla Terra"
+   }
+  },
+  "nl": {
+   "title": "Hoe ver kwam Artemis II? Ze brak het record van Apollo 13",
+   "hook": "In april 2026 bracht Artemis II vier astronauten verder van de aarde dan ooit iemand voor hen. Ze brak een record dat Apollo 13 in 1970 per ongeluk had gezet. Met hoeveel, en waarom zo weinig?",
+   "shorts": {
+    "sh1": "Een record bij toeval hield 56 jaar stand",
+    "sh2": "Orion dook de dampkring in met 35 keer de geluidssnelheid",
+    "sh3": "Negen dagen vlucht staan gelijk aan 28 rondjes om de aarde"
+   }
+  },
+  "sv": {
+   "title": "Hur långt kom Artemis II? Den slog Apollo 13:s rekord",
+   "hook": "I april 2026 tog Artemis II fyra astronauter längre från jorden än någon människa tidigare. Den slog ett rekord som Apollo 13 satte av misstag 1970. Med hur mycket, och varför så lite?",
+   "shorts": {
+    "sh1": "Ett rekord som blev till av en olycka höll i 56 år",
+    "sh2": "Orion kom in i atmosfären i 35 gånger ljudets hastighet",
+    "sh3": "Nio dagars flygning motsvarar 28 varv runt jorden"
+   }
+  },
+  "tr": {
+   "title": "Artemis II ne kadar uzaklaştı? Apollo 13'ün rekorunu kırdı",
+   "hook": "Nisan 2026'da Artemis II, dört astronotu Dünya'dan daha önce hiç kimsenin gitmediği kadar uzağa taşıdı. Apollo 13'ün 1970'te kazara kırdığı rekoru geçti. Ne kadar farkla ve neden bu kadar az?",
+   "shorts": {
+    "sh1": "Kazara kurulan rekor 56 yıl dayandı",
+    "sh2": "Orion atmosfere sesin 35 katı hızla girdi",
+    "sh3": "Dokuz günlük uçuş, Dünya çevresinde 28 tur demek"
+   }
+  },
+  "ru": {
+   "title": "Как далеко улетела Artemis II? Она побила рекорд Аполлона-13",
+   "hook": "В апреле 2026 года Artemis II увезла четырёх астронавтов дальше от Земли, чем кто-либо прежде. Она побила рекорд, который Аполлон-13 случайно установил в 1970 году. На сколько и почему так мало?",
+   "shorts": {
+    "sh1": "Рекорд, поставленный случайно, продержался 56 лет",
+    "sh2": "Орион вошёл в атмосферу на скорости в 35 раз выше звука",
+    "sh3": "Девять дней полёта равны 28 оборотам вокруг Земли"
+   }
+  },
+  "uk": {
+   "title": "Як далеко полетіла Artemis II? Вона побила рекорд Аполлона-13",
+   "hook": "У квітні 2026 року Artemis II віднесла чотирьох астронавтів далі від Землі, ніж будь-хто раніше. Вона побила рекорд, який Аполлон-13 випадково встановив у 1970 році. На скільки і чому так мало?",
+   "shorts": {
+    "sh1": "Рекорд, поставлений випадково, протримався 56 років",
+    "sh2": "Оріон увійшов в атмосферу зі швидкістю у 35 разів вище звуку",
+    "sh3": "Дев'ять днів польоту дорівнюють 28 обертам навколо Землі"
+   }
+  },
+  "ar": {
+   "title": "إلى أي مدى ذهبت أرتميس 2؟ لقد حطمت رقم أبولو 13",
+   "hook": "في أبريل 2026 حملت أرتميس 2 أربعة رواد فضاء أبعد عن الأرض من أي بشر قبلهم، وحطمت رقماً حققته أبولو 13 بالصدفة عام 1970. فبكم تفوقت، ولماذا الفارق صغير؟",
+   "shorts": {
+    "sh1": "رقم قياسي جاء بالصدفة صمد 56 عاماً",
+    "sh2": "دخلت أوريون الغلاف الجوي بسرعة 35 ضعف سرعة الصوت",
+    "sh3": "تسعة أيام من الطيران تعادل 28 دورة حول الأرض"
+   }
+  },
+  "hi": {
+   "title": "आर्टेमिस II कितनी दूर गया? उसने अपोलो 13 का रिकॉर्ड तोड़ा",
+   "hook": "अप्रैल 2026 में आर्टेमिस II चार अंतरिक्ष यात्रियों को पृथ्वी से इतनी दूर ले गया जितना पहले कोई इंसान नहीं गया था। उसने अपोलो 13 का 1970 में संयोग से बना रिकॉर्ड तोड़ा। कितना, और इतना कम क्यों?",
+   "shorts": {
+    "sh1": "संयोग से बना रिकॉर्ड 56 साल टिका रहा",
+    "sh2": "ओरियन ने आवाज़ से 35 गुना तेज़ रफ़्तार से वायुमंडल में प्रवेश किया",
+    "sh3": "नौ दिन की उड़ान पृथ्वी के 28 चक्करों के बराबर"
+   }
+  },
+  "id": {
+   "title": "Seberapa jauh Artemis II terbang? Ia memecahkan rekor Apollo 13",
+   "hook": "Pada April 2026, Artemis II membawa empat astronot lebih jauh dari Bumi daripada siapa pun sebelumnya. Ia memecahkan rekor yang dibuat Apollo 13 secara tak sengaja pada 1970. Selisihnya berapa, dan mengapa sekecil itu?",
+   "shorts": {
+    "sh1": "Rekor tak disengaja ini bertahan 56 tahun",
+    "sh2": "Orion masuk atmosfer dengan kecepatan 35 kali kecepatan suara",
+    "sh3": "Sembilan hari terbang setara 28 kali mengelilingi Bumi"
+   }
+  },
+  "ja": {
+   "title": "アルテミスIIはどこまで行った？アポロ13の記録を更新",
+   "hook": "2026年4月、アルテミスIIは4人の宇宙飛行士を、人類史上最も遠く地球から離れた場所へ運びました。1970年にアポロ13が偶然作った記録を更新したのです。差はどれくらい、そしてなぜそんなに小さいのか？",
+   "shorts": {
+    "sh1": "偶然できた記録は56年間破られなかった",
+    "sh2": "オリオンは音速の35倍で大気圏に突入した",
+    "sh3": "9日間の飛行は地球28周分に相当する"
+   }
+  },
+  "ko": {
+   "title": "아르테미스 II는 얼마나 멀리 갔을까? 아폴로 13 기록 경신",
+   "hook": "2026년 4월, 아르테미스 II는 네 명의 우주비행사를 인류 역사상 지구에서 가장 먼 곳까지 데려갔습니다. 1970년 아폴로 13호가 우연히 세운 기록을 깼죠. 얼마나 차이 나고, 왜 그렇게 작을까요?",
+   "shorts": {
+    "sh1": "우연히 세운 기록이 56년간 유지됐다",
+    "sh2": "오리온은 음속의 35배로 대기권에 진입했다",
+    "sh3": "9일간의 비행은 지구 28바퀴와 같다"
+   }
+  },
+  "vi": {
+   "title": "Artemis II đã bay xa đến đâu? Nó phá kỷ lục của Apollo 13",
+   "hook": "Tháng 4/2026, Artemis II đưa bốn phi hành gia ra xa Trái Đất hơn bất kỳ ai từng làm. Nó phá kỷ lục mà Apollo 13 vô tình lập năm 1970. Hơn bao nhiêu, và vì sao chỉ hơn chút ít?",
+   "shorts": {
+    "sh1": "Kỷ lục lập ra do tình cờ tồn tại 56 năm",
+    "sh2": "Orion lao vào khí quyển với tốc độ gấp 35 lần âm thanh",
+    "sh3": "Chín ngày bay bằng 28 vòng quanh Trái Đất"
+   }
+  },
+  "th": {
+   "title": "อาร์เทมิส 2 ไปได้ไกลแค่ไหน? ทำลายสถิติอพอลโล 13",
+   "hook": "เดือนเมษายน 2026 อาร์เทมิส 2 พานักบินอวกาศสี่คนไปไกลจากโลกกว่าใครในอดีต ทำลายสถิติที่อพอลโล 13 ทำไว้โดยบังเอิญเมื่อปี 1970 ไกลกว่าเท่าไร และทำไมจึงต่างกันนิดเดียว?",
+   "shorts": {
+    "sh1": "สถิติที่เกิดจากความบังเอิญอยู่ได้ 56 ปี",
+    "sh2": "โอไรออนพุ่งเข้าบรรยากาศเร็ว 35 เท่าของเสียง",
+    "sh3": "บิน 9 วันเท่ากับวนรอบโลก 28 รอบ"
+   }
+  }
+ }
+}
