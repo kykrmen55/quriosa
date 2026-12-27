@@ -1,0 +1,610 @@
+{
+ "id": "028-nuclear-clock-first-ticks",
+ "status": "ready",
+ "news": true,
+ "why": "Science's 2026 Breakthrough runner-up list (Dec 17, 2026): first working thorium-229 nuclear clocks from Vienna and Beijing; verified via Science, Phys.org, C&EN, Scientific American",
+ "title": "What Is a Nuclear Clock? The First Ones Just Started Ticking",
+ "title_options": [
+  "What Is a Nuclear Clock? The First Ones Just Started Ticking",
+  "Nuclear Clocks Are Real Now: What Changes",
+  "Thorium-229: The Atom Behind the First Nuclear Clock"
+ ],
+ "topic": "First working nuclear clocks (thorium-229 in calcium fluoride, TU Wien and Tsinghua) named among Science's 2026 Breakthrough runners-up, Dec 17, 2026",
+ "category": "science",
+ "publish": {
+  "description_hook": "On December 17, 2026, Science magazine listed the first working nuclear clocks among the year's biggest breakthroughs. Unlike atomic clocks, they tick inside the nucleus of thorium-229 atoms.",
+  "tags": [
+   "nuclear clock",
+   "thorium-229",
+   "atomic clock",
+   "Science breakthrough 2026",
+   "physics",
+   "science news"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "versus",
+ "style": "clean",
+ "grade": "neutral",
+ "outro_text": "TIME, INSIDE THE NUCLEUS",
+ "thumbnail": {
+  "image": "img/s06/01.jpg",
+  "headline": "NUCLEAR CLOCK",
+  "highlight": "NUCLEAR",
+  "badge": "2026",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.science.org/content/article/breakthrough-2026",
+  "https://www.science.org/doi/10.1126/science.aep0960",
+  "https://phys.org/news/2026-06-nuclear-clocks.html",
+  "https://cen.acs.org/analytical-chemistry/spectroscopy/first-nuclear-clocks-are-ticking/104/web/2026/10",
+  "https://www.scientificamerican.com/article/the-worlds-first-nuclear-clock-is-ticking/",
+  "https://english.news.cn/20261218/49bd024a6edf4fa4a4754d66a1a10665/c.html"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The promise",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "By the end of this video you'll know what a nuclear clock is, why physicists waited more than twenty years to build one, and what it could change. Here's the news. Science magazine just named the first working nuclear clocks one of the biggest breakthroughs of 2026. So what exactly is ticking inside them?",
+   "queries": [
+    "thorium crystal laser",
+    "atomic clock",
+    "ultraviolet laser lab"
+   ],
+   "vqueries": [
+    "laser lab",
+    "clock mechanism",
+    "physics laboratory"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The announcement",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December seventeenth, 2026, Science published its list of the year's runner-up breakthroughs. Number one was artificial intelligence in mathematics. But tucked in the runners-up was something quieter: the first nuclear clocks. Teams in Europe and China had built clocks that keep time using the nucleus of an atom, not its electrons. Science first said two teams did it, then corrected that to three.",
+   "queries": [
+    "Science magazine",
+    "physics laboratory",
+    "atomic nucleus"
+   ],
+   "vqueries": [
+    "laboratory research",
+    "scientist laser",
+    "clock"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Today's clocks",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "To see why that matters, start with the clocks we use now. Since 1967, the official second has been defined by a cesium atom. One second is exactly nine billion, one hundred ninety-two million, six hundred thirty-one thousand, seven hundred seventy cycles of its microwave radiation. The best modern atomic clocks use light, and they're so steady they'd lose less than a second over billions of years. So why would anyone want a better one?",
+   "queries": [
+    "cesium atomic clock",
+    "NIST atomic clock",
+    "optical lattice clock"
+   ],
+   "vqueries": [
+    "atomic clock",
+    "clock ticking",
+    "laboratory"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The weak spot",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's the catch. Every atomic clock ticks using electrons, the tiny particles orbiting the nucleus. Electrons are sensitive. Stray magnetic fields, electric fields and temperature changes nudge them. Scientists spend huge effort shielding them. Now imagine a clock that ticks inside the nucleus. It sits deep in the atom, far better protected. That is the whole idea behind a nuclear clock, and it has been on physicists' wish list since the early two thousands.",
+   "queries": [
+    "atom diagram",
+    "magnetic shield laboratory",
+    "atomic nucleus"
+   ],
+   "vqueries": [
+    "atom animation",
+    "laboratory equipment",
+    "magnet"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Why thorium?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So why didn't anyone build one? Because almost every nucleus needs an enormous amount of energy to jump to a higher state, thousands or millions of electron-volts. You'd need X-rays or gamma rays. But one isotope is the exception: thorium-229. Its nucleus has a jump so small that ultraviolet light can drive it, around one hundred forty-eight nanometers. That's a laser physicists can actually build. Thorium-229 is the only known nucleus like this.",
+   "queries": [
+    "thorium",
+    "ultraviolet light",
+    "periodic table thorium"
+   ],
+   "vqueries": [
+    "ultraviolet",
+    "laser beam",
+    "chemistry lab"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "The crystal trick",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The next puzzle was how to hold the atoms still. Both new clocks use thorium-229 nuclei embedded inside crystals of calcium fluoride, which is transparent to ultraviolet light. Picture a block of glass with a tiny number of thorium atoms trapped inside it like flies in amber. Shine the right laser through the crystal, and the nuclei respond. If you tune the laser exactly right, the nuclei absorb it. That absorption is the tick.",
+   "queries": [
+    "calcium fluoride crystal",
+    "crystal",
+    "fluorite"
+   ],
+   "vqueries": [
+    "crystal",
+    "laser beam",
+    "glass block"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Two teams, one idea",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Who built them? Reports name a team at TU Wien in Vienna, Austria, and one at Tsinghua University in Beijing, China. Both use thorium-229 in calcium fluoride and a laser near one hundred forty-eight nanometers. The difference is in how they steer the laser. In the Vienna clock, feedback from the thorium nuclei themselves keeps the laser on frequency. In plain English, the nuclei are the ones holding the clock steady. Isn't that the point of a clock?",
+   "queries": [
+    "TU Wien",
+    "Tsinghua University",
+    "Vienna"
+   ],
+   "vqueries": [
+    "Vienna city",
+    "Beijing city",
+    "university campus"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "The first ticks",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How well do they work? Honestly, not yet better than the best atomic clocks, and the researchers say so. One of the lead scientists described the clock as still far from its target performance. The Vienna clock reportedly stayed locked for more than twenty-four hours without anyone stepping in. For a first-ever device, that's a big milestone. Early cars were slower than horses, too. The question is where this design can go from here.",
+   "queries": [
+    "laboratory clock",
+    "oscilloscope",
+    "scientists lab"
+   ],
+   "vqueries": [
+    "scientist working lab",
+    "laser",
+    "electronics"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Quick note",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If this explainer helped, subscribe. There's a new story every day.",
+   "queries": [
+    "clock"
+   ],
+   "vqueries": [
+    "clock ticking"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Head to head",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's put the two side by side. Atomic clock: ticks with electrons, needs careful shielding, and is the best timekeeper ever built. Nuclear clock: ticks inside the nucleus, should be far less bothered by stray fields, and is, for now, less stable. Atomic clocks win today. Nuclear clocks have a higher ceiling. Which one wins in ten years? Nobody knows, and physicists openly disagree about how fast the gap will close.",
+   "queries": [
+    "atomic clock",
+    "clock",
+    "atom diagram"
+   ],
+   "vqueries": [
+    "clock ticking",
+    "laboratory",
+    "atom animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Why it's a big deal",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what would a mature nuclear clock be good for? Researchers point to three things. First, tougher, more portable timekeeping for navigation, possibly on satellites. Second, extreme precision for geodesy, such as measuring tiny differences in gravity that change time itself. Third, a new way to ask whether the constants of nature are really constant. If they drift even slightly, a nuclear clock may be the first device to notice.",
+   "queries": [
+    "GPS satellite",
+    "Galileo satellite",
+    "Earth gravity map"
+   ],
+   "vqueries": [
+    "satellite orbit",
+    "earth from space",
+    "gps"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Misconceptions",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "One more thing worth clearing up. Despite the name, a nuclear clock has nothing to do with radioactive danger or nuclear power. Thorium-229 is only mildly radioactive, and the clocks use a tiny amount, locked inside a crystal. Nothing explodes, and nothing melts down. It's simply the word nuclear in its original sense: it's about the nucleus. Names can be misleading, and this one is a perfect example.",
+   "queries": [
+    "thorium",
+    "crystal",
+    "laboratory"
+   ],
+   "vqueries": [
+    "crystal",
+    "laboratory",
+    "scientist"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Satellites next?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is that realistic? One of the Vienna team's leaders has said they're designing a version meant to fly on future European Galileo navigation satellites. Another researcher expects a trapped-ion thorium clock, a different design, within about two years. Those are plans, not promises. Hardware has to survive launch, temperature swings and radiation, and it has to be small. Right now the clocks live in physics labs.",
+   "queries": [
+    "Galileo satellite",
+    "rocket launch",
+    "satellite ESA"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "satellite",
+    "space station"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s14",
+   "chapter": "What to remember",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's pull it together, in plain numbers. The second has been defined by cesium since 1967. Nuclear clocks have been imagined for more than twenty years. And in 2026, for the first time, two teams, in Vienna and Beijing, made working ones, using one odd isotope, thorium-229, and a crystal. They're not the world's best clocks yet. But they prove the idea works. And what does a first working prototype usually lead to?",
+   "queries": [
+    "atomic clock",
+    "thorium crystal laser",
+    "scientist"
+   ],
+   "vqueries": [
+    "clock",
+    "laboratory",
+    "laser"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s15",
+   "chapter": "What's next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Watch for three things in 2027. Better stability numbers from the clocks. The first trapped-ion version. And any hint from these clocks that nature's constants wobble. If that last one ever happens, it would rewrite physics. For now, it's a quiet breakthrough that few people noticed on a list topped by AI. If you want another science story, watch this one next.",
+   "queries": [
+    "Science magazine",
+    "physics",
+    "clock"
+   ],
+   "vqueries": [
+    "clock ticking",
+    "laboratory",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "The First Nuclear Clocks Are Ticking",
+   "text": "The first nuclear clocks are now ticking. Science magazine listed them among 2026's top breakthroughs. Today's atomic clocks tick with electrons. These new ones tick inside the atom's nucleus, using one rare isotope, thorium-229. Teams in Vienna and Beijing built them. The first nuclear clocks are now ticking.",
+   "source_segs": [
+    "s02",
+    "s05"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "First nuclear clocks built in 2026 (Science, Dec 17, 2026).",
+   "hashtags": [
+    "#shorts",
+    "#physics",
+    "#science",
+    "#clock"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Only One Nucleus Works With a Laser",
+   "text": "Only one atomic nucleus can be driven by an ordinary laser. Almost every nucleus needs X-rays or gamma rays to change state. Thorium-229 needs ultraviolet light, around one hundred forty-eight nanometers. That's why it took until 2026 to make a nuclear clock. Only one atomic nucleus can be driven by an ordinary laser.",
+   "source_segs": [
+    "s05"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Thorium-229 is the nucleus that a UV laser can drive.",
+   "hashtags": [
+    "#shorts",
+    "#thorium",
+    "#physics",
+    "#laser"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "Glass With Atoms Trapped Inside Keeps Time",
+   "text": "A crystal with a few atoms trapped inside can keep time. Both new nuclear clocks embed thorium-229 in calcium fluoride, which lets ultraviolet light through. The laser hits the nuclei, and they absorb it at one exact frequency. That absorption is the tick. A crystal with a few atoms trapped inside can keep time.",
+   "source_segs": [
+    "s06"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Thorium-229 in calcium fluoride crystals, built in Vienna and Beijing.",
+   "hashtags": [
+    "#shorts",
+    "#crystal",
+    "#science",
+    "#clock"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Co je jaderné hodiny? První z nich právě začaly tikat",
+   "hook": "17. prosince 2026 časopis Science zařadil první jaderné hodiny mezi průlomy roku. Tikají uvnitř jádra atomu, ne v elektronech.",
+   "shorts": {
+    "sh1": "První jaderné hodiny už tikají",
+    "sh2": "Jediné jádro, které zvládne běžný laser",
+    "sh3": "Sklo s uvězněnými atomy měří čas"
+   }
+  },
+  "sk": {
+   "title": "Čo sú jadrové hodiny? Prvé z nich práve začali tikať",
+   "hook": "17. decembra 2026 časopis Science zaradil prvé jadrové hodiny medzi prielomy roka. Tikajú vnútri jadra atómu.",
+   "shorts": {
+    "sh1": "Prvé jadrové hodiny už tikajú",
+    "sh2": "Jediné jadro, ktoré zvládne bežný laser",
+    "sh3": "Sklo s uväznenými atómami meria čas"
+   }
+  },
+  "pl": {
+   "title": "Czym jest zegar jądrowy? Pierwsze już tykają",
+   "hook": "17 grudnia 2026 r. magazyn Science uznał pierwsze zegary jądrowe za przełom roku. Tykają w jądrze atomu, nie w elektronach.",
+   "shorts": {
+    "sh1": "Pierwsze zegary jądrowe już tykają",
+    "sh2": "Jedyne jądro, które ruszy zwykły laser",
+    "sh3": "Kryształ z uwięzionymi atomami mierzy czas"
+   }
+  },
+  "de": {
+   "title": "Was ist eine Kernuhr? Die ersten ticken jetzt",
+   "hook": "Am 17. Dezember 2026 zählte Science die ersten Kernuhren zu den Durchbrüchen des Jahres. Sie ticken im Atomkern, nicht in der Elektronenhülle.",
+   "shorts": {
+    "sh1": "Die ersten Kernuhren ticken",
+    "sh2": "Der einzige Atomkern für einen normalen Laser",
+    "sh3": "Kristall mit Atomen im Inneren misst Zeit"
+   }
+  },
+  "fr": {
+   "title": "Qu'est-ce qu'une horloge nucléaire ? Les premières battent enfin",
+   "hook": "Le 17 décembre 2026, Science a classé les premières horloges nucléaires parmi les percées de l'année. Elles battent dans le noyau de l'atome.",
+   "shorts": {
+    "sh1": "Les premières horloges nucléaires battent",
+    "sh2": "Le seul noyau qu'un laser ordinaire active",
+    "sh3": "Un cristal d'atomes piégés mesure le temps"
+   }
+  },
+  "es": {
+   "title": "¿Qué es un reloj nuclear? Los primeros ya funcionan",
+   "hook": "El 17 de diciembre de 2026, Science incluyó los primeros relojes nucleares entre los avances del año. Laten en el núcleo del átomo.",
+   "shorts": {
+    "sh1": "Los primeros relojes nucleares ya laten",
+    "sh2": "El único núcleo que un láser común activa",
+    "sh3": "Un cristal con átomos atrapados mide el tiempo"
+   }
+  },
+  "pt": {
+   "title": "O que é um relógio nuclear? Os primeiros já funcionam",
+   "hook": "Em 17 de dezembro de 2026, a Science citou os primeiros relógios nucleares entre os avanços do ano. Eles marcam o tempo no núcleo do átomo.",
+   "shorts": {
+    "sh1": "Os primeiros relógios nucleares já funcionam",
+    "sh2": "O único núcleo que um laser comum ativa",
+    "sh3": "Cristal com átomos presos mede o tempo"
+   }
+  },
+  "it": {
+   "title": "Cos'è un orologio nucleare? I primi funzionano davvero",
+   "hook": "Il 17 dicembre 2026 Science ha inserito i primi orologi nucleari tra le svolte dell'anno. Battono dentro il nucleo dell'atomo.",
+   "shorts": {
+    "sh1": "I primi orologi nucleari ora battono",
+    "sh2": "L'unico nucleo che un laser comune attiva",
+    "sh3": "Un cristallo con atomi intrappolati misura il tempo"
+   }
+  },
+  "nl": {
+   "title": "Wat is een kernklok? De eerste tikken nu echt",
+   "hook": "Op 17 december 2026 noemde Science de eerste kernklokken een doorbraak van het jaar. Ze tikken in de atoomkern.",
+   "shorts": {
+    "sh1": "De eerste kernklokken tikken echt",
+    "sh2": "De enige kern die een gewone laser aankan",
+    "sh3": "Kristal met opgesloten atomen meet tijd"
+   }
+  },
+  "sv": {
+   "title": "Vad är en kärnklocka? De första tickar nu",
+   "hook": "Den 17 december 2026 räknade Science de första kärnklockorna som ett genombrott. De tickar inne i atomkärnan.",
+   "shorts": {
+    "sh1": "De första kärnklockorna tickar nu",
+    "sh2": "Den enda kärnan en vanlig laser klarar",
+    "sh3": "Kristall med instängda atomer mäter tid"
+   }
+  },
+  "tr": {
+   "title": "Nükleer saat nedir? İlk örnekler çalışmaya başladı",
+   "hook": "17 Aralık 2026'da Science ilk nükleer saatleri yılın atılımları arasına aldı. Atom çekirdeğinin içinde tik tak yapıyorlar.",
+   "shorts": {
+    "sh1": "İlk nükleer saatler çalışıyor",
+    "sh2": "Sıradan lazerin sürebildiği tek çekirdek",
+    "sh3": "İçinde atom hapsedilmiş kristal zamanı ölçüyor"
+   }
+  },
+  "ru": {
+   "title": "Что такое ядерные часы? Первые уже тикают",
+   "hook": "17 декабря 2026 года журнал Science назвал первые ядерные часы прорывом года. Они тикают внутри атомного ядра.",
+   "shorts": {
+    "sh1": "Первые ядерные часы уже тикают",
+    "sh2": "Единственное ядро для обычного лазера",
+    "sh3": "Кристалл с атомами внутри отсчитывает время"
+   }
+  },
+  "uk": {
+   "title": "Що таке ядерний годинник? Перші вже цокають",
+   "hook": "17 грудня 2026 року журнал Science назвав перші ядерні годинники проривом року. Вони цокають усередині атомного ядра.",
+   "shorts": {
+    "sh1": "Перші ядерні годинники вже цокають",
+    "sh2": "Єдине ядро для звичайного лазера",
+    "sh3": "Кристал з атомами всередині вимірює час"
+   }
+  },
+  "ar": {
+   "title": "ما هي الساعة النووية؟ أولى الساعات بدأت تعمل",
+   "hook": "في 17 ديسمبر 2026 أدرجت مجلة Science أولى الساعات النووية ضمن اختراقات العام. تعمل داخل نواة الذرة.",
+   "shorts": {
+    "sh1": "أولى الساعات النووية تعمل الآن",
+    "sh2": "النواة الوحيدة التي يحركها ليزر عادي",
+    "sh3": "بلورة بذرات محتجزة تقيس الزمن"
+   }
+  },
+  "hi": {
+   "title": "न्यूक्लियर क्लॉक क्या है? पहली घड़ियाँ चल पड़ीं",
+   "hook": "17 दिसंबर 2026 को Science ने पहली न्यूक्लियर घड़ियों को साल की बड़ी उपलब्धियों में गिना। ये परमाणु के नाभिक के अंदर चलती हैं।",
+   "shorts": {
+    "sh1": "पहली न्यूक्लियर घड़ियाँ चल पड़ीं",
+    "sh2": "एकमात्र नाभिक जिसे साधारण लेज़र चलाता है",
+    "sh3": "फँसे परमाणुओं वाला क्रिस्टल समय नापता है"
+   }
+  },
+  "id": {
+   "title": "Apa Itu Jam Nuklir? Yang Pertama Mulai Berdetak",
+   "hook": "Pada 17 Desember 2026, Science memasukkan jam nuklir pertama ke terobosan tahun ini. Jam itu berdetak di dalam inti atom.",
+   "shorts": {
+    "sh1": "Jam nuklir pertama mulai berdetak",
+    "sh2": "Satu-satunya inti yang bisa digerakkan laser biasa",
+    "sh3": "Kristal berisi atom terperangkap mengukur waktu"
+   }
+  },
+  "ja": {
+   "title": "原子核時計とは?世界初の実機が動き始めた",
+   "hook": "2026年12月17日、Science誌は初の原子核時計を今年の躍進に挙げました。原子の核の中で時を刻みます。",
+   "shorts": {
+    "sh1": "初の原子核時計が動き出した",
+    "sh2": "普通のレーザーで動く唯一の原子核",
+    "sh3": "原子を閉じ込めた結晶が時を刻む"
+   }
+  },
+  "ko": {
+   "title": "핵시계란? 세계 첫 핵시계가 째깍거리기 시작했다",
+   "hook": "2026년 12월 17일 Science는 최초의 핵시계를 올해의 돌파구로 꼽았습니다. 원자핵 안에서 시간을 잽니다.",
+   "shorts": {
+    "sh1": "최초의 핵시계가 작동하기 시작했다",
+    "sh2": "일반 레이저로 움직이는 단 하나의 원자핵",
+    "sh3": "원자를 가둔 결정이 시간을 잰다"
+   }
+  },
+  "vi": {
+   "title": "Đồng hồ hạt nhân là gì? Những chiếc đầu tiên đã chạy",
+   "hook": "Ngày 17/12/2026, tạp chí Science xếp những đồng hồ hạt nhân đầu tiên vào đột phá của năm. Chúng chạy ngay trong hạt nhân nguyên tử.",
+   "shorts": {
+    "sh1": "Đồng hồ hạt nhân đầu tiên đã chạy",
+    "sh2": "Hạt nhân duy nhất laser thường điều khiển được",
+    "sh3": "Tinh thể giam nguyên tử đo thời gian"
+   }
+  },
+  "th": {
+   "title": "นาฬิกานิวเคลียร์คืออะไร เรือนแรกเริ่มเดินแล้ว",
+   "hook": "วันที่ 17 ธันวาคม 2026 Science จัดให้นาฬิกานิวเคลียร์เรือนแรกเป็นความก้าวหน้าแห่งปี มันเดินอยู่ภายในนิวเคลียสของอะตอม",
+   "shorts": {
+    "sh1": "นาฬิกานิวเคลียร์เรือนแรกเริ่มเดินแล้ว",
+    "sh2": "นิวเคลียสเดียวที่เลเซอร์ธรรมดาขับได้",
+    "sh3": "ผลึกที่กักอะตอมไว้วัดเวลาได้"
+   }
+  }
+ }
+}
