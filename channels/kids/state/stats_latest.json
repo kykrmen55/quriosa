@@ -1,19 +1,19 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "days": 28,
  "channel": {
-  "viewCount": "1099",
+  "viewCount": "1121",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "12"
+  "videoCount": "16"
  },
  "videos": [
   {
    "video": "Mjse0geTY4c",
-   "views": 628,
+   "views": 624,
    "estimatedMinutesWatched": 39,
    "averageViewDuration": 11,
-   "averageViewPercentage": 79.63,
+   "averageViewPercentage": 79.84,
    "subscribersGained": 1,
    "likes": 2,
    "shares": 0,
@@ -25,7 +25,7 @@
   },
   {
    "video": "bO3FOUu_Lk4",
-   "views": 135,
+   "views": 143,
    "estimatedMinutesWatched": 6,
    "averageViewDuration": 10,
    "averageViewPercentage": 43.08,
@@ -36,14 +36,14 @@
    "privacy": "public",
    "published": "2026-12-23T12:00:29Z",
    "duration": "PT25S",
-   "total_views": 142
+   "total_views": 141
   },
   {
    "video": "TtJ9RYH0lWQ",
-   "views": 128,
-   "estimatedMinutesWatched": 18,
-   "averageViewDuration": 26,
-   "averageViewPercentage": 131.21,
+   "views": 130,
+   "estimatedMinutesWatched": 19,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 127.27,
    "subscribersGained": 0,
    "likes": 2,
    "shares": 0,
@@ -55,7 +55,7 @@
   },
   {
    "video": "fa5A7-Finac",
-   "views": 74,
+   "views": 73,
    "estimatedMinutesWatched": 6,
    "averageViewDuration": 11,
    "averageViewPercentage": 56.879999999999995,
@@ -99,6 +99,70 @@
    "total_views": 1
   },
   {
+   "video": "sJLcnGWwcB8",
+   "title": "A Midnight Visit #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T18:00:27Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "dcuIFNdU-zY",
+   "title": "He Left, But Did He Forget?",
+   "privacy": "public",
+   "published": "2026-12-26T16:00:36Z",
+   "duration": "PT2M40S",
+   "total_views": 5
+  },
+  {
+   "video": "wGrMhe7a3rA",
+   "title": "A Missing Piece #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T15:00:39Z",
+   "duration": "PT19S",
+   "total_views": 13
+  },
+  {
+   "video": "6aRLj7XOlRE",
+   "title": "The Forgotten Letter #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T13:00:10Z",
+   "duration": "PT25S",
+   "total_views": 8
+  },
+  {
+   "video": "AU8xSrZU0yA",
+   "title": "The Hidden Cake's Secret #shorts",
+   "privacy": "private",
+   "published": "2026-12-26T10:30:15Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "HDXbiafqcgU",
+   "title": "The Hidden Gift in His Coffee #shorts",
+   "privacy": "private",
+   "published": "2026-12-26T10:30:13Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "UXo_GiFGwfg",
+   "title": "The Hidden Cake Note #shorts",
+   "privacy": "private",
+   "published": "2026-12-26T10:30:11Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "xP7b3ldFQVE",
+   "title": "She Hid Something in the Cake, But What Was It?",
+   "privacy": "private",
+   "published": "2026-12-26T10:30:06Z",
+   "duration": "PT2M48S",
+   "total_views": 0
+  },
+  {
    "video": "LKCM8OAf78k",
    "title": "The Promised Gift",
    "privacy": "public",
@@ -120,7 +184,7 @@
    "privacy": "public",
    "published": "2026-12-25T15:00:22Z",
    "duration": "PT15S",
-   "total_views": 61
+   "total_views": 60
   },
   {
    "video": "BI-d4yq8LKQ",
@@ -128,39 +192,7 @@
    "privacy": "public",
    "published": "2026-12-25T12:00:38Z",
    "duration": "PT21S",
-   "total_views": 57
-  },
-  {
-   "video": "sJLcnGWwcB8",
-   "title": "A Midnight Visit #shorts",
-   "privacy": "private",
-   "published": "2026-12-25T08:18:29Z",
-   "duration": "PT21S",
-   "total_views": 0
-  },
-  {
-   "video": "wGrMhe7a3rA",
-   "title": "A Missing Piece #shorts",
-   "privacy": "private",
-   "published": "2026-12-25T08:18:27Z",
-   "duration": "PT19S",
-   "total_views": 0
-  },
-  {
-   "video": "6aRLj7XOlRE",
-   "title": "The Forgotten Letter #shorts",
-   "privacy": "private",
-   "published": "2026-12-25T08:18:25Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "dcuIFNdU-zY",
-   "title": "He Left, But Did He Forget?",
-   "privacy": "private",
-   "published": "2026-12-25T08:18:20Z",
-   "duration": "PT2M40S",
-   "total_views": 0
+   "total_views": 67
   },
   {
    "video": "VOji_rWhjP0",

@@ -1,7 +1,7 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **so 26. 12. 17:00** – He Left, But Did He Forget?
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **ne 27. 12. 18:00** – She Hid Something in the Cake, But What Was It?
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -27,3 +27,7 @@ Připravených scénářů ve frontě: **3**
 | ne 27. 12. 15:00 | Short | The Hidden Gift in His Coffee | https://youtu.be/HDXbiafqcgU |
 | ne 27. 12. 18:00 | Video | She Hid Something in the Cake, But What Was It? | https://youtu.be/xP7b3ldFQVE |
 | ne 27. 12. 20:00 | Short | The Hidden Cake's Secret | https://youtu.be/AU8xSrZU0yA |
+| po 28. 12. 14:00 | Short | The Perfect Note | https://youtu.be/PCeONyV0QBA |
+| po 28. 12. 16:00 | Video | She Forged Her Revenge | https://youtu.be/cHpa6WM9-SU |
+| po 28. 12. 17:00 | Short | The Forgotten Box | https://youtu.be/_8VO9e5Wp74 |
+| po 28. 12. 19:00 | Short | Six Years Of Silence | https://youtu.be/2YDMs51h27E |

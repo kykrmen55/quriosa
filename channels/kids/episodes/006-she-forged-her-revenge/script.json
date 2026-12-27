@@ -1,6 +1,6 @@
 {
  "id": "006-she-forged-her-revenge",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "In a world where forgiveness is often the expected response, a woman finds her own path to justice.",
  "title": "She Forged Her Revenge",
@@ -52,7 +52,12 @@
    "pause_caption": "",
    "music": "Lightless_Dawn.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "s02",
@@ -76,7 +81,14 @@
    "pause_caption": "",
    "music": "Lightless_Dawn.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    3,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -100,7 +112,17 @@
    "pause_caption": "",
    "music": "Lightless_Dawn.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -129,7 +151,12 @@
    "pause_caption": "",
    "music": "Lightless_Dawn.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    3,
+    9
+   ]
   },
   {
    "id": "s05",
@@ -153,7 +180,20 @@
    "pause_caption": "",
    "music": "Lightless_Dawn.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    6
+   ],
+   "bad_v": [
+    0,
+    1,
+    3,
+    7,
+    9
+   ]
   }
  ],
  "shorts": [
@@ -188,6 +228,18 @@
    ],
    "picks": [],
    "hits": []
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../004-he-left-but-did-he-forget/thumbnail.png",
+   "title": "He Left, But Did He Forget?",
+   "video_id": "dcuIFNdU-zY"
+  },
+  {
+   "thumb": "../001-the-space-mission/thumbnail.png",
+   "title": "The Space Mission",
+   "video_id": "qGE6eE3vmFk"
   }
  ]
 }
