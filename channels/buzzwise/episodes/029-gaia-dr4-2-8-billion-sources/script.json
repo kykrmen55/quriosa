@@ -1,0 +1,610 @@
+{
+ "id": "029-gaia-dr4-2-8-billion-sources",
+ "status": "ready",
+ "news": true,
+ "why": "Space story of Dec 2026: ESA released Gaia DR4 on Dec 2, 2026 (2.8 billion sources, 23 new dormant black holes); verified via ESA-based coverage Phys.org, Space and Sky, Sci.News, New Space Economy",
+ "title": "Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars",
+ "title_options": [
+  "Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars",
+  "What Is Gaia DR4? The Biggest Star Map Ever Released",
+  "Gaia Just Found 23 Hidden Black Holes"
+ ],
+ "topic": "ESA Gaia Data Release 4 (Dec 2, 2026): 2.8 billion sources, 23 new dormant black holes, giant planet census",
+ "category": "space",
+ "publish": {
+  "description_hook": "On December 2, 2026, ESA released Gaia DR4: 2.8 billion stars and other objects, 23 new dormant black holes and a census of giant planets, free for anyone to download.",
+  "tags": [
+   "Gaia DR4",
+   "ESA",
+   "Milky Way",
+   "black holes",
+   "star map",
+   "space news"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "scale",
+ "style": "classic",
+ "grade": "space",
+ "outro_text": "THE MAP OF OUR GALAXY",
+ "thumbnail": {
+  "image": "img/s04/01.jpg",
+  "headline": "2.8 BILLION",
+  "highlight": "BILLION",
+  "badge": "GAIA",
+  "side": "left"
+ },
+ "sources": [
+  "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html",
+  "https://spaceandsky.com/gaia-dr4-two-billion-stars-23-dormant-black-holes/",
+  "https://www.sci.news/astronomy/gaias-data-release-4-15240.html",
+  "https://newspaceeconomy.ca/2026/12/02/esa-gaia-dr4-release-2-8-billion-sources/",
+  "https://www.cosmos.esa.int/web/gaia/news-2026"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The number",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Two point eight billion. That's how many stars and other objects the European Space Agency just handed to the entire world, for free. Stay to the end and you'll know what Gaia DR4 actually contains, why astronomers call it a time machine for the Milky Way, and what it found hiding in the dark.",
+   "queries": [
+    "Milky Way galaxy",
+    "Gaia spacecraft",
+    "star field"
+   ],
+   "vqueries": [
+    "milky way timelapse",
+    "star field",
+    "night sky stars"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The release",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December second, 2026, ESA published Gaia Data Release 4, known as DR4. It covers sixty-six months of observations by the Gaia space telescope, about one and a half trillion individual measurements. The archive is roughly four hundred terabytes. Anyone can download it. So what is Gaia, and why does a star catalog make headlines?",
+   "queries": [
+    "Gaia spacecraft",
+    "ESA headquarters",
+    "data center server"
+   ],
+   "vqueries": [
+    "server room",
+    "space telescope",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "What Gaia is",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Gaia launched in December 2013 and spent years parked about one million miles, or one point five million kilometers, from Earth. Its job was simple and brutally hard: measure where stars are, how they move and how bright they are, again and again. It stopped observing in 2025, but the data keeps coming. Think of it as a census taker for the galaxy, who visits every house many times.",
+   "queries": [
+    "Gaia spacecraft",
+    "Ariane 5 launch",
+    "Lagrange point"
+   ],
+   "vqueries": [
+    "rocket launch",
+    "space telescope",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The scale",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How big is two point eight billion? If you counted one object per second without sleeping, it would take nearly ninety years. The Milky Way holds hundreds of billions of stars, so Gaia is mapping a real fraction of our home galaxy, not a sample from a postcard. Nearly two billion of those objects come with full positions, motions and brightness. That's the catch behind the headline number. For comparison, the whole sky visible to the naked eye holds only a few thousand stars.",
+   "queries": [
+    "Milky Way galaxy",
+    "star cluster",
+    "galaxy map"
+   ],
+   "vqueries": [
+    "milky way",
+    "star field",
+    "galaxy"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "How it measures",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "How do you measure a star's distance? With a trick you can try right now. Hold up a finger and close one eye, then the other. Your finger seems to jump against the background. Astronomers call that parallax. Gaia does it from opposite sides of Earth's orbit, six months apart, and measures shifts far smaller than anything your eyes could notice. A star that's closer shifts more. A star that's farther shifts less.",
+   "queries": [
+    "parallax diagram",
+    "Earth orbit around Sun",
+    "Gaia spacecraft"
+   ],
+   "vqueries": [
+    "earth orbit",
+    "space telescope",
+    "star field"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Why precision matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does a star's motion matter? Because stars slowly move across the sky. Measure that motion precisely, and you can rewind it. Astronomers say the new measurements are about forty percent more precise overall, and motions across the sky are roughly three times better than the previous release. That's the difference between a blurry map and one you can navigate by.",
+   "queries": [
+    "star proper motion",
+    "telescope",
+    "Milky Way structure"
+   ],
+   "vqueries": [
+    "telescope",
+    "night sky",
+    "star trails"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The shaking stars",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Gaia also watched stars change. ESA says DR4 includes the most precise measurements yet of more than four hundred million variable stars, stars that brighten and dim. A separate team page counts about two hundred ninety million confirmed variables and one hundred twelve million candidates, so the exact figure depends on how you count. Why care? Pulsing stars are cosmic yardsticks that help measure distance.",
+   "queries": [
+    "variable star",
+    "Cepheid variable",
+    "star pulsation"
+   ],
+   "vqueries": [
+    "star pulsating",
+    "telescope observatory",
+    "night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Hidden black holes",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's the part that surprised many. DR4 reports twenty-three new dormant black holes, bringing Gaia's total to twenty-six. Dormant means they aren't feeding, so they glow nowhere. Astronomers found them only because the black hole tugs on a companion star, making the star wobble. Imagine spotting a dancer in a dark room only by how her partner is pulled around the floor.",
+   "queries": [
+    "black hole artist concept",
+    "Gaia BH3",
+    "binary star"
+   ],
+   "vqueries": [
+    "black hole",
+    "space",
+    "star orbit"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "Planets",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about planets? Gaia can spot a planet by the tiny wobble it causes in its star. ESA describes the release as the first comprehensive census of temperate giant planets, worlds heavier than Jupiter orbiting other stars. Reports differ on the numbers, from thousands of candidates to hundreds likely to be confirmed. So treat every big planet number as a candidate until follow-up telescopes agree.",
+   "queries": [
+    "exoplanet artist concept",
+    "Jupiter",
+    "star wobble"
+   ],
+   "vqueries": [
+    "jupiter",
+    "exoplanet",
+    "space telescope"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "Quick note",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like space explained clearly, subscribe. There's a new story every day.",
+   "queries": [
+    "Milky Way galaxy"
+   ],
+   "vqueries": [
+    "milky way timelapse"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "Time machine",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the time-machine part. Because Gaia knows where stars are and where they're heading, astronomers can run the clock backward and forward. They can find streams of stars torn from smaller galaxies that merged into ours. They can estimate how the Milky Way's disk is warped and how it's rotating. Is the galaxy still changing? Yes, and this catalog is the best evidence yet of how. That matters because our own Sun is one star among those billions, and its history is written in the same motions.",
+   "queries": [
+    "galactic stream",
+    "Milky Way disk",
+    "galaxy merger"
+   ],
+   "vqueries": [
+    "galaxy",
+    "milky way",
+    "star field"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "What it means for you",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean for an ordinary person? Not much on a Tuesday. But every telescope that ever points at a star uses Gaia as its map. Planet hunters, black hole hunters and future space missions all calibrate against it. It's like GPS for the sky. You never think about GPS, until the map under it is a lot better. And now it is.",
+   "queries": [
+    "telescope observatory",
+    "GPS satellite",
+    "Milky Way"
+   ],
+   "vqueries": [
+    "telescope",
+    "gps map",
+    "night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s13",
+   "chapter": "Surprise",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "And here's the twist most headlines skip. A catalog this big is not just for discoveries. It's also a quality-control tool. When thousands of independent teams use the same data, mistakes get caught faster. So a free release of this size is partly an invitation: please check our work. In science, that's how a map becomes trustworthy.",
+   "queries": [
+    "scientist laptop",
+    "data center",
+    "astronomy conference"
+   ],
+   "vqueries": [
+    "scientist computer",
+    "server room",
+    "laboratory"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s14",
+   "chapter": "Caveats",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "A fair caveat. Big releases come with big claims, and not all of them will survive. The black hole candidates, for example, include more than a hundred more that are not yet confirmed. Planet candidates need follow-up. The honest question isn't whether the catalog is impressive, it is. The question is how many of today's headline discoveries will still stand in five years.",
+   "queries": [
+    "scientist data",
+    "telescope",
+    "black hole"
+   ],
+   "vqueries": [
+    "scientist computer",
+    "laboratory",
+    "telescope"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s15",
+   "chapter": "What's next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What happens next? Astronomers will spend years mining DR4, and papers will arrive all through 2027. The next release, DR5, is not expected before the end of 2030. Two point eight billion objects is a big map, and the surveyor has already been switched off. If you want another space story, watch this one next.",
+   "queries": [
+    "Milky Way galaxy",
+    "Gaia spacecraft",
+    "star field"
+   ],
+   "vqueries": [
+    "milky way timelapse",
+    "star field",
+    "night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "ESA Just Gave Away 2.8 Billion Objects",
+   "text": "Two point eight billion stars and objects, free to download. On December second, ESA released Gaia DR4. It holds about one and a half trillion measurements and roughly four hundred terabytes. Anyone on Earth can use it. Two point eight billion stars and objects, free to download.",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "ESA released Gaia DR4 on Dec 2, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#gaia",
+    "#space",
+    "#esa"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "Gaia Found 23 Invisible Black Holes",
+   "text": "Twenty-three invisible black holes were just found without seeing any light. They're dormant, so they don't glow. Gaia caught them by watching their companion stars wobble. That brings its total to twenty-six. Twenty-three invisible black holes were just found without seeing any light.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Gaia DR4 adds 23 dormant black holes, total 26 (ESA, Dec 2, 2026).",
+   "hashtags": [
+    "#shorts",
+    "#blackhole",
+    "#space",
+    "#gaia"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Telescope That Is Already Switched Off",
+   "text": "This map was made by a telescope that's already switched off. Gaia stopped observing in 2025, yet its data is still reshaping astronomy. The next release isn't expected before the end of 2030. This map was made by a telescope that's already switched off.",
+   "source_segs": [
+    "s03",
+    "s15"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Gaia stopped observing in 2025; DR5 not before end of 2030.",
+   "hashtags": [
+    "#shorts",
+    "#gaia",
+    "#astronomy",
+    "#milkyway"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Gaia DR4 vysvětleno: 2,8 miliardy hvězd a objektů zdarma",
+   "hook": "2. prosince 2026 ESA zveřejnila Gaia DR4: 2,8 miliardy objektů, 23 nových skrytých černých děr a největší mapa Mléčné dráhy.",
+   "shorts": {
+    "sh1": "ESA zdarma zveřejnila 2,8 miliardy objektů",
+    "sh2": "Gaia našla 23 neviditelných černých děr",
+    "sh3": "Mapu vytvořil dalekohled, který už je vypnutý"
+   }
+  },
+  "sk": {
+   "title": "Gaia DR4 jednoducho: 2,8 miliardy hviezd a objektov zadarmo",
+   "hook": "2. decembra 2026 ESA zverejnila Gaia DR4: 2,8 miliardy objektov, 23 nových skrytých čiernych dier.",
+   "shorts": {
+    "sh1": "ESA zadarmo zverejnila 2,8 miliardy objektov",
+    "sh2": "Gaia našla 23 neviditeľných čiernych dier",
+    "sh3": "Mapu vytvoril ďalekohľad, ktorý je už vypnutý"
+   }
+  },
+  "pl": {
+   "title": "Gaia DR4 wyjaśnione: 2,8 mld gwiazd i obiektów za darmo",
+   "hook": "2 grudnia 2026 ESA opublikowała Gaia DR4: 2,8 mld obiektów i 23 nowe uśpione czarne dziury.",
+   "shorts": {
+    "sh1": "ESA udostępniła za darmo 2,8 mld obiektów",
+    "sh2": "Gaia znalazła 23 niewidzialne czarne dziury",
+    "sh3": "Mapę zrobił teleskop, który jest już wyłączony"
+   }
+  },
+  "de": {
+   "title": "Gaia DR4 erklärt: 2,8 Milliarden Sterne und Objekte gratis",
+   "hook": "Am 2. Dezember 2026 veröffentlichte die ESA Gaia DR4: 2,8 Milliarden Objekte und 23 neue ruhende Schwarze Löcher.",
+   "shorts": {
+    "sh1": "ESA verschenkt 2,8 Milliarden Objekte",
+    "sh2": "Gaia fand 23 unsichtbare Schwarze Löcher",
+    "sh3": "Diese Karte stammt von einem abgeschalteten Teleskop"
+   }
+  },
+  "fr": {
+   "title": "Gaia DR4 expliqué : 2,8 milliards d'étoiles et d'objets gratuits",
+   "hook": "Le 2 décembre 2026, l'ESA a publié Gaia DR4 : 2,8 milliards d'objets et 23 nouveaux trous noirs dormants.",
+   "shorts": {
+    "sh1": "L'ESA offre 2,8 milliards d'objets",
+    "sh2": "Gaia a trouvé 23 trous noirs invisibles",
+    "sh3": "Cette carte vient d'un télescope éteint"
+   }
+  },
+  "es": {
+   "title": "Gaia DR4 explicado: 2800 millones de estrellas y objetos gratis",
+   "hook": "El 2 de diciembre de 2026, la ESA publicó Gaia DR4: 2800 millones de objetos y 23 nuevos agujeros negros dormidos.",
+   "shorts": {
+    "sh1": "La ESA regala 2800 millones de objetos",
+    "sh2": "Gaia halló 23 agujeros negros invisibles",
+    "sh3": "Este mapa lo hizo un telescopio ya apagado"
+   }
+  },
+  "pt": {
+   "title": "Gaia DR4 explicado: 2,8 bilhões de estrelas e objetos grátis",
+   "hook": "Em 2 de dezembro de 2026, a ESA lançou o Gaia DR4: 2,8 bilhões de objetos e 23 novos buracos negros adormecidos.",
+   "shorts": {
+    "sh1": "ESA liberou 2,8 bilhões de objetos de graça",
+    "sh2": "Gaia achou 23 buracos negros invisíveis",
+    "sh3": "Este mapa vem de um telescópio já desligado"
+   }
+  },
+  "it": {
+   "title": "Gaia DR4 spiegato: 2,8 miliardi di stelle e oggetti gratis",
+   "hook": "Il 2 dicembre 2026 l'ESA ha pubblicato Gaia DR4: 2,8 miliardi di oggetti e 23 nuovi buchi neri dormienti.",
+   "shorts": {
+    "sh1": "L'ESA regala 2,8 miliardi di oggetti",
+    "sh2": "Gaia ha trovato 23 buchi neri invisibili",
+    "sh3": "Questa mappa viene da un telescopio spento"
+   }
+  },
+  "nl": {
+   "title": "Gaia DR4 uitgelegd: 2,8 miljard sterren en objecten gratis",
+   "hook": "Op 2 december 2026 publiceerde ESA Gaia DR4: 2,8 miljard objecten en 23 nieuwe slapende zwarte gaten.",
+   "shorts": {
+    "sh1": "ESA geeft 2,8 miljard objecten weg",
+    "sh2": "Gaia vond 23 onzichtbare zwarte gaten",
+    "sh3": "Deze kaart komt van een uitgeschakelde telescoop"
+   }
+  },
+  "sv": {
+   "title": "Gaia DR4 förklarat: 2,8 miljarder stjärnor och objekt gratis",
+   "hook": "Den 2 december 2026 släppte ESA Gaia DR4: 2,8 miljarder objekt och 23 nya vilande svarta hål.",
+   "shorts": {
+    "sh1": "ESA ger bort 2,8 miljarder objekt",
+    "sh2": "Gaia hittade 23 osynliga svarta hål",
+    "sh3": "Kartan gjordes av ett avstängt teleskop"
+   }
+  },
+  "tr": {
+   "title": "Gaia DR4 anlatıldı: 2,8 milyar yıldız ve nesne ücretsiz",
+   "hook": "2 Aralık 2026'da ESA, Gaia DR4'ü yayımladı: 2,8 milyar nesne ve 23 yeni uyuyan kara delik.",
+   "shorts": {
+    "sh1": "ESA 2,8 milyar nesneyi ücretsiz verdi",
+    "sh2": "Gaia 23 görünmez kara delik buldu",
+    "sh3": "Bu haritayı kapatılmış bir teleskop çıkardı"
+   }
+  },
+  "ru": {
+   "title": "Gaia DR4 просто: 2,8 млрд звёзд и объектов бесплатно",
+   "hook": "2 декабря 2026 года ESA выпустило Gaia DR4: 2,8 млрд объектов и 23 новые спящие чёрные дыры.",
+   "shorts": {
+    "sh1": "ESA раздала 2,8 млрд объектов бесплатно",
+    "sh2": "Gaia нашла 23 невидимые чёрные дыры",
+    "sh3": "Эту карту составил уже выключенный телескоп"
+   }
+  },
+  "uk": {
+   "title": "Gaia DR4 просто: 2,8 млрд зірок і об'єктів безкоштовно",
+   "hook": "2 грудня 2026 року ESA оприлюднила Gaia DR4: 2,8 млрд об'єктів і 23 нові сплячі чорні діри.",
+   "shorts": {
+    "sh1": "ESA роздала 2,8 млрд об'єктів безкоштовно",
+    "sh2": "Gaia знайшла 23 невидимі чорні діри",
+    "sh3": "Цю карту склав уже вимкнений телескоп"
+   }
+  },
+  "ar": {
+   "title": "شرح Gaia DR4: 2.8 مليار نجم وجرم مجانًا",
+   "hook": "في 2 ديسمبر 2026 نشرت وكالة الفضاء الأوروبية Gaia DR4: 2.8 مليار جرم و23 ثقبًا أسود خاملًا جديدًا.",
+   "shorts": {
+    "sh1": "ESA تمنح 2.8 مليار جرم مجانًا",
+    "sh2": "غايا وجدت 23 ثقبًا أسود غير مرئي",
+    "sh3": "هذه الخريطة صنعها تلسكوب مُطفأ"
+   }
+  },
+  "hi": {
+   "title": "Gaia DR4 समझिए: 2.8 अरब तारे और वस्तुएँ मुफ़्त",
+   "hook": "2 दिसंबर 2026 को ESA ने Gaia DR4 जारी किया: 2.8 अरब पिंड और 23 नए सुप्त ब्लैक होल।",
+   "shorts": {
+    "sh1": "ESA ने 2.8 अरब पिंड मुफ़्त दिए",
+    "sh2": "Gaia को मिले 23 अदृश्य ब्लैक होल",
+    "sh3": "यह नक्शा बंद हो चुके टेलीस्कोप ने बनाया"
+   }
+  },
+  "id": {
+   "title": "Gaia DR4 Dijelaskan: 2,8 Miliar Bintang dan Objek Gratis",
+   "hook": "Pada 2 Desember 2026, ESA merilis Gaia DR4: 2,8 miliar objek dan 23 lubang hitam tidur baru.",
+   "shorts": {
+    "sh1": "ESA bagikan 2,8 miliar objek gratis",
+    "sh2": "Gaia temukan 23 lubang hitam tak terlihat",
+    "sh3": "Peta ini dibuat teleskop yang sudah dimatikan"
+   }
+  },
+  "ja": {
+   "title": "Gaia DR4を解説:28億個の星と天体が無料公開",
+   "hook": "2026年12月2日、ESAはGaia DR4を公開。28億個の天体と、新たな休眠ブラックホール23個を含みます。",
+   "shorts": {
+    "sh1": "ESAが28億個の天体を無料公開",
+    "sh2": "ガイアが見えないブラックホール23個を発見",
+    "sh3": "この地図は停止済みの望遠鏡が作った"
+   }
+  },
+  "ko": {
+   "title": "Gaia DR4 해설: 28억 개 별과 천체 무료 공개",
+   "hook": "2026년 12월 2일 ESA가 Gaia DR4를 공개했습니다. 28억 개 천체와 새 휴면 블랙홀 23개가 담겼습니다.",
+   "shorts": {
+    "sh1": "ESA가 28억 개 천체를 무료 공개",
+    "sh2": "가이아가 보이지 않는 블랙홀 23개 발견",
+    "sh3": "이 지도는 이미 꺼진 망원경이 만들었다"
+   }
+  },
+  "vi": {
+   "title": "Gaia DR4 giải thích: 2,8 tỷ ngôi sao và thiên thể miễn phí",
+   "hook": "Ngày 2/12/2026, ESA công bố Gaia DR4: 2,8 tỷ thiên thể và 23 lỗ đen ngủ yên mới.",
+   "shorts": {
+    "sh1": "ESA tặng miễn phí 2,8 tỷ thiên thể",
+    "sh2": "Gaia tìm thấy 23 lỗ đen vô hình",
+    "sh3": "Bản đồ này do kính viễn vọng đã tắt tạo ra"
+   }
+  },
+  "th": {
+   "title": "อธิบาย Gaia DR4: ดาวและวัตถุ 2.8 พันล้านดวง ฟรี",
+   "hook": "วันที่ 2 ธันวาคม 2026 ESA เปิดตัว Gaia DR4 มีวัตถุ 2.8 พันล้านดวง และหลุมดำสงบใหม่ 23 แห่ง",
+   "shorts": {
+    "sh1": "ESA แจกข้อมูล 2.8 พันล้านวัตถุฟรี",
+    "sh2": "ไกอาพบหลุมดำล่องหน 23 แห่ง",
+    "sh3": "แผนที่นี้สร้างโดยกล้องที่ปิดไปแล้ว"
+   }
+  }
+ }
+}
