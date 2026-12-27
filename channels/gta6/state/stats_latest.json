@@ -1,11 +1,11 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "days": 28,
  "channel": {
-  "viewCount": "16448",
+  "viewCount": "17068",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "66"
+  "videoCount": "70"
  },
  "videos": [
   {
@@ -61,12 +61,7 @@
    "averageViewPercentage": 59.48,
    "subscribersGained": 0,
    "likes": 14,
-   "shares": 0,
-   "title": "No GTA 6 Patch Added New Content #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T15:00:37Z",
-   "duration": "PT27S",
-   "total_views": 1021
+   "shares": 0
   },
   {
    "video": "txO21k7A9-o",
@@ -181,7 +176,12 @@
    "averageViewPercentage": 66.48,
    "subscribersGained": 0,
    "likes": 7,
-   "shares": 0
+   "shares": 0,
+   "title": "Xbox Banned Players For an Achievement #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T16:00:12Z",
+   "duration": "PT26S",
+   "total_views": 622
   },
   {
    "video": "qAuLdfimgXw",
@@ -271,7 +271,7 @@
    "privacy": "public",
    "published": "2026-12-15T14:00:07Z",
    "duration": "PT20S",
-   "total_views": 306
+   "total_views": 312
   },
   {
    "video": "8JCv8PkfSUM",
@@ -320,7 +320,7 @@
   },
   {
    "video": "HA0V7J8-9KU",
-   "views": 235,
+   "views": 236,
    "estimatedMinutesWatched": 64,
    "averageViewDuration": 44,
    "averageViewPercentage": 179.47,
@@ -332,6 +332,21 @@
    "published": "2026-12-17T00:00:10Z",
    "duration": "PT25S",
    "total_views": 236
+  },
+  {
+   "video": "rGqQLSwWV00",
+   "views": 230,
+   "estimatedMinutesWatched": 17,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 40.37,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "A Gun You Pick Up Can't Be Upgraded #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T13:00:15Z",
+   "duration": "PT27S",
+   "total_views": 519
   },
   {
    "video": "DnGECJNvnpg",
@@ -356,7 +371,12 @@
    "averageViewPercentage": 174.54,
    "subscribersGained": 1,
    "likes": 1,
-   "shares": 0
+   "shares": 0,
+   "title": "GTA 6 Online: Fact vs Report #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:07Z",
+   "duration": "PT25S",
+   "total_views": 187
   },
   {
    "video": "CZ_jMFEX1Ys",
@@ -390,7 +410,7 @@
   },
   {
    "video": "jgEUqhN9Dok",
-   "views": 163,
+   "views": 166,
    "estimatedMinutesWatched": 25,
    "averageViewDuration": 19,
    "averageViewPercentage": 68.58,
@@ -420,10 +440,10 @@
   },
   {
    "video": "rubdlt9bxAc",
-   "views": 120,
+   "views": 121,
    "estimatedMinutesWatched": 27,
    "averageViewDuration": 20,
-   "averageViewPercentage": 79.62,
+   "averageViewPercentage": 78.83,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 0,
@@ -431,7 +451,22 @@
    "privacy": "public",
    "published": "2026-12-23T12:00:38Z",
    "duration": "PT26S",
-   "total_views": 121
+   "total_views": 123
+  },
+  {
+   "video": "o_wcZx75P9w",
+   "views": 97,
+   "estimatedMinutesWatched": 10,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 73.45,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "GTA 6 Never Truly Loses Your Guns #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T16:00:19Z",
+   "duration": "PT23S",
+   "total_views": 424
   },
   {
    "video": "Ka-AoZvZSIA",
@@ -450,10 +485,10 @@
   },
   {
    "video": "xo8K4FgrMk0",
-   "views": 54,
-   "estimatedMinutesWatched": 5,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 64.36,
+   "views": 64,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 62.45,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -461,14 +496,14 @@
    "privacy": "public",
    "published": "2026-12-23T19:00:24Z",
    "duration": "PT24S",
-   "total_views": 68
+   "total_views": 67
   },
   {
    "video": "2OXeiM2qoUg",
-   "views": 51,
+   "views": 53,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 11,
-   "averageViewPercentage": 52.32,
+   "averageViewPercentage": 54.31,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -525,7 +560,7 @@
   },
   {
    "video": "i8PBtsx1jaQ",
-   "views": 34,
+   "views": 36,
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 15,
    "averageViewPercentage": 63.22,
@@ -536,7 +571,7 @@
    "privacy": "public",
    "published": "2026-12-22T18:00:37Z",
    "duration": "PT25S",
-   "total_views": 36
+   "total_views": 37
   },
   {
    "video": "KoLiS3LQlU4",
@@ -567,6 +602,21 @@
    "published": "2026-12-13T20:00:38Z",
    "duration": "PT25S",
    "total_views": 26
+  },
+  {
+   "video": "2ePJYEmwx_g",
+   "views": 24,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 56.879999999999995,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Has 24 Ammu-Nation Stores #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T18:00:26Z",
+   "duration": "PT23S",
+   "total_views": 29
   },
   {
    "video": "wh6fUOGUdmk",
@@ -600,10 +650,10 @@
   },
   {
    "video": "JFHf8uUq1ig",
-   "views": 13,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 68.22,
+   "views": 17,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 56.56,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -611,7 +661,22 @@
    "privacy": "public",
    "published": "2026-12-23T14:00:17Z",
    "duration": "PT23S",
-   "total_views": 17
+   "total_views": 18
+  },
+  {
+   "video": "DyY-jOI_7Eg",
+   "views": 15,
+   "estimatedMinutesWatched": 13,
+   "averageViewDuration": 112,
+   "averageViewPercentage": 26.25,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Fitness Explained: Strength, Cardio and Focus",
+   "privacy": "public",
+   "published": "2026-12-23T17:00:37Z",
+   "duration": "PT7M8S",
+   "total_views": 14
   },
   {
    "video": "K1s7NJhE5AU",
@@ -704,19 +769,19 @@
    "total_views": 10
   },
   {
-   "video": "DyY-jOI_7Eg",
-   "views": 8,
-   "estimatedMinutesWatched": 13,
-   "averageViewDuration": 112,
-   "averageViewPercentage": 26.25,
+   "video": "b7cONs0QKdc",
+   "views": 10,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 72,
+   "averageViewPercentage": 18.33,
    "subscribersGained": 0,
-   "likes": 0,
+   "likes": 1,
    "shares": 0,
-   "title": "GTA 6 Fitness Explained: Strength, Cardio and Focus",
+   "title": "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
    "privacy": "public",
-   "published": "2026-12-23T17:00:37Z",
-   "duration": "PT7M8S",
-   "total_views": 14
+   "published": "2026-12-24T15:00:29Z",
+   "duration": "PT6M34S",
+   "total_views": 31
   },
   {
    "video": "oSvIwGoGn7c",
@@ -765,10 +830,10 @@
   },
   {
    "video": "rN3l1ki35Yk",
-   "views": 5,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 92,
-   "averageViewPercentage": 17.66,
+   "views": 6,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 121,
+   "averageViewPercentage": 23.23,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -776,7 +841,7 @@
    "privacy": "public",
    "published": "2026-12-20T15:00:14Z",
    "duration": "PT8M44S",
-   "total_views": 6
+   "total_views": 7
   },
   {
    "video": "MJu3RVqQxJk",
@@ -884,12 +949,76 @@
    "total_views": 0
   },
   {
+   "video": "v4_tAZL-O-E",
+   "title": "Every GTA 6 Mission Takes This Long #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T18:00:27Z",
+   "duration": "PT22S",
+   "total_views": 9
+  },
+  {
+   "video": "tW7C1FZ2qK0",
+   "title": "How Long Is GTA 6? Story Length and 100% Time Explained",
+   "privacy": "public",
+   "published": "2026-12-26T16:00:34Z",
+   "duration": "PT6M34S",
+   "total_views": 0
+  },
+  {
+   "video": "AYq_uDA0wXQ",
+   "title": "Is GTA 6 Eighty Hours Long? #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T15:00:13Z",
+   "duration": "PT23S",
+   "total_views": 15
+  },
+  {
+   "video": "TgNdIzEPUJU",
+   "title": "GTA 6's Story Length, in Nights #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T13:00:26Z",
+   "duration": "PT22S",
+   "total_views": 12
+  },
+  {
+   "video": "A5bL7m6kSi4",
+   "title": "GTA 6's Secret Radio Station #shorts",
+   "privacy": "private",
+   "published": "2026-12-26T10:59:06Z",
+   "duration": "PT20S",
+   "total_views": 0
+  },
+  {
+   "video": "od0ouZ5-qec",
+   "title": "GTA 6 Has 249 Songs. Or 700? #shorts",
+   "privacy": "private",
+   "published": "2026-12-26T10:59:03Z",
+   "duration": "PT20S",
+   "total_views": 0
+  },
+  {
+   "video": "doCvb0fGgGw",
+   "title": "GTA 6 Radio: 20, 22 or 24 Stations? #shorts",
+   "privacy": "private",
+   "published": "2026-12-26T10:59:01Z",
+   "duration": "PT22S",
+   "total_views": 0
+  },
+  {
+   "video": "e9uDlhfHc8I",
+   "title": "GTA 6 Radio Stations: How Many Are There and Who Hosts Them?",
+   "privacy": "private",
+   "published": "2026-12-26T10:58:39Z",
+   "duration": "PT6M50S",
+   "total_views": 0
+  },
+  {
    "video": "LUNRWjh_pJ8",
    "title": "How to Make Money in GTA 6 Without Glitches: 4 Methods Compared",
    "privacy": "public",
    "published": "2026-12-25T18:00:13Z",
    "duration": "PT6M39S",
-   "total_views": 5
+   "total_views": 7
   },
   {
    "video": "LgLz5xHVIwI",
@@ -897,7 +1026,7 @@
    "privacy": "public",
    "published": "2026-12-25T17:00:38Z",
    "duration": "PT21S",
-   "total_views": 14
+   "total_views": 17
   },
   {
    "video": "n2QR6yACelc",
@@ -905,7 +1034,7 @@
    "privacy": "public",
    "published": "2026-12-25T15:00:37Z",
    "duration": "PT23S",
-   "total_views": 24
+   "total_views": 52
   },
   {
    "video": "ykwDsvCv8xk",
@@ -913,71 +1042,7 @@
    "privacy": "public",
    "published": "2026-12-25T12:00:21Z",
    "duration": "PT25S",
-   "total_views": 34
-  },
-  {
-   "video": "v4_tAZL-O-E",
-   "title": "Every GTA 6 Mission Takes This Long #shorts",
-   "privacy": "private",
-   "published": "2026-12-25T11:09:55Z",
-   "duration": "PT22S",
-   "total_views": 0
-  },
-  {
-   "video": "AYq_uDA0wXQ",
-   "title": "Is GTA 6 Eighty Hours Long? #shorts",
-   "privacy": "private",
-   "published": "2026-12-25T11:09:53Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "TgNdIzEPUJU",
-   "title": "GTA 6's Story Length, in Nights #shorts",
-   "privacy": "private",
-   "published": "2026-12-25T11:09:51Z",
-   "duration": "PT22S",
-   "total_views": 0
-  },
-  {
-   "video": "tW7C1FZ2qK0",
-   "title": "How Long Is GTA 6? Story Length and 100% Time Explained",
-   "privacy": "private",
-   "published": "2026-12-25T11:09:43Z",
-   "duration": "PT6M34S",
-   "total_views": 0
-  },
-  {
-   "video": "2ePJYEmwx_g",
-   "title": "GTA 6 Has 24 Ammu-Nation Stores #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T18:00:26Z",
-   "duration": "PT23S",
-   "total_views": 29
-  },
-  {
-   "video": "o_wcZx75P9w",
-   "title": "GTA 6 Never Truly Loses Your Guns #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T16:00:19Z",
-   "duration": "PT23S",
-   "total_views": 209
-  },
-  {
-   "video": "b7cONs0QKdc",
-   "title": "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
-   "privacy": "public",
-   "published": "2026-12-24T15:00:29Z",
-   "duration": "PT6M34S",
-   "total_views": 22
-  },
-  {
-   "video": "rGqQLSwWV00",
-   "title": "A Gun You Pick Up Can't Be Upgraded #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T13:00:15Z",
-   "duration": "PT27S",
-   "total_views": 322
+   "total_views": 61
   },
   {
    "video": "S-p5GDBg1pU",

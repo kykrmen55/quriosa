@@ -1,18 +1,10 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **so 26. 12. 17:00** – How Long Is GTA 6? Story Length and 100% Time Explained
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **ne 27. 12. 18:00** – GTA 6 Radio Stations: How Many Are There and Who Hosts Them?
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| so 19. 12. 13:00 | Short | There Is No MPH in GTA 6 | https://youtu.be/Ka-AoZvZSIA |
-| so 19. 12. 15:00 | Short | The Fastest Car Has Two Versions | https://youtu.be/8JCv8PkfSUM |
-| so 19. 12. 18:00 | Video | GTA 6 Fastest Cars: Why Every Ranking Disagrees | https://youtu.be/hxkdnWshm9E |
-| so 19. 12. 20:00 | Short | Fastest Bike? It Depends | https://youtu.be/CZ_jMFEX1Ys |
-| so 19. 12. 22:00 | Short | Dark Blue Buildings Open in GTA 6 | https://youtu.be/DnGECJNvnpg |
-| ne 20. 12. 00:00 | Video | 9 GTA 6 Hidden Mechanics: Myth or Fact? | https://youtu.be/d7u41ltzu50 |
-| ne 20. 12. 02:00 | Short | One GTA 6 Door Calls the Police | https://youtu.be/1PCD-Z7pkPE |
-| ne 20. 12. 04:00 | Short | Never Pay to Flip Your GTA 6 Car | https://youtu.be/Y1IVKx3ATFo |
 | ne 20. 12. 14:00 | Short | GTA 6 Has A Hidden Easy Mode | https://youtu.be/_7fsbDbf5DA |
 | ne 20. 12. 16:00 | Video | GTA 6 Has No Easy Mode… Except These 2 Settings | https://youtu.be/rN3l1ki35Yk |
 | po 21. 12. 13:00 | Short | Hold This Button During A GTA 6 Robbery | https://youtu.be/8rJRMqOmLiU |
@@ -43,3 +35,7 @@ Připravených scénářů ve frontě: **3**
 | ne 27. 12. 15:00 | Short | GTA 6 Has 249 Songs. Or 700? | https://youtu.be/od0ouZ5-qec |
 | ne 27. 12. 18:00 | Video | GTA 6 Radio Stations: How Many Are There and Who Hosts Them? | https://youtu.be/e9uDlhfHc8I |
 | ne 27. 12. 20:00 | Short | GTA 6's Secret Radio Station | https://youtu.be/A5bL7m6kSi4 |
+| po 28. 12. 14:00 | Short | GTA 6 Fishing: You Can't Keep the Fish | https://youtu.be/k8pXoD5oBks |
+| po 28. 12. 16:00 | Video | GTA 6 Side Activities: 6 Things to Do Besides Missions (Spoiler-Light) | https://youtu.be/JVgfJsl3Xuw |
+| po 28. 12. 17:00 | Short | How Many GTA 6 Activities? 10, 20 or 33? | https://youtu.be/zIetMYyHeIE |
+| po 28. 12. 19:00 | Short | These GTA 6 Activities Boost Your Focus | https://youtu.be/1pJJGml6Zkg |
