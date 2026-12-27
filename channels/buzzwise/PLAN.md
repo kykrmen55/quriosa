@@ -1,18 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **so 26. 12. 17:00** – Curiosity Is Now the Longest-Lasting Rover on Mars
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **ne 27. 12. 18:00** – ISS Cooling Failure: Why the Christmas Eve Spacewalk Stalled
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| so 19. 12. 13:00 | Short | Stone Tools Just Got 20,000 Years Older | https://youtu.be/AiGKCr2XjVk |
-| so 19. 12. 15:00 | Short | How Do You Date a Rock? | https://youtu.be/4NhOXHyB8_Y |
-| so 19. 12. 18:00 | Video | Ice Age Tools in China Are Older Than Anyone Thought | https://youtu.be/hBFVXUGYOUE |
-| so 19. 12. 20:00 | Short | Did an Ice Age Spark Invention? | https://youtu.be/snQY3oFqn4A |
-| so 19. 12. 22:00 | Short | This Jet Has No Front Window | https://youtu.be/LiGeHMVI9ds |
-| ne 20. 12. 00:00 | Video | NASA's Quiet Supersonic Jet Just Flew Fifty Times | https://youtu.be/7Jg-q4GGXxM |
-| ne 20. 12. 02:00 | Short | The Engine Is on Top of This Jet | https://youtu.be/3Cn0es6ph-U |
-| ne 20. 12. 04:00 | Short | Fifteen Miles a Minute, Almost Silent | https://youtu.be/DQPUHX6QUyo |
 | ne 20. 12. 14:00 | Short | A Brand-New US Mammal Just Appeared | https://youtu.be/RGF9herRLqE |
 | ne 20. 12. 16:00 | Video | New Mammal Found in the US: The Miipuvuchi Shrew Explained | https://youtu.be/Xs3EcOF56xg |
 | ne 20. 12. 17:00 | Short | Only Nine Of These Shrews Found | https://youtu.be/N8NM44ZMCDc |
@@ -41,3 +33,7 @@ Připravených scénářů ve frontě: **2**
 | so 26. 12. 16:00 | Short | A Mars Rover Has Drilled 49 Holes | https://youtu.be/frOiI2nR2J8 |
 | so 26. 12. 17:00 | Video | Curiosity Is Now the Longest-Lasting Rover on Mars | https://youtu.be/7iVmlQJsUCk |
 | so 26. 12. 19:00 | Short | Perseverance Out-Drove Opportunity Fast | https://youtu.be/tvxno6iJKBw |
+| ne 27. 12. 13:00 | Short | A Stuck Clamp Stopped a Six-Hour Spacewalk | https://youtu.be/zxnt_X7X53c |
+| ne 27. 12. 15:00 | Short | The Space Station Lost One Cooling Loop | https://youtu.be/5j2cexI12DI |
+| ne 27. 12. 18:00 | Video | ISS Cooling Failure: Why the Christmas Eve Spacewalk Stalled | https://youtu.be/-NvX25FOGBs |
+| ne 27. 12. 20:00 | Short | A Spacewalk That Lasted Four Orbits | https://youtu.be/ns7ci9HOq3s |

@@ -1,11 +1,11 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "days": 28,
  "channel": {
-  "viewCount": "33709",
+  "viewCount": "34464",
   "subscriberCount": "33",
   "hiddenSubscriberCount": false,
-  "videoCount": "91"
+  "videoCount": "95"
  },
  "videos": [
   {
@@ -54,6 +54,21 @@
    "total_views": 1047
   },
   {
+   "video": "Ct9YnY3rzH8",
+   "views": 1042,
+   "estimatedMinutesWatched": 162,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 78.94,
+   "subscribersGained": 0,
+   "likes": 18,
+   "shares": 0,
+   "title": "SpaceX Caught Both Halves of Starship #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T13:00:25Z",
+   "duration": "PT26S",
+   "total_views": 1049
+  },
+  {
    "video": "oBDJEhJ2R-8",
    "views": 1028,
    "estimatedMinutesWatched": 166,
@@ -70,10 +85,10 @@
   },
   {
    "video": "14TsVV4CbZE",
-   "views": 1009,
+   "views": 1010,
    "estimatedMinutesWatched": 125,
    "averageViewDuration": 13,
-   "averageViewPercentage": 52.64,
+   "averageViewPercentage": 52.54,
    "subscribersGained": 1,
    "likes": 17,
    "shares": 0,
@@ -85,7 +100,7 @@
   },
   {
    "video": "XisZDBB7GlI",
-   "views": 1008,
+   "views": 1010,
    "estimatedMinutesWatched": 131,
    "averageViewDuration": 14,
    "averageViewPercentage": 60.75000000000001,
@@ -130,10 +145,10 @@
   },
   {
    "video": "aJnRmj1me3k",
-   "views": 1003,
-   "estimatedMinutesWatched": 82,
+   "views": 1005,
+   "estimatedMinutesWatched": 83,
    "averageViewDuration": 10,
-   "averageViewPercentage": 49.6,
+   "averageViewPercentage": 49.94,
    "subscribersGained": 1,
    "likes": 9,
    "shares": 0,
@@ -189,11 +204,26 @@
    "total_views": 999
   },
   {
+   "video": "7OnR53EWaiQ",
+   "views": 988,
+   "estimatedMinutesWatched": 114,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 58.75,
+   "subscribersGained": 1,
+   "likes": 13,
+   "shares": 0,
+   "title": "The Sun Stands Still Today, Almost #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T18:00:05Z",
+   "duration": "PT27S",
+   "total_views": 989
+  },
+  {
    "video": "N8NM44ZMCDc",
-   "views": 989,
+   "views": 987,
    "estimatedMinutesWatched": 457,
    "averageViewDuration": 45,
-   "averageViewPercentage": 217.08000000000004,
+   "averageViewPercentage": 217.63,
    "subscribersGained": 0,
    "likes": 4,
    "shares": 0,
@@ -264,19 +294,34 @@
    "total_views": 953
   },
   {
-   "video": "7OnR53EWaiQ",
-   "views": 939,
-   "estimatedMinutesWatched": 105,
+   "video": "f5Hg3yqi-ZU",
+   "views": 899,
+   "estimatedMinutesWatched": 120,
    "averageViewDuration": 15,
-   "averageViewPercentage": 58.660000000000004,
-   "subscribersGained": 1,
-   "likes": 11,
+   "averageViewPercentage": 60.81999999999999,
+   "subscribersGained": 2,
+   "likes": 4,
    "shares": 0,
-   "title": "The Sun Stands Still Today, Almost #shorts",
+   "title": "Eleven Years to the Day #shorts",
    "privacy": "public",
-   "published": "2026-12-22T18:00:05Z",
-   "duration": "PT27S",
-   "total_views": 988
+   "published": "2026-12-24T18:00:33Z",
+   "duration": "PT26S",
+   "total_views": 998
+  },
+  {
+   "video": "JnSCJxTiknI",
+   "views": 890,
+   "estimatedMinutesWatched": 94,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 76.74,
+   "subscribersGained": 1,
+   "likes": 4,
+   "shares": 0,
+   "title": "This Spaceship Flew 22 Hours Then Got Caught #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T16:00:13Z",
+   "duration": "PT25S",
+   "total_views": 1002
   },
   {
    "video": "AiGKCr2XjVk",
@@ -325,10 +370,10 @@
   },
   {
    "video": "2gYZZQGnjeU",
-   "views": 802,
-   "estimatedMinutesWatched": 77,
+   "views": 817,
+   "estimatedMinutesWatched": 78,
    "averageViewDuration": 16,
-   "averageViewPercentage": 69.28,
+   "averageViewPercentage": 69.37,
    "subscribersGained": 0,
    "likes": 11,
    "shares": 0,
@@ -340,10 +385,10 @@
   },
   {
    "video": "7s8M8RDnfxk",
-   "views": 797,
-   "estimatedMinutesWatched": 69,
+   "views": 800,
+   "estimatedMinutesWatched": 70,
    "averageViewDuration": 12,
-   "averageViewPercentage": 47.28,
+   "averageViewPercentage": 47.69,
    "subscribersGained": 0,
    "likes": 11,
    "shares": 0,
@@ -351,11 +396,11 @@
    "privacy": "public",
    "published": "2026-12-23T14:00:08Z",
    "duration": "PT27S",
-   "total_views": 799
+   "total_views": 798
   },
   {
    "video": "hMc4U4WryyM",
-   "views": 796,
+   "views": 794,
    "estimatedMinutesWatched": 48,
    "averageViewDuration": 12,
    "averageViewPercentage": 46.66,
@@ -399,6 +444,21 @@
    "total_views": 732
   },
   {
+   "video": "Z0k4QebY7vw",
+   "views": 683,
+   "estimatedMinutesWatched": 48,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 47.52,
+   "subscribersGained": 1,
+   "likes": 8,
+   "shares": 0,
+   "title": "The Meteor Shower Hiding in the Little Dipper #shorts",
+   "privacy": "public",
+   "published": "2026-12-23T19:00:09Z",
+   "duration": "PT26S",
+   "total_views": 745
+  },
+  {
    "video": "M0D0K0DNgEI",
    "views": 481,
    "estimatedMinutesWatched": 64,
@@ -427,21 +487,6 @@
    "published": "2026-12-19T19:00:21Z",
    "duration": "PT27S",
    "total_views": 470
-  },
-  {
-   "video": "Z0k4QebY7vw",
-   "views": 448,
-   "estimatedMinutesWatched": 27,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 45.41,
-   "subscribersGained": 1,
-   "likes": 4,
-   "shares": 0,
-   "title": "The Meteor Shower Hiding in the Little Dipper #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T19:00:09Z",
-   "duration": "PT26S",
-   "total_views": 744
   },
   {
    "video": "H9m2XaxJU4M",
@@ -534,6 +579,21 @@
    "total_views": 202
   },
   {
+   "video": "Xs3EcOF56xg",
+   "views": 180,
+   "estimatedMinutesWatched": 101,
+   "averageViewDuration": 95,
+   "averageViewPercentage": 23.98,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
+   "privacy": "public",
+   "published": "2026-12-20T15:00:01Z",
+   "duration": "PT6M38S",
+   "total_views": 201
+  },
+  {
    "video": "ryCSomXu5L0",
    "views": 176,
    "estimatedMinutesWatched": 53,
@@ -579,21 +639,6 @@
    "total_views": 161
   },
   {
-   "video": "Xs3EcOF56xg",
-   "views": 153,
-   "estimatedMinutesWatched": 84,
-   "averageViewDuration": 88,
-   "averageViewPercentage": 22.31,
-   "subscribersGained": 0,
-   "likes": 4,
-   "shares": 0,
-   "title": "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
-   "privacy": "public",
-   "published": "2026-12-20T15:00:01Z",
-   "duration": "PT6M38S",
-   "total_views": 190
-  },
-  {
    "video": "Y6ktMOp3hO8",
    "views": 124,
    "estimatedMinutesWatched": 6,
@@ -636,7 +681,22 @@
    "privacy": "public",
    "published": "2026-12-19T23:00:24Z",
    "duration": "PT8M45S",
-   "total_views": 68
+   "total_views": 70
+  },
+  {
+   "video": "f5tVjCxpgp8",
+   "views": 57,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 29.270000000000003,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Shortest Day Isn't the Earliest Sunset #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T13:00:12Z",
+   "duration": "PT28S",
+   "total_views": 56
   },
   {
    "video": "WMkNP-5hUQg",
@@ -652,21 +712,6 @@
    "published": "2026-12-12T21:00:23Z",
    "duration": "PT8M41S",
    "total_views": 56
-  },
-  {
-   "video": "f5tVjCxpgp8",
-   "views": 56,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 29.270000000000003,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Shortest Day Isn't the Earliest Sunset #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T13:00:12Z",
-   "duration": "PT28S",
-   "total_views": 57
   },
   {
    "video": "m2ciyrkIkks",
@@ -696,7 +741,7 @@
    "privacy": "public",
    "published": "2026-12-13T18:00:18Z",
    "duration": "PT9M5S",
-   "total_views": 49
+   "total_views": 50
   },
   {
    "video": "jVoFy0MFOOs",
@@ -775,7 +820,7 @@
   },
   {
    "video": "7PR1pABCFbM",
-   "views": 12,
+   "views": 14,
    "estimatedMinutesWatched": 8,
    "averageViewDuration": 47,
    "averageViewPercentage": 8.78,
@@ -802,6 +847,21 @@
    "published": "2026-12-14T16:00:28Z",
    "duration": "PT9M22S",
    "total_views": 11
+  },
+  {
+   "video": "zevX-t2D7Gc",
+   "views": 11,
+   "estimatedMinutesWatched": 20,
+   "averageViewDuration": 132,
+   "averageViewPercentage": 34.12,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Starship Flight 16: SpaceX Caught the Ship and Booster",
+   "privacy": "public",
+   "published": "2026-12-24T15:00:31Z",
+   "duration": "PT6M27S",
+   "total_views": 12
   },
   {
    "video": "tthahko_1ns",
@@ -834,19 +894,19 @@
    "total_views": 9
   },
   {
-   "video": "v2aUvZKjEwY",
-   "views": 9,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 1.76,
+   "video": "ORrblBt7h1A",
+   "views": 8,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 65,
+   "averageViewPercentage": 17.99,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "How 600 Balloons Lifted a House Into the Sky",
+   "title": "Ursid Meteor Shower 2026: Can You See It Under a Full Moon?",
    "privacy": "public",
-   "published": "2026-12-15T23:00:30Z",
-   "duration": "PT8M44S",
-   "total_views": 8
+   "published": "2026-12-23T17:00:34Z",
+   "duration": "PT6M2S",
+   "total_views": 9
   },
   {
    "video": "PoRJVX4EYMk",
@@ -891,6 +951,21 @@
    "privacy": "public",
    "published": "2026-12-19T17:00:17Z",
    "duration": "PT9M5S",
+   "total_views": 8
+  },
+  {
+   "video": "v2aUvZKjEwY",
+   "views": 8,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 2.6,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How 600 Balloons Lifted a House Into the Sky",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:30Z",
+   "duration": "PT8M44S",
    "total_views": 8
   },
   {
@@ -939,6 +1014,36 @@
    "total_views": 5
   },
   {
+   "video": "7jFAgkRM5L8",
+   "views": 4,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 4.94,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Google's AI Can Now Split Any Image Into Layers",
+   "privacy": "public",
+   "published": "2026-12-16T15:00:21Z",
+   "duration": "PT9M37S",
+   "total_views": 5
+  },
+  {
+   "video": "_E1u0caxkHw",
+   "views": 4,
+   "estimatedMinutesWatched": 16,
+   "averageViewDuration": 254,
+   "averageViewPercentage": 48.25,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Why You Won't See 150 Meteors an Hour (Geminids)",
+   "privacy": "public",
+   "published": "2026-12-15T17:00:17Z",
+   "duration": "PT8M47S",
+   "total_views": 4
+  },
+  {
    "video": "3ViCzBGnVgY",
    "views": 3,
    "estimatedMinutesWatched": 11,
@@ -961,27 +1066,7 @@
    "averageViewPercentage": 79.66,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0,
-   "title": "A Proof Nobody Can Read #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T15:00:49Z",
-   "duration": "PT28S",
-   "total_views": 3
-  },
-  {
-   "video": "ORrblBt7h1A",
-   "views": 3,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 99,
-   "averageViewPercentage": 27.55,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Ursid Meteor Shower 2026: Can You See It Under a Full Moon?",
-   "privacy": "public",
-   "published": "2026-12-23T17:00:34Z",
-   "duration": "PT6M2S",
-   "total_views": 9
+   "shares": 0
   },
   {
    "video": "rY-BVYSkw14",
@@ -999,21 +1084,6 @@
    "total_views": 4
   },
   {
-   "video": "7jFAgkRM5L8",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 1.63,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Google's AI Can Now Split Any Image Into Layers",
-   "privacy": "public",
-   "published": "2026-12-16T15:00:21Z",
-   "duration": "PT9M37S",
-   "total_views": 5
-  },
-  {
    "video": "C6jPb9Z_8vw",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1021,7 +1091,12 @@
    "averageViewPercentage": 0,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0
+   "shares": 0,
+   "title": "AI Images Now Carry A Hidden Label #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T18:00:37Z",
+   "duration": "PT27S",
+   "total_views": 2
   },
   {
    "video": "Gjkmi7O2wX0",
@@ -1136,7 +1211,12 @@
    "averageViewPercentage": 74.42,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0
+   "shares": 0,
+   "title": "Eight K Costs Ten Times, Gives Thirty-Two #shorts",
+   "privacy": "public",
+   "published": "2026-12-16T16:00:09Z",
+   "duration": "PT26S",
+   "total_views": 1
   },
   {
    "video": "CCGLK35m7OM",
@@ -1184,6 +1264,38 @@
    "total_views": 0
   },
   {
+   "video": "tvxno6iJKBw",
+   "title": "Perseverance Out-Drove Opportunity Fast #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T18:00:31Z",
+   "duration": "PT27S",
+   "total_views": 101
+  },
+  {
+   "video": "7iVmlQJsUCk",
+   "title": "Curiosity Is Now the Longest-Lasting Rover on Mars",
+   "privacy": "public",
+   "published": "2026-12-26T16:00:17Z",
+   "duration": "PT6M53S",
+   "total_views": 1
+  },
+  {
+   "video": "frOiI2nR2J8",
+   "title": "A Mars Rover Has Drilled 49 Holes #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T15:00:25Z",
+   "duration": "PT25S",
+   "total_views": 78
+  },
+  {
+   "video": "cDYuIKpIbg0",
+   "title": "Curiosity Beat Opportunity by One Day #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T13:00:15Z",
+   "duration": "PT28S",
+   "total_views": 161
+  },
+  {
    "video": "X7Nx8ORjxq4",
    "title": "Voyager 1 Is Talking Again: What Went Wrong and What's Next",
    "privacy": "public",
@@ -1197,7 +1309,7 @@
    "privacy": "public",
    "published": "2026-12-25T17:00:02Z",
    "duration": "PT25S",
-   "total_views": 187
+   "total_views": 184
   },
   {
    "video": "zFlUt9RiFEM",
@@ -1205,7 +1317,7 @@
    "privacy": "public",
    "published": "2026-12-25T15:00:10Z",
    "duration": "PT26S",
-   "total_views": 110
+   "total_views": 203
   },
   {
    "video": "WJZpuobiFvg",
@@ -1213,39 +1325,7 @@
    "privacy": "public",
    "published": "2026-12-25T12:00:27Z",
    "duration": "PT27S",
-   "total_views": 886
-  },
-  {
-   "video": "f5Hg3yqi-ZU",
-   "title": "Eleven Years to the Day #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T18:00:33Z",
-   "duration": "PT26S",
-   "total_views": 998
-  },
-  {
-   "video": "JnSCJxTiknI",
-   "title": "This Spaceship Flew 22 Hours Then Got Caught #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T16:00:13Z",
-   "duration": "PT25S",
-   "total_views": 1002
-  },
-  {
-   "video": "zevX-t2D7Gc",
-   "title": "Starship Flight 16: SpaceX Caught the Ship and Booster",
-   "privacy": "public",
-   "published": "2026-12-24T15:00:31Z",
-   "duration": "PT6M27S",
-   "total_views": 12
-  },
-  {
-   "video": "Ct9YnY3rzH8",
-   "title": "SpaceX Caught Both Halves of Starship #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T13:00:25Z",
-   "duration": "PT26S",
-   "total_views": 1048
+   "total_views": 895
   },
   {
    "video": "Hjepxk-cfwI",
@@ -1270,14 +1350,6 @@
    "published": "2026-12-17T00:00:04Z",
    "duration": "PT25S",
    "total_views": 0
-  },
-  {
-   "video": "_E1u0caxkHw",
-   "title": "Why You Won't See 150 Meteors an Hour (Geminids)",
-   "privacy": "public",
-   "published": "2026-12-15T17:00:17Z",
-   "duration": "PT8M47S",
-   "total_views": 4
   }
  ]
 }
