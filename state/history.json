@@ -442,5 +442,20 @@
    "sh3": "D1LWXCjG6W8"
   },
   "why": "Topical: ESA/JAXA BepiColombo orbiters separated at Mercury on 2026-12-09 (news this month). Space is our proven subject; news-explainer format, search-style title."
+ },
+ {
+  "episode": "039-artemis-ii-distance-record",
+  "date": "2026-12-27",
+  "topic": "Artemis II (April 2026) vs Apollo 13: distance record margin, flyby geometry, scoreboard, tests, reentry, laps around Earth",
+  "category": "space",
+  "format": "versus",
+  "title": "How Far Did Artemis II Go? It Beat Apollo 13's Record",
+  "video_ids": {
+   "main": "Vu9JeGWn0jY",
+   "sh1": "PG7GaF903Mw",
+   "sh2": "gWgIaHmWQ2I",
+   "sh3": "QE8Pptcu0C0"
+  },
+  "why": "Topical: NASA's 2026 year-end recaps name Artemis II (first crewed Moon flyby since Apollo) as the year's top milestone; strong 'record' hook. Versus format (Apollo 13 vs Artemis II) with own maths, box style."
  }
 ]

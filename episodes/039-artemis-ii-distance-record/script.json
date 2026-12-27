@@ -1,6 +1,6 @@
 {
  "id": "039-artemis-ii-distance-record",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical: NASA's 2026 year-end recaps name Artemis II (first crewed Moon flyby since Apollo) as the year's top milestone; strong 'record' hook. Versus format (Apollo 13 vs Artemis II) with own maths, box style.",
  "title": "How Far Did Artemis II Go? It Beat Apollo 13's Record",
@@ -41,14 +41,14 @@
  "outro_text": "BY DESIGN, NOT BY ACCIDENT",
  "next_videos": [
   {
-   "thumb": "../033-apollo-8-moon-orbit/thumbnail.png",
-   "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
-   "video_id": "AA9jF7kF5YM"
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
   },
   {
-   "thumb": "../035-webb-launch-five-years/thumbnail.png",
-   "title": "What Almost Went Wrong With the James Webb Telescope Launch?",
-   "video_id": "xZi2lMFJReM"
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
   }
  ],
  "thumbnail": {
@@ -88,7 +88,11 @@
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    4,
+    6
+   ]
   },
   {
    "id": "s02",
@@ -106,14 +110,22 @@
     "nasa archive",
     "moon"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    7
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Echoes_of_Time_v2.mp3"
+   "music": "Echoes_of_Time_v2.mp3",
+   "bad_v": [
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "s03",
@@ -138,7 +150,15 @@
      "end"
     ]
    ],
-   "music": "Dreams_Become_Real.mp3"
+   "music": "Dreams_Become_Real.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -156,7 +176,14 @@
     "earth from space",
     "moon"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8
+   ],
    "sfx": [
     [
      "whoosh",
@@ -188,7 +215,10 @@
      "end"
     ]
    ],
-   "music": "Hidden_Agenda.mp3"
+   "music": "Hidden_Agenda.mp3",
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s06",
@@ -206,14 +236,22 @@
     "nasa archive",
     "spacecraft in space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Walk.mp3"
+   "music": "Dark_Walk.mp3",
+   "bad_v": [
+    1,
+    3,
+    4
+   ]
   },
   {
    "id": "s07",
@@ -231,7 +269,11 @@
     "solar eclipse",
     "moon"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -256,7 +298,12 @@
     "ocean waves",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -281,7 +328,17 @@
     "earth from space",
     "moon surface"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    14
+   ],
    "sfx": [
     [
      "whoosh",
@@ -306,7 +363,9 @@
     "moon",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    9
+   ],
    "sfx": [
     [
      "whoosh",

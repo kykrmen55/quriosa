@@ -1,11 +1,11 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "days": 28,
  "channel": {
-  "viewCount": "16062",
+  "viewCount": "16087",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "108"
+  "videoCount": "112"
  },
  "videos": [
   {
@@ -25,7 +25,7 @@
   },
   {
    "video": "_srqfGJs84I",
-   "views": 1412,
+   "views": 1413,
    "estimatedMinutesWatched": 317,
    "averageViewDuration": 23,
    "averageViewPercentage": 59.08,
@@ -70,10 +70,10 @@
   },
   {
    "video": "QPE-Y-yw2aw",
-   "views": 1010,
+   "views": 1013,
    "estimatedMinutesWatched": 169,
    "averageViewDuration": 16,
-   "averageViewPercentage": 52.73,
+   "averageViewPercentage": 52.71,
    "subscribersGained": 3,
    "likes": 12,
    "shares": 0,
@@ -145,7 +145,7 @@
   },
   {
    "video": "lozmCEPc1Fc",
-   "views": 682,
+   "views": 684,
    "estimatedMinutesWatched": 124,
    "averageViewDuration": 21,
    "averageViewPercentage": 53.29999999999999,
@@ -190,7 +190,7 @@
   },
   {
    "video": "hPBcMT5wR1c",
-   "views": 506,
+   "views": 507,
    "estimatedMinutesWatched": 101,
    "averageViewDuration": 22,
    "averageViewPercentage": 91.02,
@@ -381,7 +381,7 @@
    "privacy": "public",
    "published": "2026-12-20T16:00:29Z",
    "duration": "PT25S",
-   "total_views": 97
+   "total_views": 98
   },
   {
    "video": "yI5DzycqybI",
@@ -655,10 +655,10 @@
   },
   {
    "video": "VMtvPvzwagE",
-   "views": 21,
+   "views": 23,
    "estimatedMinutesWatched": 52,
-   "averageViewDuration": 176,
-   "averageViewPercentage": 29.330000000000002,
+   "averageViewDuration": 165,
+   "averageViewPercentage": 27.529999999999998,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -729,6 +729,21 @@
    "total_views": 16
   },
   {
+   "video": "qGBeNR5QLF4",
+   "views": 14,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 96.39,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T13:00:31Z",
+   "duration": "PT25S",
+   "total_views": 21
+  },
+  {
    "video": "FLhqrc_yMmI",
    "views": 10,
    "estimatedMinutesWatched": 0,
@@ -781,7 +796,12 @@
    "averageViewPercentage": 74.12,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0
+   "shares": 0,
+   "title": "Three Hundred Million Stars, One Photo #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T15:00:44Z",
+   "duration": "PT28S",
+   "total_views": 9
   },
   {
    "video": "LSN3zNBk4WY",
@@ -851,7 +871,42 @@
    "averageViewPercentage": 28.52,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0
+   "shares": 0,
+   "title": "The Telescope That Deletes Stars #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T17:00:22Z",
+   "duration": "PT27S",
+   "total_views": 7
+  },
+  {
+   "video": "weXqT7mTq8U",
+   "views": 6,
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 212,
+   "averageViewPercentage": 43.01,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "What If All the Gold Ever Mined Were in One Place?",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:04Z",
+   "duration": "PT8M14S",
+   "total_views": 9
+  },
+  {
+   "video": "MsDpEXNkCtk",
+   "views": 5,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 44.32,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Flying Is 40 Times Easier on Titan #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T16:00:23Z",
+   "duration": "PT25S",
+   "total_views": 7
   },
   {
    "video": "_2L8AOcb788",
@@ -936,12 +991,22 @@
    "averageViewPercentage": 36.21,
    "subscribersGained": 0,
    "likes": 0,
+   "shares": 0
+  },
+  {
+   "video": "1hQ0UT3xs40",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 19.82,
+   "subscribersGained": 0,
+   "likes": 0,
    "shares": 0,
-   "title": "A Belt That Was Never a Belt #shorts",
+   "title": "Bennu Has Life's Ingredients but No Life #shorts",
    "privacy": "public",
-   "published": "2026-12-18T15:00:19Z",
+   "published": "2026-12-23T19:00:29Z",
    "duration": "PT28S",
-   "total_views": 5
+   "total_views": 4
   },
   {
    "video": "6cMvZ5l3yUk",
@@ -971,36 +1036,6 @@
    "privacy": "public",
    "published": "2026-12-09T17:00:12Z",
    "duration": "PT34S",
-   "total_views": 4
-  },
-  {
-   "video": "weXqT7mTq8U",
-   "views": 4,
-   "estimatedMinutesWatched": 20,
-   "averageViewDuration": 306,
-   "averageViewPercentage": 62.03999999999999,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "What If All the Gold Ever Mined Were in One Place?",
-   "privacy": "public",
-   "published": "2026-12-15T23:00:04Z",
-   "duration": "PT8M14S",
-   "total_views": 7
-  },
-  {
-   "video": "1hQ0UT3xs40",
-   "views": 3,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 4,
-   "averageViewPercentage": 15.36,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Bennu Has Life's Ingredients but No Life #shorts",
-   "privacy": "public",
-   "published": "2026-12-23T19:00:29Z",
-   "duration": "PT28S",
    "total_views": 4
   },
   {
@@ -1061,7 +1096,7 @@
    "privacy": "public",
    "published": "2026-12-12T15:00:26Z",
    "duration": "PT8M21S",
-   "total_views": 3
+   "total_views": 4
   },
   {
    "video": "iF3daIZFbok",
@@ -1331,6 +1366,21 @@
    "privacy": "public",
    "published": "2026-12-16T15:00:11Z",
    "duration": "PT9M46S",
+   "total_views": 2
+  },
+  {
+   "video": "bizdd6q-bTk",
+   "views": 1,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 65,
+   "averageViewPercentage": 15.68,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How Will NASA's Dragonfly Fly on Titan?",
+   "privacy": "public",
+   "published": "2026-12-24T15:00:06Z",
+   "duration": "PT7M",
    "total_views": 1
   },
   {
@@ -1379,12 +1429,76 @@
    "total_views": 1
   },
   {
+   "video": "_VaXqmiEoSs",
+   "title": "Webb Will Last Twice As Long As Planned #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T18:00:22Z",
+   "duration": "PT21S",
+   "total_views": 1
+  },
+  {
+   "video": "xZi2lMFJReM",
+   "title": "What Almost Went Wrong With the James Webb Telescope Launch?",
+   "privacy": "public",
+   "published": "2026-12-26T16:00:18Z",
+   "duration": "PT7M1S",
+   "total_views": 0
+  },
+  {
+   "video": "V2fQtrP_-0w",
+   "title": "Webb Unfolded Itself Like Origami #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T15:00:27Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "_U7hkRNW5bU",
+   "title": "344 Things Could Have Killed This Telescope #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T13:00:20Z",
+   "duration": "PT26S",
+   "total_views": 1
+  },
+  {
+   "video": "D1LWXCjG6W8",
+   "title": "Mercury Is Scorching, Yet Has Ice #shorts",
+   "privacy": "private",
+   "published": "2026-12-26T10:41:38Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "vWPFUDrLNXo",
+   "title": "Getting to Mercury Took Eight Years #shorts",
+   "privacy": "private",
+   "published": "2026-12-26T10:41:36Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "KS2Vr07PHe8",
+   "title": "Two Spacecraft Just Reached Mercury #shorts",
+   "privacy": "private",
+   "published": "2026-12-26T10:41:33Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "sSr9Fv-DvpQ",
+   "title": "BepiColombo at Mercury: Why Send Two Spacecraft?",
+   "privacy": "private",
+   "published": "2026-12-26T10:41:24Z",
+   "duration": "PT6M14S",
+   "total_views": 0
+  },
+  {
    "video": "AA9jF7kF5YM",
    "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
    "privacy": "public",
    "published": "2026-12-25T18:00:04Z",
    "duration": "PT6M22S",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "Ik-tHua_Pz0",
@@ -1392,7 +1506,7 @@
    "privacy": "public",
    "published": "2026-12-25T17:00:07Z",
    "duration": "PT27S",
-   "total_views": 10
+   "total_views": 12
   },
   {
    "video": "WiaI5j8skno",
@@ -1400,7 +1514,7 @@
    "privacy": "public",
    "published": "2026-12-25T15:00:16Z",
    "duration": "PT25S",
-   "total_views": 1
+   "total_views": 4
   },
   {
    "video": "CUmBQtumGcA",
@@ -1408,39 +1522,7 @@
    "privacy": "public",
    "published": "2026-12-25T12:00:23Z",
    "duration": "PT24S",
-   "total_views": 29
-  },
-  {
-   "video": "_VaXqmiEoSs",
-   "title": "Webb Will Last Twice As Long As Planned #shorts",
-   "privacy": "private",
-   "published": "2026-12-25T10:50:05Z",
-   "duration": "PT21S",
-   "total_views": 0
-  },
-  {
-   "video": "V2fQtrP_-0w",
-   "title": "Webb Unfolded Itself Like Origami #shorts",
-   "privacy": "private",
-   "published": "2026-12-25T10:50:02Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "_U7hkRNW5bU",
-   "title": "344 Things Could Have Killed This Telescope #shorts",
-   "privacy": "private",
-   "published": "2026-12-25T10:50:00Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "xZi2lMFJReM",
-   "title": "What Almost Went Wrong With the James Webb Telescope Launch?",
-   "privacy": "private",
-   "published": "2026-12-25T10:49:43Z",
-   "duration": "PT7M1S",
-   "total_views": 0
+   "total_views": 28
   },
   {
    "video": "jlMSEANDcpo",
@@ -1449,30 +1531,6 @@
    "published": "2026-12-24T18:00:25Z",
    "duration": "PT25S",
    "total_views": 3
-  },
-  {
-   "video": "MsDpEXNkCtk",
-   "title": "Flying Is 40 Times Easier on Titan #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T16:00:23Z",
-   "duration": "PT25S",
-   "total_views": 7
-  },
-  {
-   "video": "bizdd6q-bTk",
-   "title": "How Will NASA's Dragonfly Fly on Titan?",
-   "privacy": "public",
-   "published": "2026-12-24T15:00:06Z",
-   "duration": "PT7M",
-   "total_views": 1
-  },
-  {
-   "video": "qGBeNR5QLF4",
-   "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T13:00:31Z",
-   "duration": "PT25S",
-   "total_views": 17
   },
   {
    "video": "0FQR0Wv1aLk",

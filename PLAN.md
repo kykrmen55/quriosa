@@ -1,18 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **so 26. 12. 17:00** – What Almost Went Wrong With the James Webb Telescope Launch?
-Připravených scénářů ve frontě: **9**
+Další video vyjde: **ne 27. 12. 18:00** – BepiColombo at Mercury: Why Send Two Spacecraft?
+Připravených scénářů ve frontě: **8**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| so 19. 12. 13:00 | Short | 1.3 Million Earths Fit Inside | https://youtu.be/yI5DzycqybI |
-| so 19. 12. 15:00 | Short | The Moon's Orbit Fits Inside the Sun | https://youtu.be/w8etN2PVTmk |
-| so 19. 12. 18:00 | Video | How Big Is the Sun Really? It Gets Absurd Fast | https://youtu.be/IYjEPEemunE |
-| so 19. 12. 20:00 | Short | Sunlight Is Thousands of Years Old | https://youtu.be/MUmQsRylbcc |
-| so 19. 12. 22:00 | Short | Iron Rod Through His Head, Still Talking | https://youtu.be/aIyr2vCfIHI |
-| ne 20. 12. 00:00 | Video | The Man Who Survived an Iron Rod Through His Skull | https://youtu.be/DpuPw6Zu0y4 |
-| ne 20. 12. 02:00 | Short | The Gage Legend Is Mostly Wrong | https://youtu.be/wsyu-ujcxYw |
-| ne 20. 12. 04:00 | Short | The Rod Is Still at Harvard | https://youtu.be/VVjgIMlPjWo |
 | ne 20. 12. 14:00 | Short | One Jar, Five Hundred Bees | https://youtu.be/hY9ht0WDb9w |
 | ne 20. 12. 16:00 | Video | Does Honey Really Never Spoil? 5 Myths Tested | https://youtu.be/rfXeQW3KgAQ |
 | ne 20. 12. 17:00 | Short | Honey Pulls Water From Bacteria | https://youtu.be/V2AJU8IPFeM |
@@ -49,3 +41,7 @@ Připravených scénářů ve frontě: **9**
 | ne 27. 12. 15:00 | Short | Getting to Mercury Took Eight Years | https://youtu.be/vWPFUDrLNXo |
 | ne 27. 12. 18:00 | Video | BepiColombo at Mercury: Why Send Two Spacecraft? | https://youtu.be/sSr9Fv-DvpQ |
 | ne 27. 12. 20:00 | Short | Mercury Is Scorching, Yet Has Ice | https://youtu.be/D1LWXCjG6W8 |
+| po 28. 12. 14:00 | Short | A Record Set by Accident Lasted 56 Years | https://youtu.be/PG7GaF903Mw |
+| po 28. 12. 16:00 | Video | How Far Did Artemis II Go? It Beat Apollo 13's Record | https://youtu.be/Vu9JeGWn0jY |
+| po 28. 12. 17:00 | Short | Orion Re-entered at Nearly 35 Times Sound's Speed | https://youtu.be/gWgIaHmWQ2I |
+| po 28. 12. 19:00 | Short | Nine Days in Space Equal 28 Trips Around Earth | https://youtu.be/QE8Pptcu0C0 |
