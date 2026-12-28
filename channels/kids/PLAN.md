@@ -1,12 +1,10 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **ne 27. 12. 18:00** – She Hid Something in the Cake, But What Was It?
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **po 28. 12. 16:00** – She Forged Her Revenge
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| ne 20. 12. 14:00 | Short | The Curious Case of the Blue Light | https://youtu.be/_VyamS0cMxY |
-| ne 20. 12. 16:00 | Video | The Enigmatic Glow in the Magical Forest | https://youtu.be/o_Olue4gw3c |
 | út 22. 12. 14:00 | Short | The Last Inspection | https://youtu.be/Mjse0geTY4c |
 | út 22. 12. 16:00 | Short | The Perfect Bouquet | https://youtu.be/TtJ9RYH0lWQ |
 | út 22. 12. 17:00 | Video | The Space Mission | https://youtu.be/qGE6eE3vmFk |
@@ -31,3 +29,7 @@ Připravených scénářů ve frontě: **2**
 | po 28. 12. 16:00 | Video | She Forged Her Revenge | https://youtu.be/cHpa6WM9-SU |
 | po 28. 12. 17:00 | Short | The Forgotten Box | https://youtu.be/_8VO9e5Wp74 |
 | po 28. 12. 19:00 | Short | Six Years Of Silence | https://youtu.be/2YDMs51h27E |
+| út 29. 12. 13:00 | Short | Echoes of Silence | https://youtu.be/rCWp3WNHIXc |
+| út 29. 12. 16:00 | Short | Midnight Bites | https://youtu.be/K3mZtFOqZL8 |
+| út 29. 12. 18:00 | Short | Shadows in the Habitat | https://youtu.be/QbnQjf5UVV4 |
+| út 29. 12. 19:00 | Video | The Secret Behind the Mars Mission | https://youtu.be/bxw7wEa9G08 |

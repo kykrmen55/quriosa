@@ -1,11 +1,11 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "days": 28,
  "channel": {
-  "viewCount": "1121",
+  "viewCount": "1150",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "16"
+  "videoCount": "20"
  },
  "videos": [
   {
@@ -25,7 +25,7 @@
   },
   {
    "video": "bO3FOUu_Lk4",
-   "views": 143,
+   "views": 141,
    "estimatedMinutesWatched": 6,
    "averageViewDuration": 10,
    "averageViewPercentage": 43.08,
@@ -69,6 +69,36 @@
    "total_views": 73
   },
   {
+   "video": "CQur9Ako_ds",
+   "views": 61,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 82,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Her Coffee Always Melted #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T15:00:22Z",
+   "duration": "PT15S",
+   "total_views": 60
+  },
+  {
+   "video": "BI-d4yq8LKQ",
+   "views": 47,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 50.54,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Secret Birthday Celebration #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:38Z",
+   "duration": "PT21S",
+   "total_views": 67
+  },
+  {
    "video": "iCUHHfw7YqI",
    "views": 25,
    "estimatedMinutesWatched": 4,
@@ -99,6 +129,70 @@
    "total_views": 1
   },
   {
+   "video": "AU8xSrZU0yA",
+   "title": "The Hidden Cake's Secret #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T19:00:07Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "xP7b3ldFQVE",
+   "title": "She Hid Something in the Cake, But What Was It?",
+   "privacy": "public",
+   "published": "2026-12-27T17:00:07Z",
+   "duration": "PT2M48S",
+   "total_views": 0
+  },
+  {
+   "video": "HDXbiafqcgU",
+   "title": "The Hidden Gift in His Coffee #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T14:00:24Z",
+   "duration": "PT25S",
+   "total_views": 2
+  },
+  {
+   "video": "UXo_GiFGwfg",
+   "title": "The Hidden Cake Note #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T12:00:38Z",
+   "duration": "PT21S",
+   "total_views": 1
+  },
+  {
+   "video": "2YDMs51h27E",
+   "title": "Six Years Of Silence #shorts",
+   "privacy": "private",
+   "published": "2026-12-27T08:08:56Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "_8VO9e5Wp74",
+   "title": "The Forgotten Box #shorts",
+   "privacy": "private",
+   "published": "2026-12-27T08:08:54Z",
+   "duration": "PT19S",
+   "total_views": 0
+  },
+  {
+   "video": "PCeONyV0QBA",
+   "title": "The Perfect Note #shorts",
+   "privacy": "private",
+   "published": "2026-12-27T08:08:51Z",
+   "duration": "PT19S",
+   "total_views": 0
+  },
+  {
+   "video": "cHpa6WM9-SU",
+   "title": "She Forged Her Revenge",
+   "privacy": "private",
+   "published": "2026-12-27T08:08:40Z",
+   "duration": "PT2M54S",
+   "total_views": 0
+  },
+  {
    "video": "sJLcnGWwcB8",
    "title": "A Midnight Visit #shorts",
    "privacy": "public",
@@ -120,7 +214,7 @@
    "privacy": "public",
    "published": "2026-12-26T15:00:39Z",
    "duration": "PT19S",
-   "total_views": 13
+   "total_views": 14
   },
   {
    "video": "6aRLj7XOlRE",
@@ -129,38 +223,6 @@
    "published": "2026-12-26T13:00:10Z",
    "duration": "PT25S",
    "total_views": 8
-  },
-  {
-   "video": "AU8xSrZU0yA",
-   "title": "The Hidden Cake's Secret #shorts",
-   "privacy": "private",
-   "published": "2026-12-26T10:30:15Z",
-   "duration": "PT21S",
-   "total_views": 0
-  },
-  {
-   "video": "HDXbiafqcgU",
-   "title": "The Hidden Gift in His Coffee #shorts",
-   "privacy": "private",
-   "published": "2026-12-26T10:30:13Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "UXo_GiFGwfg",
-   "title": "The Hidden Cake Note #shorts",
-   "privacy": "private",
-   "published": "2026-12-26T10:30:11Z",
-   "duration": "PT21S",
-   "total_views": 0
-  },
-  {
-   "video": "xP7b3ldFQVE",
-   "title": "She Hid Something in the Cake, But What Was It?",
-   "privacy": "private",
-   "published": "2026-12-26T10:30:06Z",
-   "duration": "PT2M48S",
-   "total_views": 0
   },
   {
    "video": "LKCM8OAf78k",
@@ -177,22 +239,6 @@
    "published": "2026-12-25T17:00:32Z",
    "duration": "PT16S",
    "total_views": 0
-  },
-  {
-   "video": "CQur9Ako_ds",
-   "title": "Her Coffee Always Melted #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T15:00:22Z",
-   "duration": "PT15S",
-   "total_views": 60
-  },
-  {
-   "video": "BI-d4yq8LKQ",
-   "title": "A Secret Birthday Celebration #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T12:00:38Z",
-   "duration": "PT21S",
-   "total_views": 67
   },
   {
    "video": "VOji_rWhjP0",

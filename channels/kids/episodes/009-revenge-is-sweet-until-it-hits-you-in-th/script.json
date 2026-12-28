@@ -1,0 +1,182 @@
+{
+ "id": "009-revenge-is-sweet-until-it-hits-you-in-th",
+ "status": "ready",
+ "news": false,
+ "why": "After a series of straightforward revenge stories, this piece offers a psychological twist on the concept.",
+ "title": "Revenge Is Sweet... Until It Hits You in the Face",
+ "title_options": [
+  "A Night of Betrayal",
+  "The Sweetest Revenge"
+ ],
+ "topic": "Revenge gone wrong",
+ "category": "story",
+ "publish": {
+  "description_hook": "In a clever twist, a woman seeks revenge on her husband only to face the unexpected consequences of her own actions.",
+  "tags": [
+   "revenge",
+   "betrayal",
+   "twist ending"
+  ],
+  "playlist": "Revenge Stories"
+ },
+ "format": "mystery",
+ "style": "classic",
+ "outro_text": "But sometimes, the worst betrayal is the one you don't see coming.",
+ "thumbnail": {
+  "headline": "Revenge Is Sweet... Until It Hits You in the Face",
+  "highlight": "Betrayal and its unexpected twist",
+  "badge": "Twist Story",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The Beginning",
+   "vqueries": [
+    "couple quarreling",
+    "man drinking alone",
+    "woman looking sad"
+   ],
+   "text": "Samantha sat across from her husband, Mike, at the well-worn dining table, the shadows of the dying sun casting long, ominous silhouettes. His shoulders slumped as he looked away, clutching the edge of the table. 'You know how much your parents hate it when I bring work home?' she asked softly, her voice trembling. 'They've told me so many times that I’m going to end up working until I’m old and grey,' she continued. Mike nodded, his eyes locked on the floor, a mixture of guilt and resignation evident in his posture. 'I know,' he replied, barely audible, his breath catching in his chest as if the words were too heavy to bear.",
+   "queries": [
+    "couple arguing",
+    "man drinking beer",
+    "woman looking upset"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.0,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Late_Night_Silence.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "The Scheme Unfolds",
+   "vqueries": [
+    "woman setting trap",
+    "man unaware",
+    "couple in room"
+   ],
+   "text": "Samantha, with a calculating gaze, had spent days observing every detail of his routine. Tonight, she waited in the shadows, her heart pounding as he entered late, weary from a business trip. She watched him lock himself in their cozy, masculine study. 'Perfect,' she murmured, snapping the photo through the crack under the door. Seconds later, he emerged, unaware she had captured his every move. Mike's eyes widened in disbelief as he realized she had seen everything.",
+   "queries": [
+    "woman taking photo",
+    "man entering room",
+    "couple in bedroom"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.1,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Nighttime_Murmurs.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The Confrontation",
+   "vqueries": [
+    "couple arguing loudly",
+    "man in hot water",
+    "woman pointing finger"
+   ],
+   "text": "Samantha stood before Mike, holding out the damning photo. \"What was that business trip about? Who were you meeting with?\" she demanded, her voice trembling with rage. Mike's eyes widened, but he held his ground. \"'Nothing,' he insisted, his voice firm. 'It’s just some important clients, nothing to worry about.' Samantha's heart raced. 'You lied to me! ' she cried, flinging the photo at him. He flinched, but refused to back down, his resolve hardened.",
+   "queries": [
+    "couple arguing in living room",
+    "man looking guilty",
+    "woman yelling at man"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.1,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Tension_Rising.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The Reveal",
+   "vqueries": [
+    "couple in bedroom",
+    "woman laughing",
+    "man in bed"
+   ],
+   "text": "Mike’s phone buzzed, breaking the silence. 'She's at the hotel. I’ll be there soon,' he muttered, looking at the message. Samantha’s blood ran cold. 'Who? Where?' she asked, standing in front of him. Mike hesitated, then handed her the phone. 'It’s none of your business,' he said, but Samantha was already reading the text: 'Meet me in room 421. We have a lot to talk about.' Samantha felt a mix of fear and anger. 'You’re cheating on me, aren’t you?' she accused.",
+   "queries": [
+    "couple in bedroom",
+    "woman laughing at man",
+    "man in bed"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.1,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Betrayal_Tune.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The Twist",
+   "vqueries": [
+    "couple facing each other",
+    "man in shock",
+    "woman in disbelief"
+   ],
+   "text": "Mike’s eyes widened in surprise. 'No, no, I swear, that’s not what it looks like,' he protested, but Samantha’s face showed no mercy. 'How could you?' she asked, her voice trembling. 'Why did you hide this from me?' Mike tried to reach for her, but she stepped back. 'You know what? Let’s stop this charade. You’ve been lying to me, and I can’t believe we’ve wasted our lives together,' she declared, storming out of the room. Mike watched her go, a deep sense of regret settling over him.",
+   "queries": [
+    "couple facing each other",
+    "man in shock",
+    "woman in disbelief"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.1,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Despair_Song.mp3",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Last Picture",
+   "text": "She waited in the shadows, camera poised. He shut the study door, unaware she had taken his picture. Moments later, he appeared, unaware she had captured his every move. In his hand, he held a phone with a new message. It read: 'Room 421. We need to finish what we started.'",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "The Late Night Snacks",
+   "text": "Her husband sneaked snacks every night after dinner for months. She noticed empty wrappers under his pillow. Last night, he baked cookies but didn't eat one. Today, she found a note: 'Sorry, caught you watching.' She realized he’d been testing her all along.",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Shadows of Guilt",
+   "text": "Mike's wife noticed his late nights and secretive behavior. She waited, hidden, capturing his every move. Tonight, he walked into their home with a strange woman. He kissed her cheek before heading upstairs. She heard his laughter and hers, followed by a loud argument.",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

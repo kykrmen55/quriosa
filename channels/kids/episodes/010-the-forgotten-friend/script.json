@@ -1,0 +1,142 @@
+{
+ "id": "010-the-forgotten-friend",
+ "status": "ready",
+ "news": false,
+ "why": "The twist reveals the secret behind an old childhood friendship.",
+ "title": "The Forgotten Friend",
+ "title_options": [
+  "A Secret Revealed",
+  "Friends for Life",
+  "Past Friends, Present Fears"
+ ],
+ "topic": "Friendship betrayal and forgiveness",
+ "category": "story",
+ "publish": {
+  "description_hook": "Two childhood best friends reunite after many years, only for the truth of a long-held secret to come to light.",
+  "tags": [
+   "friendship",
+   "betrayal",
+   "forgiveness"
+  ],
+  "playlist": "Heartwarming Tales"
+ },
+ "format": "what-if",
+ "style": "classic",
+ "outro_text": "Sometimes, the hardest truths to hear are the ones that bring us closer together.",
+ "thumbnail": {
+  "headline": "Best friends since childhood, but secrets can shatter even the strongest bonds.",
+  "highlight": "A secret revealed",
+  "badge": "Heartwarming",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Reunion",
+   "vqueries": [
+    "best friends reunited"
+   ],
+   "text": "Years had passed since they last saw each other, but the moment they embraced, it felt like nothing had changed. They were still the best friends they had been since childhood. As Emma hugged Sarah tightly, memories flooded back—childhood games and shared secrets. 'How have you been, Sarah?' asked Emma, her eyes twinkling with recognition. 'Same old,' Sarah replied, her voice filled with warmth and nostalgia, bringing a smile to both their faces.",
+   "queries": [
+    "best friends hug",
+    "nostalgic smile"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Lost Years",
+   "vqueries": [
+    "Sarah's busy life",
+    "Emma's life changes"
+   ],
+   "text": "Now, as they sat on the weathered park bench, Sarah began to recount the years of juggling work and family, barely managing to keep up with social media's relentless demands. 'You look amazing, Sarah,' Emma whispered, her eyes glistening with admiration. 'Life hasn't been easy, but you've managed to shine through it all,' she added with a small laugh. Sarah smiled, feeling a warmth she hadn't experienced in years, grateful for Emma’s understanding.",
+   "queries": [
+    "busy life work family",
+    "admiration"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The Secret",
+   "vqueries": [
+    "Sarah's hidden life",
+    "Emma's betrayal"
+   ],
+   "text": "But as the night turned into an unexpected late-night chat, Sarah dropped a bombshell. 'There’s something I’ve been hiding,' she began, her voice barely above a whisper. 'For years, I’ve been running a charity on the side, and it’s been the most rewarding thing I’ve ever done.' Emma’s face fell. 'Did you ever think I would find out? I thought you trusted me.' The hurt in Sarah’s eyes was clear, and the room suddenly felt cold.",
+   "queries": [
+    "hidden life charity",
+    "betrayal"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Confrontation",
+   "vqueries": [
+    "Sarah's tears",
+    "Emma's apology"
+   ],
+   "text": "Tears streamed down Sarah’s face as she met Emma’s gaze. \"I trusted you, Emma. We promised to share everything.\" Emma’s voice broke as she confessed, \"'I’m so sorry, Sarah. This burden has been tearing me apart. I just needed to tell you.'\" Sarah felt a mix of rage and sorrow, yet her anger began to thaw. \"Why didn’t you trust me enough?\" Emma squeezed Sarah’s hand, \"Because I couldn’t bear to see you hurt, but now that I’ve told you, maybe we can move past this.",
+   "queries": [
+    "tears in eyes",
+    "apology"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Resolution",
+   "vqueries": [
+    "Sarah and Emma's forgiveness",
+    "future plans"
+   ],
+   "text": "After an exhausting night filled with tears and apologies, Sarah and Emma finally reached a resolution. They embraced the reality that their friendship had been tested but was ultimately unbreakable. \"Let’s make our friendship even stronger than before,\" Sarah said, her voice steady and full of conviction. \"No matter what happens, we’ve got each other.\" Emma nodded, feeling a renewed sense of security. The two best friends hugged again, their bond now more resilient than ever, ready to face whatever life threw at them next.",
+   "queries": [
+    "forgiving friend",
+    "plans for future"
+   ],
+   "pauses": [],
+   "sfx": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "A Silent Watcher’s Truth Revealed",
+   "text": "He silently watched over her for ten long years. Every window she opened, he’d leave a small note. The final note said, “It’s time.” In her attic, she found his journal. Entry: 'Today, I tell the truth—she’s my daughter.'",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "A Secret Behind The Door",
+   "text": "She always found a note from him under her door, daily. Words of encouragement, hidden meanings, until one day... The letter said, 'Meet me at the park at midnight if you want to know more.' Quietly, she went. Inside was a picture of their childhood selves, smiling widely. Back read, 'We're not done yet; come find me.'",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Childhood Secrets Unveiled",
+   "text": "Best friends met weekly at the old oak tree since kindergarten. Recently, one showed up with a bag full of old letters and photographs. Inside, a folded paper read: 'The truth will set us free or drive us mad.'",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

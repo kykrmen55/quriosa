@@ -1,6 +1,6 @@
 {
  "id": "007-the-secret-behind-the-mars-mission",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "The recent Mars mission failure has caught everyone's attention, making this story about a space crew's secret especially intriguing.",
  "title": "The Secret Behind the Mars Mission",
@@ -44,7 +44,18 @@
     "Mars mission preparation"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "bad_v": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "s02",
@@ -60,7 +71,19 @@
     "crew working"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [
+    6,
+    10
+   ],
+   "bad_v": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -76,7 +99,15 @@
     "hidden room"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "s04",
@@ -92,7 +123,20 @@
     "unethical actions"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [
+    1,
+    2,
+    3
+   ],
+   "bad_v": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -108,7 +152,16 @@
     "betrayal"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   }
  ],
  "shorts": [
@@ -143,6 +196,18 @@
    ],
    "picks": [],
    "hits": []
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../004-he-left-but-did-he-forget/thumbnail.png",
+   "title": "He Left, But Did He Forget?",
+   "video_id": "dcuIFNdU-zY"
+  },
+  {
+   "thumb": "../001-the-space-mission/thumbnail.png",
+   "title": "The Space Mission",
+   "video_id": "qGE6eE3vmFk"
   }
  ]
 }
