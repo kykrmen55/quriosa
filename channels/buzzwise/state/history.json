@@ -410,5 +410,20 @@
    "sh3": "ns7ci9HOq3s"
   },
   "why": "Space story of Dec 21-24, 2026: ISS cooling Loop B shut down; spacewalk 102 stopped by a stuck clamp (NASA advisory M26-098, NASA station blog, Al Jazeera, CBS News, Interesting Engineering)"
+ },
+ {
+  "episode": "027-hubble-star-siphons-planet-atmosphere",
+  "date": "2026-12-28",
+  "topic": "Hubble finds magnetic siphoning of planet DS Tucanae A b's atmosphere into its young Sun-like star (NASA, Dec 24, 2026, Nature Astronomy)",
+  "category": "space",
+  "format": "myth-vs-fact",
+  "title": "Hubble Saw a Star Siphoning a Planet's Atmosphere",
+  "video_ids": {
+   "main": "wTK1NTyuGFg",
+   "sh1": "_O7wrJGwWOI",
+   "sh2": "-sU2P4gxKdU",
+   "sh3": "iNhvfaGAc4o"
+  },
+  "why": "Space story of Dec 24, 2026: Hubble shows hydrogen from DS Tuc A b falling toward its star, explained by magnetic siphoning (NASA Hubble release; Space and Sky, Around Prague, MLQ, TechHelp)"
  }
 ]
