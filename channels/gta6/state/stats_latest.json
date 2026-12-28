@@ -1,11 +1,11 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "days": 28,
  "channel": {
-  "viewCount": "17068",
+  "viewCount": "17144",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "70"
+  "videoCount": "74"
  },
  "videos": [
   {
@@ -61,12 +61,17 @@
    "averageViewPercentage": 59.48,
    "subscribersGained": 0,
    "likes": 14,
-   "shares": 0
+   "shares": 0,
+   "title": "No GTA 6 Patch Added New Content #shorts",
+   "privacy": "public",
+   "published": "2026-12-17T15:00:37Z",
+   "duration": "PT27S",
+   "total_views": 1021
   },
   {
    "video": "txO21k7A9-o",
-   "views": 972,
-   "estimatedMinutesWatched": 194,
+   "views": 974,
+   "estimatedMinutesWatched": 195,
    "averageViewDuration": 22,
    "averageViewPercentage": 83.57,
    "subscribersGained": 0,
@@ -125,18 +130,13 @@
   },
   {
    "video": "MGWm8gMBbwY",
-   "views": 715,
+   "views": 716,
    "estimatedMinutesWatched": 93,
    "averageViewDuration": 12,
    "averageViewPercentage": 47.09,
    "subscribersGained": 0,
    "likes": 7,
-   "shares": 0,
-   "title": "Bigfoot Lives in Leonida #shorts",
-   "privacy": "public",
-   "published": "2026-12-17T23:00:38Z",
-   "duration": "PT27S",
-   "total_views": 716
+   "shares": 0
   },
   {
    "video": "Y1IVKx3ATFo",
@@ -244,6 +244,21 @@
    "total_views": 334
   },
   {
+   "video": "rGqQLSwWV00",
+   "views": 330,
+   "estimatedMinutesWatched": 24,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 41.66,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "A Gun You Pick Up Can't Be Upgraded #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T13:00:15Z",
+   "duration": "PT27S",
+   "total_views": 520
+  },
+  {
    "video": "8rJRMqOmLiU",
    "views": 314,
    "estimatedMinutesWatched": 34,
@@ -334,21 +349,6 @@
    "total_views": 236
   },
   {
-   "video": "rGqQLSwWV00",
-   "views": 230,
-   "estimatedMinutesWatched": 17,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 40.37,
-   "subscribersGained": 0,
-   "likes": 1,
-   "shares": 0,
-   "title": "A Gun You Pick Up Can't Be Upgraded #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T13:00:15Z",
-   "duration": "PT27S",
-   "total_views": 519
-  },
-  {
    "video": "DnGECJNvnpg",
    "views": 215,
    "estimatedMinutesWatched": 46,
@@ -362,6 +362,21 @@
    "published": "2026-12-19T21:00:24Z",
    "duration": "PT26S",
    "total_views": 215
+  },
+  {
+   "video": "o_wcZx75P9w",
+   "views": 214,
+   "estimatedMinutesWatched": 20,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 60.150000000000006,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "GTA 6 Never Truly Loses Your Guns #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T16:00:19Z",
+   "duration": "PT23S",
+   "total_views": 424
   },
   {
    "video": "EHNMM__shLw",
@@ -440,7 +455,7 @@
   },
   {
    "video": "rubdlt9bxAc",
-   "views": 121,
+   "views": 123,
    "estimatedMinutesWatched": 27,
    "averageViewDuration": 20,
    "averageViewPercentage": 78.83,
@@ -452,21 +467,6 @@
    "published": "2026-12-23T12:00:38Z",
    "duration": "PT26S",
    "total_views": 123
-  },
-  {
-   "video": "o_wcZx75P9w",
-   "views": 97,
-   "estimatedMinutesWatched": 10,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 73.45,
-   "subscribersGained": 0,
-   "likes": 1,
-   "shares": 0,
-   "title": "GTA 6 Never Truly Loses Your Guns #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T16:00:19Z",
-   "duration": "PT23S",
-   "total_views": 424
   },
   {
    "video": "Ka-AoZvZSIA",
@@ -481,14 +481,14 @@
    "privacy": "public",
    "published": "2026-12-19T12:00:12Z",
    "duration": "PT24S",
-   "total_views": 76
+   "total_views": 77
   },
   {
    "video": "xo8K4FgrMk0",
-   "views": 64,
+   "views": 68,
    "estimatedMinutesWatched": 6,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 62.45,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 63.46000000000001,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -571,7 +571,37 @@
    "privacy": "public",
    "published": "2026-12-22T18:00:37Z",
    "duration": "PT25S",
-   "total_views": 37
+   "total_views": 39
+  },
+  {
+   "video": "ykwDsvCv8xk",
+   "views": 36,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 48.98,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Cash in Your Pocket Isn't Safe #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:21Z",
+   "duration": "PT25S",
+   "total_views": 63
+  },
+  {
+   "video": "2ePJYEmwx_g",
+   "views": 29,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 146.59,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "GTA 6 Has 24 Ammu-Nation Stores #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T18:00:26Z",
+   "duration": "PT23S",
+   "total_views": 29
   },
   {
    "video": "KoLiS3LQlU4",
@@ -604,19 +634,19 @@
    "total_views": 26
   },
   {
-   "video": "2ePJYEmwx_g",
-   "views": 24,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 56.879999999999995,
+   "video": "n2QR6yACelc",
+   "views": 23,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 45.28,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "GTA 6 Has 24 Ammu-Nation Stores #shorts",
+   "title": "The Boring GTA 6 Money Habit #shorts",
    "privacy": "public",
-   "published": "2026-12-24T18:00:26Z",
+   "published": "2026-12-25T15:00:37Z",
    "duration": "PT23S",
-   "total_views": 29
+   "total_views": 56
   },
   {
    "video": "wh6fUOGUdmk",
@@ -632,6 +662,21 @@
    "published": "2026-12-22T15:00:22Z",
    "duration": "PT23S",
    "total_views": 23
+  },
+  {
+   "video": "b7cONs0QKdc",
+   "views": 21,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 60,
+   "averageViewPercentage": 15.310000000000002,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
+   "privacy": "public",
+   "published": "2026-12-24T15:00:29Z",
+   "duration": "PT6M34S",
+   "total_views": 30
   },
   {
    "video": "VUVrCkYHX7o",
@@ -676,14 +721,14 @@
    "privacy": "public",
    "published": "2026-12-23T17:00:37Z",
    "duration": "PT7M8S",
-   "total_views": 14
+   "total_views": 15
   },
   {
    "video": "K1s7NJhE5AU",
-   "views": 13,
+   "views": 14,
    "estimatedMinutesWatched": 10,
-   "averageViewDuration": 55,
-   "averageViewPercentage": 11.31,
+   "averageViewDuration": 51,
+   "averageViewPercentage": 10.46,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -692,6 +737,21 @@
    "published": "2026-12-15T17:00:31Z",
    "duration": "PT8M8S",
    "total_views": 14
+  },
+  {
+   "video": "LgLz5xHVIwI",
+   "views": 14,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 56.05,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "The Safest Money in GTA 6 #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T17:00:38Z",
+   "duration": "PT21S",
+   "total_views": 18
   },
   {
    "video": "XjVjJQCjwtM",
@@ -769,21 +829,6 @@
    "total_views": 10
   },
   {
-   "video": "b7cONs0QKdc",
-   "views": 10,
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 72,
-   "averageViewPercentage": 18.33,
-   "subscribersGained": 0,
-   "likes": 1,
-   "shares": 0,
-   "title": "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
-   "privacy": "public",
-   "published": "2026-12-24T15:00:29Z",
-   "duration": "PT6M34S",
-   "total_views": 31
-  },
-  {
    "video": "oSvIwGoGn7c",
    "views": 8,
    "estimatedMinutesWatched": 1,
@@ -844,6 +889,36 @@
    "total_views": 7
   },
   {
+   "video": "LUNRWjh_pJ8",
+   "views": 5,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 3.8900000000000006,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How to Make Money in GTA 6 Without Glitches: 4 Methods Compared",
+   "privacy": "public",
+   "published": "2026-12-25T18:00:13Z",
+   "duration": "PT6M39S",
+   "total_views": 8
+  },
+  {
+   "video": "SxmdEt6LoDQ",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 2.38,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
+   "privacy": "public",
+   "published": "2026-12-16T21:00:03Z",
+   "duration": "PT8M38S",
+   "total_views": 3
+  },
+  {
    "video": "MJu3RVqQxJk",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -857,21 +932,6 @@
    "published": "2026-12-12T22:23:19Z",
    "duration": "PT33S",
    "total_views": 2
-  },
-  {
-   "video": "SxmdEt6LoDQ",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 2.38,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
-   "privacy": "public",
-   "published": "2026-12-16T21:00:03Z",
-   "duration": "PT8M38S",
-   "total_views": 3
   },
   {
    "video": "ZXQkYKWDGh0",
@@ -949,12 +1009,76 @@
    "total_views": 0
   },
   {
+   "video": "A5bL7m6kSi4",
+   "title": "GTA 6's Secret Radio Station #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T19:00:08Z",
+   "duration": "PT20S",
+   "total_views": 27
+  },
+  {
+   "video": "e9uDlhfHc8I",
+   "title": "GTA 6 Radio Stations: How Many Are There and Who Hosts Them?",
+   "privacy": "public",
+   "published": "2026-12-27T17:00:19Z",
+   "duration": "PT6M50S",
+   "total_views": 0
+  },
+  {
+   "video": "od0ouZ5-qec",
+   "title": "GTA 6 Has 249 Songs. Or 700? #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T14:00:13Z",
+   "duration": "PT20S",
+   "total_views": 53
+  },
+  {
+   "video": "doCvb0fGgGw",
+   "title": "GTA 6 Radio: 20, 22 or 24 Stations? #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T12:00:11Z",
+   "duration": "PT22S",
+   "total_views": 22
+  },
+  {
+   "video": "1pJJGml6Zkg",
+   "title": "These GTA 6 Activities Boost Your Focus #shorts",
+   "privacy": "private",
+   "published": "2026-12-27T11:01:52Z",
+   "duration": "PT18S",
+   "total_views": 0
+  },
+  {
+   "video": "zIetMYyHeIE",
+   "title": "How Many GTA 6 Activities? 10, 20 or 33? #shorts",
+   "privacy": "private",
+   "published": "2026-12-27T11:01:50Z",
+   "duration": "PT19S",
+   "total_views": 0
+  },
+  {
+   "video": "k8pXoD5oBks",
+   "title": "GTA 6 Fishing: You Can't Keep the Fish #shorts",
+   "privacy": "private",
+   "published": "2026-12-27T11:01:48Z",
+   "duration": "PT19S",
+   "total_views": 0
+  },
+  {
+   "video": "JVgfJsl3Xuw",
+   "title": "GTA 6 Side Activities: 6 Things to Do Besides Missions (Spoiler-Light)",
+   "privacy": "private",
+   "published": "2026-12-27T11:01:39Z",
+   "duration": "PT6M41S",
+   "total_views": 0
+  },
+  {
    "video": "v4_tAZL-O-E",
    "title": "Every GTA 6 Mission Takes This Long #shorts",
    "privacy": "public",
    "published": "2026-12-26T18:00:27Z",
    "duration": "PT22S",
-   "total_views": 9
+   "total_views": 21
   },
   {
    "video": "tW7C1FZ2qK0",
@@ -970,7 +1094,7 @@
    "privacy": "public",
    "published": "2026-12-26T15:00:13Z",
    "duration": "PT23S",
-   "total_views": 15
+   "total_views": 24
   },
   {
    "video": "TgNdIzEPUJU",
@@ -979,70 +1103,6 @@
    "published": "2026-12-26T13:00:26Z",
    "duration": "PT22S",
    "total_views": 12
-  },
-  {
-   "video": "A5bL7m6kSi4",
-   "title": "GTA 6's Secret Radio Station #shorts",
-   "privacy": "private",
-   "published": "2026-12-26T10:59:06Z",
-   "duration": "PT20S",
-   "total_views": 0
-  },
-  {
-   "video": "od0ouZ5-qec",
-   "title": "GTA 6 Has 249 Songs. Or 700? #shorts",
-   "privacy": "private",
-   "published": "2026-12-26T10:59:03Z",
-   "duration": "PT20S",
-   "total_views": 0
-  },
-  {
-   "video": "doCvb0fGgGw",
-   "title": "GTA 6 Radio: 20, 22 or 24 Stations? #shorts",
-   "privacy": "private",
-   "published": "2026-12-26T10:59:01Z",
-   "duration": "PT22S",
-   "total_views": 0
-  },
-  {
-   "video": "e9uDlhfHc8I",
-   "title": "GTA 6 Radio Stations: How Many Are There and Who Hosts Them?",
-   "privacy": "private",
-   "published": "2026-12-26T10:58:39Z",
-   "duration": "PT6M50S",
-   "total_views": 0
-  },
-  {
-   "video": "LUNRWjh_pJ8",
-   "title": "How to Make Money in GTA 6 Without Glitches: 4 Methods Compared",
-   "privacy": "public",
-   "published": "2026-12-25T18:00:13Z",
-   "duration": "PT6M39S",
-   "total_views": 7
-  },
-  {
-   "video": "LgLz5xHVIwI",
-   "title": "The Safest Money in GTA 6 #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T17:00:38Z",
-   "duration": "PT21S",
-   "total_views": 17
-  },
-  {
-   "video": "n2QR6yACelc",
-   "title": "The Boring GTA 6 Money Habit #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T15:00:37Z",
-   "duration": "PT23S",
-   "total_views": 52
-  },
-  {
-   "video": "ykwDsvCv8xk",
-   "title": "GTA 6 Cash in Your Pocket Isn't Safe #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T12:00:21Z",
-   "duration": "PT25S",
-   "total_views": 61
   },
   {
    "video": "S-p5GDBg1pU",

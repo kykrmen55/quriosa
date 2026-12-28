@@ -1,12 +1,10 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **ne 27. 12. 18:00** – GTA 6 Radio Stations: How Many Are There and Who Hosts Them?
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **po 28. 12. 16:00** – GTA 6 Side Activities: 6 Things to Do Besides Missions (Spoiler-Light)
+Připravených scénářů ve frontě: **1**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| ne 20. 12. 14:00 | Short | GTA 6 Has A Hidden Easy Mode | https://youtu.be/_7fsbDbf5DA |
-| ne 20. 12. 16:00 | Video | GTA 6 Has No Easy Mode… Except These 2 Settings | https://youtu.be/rN3l1ki35Yk |
 | po 21. 12. 13:00 | Short | Hold This Button During A GTA 6 Robbery | https://youtu.be/8rJRMqOmLiU |
 | po 21. 12. 16:00 | Short | GTA 6 Hides Two Secret Radio Stations | https://youtu.be/8b5E1_BLyUg |
 | po 21. 12. 18:00 | Short | Flip Overturned Cars In GTA 6 | https://youtu.be/Q0yAlmZZb2Y |
@@ -39,3 +37,7 @@ Připravených scénářů ve frontě: **2**
 | po 28. 12. 16:00 | Video | GTA 6 Side Activities: 6 Things to Do Besides Missions (Spoiler-Light) | https://youtu.be/JVgfJsl3Xuw |
 | po 28. 12. 17:00 | Short | How Many GTA 6 Activities? 10, 20 or 33? | https://youtu.be/zIetMYyHeIE |
 | po 28. 12. 19:00 | Short | These GTA 6 Activities Boost Your Focus | https://youtu.be/1pJJGml6Zkg |
+| út 29. 12. 13:00 | Short | GTA 6 Needs 212 GB. Free Up More. | https://youtu.be/OfDI1luxWRw |
+| út 29. 12. 16:00 | Short | The 750 GB GTA 6 Was Only a Rumor | https://youtu.be/uJ0tV43X_Yc |
+| út 29. 12. 18:00 | Short | GTA 6 Download Time on Slow Internet | https://youtu.be/k7-oj3M50to |
+| út 29. 12. 19:00 | Video | How Much Space Does GTA 6 Need? File Size on PS5 and Xbox | https://youtu.be/Z1_DXQzUyCA |
