@@ -40,14 +40,14 @@
  "outro_text": "SMALL BUT NOT INVINCIBLE",
  "next_videos": [
   {
-   "thumb": "../004-blue-sucker/thumbnail.png",
-   "title": "Fish Alive Since the 1890s Found in a Montana River",
-   "video_id": "kMIZYn8SIuw"
-  },
-  {
    "thumb": "../005-gorilla-ladder/thumbnail.png",
    "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
    "video_id": "VMtvPvzwagE"
+  },
+  {
+   "thumb": "../004-blue-sucker/thumbnail.png",
+   "title": "Fish Alive Since the 1890s Found in a Montana River",
+   "video_id": "kMIZYn8SIuw"
   }
  ],
  "thumbnail": {
@@ -64,7 +64,7 @@
   "https://phys.org/news140092992.html"
  ],
  "id": "025-tardigrade-myths",
- "status": "ready",
+ "status": "uploaded",
  "loc": {
   "cs": {
    "title": "Tardigradi nejsou nezničitelní. Co je opravdu zabíjí",
@@ -266,7 +266,9 @@
     "moss macro",
     "nature macro"
    ],
-   "bad": [],
+   "bad": [
+    2
+   ],
    "sfx": [
     [
      "ping",
@@ -277,7 +279,12 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "s02",
@@ -304,7 +311,14 @@
      "end"
     ]
    ],
-   "music": "Dreamer.mp3"
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    8,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -358,7 +372,14 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s05",
@@ -378,14 +399,23 @@
     "rocket launch",
     "satellite orbit"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Inspired.mp3"
+   "music": "Inspired.mp3",
+   "bad_v": [
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s06",
@@ -412,7 +442,11 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    8,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -432,14 +466,29 @@
     "microscope",
     "nature macro"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dreamer.mp3"
+   "music": "Dreamer.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
   },
   {
    "id": "s08",
@@ -459,14 +508,25 @@
     "dinosaur museum",
     "microscope"
    ],
-   "bad": [],
+   "bad": [
+    0
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Heartwarming.mp3"
+   "music": "Heartwarming.mp3",
+   "bad_v": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s09",
@@ -486,7 +546,11 @@
     "rocket launch",
     "laboratory"
    ],
-   "bad": [],
+   "bad": [
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -540,7 +604,9 @@
     "moss macro",
     "rain drops"
    ],
-   "bad": [],
+   "bad": [
+    2
+   ],
    "sfx": [
     [
      "whoosh",
@@ -567,7 +633,12 @@
     "microscope",
     "forest rain"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    4,
+    5,
+    6
+   ],
    "sfx": [
     [
      "whoosh",

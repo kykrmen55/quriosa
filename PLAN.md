@@ -1,18 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **ne 27. 12. 18:00** – BepiColombo at Mercury: Why Send Two Spacecraft?
-Připravených scénářů ve frontě: **8**
+Další video vyjde: **po 28. 12. 16:00** – How Far Did Artemis II Go? It Beat Apollo 13's Record
+Připravených scénářů ve frontě: **7**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| ne 20. 12. 14:00 | Short | One Jar, Five Hundred Bees | https://youtu.be/hY9ht0WDb9w |
-| ne 20. 12. 16:00 | Video | Does Honey Really Never Spoil? 5 Myths Tested | https://youtu.be/rfXeQW3KgAQ |
-| ne 20. 12. 17:00 | Short | Honey Pulls Water From Bacteria | https://youtu.be/V2AJU8IPFeM |
-| ne 20. 12. 19:00 | Short | Crystallized Honey Is Not Spoiled | https://youtu.be/iJJenfuDapY |
-| ne 20. 12. 22:00 | Video | Ride Through the Longest Railway Tunnel on Earth | https://youtu.be/jw4uWBH0TyQ |
-| ne 20. 12. 23:00 | Short | Seventeen Years Dug, Seventeen Minutes Ridden | https://youtu.be/cVETOA2_zlw |
-| po 21. 12. 01:00 | Short | Rock That Squeezes Like Toothpaste | https://youtu.be/iF3daIZFbok |
-| po 21. 12. 03:00 | Short | Seven Eiffel Towers of Rock Above You | https://youtu.be/ZD4bkJ4PKJw |
 | po 21. 12. 13:00 | Short | The Fastest Animal Is Not the Cheetah | https://youtu.be/QPE-Y-yw2aw |
 | po 21. 12. 16:00 | Short | The Sailfish Record Is Probably a Myth | https://youtu.be/Xkv3dnsO4Ns |
 | po 21. 12. 18:00 | Short | A Punch Faster Than Your Blink | https://youtu.be/lQsQSA5pVFo |
@@ -45,3 +37,7 @@ Připravených scénářů ve frontě: **8**
 | po 28. 12. 16:00 | Video | How Far Did Artemis II Go? It Beat Apollo 13's Record | https://youtu.be/Vu9JeGWn0jY |
 | po 28. 12. 17:00 | Short | Orion Re-entered at Nearly 35 Times Sound's Speed | https://youtu.be/gWgIaHmWQ2I |
 | po 28. 12. 19:00 | Short | Nine Days in Space Equal 28 Trips Around Earth | https://youtu.be/QE8Pptcu0C0 |
+| út 29. 12. 13:00 | Short | Tardigrades Are Not Indestructible | https://youtu.be/HYRPcMvIRiM |
+| út 29. 12. 16:00 | Short | There Are Millions in a Patch of Moss | https://youtu.be/iaOKnLFH0nE |
+| út 29. 12. 18:00 | Short | The Animal That Came Back From Dust | https://youtu.be/MxSsTxEdMPM |
+| út 29. 12. 19:00 | Video | Tardigrades Are Not Indestructible. Here's What Actually Kills Them | https://youtu.be/wwQdKDh2P6E |

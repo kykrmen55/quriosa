@@ -1,11 +1,11 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "days": 28,
  "channel": {
-  "viewCount": "16087",
+  "viewCount": "16112",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "112"
+  "videoCount": "116"
  },
  "videos": [
   {
@@ -81,7 +81,7 @@
    "privacy": "public",
    "published": "2026-12-21T12:00:21Z",
    "duration": "PT31S",
-   "total_views": 1012
+   "total_views": 1014
   },
   {
    "video": "hM3qrDdJ9PA",
@@ -115,7 +115,7 @@
   },
   {
    "video": "EpY-YBuMs2c",
-   "views": 709,
+   "views": 710,
    "estimatedMinutesWatched": 98,
    "averageViewDuration": 15,
    "averageViewPercentage": 66.65,
@@ -370,7 +370,7 @@
   },
   {
    "video": "V2AJU8IPFeM",
-   "views": 96,
+   "views": 97,
    "estimatedMinutesWatched": 8,
    "averageViewDuration": 13,
    "averageViewPercentage": 52.239999999999995,
@@ -504,6 +504,21 @@
    "total_views": 61
   },
   {
+   "video": "Xkv3dnsO4Ns",
+   "views": 60,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 40.52,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Sailfish Record Is Probably a Myth #shorts",
+   "privacy": "public",
+   "published": "2026-12-21T15:00:13Z",
+   "duration": "PT28S",
+   "total_views": 60
+  },
+  {
    "video": "e5KBq9VQzQU",
    "views": 60,
    "estimatedMinutesWatched": 5,
@@ -519,23 +534,8 @@
    "total_views": 60
   },
   {
-   "video": "Xkv3dnsO4Ns",
-   "views": 59,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 40.52,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Sailfish Record Is Probably a Myth #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T15:00:13Z",
-   "duration": "PT28S",
-   "total_views": 60
-  },
-  {
    "video": "hY9ht0WDb9w",
-   "views": 59,
+   "views": 60,
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 14,
    "averageViewPercentage": 55.669999999999995,
@@ -639,8 +639,23 @@
    "total_views": 34
   },
   {
+   "video": "CUmBQtumGcA",
+   "views": 29,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 96.34,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Apollo 8 Was Never Meant to Go to the Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:23Z",
+   "duration": "PT24S",
+   "total_views": 28
+  },
+  {
    "video": "wsyu-ujcxYw",
-   "views": 27,
+   "views": 29,
    "estimatedMinutesWatched": 1,
    "averageViewDuration": 9,
    "averageViewPercentage": 32.72,
@@ -699,6 +714,21 @@
    "total_views": 17
   },
   {
+   "video": "qGBeNR5QLF4",
+   "views": 17,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 76.59,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T13:00:31Z",
+   "duration": "PT25S",
+   "total_views": 22
+  },
+  {
    "video": "JYzb9cdZnIk",
    "views": 16,
    "estimatedMinutesWatched": 4,
@@ -729,21 +759,6 @@
    "total_views": 16
   },
   {
-   "video": "qGBeNR5QLF4",
-   "views": 14,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 96.39,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T13:00:31Z",
-   "duration": "PT25S",
-   "total_views": 21
-  },
-  {
    "video": "FLhqrc_yMmI",
    "views": 10,
    "estimatedMinutesWatched": 0,
@@ -757,6 +772,21 @@
    "published": "2026-12-15T19:00:35Z",
    "duration": "PT32S",
    "total_views": 10
+  },
+  {
+   "video": "Ik-tHua_Pz0",
+   "views": 10,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 70,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Famous Photo of Earth Was Taken at the Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T17:00:07Z",
+   "duration": "PT27S",
+   "total_views": 17
   },
   {
    "video": "Ut7dVQDi16I",
@@ -805,7 +835,7 @@
   },
   {
    "video": "LSN3zNBk4WY",
-   "views": 8,
+   "views": 7,
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 0,
    "averageViewPercentage": 0,
@@ -816,6 +846,21 @@
    "privacy": "public",
    "published": "2026-12-23T14:00:38Z",
    "duration": "PT27S",
+   "total_views": 7
+  },
+  {
+   "video": "MsDpEXNkCtk",
+   "views": 7,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 39.01,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Flying Is 40 Times Easier on Titan #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T16:00:23Z",
+   "duration": "PT25S",
    "total_views": 7
   },
   {
@@ -880,10 +925,10 @@
   },
   {
    "video": "weXqT7mTq8U",
-   "views": 6,
+   "views": 7,
    "estimatedMinutesWatched": 23,
-   "averageViewDuration": 212,
-   "averageViewPercentage": 43.01,
+   "averageViewDuration": 181,
+   "averageViewPercentage": 36.65,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -891,22 +936,7 @@
    "privacy": "public",
    "published": "2026-12-15T23:00:04Z",
    "duration": "PT8M14S",
-   "total_views": 9
-  },
-  {
-   "video": "MsDpEXNkCtk",
-   "views": 5,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 44.32,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Flying Is 40 Times Easier on Titan #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T16:00:23Z",
-   "duration": "PT25S",
-   "total_views": 7
+   "total_views": 12
   },
   {
    "video": "_2L8AOcb788",
@@ -991,7 +1021,12 @@
    "averageViewPercentage": 36.21,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0
+   "shares": 0,
+   "title": "A Belt That Was Never a Belt #shorts",
+   "privacy": "public",
+   "published": "2026-12-18T15:00:19Z",
+   "duration": "PT28S",
+   "total_views": 5
   },
   {
    "video": "1hQ0UT3xs40",
@@ -1114,6 +1149,21 @@
    "total_views": 3
   },
   {
+   "video": "jlMSEANDcpo",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Dragonfly Has to Bring Its Own Neutrons #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T18:00:25Z",
+   "duration": "PT25S",
+   "total_views": 3
+  },
+  {
    "video": "qrYfKdfMQnw",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -1141,7 +1191,7 @@
    "privacy": "public",
    "published": "2026-12-14T16:00:21Z",
    "duration": "PT11M37S",
-   "total_views": 2
+   "total_views": 3
   },
   {
    "video": "KCkZvoqsbM4",
@@ -1324,6 +1374,21 @@
    "total_views": 1
   },
   {
+   "video": "AA9jF7kF5YM",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
+   "privacy": "public",
+   "published": "2026-12-25T18:00:04Z",
+   "duration": "PT6M22S",
+   "total_views": 2
+  },
+  {
    "video": "DpuPw6Zu0y4",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1366,7 +1431,22 @@
    "privacy": "public",
    "published": "2026-12-16T15:00:11Z",
    "duration": "PT9M46S",
-   "total_views": 2
+   "total_views": 3
+  },
+  {
+   "video": "WiaI5j8skno",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "They Were Faster Than Any Human Before #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T15:00:16Z",
+   "duration": "PT25S",
+   "total_views": 4
   },
   {
    "video": "bizdd6q-bTk",
@@ -1411,7 +1491,7 @@
    "privacy": "public",
    "published": "2026-12-20T15:00:23Z",
    "duration": "PT9M1S",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "sbWGtWYTLy0",
@@ -1429,12 +1509,91 @@
    "total_views": 1
   },
   {
+   "video": "vgd9szoXQbw",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The First Airplane Flight Was Shorter Than a 747's Wingspan",
+   "privacy": "public",
+   "published": "2026-12-15T17:00:31Z",
+   "duration": "PT8M28S",
+   "total_views": 1
+  },
+  {
+   "video": "D1LWXCjG6W8",
+   "title": "Mercury Is Scorching, Yet Has Ice #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T19:00:10Z",
+   "duration": "PT28S",
+   "total_views": 1
+  },
+  {
+   "video": "sSr9Fv-DvpQ",
+   "title": "BepiColombo at Mercury: Why Send Two Spacecraft?",
+   "privacy": "public",
+   "published": "2026-12-27T17:00:17Z",
+   "duration": "PT6M14S",
+   "total_views": 0
+  },
+  {
+   "video": "vWPFUDrLNXo",
+   "title": "Getting to Mercury Took Eight Years #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T14:00:09Z",
+   "duration": "PT24S",
+   "total_views": 8
+  },
+  {
+   "video": "KS2Vr07PHe8",
+   "title": "Two Spacecraft Just Reached Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T12:00:25Z",
+   "duration": "PT28S",
+   "total_views": 2
+  },
+  {
+   "video": "QE8Pptcu0C0",
+   "title": "Nine Days in Space Equal 28 Trips Around Earth #shorts",
+   "privacy": "private",
+   "published": "2026-12-27T10:23:10Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "gWgIaHmWQ2I",
+   "title": "Orion Re-entered at Nearly 35 Times Sound's Speed #shorts",
+   "privacy": "private",
+   "published": "2026-12-27T10:23:06Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "PG7GaF903Mw",
+   "title": "A Record Set by Accident Lasted 56 Years #shorts",
+   "privacy": "private",
+   "published": "2026-12-27T10:23:04Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "Vu9JeGWn0jY",
+   "title": "How Far Did Artemis II Go? It Beat Apollo 13's Record",
+   "privacy": "private",
+   "published": "2026-12-27T10:22:56Z",
+   "duration": "PT6M49S",
+   "total_views": 0
+  },
+  {
    "video": "_VaXqmiEoSs",
    "title": "Webb Will Last Twice As Long As Planned #shorts",
    "privacy": "public",
    "published": "2026-12-26T18:00:22Z",
    "duration": "PT21S",
-   "total_views": 1
+   "total_views": 0
   },
   {
    "video": "xZi2lMFJReM",
@@ -1458,79 +1617,7 @@
    "privacy": "public",
    "published": "2026-12-26T13:00:20Z",
    "duration": "PT26S",
-   "total_views": 1
-  },
-  {
-   "video": "D1LWXCjG6W8",
-   "title": "Mercury Is Scorching, Yet Has Ice #shorts",
-   "privacy": "private",
-   "published": "2026-12-26T10:41:38Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "vWPFUDrLNXo",
-   "title": "Getting to Mercury Took Eight Years #shorts",
-   "privacy": "private",
-   "published": "2026-12-26T10:41:36Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "KS2Vr07PHe8",
-   "title": "Two Spacecraft Just Reached Mercury #shorts",
-   "privacy": "private",
-   "published": "2026-12-26T10:41:33Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "sSr9Fv-DvpQ",
-   "title": "BepiColombo at Mercury: Why Send Two Spacecraft?",
-   "privacy": "private",
-   "published": "2026-12-26T10:41:24Z",
-   "duration": "PT6M14S",
-   "total_views": 0
-  },
-  {
-   "video": "AA9jF7kF5YM",
-   "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
-   "privacy": "public",
-   "published": "2026-12-25T18:00:04Z",
-   "duration": "PT6M22S",
    "total_views": 2
-  },
-  {
-   "video": "Ik-tHua_Pz0",
-   "title": "The Famous Photo of Earth Was Taken at the Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T17:00:07Z",
-   "duration": "PT27S",
-   "total_views": 12
-  },
-  {
-   "video": "WiaI5j8skno",
-   "title": "They Were Faster Than Any Human Before #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T15:00:16Z",
-   "duration": "PT25S",
-   "total_views": 4
-  },
-  {
-   "video": "CUmBQtumGcA",
-   "title": "Apollo 8 Was Never Meant to Go to the Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T12:00:23Z",
-   "duration": "PT24S",
-   "total_views": 28
-  },
-  {
-   "video": "jlMSEANDcpo",
-   "title": "Dragonfly Has to Bring Its Own Neutrons #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T18:00:25Z",
-   "duration": "PT25S",
-   "total_views": 3
   },
   {
    "video": "0FQR0Wv1aLk",
@@ -1579,14 +1666,6 @@
    "published": "2026-12-17T12:00:16Z",
    "duration": "PT30S",
    "total_views": 0
-  },
-  {
-   "video": "vgd9szoXQbw",
-   "title": "The First Airplane Flight Was Shorter Than a 747's Wingspan",
-   "privacy": "public",
-   "published": "2026-12-15T17:00:31Z",
-   "duration": "PT8M28S",
-   "total_views": 1
   },
   {
    "video": "NwTzPIkgpR4",
