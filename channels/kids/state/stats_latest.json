@@ -1,11 +1,11 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "days": 28,
  "channel": {
-  "viewCount": "1150",
+  "viewCount": "1222",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "20"
+  "videoCount": "24"
  },
  "videos": [
   {
@@ -69,6 +69,21 @@
    "total_views": 73
   },
   {
+   "video": "BI-d4yq8LKQ",
+   "views": 68,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 45.81,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Secret Birthday Celebration #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:38Z",
+   "duration": "PT21S",
+   "total_views": 67
+  },
+  {
    "video": "CQur9Ako_ds",
    "views": 61,
    "estimatedMinutesWatched": 4,
@@ -82,21 +97,6 @@
    "published": "2026-12-25T15:00:22Z",
    "duration": "PT15S",
    "total_views": 60
-  },
-  {
-   "video": "BI-d4yq8LKQ",
-   "views": 47,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 50.54,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "A Secret Birthday Celebration #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T12:00:38Z",
-   "duration": "PT21S",
-   "total_views": 67
   },
   {
    "video": "iCUHHfw7YqI",
@@ -114,6 +114,51 @@
    "total_views": 25
   },
   {
+   "video": "wGrMhe7a3rA",
+   "views": 13,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 79.83,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Missing Piece #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T15:00:39Z",
+   "duration": "PT19S",
+   "total_views": 14
+  },
+  {
+   "video": "6aRLj7XOlRE",
+   "views": 8,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 54.400000000000006,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Forgotten Letter #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T13:00:10Z",
+   "duration": "PT25S",
+   "total_views": 8
+  },
+  {
+   "video": "dcuIFNdU-zY",
+   "views": 5,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 62,
+   "averageViewPercentage": 39.18,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "He Left, But Did He Forget?",
+   "privacy": "public",
+   "published": "2026-12-26T16:00:36Z",
+   "duration": "PT2M40S",
+   "total_views": 5
+  },
+  {
    "video": "iF5BB4o2eLg",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -129,6 +174,70 @@
    "total_views": 1
   },
   {
+   "video": "2YDMs51h27E",
+   "title": "Six Years Of Silence #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T18:00:35Z",
+   "duration": "PT24S",
+   "total_views": 1
+  },
+  {
+   "video": "_8VO9e5Wp74",
+   "title": "The Forgotten Box #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T16:00:16Z",
+   "duration": "PT19S",
+   "total_views": 1
+  },
+  {
+   "video": "cHpa6WM9-SU",
+   "title": "She Forged Her Revenge",
+   "privacy": "public",
+   "published": "2026-12-28T15:00:28Z",
+   "duration": "PT2M54S",
+   "total_views": 0
+  },
+  {
+   "video": "PCeONyV0QBA",
+   "title": "The Perfect Note #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T13:00:31Z",
+   "duration": "PT19S",
+   "total_views": 73
+  },
+  {
+   "video": "QbnQjf5UVV4",
+   "title": "Shadows in the Habitat #shorts",
+   "privacy": "private",
+   "published": "2026-12-28T10:27:57Z",
+   "duration": "PT19S",
+   "total_views": 0
+  },
+  {
+   "video": "K3mZtFOqZL8",
+   "title": "Midnight Bites #shorts",
+   "privacy": "private",
+   "published": "2026-12-28T10:27:55Z",
+   "duration": "PT17S",
+   "total_views": 0
+  },
+  {
+   "video": "rCWp3WNHIXc",
+   "title": "Echoes of Silence #shorts",
+   "privacy": "private",
+   "published": "2026-12-28T10:27:53Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "bxw7wEa9G08",
+   "title": "The Secret Behind the Mars Mission",
+   "privacy": "private",
+   "published": "2026-12-28T10:27:49Z",
+   "duration": "PT3M",
+   "total_views": 0
+  },
+  {
    "video": "AU8xSrZU0yA",
    "title": "The Hidden Cake's Secret #shorts",
    "privacy": "public",
@@ -142,7 +251,7 @@
    "privacy": "public",
    "published": "2026-12-27T17:00:07Z",
    "duration": "PT2M48S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "HDXbiafqcgU",
@@ -161,68 +270,12 @@
    "total_views": 1
   },
   {
-   "video": "2YDMs51h27E",
-   "title": "Six Years Of Silence #shorts",
-   "privacy": "private",
-   "published": "2026-12-27T08:08:56Z",
-   "duration": "PT24S",
-   "total_views": 0
-  },
-  {
-   "video": "_8VO9e5Wp74",
-   "title": "The Forgotten Box #shorts",
-   "privacy": "private",
-   "published": "2026-12-27T08:08:54Z",
-   "duration": "PT19S",
-   "total_views": 0
-  },
-  {
-   "video": "PCeONyV0QBA",
-   "title": "The Perfect Note #shorts",
-   "privacy": "private",
-   "published": "2026-12-27T08:08:51Z",
-   "duration": "PT19S",
-   "total_views": 0
-  },
-  {
-   "video": "cHpa6WM9-SU",
-   "title": "She Forged Her Revenge",
-   "privacy": "private",
-   "published": "2026-12-27T08:08:40Z",
-   "duration": "PT2M54S",
-   "total_views": 0
-  },
-  {
    "video": "sJLcnGWwcB8",
    "title": "A Midnight Visit #shorts",
    "privacy": "public",
    "published": "2026-12-26T18:00:27Z",
    "duration": "PT21S",
    "total_views": 0
-  },
-  {
-   "video": "dcuIFNdU-zY",
-   "title": "He Left, But Did He Forget?",
-   "privacy": "public",
-   "published": "2026-12-26T16:00:36Z",
-   "duration": "PT2M40S",
-   "total_views": 5
-  },
-  {
-   "video": "wGrMhe7a3rA",
-   "title": "A Missing Piece #shorts",
-   "privacy": "public",
-   "published": "2026-12-26T15:00:39Z",
-   "duration": "PT19S",
-   "total_views": 14
-  },
-  {
-   "video": "6aRLj7XOlRE",
-   "title": "The Forgotten Letter #shorts",
-   "privacy": "public",
-   "published": "2026-12-26T13:00:10Z",
-   "duration": "PT25S",
-   "total_views": 8
   },
   {
    "video": "LKCM8OAf78k",

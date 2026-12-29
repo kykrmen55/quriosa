@@ -1,7 +1,7 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **po 28. 12. 16:00** – She Forged Her Revenge
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **út 29. 12. 19:00** – The Secret Behind the Mars Mission
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -33,3 +33,7 @@ Připravených scénářů ve frontě: **3**
 | út 29. 12. 16:00 | Short | Midnight Bites | https://youtu.be/K3mZtFOqZL8 |
 | út 29. 12. 18:00 | Short | Shadows in the Habitat | https://youtu.be/QbnQjf5UVV4 |
 | út 29. 12. 19:00 | Video | The Secret Behind the Mars Mission | https://youtu.be/bxw7wEa9G08 |
+| st 30. 12. 14:00 | Short | The Hidden Compartment | https://youtu.be/bJG9fzrLroY |
+| st 30. 12. 16:00 | Short | A Forgotten Box Under Her Bed | https://youtu.be/0QNRnKovQjs |
+| st 30. 12. 17:00 | Video | The Lost Jewel | https://youtu.be/ViGI3ipdNSE |
+| st 30. 12. 19:00 | Short | An Unexpected Discovery | https://youtu.be/WWbBtmeIZEM |

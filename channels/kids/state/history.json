@@ -103,5 +103,20 @@
    "sh3": "QbnQjf5UVV4"
   },
   "why": "The recent Mars mission failure has caught everyone's attention, making this story about a space crew's secret especially intriguing."
+ },
+ {
+  "episode": "008-the-lost-jewel",
+  "date": "2026-12-29",
+  "topic": "Family Mystery",
+  "category": "story",
+  "format": "story",
+  "title": "The Lost Jewel",
+  "video_ids": {
+   "main": "ViGI3ipdNSE",
+   "sh1": "bJG9fzrLroY",
+   "sh2": "0QNRnKovQjs",
+   "sh3": "WWbBtmeIZEM"
+  },
+  "why": "The unexpected twist of a long-held family secret brings to light a hidden truth."
  }
 ]
