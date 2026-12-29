@@ -1,11 +1,11 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "days": 28,
  "channel": {
-  "viewCount": "16112",
+  "viewCount": "16136",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "116"
+  "videoCount": "120"
  },
  "videos": [
   {
@@ -70,7 +70,7 @@
   },
   {
    "video": "QPE-Y-yw2aw",
-   "views": 1013,
+   "views": 1012,
    "estimatedMinutesWatched": 169,
    "averageViewDuration": 16,
    "averageViewPercentage": 52.71,
@@ -331,12 +331,7 @@
    "averageViewPercentage": 42.21,
    "subscribersGained": 0,
    "likes": 2,
-   "shares": 0,
-   "title": "The Moon's Orbit Fits Inside the Sun #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T14:00:30Z",
-   "duration": "PT27S",
-   "total_views": 133
+   "shares": 0
   },
   {
    "video": "T2wLjshQMig",
@@ -370,10 +365,10 @@
   },
   {
    "video": "V2AJU8IPFeM",
-   "views": 97,
-   "estimatedMinutesWatched": 8,
+   "views": 98,
+   "estimatedMinutesWatched": 9,
    "averageViewDuration": 13,
-   "averageViewPercentage": 52.239999999999995,
+   "averageViewPercentage": 53.68999999999999,
    "subscribersGained": 0,
    "likes": 1,
    "shares": 0,
@@ -651,7 +646,7 @@
    "privacy": "public",
    "published": "2026-12-25T12:00:23Z",
    "duration": "PT24S",
-   "total_views": 28
+   "total_views": 37
   },
   {
    "video": "wsyu-ujcxYw",
@@ -681,7 +676,22 @@
    "privacy": "public",
    "published": "2026-12-11T17:00:35Z",
    "duration": "PT10M1S",
-   "total_views": 23
+   "total_views": 24
+  },
+  {
+   "video": "qGBeNR5QLF4",
+   "views": 21,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 71.33,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-24T13:00:31Z",
+   "duration": "PT25S",
+   "total_views": 22
   },
   {
    "video": "oSbJQUe5ifs",
@@ -714,21 +724,6 @@
    "total_views": 17
   },
   {
-   "video": "qGBeNR5QLF4",
-   "views": 17,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 76.59,
-   "subscribersGained": 0,
-   "likes": 1,
-   "shares": 0,
-   "title": "NASA Is Sending a Drone to Saturn's Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-24T13:00:31Z",
-   "duration": "PT25S",
-   "total_views": 22
-  },
-  {
    "video": "JYzb9cdZnIk",
    "views": 16,
    "estimatedMinutesWatched": 4,
@@ -759,6 +754,21 @@
    "total_views": 16
   },
   {
+   "video": "Ik-tHua_Pz0",
+   "views": 12,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 71.48,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Famous Photo of Earth Was Taken at the Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T17:00:07Z",
+   "duration": "PT27S",
+   "total_views": 17
+  },
+  {
    "video": "FLhqrc_yMmI",
    "views": 10,
    "estimatedMinutesWatched": 0,
@@ -772,21 +782,6 @@
    "published": "2026-12-15T19:00:35Z",
    "duration": "PT32S",
    "total_views": 10
-  },
-  {
-   "video": "Ik-tHua_Pz0",
-   "views": 10,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 70,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Famous Photo of Earth Was Taken at the Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T17:00:07Z",
-   "duration": "PT27S",
-   "total_views": 17
   },
   {
    "video": "Ut7dVQDi16I",
@@ -832,6 +827,21 @@
    "published": "2026-12-17T15:00:44Z",
    "duration": "PT28S",
    "total_views": 9
+  },
+  {
+   "video": "weXqT7mTq8U",
+   "views": 9,
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 156,
+   "averageViewPercentage": 31.620000000000005,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "What If All the Gold Ever Mined Were in One Place?",
+   "privacy": "public",
+   "published": "2026-12-15T23:00:04Z",
+   "duration": "PT8M14S",
+   "total_views": 12
   },
   {
    "video": "LSN3zNBk4WY",
@@ -922,21 +932,6 @@
    "published": "2026-12-17T17:00:22Z",
    "duration": "PT27S",
    "total_views": 7
-  },
-  {
-   "video": "weXqT7mTq8U",
-   "views": 7,
-   "estimatedMinutesWatched": 23,
-   "averageViewDuration": 181,
-   "averageViewPercentage": 36.65,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "What If All the Gold Ever Mined Were in One Place?",
-   "privacy": "public",
-   "published": "2026-12-15T23:00:04Z",
-   "duration": "PT8M14S",
-   "total_views": 12
   },
   {
    "video": "_2L8AOcb788",
@@ -1074,6 +1069,36 @@
    "total_views": 4
   },
   {
+   "video": "VxcHjDQ636Q",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 2.04,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "privacy": "public",
+   "published": "2026-12-12T15:00:26Z",
+   "duration": "PT8M21S",
+   "total_views": 4
+  },
+  {
+   "video": "WiaI5j8skno",
+   "views": 4,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 34,
+   "averageViewPercentage": 138.48,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "They Were Faster Than Any Human Before #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T15:00:16Z",
+   "duration": "PT25S",
+   "total_views": 5
+  },
+  {
    "video": "Li7kdpV7stM",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -1117,21 +1142,6 @@
    "published": "2026-12-23T12:00:24Z",
    "duration": "PT28S",
    "total_views": 3
-  },
-  {
-   "video": "VxcHjDQ636Q",
-   "views": 3,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 2.04,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
-   "privacy": "public",
-   "published": "2026-12-12T15:00:26Z",
-   "duration": "PT8M21S",
-   "total_views": 4
   },
   {
    "video": "iF3daIZFbok",
@@ -1179,6 +1189,21 @@
    "total_views": 3
   },
   {
+   "video": "AA9jF7kF5YM",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
+   "privacy": "public",
+   "published": "2026-12-25T18:00:04Z",
+   "duration": "PT6M22S",
+   "total_views": 2
+  },
+  {
    "video": "DjWhh2xefwI",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1222,6 +1247,21 @@
    "published": "2026-12-22T18:00:12Z",
    "duration": "PT27S",
    "total_views": 2
+  },
+  {
+   "video": "UuANbQbX_cI",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 1.8399999999999999,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
+   "privacy": "public",
+   "published": "2026-12-16T15:00:11Z",
+   "duration": "PT9M46S",
+   "total_views": 3
   },
   {
    "video": "WRV6w9cR4K8",
@@ -1341,7 +1381,7 @@
    "privacy": "public",
    "published": "2026-12-22T15:00:11Z",
    "duration": "PT27S",
-   "total_views": 2
+   "total_views": 3
   },
   {
    "video": "4dyZY5njCy4",
@@ -1374,21 +1414,6 @@
    "total_views": 1
   },
   {
-   "video": "AA9jF7kF5YM",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago",
-   "privacy": "public",
-   "published": "2026-12-25T18:00:04Z",
-   "duration": "PT6M22S",
-   "total_views": 2
-  },
-  {
    "video": "DpuPw6Zu0y4",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1419,34 +1444,19 @@
    "total_views": 1
   },
   {
-   "video": "UuANbQbX_cI",
+   "video": "_U7hkRNW5bU",
    "views": 1,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 1.8399999999999999,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 27.65,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
+   "title": "344 Things Could Have Killed This Telescope #shorts",
    "privacy": "public",
-   "published": "2026-12-16T15:00:11Z",
-   "duration": "PT9M46S",
-   "total_views": 3
-  },
-  {
-   "video": "WiaI5j8skno",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "They Were Faster Than Any Human Before #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T15:00:16Z",
-   "duration": "PT25S",
-   "total_views": 4
+   "published": "2026-12-26T13:00:20Z",
+   "duration": "PT26S",
+   "total_views": 2
   },
   {
    "video": "bizdd6q-bTk",
@@ -1461,7 +1471,7 @@
    "privacy": "public",
    "published": "2026-12-24T15:00:06Z",
    "duration": "PT7M",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "dLbuqoWAvMQ",
@@ -1524,6 +1534,85 @@
    "total_views": 1
   },
   {
+   "video": "_VaXqmiEoSs",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Webb Will Last Twice As Long As Planned #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T18:00:22Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "QE8Pptcu0C0",
+   "title": "Nine Days in Space Equal 28 Trips Around Earth #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T18:00:08Z",
+   "duration": "PT27S",
+   "total_views": 3
+  },
+  {
+   "video": "gWgIaHmWQ2I",
+   "title": "Orion Re-entered at Nearly 35 Times Sound's Speed #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T16:00:27Z",
+   "duration": "PT27S",
+   "total_views": 0
+  },
+  {
+   "video": "Vu9JeGWn0jY",
+   "title": "How Far Did Artemis II Go? It Beat Apollo 13's Record",
+   "privacy": "public",
+   "published": "2026-12-28T15:00:33Z",
+   "duration": "PT6M49S",
+   "total_views": 0
+  },
+  {
+   "video": "PG7GaF903Mw",
+   "title": "A Record Set by Accident Lasted 56 Years #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T13:00:15Z",
+   "duration": "PT26S",
+   "total_views": 4
+  },
+  {
+   "video": "MxSsTxEdMPM",
+   "title": "The Animal That Came Back From Dust #shorts",
+   "privacy": "private",
+   "published": "2026-12-28T11:21:27Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "iaOKnLFH0nE",
+   "title": "There Are Millions in a Patch of Moss #shorts",
+   "privacy": "private",
+   "published": "2026-12-28T11:21:24Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "HYRPcMvIRiM",
+   "title": "Tardigrades Are Not Indestructible #shorts",
+   "privacy": "private",
+   "published": "2026-12-28T11:21:22Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "wwQdKDh2P6E",
+   "title": "Tardigrades Are Not Indestructible. Here's What Actually Kills Them",
+   "privacy": "private",
+   "published": "2026-12-28T11:21:06Z",
+   "duration": "PT9M7S",
+   "total_views": 0
+  },
+  {
    "video": "D1LWXCjG6W8",
    "title": "Mercury Is Scorching, Yet Has Ice #shorts",
    "privacy": "public",
@@ -1545,7 +1634,7 @@
    "privacy": "public",
    "published": "2026-12-27T14:00:09Z",
    "duration": "PT24S",
-   "total_views": 8
+   "total_views": 9
   },
   {
    "video": "KS2Vr07PHe8",
@@ -1553,47 +1642,7 @@
    "privacy": "public",
    "published": "2026-12-27T12:00:25Z",
    "duration": "PT28S",
-   "total_views": 2
-  },
-  {
-   "video": "QE8Pptcu0C0",
-   "title": "Nine Days in Space Equal 28 Trips Around Earth #shorts",
-   "privacy": "private",
-   "published": "2026-12-27T10:23:10Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "gWgIaHmWQ2I",
-   "title": "Orion Re-entered at Nearly 35 Times Sound's Speed #shorts",
-   "privacy": "private",
-   "published": "2026-12-27T10:23:06Z",
-   "duration": "PT27S",
-   "total_views": 0
-  },
-  {
-   "video": "PG7GaF903Mw",
-   "title": "A Record Set by Accident Lasted 56 Years #shorts",
-   "privacy": "private",
-   "published": "2026-12-27T10:23:04Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "Vu9JeGWn0jY",
-   "title": "How Far Did Artemis II Go? It Beat Apollo 13's Record",
-   "privacy": "private",
-   "published": "2026-12-27T10:22:56Z",
-   "duration": "PT6M49S",
-   "total_views": 0
-  },
-  {
-   "video": "_VaXqmiEoSs",
-   "title": "Webb Will Last Twice As Long As Planned #shorts",
-   "privacy": "public",
-   "published": "2026-12-26T18:00:22Z",
-   "duration": "PT21S",
-   "total_views": 0
+   "total_views": 3
   },
   {
    "video": "xZi2lMFJReM",
@@ -1610,14 +1659,6 @@
    "published": "2026-12-26T15:00:27Z",
    "duration": "PT26S",
    "total_views": 0
-  },
-  {
-   "video": "_U7hkRNW5bU",
-   "title": "344 Things Could Have Killed This Telescope #shorts",
-   "privacy": "public",
-   "published": "2026-12-26T13:00:20Z",
-   "duration": "PT26S",
-   "total_views": 2
   },
   {
    "video": "0FQR0Wv1aLk",
@@ -1649,7 +1690,7 @@
    "privacy": "public",
    "published": "2026-12-20T21:00:30Z",
    "duration": "PT8M44S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "CFpXSGE-4lI",

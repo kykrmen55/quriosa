@@ -54,9 +54,9 @@
    "video_id": "_2L8AOcb788"
   },
   {
-   "thumb": "../023-imap-solar-edge/thumbnail.png",
-   "title": "Something Strange Was Just Found at the Edge of Our Solar System",
-   "video_id": "CFpXSGE-4lI"
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
   }
  ],
  "thumbnail": {
@@ -73,7 +73,7 @@
   "https://earthsky.org/space/parker-solar-probe-1st-spacecraft-to-touch-the-sun/",
   "https://hub.jhu.edu/2018/10/31/parker-solar-probe-record-breaking-speed-distance/"
  ],
- "status": "ready",
+ "status": "uploaded",
  "loc": {
   "cs": {
    "title": "Jak blízko se lidstvo dostalo ke Slunci?",
@@ -275,7 +275,15 @@
     "space sun",
     "solar flare"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    9
+   ],
    "sfx": [
     [
      "ping",
@@ -286,7 +294,11 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    3,
+    9
+   ]
   },
   {
    "id": "s02",
@@ -306,14 +318,30 @@
     "rocket launch",
     "space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    3,
+    4,
+    6,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -333,14 +361,21 @@
     "earth from space",
     "space"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    9
+   ]
   },
   {
    "id": "s04",
@@ -360,7 +395,9 @@
     "sun solar",
     "plasma"
    ],
-   "bad": [],
+   "bad": [
+    1
+   ],
    "sfx": [
     [
      "whoosh",
@@ -410,7 +447,15 @@
     "orbit space",
     "rocket launch"
    ],
-   "bad": [],
+   "bad": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
    "sfx": [
     [
      "whoosh",
@@ -437,7 +482,11 @@
     "sun solar",
     "space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
@@ -464,7 +513,13 @@
     "solar flare",
     "space sun"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
@@ -491,7 +546,11 @@
     "sun solar",
     "engineering"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    7
+   ],
    "sfx": [
     [
      "whoosh",
@@ -518,7 +577,21 @@
     "radio antenna",
     "space"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
    "sfx": [
     [
      "whoosh",
@@ -572,7 +645,16 @@
     "space",
     "science lab"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
    "sfx": [
     [
      "whoosh",
@@ -599,7 +681,12 @@
     "space",
     "earth from space"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",

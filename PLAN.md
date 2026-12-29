@@ -1,14 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **po 28. 12. 16:00** – How Far Did Artemis II Go? It Beat Apollo 13's Record
-Připravených scénářů ve frontě: **7**
+Další video vyjde: **út 29. 12. 19:00** – Tardigrades Are Not Indestructible. Here's What Actually Kills Them
+Připravených scénářů ve frontě: **6**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| po 21. 12. 13:00 | Short | The Fastest Animal Is Not the Cheetah | https://youtu.be/QPE-Y-yw2aw |
-| po 21. 12. 16:00 | Short | The Sailfish Record Is Probably a Myth | https://youtu.be/Xkv3dnsO4Ns |
-| po 21. 12. 18:00 | Short | A Punch Faster Than Your Blink | https://youtu.be/lQsQSA5pVFo |
-| po 21. 12. 19:00 | Video | The Fastest Animal on Earth Is Not the Cheetah | https://youtu.be/6WsWK7vUfUQ |
 | út 22. 12. 14:00 | Short | Webb May Have Found the First Stars | https://youtu.be/qrYfKdfMQnw |
 | út 22. 12. 16:00 | Short | One of These Stars Would Burn You Instantly | https://youtu.be/uRHtN3ZAGiE |
 | út 22. 12. 17:00 | Video | Did Webb Just Find the First Stars Ever Born? | https://youtu.be/1pvTy4K1h7g |
@@ -41,3 +37,7 @@ Připravených scénářů ve frontě: **7**
 | út 29. 12. 16:00 | Short | There Are Millions in a Patch of Moss | https://youtu.be/iaOKnLFH0nE |
 | út 29. 12. 18:00 | Short | The Animal That Came Back From Dust | https://youtu.be/MxSsTxEdMPM |
 | út 29. 12. 19:00 | Video | Tardigrades Are Not Indestructible. Here's What Actually Kills Them | https://youtu.be/wwQdKDh2P6E |
+| st 30. 12. 14:00 | Short | Faster Than Anything Humans Ever Built | https://youtu.be/Y569176GdXM |
+| st 30. 12. 16:00 | Short | The Sun's Air Is Hotter Than Its Surface | https://youtu.be/xZu690E9tBM |
+| st 30. 12. 17:00 | Video | How Close Did Parker Solar Probe Get to the Sun? | https://youtu.be/TGaKj8aaeDs |
+| st 30. 12. 19:00 | Short | How a Spacecraft Touched the Sun | https://youtu.be/76IdSsL73AQ |
