@@ -1,14 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **po 28. 12. 16:00** – Hubble Saw a Star Siphoning a Planet's Atmosphere
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **út 29. 12. 19:00** – What Is a Nuclear Clock? The First Ones Just Started Ticking
+Připravených scénářů ve frontě: **1**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| po 21. 12. 13:00 | Short | China Grabbed a Piece of a Mystery Asteroid | https://youtu.be/XisZDBB7GlI |
-| po 21. 12. 16:00 | Short | This Asteroid Follows Earth Around the Sun | https://youtu.be/gx8TlPXEhVo |
-| po 21. 12. 18:00 | Short | A Chunk of the Moon Is Orbiting the Sun? | https://youtu.be/WvDZUZT5PhI |
-| po 21. 12. 19:00 | Video | Tianwen-2 Just Sampled an Asteroid That May Be From the Moon | https://youtu.be/zTcIJjSvn54 |
 | út 22. 12. 14:00 | Short | The Shortest Day Isn't the Earliest Sunset | https://youtu.be/f5tVjCxpgp8 |
 | út 22. 12. 16:00 | Short | Earth Is Closest to the Sun in Winter | https://youtu.be/hMc4U4WryyM |
 | út 22. 12. 17:00 | Video | Winter Solstice 2026: Why Today Isn't the Earliest Sunset | https://youtu.be/Hjepxk-cfwI |
@@ -37,3 +33,7 @@ Připravených scénářů ve frontě: **2**
 | po 28. 12. 16:00 | Video | Hubble Saw a Star Siphoning a Planet's Atmosphere | https://youtu.be/wTK1NTyuGFg |
 | po 28. 12. 17:00 | Short | Gas Falling at 900,000 Miles Per Hour | https://youtu.be/-sU2P4gxKdU |
 | po 28. 12. 19:00 | Short | This Planet May End Up a Bare Core | https://youtu.be/iNhvfaGAc4o |
+| út 29. 12. 13:00 | Short | The First Nuclear Clocks Are Ticking | https://youtu.be/IGP1vqzg4os |
+| út 29. 12. 16:00 | Short | Only One Nucleus Works With a Laser | https://youtu.be/Q4sTExFs58E |
+| út 29. 12. 18:00 | Short | Glass With Atoms Trapped Inside Keeps Time | https://youtu.be/54rP7iBuM_4 |
+| út 29. 12. 19:00 | Video | What Is a Nuclear Clock? The First Ones Just Started Ticking | https://youtu.be/5lc_y0SN-AM |
