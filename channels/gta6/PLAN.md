@@ -1,14 +1,10 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **po 28. 12. 16:00** – GTA 6 Side Activities: 6 Things to Do Besides Missions (Spoiler-Light)
-Připravených scénářů ve frontě: **1**
+Další video vyjde: **út 29. 12. 19:00** – How Much Space Does GTA 6 Need? File Size on PS5 and Xbox
+Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| po 21. 12. 13:00 | Short | Hold This Button During A GTA 6 Robbery | https://youtu.be/8rJRMqOmLiU |
-| po 21. 12. 16:00 | Short | GTA 6 Hides Two Secret Radio Stations | https://youtu.be/8b5E1_BLyUg |
-| po 21. 12. 18:00 | Short | Flip Overturned Cars In GTA 6 | https://youtu.be/Q0yAlmZZb2Y |
-| po 21. 12. 19:00 | Video | 8 GTA 6 Tricks Most Players Still Miss | https://youtu.be/vJNw6fLU29o |
 | út 22. 12. 14:00 | Short | Stealing A Car Does Not Mean You Keep It | https://youtu.be/2OXeiM2qoUg |
 | út 22. 12. 16:00 | Short | This GTA 6 App Scans Cars First | https://youtu.be/wh6fUOGUdmk |
 | út 22. 12. 17:00 | Video | A Stolen Car in GTA 6 Isn't Yours Yet. Here's How to Keep It | https://youtu.be/S-p5GDBg1pU |
@@ -41,3 +37,7 @@ Připravených scénářů ve frontě: **1**
 | út 29. 12. 16:00 | Short | The 750 GB GTA 6 Was Only a Rumor | https://youtu.be/uJ0tV43X_Yc |
 | út 29. 12. 18:00 | Short | GTA 6 Download Time on Slow Internet | https://youtu.be/k7-oj3M50to |
 | út 29. 12. 19:00 | Video | How Much Space Does GTA 6 Need? File Size on PS5 and Xbox | https://youtu.be/Z1_DXQzUyCA |
+| st 30. 12. 14:00 | Short | GTA 6 Has Hurricanes. Here Is What Is Confirmed | https://youtu.be/spbPVxHhn0E |
+| st 30. 12. 16:00 | Short | GTA 6 Rain Leaves Puddles Behind | https://youtu.be/u1tHTf5C1hQ |
+| st 30. 12. 17:00 | Video | GTA 6 Hurricanes and Weather: What Rockstar Actually Confirmed | https://youtu.be/A4rF5w5BabY |
+| st 30. 12. 19:00 | Short | Does Rain Change Driving in GTA 6? | https://youtu.be/YwHNec71fiQ |

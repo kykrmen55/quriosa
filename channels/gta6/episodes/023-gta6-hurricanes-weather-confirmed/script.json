@@ -2,14 +2,14 @@
  "news": false,
  "next_videos": [
   {
-   "thumb": "../003-gta6-wanted-system-explained/thumbnail.png",
-   "title": "GTA 6 Wanted System Explained: Stars, Heat Icons and How to Escape",
-   "video_id": "K1s7NJhE5AU"
+   "thumb": "../017-gta6-ammu-nation-weapons-guide/thumbnail.png",
+   "title": "GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know",
+   "video_id": "b7cONs0QKdc"
   },
   {
-   "thumb": "../004-leonida-vs-real-florida/thumbnail.png",
-   "title": "Leonida vs Real Florida: Where Did the Rest of the State Go?",
-   "video_id": "SxmdEt6LoDQ"
+   "thumb": "../010-gta6-every-patch-so-far/thumbnail.png",
+   "title": "Every GTA 6 Patch So Far: What Rockstar Actually Fixed",
+   "video_id": "VUVrCkYHX7o"
   }
  ],
  "grade": "neutral",
@@ -57,7 +57,7 @@
   "https://www.nhc.noaa.gov/climo/"
  ],
  "id": "023-gta6-hurricanes-weather-confirmed",
- "status": "ready",
+ "status": "uploaded",
  "segments": [
   {
    "id": "s01",
