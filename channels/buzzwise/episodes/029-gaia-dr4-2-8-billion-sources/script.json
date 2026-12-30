@@ -1,6 +1,6 @@
 {
  "id": "029-gaia-dr4-2-8-billion-sources",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Space story of Dec 2026: ESA released Gaia DR4 on Dec 2, 2026 (2.8 billion sources, 23 new dormant black holes); verified via ESA-based coverage Phys.org, Space and Sky, Sci.News, New Space Economy",
  "title": "Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars",
@@ -85,7 +85,13 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -107,7 +113,11 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    0,
+    2,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -151,8 +161,15 @@
     "star field"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": []
+   "bad": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s06",
@@ -173,8 +190,17 @@
     "star trails"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": []
+   "bad": [
+    0,
+    1,
+    2,
+    5,
+    10,
+    11
+   ],
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s07",
@@ -196,7 +222,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s08",
@@ -217,8 +245,17 @@
     "star orbit"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "bad_v": [
+    2,
+    3
+   ],
    "music": "Dark_Fog.mp3"
   },
   {
@@ -240,7 +277,10 @@
     "space telescope"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    2
+   ],
    "bad_v": []
   },
   {
@@ -324,7 +364,12 @@
     "laboratory"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    4
+   ],
    "bad_v": []
   },
   {
@@ -606,5 +651,17 @@
     "sh3": "แผนที่นี้สร้างโดยกล้องที่ปิดไปแล้ว"
    }
   }
- }
+ },
+ "next_videos": [
+  {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  },
+  {
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
+  }
+ ]
 }

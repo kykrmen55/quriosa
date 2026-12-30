@@ -1,14 +1,10 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **út 29. 12. 19:00** – What Is a Nuclear Clock? The First Ones Just Started Ticking
-Připravených scénářů ve frontě: **1**
+Další video vyjde: **st 30. 12. 17:00** – Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars
+Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| út 22. 12. 14:00 | Short | The Shortest Day Isn't the Earliest Sunset | https://youtu.be/f5tVjCxpgp8 |
-| út 22. 12. 16:00 | Short | Earth Is Closest to the Sun in Winter | https://youtu.be/hMc4U4WryyM |
-| út 22. 12. 17:00 | Video | Winter Solstice 2026: Why Today Isn't the Earliest Sunset | https://youtu.be/Hjepxk-cfwI |
-| út 22. 12. 19:00 | Short | The Sun Stands Still Today, Almost | https://youtu.be/7OnR53EWaiQ |
 | st 23. 12. 13:00 | Short | One Meteor Every Ten Minutes Tonight | https://youtu.be/2gYZZQGnjeU |
 | st 23. 12. 15:00 | Short | A Nearly Full Moon vs the Ursids | https://youtu.be/7s8M8RDnfxk |
 | st 23. 12. 18:00 | Video | Ursid Meteor Shower 2026: Can You See It Under a Full Moon? | https://youtu.be/ORrblBt7h1A |
@@ -37,3 +33,7 @@ Připravených scénářů ve frontě: **1**
 | út 29. 12. 16:00 | Short | Only One Nucleus Works With a Laser | https://youtu.be/Q4sTExFs58E |
 | út 29. 12. 18:00 | Short | Glass With Atoms Trapped Inside Keeps Time | https://youtu.be/54rP7iBuM_4 |
 | út 29. 12. 19:00 | Video | What Is a Nuclear Clock? The First Ones Just Started Ticking | https://youtu.be/5lc_y0SN-AM |
+| st 30. 12. 14:00 | Short | ESA Just Gave Away 2.8 Billion Objects | https://youtu.be/TT8u86Mn2cs |
+| st 30. 12. 16:00 | Short | Gaia Found 23 Invisible Black Holes | https://youtu.be/kfL_wctBTI8 |
+| st 30. 12. 17:00 | Video | Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars | https://youtu.be/fnEiqYRfB-M |
+| st 30. 12. 19:00 | Short | A Telescope That Is Already Switched Off | https://youtu.be/32-IR2trL6o |
