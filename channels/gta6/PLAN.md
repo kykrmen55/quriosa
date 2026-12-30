@@ -1,14 +1,10 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **út 29. 12. 19:00** – How Much Space Does GTA 6 Need? File Size on PS5 and Xbox
+Další video vyjde: **st 30. 12. 17:00** – GTA 6 Hurricanes and Weather: What Rockstar Actually Confirmed
 Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| út 22. 12. 14:00 | Short | Stealing A Car Does Not Mean You Keep It | https://youtu.be/2OXeiM2qoUg |
-| út 22. 12. 16:00 | Short | This GTA 6 App Scans Cars First | https://youtu.be/wh6fUOGUdmk |
-| út 22. 12. 17:00 | Video | A Stolen Car in GTA 6 Isn't Yours Yet. Here's How to Keep It | https://youtu.be/S-p5GDBg1pU |
-| út 22. 12. 19:00 | Short | GTA 6 Garage Limit Can Block You | https://youtu.be/i8PBtsx1jaQ |
 | st 23. 12. 13:00 | Short | Jason Starts GTA 6 With One Strong Stat | https://youtu.be/rubdlt9bxAc |
 | st 23. 12. 15:00 | Short | Quit A GTA 6 Workout, Lose The Gains | https://youtu.be/JFHf8uUq1ig |
 | st 23. 12. 18:00 | Video | GTA 6 Fitness Explained: Strength, Cardio and Focus | https://youtu.be/DyY-jOI_7Eg |
