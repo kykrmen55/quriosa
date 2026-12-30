@@ -1,6 +1,6 @@
 {
  "id": "009-revenge-is-sweet-until-it-hits-you-in-th",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "After a series of straightforward revenge stories, this piece offers a psychological twist on the concept.",
  "title": "Revenge Is Sweet... Until It Hits You in the Face",
@@ -50,7 +50,20 @@
    "pause_caption": "",
    "music": "Late_Night_Silence.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "bad_v": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -73,7 +86,20 @@
    "pause_caption": "",
    "music": "Nighttime_Murmurs.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    2
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9
+   ]
   },
   {
    "id": "s03",
@@ -96,7 +122,15 @@
    "pause_caption": "",
    "music": "Tension_Rising.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    9
+   ]
   },
   {
    "id": "s04",
@@ -119,7 +153,20 @@
    "pause_caption": "",
    "music": "Betrayal_Tune.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "bad_v": [
+    1,
+    3,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s05",
@@ -142,7 +189,19 @@
    "pause_caption": "",
    "music": "Despair_Song.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [
+    2,
+    3
+   ],
+   "bad_v": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
   }
  ],
  "shorts": [
@@ -177,6 +236,18 @@
    ],
    "picks": [],
    "hits": []
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../004-he-left-but-did-he-forget/thumbnail.png",
+   "title": "He Left, But Did He Forget?",
+   "video_id": "dcuIFNdU-zY"
+  },
+  {
+   "thumb": "../005-she-hid-something-in-the-cake-but-what-w/thumbnail.png",
+   "title": "She Hid Something in the Cake, But What Was It?",
+   "video_id": "xP7b3ldFQVE"
   }
  ]
 }

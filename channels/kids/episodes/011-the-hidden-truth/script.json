@@ -1,0 +1,183 @@
+{
+ "id": "011-the-hidden-truth",
+ "status": "ready",
+ "news": false,
+ "why": "Exploring the twists in relationships and hidden secrets",
+ "title": "The Hidden Truth",
+ "title_options": [
+  "Revealed",
+  "Untold Secrets",
+  "Twisted Lies"
+ ],
+ "topic": "Relationship Betrayal",
+ "category": "story",
+ "publish": {
+  "description_hook": "Trust is the foundation of any relationship, but can you truly rely on your friends? A close bond unravels when secrets are revealed.",
+  "tags": [
+   "friendship",
+   "betrayal",
+   "truth"
+  ],
+  "playlist": "Relationship Drama"
+ },
+ "format": "story",
+ "style": "classic",
+ "outro_text": "Trust is fragile.",
+ "thumbnail": {
+  "headline": "Trust is the foundation of any relationship.",
+  "highlight": "Friendship Tested",
+  "badge": "Unveiled Truth",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Chapter 1: Trust",
+   "vqueries": [
+    "best friend's home",
+    "confident couple",
+    "closed door"
+   ],
+   "text": "Lila had known Maya since childhood, through all the ups and downs. 'You’re so good at everything,' Lila often told her with admiration. One fateful night, after finishing a monumental project that shone with innovation, Lila stood confidently before Maya's door, a look of unbridled confidence on her face. 'I’m moving to New York,' she announced with a radiant smile. 'It’s a dream come true.' The air was thick with anticipation and whispered secrets of new beginnings.",
+   "queries": [
+    "best friend's home",
+    "confident couple",
+    "closed door"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Warm_Hugs.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Chapter 2: Plans",
+   "vqueries": [
+    "planning trip",
+    "excited friends",
+    "map on wall"
+   ],
+   "text": "'Amazing!' Maya exclaimed, her eyes sparkling. 'Where are you going?' Lila smiled, 'To visit the city, meet up with old friends, and take a few weeks off.' They sat in Maya’s cozy living room, maps spread out on the coffee table. 'I can’t wait to see the skyline at night,' Lila said, tracing the route with her finger. 'Maybe we’ll even get to catch the lights at Times Square,' she added, her voice filled with excitement.",
+   "queries": [
+    "planning trip",
+    "excited friends",
+    "map on wall"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Warm_Hugs.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Chapter 3: Surprise",
+   "vqueries": [
+    "unexpected news",
+    "tearful friend",
+    "letter on desk"
+   ],
+   "text": "A week later, Lila called Maya unexpectedly. 'I need to tell you something,' she began hesitantly. 'You won’t believe this...' Maya felt a chill run down her spine. Lila continued, 'There’s a letter on my desk. It’s addressed to me, but it’s from you. I’ve read it, and it’s... it’s not what I expected.' Maya’s heart pounded. She couldn’t move. 'What does it say?' she asked, her voice barely above a whisper.",
+   "queries": [
+    "unexpected news",
+    "tearful friend",
+    "letter on desk"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Warm_Hugs.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Chapter 4: Revelations",
+   "vqueries": [
+    "revealing secret",
+    "stricken face",
+    "closed eyes"
+   ],
+   "text": "Through her tears, Lila read aloud, 'I lied to you. I was never going to New York. I planned to stay here and help our friend, but I wanted to keep it a surprise. It’s all a lie, Maya. I just couldn’t bear to watch you suffer anymore.' Maya covered her mouth, trying to process the betrayal. 'You betrayed me,' she accused, her voice trembling. 'Why?' Lila closed her eyes, her shoulders shaking. 'Because I love you, Maya. I thought you deserved to know the truth before it hit you hard.'",
+   "queries": [
+    "revealing secret",
+    "stricken face",
+    "closed eyes"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Warm_Hugs.mp3",
+   "subscribe": false,
+   "bad": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Chapter 5: Aftermath",
+   "vqueries": [
+    "broken friendship",
+    "lonely woman",
+    "tears streaming"
+   ],
+   "text": "The words hung in the air between them, heavy and final. Maya turned away, her tears streaming down her cheeks. 'We’re over,' she said, her voice cracking. 'I can’t trust you again.' Lila reached out, but Maya flinched, stepping away. 'I’m sorry, Maya,' she whispered, her own tears falling. 'I never meant to hurt you.' With that, Lila left the room, the door closing softly behind her. Maya was left alone, the weight of the revelation bearing down on her.",
+   "queries": [
+    "broken friendship",
+    "lonely woman",
+    "tears streaming"
+   ],
+   "sfx": [],
+   "pauses": [],
+   "pause_music": 0.08,
+   "pause_visual": null,
+   "pause_caption": "",
+   "music": "Warm_Hugs.mp3",
+   "subscribe": false,
+   "bad": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Lost in Maps",
+   "text": "Lila always left maps scattered across the coffee table. She and Maya spent countless evenings plotting their adventures. Maya found one final map under a pile of books. It was hand-drawn and incomplete, with a note: 'Visit me when you find the real path.'",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "A Gift in the Mail",
+   "text": "She received a package every month for five years. Inside was her favorite book, always missing the last page. One day, she found a letter instead. 'I couldn’t bear to keep this a secret,' it read. 'She’s your daughter.'",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Childhood Secrets Unveiled",
+   "text": "Best friends for decades, they always shared their dreams. Lila announced her big move to New York with pride. Maya pretended excitement but kept silent about her plan. Maya wrote Lila a secret letter days before.",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

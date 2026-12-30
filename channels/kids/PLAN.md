@@ -1,14 +1,10 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **út 29. 12. 19:00** – The Secret Behind the Mars Mission
+Další video vyjde: **st 30. 12. 17:00** – The Lost Jewel
 Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| út 22. 12. 14:00 | Short | The Last Inspection | https://youtu.be/Mjse0geTY4c |
-| út 22. 12. 16:00 | Short | The Perfect Bouquet | https://youtu.be/TtJ9RYH0lWQ |
-| út 22. 12. 17:00 | Video | The Space Mission | https://youtu.be/qGE6eE3vmFk |
-| út 22. 12. 19:00 | Short | Dawn's Mysterious Arrival | https://youtu.be/fa5A7-Finac |
 | st 23. 12. 13:00 | Short | An Old Note in the Drawer | https://youtu.be/bO3FOUu_Lk4 |
 | st 23. 12. 15:00 | Short | Old Coins in a New Wallet | https://youtu.be/iF5BB4o2eLg |
 | st 23. 12. 18:00 | Video | The Missing Phone | https://youtu.be/VOji_rWhjP0 |
@@ -37,3 +33,7 @@ Připravených scénářů ve frontě: **2**
 | st 30. 12. 16:00 | Short | A Forgotten Box Under Her Bed | https://youtu.be/0QNRnKovQjs |
 | st 30. 12. 17:00 | Video | The Lost Jewel | https://youtu.be/ViGI3ipdNSE |
 | st 30. 12. 19:00 | Short | An Unexpected Discovery | https://youtu.be/WWbBtmeIZEM |
+| čt 31. 12. 13:00 | Short | The Last Picture | https://youtu.be/cnjYsnWzf4Q |
+| čt 31. 12. 15:00 | Short | The Late Night Snacks | https://youtu.be/tc4uzPMR9Fc |
+| čt 31. 12. 18:00 | Video | Revenge Is Sweet... Until It Hits You in the Face | https://youtu.be/CWfAQx9E0OA |
+| čt 31. 12. 20:00 | Short | Shadows of Guilt | https://youtu.be/DwqlocLtOIk |

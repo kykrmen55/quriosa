@@ -1,11 +1,11 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "days": 28,
  "channel": {
-  "viewCount": "1222",
+  "viewCount": "1322",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "24"
+  "videoCount": "28"
  },
  "videos": [
   {
@@ -70,7 +70,7 @@
   },
   {
    "video": "BI-d4yq8LKQ",
-   "views": 68,
+   "views": 67,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 9,
    "averageViewPercentage": 45.81,
@@ -85,7 +85,7 @@
   },
   {
    "video": "CQur9Ako_ds",
-   "views": 61,
+   "views": 60,
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 12,
    "averageViewPercentage": 82,
@@ -115,10 +115,10 @@
   },
   {
    "video": "wGrMhe7a3rA",
-   "views": 13,
+   "views": 14,
    "estimatedMinutesWatched": 1,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 79.83,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 71.96,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -159,6 +159,36 @@
    "total_views": 5
   },
   {
+   "video": "HDXbiafqcgU",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 106.04,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Hidden Gift in His Coffee #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T14:00:24Z",
+   "duration": "PT25S",
+   "total_views": 2
+  },
+  {
+   "video": "UXo_GiFGwfg",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Hidden Cake Note #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T12:00:38Z",
+   "duration": "PT21S",
+   "total_views": 1
+  },
+  {
    "video": "iF5BB4o2eLg",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -172,6 +202,70 @@
    "published": "2026-12-23T14:00:04Z",
    "duration": "PT19S",
    "total_views": 1
+  },
+  {
+   "video": "bxw7wEa9G08",
+   "title": "The Secret Behind the Mars Mission",
+   "privacy": "public",
+   "published": "2026-12-29T18:00:14Z",
+   "duration": "PT3M",
+   "total_views": 0
+  },
+  {
+   "video": "QbnQjf5UVV4",
+   "title": "Shadows in the Habitat #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T17:00:24Z",
+   "duration": "PT19S",
+   "total_views": 57
+  },
+  {
+   "video": "K3mZtFOqZL8",
+   "title": "Midnight Bites #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T15:00:22Z",
+   "duration": "PT17S",
+   "total_views": 2
+  },
+  {
+   "video": "rCWp3WNHIXc",
+   "title": "Echoes of Silence #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T12:00:29Z",
+   "duration": "PT21S",
+   "total_views": 36
+  },
+  {
+   "video": "WWbBtmeIZEM",
+   "title": "An Unexpected Discovery #shorts",
+   "privacy": "private",
+   "published": "2026-12-29T08:28:41Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "0QNRnKovQjs",
+   "title": "A Forgotten Box Under Her Bed #shorts",
+   "privacy": "private",
+   "published": "2026-12-29T08:28:39Z",
+   "duration": "PT23S",
+   "total_views": 0
+  },
+  {
+   "video": "bJG9fzrLroY",
+   "title": "The Hidden Compartment #shorts",
+   "privacy": "private",
+   "published": "2026-12-29T08:28:37Z",
+   "duration": "PT23S",
+   "total_views": 0
+  },
+  {
+   "video": "ViGI3ipdNSE",
+   "title": "The Lost Jewel",
+   "privacy": "private",
+   "published": "2026-12-29T08:28:31Z",
+   "duration": "PT2M59S",
+   "total_views": 0
   },
   {
    "video": "2YDMs51h27E",
@@ -203,39 +297,7 @@
    "privacy": "public",
    "published": "2026-12-28T13:00:31Z",
    "duration": "PT19S",
-   "total_views": 73
-  },
-  {
-   "video": "QbnQjf5UVV4",
-   "title": "Shadows in the Habitat #shorts",
-   "privacy": "private",
-   "published": "2026-12-28T10:27:57Z",
-   "duration": "PT19S",
-   "total_views": 0
-  },
-  {
-   "video": "K3mZtFOqZL8",
-   "title": "Midnight Bites #shorts",
-   "privacy": "private",
-   "published": "2026-12-28T10:27:55Z",
-   "duration": "PT17S",
-   "total_views": 0
-  },
-  {
-   "video": "rCWp3WNHIXc",
-   "title": "Echoes of Silence #shorts",
-   "privacy": "private",
-   "published": "2026-12-28T10:27:53Z",
-   "duration": "PT21S",
-   "total_views": 0
-  },
-  {
-   "video": "bxw7wEa9G08",
-   "title": "The Secret Behind the Mars Mission",
-   "privacy": "private",
-   "published": "2026-12-28T10:27:49Z",
-   "duration": "PT3M",
-   "total_views": 0
+   "total_views": 76
   },
   {
    "video": "AU8xSrZU0yA",
@@ -251,22 +313,6 @@
    "privacy": "public",
    "published": "2026-12-27T17:00:07Z",
    "duration": "PT2M48S",
-   "total_views": 1
-  },
-  {
-   "video": "HDXbiafqcgU",
-   "title": "The Hidden Gift in His Coffee #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T14:00:24Z",
-   "duration": "PT25S",
-   "total_views": 2
-  },
-  {
-   "video": "UXo_GiFGwfg",
-   "title": "The Hidden Cake Note #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T12:00:38Z",
-   "duration": "PT21S",
    "total_views": 1
   },
   {
