@@ -1,11 +1,11 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "days": 28,
  "channel": {
-  "viewCount": "16136",
+  "viewCount": "16962",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "120"
+  "videoCount": "124"
  },
  "videos": [
   {
@@ -70,10 +70,10 @@
   },
   {
    "video": "QPE-Y-yw2aw",
-   "views": 1012,
+   "views": 1014,
    "estimatedMinutesWatched": 169,
    "averageViewDuration": 16,
-   "averageViewPercentage": 52.71,
+   "averageViewPercentage": 52.629999999999995,
    "subscribersGained": 3,
    "likes": 12,
    "shares": 0,
@@ -126,7 +126,7 @@
    "privacy": "public",
    "published": "2026-12-11T12:00:29Z",
    "duration": "PT24S",
-   "total_views": 710
+   "total_views": 711
   },
   {
    "video": "wfiGfz6rBB4",
@@ -331,7 +331,12 @@
    "averageViewPercentage": 42.21,
    "subscribersGained": 0,
    "likes": 2,
-   "shares": 0
+   "shares": 0,
+   "title": "The Moon's Orbit Fits Inside the Sun #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T14:00:30Z",
+   "duration": "PT27S",
+   "total_views": 133
   },
   {
    "video": "T2wLjshQMig",
@@ -634,21 +639,6 @@
    "total_views": 34
   },
   {
-   "video": "CUmBQtumGcA",
-   "views": 29,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 96.34,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Apollo 8 Was Never Meant to Go to the Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T12:00:23Z",
-   "duration": "PT24S",
-   "total_views": 37
-  },
-  {
    "video": "wsyu-ujcxYw",
    "views": 29,
    "estimatedMinutesWatched": 1,
@@ -662,6 +652,21 @@
    "published": "2026-12-20T01:00:15Z",
    "duration": "PT28S",
    "total_views": 29
+  },
+  {
+   "video": "CUmBQtumGcA",
+   "views": 28,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 96.34,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Apollo 8 Was Never Meant to Go to the Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:23Z",
+   "duration": "PT24S",
+   "total_views": 37
   },
   {
    "video": "VMtvPvzwagE",
@@ -680,7 +685,7 @@
   },
   {
    "video": "qGBeNR5QLF4",
-   "views": 21,
+   "views": 22,
    "estimatedMinutesWatched": 2,
    "averageViewDuration": 17,
    "averageViewPercentage": 71.33,
@@ -691,7 +696,7 @@
    "privacy": "public",
    "published": "2026-12-24T13:00:31Z",
    "duration": "PT25S",
-   "total_views": 22
+   "total_views": 23
   },
   {
    "video": "oSbJQUe5ifs",
@@ -707,6 +712,21 @@
    "published": "2026-12-13T12:00:26Z",
    "duration": "PT22S",
    "total_views": 18
+  },
+  {
+   "video": "Ik-tHua_Pz0",
+   "views": 17,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 77.95,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Famous Photo of Earth Was Taken at the Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T17:00:07Z",
+   "duration": "PT27S",
+   "total_views": 17
   },
   {
    "video": "L8HNxgxvNDc",
@@ -754,19 +774,19 @@
    "total_views": 16
   },
   {
-   "video": "Ik-tHua_Pz0",
+   "video": "weXqT7mTq8U",
    "views": 12,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 71.48,
+   "estimatedMinutesWatched": 25,
+   "averageViewDuration": 130,
+   "averageViewPercentage": 26.479999999999997,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "The Famous Photo of Earth Was Taken at the Moon #shorts",
+   "title": "What If All the Gold Ever Mined Were in One Place?",
    "privacy": "public",
-   "published": "2026-12-25T17:00:07Z",
-   "duration": "PT27S",
-   "total_views": 17
+   "published": "2026-12-15T23:00:04Z",
+   "duration": "PT8M14S",
+   "total_views": 12
   },
   {
    "video": "FLhqrc_yMmI",
@@ -829,19 +849,19 @@
    "total_views": 9
   },
   {
-   "video": "weXqT7mTq8U",
-   "views": 9,
-   "estimatedMinutesWatched": 23,
-   "averageViewDuration": 156,
-   "averageViewPercentage": 31.620000000000005,
+   "video": "vWPFUDrLNXo",
+   "views": 8,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 23.33,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "What If All the Gold Ever Mined Were in One Place?",
+   "title": "Getting to Mercury Took Eight Years #shorts",
    "privacy": "public",
-   "published": "2026-12-15T23:00:04Z",
-   "duration": "PT8M14S",
-   "total_views": 12
+   "published": "2026-12-27T14:00:09Z",
+   "duration": "PT24S",
+   "total_views": 9
   },
   {
    "video": "LSN3zNBk4WY",
@@ -1036,7 +1056,7 @@
    "privacy": "public",
    "published": "2026-12-23T19:00:29Z",
    "duration": "PT28S",
-   "total_views": 4
+   "total_views": 5
   },
   {
    "video": "6cMvZ5l3yUk",
@@ -1099,6 +1119,21 @@
    "total_views": 5
   },
   {
+   "video": "DjWhh2xefwI",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "6 Space Stories This Week That Sound Made Up",
+   "privacy": "public",
+   "published": "2026-12-14T16:00:21Z",
+   "duration": "PT11M37S",
+   "total_views": 3
+  },
+  {
    "video": "Li7kdpV7stM",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -1141,6 +1176,21 @@
    "privacy": "public",
    "published": "2026-12-23T12:00:24Z",
    "duration": "PT28S",
+   "total_views": 3
+  },
+  {
+   "video": "UuANbQbX_cI",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 1.8399999999999999,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
+   "privacy": "public",
+   "published": "2026-12-16T15:00:11Z",
+   "duration": "PT9M46S",
    "total_views": 3
   },
   {
@@ -1204,21 +1254,6 @@
    "total_views": 2
   },
   {
-   "video": "DjWhh2xefwI",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "6 Space Stories This Week That Sound Made Up",
-   "privacy": "public",
-   "published": "2026-12-14T16:00:21Z",
-   "duration": "PT11M37S",
-   "total_views": 3
-  },
-  {
    "video": "KCkZvoqsbM4",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1231,6 +1266,21 @@
    "privacy": "public",
    "published": "2026-12-16T18:00:36Z",
    "duration": "PT27S",
+   "total_views": 2
+  },
+  {
+   "video": "KS2Vr07PHe8",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Spacecraft Just Reached Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T12:00:25Z",
+   "duration": "PT28S",
    "total_views": 2
   },
   {
@@ -1247,21 +1297,6 @@
    "published": "2026-12-22T18:00:12Z",
    "duration": "PT27S",
    "total_views": 2
-  },
-  {
-   "video": "UuANbQbX_cI",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 1.8399999999999999,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Arctic vs Antarctica: Which Pole Is Really in Trouble?",
-   "privacy": "public",
-   "published": "2026-12-16T15:00:11Z",
-   "duration": "PT9M46S",
-   "total_views": 3
   },
   {
    "video": "WRV6w9cR4K8",
@@ -1369,6 +1404,21 @@
    "total_views": 2
   },
   {
+   "video": "rfXeQW3KgAQ",
+   "views": 2,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 95,
+   "averageViewPercentage": 17.65,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Does Honey Really Never Spoil? 5 Myths Tested",
+   "privacy": "public",
+   "published": "2026-12-20T15:00:23Z",
+   "duration": "PT9M1S",
+   "total_views": 2
+  },
+  {
    "video": "uRHtN3ZAGiE",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1412,6 +1462,21 @@
    "published": "2026-12-10T20:00:09Z",
    "duration": "PT23S",
    "total_views": 1
+  },
+  {
+   "video": "D1LWXCjG6W8",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Mercury Is Scorching, Yet Has Ice #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T19:00:10Z",
+   "duration": "PT28S",
+   "total_views": 2
   },
   {
    "video": "DpuPw6Zu0y4",
@@ -1489,21 +1554,6 @@
    "total_views": 1
   },
   {
-   "video": "rfXeQW3KgAQ",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Does Honey Really Never Spoil? 5 Myths Tested",
-   "privacy": "public",
-   "published": "2026-12-20T15:00:23Z",
-   "duration": "PT9M1S",
-   "total_views": 2
-  },
-  {
    "video": "sbWGtWYTLy0",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1516,7 +1566,7 @@
    "privacy": "public",
    "published": "2026-12-18T00:00:02Z",
    "duration": "PT9M6S",
-   "total_views": 1
+   "total_views": 2
   },
   {
    "video": "vgd9szoXQbw",
@@ -1549,12 +1599,76 @@
    "total_views": 0
   },
   {
+   "video": "wwQdKDh2P6E",
+   "title": "Tardigrades Are Not Indestructible. Here's What Actually Kills Them",
+   "privacy": "public",
+   "published": "2026-12-29T18:00:39Z",
+   "duration": "PT9M7S",
+   "total_views": 0
+  },
+  {
+   "video": "MxSsTxEdMPM",
+   "title": "The Animal That Came Back From Dust #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T17:00:34Z",
+   "duration": "PT28S",
+   "total_views": 766
+  },
+  {
+   "video": "iaOKnLFH0nE",
+   "title": "There Are Millions in a Patch of Moss #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T15:00:35Z",
+   "duration": "PT28S",
+   "total_views": 33
+  },
+  {
+   "video": "HYRPcMvIRiM",
+   "title": "Tardigrades Are Not Indestructible #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T12:00:29Z",
+   "duration": "PT29S",
+   "total_views": 16
+  },
+  {
+   "video": "76IdSsL73AQ",
+   "title": "How a Spacecraft Touched the Sun #shorts",
+   "privacy": "private",
+   "published": "2026-12-29T11:39:16Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "xZu690E9tBM",
+   "title": "The Sun's Air Is Hotter Than Its Surface #shorts",
+   "privacy": "private",
+   "published": "2026-12-29T11:39:10Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "Y569176GdXM",
+   "title": "Faster Than Anything Humans Ever Built #shorts",
+   "privacy": "private",
+   "published": "2026-12-29T11:39:06Z",
+   "duration": "PT29S",
+   "total_views": 0
+  },
+  {
+   "video": "TGaKj8aaeDs",
+   "title": "How Close Did Parker Solar Probe Get to the Sun?",
+   "privacy": "private",
+   "published": "2026-12-29T11:38:39Z",
+   "duration": "PT6M21S",
+   "total_views": 0
+  },
+  {
    "video": "QE8Pptcu0C0",
    "title": "Nine Days in Space Equal 28 Trips Around Earth #shorts",
    "privacy": "public",
    "published": "2026-12-28T18:00:08Z",
    "duration": "PT27S",
-   "total_views": 3
+   "total_views": 8
   },
   {
    "video": "gWgIaHmWQ2I",
@@ -1562,7 +1676,7 @@
    "privacy": "public",
    "published": "2026-12-28T16:00:27Z",
    "duration": "PT27S",
-   "total_views": 0
+   "total_views": 13
   },
   {
    "video": "Vu9JeGWn0jY",
@@ -1578,47 +1692,7 @@
    "privacy": "public",
    "published": "2026-12-28T13:00:15Z",
    "duration": "PT26S",
-   "total_views": 4
-  },
-  {
-   "video": "MxSsTxEdMPM",
-   "title": "The Animal That Came Back From Dust #shorts",
-   "privacy": "private",
-   "published": "2026-12-28T11:21:27Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "iaOKnLFH0nE",
-   "title": "There Are Millions in a Patch of Moss #shorts",
-   "privacy": "private",
-   "published": "2026-12-28T11:21:24Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "HYRPcMvIRiM",
-   "title": "Tardigrades Are Not Indestructible #shorts",
-   "privacy": "private",
-   "published": "2026-12-28T11:21:22Z",
-   "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "wwQdKDh2P6E",
-   "title": "Tardigrades Are Not Indestructible. Here's What Actually Kills Them",
-   "privacy": "private",
-   "published": "2026-12-28T11:21:06Z",
-   "duration": "PT9M7S",
-   "total_views": 0
-  },
-  {
-   "video": "D1LWXCjG6W8",
-   "title": "Mercury Is Scorching, Yet Has Ice #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T19:00:10Z",
-   "duration": "PT28S",
-   "total_views": 1
+   "total_views": 3
   },
   {
    "video": "sSr9Fv-DvpQ",
@@ -1627,22 +1701,6 @@
    "published": "2026-12-27T17:00:17Z",
    "duration": "PT6M14S",
    "total_views": 0
-  },
-  {
-   "video": "vWPFUDrLNXo",
-   "title": "Getting to Mercury Took Eight Years #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T14:00:09Z",
-   "duration": "PT24S",
-   "total_views": 9
-  },
-  {
-   "video": "KS2Vr07PHe8",
-   "title": "Two Spacecraft Just Reached Mercury #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T12:00:25Z",
-   "duration": "PT28S",
-   "total_views": 3
   },
   {
    "video": "xZi2lMFJReM",
@@ -1658,7 +1716,7 @@
    "privacy": "public",
    "published": "2026-12-26T15:00:27Z",
    "duration": "PT26S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "0FQR0Wv1aLk",
@@ -1690,7 +1748,7 @@
    "privacy": "public",
    "published": "2026-12-20T21:00:30Z",
    "duration": "PT8M44S",
-   "total_views": 1
+   "total_views": 3
   },
   {
    "video": "CFpXSGE-4lI",

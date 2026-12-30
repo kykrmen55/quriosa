@@ -39,14 +39,14 @@
  "outro_text": "THE LUMPS WERE THE SECRET",
  "next_videos": [
   {
-   "thumb": "../007-antikythera/thumbnail.png",
-   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
-   "video_id": "NwTzPIkgpR4"
+   "thumb": "../005-gorilla-ladder/thumbnail.png",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "video_id": "VMtvPvzwagE"
   },
   {
-   "thumb": "../013-gobekli-tepe/thumbnail.png",
-   "title": "This 11,500-Year-Old Temple Still Has No Explanation",
-   "video_id": "sbWGtWYTLy0"
+   "thumb": "../001-ocean/thumbnail.png",
+   "title": "Let's Go to the Bottom of the Ocean (It Gets Terrifying)",
+   "video_id": "JYzb9cdZnIk"
   }
  ],
  "thumbnail": {
@@ -62,7 +62,7 @@
   "https://www.scientificamerican.com/article/ancient-roman-concrete-has-self-healing-capabilities/",
   "https://www.eurekalert.org/news-releases/975532"
  ],
- "status": "ready",
+ "status": "uploaded",
  "loc": {
   "cs": {
    "title": "Římský beton, který se sám opravuje: tajemství Pantheonu",
@@ -275,7 +275,10 @@
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    2
+   ]
   },
   {
    "id": "s02",
@@ -295,14 +298,23 @@
     "dome architecture",
     "ancient rome"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    2,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    2,
+    4,
+    6
+   ]
   },
   {
    "id": "s03",
@@ -322,14 +334,22 @@
     "construction site",
     "cracked wall"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -349,14 +369,26 @@
     "microscope lab",
     "limestone"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    4,
+    5,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Mesmerize.mp3"
+   "music": "Mesmerize.mp3",
+   "bad_v": [
+    0,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s05",
@@ -406,7 +438,17 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+   ]
   },
   {
    "id": "s07",
@@ -426,14 +468,23 @@
     "crystal",
     "cracked wall"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    1,
+    6
+   ]
   },
   {
    "id": "s08",
@@ -453,14 +504,21 @@
     "volcanic ash",
     "construction mix"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    9
+   ]
   },
   {
    "id": "s09",
@@ -480,14 +538,28 @@
     "science lab",
     "water flow"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Deep_Haze.mp3"
+   "music": "Deep_Haze.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s10",
@@ -507,7 +579,10 @@
     "italy ruins",
     "ancient wall"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1
+   ],
    "sfx": [
     [
      "whoosh",
@@ -541,7 +616,11 @@
      "end"
     ]
    ],
-   "music": "Deep_Haze.mp3"
+   "music": "Deep_Haze.mp3",
+   "bad_v": [
+    2,
+    7
+   ]
   },
   {
    "id": "s12",
@@ -568,7 +647,17 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
   },
   {
    "id": "s13",
@@ -588,14 +677,22 @@
     "ancient rome",
     "science lab"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2,
+    3,
+    6
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s14",
@@ -622,7 +719,11 @@
      "end"
     ]
    ],
-   "music": "Clean_Soul.mp3"
+   "music": "Clean_Soul.mp3",
+   "bad_v": [
+    2,
+    8
+   ]
   }
  ],
  "shorts": [

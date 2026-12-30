@@ -1,14 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **út 29. 12. 19:00** – Tardigrades Are Not Indestructible. Here's What Actually Kills Them
-Připravených scénářů ve frontě: **6**
+Další video vyjde: **st 30. 12. 17:00** – How Close Did Parker Solar Probe Get to the Sun?
+Připravených scénářů ve frontě: **5**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| út 22. 12. 14:00 | Short | Webb May Have Found the First Stars | https://youtu.be/qrYfKdfMQnw |
-| út 22. 12. 16:00 | Short | One of These Stars Would Burn You Instantly | https://youtu.be/uRHtN3ZAGiE |
-| út 22. 12. 17:00 | Video | Did Webb Just Find the First Stars Ever Born? | https://youtu.be/1pvTy4K1h7g |
-| út 22. 12. 19:00 | Short | The First Stars Lived Only Millions of Years | https://youtu.be/M62JLKHp9aU |
 | st 23. 12. 13:00 | Short | An Asteroid Held a Piece of ATP | https://youtu.be/NEx0t2KbTPE |
 | st 23. 12. 15:00 | Short | Scientists Made Tea From an Asteroid | https://youtu.be/LSN3zNBk4WY |
 | st 23. 12. 18:00 | Video | What Did NASA Find in the Asteroid Bennu Sample? | https://youtu.be/0FQR0Wv1aLk |
@@ -41,3 +37,7 @@ Připravených scénářů ve frontě: **6**
 | st 30. 12. 16:00 | Short | The Sun's Air Is Hotter Than Its Surface | https://youtu.be/xZu690E9tBM |
 | st 30. 12. 17:00 | Video | How Close Did Parker Solar Probe Get to the Sun? | https://youtu.be/TGaKj8aaeDs |
 | st 30. 12. 19:00 | Short | How a Spacecraft Touched the Sun | https://youtu.be/76IdSsL73AQ |
+| čt 31. 12. 13:00 | Short | Roman Concrete Could Heal Itself | https://youtu.be/NSt-GGUVxb4 |
+| čt 31. 12. 15:00 | Short | The Largest Unreinforced Dome Ever | https://youtu.be/KEFLECfN1kE |
+| čt 31. 12. 18:00 | Video | Why Roman Concrete Lasts 2,000 Years (It Heals Itself) | https://youtu.be/Kuf1RIhHc4E |
+| čt 31. 12. 20:00 | Short | Modern Concrete vs Roman Concrete | https://youtu.be/rzM4o4Q3eCQ |
