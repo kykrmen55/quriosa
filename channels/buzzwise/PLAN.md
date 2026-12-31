@@ -1,14 +1,9 @@
 # Plán vydávání – Buzzwise
 
-Další video vyjde: **st 30. 12. 17:00** – Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars
 Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| st 23. 12. 13:00 | Short | One Meteor Every Ten Minutes Tonight | https://youtu.be/2gYZZQGnjeU |
-| st 23. 12. 15:00 | Short | A Nearly Full Moon vs the Ursids | https://youtu.be/7s8M8RDnfxk |
-| st 23. 12. 18:00 | Video | Ursid Meteor Shower 2026: Can You See It Under a Full Moon? | https://youtu.be/ORrblBt7h1A |
-| st 23. 12. 20:00 | Short | The Meteor Shower Hiding in the Little Dipper | https://youtu.be/Z0k4QebY7vw |
 | čt 24. 12. 14:00 | Short | SpaceX Caught Both Halves of Starship | https://youtu.be/Ct9YnY3rzH8 |
 | čt 24. 12. 16:00 | Video | Starship Flight 16: SpaceX Caught the Ship and Booster | https://youtu.be/zevX-t2D7Gc |
 | čt 24. 12. 17:00 | Short | This Spaceship Flew 22 Hours Then Got Caught | https://youtu.be/JnSCJxTiknI |
