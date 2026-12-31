@@ -1,14 +1,9 @@
 # Plán vydávání – GTA 6 Moments
 
-Další video vyjde: **st 30. 12. 17:00** – GTA 6 Hurricanes and Weather: What Rockstar Actually Confirmed
 Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| st 23. 12. 13:00 | Short | Jason Starts GTA 6 With One Strong Stat | https://youtu.be/rubdlt9bxAc |
-| st 23. 12. 15:00 | Short | Quit A GTA 6 Workout, Lose The Gains | https://youtu.be/JFHf8uUq1ig |
-| st 23. 12. 18:00 | Video | GTA 6 Fitness Explained: Strength, Cardio and Focus | https://youtu.be/DyY-jOI_7Eg |
-| st 23. 12. 20:00 | Short | GTA 6 Has Three Fitness Stats, Not One | https://youtu.be/xo8K4FgrMk0 |
 | čt 24. 12. 14:00 | Short | A Gun You Pick Up Can't Be Upgraded | https://youtu.be/rGqQLSwWV00 |
 | čt 24. 12. 16:00 | Video | GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know | https://youtu.be/b7cONs0QKdc |
 | čt 24. 12. 17:00 | Short | GTA 6 Never Truly Loses Your Guns | https://youtu.be/o_wcZx75P9w |
