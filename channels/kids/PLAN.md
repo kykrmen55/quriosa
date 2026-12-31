@@ -1,14 +1,10 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **st 30. 12. 17:00** – The Lost Jewel
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **čt 31. 12. 18:00** – Revenge Is Sweet... Until It Hits You in the Face
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| st 23. 12. 13:00 | Short | An Old Note in the Drawer | https://youtu.be/bO3FOUu_Lk4 |
-| st 23. 12. 15:00 | Short | Old Coins in a New Wallet | https://youtu.be/iF5BB4o2eLg |
-| st 23. 12. 18:00 | Video | The Missing Phone | https://youtu.be/VOji_rWhjP0 |
-| st 23. 12. 20:00 | Short | Lost & Found | https://youtu.be/iCUHHfw7YqI |
 | pá 25. 12. 13:00 | Short | A Secret Birthday Celebration | https://youtu.be/BI-d4yq8LKQ |
 | pá 25. 12. 16:00 | Short | Her Coffee Always Melted | https://youtu.be/CQur9Ako_ds |
 | pá 25. 12. 18:00 | Short | The Night Before | https://youtu.be/9nROPG2vC4U |
@@ -37,3 +33,7 @@ Připravených scénářů ve frontě: **2**
 | čt 31. 12. 15:00 | Short | The Late Night Snacks | https://youtu.be/tc4uzPMR9Fc |
 | čt 31. 12. 18:00 | Video | Revenge Is Sweet... Until It Hits You in the Face | https://youtu.be/CWfAQx9E0OA |
 | čt 31. 12. 20:00 | Short | Shadows of Guilt | https://youtu.be/DwqlocLtOIk |
+| pá 1. 1. 14:00 | Short | A Silent Watcher’s Truth Revealed | https://youtu.be/zEgHuWff7iw |
+| pá 1. 1. 16:00 | Video | The Forgotten Friend | https://youtu.be/AMoruKTvhSI |
+| pá 1. 1. 17:00 | Short | A Secret Behind The Door | https://youtu.be/PPev0xaxe_g |
+| pá 1. 1. 19:00 | Short | Childhood Secrets Unveiled | https://youtu.be/DW3GuI8S81w |

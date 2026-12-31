@@ -1,11 +1,11 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "days": 28,
  "channel": {
-  "viewCount": "1322",
+  "viewCount": "1427",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "28"
+  "videoCount": "32"
  },
  "videos": [
   {
@@ -52,6 +52,21 @@
    "published": "2026-12-22T15:00:35Z",
    "duration": "PT20S",
    "total_views": 130
+  },
+  {
+   "video": "PCeONyV0QBA",
+   "views": 74,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 55.03,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Perfect Note #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T13:00:31Z",
+   "duration": "PT19S",
+   "total_views": 76
   },
   {
    "video": "fa5A7-Finac",
@@ -156,7 +171,7 @@
    "privacy": "public",
    "published": "2026-12-26T16:00:36Z",
    "duration": "PT2M40S",
-   "total_views": 5
+   "total_views": 6
   },
   {
    "video": "HDXbiafqcgU",
@@ -171,6 +186,21 @@
    "privacy": "public",
    "published": "2026-12-27T14:00:24Z",
    "duration": "PT25S",
+   "total_views": 2
+  },
+  {
+   "video": "2YDMs51h27E",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Six Years Of Silence #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T18:00:35Z",
+   "duration": "PT24S",
    "total_views": 2
   },
   {
@@ -189,6 +219,21 @@
    "total_views": 1
   },
   {
+   "video": "_8VO9e5Wp74",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Forgotten Box #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T16:00:16Z",
+   "duration": "PT19S",
+   "total_views": 1
+  },
+  {
    "video": "iF5BB4o2eLg",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -204,6 +249,85 @@
    "total_views": 1
   },
   {
+   "video": "xP7b3ldFQVE",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "She Hid Something in the Cake, But What Was It?",
+   "privacy": "public",
+   "published": "2026-12-27T17:00:07Z",
+   "duration": "PT2M48S",
+   "total_views": 1
+  },
+  {
+   "video": "WWbBtmeIZEM",
+   "title": "An Unexpected Discovery #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T18:00:25Z",
+   "duration": "PT25S",
+   "total_views": 10
+  },
+  {
+   "video": "ViGI3ipdNSE",
+   "title": "The Lost Jewel",
+   "privacy": "public",
+   "published": "2026-12-30T16:00:23Z",
+   "duration": "PT2M59S",
+   "total_views": 0
+  },
+  {
+   "video": "0QNRnKovQjs",
+   "title": "A Forgotten Box Under Her Bed #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T15:00:05Z",
+   "duration": "PT23S",
+   "total_views": 6
+  },
+  {
+   "video": "bJG9fzrLroY",
+   "title": "The Hidden Compartment #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T13:00:12Z",
+   "duration": "PT23S",
+   "total_views": 54
+  },
+  {
+   "video": "DwqlocLtOIk",
+   "title": "Shadows of Guilt #shorts",
+   "privacy": "private",
+   "published": "2026-12-30T09:00:37Z",
+   "duration": "PT19S",
+   "total_views": 0
+  },
+  {
+   "video": "tc4uzPMR9Fc",
+   "title": "The Late Night Snacks #shorts",
+   "privacy": "private",
+   "published": "2026-12-30T09:00:35Z",
+   "duration": "PT18S",
+   "total_views": 0
+  },
+  {
+   "video": "cnjYsnWzf4Q",
+   "title": "The Last Picture #shorts",
+   "privacy": "private",
+   "published": "2026-12-30T09:00:33Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "CWfAQx9E0OA",
+   "title": "Revenge Is Sweet... Until It Hits You in the Face",
+   "privacy": "private",
+   "published": "2026-12-30T09:00:26Z",
+   "duration": "PT3M2S",
+   "total_views": 0
+  },
+  {
    "video": "bxw7wEa9G08",
    "title": "The Secret Behind the Mars Mission",
    "privacy": "public",
@@ -217,7 +341,7 @@
    "privacy": "public",
    "published": "2026-12-29T17:00:24Z",
    "duration": "PT19S",
-   "total_views": 57
+   "total_views": 56
   },
   {
    "video": "K3mZtFOqZL8",
@@ -225,7 +349,7 @@
    "privacy": "public",
    "published": "2026-12-29T15:00:22Z",
    "duration": "PT17S",
-   "total_views": 2
+   "total_views": 33
   },
   {
    "video": "rCWp3WNHIXc",
@@ -233,55 +357,7 @@
    "privacy": "public",
    "published": "2026-12-29T12:00:29Z",
    "duration": "PT21S",
-   "total_views": 36
-  },
-  {
-   "video": "WWbBtmeIZEM",
-   "title": "An Unexpected Discovery #shorts",
-   "privacy": "private",
-   "published": "2026-12-29T08:28:41Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "0QNRnKovQjs",
-   "title": "A Forgotten Box Under Her Bed #shorts",
-   "privacy": "private",
-   "published": "2026-12-29T08:28:39Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "bJG9fzrLroY",
-   "title": "The Hidden Compartment #shorts",
-   "privacy": "private",
-   "published": "2026-12-29T08:28:37Z",
-   "duration": "PT23S",
-   "total_views": 0
-  },
-  {
-   "video": "ViGI3ipdNSE",
-   "title": "The Lost Jewel",
-   "privacy": "private",
-   "published": "2026-12-29T08:28:31Z",
-   "duration": "PT2M59S",
-   "total_views": 0
-  },
-  {
-   "video": "2YDMs51h27E",
-   "title": "Six Years Of Silence #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T18:00:35Z",
-   "duration": "PT24S",
-   "total_views": 1
-  },
-  {
-   "video": "_8VO9e5Wp74",
-   "title": "The Forgotten Box #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T16:00:16Z",
-   "duration": "PT19S",
-   "total_views": 1
+   "total_views": 37
   },
   {
    "video": "cHpa6WM9-SU",
@@ -289,15 +365,7 @@
    "privacy": "public",
    "published": "2026-12-28T15:00:28Z",
    "duration": "PT2M54S",
-   "total_views": 0
-  },
-  {
-   "video": "PCeONyV0QBA",
-   "title": "The Perfect Note #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T13:00:31Z",
-   "duration": "PT19S",
-   "total_views": 76
+   "total_views": 1
   },
   {
    "video": "AU8xSrZU0yA",
@@ -306,14 +374,6 @@
    "published": "2026-12-27T19:00:07Z",
    "duration": "PT21S",
    "total_views": 0
-  },
-  {
-   "video": "xP7b3ldFQVE",
-   "title": "She Hid Something in the Cake, But What Was It?",
-   "privacy": "public",
-   "published": "2026-12-27T17:00:07Z",
-   "duration": "PT2M48S",
-   "total_views": 1
   },
   {
    "video": "sJLcnGWwcB8",

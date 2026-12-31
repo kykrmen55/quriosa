@@ -1,0 +1,150 @@
+{
+ "id": "012-the-race-to-mars",
+ "status": "ready",
+ "news": false,
+ "why": "After a series of Mars mission stories, a fresh take on the space race brings a different level of drama and unexpected twists.",
+ "title": "The Race to Mars",
+ "title_options": [
+  "The Final Push to Mars",
+  "Mars Countdown",
+  "Red Planet Rush"
+ ],
+ "topic": "A seasoned astronaut and a rookie engineer vie for a spot on the next Mars mission, but one betrayal leads to an unexpected twist in their journey.",
+ "category": "story",
+ "publish": {
+  "description_hook": "Two women, one dream, and the ultimate space race that tested their friendship and ambition.",
+  "tags": [
+   "space",
+   "astronomy",
+   "competition",
+   "friendship",
+   "betrayal"
+  ],
+  "playlist": "Plot Twist Stories"
+ },
+ "format": "mystery",
+ "style": "classic",
+ "outro_text": "In space, even the closest of friends can be adversaries.",
+ "thumbnail": {
+  "headline": "She had never expected to face her former mentor in a competition to reach Mars. But she had to win at any cost.",
+  "highlight": "Two women, one dream, and the ultimate space race.",
+  "badge": "Space & Universe",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Initial Ambition",
+   "vqueries": [
+    "space mission launch",
+    "astronaut training camp"
+   ],
+   "text": "In the dimly lit launch room, Elena and Dr. Olivia Martinez stood side by side, their hearts pounding with adrenaline. Elena's eyes gleamed with fierce determination as she looked into Olivia's intense gaze. \"'We have to push harder. We can both be the first woman on Mars,' \" Elena declared, her voice steady yet filled with resolve. \"'Let's make history together.'\" Olivia's smile was warm, yet her eyes held a steely resolve. \"I'm with you every step of the way,\" she replied, her voice barely above a whisper, as if they shared a secret bond.",
+   "queries": [
+    "woman in training camp",
+    "two women hugging",
+    "mission launch countdown"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Talent and Envy",
+   "vqueries": [
+    "astronomical data analysis",
+    "team meeting"
+   ],
+   "text": "Back in the lab, Elena stared at the glowing screens, her heart pounding with the weight of the data. “This could get us to Mars,” she told Olivia, whose skeptical gaze made her hesitate. “But I need to finish the analysis first.” Tension hung thick in the air as Olivia’s frustration rose. ‘You’re taking too long. I can do it faster,’ she muttered. “Fine, do it, but it’s my mission,” Elena replied, her voice tinged with resignation.",
+   "queries": [
+    "woman analyzing data",
+    "two women in lab",
+    "team meeting"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Betrayal Strikes",
+   "vqueries": [
+    "disappointed look",
+    "secret message"
+   ],
+   "text": "Olivia found a hidden note from the project manager. 'Elena knows critical information. Recommend she be removed from the mission.' She crumpled the note and approached Elena. 'I need to talk to you privately,' she said, her voice cold. Elena's expression faltered. 'What does this mean for our mission?' Olivia handed her the note, the betrayal clear in her eyes.",
+   "queries": [
+    "woman receiving note",
+    "disappointment in room",
+    "secret message"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "chapter": "A Lone Fighter",
+   "vqueries": [
+    "struggle alone",
+    "conference call"
+   ],
+   "text": "Elena found herself alone in the stark conference room. 'Elena, I have your report here,' her manager said, his voice cold and final. She felt a heavy weight settle in her chest. 'But I... I worked hard on this!' she protested, her voice cracking. 'It's not enough,' he replied, 'You’re out.' Tears welled up, but she forced them back. 'Fine, but I’ll prove you wrong,' she vowed, her resolve steeling against the injustice.",
+   "queries": [
+    "confused astronaut in room",
+    "conference call",
+    "astronauts working alone"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Unexpected Ally",
+   "vqueries": [
+    "last-minute support",
+    "unexpected teammate"
+   ],
+   "text": "Olivia joined Elena in the final days of the grueling competition. \"I didn’t want to turn against you,\" she admitted, her voice heavy with regret. \"But you left me no choice.\" Elena looked up, surprise etched on her face. \"Olivia, if we win, it’s both of us,\" she countered, her eyes burning with determination. \"Let's finish this together.\" The bond between them flickered back to life. Olivia felt a surge of resolve as they worked side by side, pushing each other to their limits.",
+   "queries": [
+    "two women working together",
+    "last-minute support",
+    "unexpected team formation"
+   ],
+   "pauses": [],
+   "sfx": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Hidden Note",
+   "text": "Elena meticulously analyzed the data until midnight. Olivia kept checking her watch, growing impatient. The note slipped out of Olivia's pocket during the meeting. Elena read it, realizing why Olivia was so distant.",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "A Shared Secret in the Lab",
+   "text": "She worked beside him, their experiments a blur of numbers and graphs. He never mentioned her late-night coding sessions or her unasked questions. When he suddenly quit, she found his notes: 'She's the only one who truly understood.'",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Secrets in the Launch Room",
+   "text": "They had been partners for years, testing spacecraft designs. Tonight, they stood in the launch room, facing their greatest challenge yet. The data flickered, hinting at a breakthrough or disaster. Just then, someone entered with a sealed envelope, shaking their world.",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

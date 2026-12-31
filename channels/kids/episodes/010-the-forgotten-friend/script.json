@@ -1,6 +1,6 @@
 {
  "id": "010-the-forgotten-friend",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "The twist reveals the secret behind an old childhood friendship.",
  "title": "The Forgotten Friend",
@@ -42,7 +42,15 @@
     "nostalgic smile"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [
+    2,
+    3
+   ],
+   "bad_v": [
+    0,
+    1
+   ]
   },
   {
    "id": "s02",
@@ -57,7 +65,16 @@
     "admiration"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -72,7 +89,12 @@
     "betrayal"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    0,
+    3
+   ]
   },
   {
    "id": "s04",
@@ -87,7 +109,12 @@
     "apology"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [],
+   "bad_v": [
+    0,
+    1
+   ]
   },
   {
    "id": "s05",
@@ -102,7 +129,18 @@
     "plans for future"
    ],
    "pauses": [],
-   "sfx": []
+   "sfx": [],
+   "bad": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "bad_v": [
+    1,
+    2,
+    3
+   ]
   }
  ],
  "shorts": [
@@ -137,6 +175,18 @@
    ],
    "picks": [],
    "hits": []
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../004-he-left-but-did-he-forget/thumbnail.png",
+   "title": "He Left, But Did He Forget?",
+   "video_id": "dcuIFNdU-zY"
+  },
+  {
+   "thumb": "../005-she-hid-something-in-the-cake-but-what-w/thumbnail.png",
+   "title": "She Hid Something in the Cake, But What Was It?",
+   "video_id": "xP7b3ldFQVE"
   }
  ]
 }

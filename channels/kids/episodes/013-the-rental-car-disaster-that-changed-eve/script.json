@@ -1,0 +1,152 @@
+{
+ "id": "013-the-rental-car-disaster-that-changed-eve",
+ "status": "ready",
+ "news": false,
+ "why": "Exploring the unexpected consequences of a rental car decision.",
+ "title": "The Rental Car Disaster That Changed Everything",
+ "title_options": [
+  "The Worst Car Decision I've Ever Made",
+  "When a Rental Car Turned into a Disaster"
+ ],
+ "topic": "Unexpected Life Changes",
+ "category": "story",
+ "publish": {
+  "description_hook": "A woman picks up a rental car with a casual smile, only to discover the biggest surprise of her life hidden inside the trunk.",
+  "tags": [
+   "unexpected life changes",
+   "stranger in the trunk",
+   "rental car disaster"
+  ],
+  "playlist": "Unexpected Life Changes"
+ },
+ "format": "what-if",
+ "style": "classic",
+ "outro_text": "Sometimes, the smallest decisions can change your life forever.",
+ "thumbnail": {
+  "headline": "The Rental Car Disaster That Changed Everything",
+  "highlight": "Discover the biggest surprise in the trunk.",
+  "badge": "Twist",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Pickup",
+   "vqueries": [
+    "woman smiling pickup",
+    "car dealership lot",
+    "new car smell"
+   ],
+   "text": "Lila walked into the car dealership with a casual smile, feeling good about her spontaneous decision to rent a car for the weekend trip. She had always been an impulsive traveler and decided to go on a solo adventure to the nearby mountains without much planning. As she handed over her credit card, the receptionist asked her to fill in some forms. Lila signed on autopilot, her mind already drifting to the scenic road ahead.",
+   "queries": [
+    "woman smiling pickup",
+    "car dealership lot",
+    "new car smell"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Drive to the Mountains",
+   "vqueries": [
+    "man sleeping in trunk",
+    "mountain road",
+    "scenic view"
+   ],
+   "text": "After a smooth drive through the scenic mountain road, Lila parked the car at the campsite. As she got out to set up camp, she noticed something peculiar – the rear door was ajar. Curious, she peered into the trunk and gasped. A man was sleeping inside the trunk of her car, covered in a blanket. Panic surged through her as she realized the stranger might have stowed away for shelter from the weather.",
+   "queries": [
+    "man sleeping in trunk",
+    "mountain road",
+    "scenic view"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "chapter": "Confrontation",
+   "vqueries": [
+    "confrontation in campsite",
+    "campsite view",
+    "stranger awakening"
+   ],
+   "text": "Terrified, Lila approached the man in the trunk. ‘What are you doing here? ’ she demanded. The stranger slowly uncovered his face, looking dazed. His name was Jack, and he had a rough-looking beard. Jack explained that he had lost his way in the storm and found shelter in the trunk. Lila was relieved but also confused about why he chose her car. They spent the night discussing their situations, and a strange bond formed between them.",
+   "queries": [
+    "confrontation in campsite",
+    "campsite view",
+    "stranger awakening"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "chapter": "Morning Surprise",
+   "vqueries": [
+    "morning surprise",
+    "campfire",
+    "breakfast setup"
+   ],
+   "text": "As they woke up to the sound of birds singing, Lila remembered the morning after her spontaneous decision. The rental car had been just the beginning. Jack revealed that he had been following her, waiting for the moment to intervene. Lila felt a mix of gratitude and unease as she learned that Jack had orchestrated this meeting to offer her help and guidance in life. The morning surprise wasn’t what she expected from renting a car for a fun weekend trip.",
+   "queries": [
+    "morning surprise",
+    "campfire",
+    "breakfast setup"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "chapter": "New Friendship",
+   "vqueries": [
+    "new friendship",
+    "campfire talk",
+    "sharing stories"
+   ],
+   "text": "From that day on, Lila and Jack became close friends. Jack’s unexpected arrival shook her world. “Why did you show up?” Lila asked, eyes wide with surprise. Jack’s smile was filled with warmth as he explained about his spontaneous car rental and how it led them to these breathtaking mountains. Jack’s arrival taught Lila about trust and the power of unexpected connections. The spontaneous car rental that started as a fun adventure quickly became a significant turning point in her journey. They continued their friendship beyond the rugged peaks, and Lila realized that sometimes, the smallest decisions can lead to the most profound outcomes.",
+   "queries": [
+    "new friendship",
+    "campfire talk",
+    "sharing stories"
+   ],
+   "pauses": [],
+   "sfx": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Stranger in the Trunk",
+   "text": "She parked at the campsite, unaware of the passenger in the trunk. She heard a soft snore and panic gripped her. A stranger slept, wrapped in a blanket. She approached, demanding, 'What were you thinking?' His bearded face emerged, bewildered. Jack explained he followed her destiny.",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "The Cat's Secret Birthday",
+   "text": "She fed him daily for months, but never knew his true identity. He always mewed from the rooftop, never coming down. One night, she found a tiny kitten in her laundry basket. Next to it was a note: 'Thank you for a year of warmth. Happy birthday, little one.'",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Car Dealership Mystery",
+   "text": "She walked into the car dealership, feeling confident about her spontaneous decision. The receptionist asked for forms; she signed without much thought. Suddenly, the smooth drive felt off when she spotted something odd in her rearview mirror. A stranger was sleeping in the trunk.",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}
