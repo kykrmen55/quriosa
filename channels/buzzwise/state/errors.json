@@ -702,5 +702,15 @@
   "traceback": "NoneType: None\n",
   "fixed": true,
   "fix": "Wrote episode 020 (ready) so the queue is filled; next runs publish it"
+ },
+ {
+  "time": "2026-12-31T14:56:36Z",
+  "channel": "buzzwise",
+  "episode": "-",
+  "step": "fronta scénářů",
+  "error": "queue empty in catch-up run",
+  "output_tail": [],
+  "traceback": "NoneType: None\n",
+  "fixed": false
  }
 ]
