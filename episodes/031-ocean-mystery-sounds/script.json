@@ -44,9 +44,9 @@
    "video_id": "JYzb9cdZnIk"
   },
   {
-   "thumb": "../007-antikythera/thumbnail.png",
-   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
-   "video_id": "NwTzPIkgpR4"
+   "thumb": "../005-gorilla-ladder/thumbnail.png",
+   "title": "Two Gorillas Built a Living Ladder to Beat a Fence",
+   "video_id": "VMtvPvzwagE"
   }
  ],
  "thumbnail": {
@@ -263,7 +263,11 @@
     "ocean underwater",
     "deep sea"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3,
+    7
+   ],
    "sfx": [
     [
      "ping",
@@ -293,7 +297,20 @@
     "ocean underwater",
     "submarine"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
    "sfx": [
     [
      "whoosh",
@@ -319,7 +336,9 @@
     "arctic ice",
     "ocean waves"
    ],
-   "bad": [],
+   "bad": [
+    0
+   ],
    "sfx": [
     [
      "whoosh",
@@ -345,14 +364,21 @@
     "iceberg",
     "antarctica"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    4
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Dark_Fog.mp3"
+   "music": "Dark_Fog.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s05",
@@ -367,7 +393,9 @@
    "vqueries": [
     "ocean"
    ],
-   "bad": [],
+   "bad": [
+    0
+   ],
    "sfx": [
     [
      "whoosh",
@@ -401,7 +429,10 @@
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0
+   ]
   },
   {
    "id": "s07",
@@ -420,14 +451,24 @@
     "map",
     "ocean waves"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Investigations.mp3"
+   "music": "Investigations.mp3",
+   "bad_v": [
+    0,
+    3
+   ]
   },
   {
    "id": "s08",
@@ -446,7 +487,9 @@
     "whale",
     "ocean underwater"
    ],
-   "bad": [],
+   "bad": [
+    1
+   ],
    "sfx": [
     [
      "whoosh",
@@ -472,7 +515,11 @@
     "whale",
     "ocean underwater"
    ],
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
@@ -498,7 +545,15 @@
     "ocean waves",
     "deep sea"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
    "sfx": [
     [
      "whoosh",
@@ -524,14 +579,19 @@
     "iceberg",
     "antarctica"
    ],
-   "bad": [],
+   "bad": [
+    4
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lost_Frontier.mp3"
+   "music": "Lost_Frontier.mp3",
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s12",
@@ -550,14 +610,27 @@
     "laboratory",
     "ocean waves"
    ],
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Lost_Frontier.mp3"
+   "music": "Lost_Frontier.mp3",
+   "bad_v": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "id": "s13",
@@ -583,7 +656,10 @@
      "end"
     ]
    ],
-   "music": "Lost_Frontier.mp3"
+   "music": "Lost_Frontier.mp3",
+   "bad_v": [
+    2
+   ]
   },
   {
    "id": "s14",
@@ -609,7 +685,10 @@
      "end"
     ]
    ],
-   "music": "Lost_Frontier.mp3"
+   "music": "Lost_Frontier.mp3",
+   "bad_v": [
+    2
+   ]
   },
   {
    "id": "s15",
@@ -690,5 +769,5 @@
    ]
   }
  ],
- "status": "ready"
+ "status": "uploaded"
 }

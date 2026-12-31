@@ -1,11 +1,11 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "days": 28,
  "channel": {
-  "viewCount": "16962",
+  "viewCount": "17236",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "124"
+  "videoCount": "128"
  },
  "videos": [
   {
@@ -624,6 +624,21 @@
    "total_views": 39
   },
   {
+   "video": "CUmBQtumGcA",
+   "views": 37,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 97.33,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Apollo 8 Was Never Meant to Go to the Moon #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T12:00:23Z",
+   "duration": "PT24S",
+   "total_views": 37
+  },
+  {
    "video": "MDGKwZ7TSPs",
    "views": 34,
    "estimatedMinutesWatched": 3,
@@ -654,23 +669,8 @@
    "total_views": 29
   },
   {
-   "video": "CUmBQtumGcA",
-   "views": 28,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 96.34,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Apollo 8 Was Never Meant to Go to the Moon #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T12:00:23Z",
-   "duration": "PT24S",
-   "total_views": 37
-  },
-  {
    "video": "VMtvPvzwagE",
-   "views": 23,
+   "views": 24,
    "estimatedMinutesWatched": 52,
    "averageViewDuration": 165,
    "averageViewPercentage": 27.529999999999998,
@@ -850,12 +850,12 @@
   },
   {
    "video": "vWPFUDrLNXo",
-   "views": 8,
+   "views": 9,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 5,
-   "averageViewPercentage": 23.33,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 31.46,
    "subscribersGained": 0,
-   "likes": 0,
+   "likes": 1,
    "shares": 0,
    "title": "Getting to Mercury Took Eight Years #shorts",
    "privacy": "public",
@@ -954,6 +954,21 @@
    "total_views": 7
   },
   {
+   "video": "WiaI5j8skno",
+   "views": 5,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 96.04,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "They Were Faster Than Any Human Before #shorts",
+   "privacy": "public",
+   "published": "2026-12-25T15:00:16Z",
+   "duration": "PT25S",
+   "total_views": 5
+  },
+  {
    "video": "_2L8AOcb788",
    "views": 5,
    "estimatedMinutesWatched": 2,
@@ -966,7 +981,7 @@
    "privacy": "public",
    "published": "2026-12-09T19:00:09Z",
    "duration": "PT9M4S",
-   "total_views": 5
+   "total_views": 6
   },
   {
    "video": "bO55uO986bQ",
@@ -1104,21 +1119,6 @@
    "total_views": 4
   },
   {
-   "video": "WiaI5j8skno",
-   "views": 4,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 34,
-   "averageViewPercentage": 138.48,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "They Were Faster Than Any Human Before #shorts",
-   "privacy": "public",
-   "published": "2026-12-25T15:00:16Z",
-   "duration": "PT25S",
-   "total_views": 5
-  },
-  {
    "video": "DjWhh2xefwI",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -1132,6 +1132,21 @@
    "published": "2026-12-14T16:00:21Z",
    "duration": "PT11M37S",
    "total_views": 3
+  },
+  {
+   "video": "KS2Vr07PHe8",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 23.36,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Spacecraft Just Reached Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T12:00:25Z",
+   "duration": "PT28S",
+   "total_views": 2
   },
   {
    "video": "Li7kdpV7stM",
@@ -1176,6 +1191,21 @@
    "privacy": "public",
    "published": "2026-12-23T12:00:24Z",
    "duration": "PT28S",
+   "total_views": 3
+  },
+  {
+   "video": "PG7GaF903Mw",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 23.3,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Record Set by Accident Lasted 56 Years #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T13:00:15Z",
+   "duration": "PT26S",
    "total_views": 3
   },
   {
@@ -1239,6 +1269,21 @@
    "total_views": 3
   },
   {
+   "video": "uRHtN3ZAGiE",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 25.56,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "One of These Stars Would Burn You Instantly #shorts",
+   "privacy": "public",
+   "published": "2026-12-22T15:00:11Z",
+   "duration": "PT27S",
+   "total_views": 3
+  },
+  {
    "video": "AA9jF7kF5YM",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1269,21 +1314,6 @@
    "total_views": 2
   },
   {
-   "video": "KS2Vr07PHe8",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Two Spacecraft Just Reached Mercury #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T12:00:25Z",
-   "duration": "PT28S",
-   "total_views": 2
-  },
-  {
    "video": "M62JLKHp9aU",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1297,6 +1327,21 @@
    "published": "2026-12-22T18:00:12Z",
    "duration": "PT27S",
    "total_views": 2
+  },
+  {
+   "video": "QE8Pptcu0C0",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 67.07,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Nine Days in Space Equal 28 Trips Around Earth #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T18:00:08Z",
+   "duration": "PT27S",
+   "total_views": 14
   },
   {
    "video": "WRV6w9cR4K8",
@@ -1341,6 +1386,36 @@
    "privacy": "public",
    "published": "2026-12-17T18:00:08Z",
    "duration": "PT8M34S",
+   "total_views": 2
+  },
+  {
+   "video": "_U7hkRNW5bU",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 31.120000000000005,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "344 Things Could Have Killed This Telescope #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T13:00:20Z",
+   "duration": "PT26S",
+   "total_views": 3
+  },
+  {
+   "video": "bizdd6q-bTk",
+   "views": 2,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 65,
+   "averageViewPercentage": 15.68,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "How Will NASA's Dragonfly Fly on Titan?",
+   "privacy": "public",
+   "published": "2026-12-24T15:00:06Z",
+   "duration": "PT7M",
    "total_views": 2
   },
   {
@@ -1419,21 +1494,6 @@
    "total_views": 2
   },
   {
-   "video": "uRHtN3ZAGiE",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 6,
-   "averageViewPercentage": 25.56,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "One of These Stars Would Burn You Instantly #shorts",
-   "privacy": "public",
-   "published": "2026-12-22T15:00:11Z",
-   "duration": "PT27S",
-   "total_views": 3
-  },
-  {
    "video": "4dyZY5njCy4",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1476,7 +1536,7 @@
    "privacy": "public",
    "published": "2026-12-27T19:00:10Z",
    "duration": "PT28S",
-   "total_views": 2
+   "total_views": 4
   },
   {
    "video": "DpuPw6Zu0y4",
@@ -1509,36 +1569,6 @@
    "total_views": 1
   },
   {
-   "video": "_U7hkRNW5bU",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 7,
-   "averageViewPercentage": 27.65,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "344 Things Could Have Killed This Telescope #shorts",
-   "privacy": "public",
-   "published": "2026-12-26T13:00:20Z",
-   "duration": "PT26S",
-   "total_views": 2
-  },
-  {
-   "video": "bizdd6q-bTk",
-   "views": 1,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 65,
-   "averageViewPercentage": 15.68,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "How Will NASA's Dragonfly Fly on Titan?",
-   "privacy": "public",
-   "published": "2026-12-24T15:00:06Z",
-   "duration": "PT7M",
-   "total_views": 2
-  },
-  {
    "video": "dLbuqoWAvMQ",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1552,6 +1582,21 @@
    "published": "2026-12-18T22:00:07Z",
    "duration": "PT9M2S",
    "total_views": 1
+  },
+  {
+   "video": "jw4uWBH0TyQ",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 0.95,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Ride Through the Longest Railway Tunnel on Earth",
+   "privacy": "public",
+   "published": "2026-12-20T21:00:30Z",
+   "duration": "PT8M44S",
+   "total_views": 4
   },
   {
    "video": "sbWGtWYTLy0",
@@ -1599,6 +1644,70 @@
    "total_views": 0
   },
   {
+   "video": "76IdSsL73AQ",
+   "title": "How a Spacecraft Touched the Sun #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T18:00:01Z",
+   "duration": "PT26S",
+   "total_views": 111
+  },
+  {
+   "video": "TGaKj8aaeDs",
+   "title": "How Close Did Parker Solar Probe Get to the Sun?",
+   "privacy": "public",
+   "published": "2026-12-30T16:00:25Z",
+   "duration": "PT6M21S",
+   "total_views": 0
+  },
+  {
+   "video": "xZu690E9tBM",
+   "title": "The Sun's Air Is Hotter Than Its Surface #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T15:00:29Z",
+   "duration": "PT25S",
+   "total_views": 74
+  },
+  {
+   "video": "Y569176GdXM",
+   "title": "Faster Than Anything Humans Ever Built #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T13:00:10Z",
+   "duration": "PT29S",
+   "total_views": 106
+  },
+  {
+   "video": "rzM4o4Q3eCQ",
+   "title": "Modern Concrete vs Roman Concrete #shorts",
+   "privacy": "private",
+   "published": "2026-12-30T11:00:47Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "KEFLECfN1kE",
+   "title": "The Largest Unreinforced Dome Ever #shorts",
+   "privacy": "private",
+   "published": "2026-12-30T11:00:46Z",
+   "duration": "PT25S",
+   "total_views": 0
+  },
+  {
+   "video": "NSt-GGUVxb4",
+   "title": "Roman Concrete Could Heal Itself #shorts",
+   "privacy": "private",
+   "published": "2026-12-30T11:00:43Z",
+   "duration": "PT28S",
+   "total_views": 0
+  },
+  {
+   "video": "Kuf1RIhHc4E",
+   "title": "Why Roman Concrete Lasts 2,000 Years (It Heals Itself)",
+   "privacy": "private",
+   "published": "2026-12-30T11:00:28Z",
+   "duration": "PT6M39S",
+   "total_views": 0
+  },
+  {
    "video": "wwQdKDh2P6E",
    "title": "Tardigrades Are Not Indestructible. Here's What Actually Kills Them",
    "privacy": "public",
@@ -1612,7 +1721,7 @@
    "privacy": "public",
    "published": "2026-12-29T17:00:34Z",
    "duration": "PT28S",
-   "total_views": 766
+   "total_views": 730
   },
   {
    "video": "iaOKnLFH0nE",
@@ -1620,7 +1729,7 @@
    "privacy": "public",
    "published": "2026-12-29T15:00:35Z",
    "duration": "PT28S",
-   "total_views": 33
+   "total_views": 42
   },
   {
    "video": "HYRPcMvIRiM",
@@ -1628,47 +1737,7 @@
    "privacy": "public",
    "published": "2026-12-29T12:00:29Z",
    "duration": "PT29S",
-   "total_views": 16
-  },
-  {
-   "video": "76IdSsL73AQ",
-   "title": "How a Spacecraft Touched the Sun #shorts",
-   "privacy": "private",
-   "published": "2026-12-29T11:39:16Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "xZu690E9tBM",
-   "title": "The Sun's Air Is Hotter Than Its Surface #shorts",
-   "privacy": "private",
-   "published": "2026-12-29T11:39:10Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "Y569176GdXM",
-   "title": "Faster Than Anything Humans Ever Built #shorts",
-   "privacy": "private",
-   "published": "2026-12-29T11:39:06Z",
-   "duration": "PT29S",
-   "total_views": 0
-  },
-  {
-   "video": "TGaKj8aaeDs",
-   "title": "How Close Did Parker Solar Probe Get to the Sun?",
-   "privacy": "private",
-   "published": "2026-12-29T11:38:39Z",
-   "duration": "PT6M21S",
-   "total_views": 0
-  },
-  {
-   "video": "QE8Pptcu0C0",
-   "title": "Nine Days in Space Equal 28 Trips Around Earth #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T18:00:08Z",
-   "duration": "PT27S",
-   "total_views": 8
+   "total_views": 20
   },
   {
    "video": "gWgIaHmWQ2I",
@@ -1676,7 +1745,7 @@
    "privacy": "public",
    "published": "2026-12-28T16:00:27Z",
    "duration": "PT27S",
-   "total_views": 13
+   "total_views": 15
   },
   {
    "video": "Vu9JeGWn0jY",
@@ -1685,14 +1754,6 @@
    "published": "2026-12-28T15:00:33Z",
    "duration": "PT6M49S",
    "total_views": 0
-  },
-  {
-   "video": "PG7GaF903Mw",
-   "title": "A Record Set by Accident Lasted 56 Years #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T13:00:15Z",
-   "duration": "PT26S",
-   "total_views": 3
   },
   {
    "video": "sSr9Fv-DvpQ",
@@ -1741,14 +1802,6 @@
    "published": "2026-12-21T18:00:11Z",
    "duration": "PT8M25S",
    "total_views": 0
-  },
-  {
-   "video": "jw4uWBH0TyQ",
-   "title": "Ride Through the Longest Railway Tunnel on Earth",
-   "privacy": "public",
-   "published": "2026-12-20T21:00:30Z",
-   "duration": "PT8M44S",
-   "total_views": 3
   },
   {
    "video": "CFpXSGE-4lI",

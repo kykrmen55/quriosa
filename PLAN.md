@@ -1,14 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **st 30. 12. 17:00** – How Close Did Parker Solar Probe Get to the Sun?
-Připravených scénářů ve frontě: **5**
+Další video vyjde: **čt 31. 12. 18:00** – Why Roman Concrete Lasts 2,000 Years (It Heals Itself)
+Připravených scénářů ve frontě: **4**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| st 23. 12. 13:00 | Short | An Asteroid Held a Piece of ATP | https://youtu.be/NEx0t2KbTPE |
-| st 23. 12. 15:00 | Short | Scientists Made Tea From an Asteroid | https://youtu.be/LSN3zNBk4WY |
-| st 23. 12. 18:00 | Video | What Did NASA Find in the Asteroid Bennu Sample? | https://youtu.be/0FQR0Wv1aLk |
-| st 23. 12. 20:00 | Short | Bennu Has Life's Ingredients but No Life | https://youtu.be/1hQ0UT3xs40 |
 | čt 24. 12. 14:00 | Short | NASA Is Sending a Drone to Saturn's Moon | https://youtu.be/qGBeNR5QLF4 |
 | čt 24. 12. 16:00 | Video | How Will NASA's Dragonfly Fly on Titan? | https://youtu.be/bizdd6q-bTk |
 | čt 24. 12. 17:00 | Short | Flying Is 40 Times Easier on Titan | https://youtu.be/MsDpEXNkCtk |
@@ -41,3 +37,7 @@ Připravených scénářů ve frontě: **5**
 | čt 31. 12. 15:00 | Short | The Largest Unreinforced Dome Ever | https://youtu.be/KEFLECfN1kE |
 | čt 31. 12. 18:00 | Video | Why Roman Concrete Lasts 2,000 Years (It Heals Itself) | https://youtu.be/Kuf1RIhHc4E |
 | čt 31. 12. 20:00 | Short | Modern Concrete vs Roman Concrete | https://youtu.be/rzM4o4Q3eCQ |
+| pá 1. 1. 14:00 | Short | A Whale Calls at a Frequency Nobody Else Does | https://youtu.be/mUYRyWQYVT0 |
+| pá 1. 1. 16:00 | Video | 5 Mysterious Ocean Sounds Scientists Recorded (And What Made Them) | https://youtu.be/0UZSJ4Wkljc |
+| pá 1. 1. 17:00 | Short | The Bloop Was Heard 5,000 Kilometres Away | https://youtu.be/kjFU0Z5S1uo |
+| pá 1. 1. 19:00 | Short | Canada's Ocean Ping Is Still Unsolved | https://youtu.be/lfbwNKtekHc |
