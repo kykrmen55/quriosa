@@ -4,10 +4,6 @@ Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| čt 24. 12. 14:00 | Short | A Gun You Pick Up Can't Be Upgraded | https://youtu.be/rGqQLSwWV00 |
-| čt 24. 12. 16:00 | Video | GTA 6 Weapons Guide: 7 Ammu-Nation Things to Know | https://youtu.be/b7cONs0QKdc |
-| čt 24. 12. 17:00 | Short | GTA 6 Never Truly Loses Your Guns | https://youtu.be/o_wcZx75P9w |
-| čt 24. 12. 19:00 | Short | GTA 6 Has 24 Ammu-Nation Stores | https://youtu.be/2ePJYEmwx_g |
 | pá 25. 12. 13:00 | Short | GTA 6 Cash in Your Pocket Isn't Safe | https://youtu.be/ykwDsvCv8xk |
 | pá 25. 12. 16:00 | Short | The Boring GTA 6 Money Habit | https://youtu.be/n2QR6yACelc |
 | pá 25. 12. 18:00 | Short | The Safest Money in GTA 6 | https://youtu.be/LgLz5xHVIwI |
