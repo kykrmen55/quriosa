@@ -452,5 +452,15 @@
   "output_tail": [],
   "traceback": "NoneType: None\n",
   "fixed": false
+ },
+ {
+  "time": "2027-01-01T22:10:40Z",
+  "channel": "gta6",
+  "episode": "-",
+  "step": "fronta scénářů",
+  "error": "queue empty in catch-up run",
+  "output_tail": [],
+  "traceback": "NoneType: None\n",
+  "fixed": false
  }
 ]
