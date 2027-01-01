@@ -1,6 +1,6 @@
 {
  "id": "011-the-hidden-truth",
- "status": "ready",
+ "status": "uploaded",
  "news": false,
  "why": "Exploring the twists in relationships and hidden secrets",
  "title": "The Hidden Truth",
@@ -51,7 +51,24 @@
    "pause_caption": "",
    "music": "Warm_Hugs.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s02",
@@ -74,7 +91,22 @@
    "pause_caption": "",
    "music": "Warm_Hugs.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s03",
@@ -97,7 +129,17 @@
    "pause_caption": "",
    "music": "Warm_Hugs.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "id": "s04",
@@ -120,7 +162,26 @@
    "pause_caption": "",
    "music": "Warm_Hugs.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ]
   },
   {
    "id": "s05",
@@ -143,7 +204,16 @@
    "pause_caption": "",
    "music": "Warm_Hugs.mp3",
    "subscribe": false,
-   "bad": []
+   "bad": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    8,
+    9
+   ]
   }
  ],
  "shorts": [
@@ -178,6 +248,18 @@
    ],
    "picks": [],
    "hits": []
+  }
+ ],
+ "next_videos": [
+  {
+   "thumb": "../004-he-left-but-did-he-forget/thumbnail.png",
+   "title": "He Left, But Did He Forget?",
+   "video_id": "dcuIFNdU-zY"
+  },
+  {
+   "thumb": "../005-she-hid-something-in-the-cake-but-what-w/thumbnail.png",
+   "title": "She Hid Something in the Cake, But What Was It?",
+   "video_id": "xP7b3ldFQVE"
   }
  ]
 }

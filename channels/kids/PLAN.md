@@ -1,7 +1,7 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **čt 31. 12. 18:00** – Revenge Is Sweet... Until It Hits You in the Face
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **pá 1. 1. 16:00** – The Forgotten Friend
+Připravených scénářů ve frontě: **2**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -37,3 +37,7 @@ Připravených scénářů ve frontě: **3**
 | pá 1. 1. 16:00 | Video | The Forgotten Friend | https://youtu.be/AMoruKTvhSI |
 | pá 1. 1. 17:00 | Short | A Secret Behind The Door | https://youtu.be/PPev0xaxe_g |
 | pá 1. 1. 19:00 | Short | Childhood Secrets Unveiled | https://youtu.be/DW3GuI8S81w |
+| so 2. 1. 13:00 | Short | Lost in Maps | https://youtu.be/11g4J2iUmww |
+| so 2. 1. 16:00 | Short | A Gift in the Mail | https://youtu.be/BkLdAEDIEXM |
+| so 2. 1. 18:00 | Short | Childhood Secrets Unveiled | https://youtu.be/4FOvkH1Kay8 |
+| so 2. 1. 19:00 | Video | The Hidden Truth | https://youtu.be/t-sxYL_Ghsk |

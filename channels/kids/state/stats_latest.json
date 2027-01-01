@@ -1,11 +1,11 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "days": 28,
  "channel": {
-  "viewCount": "1427",
+  "viewCount": "1579",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "32"
+  "videoCount": "36"
  },
  "videos": [
   {
@@ -55,7 +55,7 @@
   },
   {
    "video": "PCeONyV0QBA",
-   "views": 74,
+   "views": 76,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 10,
    "averageViewPercentage": 55.03,
@@ -66,7 +66,7 @@
    "privacy": "public",
    "published": "2026-12-28T13:00:31Z",
    "duration": "PT19S",
-   "total_views": 76
+   "total_views": 77
   },
   {
    "video": "fa5A7-Finac",
@@ -112,6 +112,36 @@
    "published": "2026-12-25T15:00:22Z",
    "duration": "PT15S",
    "total_views": 60
+  },
+  {
+   "video": "QbnQjf5UVV4",
+   "views": 57,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 54.2,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Shadows in the Habitat #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T17:00:24Z",
+   "duration": "PT19S",
+   "total_views": 59
+  },
+  {
+   "video": "rCWp3WNHIXc",
+   "views": 37,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 50.38,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Echoes of Silence #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T12:00:29Z",
+   "duration": "PT21S",
+   "total_views": 37
   },
   {
    "video": "iCUHHfw7YqI",
@@ -189,6 +219,21 @@
    "total_views": 2
   },
   {
+   "video": "K3mZtFOqZL8",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 112.46000000000001,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Midnight Bites #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T15:00:22Z",
+   "duration": "PT17S",
+   "total_views": 34
+  },
+  {
    "video": "2YDMs51h27E",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -201,7 +246,7 @@
    "privacy": "public",
    "published": "2026-12-28T18:00:35Z",
    "duration": "PT24S",
-   "total_views": 2
+   "total_views": 3
   },
   {
    "video": "UXo_GiFGwfg",
@@ -264,12 +309,76 @@
    "total_views": 1
   },
   {
+   "video": "DwqlocLtOIk",
+   "title": "Shadows of Guilt #shorts",
+   "privacy": "public",
+   "published": "2026-12-31T19:00:18Z",
+   "duration": "PT19S",
+   "total_views": 3
+  },
+  {
+   "video": "CWfAQx9E0OA",
+   "title": "Revenge Is Sweet... Until It Hits You in the Face",
+   "privacy": "public",
+   "published": "2026-12-31T17:00:11Z",
+   "duration": "PT3M2S",
+   "total_views": 0
+  },
+  {
+   "video": "tc4uzPMR9Fc",
+   "title": "The Late Night Snacks #shorts",
+   "privacy": "public",
+   "published": "2026-12-31T14:00:13Z",
+   "duration": "PT18S",
+   "total_views": 128
+  },
+  {
+   "video": "cnjYsnWzf4Q",
+   "title": "The Last Picture #shorts",
+   "privacy": "public",
+   "published": "2026-12-31T12:00:22Z",
+   "duration": "PT21S",
+   "total_views": 0
+  },
+  {
+   "video": "DW3GuI8S81w",
+   "title": "Childhood Secrets Unveiled #shorts",
+   "privacy": "private",
+   "published": "2026-12-31T08:50:38Z",
+   "duration": "PT16S",
+   "total_views": 0
+  },
+  {
+   "video": "PPev0xaxe_g",
+   "title": "A Secret Behind The Door #shorts",
+   "privacy": "private",
+   "published": "2026-12-31T08:50:35Z",
+   "duration": "PT22S",
+   "total_views": 0
+  },
+  {
+   "video": "zEgHuWff7iw",
+   "title": "A Silent Watcher’s Truth Revealed #shorts",
+   "privacy": "private",
+   "published": "2026-12-31T08:50:32Z",
+   "duration": "PT17S",
+   "total_views": 0
+  },
+  {
+   "video": "AMoruKTvhSI",
+   "title": "The Forgotten Friend",
+   "privacy": "private",
+   "published": "2026-12-31T08:50:26Z",
+   "duration": "PT2M51S",
+   "total_views": 0
+  },
+  {
    "video": "WWbBtmeIZEM",
    "title": "An Unexpected Discovery #shorts",
    "privacy": "public",
    "published": "2026-12-30T18:00:25Z",
    "duration": "PT25S",
-   "total_views": 10
+   "total_views": 17
   },
   {
    "video": "ViGI3ipdNSE",
@@ -285,7 +394,7 @@
    "privacy": "public",
    "published": "2026-12-30T15:00:05Z",
    "duration": "PT23S",
-   "total_views": 6
+   "total_views": 10
   },
   {
    "video": "bJG9fzrLroY",
@@ -293,39 +402,7 @@
    "privacy": "public",
    "published": "2026-12-30T13:00:12Z",
    "duration": "PT23S",
-   "total_views": 54
-  },
-  {
-   "video": "DwqlocLtOIk",
-   "title": "Shadows of Guilt #shorts",
-   "privacy": "private",
-   "published": "2026-12-30T09:00:37Z",
-   "duration": "PT19S",
-   "total_views": 0
-  },
-  {
-   "video": "tc4uzPMR9Fc",
-   "title": "The Late Night Snacks #shorts",
-   "privacy": "private",
-   "published": "2026-12-30T09:00:35Z",
-   "duration": "PT18S",
-   "total_views": 0
-  },
-  {
-   "video": "cnjYsnWzf4Q",
-   "title": "The Last Picture #shorts",
-   "privacy": "private",
-   "published": "2026-12-30T09:00:33Z",
-   "duration": "PT21S",
-   "total_views": 0
-  },
-  {
-   "video": "CWfAQx9E0OA",
-   "title": "Revenge Is Sweet... Until It Hits You in the Face",
-   "privacy": "private",
-   "published": "2026-12-30T09:00:26Z",
-   "duration": "PT3M2S",
-   "total_views": 0
+   "total_views": 58
   },
   {
    "video": "bxw7wEa9G08",
@@ -334,30 +411,6 @@
    "published": "2026-12-29T18:00:14Z",
    "duration": "PT3M",
    "total_views": 0
-  },
-  {
-   "video": "QbnQjf5UVV4",
-   "title": "Shadows in the Habitat #shorts",
-   "privacy": "public",
-   "published": "2026-12-29T17:00:24Z",
-   "duration": "PT19S",
-   "total_views": 56
-  },
-  {
-   "video": "K3mZtFOqZL8",
-   "title": "Midnight Bites #shorts",
-   "privacy": "public",
-   "published": "2026-12-29T15:00:22Z",
-   "duration": "PT17S",
-   "total_views": 33
-  },
-  {
-   "video": "rCWp3WNHIXc",
-   "title": "Echoes of Silence #shorts",
-   "privacy": "public",
-   "published": "2026-12-29T12:00:29Z",
-   "duration": "PT21S",
-   "total_views": 37
   },
   {
    "video": "cHpa6WM9-SU",
