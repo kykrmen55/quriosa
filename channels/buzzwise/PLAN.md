@@ -4,10 +4,6 @@ Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| čt 24. 12. 14:00 | Short | SpaceX Caught Both Halves of Starship | https://youtu.be/Ct9YnY3rzH8 |
-| čt 24. 12. 16:00 | Video | Starship Flight 16: SpaceX Caught the Ship and Booster | https://youtu.be/zevX-t2D7Gc |
-| čt 24. 12. 17:00 | Short | This Spaceship Flew 22 Hours Then Got Caught | https://youtu.be/JnSCJxTiknI |
-| čt 24. 12. 19:00 | Short | Eleven Years to the Day | https://youtu.be/f5Hg3yqi-ZU |
 | pá 25. 12. 13:00 | Short | Voyager 1 Went Silent for 35 Days | https://youtu.be/WJZpuobiFvg |
 | pá 25. 12. 16:00 | Short | Every Voyager Command Takes Two Days | https://youtu.be/zFlUt9RiFEM |
 | pá 25. 12. 18:00 | Short | Voyager 1 Is One Light-Day Away | https://youtu.be/ioJ05jsuJjw |
