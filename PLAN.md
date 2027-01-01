@@ -1,14 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **čt 31. 12. 18:00** – Why Roman Concrete Lasts 2,000 Years (It Heals Itself)
-Připravených scénářů ve frontě: **4**
+Další video vyjde: **pá 1. 1. 16:00** – 5 Mysterious Ocean Sounds Scientists Recorded (And What Made Them)
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| čt 24. 12. 14:00 | Short | NASA Is Sending a Drone to Saturn's Moon | https://youtu.be/qGBeNR5QLF4 |
-| čt 24. 12. 16:00 | Video | How Will NASA's Dragonfly Fly on Titan? | https://youtu.be/bizdd6q-bTk |
-| čt 24. 12. 17:00 | Short | Flying Is 40 Times Easier on Titan | https://youtu.be/MsDpEXNkCtk |
-| čt 24. 12. 19:00 | Short | Dragonfly Has to Bring Its Own Neutrons | https://youtu.be/jlMSEANDcpo |
 | pá 25. 12. 13:00 | Short | Apollo 8 Was Never Meant to Go to the Moon | https://youtu.be/CUmBQtumGcA |
 | pá 25. 12. 16:00 | Short | They Were Faster Than Any Human Before | https://youtu.be/WiaI5j8skno |
 | pá 25. 12. 18:00 | Short | The Famous Photo of Earth Was Taken at the Moon | https://youtu.be/Ik-tHua_Pz0 |
@@ -41,3 +37,7 @@ Připravených scénářů ve frontě: **4**
 | pá 1. 1. 16:00 | Video | 5 Mysterious Ocean Sounds Scientists Recorded (And What Made Them) | https://youtu.be/0UZSJ4Wkljc |
 | pá 1. 1. 17:00 | Short | The Bloop Was Heard 5,000 Kilometres Away | https://youtu.be/kjFU0Z5S1uo |
 | pá 1. 1. 19:00 | Short | Canada's Ocean Ping Is Still Unsolved | https://youtu.be/lfbwNKtekHc |
+| so 2. 1. 13:00 | Short | A Roman Cup That Changes Color | https://youtu.be/M_FikAxPt3I |
+| so 2. 1. 16:00 | Short | Roman Glass With Gold Inside | https://youtu.be/mYbUcK4Ge7M |
+| so 2. 1. 18:00 | Short | 1,000 Times Thinner Than a Hair | https://youtu.be/2LGQjNqgbnk |
+| so 2. 1. 19:00 | Video | Why Does This 1,700-Year-Old Roman Cup Change Color? | https://youtu.be/87H_V4LQyZw |

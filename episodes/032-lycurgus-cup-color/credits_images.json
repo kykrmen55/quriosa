@@ -1,0 +1,589 @@
+{
+ "s01": [
+  {
+   "title": "File:British Museum at night 2024-12-20.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/British_Museum_at_night_2024-12-20.jpg/1920px-British_Museum_at_night_2024-12-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:British_Museum_at_night_2024-12-20.jpg",
+   "license": "CC0",
+   "artist": "Andy Li",
+   "file": "img/s01/00.jpg",
+   "query": "British Museum",
+   "clip_score": 0.32
+  }
+ ],
+ "s02": [
+  {
+   "title": "File:British Museum at night 2024-12-20.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/British_Museum_at_night_2024-12-20.jpg/1920px-British_Museum_at_night_2024-12-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:British_Museum_at_night_2024-12-20.jpg",
+   "license": "CC0",
+   "artist": "Andy Li",
+   "file": "img/s02/00.jpg",
+   "query": "British Museum",
+   "clip_score": 0.32
+  }
+ ],
+ "s03": [
+  {
+   "title": "File:Glass cage cup fragment MET DP293021.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Glass_cage_cup_fragment_MET_DP293021.jpg/1920px-Glass_cage_cup_fragment_MET_DP293021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_cage_cup_fragment_MET_DP293021.jpg",
+   "license": "CC0",
+   "artist": "",
+   "file": "img/s03/00.jpg",
+   "query": "Dichroic glass",
+   "clip_score": 0.289
+  },
+  {
+   "title": "File:Glass cage cup fragment MET DP292063.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Glass_cage_cup_fragment_MET_DP292063.jpg/1920px-Glass_cage_cup_fragment_MET_DP292063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_cage_cup_fragment_MET_DP292063.jpg",
+   "license": "CC0",
+   "artist": "",
+   "file": "img/s03/01.jpg",
+   "query": "Dichroic glass",
+   "clip_score": 0.28
+  },
+  {
+   "title": "File:Beer bottles 2018 G1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Beer_bottles_2018_G1.jpg/1920px-Beer_bottles_2018_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Beer_bottles_2018_G1.jpg",
+   "license": "Public domain",
+   "artist": "George Chernilevsky",
+   "file": "img/s03/02.jpg",
+   "query": "Glass colors",
+   "clip_score": 0.308
+  },
+  {
+   "title": "File:Vitral em Igreja Santa Efigenia.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Vitral_em_Igreja_Santa_Efigenia.jpg/1920px-Vitral_em_Igreja_Santa_Efigenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitral_em_Igreja_Santa_Efigenia.jpg",
+   "license": "CC0",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
+   "file": "img/s03/03.jpg",
+   "query": "Glass colors",
+   "clip_score": 0.26
+  },
+  {
+   "title": "File:Basílica de nuestra señora de la Chiquinquira.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Bas%C3%ADlica_de_nuestra_se%C3%B1ora_de_la_Chiquinquira.jpg/1920px-Bas%C3%ADlica_de_nuestra_se%C3%B1ora_de_la_Chiquinquira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_nuestra_se%C3%B1ora_de_la_Chiquinquira.jpg",
+   "license": "CC0",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
+   "file": "img/s03/04.jpg",
+   "query": "Glass colors",
+   "clip_score": 0.251
+  }
+ ],
+ "s04": [],
+ "s05": [],
+ "s06": [
+  {
+   "title": "File:Transmission Electron Microscope (NIH BioArt 514).png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Transmission_Electron_Microscope_%28NIH_BioArt_514%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Transmission_Electron_Microscope_(NIH_BioArt_514).png",
+   "license": "Public domain",
+   "artist": "Courtesy of NIAID\n\nRyan Kissinger",
+   "file": "img/s06/00.jpg",
+   "query": "Transmission electron microscope",
+   "clip_score": 0.281
+  },
+  {
+   "title": "File:Nanoparticle; Gold (5978123772).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nanoparticle%3B_Gold_%285978123772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Nanoparticle;_Gold_(5978123772).jpg",
+   "license": "Public domain",
+   "artist": "National Institute of Standards and Technology",
+   "file": "img/s06/01.jpg",
+   "query": "Gold nanoparticles",
+   "clip_score": 0.294
+  },
+  {
+   "title": "File:Nanoparticles (5940478291).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nanoparticles_%285940478291%29.jpg/1920px-Nanoparticles_%285940478291%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nanoparticles_(5940478291).jpg",
+   "license": "Public domain",
+   "artist": "National Institute of Standards and Technology",
+   "file": "img/s06/02.jpg",
+   "query": "Gold nanoparticles",
+   "clip_score": 0.314
+  },
+  {
+   "title": "File:Barbara McClintock (1902-1992) shown in her laboratory in 1947.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Barbara_McClintock_%281902-1992%29_shown_in_her_laboratory_in_1947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg",
+   "license": "Public domain",
+   "artist": "Smithsonian Institution/Science Service; Restored by Adam Cuerden",
+   "file": "img/s06/03.jpg",
+   "query": "Microscope",
+   "clip_score": 0.272
+  }
+ ],
+ "s07": [
+  {
+   "title": "File:PM and a human hair.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/PM_and_a_human_hair.jpg/1920px-PM_and_a_human_hair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PM_and_a_human_hair.jpg",
+   "license": "Public domain",
+   "artist": "Environmental Protection Agency",
+   "file": "img/s07/00.jpg",
+   "query": "Human hair",
+   "clip_score": 0.23
+  },
+  {
+   "title": "File:Discarded human hair in front of barber shop.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Discarded_human_hair_in_front_of_barber_shop.jpg/1920px-Discarded_human_hair_in_front_of_barber_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Discarded_human_hair_in_front_of_barber_shop.jpg",
+   "license": "CC0",
+   "artist": "Fumikas Sagisavas",
+   "file": "img/s07/01.jpg",
+   "query": "Human hair",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:Hair Salon In Iran.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hair_Salon_In_Iran.jpg/1920px-Hair_Salon_In_Iran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hair_Salon_In_Iran.jpg",
+   "license": "CC0",
+   "artist": "Mostafameraji",
+   "file": "img/s07/02.jpg",
+   "query": "Human hair",
+   "clip_score": 0.237
+  }
+ ],
+ "s08": [
+  {
+   "title": "File:Dispersive prism.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Dispersive_prism.png/1920px-Dispersive_prism.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dispersive_prism.png",
+   "license": "CC0",
+   "artist": "Kelvinsong",
+   "file": "img/s08/00.jpg",
+   "query": "Prism light",
+   "clip_score": 0.353
+  },
+  {
+   "title": "File:Prism flat rainbow (cropped).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Prism_flat_rainbow_%28cropped%29.jpg/1920px-Prism_flat_rainbow_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Prism_flat_rainbow_(cropped).jpg",
+   "license": "CC0",
+   "artist": "User:Kelvinsong",
+   "file": "img/s08/01.jpg",
+   "query": "Prism light",
+   "clip_score": 0.36
+  },
+  {
+   "title": "File:PrismDispersion.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/PrismDispersion.png/1920px-PrismDispersion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PrismDispersion.png",
+   "license": "CC0",
+   "artist": "PhysicsEtc",
+   "file": "img/s08/02.jpg",
+   "query": "Prism light",
+   "clip_score": 0.322
+  },
+  {
+   "title": "File:Argentina 1828 8 Escudos.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Argentina_1828_8_Escudos.jpg/1920px-Argentina_1828_8_Escudos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Argentina_1828_8_Escudos.jpg",
+   "license": "Public domain",
+   "artist": "National Museum of American History\n",
+   "file": "img/s08/03.jpg",
+   "query": "Gold",
+   "clip_score": 0.267
+  },
+  {
+   "title": "File:The Sounds of Earth Record Cover - GPN-2000-001978.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/1920px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL",
+   "file": "img/s08/04.jpg",
+   "query": "Gold",
+   "clip_score": 0.256
+  },
+  {
+   "title": "File:Monnaie en or, Lucanie, Métaponte.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Monnaie_en_or%2C_Lucanie%2C_M%C3%A9taponte.jpg/1920px-Monnaie_en_or%2C_Lucanie%2C_M%C3%A9taponte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Monnaie_en_or,_Lucanie,_M%C3%A9taponte.jpg",
+   "license": "CC0",
+   "artist": "Unknown authorUnknown author / National Library of France",
+   "file": "img/s08/05.jpg",
+   "query": "Gold",
+   "clip_score": 0.27
+  },
+  {
+   "title": "File:Monnaie de Bactriane, Eucratide I, face.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Monnaie_de_Bactriane%2C_Eucratide_I%2C_face.jpg/1920px-Monnaie_de_Bactriane%2C_Eucratide_I%2C_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Monnaie_de_Bactriane,_Eucratide_I,_face.jpg",
+   "license": "Public domain",
+   "artist": "Eucratides I / BnF",
+   "file": "img/s08/06.jpg",
+   "query": "Gold",
+   "clip_score": 0.253
+  },
+  {
+   "title": "File:Golden dagger with lions mycaenean collection NAMA 8710 Athens Greece.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Golden_dagger_with_lions_mycaenean_collection_NAMA_8710_Athens_Greece.jpg/1920px-Golden_dagger_with_lions_mycaenean_collection_NAMA_8710_Athens_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Golden_dagger_with_lions_mycaenean_collection_NAMA_8710_Athens_Greece.jpg",
+   "license": "CC0",
+   "artist": "Jebulon",
+   "file": "img/s08/07.jpg",
+   "query": "Gold",
+   "clip_score": 0.237
+  },
+  {
+   "title": "File:Gold crater P15 007072 2010 XI 21N031W.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Gold_crater_P15_007072_2010_XI_21N031W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Gold_crater_P15_007072_2010_XI_21N031W.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s08/08.jpg",
+   "query": "Gold",
+   "clip_score": 0.236
+  }
+ ],
+ "s09": [
+  {
+   "title": "File:Argentina 1828 8 Escudos.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Argentina_1828_8_Escudos.jpg/1920px-Argentina_1828_8_Escudos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Argentina_1828_8_Escudos.jpg",
+   "license": "Public domain",
+   "artist": "National Museum of American History\n",
+   "file": "img/s09/00.jpg",
+   "query": "Gold",
+   "clip_score": 0.267
+  },
+  {
+   "title": "File:The Sounds of Earth Record Cover - GPN-2000-001978.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/1920px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL",
+   "file": "img/s09/01.jpg",
+   "query": "Gold",
+   "clip_score": 0.256
+  },
+  {
+   "title": "File:Monnaie en or, Lucanie, Métaponte.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Monnaie_en_or%2C_Lucanie%2C_M%C3%A9taponte.jpg/1920px-Monnaie_en_or%2C_Lucanie%2C_M%C3%A9taponte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Monnaie_en_or,_Lucanie,_M%C3%A9taponte.jpg",
+   "license": "CC0",
+   "artist": "Unknown authorUnknown author / National Library of France",
+   "file": "img/s09/02.jpg",
+   "query": "Gold",
+   "clip_score": 0.27
+  },
+  {
+   "title": "File:Monnaie de Bactriane, Eucratide I, face.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Monnaie_de_Bactriane%2C_Eucratide_I%2C_face.jpg/1920px-Monnaie_de_Bactriane%2C_Eucratide_I%2C_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Monnaie_de_Bactriane,_Eucratide_I,_face.jpg",
+   "license": "Public domain",
+   "artist": "Eucratides I / BnF",
+   "file": "img/s09/03.jpg",
+   "query": "Gold",
+   "clip_score": 0.253
+  },
+  {
+   "title": "File:Golden dagger with lions mycaenean collection NAMA 8710 Athens Greece.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Golden_dagger_with_lions_mycaenean_collection_NAMA_8710_Athens_Greece.jpg/1920px-Golden_dagger_with_lions_mycaenean_collection_NAMA_8710_Athens_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Golden_dagger_with_lions_mycaenean_collection_NAMA_8710_Athens_Greece.jpg",
+   "license": "CC0",
+   "artist": "Jebulon",
+   "file": "img/s09/04.jpg",
+   "query": "Gold",
+   "clip_score": 0.237
+  },
+  {
+   "title": "File:Gold crater P15 007072 2010 XI 21N031W.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Gold_crater_P15_007072_2010_XI_21N031W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Gold_crater_P15_007072_2010_XI_21N031W.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s09/05.jpg",
+   "query": "Gold",
+   "clip_score": 0.225
+  }
+ ],
+ "s10": [],
+ "s11": [
+  {
+   "title": "File:Rothschild Jew.Encyclopedia 1912, Band 10, S.491.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rothschild_Jew.Encyclopedia_1912%2C_Band_10%2C_S.491.jpg/1920px-Rothschild_Jew.Encyclopedia_1912%2C_Band_10%2C_S.491.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Rothschild_Jew.Encyclopedia_1912,_Band_10,_S.491.jpg",
+   "license": "Public domain",
+   "artist": "Jewish Encyclopedia (Funk and Wagnalls, 1912), Band 10, Seite 491 \n\nhttps://books.google.de/books?hl=de&amp;id=-ZNetFAlF",
+   "file": "img/s11/00.jpg",
+   "query": "Rothschild family",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:Arbeiders bezig met het etiketteren van wijnflessen in de Rothschild wijnkelders, Bestanddeelnr 255-1608.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Arbeiders_bezig_met_het_etiketteren_van_wijnflessen_in_de_Rothschild_wijnkelders%2C_Bestanddeelnr_255-1608.jpg/1920px-Arbeiders_bezig_met_het_etiketteren_van_wijnflessen_in_de_Rothschild_wijnkelders%2C_Bestanddeelnr_255-1608.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Arbeiders_bezig_met_het_etiketteren_van_wijnflessen_in_de_Rothschild_wijnkelders,_Bestanddeelnr_255-1608.jpg",
+   "license": "CC0",
+   "artist": "Willem van de Poll",
+   "file": "img/s11/01.jpg",
+   "query": "Rothschild family",
+   "clip_score": 0.225
+  },
+  {
+   "title": "File:British Museum at night 2024-12-20.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/British_Museum_at_night_2024-12-20.jpg/1920px-British_Museum_at_night_2024-12-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:British_Museum_at_night_2024-12-20.jpg",
+   "license": "CC0",
+   "artist": "Andy Li",
+   "file": "img/s11/02.jpg",
+   "query": "British Museum",
+   "clip_score": 0.32
+  },
+  {
+   "title": "File:Albert Bierstadt - A Storm in the Rocky Mountains, Mt. Rosalie - Google Art Project.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Albert_Bierstadt_-_A_Storm_in_the_Rocky_Mountains%2C_Mt._Rosalie_-_Google_Art_Project.jpg/1920px-Albert_Bierstadt_-_A_Storm_in_the_Rocky_Mountains%2C_Mt._Rosalie_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_A_Storm_in_the_Rocky_Mountains,_Mt._Rosalie_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Albert Bierstadt",
+   "file": "img/s11/03.jpg",
+   "query": "Art Fund",
+   "clip_score": 0.235
+  },
+  {
+   "title": "File:Pedro Américo - Independência ou Morte - Google Art Project.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg/1920px-Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Pedro Américo",
+   "file": "img/s11/04.jpg",
+   "query": "Art Fund",
+   "clip_score": 0.236
+  },
+  {
+   "title": "File:Augustus Leopold Egg - The Travelling Companions - Google Art Project.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Augustus_Leopold_Egg_-_The_Travelling_Companions_-_Google_Art_Project.jpg/1920px-Augustus_Leopold_Egg_-_The_Travelling_Companions_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Augustus_Leopold_Egg_-_The_Travelling_Companions_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Augustus Egg",
+   "file": "img/s11/05.jpg",
+   "query": "Art Fund",
+   "clip_score": 0.233
+  },
+  {
+   "title": "File:Leonardo da Vinci - Ginevra de' Benci - Google Art Project.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Leonardo_da_Vinci_-_Ginevra_de%27_Benci_-_Google_Art_Project.jpg/1920px-Leonardo_da_Vinci_-_Ginevra_de%27_Benci_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Ginevra_de%27_Benci_-_Google_Art_Project.jpg",
+   "license": "Public domain",
+   "artist": "Leonardo da Vinci",
+   "file": "img/s11/06.jpg",
+   "query": "Art Fund",
+   "clip_score": 0.243
+  },
+  {
+   "title": "File:Peter Paul Rubens - The Fall of Phaeton (National Gallery of Art).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Peter_Paul_Rubens_-_The_Fall_of_Phaeton_%28National_Gallery_of_Art%29.jpg/1920px-Peter_Paul_Rubens_-_The_Fall_of_Phaeton_%28National_Gallery_of_Art%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Fall_of_Phaeton_(National_Gallery_of_Art).jpg",
+   "license": "Public domain",
+   "artist": "Peter Paul Rubens",
+   "file": "img/s11/07.jpg",
+   "query": "Art Fund",
+   "clip_score": 0.224
+  },
+  {
+   "title": "File:Emile Bernard Le salon 1890 Dallas Museum of Art, The Eugene and Margaret McDermott Art Fund, Inc.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emile_Bernard_Le_salon_1890_Dallas_Museum_of_Art%2C_The_Eugene_and_Margaret_McDermott_Art_Fund%2C_Inc.jpg/1920px-Emile_Bernard_Le_salon_1890_Dallas_Museum_of_Art%2C_The_Eugene_and_Margaret_McDermott_Art_Fund%2C_Inc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Bernard_Le_salon_1890_Dallas_Museum_of_Art,_The_Eugene_and_Margaret_McDermott_Art_Fund,_Inc.jpg",
+   "license": "Public domain",
+   "artist": "Poro amara",
+   "file": "img/s11/08.jpg",
+   "query": "Art Fund",
+   "clip_score": 0.25
+  }
+ ],
+ "s12": [
+  {
+   "title": "File:Spiral staircase in the Vatican Museums from bottom 02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Spiral_staircase_in_the_Vatican_Museums_from_bottom_02.jpg/1920px-Spiral_staircase_in_the_Vatican_Museums_from_bottom_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spiral_staircase_in_the_Vatican_Museums_from_bottom_02.jpg",
+   "license": "CC0",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
+   "file": "img/s12/00.jpg",
+   "query": "Museum archive",
+   "clip_score": 0.246
+  },
+  {
+   "title": "File:Life Saint-Austremoine Issoire bottom n2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Life_Saint-Austremoine_Issoire_bottom_n2.jpg/1920px-Life_Saint-Austremoine_Issoire_bottom_n2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Life_Saint-Austremoine_Issoire_bottom_n2.jpg",
+   "license": "Public domain",
+   "artist": "\nFrançois Taureilles (French, died first quarter of the 20th century)",
+   "file": "img/s12/01.jpg",
+   "query": "Glass",
+   "clip_score": 0.21
+  }
+ ],
+ "s13": [
+  {
+   "title": "File:SRS at 60 -- The Glass Apparatus Lab (5228279598).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/SRS_at_60_--_The_Glass_Apparatus_Lab_%285228279598%29.jpg/1920px-SRS_at_60_--_The_Glass_Apparatus_Lab_%285228279598%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:SRS_at_60_--_The_Glass_Apparatus_Lab_(5228279598).jpg",
+   "license": "Public domain",
+   "artist": "Savannah River Site",
+   "file": "img/s13/00.jpg",
+   "query": "Glass lab",
+   "clip_score": 0.259
+  },
+  {
+   "title": "File:Pittsburgh Plate Glass Company workers prepare to remove molten glass from oven for pouring.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Pittsburgh_Plate_Glass_Company_workers_prepare_to_remove_molten_glass_from_oven_for_pouring.jpg/1920px-Pittsburgh_Plate_Glass_Company_workers_prepare_to_remove_molten_glass_from_oven_for_pouring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Plate_Glass_Company_workers_prepare_to_remove_molten_glass_from_oven_for_pouring.jpg",
+   "license": "Public domain",
+   "artist": "W.C. Persons",
+   "file": "img/s13/01.jpg",
+   "query": "Molten glass",
+   "clip_score": 0.269
+  },
+  {
+   "title": "File:THE INTERIOR OF THE 2500 DEGREE F. FURNACE WHERE CRUSHED BOTTLES ARE MADE INTO MOLTEN GLASS. PART OF A NEW GLASS... - NARA - 543707.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/THE_INTERIOR_OF_THE_2500_DEGREE_F._FURNACE_WHERE_CRUSHED_BOTTLES_ARE_MADE_INTO_MOLTEN_GLASS._PART_OF_A_NEW_GLASS..._-_NARA_-_543707.jpg/1920px-THE_INTERIOR_OF_THE_2500_DEGREE_F._FURNACE_WHERE_CRUSHED_BOTTLES_ARE_MADE_INTO_MOLTEN_GLASS._PART_OF_A_NEW_GLASS..._-_NARA_-_543707.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:THE_INTERIOR_OF_THE_2500_DEGREE_F._FURNACE_WHERE_CRUSHED_BOTTLES_ARE_MADE_INTO_MOLTEN_GLASS._PART_OF_A_NEW_GLASS..._-_NARA_-_543707.jpg",
+   "license": "Public domain",
+   "artist": "Bill Gillette",
+   "file": "img/s13/02.jpg",
+   "query": "Molten glass",
+   "clip_score": 0.287
+  },
+  {
+   "title": "File:Adding molten glass to neck of carboy to make rim - DPLA - 6c9a28481c9d8bc365aba94aa6af27ce.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Adding_molten_glass_to_neck_of_carboy_to_make_rim_-_DPLA_-_6c9a28481c9d8bc365aba94aa6af27ce.jpg/1920px-Adding_molten_glass_to_neck_of_carboy_to_make_rim_-_DPLA_-_6c9a28481c9d8bc365aba94aa6af27ce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Adding_molten_glass_to_neck_of_carboy_to_make_rim_-_DPLA_-_6c9a28481c9d8bc365aba94aa6af27ce.jpg",
+   "license": "Public domain",
+   "artist": "",
+   "file": "img/s13/03.jpg",
+   "query": "Molten glass",
+   "clip_score": 0.293
+  }
+ ],
+ "s14": [
+  {
+   "title": "File:Giovanni Paolo Panini – Ancient Rome.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Giovanni_Paolo_Panini_%E2%80%93_Ancient_Rome.jpg/1920px-Giovanni_Paolo_Panini_%E2%80%93_Ancient_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_%E2%80%93_Ancient_Rome.jpg",
+   "license": "Public domain",
+   "artist": "Giovanni Paolo Panini",
+   "file": "img/s14/00.jpg",
+   "query": "Ancient Rome",
+   "clip_score": 0.25
+  },
+  {
+   "title": "File:Historical map of ancient Rome of the 1st century CE published in Italy in 1570.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Historical_map_of_ancient_Rome_of_the_1st_century_CE_published_in_Italy_in_1570.jpg/1920px-Historical_map_of_ancient_Rome_of_the_1st_century_CE_published_in_Italy_in_1570.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Historical_map_of_ancient_Rome_of_the_1st_century_CE_published_in_Italy_in_1570.jpg",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "file": "img/s14/01.jpg",
+   "query": "Ancient Rome",
+   "clip_score": 0.25
+  },
+  {
+   "title": "File:Ancient Rome MET DT1418.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ancient_Rome_MET_DT1418.jpg/1920px-Ancient_Rome_MET_DT1418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ancient_Rome_MET_DT1418.jpg",
+   "license": "CC0",
+   "artist": "Giovanni Paolo Panini",
+   "file": "img/s14/02.jpg",
+   "query": "Ancient Rome",
+   "clip_score": 0.249
+  },
+  {
+   "title": "File:Map of Aqueducts of Ancient Rome.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Map_of_Aqueducts_of_Ancient_Rome.png/1920px-Map_of_Aqueducts_of_Ancient_Rome.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Map_of_Aqueducts_of_Ancient_Rome.png",
+   "license": "Public domain",
+   "artist": "Rodolfo Lanciani",
+   "file": "img/s14/03.jpg",
+   "query": "Ancient Rome",
+   "clip_score": 0.215
+  },
+  {
+   "title": "File:Ancient Rome MET LC-52 63 1-1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ancient_Rome_MET_LC-52_63_1-1.jpg/1920px-Ancient_Rome_MET_LC-52_63_1-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ancient_Rome_MET_LC-52_63_1-1.jpg",
+   "license": "CC0",
+   "artist": "Giovanni Paolo Panini",
+   "file": "img/s14/04.jpg",
+   "query": "Ancient Rome",
+   "clip_score": 0.241
+  },
+  {
+   "title": "File:Ancient Rome MET LC-52 63 1-2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ancient_Rome_MET_LC-52_63_1-2.jpg/1920px-Ancient_Rome_MET_LC-52_63_1-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ancient_Rome_MET_LC-52_63_1-2.jpg",
+   "license": "CC0",
+   "artist": "Giovanni Paolo Panini",
+   "file": "img/s14/05.jpg",
+   "query": "Ancient Rome",
+   "clip_score": 0.262
+  },
+  {
+   "title": "File:Barbara McClintock (1902-1992) shown in her laboratory in 1947.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Barbara_McClintock_%281902-1992%29_shown_in_her_laboratory_in_1947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg",
+   "license": "Public domain",
+   "artist": "Smithsonian Institution/Science Service; Restored by Adam Cuerden",
+   "file": "img/s14/06.jpg",
+   "query": "Microscope",
+   "clip_score": 0.233
+  },
+  {
+   "title": "File:Life Saint-Austremoine Issoire bottom n2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Life_Saint-Austremoine_Issoire_bottom_n2.jpg/1920px-Life_Saint-Austremoine_Issoire_bottom_n2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Life_Saint-Austremoine_Issoire_bottom_n2.jpg",
+   "license": "Public domain",
+   "artist": "\nFrançois Taureilles (French, died first quarter of the 20th century)",
+   "file": "img/s14/07.jpg",
+   "query": "Glass",
+   "clip_score": 0.227
+  }
+ ],
+ "s15": [
+  {
+   "title": "File:British Museum at night 2024-12-20.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/British_Museum_at_night_2024-12-20.jpg/1920px-British_Museum_at_night_2024-12-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:British_Museum_at_night_2024-12-20.jpg",
+   "license": "CC0",
+   "artist": "Andy Li",
+   "file": "img/s15/00.jpg",
+   "query": "British Museum",
+   "clip_score": 0.32
+  },
+  {
+   "title": "File:British Museum Roman Empire 18022019 Mould-blown glass bottle Fish 5836.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/British_Museum_Roman_Empire_18022019_Mould-blown_glass_bottle_Fish_5836.jpg/1920px-British_Museum_Roman_Empire_18022019_Mould-blown_glass_bottle_Fish_5836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:British_Museum_Roman_Empire_18022019_Mould-blown_glass_bottle_Fish_5836.jpg",
+   "license": "CC0",
+   "artist": "Vassil",
+   "file": "img/s15/01.jpg",
+   "query": "Roman glass",
+   "clip_score": 0.28
+  },
+  {
+   "title": "File:Glass cage cup fragment MET DP293021.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Glass_cage_cup_fragment_MET_DP293021.jpg/1920px-Glass_cage_cup_fragment_MET_DP293021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_cage_cup_fragment_MET_DP293021.jpg",
+   "license": "CC0",
+   "artist": "",
+   "file": "img/s15/02.jpg",
+   "query": "Dichroic glass",
+   "clip_score": 0.289
+  },
+  {
+   "title": "File:Glass cage cup fragment MET DP292063.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Glass_cage_cup_fragment_MET_DP292063.jpg/1920px-Glass_cage_cup_fragment_MET_DP292063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_cage_cup_fragment_MET_DP292063.jpg",
+   "license": "CC0",
+   "artist": "",
+   "file": "img/s15/03.jpg",
+   "query": "Dichroic glass",
+   "clip_score": 0.28
+  }
+ ]
+}
