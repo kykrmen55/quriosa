@@ -1,6 +1,6 @@
 {
  "id": "030-apollo-moon-dust-earth-water",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Science story of Dec 29, 2026: PNAS study (Gargano et al., UNM/LPI) on Apollo regolith oxygen isotopes limits meteorites as source of Earth's water; verified via UNM release on ScienceDaily and NASA.",
  "title": "Where Did Earth's Water Come From? Apollo Moon Rocks Weigh In",
@@ -60,8 +60,15 @@
     "meteor shower"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": [],
+   "bad": [
+    1,
+    2,
+    3
+   ],
+   "bad_v": [
+    8,
+    9
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -84,7 +91,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": [],
+   "bad_v": [
+    7
+   ],
    "music": "Dark_Fog.mp3"
   },
   {
@@ -107,7 +116,12 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": [],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -130,7 +144,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": [],
+   "bad_v": [
+    5
+   ],
    "music": "Dark_Fog.mp3"
   },
   {
@@ -153,7 +169,10 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": [],
+   "bad_v": [
+    6,
+    7
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -176,7 +195,10 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": [],
+   "bad_v": [
+    8,
+    9
+   ],
    "music": "Dark_Fog.mp3"
   },
   {
@@ -198,8 +220,21 @@
     "meteorite"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": [],
+   "bad": [
+    0,
+    1,
+    4
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -221,7 +256,11 @@
     "moon surface"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    4
+   ],
    "bad_v": [],
    "music": "Dark_Fog.mp3"
   },
@@ -244,7 +283,9 @@
     "numbers screen"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0
+   ],
    "bad_v": [],
    "music": "Lightless_Dawn.mp3"
   },
@@ -267,7 +308,10 @@
     "earth from space"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    7
+   ],
    "bad_v": [],
    "music": "Dark_Fog.mp3"
   },
@@ -290,7 +334,10 @@
     "ocean waves"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    2,
+    3
+   ],
    "bad_v": [],
    "music": "Lightless_Dawn.mp3"
   },
@@ -313,7 +360,12 @@
     "planet core animation"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    2,
+    3,
+    5,
+    6
+   ],
    "bad_v": [],
    "music": "Dark_Fog.mp3"
   },
@@ -336,7 +388,12 @@
     "earth from space"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4
+   ],
    "bad_v": [],
    "music": "Lightless_Dawn.mp3"
   },
@@ -359,7 +416,10 @@
     "earth from space"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    6,
+    7
+   ],
    "bad_v": [],
    "music": "Dark_Fog.mp3"
   },
@@ -382,7 +442,10 @@
     "moon surface"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    13
+   ],
    "bad_v": [],
    "music": "Lightless_Dawn.mp3"
   },
@@ -428,7 +491,12 @@
     "earth from space"
    ],
    "subscribe": false,
-   "bad": [],
+   "bad": [
+    0,
+    1,
+    3,
+    4
+   ],
    "bad_v": [],
    "music": "Lightless_Dawn.mp3"
   }
@@ -670,14 +738,14 @@
  },
  "next_videos": [
   {
-   "thumb": "../006-europa-clipper-earth/thumbnail.png",
-   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
-   "video_id": "WMkNP-5hUQg"
+   "thumb": "../019-colorado-shrew-new-mammal/thumbnail.png",
+   "title": "New Mammal Found in the US: The Miipuvuchi Shrew Explained",
+   "video_id": "Xs3EcOF56xg"
   },
   {
-   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
-   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
-   "video_id": "B1gFYpyOUgA"
+   "thumb": "../004-terra-satellite-ends/thumbnail.png",
+   "title": "NASA's Earth Watcher Just Went Silent After 27 Years",
+   "video_id": "7PR1pABCFbM"
   }
  ]
 }

@@ -1,13 +1,10 @@
 # Plán vydávání – Buzzwise
 
+Další video vyjde: **so 2. 1. 19:00** – Where Did Earth's Water Come From? Apollo Moon Rocks Weigh In
 Připravených scénářů ve frontě: **0**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 25. 12. 13:00 | Short | Voyager 1 Went Silent for 35 Days | https://youtu.be/WJZpuobiFvg |
-| pá 25. 12. 16:00 | Short | Every Voyager Command Takes Two Days | https://youtu.be/zFlUt9RiFEM |
-| pá 25. 12. 18:00 | Short | Voyager 1 Is One Light-Day Away | https://youtu.be/ioJ05jsuJjw |
-| pá 25. 12. 19:00 | Video | Voyager 1 Is Talking Again: What Went Wrong and What's Next | https://youtu.be/X7Nx8ORjxq4 |
 | so 26. 12. 14:00 | Short | Curiosity Beat Opportunity by One Day | https://youtu.be/cDYuIKpIbg0 |
 | so 26. 12. 16:00 | Short | A Mars Rover Has Drilled 49 Holes | https://youtu.be/frOiI2nR2J8 |
 | so 26. 12. 17:00 | Video | Curiosity Is Now the Longest-Lasting Rover on Mars | https://youtu.be/7iVmlQJsUCk |
@@ -28,3 +25,7 @@ Připravených scénářů ve frontě: **0**
 | st 30. 12. 16:00 | Short | Gaia Found 23 Invisible Black Holes | https://youtu.be/kfL_wctBTI8 |
 | st 30. 12. 17:00 | Video | Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars | https://youtu.be/fnEiqYRfB-M |
 | st 30. 12. 19:00 | Short | A Telescope That Is Already Switched Off | https://youtu.be/32-IR2trL6o |
+| so 2. 1. 13:00 | Short | Moon Dust Says Meteorites Didn't Fill Our Oceans | https://youtu.be/6Vnp2RWU0Z4 |
+| so 2. 1. 16:00 | Short | The Moon Keeps a 4-Billion-Year Impact Record | https://youtu.be/B8YcJSE_IVI |
+| so 2. 1. 18:00 | Short | At Most a Few Percent of One Ocean | https://youtu.be/wzvCVJUmB3U |
+| so 2. 1. 19:00 | Video | Where Did Earth's Water Come From? Apollo Moon Rocks Weigh In | https://youtu.be/X5LdoD1GZqg |

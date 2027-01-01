@@ -1,0 +1,891 @@
+{
+ "s01": [
+  {
+   "title": "File:Planetoid crashing into primordial Earth.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Planetoid_crashing_into_primordial_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Planetoid_crashing_into_primordial_Earth.jpg",
+   "license": "Public domain",
+   "artist": "Don Davis (work commissioned by NASA)",
+   "file": "img/s01/00.jpg",
+   "query": "meteorite impact",
+   "clip_score": 0.286
+  },
+  {
+   "title": "File:Luizi crater.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Luizi_crater.jpg/1920px-Luizi_crater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Luizi_crater.jpg",
+   "license": "Public domain",
+   "artist": "NASA Earth Observatory image by Jesse Allen and Robert Simmon, using Advanced Land Imager data from the NASA EO-1 team",
+   "file": "img/s01/01.jpg",
+   "query": "meteorite impact",
+   "clip_score": 0.259
+  },
+  {
+   "title": "File:Luizi crater DZB1206-500017L010001.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Luizi_crater_DZB1206-500017L010001.jpg/1920px-Luizi_crater_DZB1206-500017L010001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Luizi_crater_DZB1206-500017L010001.jpg",
+   "license": "Public domain",
+   "artist": "USGS",
+   "file": "img/s01/02.jpg",
+   "query": "meteorite impact",
+   "clip_score": 0.267
+  },
+  {
+   "title": "File:India, Lonar crater, Meteorite Impact, Aerial view.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/India%2C_Lonar_crater%2C_Meteorite_Impact%2C_Aerial_view.jpg/1920px-India%2C_Lonar_crater%2C_Meteorite_Impact%2C_Aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:India,_Lonar_crater,_Meteorite_Impact,_Aerial_view.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s01/03.jpg",
+   "query": "meteorite impact",
+   "clip_score": 0.28
+  }
+ ],
+ "s02": [],
+ "s03": [],
+ "s04": [],
+ "s05": [],
+ "s06": [
+  {
+   "title": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg/1920px-Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg",
+   "license": "Public domain",
+   "artist": "Eugene A. CernanPhotomontage by User:Grunpfnul",
+   "file": "img/s06/00.jpg",
+   "query": "Apollo sample",
+   "clip_score": 0.276
+  },
+  {
+   "title": "File:Sample 78236 Apollo 17 S73-15394.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sample_78236_Apollo_17_S73-15394.jpg/1920px-Sample_78236_Apollo_17_S73-15394.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sample_78236_Apollo_17_S73-15394.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s06/01.jpg",
+   "query": "Apollo sample",
+   "clip_score": 0.279
+  },
+  {
+   "title": "File:Sample 78135 Apollo 17 S73-15003.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sample_78135_Apollo_17_S73-15003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sample_78135_Apollo_17_S73-15003.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s06/02.jpg",
+   "query": "Apollo sample",
+   "clip_score": 0.298
+  },
+  {
+   "title": "File:Apollo 11 sample 10020,57.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Apollo_11_sample_10020%2C57.jpg/1920px-Apollo_11_sample_10020%2C57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_sample_10020,57.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s06/03.jpg",
+   "query": "Apollo sample",
+   "clip_score": 0.309
+  },
+  {
+   "title": "File:Apollo 15 sample 15485 S71-44232.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Apollo_15_sample_15485_S71-44232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_sample_15485_S71-44232.jpg",
+   "license": "CC0",
+   "artist": "James Stuby based on NASA image",
+   "file": "img/s06/04.jpg",
+   "query": "Apollo sample",
+   "clip_score": 0.282
+  }
+ ],
+ "s07": [
+  {
+   "title": "File:Xenon Kola.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Xenon_Kola.jpg/1920px-Xenon_Kola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Xenon_Kola.jpg",
+   "license": "CC0",
+   "artist": "CaramelCat3",
+   "file": "img/s07/00.jpg",
+   "query": "isotope chart",
+   "clip_score": 0.275
+  },
+  {
+   "title": "File:Agpalilik meteorite slice detail - Arppeanum, Helsinki.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Agpalilik_meteorite_slice_detail_-_Arppeanum%2C_Helsinki.jpg/1920px-Agpalilik_meteorite_slice_detail_-_Arppeanum%2C_Helsinki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agpalilik_meteorite_slice_detail_-_Arppeanum,_Helsinki.jpg",
+   "license": "CC0",
+   "artist": "Daderot",
+   "file": "img/s07/01.jpg",
+   "query": "meteorite slice",
+   "clip_score": 0.206
+  },
+  {
+   "title": "File:Agpalilik meteorite partial slice - Arppeanum, Helsinki.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Agpalilik_meteorite_partial_slice_-_Arppeanum%2C_Helsinki.jpg/1920px-Agpalilik_meteorite_partial_slice_-_Arppeanum%2C_Helsinki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agpalilik_meteorite_partial_slice_-_Arppeanum,_Helsinki.jpg",
+   "license": "CC0",
+   "artist": "Daderot, cropped by Basilicofresco",
+   "file": "img/s07/02.jpg",
+   "query": "meteorite slice",
+   "clip_score": 0.334
+  },
+  {
+   "title": "File:Youndegin meteorite slice.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Youndegin_meteorite_slice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Youndegin_meteorite_slice.jpg",
+   "license": "CC0",
+   "artist": "Daderot, cropped by Basilicofresco",
+   "file": "img/s07/03.jpg",
+   "query": "meteorite slice",
+   "clip_score": 0.318
+  },
+  {
+   "title": "File:Slice of Martian Meteorite Teghaza 001 (PIA26801).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Slice_of_Martian_Meteorite_Teghaza_001_%28PIA26801%29.jpg/1920px-Slice_of_Martian_Meteorite_Teghaza_001_%28PIA26801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Slice_of_Martian_Meteorite_Teghaza_001_(PIA26801).jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech",
+   "file": "img/s07/04.jpg",
+   "query": "meteorite slice",
+   "clip_score": 0.277
+  }
+ ],
+ "s08": [
+  {
+   "title": "File:NASA Scientists Find Clues to a Secret of Life (3364850552).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/NASA_Scientists_Find_Clues_to_a_Secret_of_Life_%283364850552%29.jpg/1920px-NASA_Scientists_Find_Clues_to_a_Secret_of_Life_%283364850552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Scientists_Find_Clues_to_a_Secret_of_Life_(3364850552).jpg",
+   "license": "Public domain",
+   "artist": "NASA Goddard Photo and Video",
+   "file": "img/s08/00.jpg",
+   "query": "carbon meteorite",
+   "clip_score": 0.226
+  },
+  {
+   "title": "File:National Museum of Natural History Unveils First Display of Bennu Sample (NHQ202311030005).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/National_Museum_of_Natural_History_Unveils_First_Display_of_Bennu_Sample_%28NHQ202311030005%29.jpg/1920px-National_Museum_of_Natural_History_Unveils_First_Display_of_Bennu_Sample_%28NHQ202311030005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Natural_History_Unveils_First_Display_of_Bennu_Sample_(NHQ202311030005).jpg",
+   "license": "Public domain",
+   "artist": "NASA HQ PHOTO",
+   "file": "img/s08/01.jpg",
+   "query": "carbon meteorite",
+   "clip_score": 0.206
+  },
+  {
+   "title": "File:Moon surface 10k.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Moon_surface_10k.png/1920px-Moon_surface_10k.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moon_surface_10k.png",
+   "license": "CC0",
+   "artist": "Wikideas1",
+   "file": "img/s08/02.jpg",
+   "query": "Moon surface",
+   "clip_score": 0.31
+  },
+  {
+   "title": "File:Aldrin Apollo 11.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Aldrin_Apollo_11.jpg/1920px-Aldrin_Apollo_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+   "license": "Public domain",
+   "artist": "Neil A. Armstrong",
+   "file": "img/s08/03.jpg",
+   "query": "Moon surface",
+   "clip_score": 0.271
+  },
+  {
+   "title": "File:Apollo 15 flag, rover, LM, Irwin.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg/1920px-Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_flag,_rover,_LM,_Irwin.jpg",
+   "license": "Public domain",
+   "artist": "Astronaut David R. Scott, Apollo 15 commander.",
+   "file": "img/s08/04.jpg",
+   "query": "Moon surface",
+   "clip_score": 0.281
+  },
+  {
+   "title": "File:Surface of the Moon as seen by Surveyor 3 Press release 67-H-467.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Surface_of_the_Moon_as_seen_by_Surveyor_3_Press_release_67-H-467.jpg/1920px-Surface_of_the_Moon_as_seen_by_Surveyor_3_Press_release_67-H-467.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Surface_of_the_Moon_as_seen_by_Surveyor_3_Press_release_67-H-467.jpg",
+   "license": "Public domain",
+   "artist": "NASA's Surveyor 3 lander",
+   "file": "img/s08/05.jpg",
+   "query": "Moon surface",
+   "clip_score": 0.295
+  },
+  {
+   "title": "File:NASA Apollo 17 Lunar Roving Vehicle.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg/1920px-NASA_Apollo_17_Lunar_Roving_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Apollo_17_Lunar_Roving_Vehicle.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Harrison H. Schmitt",
+   "file": "img/s08/06.jpg",
+   "query": "Moon surface",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:Surface of the Moon as seen by Surveyor 3 Press release 67-H-462.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Surface_of_the_Moon_as_seen_by_Surveyor_3_Press_release_67-H-462.jpg/1920px-Surface_of_the_Moon_as_seen_by_Surveyor_3_Press_release_67-H-462.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Surface_of_the_Moon_as_seen_by_Surveyor_3_Press_release_67-H-462.jpg",
+   "license": "Public domain",
+   "artist": "NASA's Surveyor 3 lander",
+   "file": "img/s08/07.jpg",
+   "query": "Moon surface",
+   "clip_score": 0.29
+  }
+ ],
+ "s09": [
+  {
+   "title": "File:Moon, Earth size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Moon%2C_Earth_size_comparison.jpg/1920px-Moon%2C_Earth_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moon,_Earth_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "Apollo 17 Picture of the Whole Earth: NASATelescopic Image of the Full Moon: Gregory H. Revera",
+   "file": "img/s09/00.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.323
+  },
+  {
+   "title": "File:Charon, Earth & Moon size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Charon%2C_Earth_%26_Moon_size_comparison.jpg/1920px-Charon%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Charon,_Earth_%26_Moon_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "Earth: NASAMoon: Gregory H. ReveraCharon: NASA/JHUAPL/SWRI",
+   "file": "img/s09/01.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.338
+  },
+  {
+   "title": "File:Europa, Earth & Moon size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Europa%2C_Earth_%26_Moon_size_comparison.jpg/1920px-Europa%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Europa,_Earth_%26_Moon_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "Apollo 17 Picture of the Whole Earth: NASA\n\nTelescopic Image of the Full Moon: Gregory H. ReveraImage of Europa: NASA/JP",
+   "file": "img/s09/02.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.326
+  },
+  {
+   "title": "File:Earth Moon Umbriel size.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Earth_Moon_Umbriel_size.png/1920px-Earth_Moon_Umbriel_size.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Earth_Moon_Umbriel_size.png",
+   "license": "Public domain",
+   "artist": "NASA/JPL",
+   "file": "img/s09/03.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.323
+  },
+  {
+   "title": "File:Pluto, Earth & Moon size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pluto%2C_Earth_%26_Moon_size_comparison.jpg/1920px-Pluto%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pluto,_Earth_%26_Moon_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "Earth: NASAMoon: Gregory H. ReveraPluto: NASA/JHUAPL/SWRI",
+   "file": "img/s09/04.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:Ceres, Earth & Moon size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ceres%2C_Earth_%26_Moon_size_comparison.jpg/1920px-Ceres%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ceres,_Earth_%26_Moon_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "PlanetUserGregory H. Revera, NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+   "file": "img/s09/05.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.33
+  }
+ ],
+ "s10": [
+  {
+   "title": "File:Moon, Earth size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Moon%2C_Earth_size_comparison.jpg/1920px-Moon%2C_Earth_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moon,_Earth_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "Apollo 17 Picture of the Whole Earth: NASATelescopic Image of the Full Moon: Gregory H. Revera",
+   "file": "img/s10/00.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.323
+  },
+  {
+   "title": "File:Charon, Earth & Moon size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Charon%2C_Earth_%26_Moon_size_comparison.jpg/1920px-Charon%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Charon,_Earth_%26_Moon_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "Earth: NASAMoon: Gregory H. ReveraCharon: NASA/JHUAPL/SWRI",
+   "file": "img/s10/01.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.338
+  },
+  {
+   "title": "File:Europa, Earth & Moon size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Europa%2C_Earth_%26_Moon_size_comparison.jpg/1920px-Europa%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Europa,_Earth_%26_Moon_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "Apollo 17 Picture of the Whole Earth: NASA\n\nTelescopic Image of the Full Moon: Gregory H. ReveraImage of Europa: NASA/JP",
+   "file": "img/s10/02.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.326
+  },
+  {
+   "title": "File:Earth Moon Umbriel size.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Earth_Moon_Umbriel_size.png/1920px-Earth_Moon_Umbriel_size.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Earth_Moon_Umbriel_size.png",
+   "license": "Public domain",
+   "artist": "NASA/JPL",
+   "file": "img/s10/03.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.323
+  },
+  {
+   "title": "File:Pluto, Earth & Moon size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pluto%2C_Earth_%26_Moon_size_comparison.jpg/1920px-Pluto%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pluto,_Earth_%26_Moon_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "Earth: NASAMoon: Gregory H. ReveraPluto: NASA/JHUAPL/SWRI",
+   "file": "img/s10/04.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.319
+  },
+  {
+   "title": "File:Ceres, Earth & Moon size comparison.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ceres%2C_Earth_%26_Moon_size_comparison.jpg/1920px-Ceres%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ceres,_Earth_%26_Moon_size_comparison.jpg",
+   "license": "Public domain",
+   "artist": "PlanetUserGregory H. Revera, NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+   "file": "img/s10/05.jpg",
+   "query": "Moon Earth size",
+   "clip_score": 0.33
+  },
+  {
+   "title": "File:Planetoid crashing into primordial Earth.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Planetoid_crashing_into_primordial_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Planetoid_crashing_into_primordial_Earth.jpg",
+   "license": "Public domain",
+   "artist": "Don Davis (work commissioned by NASA)",
+   "file": "img/s10/06.jpg",
+   "query": "asteroid impact",
+   "clip_score": 0.304
+  },
+  {
+   "title": "File:Schematic-of-the-DART-mission-shows-the-impact-on-the-moonlet-of-asteroid-(65803)-Didymos-fr.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Schematic-of-the-DART-mission-shows-the-impact-on-the-moonlet-of-asteroid-%2865803%29-Didymos-fr.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Schematic-of-the-DART-mission-shows-the-impact-on-the-moonlet-of-asteroid-(65803)-Didymos-fr.png",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s10/07.jpg",
+   "query": "asteroid impact",
+   "clip_score": 0.309
+  }
+ ],
+ "s11": [
+  {
+   "title": "File:Ocean world Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ocean_world_Earth.jpg/1920px-Ocean_world_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocean_world_Earth.jpg",
+   "license": "Public domain",
+   "artist": "NASA, Apollo 11",
+   "file": "img/s11/00.jpg",
+   "query": "Earth ocean",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:ISS034E016601 - Stratocumulus Clouds - Pacific Ocean.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg/1920px-ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg",
+   "license": "Public domain",
+   "artist": "ISS Expedition 34 Crew\nImage Science &amp; Analysis Laboratory, NASA Johnson Space Center\nDerivative work including grad",
+   "file": "img/s11/01.jpg",
+   "query": "Earth ocean",
+   "clip_score": 0.324
+  },
+  {
+   "title": "File:NASA's Earth Minute- Ocean Winds (15895412379).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/NASA%27s_Earth_Minute-_Ocean_Winds_%2815895412379%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%27s_Earth_Minute-_Ocean_Winds_(15895412379).jpg",
+   "license": "Public domain",
+   "artist": "NASA Earth RIght Now",
+   "file": "img/s11/02.jpg",
+   "query": "Earth ocean",
+   "clip_score": 0.2
+  },
+  {
+   "title": "File:S.M. Küstenpanzerschiff Odin im Salut - restoration.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/S.M._K%C3%BCstenpanzerschiff_Odin_im_Salut_-_restoration.jpg/1920px-S.M._K%C3%BCstenpanzerschiff_Odin_im_Salut_-_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:S.M._K%C3%BCstenpanzerschiff_Odin_im_Salut_-_restoration.jpg",
+   "license": "Public domain",
+   "artist": "Hugo Graf (artist, 1844-1914)\nMr.Nostalgic (scan)\nAdam Cuerden (restoration)",
+   "file": "img/s11/03.jpg",
+   "query": "Earth ocean",
+   "clip_score": 0.212
+  }
+ ],
+ "s12": [
+  {
+   "title": "File:Ocean world Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ocean_world_Earth.jpg/1920px-Ocean_world_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocean_world_Earth.jpg",
+   "license": "Public domain",
+   "artist": "NASA, Apollo 11",
+   "file": "img/s12/00.jpg",
+   "query": "Earth ocean",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:ISS034E016601 - Stratocumulus Clouds - Pacific Ocean.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg/1920px-ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg",
+   "license": "Public domain",
+   "artist": "ISS Expedition 34 Crew\nImage Science &amp; Analysis Laboratory, NASA Johnson Space Center\nDerivative work including grad",
+   "file": "img/s12/01.jpg",
+   "query": "Earth ocean",
+   "clip_score": 0.324
+  },
+  {
+   "title": "File:NASA's Earth Minute- Ocean Winds (15895412379).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/NASA%27s_Earth_Minute-_Ocean_Winds_%2815895412379%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%27s_Earth_Minute-_Ocean_Winds_(15895412379).jpg",
+   "license": "Public domain",
+   "artist": "NASA Earth RIght Now",
+   "file": "img/s12/02.jpg",
+   "query": "Earth ocean",
+   "clip_score": 0.2
+  },
+  {
+   "title": "File:S.M. Küstenpanzerschiff Odin im Salut - restoration.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/S.M._K%C3%BCstenpanzerschiff_Odin_im_Salut_-_restoration.jpg/1920px-S.M._K%C3%BCstenpanzerschiff_Odin_im_Salut_-_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:S.M._K%C3%BCstenpanzerschiff_Odin_im_Salut_-_restoration.jpg",
+   "license": "Public domain",
+   "artist": "Hugo Graf (artist, 1844-1914)\nMr.Nostalgic (scan)\nAdam Cuerden (restoration)",
+   "file": "img/s12/03.jpg",
+   "query": "Earth ocean",
+   "clip_score": 0.212
+  },
+  {
+   "title": "File:Waves in sea.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Waves_in_sea.jpg/1920px-Waves_in_sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Waves_in_sea.jpg",
+   "license": "CC0",
+   "artist": "Saral Shots",
+   "file": "img/s12/04.jpg",
+   "query": "ocean waves",
+   "clip_score": 0.273
+  },
+  {
+   "title": "File:Major Greenland Glacier Is Growing.jpeg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Major_Greenland_Glacier_Is_Growing.jpeg/1920px-Major_Greenland_Glacier_Is_Growing.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Greenland_Glacier_Is_Growing.jpeg",
+   "license": "Public domain",
+   "artist": "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy o",
+   "file": "img/s12/05.jpg",
+   "query": "ocean waves",
+   "clip_score": 0.261
+  },
+  {
+   "title": "File:William-Adolphe Bouguereau (1825-1905) - The Wave (1896).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/William-Adolphe_Bouguereau_%281825-1905%29_-_The_Wave_%281896%29.jpg/1920px-William-Adolphe_Bouguereau_%281825-1905%29_-_The_Wave_%281896%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_The_Wave_(1896).jpg",
+   "license": "Public domain",
+   "artist": "William-Adolphe Bouguereau",
+   "file": "img/s12/06.jpg",
+   "query": "ocean waves",
+   "clip_score": 0.26
+  },
+  {
+   "title": "File:Ocean waves and foam seascape -- 29 of 33.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ocean_waves_and_foam_seascape_--_29_of_33.jpg/1920px-Ocean_waves_and_foam_seascape_--_29_of_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocean_waves_and_foam_seascape_--_29_of_33.jpg",
+   "license": "CC0",
+   "artist": "Maritess Sulcer",
+   "file": "img/s12/07.jpg",
+   "query": "ocean waves",
+   "clip_score": 0.273
+  }
+ ],
+ "s13": [
+  {
+   "title": "File:North America from low orbiting satellite Suomi NPP.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/1920px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg",
+   "license": "Public domain",
+   "artist": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
+   "file": "img/s13/00.jpg",
+   "query": "earth from space",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:STS-135 final flyaround of ISS 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/STS-135_final_flyaround_of_ISS_1.jpg/1920px-STS-135_final_flyaround_of_ISS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s13/01.jpg",
+   "query": "earth from space",
+   "clip_score": 0.242
+  },
+  {
+   "title": "File:The Earth seen from Apollo 17.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1920px-The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+   "license": "Public domain",
+   "artist": "\nNASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+   "file": "img/s13/02.jpg",
+   "query": "earth from space",
+   "clip_score": 0.31
+  },
+  {
+   "title": "File:Earth's City Lights by DMSP, 1994-1995 (large).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Earth%27s_City_Lights_by_DMSP%2C_1994-1995_%28large%29.jpg/1920px-Earth%27s_City_Lights_by_DMSP%2C_1994-1995_%28large%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg",
+   "license": "Public domain",
+   "artist": "Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC",
+   "file": "img/s13/03.jpg",
+   "query": "earth from space",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:Space Shuttle Columbia launching.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Space_Shuttle_Columbia_launching.jpg/1920px-Space_Shuttle_Columbia_launching.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s13/04.jpg",
+   "query": "earth from space",
+   "clip_score": 0.21
+  },
+  {
+   "title": "File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/1920px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "license": "Public domain",
+   "artist": "\nNASA/Bill Anders",
+   "file": "img/s13/05.jpg",
+   "query": "earth from space",
+   "clip_score": 0.288
+  }
+ ],
+ "s14": [
+  {
+   "title": "File:Eagle Nebula M16 and Comet C2025 R2 SWAN.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Eagle_Nebula_M16_and_Comet_C2025_R2_SWAN.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Eagle_Nebula_M16_and_Comet_C2025_R2_SWAN.png",
+   "license": "CC0",
+   "artist": "Chuck Ayoub",
+   "file": "img/s14/00.jpg",
+   "query": "comet",
+   "clip_score": 0.259
+  },
+  {
+   "title": "File:Comet to asteroid diagram.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Comet_to_asteroid_diagram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Comet_to_asteroid_diagram.jpg",
+   "license": "CC0",
+   "artist": "TheUltimateGrass",
+   "file": "img/s14/01.jpg",
+   "query": "comet",
+   "clip_score": 0.248
+  },
+  {
+   "title": "File:Comet C 2024 E1 (Wierzchos).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Comet_C_2024_E1_%28Wierzchos%29.png/1920px-Comet_C_2024_E1_%28Wierzchos%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Comet_C_2024_E1_(Wierzchos).png",
+   "license": "CC0",
+   "artist": "Chuck Ayoub",
+   "file": "img/s14/02.jpg",
+   "query": "comet",
+   "clip_score": 0.269
+  },
+  {
+   "title": "File:Comet Lemmon Oct 30.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Comet_Lemmon_Oct_30.png/1920px-Comet_Lemmon_Oct_30.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Comet_Lemmon_Oct_30.png",
+   "license": "CC0",
+   "artist": "Chuck Ayoub",
+   "file": "img/s14/03.jpg",
+   "query": "comet",
+   "clip_score": 0.266
+  },
+  {
+   "title": "File:Neowise Comet Wisconsin.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neowise_Comet_Wisconsin.jpg/1920px-Neowise_Comet_Wisconsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neowise_Comet_Wisconsin.jpg",
+   "license": "CC0",
+   "artist": "WI-Photos",
+   "file": "img/s14/04.jpg",
+   "query": "comet",
+   "clip_score": 0.253
+  },
+  {
+   "title": "File:Neowise Comet Wisconsin1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Neowise_Comet_Wisconsin1.jpg/1920px-Neowise_Comet_Wisconsin1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neowise_Comet_Wisconsin1.jpg",
+   "license": "CC0",
+   "artist": "WI-Photos",
+   "file": "img/s14/05.jpg",
+   "query": "comet",
+   "clip_score": 0.262
+  },
+  {
+   "title": "File:C.A. Young - Wolf sunspot numbers and earth magnetic activity 1770-1880, 1884.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/C.A._Young_-_Wolf_sunspot_numbers_and_earth_magnetic_activity_1770-1880%2C_1884.jpg/1920px-C.A._Young_-_Wolf_sunspot_numbers_and_earth_magnetic_activity_1770-1880%2C_1884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:C.A._Young_-_Wolf_sunspot_numbers_and_earth_magnetic_activity_1770-1880,_1884.jpg",
+   "license": "Public domain",
+   "artist": "Charles Augustus Young (1834-1908)",
+   "file": "img/s14/06.jpg",
+   "query": "young Earth",
+   "clip_score": 0.228
+  },
+  {
+   "title": "File:Louise Mabulo UN Young Champion of the Earth Award Ceremony Speech 3 (50750541351).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Louise_Mabulo_UN_Young_Champion_of_the_Earth_Award_Ceremony_Speech_3_%2850750541351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Louise_Mabulo_UN_Young_Champion_of_the_Earth_Award_Ceremony_Speech_3_(50750541351).jpg",
+   "license": "Public domain",
+   "artist": "Louise Mabulo",
+   "file": "img/s14/07.jpg",
+   "query": "young Earth",
+   "clip_score": 0.24
+  }
+ ],
+ "s15": [
+  {
+   "title": "File:Brick Moon Space Station Concept - GPN-2003-00098.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Brick_Moon_Space_Station_Concept_-_GPN-2003-00098.jpg/1920px-Brick_Moon_Space_Station_Concept_-_GPN-2003-00098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Brick_Moon_Space_Station_Concept_-_GPN-2003-00098.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s15/00.jpg",
+   "query": "Moon base concept",
+   "clip_score": 0.226
+  },
+  {
+   "title": "File:Concept for Sustained Lunar Surface Operations at the Moon Base (stmd-exteriorlunarbase-hdlandscapeversion-2026-0521).png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Concept_for_Sustained_Lunar_Surface_Operations_at_the_Moon_Base_%28stmd-exteriorlunarbase-hdlandscapeversion-2026-0521%29.png/1920px-Concept_for_Sustained_Lunar_Surface_Operations_at_the_Moon_Base_%28stmd-exteriorlunarbase-hdlandscapeversion-2026-0521%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Concept_for_Sustained_Lunar_Surface_Operations_at_the_Moon_Base_(stmd-exteriorlunarbase-hdlandscapeversion-2026-0521).png",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s15/01.jpg",
+   "query": "Moon base concept",
+   "clip_score": 0.306
+  },
+  {
+   "title": "File:NASA’s MoonFall Drones Descend to the Lunar Surface (Artist’s Concept) (pia26785-moonfall-descent-artists-concept).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/NASA%E2%80%99s_MoonFall_Drones_Descend_to_the_Lunar_Surface_%28Artist%E2%80%99s_Concept%29_%28pia26785-moonfall-descent-artists-concept%29.jpg/1920px-NASA%E2%80%99s_MoonFall_Drones_Descend_to_the_Lunar_Surface_%28Artist%E2%80%99s_Concept%29_%28pia26785-moonfall-descent-artists-concept%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_MoonFall_Drones_Descend_to_the_Lunar_Surface_(Artist%E2%80%99s_Concept)_(pia26785-moonfall-descent-artists-concept).jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech",
+   "file": "img/s15/02.jpg",
+   "query": "Moon base concept",
+   "clip_score": 0.274
+  },
+  {
+   "title": "File:Mooncolony.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Mooncolony.jpg/1920px-Mooncolony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mooncolony.jpg",
+   "license": "Public domain",
+   "artist": "NASA/SAIC/Pat Rawlings",
+   "file": "img/s15/03.jpg",
+   "query": "Moon base concept",
+   "clip_score": 0.312
+  },
+  {
+   "title": "File:NASA’s MoonFall Drones Go Scouting (Artist’s Concept) (pia26786-moonfall-scouting-artists-concept).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/NASA%E2%80%99s_MoonFall_Drones_Go_Scouting_%28Artist%E2%80%99s_Concept%29_%28pia26786-moonfall-scouting-artists-concept%29.jpg/1920px-NASA%E2%80%99s_MoonFall_Drones_Go_Scouting_%28Artist%E2%80%99s_Concept%29_%28pia26786-moonfall-scouting-artists-concept%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_MoonFall_Drones_Go_Scouting_(Artist%E2%80%99s_Concept)_(pia26786-moonfall-scouting-artists-concept).jpg",
+   "license": "Public domain",
+   "artist": "NASA/JPL-Caltech",
+   "file": "img/s15/04.jpg",
+   "query": "Moon base concept",
+   "clip_score": 0.277
+  },
+  {
+   "title": "File:Moon Base Envisioned Futures – Aerial View A (mb-perspc-01).png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Moon_Base_Envisioned_Futures_%E2%80%93_Aerial_View_A_%28mb-perspc-01%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Moon_Base_Envisioned_Futures_%E2%80%93_Aerial_View_A_(mb-perspc-01).png",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s15/05.jpg",
+   "query": "Moon base concept",
+   "clip_score": 0.275
+  },
+  {
+   "title": "File:Aldrin Apollo 11.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Aldrin_Apollo_11.jpg/1920px-Aldrin_Apollo_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+   "license": "Public domain",
+   "artist": "Neil A. Armstrong",
+   "file": "img/s15/06.jpg",
+   "query": "astronaut Moon",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:Fallen Astronaut.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Fallen_Astronaut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Fallen_Astronaut.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s15/07.jpg",
+   "query": "astronaut Moon",
+   "clip_score": 0.311
+  },
+  {
+   "title": "File:Full moon partially obscured by atmosphere.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Full_moon_partially_obscured_by_atmosphere.jpg/1920px-Full_moon_partially_obscured_by_atmosphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Full_moon_partially_obscured_by_atmosphere.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s15/08.jpg",
+   "query": "astronaut Moon",
+   "clip_score": 0.314
+  },
+  {
+   "title": "File:Astronaut moon rock.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Astronaut_moon_rock.jpg/1920px-Astronaut_moon_rock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Astronaut_moon_rock.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s15/09.jpg",
+   "query": "astronaut Moon",
+   "clip_score": 0.296
+  },
+  {
+   "title": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg/1920px-Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg",
+   "license": "Public domain",
+   "artist": "Eugene A. CernanPhotomontage by User:Grunpfnul",
+   "file": "img/s15/10.jpg",
+   "query": "astronaut Moon",
+   "clip_score": 0.292
+  },
+  {
+   "title": "File:Moon-apollo17-schmitt boulder.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Moon-apollo17-schmitt_boulder.jpg/1920px-Moon-apollo17-schmitt_boulder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moon-apollo17-schmitt_boulder.jpg",
+   "license": "Public domain",
+   "artist": "Eugene A. Cernan",
+   "file": "img/s15/11.jpg",
+   "query": "astronaut Moon",
+   "clip_score": 0.294
+  },
+  {
+   "title": "File:NASA Apollo 17 Lunar Roving Vehicle.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg/1920px-NASA_Apollo_17_Lunar_Roving_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_Apollo_17_Lunar_Roving_Vehicle.jpg",
+   "license": "Public domain",
+   "artist": "NASA / Harrison H. Schmitt",
+   "file": "img/s15/12.jpg",
+   "query": "lunar surface",
+   "clip_score": 0.279
+  },
+  {
+   "title": "File:Apollo lunar mapping camera.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Apollo_lunar_mapping_camera.jpg/1920px-Apollo_lunar_mapping_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_lunar_mapping_camera.jpg",
+   "license": "CC0",
+   "artist": "National Air and Space Museum",
+   "file": "img/s15/13.jpg",
+   "query": "lunar surface",
+   "clip_score": 0.231
+  },
+  {
+   "title": "File:Apollo 11 Lunar Lander - 5927 NASA.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Apollo_11_Lunar_Lander_-_5927_NASA.jpg/1920px-Apollo_11_Lunar_Lander_-_5927_NASA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Lunar_Lander_-_5927_NASA.jpg",
+   "license": "Public domain",
+   "artist": "Neil Armstrong",
+   "file": "img/s15/14.jpg",
+   "query": "lunar surface",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:Astronaut Alan Bean deploys Lunar Surface Magnetometer on lunar surface (as12-46-6813).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Astronaut_Alan_Bean_deploys_Lunar_Surface_Magnetometer_on_lunar_surface_%28as12-46-6813%29.jpg/1920px-Astronaut_Alan_Bean_deploys_Lunar_Surface_Magnetometer_on_lunar_surface_%28as12-46-6813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Astronaut_Alan_Bean_deploys_Lunar_Surface_Magnetometer_on_lunar_surface_(as12-46-6813).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center",
+   "file": "img/s15/15.jpg",
+   "query": "lunar surface",
+   "clip_score": 0.305
+  },
+  {
+   "title": "File:Apollo 11 lunar surface panoramic views (S69-44465).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Apollo_11_lunar_surface_panoramic_views_%28S69-44465%29.jpg/1920px-Apollo_11_lunar_surface_panoramic_views_%28S69-44465%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_lunar_surface_panoramic_views_(S69-44465).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center",
+   "file": "img/s15/16.jpg",
+   "query": "lunar surface",
+   "clip_score": 0.268
+  },
+  {
+   "title": "File:View of the Apollo 16 Lunar Module on the lunar surface (as16-113-18334).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/View_of_the_Apollo_16_Lunar_Module_on_the_lunar_surface_%28as16-113-18334%29.jpg/1920px-View_of_the_Apollo_16_Lunar_Module_on_the_lunar_surface_%28as16-113-18334%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Apollo_16_Lunar_Module_on_the_lunar_surface_(as16-113-18334).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center",
+   "file": "img/s15/17.jpg",
+   "query": "lunar surface",
+   "clip_score": 0.271
+  }
+ ],
+ "s16": [],
+ "s17": [
+  {
+   "title": "File:North America from low orbiting satellite Suomi NPP.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/1920px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg",
+   "license": "Public domain",
+   "artist": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
+   "file": "img/s17/00.jpg",
+   "query": "earth from space",
+   "clip_score": 0.303
+  },
+  {
+   "title": "File:STS-135 final flyaround of ISS 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/STS-135_final_flyaround_of_ISS_1.jpg/1920px-STS-135_final_flyaround_of_ISS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s17/01.jpg",
+   "query": "earth from space",
+   "clip_score": 0.246
+  },
+  {
+   "title": "File:The Earth seen from Apollo 17.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1920px-The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+   "license": "Public domain",
+   "artist": "\nNASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+   "file": "img/s17/02.jpg",
+   "query": "earth from space",
+   "clip_score": 0.31
+  },
+  {
+   "title": "File:Earth's City Lights by DMSP, 1994-1995 (large).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Earth%27s_City_Lights_by_DMSP%2C_1994-1995_%28large%29.jpg/1920px-Earth%27s_City_Lights_by_DMSP%2C_1994-1995_%28large%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg",
+   "license": "Public domain",
+   "artist": "Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC",
+   "file": "img/s17/03.jpg",
+   "query": "earth from space",
+   "clip_score": 0.288
+  },
+  {
+   "title": "File:Space Shuttle Columbia launching.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Space_Shuttle_Columbia_launching.jpg/1920px-Space_Shuttle_Columbia_launching.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "file": "img/s17/04.jpg",
+   "query": "earth from space",
+   "clip_score": 0.226
+  },
+  {
+   "title": "File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/1920px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "license": "Public domain",
+   "artist": "\nNASA/Bill Anders",
+   "file": "img/s17/05.jpg",
+   "query": "earth from space",
+   "clip_score": 0.288
+  }
+ ]
+}

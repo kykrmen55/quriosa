@@ -1,11 +1,11 @@
 {
- "date": "2026-12-30",
+ "date": "2027-01-01",
  "days": 28,
  "channel": {
-  "viewCount": "41753",
+  "viewCount": "43546",
   "subscriberCount": "38",
   "hiddenSubscriberCount": false,
-  "videoCount": "107"
+  "videoCount": "111"
  },
  "videos": [
   {
@@ -69,6 +69,21 @@
    "total_views": 1047
   },
   {
+   "video": "54rP7iBuM_4",
+   "views": 1032,
+   "estimatedMinutesWatched": 124,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 51.629999999999995,
+   "subscribersGained": 0,
+   "likes": 3,
+   "shares": 0,
+   "title": "Glass With Atoms Trapped Inside Keeps Time #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T17:00:15Z",
+   "duration": "PT24S",
+   "total_views": 1026
+  },
+  {
    "video": "oBDJEhJ2R-8",
    "views": 1028,
    "estimatedMinutesWatched": 166,
@@ -82,6 +97,21 @@
    "published": "2026-12-18T03:00:20Z",
    "duration": "PT29S",
    "total_views": 1028
+  },
+  {
+   "video": "5j2cexI12DI",
+   "views": 1018,
+   "estimatedMinutesWatched": 94,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 58.24,
+   "subscribersGained": 1,
+   "likes": 7,
+   "shares": 0,
+   "title": "The Space Station Lost One Cooling Loop #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T14:00:25Z",
+   "duration": "PT27S",
+   "total_views": 1018
   },
   {
    "video": "14TsVV4CbZE",
@@ -100,7 +130,7 @@
   },
   {
    "video": "XisZDBB7GlI",
-   "views": 1010,
+   "views": 1011,
    "estimatedMinutesWatched": 131,
    "averageViewDuration": 14,
    "averageViewPercentage": 60.75000000000001,
@@ -129,6 +159,21 @@
    "total_views": 1008
   },
   {
+   "video": "aJnRmj1me3k",
+   "views": 1006,
+   "estimatedMinutesWatched": 83,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 49.81,
+   "subscribersGained": 1,
+   "likes": 9,
+   "shares": 0,
+   "title": "Its Name Means Tiny In Ute #shorts",
+   "privacy": "public",
+   "published": "2026-12-20T18:00:17Z",
+   "duration": "PT21S",
+   "total_views": 1006
+  },
+  {
    "video": "RGF9herRLqE",
    "views": 1005,
    "estimatedMinutesWatched": 96,
@@ -144,19 +189,34 @@
    "total_views": 1005
   },
   {
-   "video": "aJnRmj1me3k",
+   "video": "_O7wrJGwWOI",
    "views": 1005,
-   "estimatedMinutesWatched": 83,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 49.94,
-   "subscribersGained": 1,
-   "likes": 9,
+   "estimatedMinutesWatched": 290,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 165.32,
+   "subscribersGained": 0,
+   "likes": 2,
    "shares": 0,
-   "title": "Its Name Means Tiny In Ute #shorts",
+   "title": "A Star Is Siphoning Its Planet's Air #shorts",
    "privacy": "public",
-   "published": "2026-12-20T18:00:17Z",
-   "duration": "PT21S",
-   "total_views": 1006
+   "published": "2026-12-28T13:00:08Z",
+   "duration": "PT24S",
+   "total_views": 1005
+  },
+  {
+   "video": "iNhvfaGAc4o",
+   "views": 1003,
+   "estimatedMinutesWatched": 141,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 52.49,
+   "subscribersGained": 4,
+   "likes": 10,
+   "shares": 0,
+   "title": "This Planet May End Up a Bare Core #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T18:00:35Z",
+   "duration": "PT26S",
+   "total_views": 996
   },
   {
    "video": "JnSCJxTiknI",
@@ -187,6 +247,21 @@
    "published": "2026-12-13T15:00:20Z",
    "duration": "PT26S",
    "total_views": 1002
+  },
+  {
+   "video": "zxnt_X7X53c",
+   "views": 1001,
+   "estimatedMinutesWatched": 116,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 69.49,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Stuck Clamp Stopped a Six-Hour Spacewalk #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T12:00:10Z",
+   "duration": "PT26S",
+   "total_views": 1001
   },
   {
    "video": "lDM6i5wqmZc",
@@ -264,23 +339,23 @@
    "total_views": 988
   },
   {
-   "video": "zxnt_X7X53c",
-   "views": 976,
-   "estimatedMinutesWatched": 113,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 70.23,
+   "video": "ns7ci9HOq3s",
+   "views": 985,
+   "estimatedMinutesWatched": 75,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 50.18,
    "subscribersGained": 0,
-   "likes": 0,
+   "likes": 4,
    "shares": 0,
-   "title": "A Stuck Clamp Stopped a Six-Hour Spacewalk #shorts",
+   "title": "A Spacewalk That Lasted Four Orbits #shorts",
    "privacy": "public",
-   "published": "2026-12-27T12:00:10Z",
-   "duration": "PT26S",
-   "total_views": 1001
+   "published": "2026-12-27T19:00:30Z",
+   "duration": "PT24S",
+   "total_views": 985
   },
   {
    "video": "WJZpuobiFvg",
-   "views": 975,
+   "views": 974,
    "estimatedMinutesWatched": 83,
    "averageViewDuration": 14,
    "averageViewPercentage": 52.96999999999999,
@@ -354,6 +429,21 @@
    "total_views": 953
   },
   {
+   "video": "32-IR2trL6o",
+   "views": 896,
+   "estimatedMinutesWatched": 105,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 67.86,
+   "subscribersGained": 0,
+   "likes": 8,
+   "shares": 0,
+   "title": "A Telescope That Is Already Switched Off #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T18:00:22Z",
+   "duration": "PT20S",
+   "total_views": 1006
+  },
+  {
    "video": "AiGKCr2XjVk",
    "views": 887,
    "estimatedMinutesWatched": 67,
@@ -414,26 +504,11 @@
    "total_views": 853
   },
   {
-   "video": "5j2cexI12DI",
-   "views": 834,
-   "estimatedMinutesWatched": 70,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 58.18,
-   "subscribersGained": 0,
-   "likes": 6,
-   "shares": 0,
-   "title": "The Space Station Lost One Cooling Loop #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T14:00:25Z",
-   "duration": "PT27S",
-   "total_views": 1018
-  },
-  {
    "video": "7s8M8RDnfxk",
-   "views": 798,
+   "views": 799,
    "estimatedMinutesWatched": 70,
    "averageViewDuration": 12,
-   "averageViewPercentage": 47.69,
+   "averageViewPercentage": 47.55,
    "subscribersGained": 0,
    "likes": 11,
    "shares": 0,
@@ -441,14 +516,14 @@
    "privacy": "public",
    "published": "2026-12-23T14:00:08Z",
    "duration": "PT27S",
-   "total_views": 798
+   "total_views": 799
   },
   {
    "video": "hMc4U4WryyM",
-   "views": 794,
-   "estimatedMinutesWatched": 48,
+   "views": 796,
+   "estimatedMinutesWatched": 49,
    "averageViewDuration": 12,
-   "averageViewPercentage": 46.66,
+   "averageViewPercentage": 47.01,
    "subscribersGained": 0,
    "likes": 9,
    "shares": 0,
@@ -472,21 +547,6 @@
    "published": "2026-12-13T12:00:10Z",
    "duration": "PT28S",
    "total_views": 777
-  },
-  {
-   "video": "ns7ci9HOq3s",
-   "views": 759,
-   "estimatedMinutesWatched": 54,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 49.34,
-   "subscribersGained": 0,
-   "likes": 3,
-   "shares": 0,
-   "title": "A Spacewalk That Lasted Four Orbits #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T19:00:30Z",
-   "duration": "PT24S",
-   "total_views": 983
   },
   {
    "video": "Z0k4QebY7vw",
@@ -519,6 +579,36 @@
    "total_views": 732
   },
   {
+   "video": "-sU2P4gxKdU",
+   "views": 621,
+   "estimatedMinutesWatched": 59,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 46.32,
+   "subscribersGained": 0,
+   "likes": 2,
+   "shares": 0,
+   "title": "Gas Falling at 900,000 Miles Per Hour #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T16:00:30Z",
+   "duration": "PT27S",
+   "total_views": 617
+  },
+  {
+   "video": "IGP1vqzg4os",
+   "views": 551,
+   "estimatedMinutesWatched": 69,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 59.46,
+   "subscribersGained": 0,
+   "likes": 3,
+   "shares": 0,
+   "title": "The First Nuclear Clocks Are Ticking #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T12:00:34Z",
+   "duration": "PT25S",
+   "total_views": 557
+  },
+  {
    "video": "M0D0K0DNgEI",
    "views": 481,
    "estimatedMinutesWatched": 64,
@@ -547,6 +637,21 @@
    "published": "2026-12-19T19:00:21Z",
    "duration": "PT27S",
    "total_views": 470
+  },
+  {
+   "video": "Q4sTExFs58E",
+   "views": 408,
+   "estimatedMinutesWatched": 48,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 60.36,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "Only One Nucleus Works With a Laser #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T15:00:17Z",
+   "duration": "PT26S",
+   "total_views": 420
   },
   {
    "video": "H9m2XaxJU4M",
@@ -640,10 +745,10 @@
   },
   {
    "video": "Xs3EcOF56xg",
-   "views": 211,
-   "estimatedMinutesWatched": 112,
-   "averageViewDuration": 93,
-   "averageViewPercentage": 23.52,
+   "views": 233,
+   "estimatedMinutesWatched": 126,
+   "averageViewDuration": 94,
+   "averageViewPercentage": 23.77,
    "subscribersGained": 0,
    "likes": 4,
    "shares": 0,
@@ -651,7 +756,7 @@
    "privacy": "public",
    "published": "2026-12-20T15:00:01Z",
    "duration": "PT6M38S",
-   "total_views": 227
+   "total_views": 242
   },
   {
    "video": "Ej806rWva4w",
@@ -715,10 +820,10 @@
   },
   {
    "video": "cDYuIKpIbg0",
-   "views": 165,
+   "views": 163,
    "estimatedMinutesWatched": 7,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 32.65,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 31.929999999999996,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -775,7 +880,7 @@
   },
   {
    "video": "tvxno6iJKBw",
-   "views": 106,
+   "views": 102,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 15,
    "averageViewPercentage": 56.56,
@@ -789,8 +894,23 @@
    "total_views": 102
   },
   {
+   "video": "kfL_wctBTI8",
+   "views": 95,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 91.41,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Gaia Found 23 Invisible Black Holes #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T15:00:12Z",
+   "duration": "PT20S",
+   "total_views": 148
+  },
+  {
    "video": "frOiI2nR2J8",
-   "views": 78,
+   "views": 75,
    "estimatedMinutesWatched": 2,
    "averageViewDuration": 7,
    "averageViewPercentage": 29.359999999999996,
@@ -805,7 +925,7 @@
   },
   {
    "video": "7Jg-q4GGXxM",
-   "views": 72,
+   "views": 73,
    "estimatedMinutesWatched": 143,
    "averageViewDuration": 114,
    "averageViewPercentage": 21.81,
@@ -816,7 +936,7 @@
    "privacy": "public",
    "published": "2026-12-19T23:00:24Z",
    "duration": "PT8M45S",
-   "total_views": 72
+   "total_views": 73
   },
   {
    "video": "WMkNP-5hUQg",
@@ -831,7 +951,7 @@
    "privacy": "public",
    "published": "2026-12-12T21:00:23Z",
    "duration": "PT8M41S",
-   "total_views": 56
+   "total_views": 57
   },
   {
    "video": "f5tVjCxpgp8",
@@ -877,6 +997,21 @@
    "published": "2026-12-13T18:00:18Z",
    "duration": "PT9M5S",
    "total_views": 50
+  },
+  {
+   "video": "TT8u86Mn2cs",
+   "views": 45,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 63.39,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "ESA Just Gave Away 2.8 Billion Objects #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T13:00:05Z",
+   "duration": "PT21S",
+   "total_views": 61
   },
   {
    "video": "jVoFy0MFOOs",
@@ -940,7 +1075,7 @@
   },
   {
    "video": "zevX-t2D7Gc",
-   "views": 17,
+   "views": 18,
    "estimatedMinutesWatched": 20,
    "averageViewDuration": 119,
    "averageViewPercentage": 30.81,
@@ -951,7 +1086,7 @@
    "privacy": "public",
    "published": "2026-12-24T15:00:31Z",
    "duration": "PT6M27S",
-   "total_views": 18
+   "total_views": 19
   },
   {
    "video": "Zq8wfdoy4Cs",
@@ -999,6 +1134,21 @@
    "total_views": 11
   },
   {
+   "video": "ORrblBt7h1A",
+   "views": 11,
+   "estimatedMinutesWatched": 13,
+   "averageViewDuration": 99,
+   "averageViewPercentage": 27.46,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Ursid Meteor Shower 2026: Can You See It Under a Full Moon?",
+   "privacy": "public",
+   "published": "2026-12-23T17:00:34Z",
+   "duration": "PT6M2S",
+   "total_views": 11
+  },
+  {
    "video": "tthahko_1ns",
    "views": 10,
    "estimatedMinutesWatched": 0,
@@ -1026,21 +1176,6 @@
    "privacy": "public",
    "published": "2026-12-17T23:00:36Z",
    "duration": "PT27S",
-   "total_views": 9
-  },
-  {
-   "video": "ORrblBt7h1A",
-   "views": 9,
-   "estimatedMinutesWatched": 7,
-   "averageViewDuration": 73,
-   "averageViewPercentage": 20.17,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Ursid Meteor Shower 2026: Can You See It Under a Full Moon?",
-   "privacy": "public",
-   "published": "2026-12-23T17:00:34Z",
-   "duration": "PT6M2S",
    "total_views": 9
   },
   {
@@ -1101,7 +1236,67 @@
    "privacy": "public",
    "published": "2026-12-15T23:00:30Z",
    "duration": "PT8M44S",
+   "total_views": 10
+  },
+  {
+   "video": "wTK1NTyuGFg",
+   "views": 8,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 76,
+   "averageViewPercentage": 19.16,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Hubble Saw a Star Siphoning a Planet's Atmosphere",
+   "privacy": "public",
+   "published": "2026-12-28T15:00:18Z",
+   "duration": "PT6M39S",
    "total_views": 8
+  },
+  {
+   "video": "7jFAgkRM5L8",
+   "views": 7,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 4.4,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Google's AI Can Now Split Any Image Into Layers",
+   "privacy": "public",
+   "published": "2026-12-16T15:00:21Z",
+   "duration": "PT9M37S",
+   "total_views": 9
+  },
+  {
+   "video": "-NvX25FOGBs",
+   "views": 6,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 5.97,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "ISS Cooling Failure: Why the Christmas Eve Spacewalk Stalled",
+   "privacy": "public",
+   "published": "2026-12-27T17:00:00Z",
+   "duration": "PT6M53S",
+   "total_views": 6
+  },
+  {
+   "video": "5lc_y0SN-AM",
+   "views": 6,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 165,
+   "averageViewPercentage": 38.03,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "What Is a Nuclear Clock? The First Ones Just Started Ticking",
+   "privacy": "public",
+   "published": "2026-12-29T18:00:01Z",
+   "duration": "PT7M14S",
+   "total_views": 6
   },
   {
    "video": "ef4cbRb04hk",
@@ -1116,21 +1311,6 @@
    "privacy": "public",
    "published": "2026-12-10T15:00:34Z",
    "duration": "PT25S",
-   "total_views": 6
-  },
-  {
-   "video": "7jFAgkRM5L8",
-   "views": 5,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 4.94,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Google's AI Can Now Split Any Image Into Layers",
-   "privacy": "public",
-   "published": "2026-12-16T15:00:21Z",
-   "duration": "PT9M37S",
    "total_views": 6
   },
   {
@@ -1149,6 +1329,21 @@
    "total_views": 5
   },
   {
+   "video": "fnEiqYRfB-M",
+   "views": 5,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 9.46,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars",
+   "privacy": "public",
+   "published": "2026-12-30T16:00:28Z",
+   "duration": "PT6M46S",
+   "total_views": 7
+  },
+  {
    "video": "zTcIJjSvn54",
    "views": 5,
    "estimatedMinutesWatched": 1,
@@ -1162,6 +1357,36 @@
    "published": "2026-12-21T18:00:22Z",
    "duration": "PT6M40S",
    "total_views": 5
+  },
+  {
+   "video": "7iVmlQJsUCk",
+   "views": 4,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 59,
+   "averageViewPercentage": 14.34,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Curiosity Is Now the Longest-Lasting Rover on Mars",
+   "privacy": "public",
+   "published": "2026-12-26T16:00:17Z",
+   "duration": "PT6M53S",
+   "total_views": 4
+  },
+  {
+   "video": "QgeXlSQSSgg",
+   "views": 4,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 7.32,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
+   "privacy": "public",
+   "published": "2026-12-18T22:00:33Z",
+   "duration": "PT9M",
+   "total_views": 4
   },
   {
    "video": "X7Nx8ORjxq4",
@@ -1206,7 +1431,7 @@
    "privacy": "public",
    "published": "2026-12-11T17:00:33Z",
    "duration": "PT9M7S",
-   "total_views": 4
+   "total_views": 5
   },
   {
    "video": "3ViCzBGnVgY",
@@ -1239,34 +1464,19 @@
    "total_views": 3
   },
   {
-   "video": "7iVmlQJsUCk",
-   "views": 3,
-   "estimatedMinutesWatched": 5,
-   "averageViewDuration": 87,
-   "averageViewPercentage": 21.29,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Curiosity Is Now the Longest-Lasting Rover on Mars",
-   "privacy": "public",
-   "published": "2026-12-26T16:00:17Z",
-   "duration": "PT6M53S",
-   "total_views": 4
-  },
-  {
-   "video": "-NvX25FOGBs",
+   "video": "3T9BODp_yJU",
    "views": 2,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 43,
-   "averageViewPercentage": 10.56,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 0.9000000000000001,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
-   "title": "ISS Cooling Failure: Why the Christmas Eve Spacewalk Stalled",
+   "title": "Two Spacecraft Just Split Apart Above Mercury",
    "privacy": "public",
-   "published": "2026-12-27T17:00:00Z",
-   "duration": "PT6M53S",
-   "total_views": 6
+   "published": "2026-12-16T21:00:04Z",
+   "duration": "PT9M39S",
+   "total_views": 2
   },
   {
    "video": "C6jPb9Z_8vw",
@@ -1297,21 +1507,6 @@
    "published": "2026-12-16T13:00:38Z",
    "duration": "PT24S",
    "total_views": 2
-  },
-  {
-   "video": "QgeXlSQSSgg",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 3.66,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "NASA Wants a Nuclear Reactor on the Moon. Here's Why",
-   "privacy": "public",
-   "published": "2026-12-18T22:00:33Z",
-   "duration": "PT9M",
-   "total_views": 4
   },
   {
    "video": "UMYfQ4Pm9s4",
@@ -1374,21 +1569,6 @@
    "total_views": 1
   },
   {
-   "video": "3T9BODp_yJU",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 5,
-   "averageViewPercentage": 0.95,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Two Spacecraft Just Split Apart Above Mercury",
-   "privacy": "public",
-   "published": "2026-12-16T21:00:04Z",
-   "duration": "PT9M39S",
-   "total_views": 2
-  },
-  {
    "video": "8g-_lMZlM5A",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1449,83 +1629,11 @@
    "total_views": 0
   },
   {
-   "video": "5lc_y0SN-AM",
-   "title": "What Is a Nuclear Clock? The First Ones Just Started Ticking",
-   "privacy": "public",
-   "published": "2026-12-29T18:00:01Z",
-   "duration": "PT7M14S",
-   "total_views": 6
-  },
-  {
-   "video": "54rP7iBuM_4",
-   "title": "Glass With Atoms Trapped Inside Keeps Time #shorts",
-   "privacy": "public",
-   "published": "2026-12-29T17:00:15Z",
-   "duration": "PT24S",
-   "total_views": 946
-  },
-  {
-   "video": "Q4sTExFs58E",
-   "title": "Only One Nucleus Works With a Laser #shorts",
-   "privacy": "public",
-   "published": "2026-12-29T15:00:17Z",
-   "duration": "PT26S",
-   "total_views": 345
-  },
-  {
-   "video": "IGP1vqzg4os",
-   "title": "The First Nuclear Clocks Are Ticking #shorts",
-   "privacy": "public",
-   "published": "2026-12-29T12:00:34Z",
-   "duration": "PT25S",
-   "total_views": 445
-  },
-  {
-   "video": "iNhvfaGAc4o",
-   "title": "This Planet May End Up a Bare Core #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T18:00:35Z",
-   "duration": "PT26S",
-   "total_views": 995
-  },
-  {
-   "video": "-sU2P4gxKdU",
-   "title": "Gas Falling at 900,000 Miles Per Hour #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T16:00:30Z",
-   "duration": "PT27S",
-   "total_views": 584
-  },
-  {
-   "video": "wTK1NTyuGFg",
-   "title": "Hubble Saw a Star Siphoning a Planet's Atmosphere",
-   "privacy": "public",
-   "published": "2026-12-28T15:00:18Z",
-   "duration": "PT6M39S",
-   "total_views": 6
-  },
-  {
-   "video": "_O7wrJGwWOI",
-   "title": "A Star Is Siphoning Its Planet's Air #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T13:00:08Z",
-   "duration": "PT24S",
-   "total_views": 961
-  },
-  {
    "video": "Hjepxk-cfwI",
    "title": "Winter Solstice 2026: Why Today Isn't the Earliest Sunset",
    "privacy": "public",
    "published": "2026-12-22T16:00:09Z",
    "duration": "PT6M25S",
-   "total_views": 0
-  },
-  {
-   "video": "4NhOXHyB8_Y",
-   "title": "How Do You Date a Rock? #shorts",
-   "privacy": "public",
-   "published": "2026-12-19T14:00:10Z",
-   "duration": "PT26S",
    "total_views": 0
   },
   {
