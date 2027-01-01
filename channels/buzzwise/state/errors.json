@@ -711,7 +711,8 @@
   "error": "queue empty in catch-up run",
   "output_tail": [],
   "traceback": "NoneType: None\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "Wrote and queued new episode 030-apollo-moon-dust-earth-water (variety OK, ready)."
  },
  {
   "time": "2026-12-31T20:42:41Z",
@@ -721,7 +722,8 @@
   "error": "queue empty in catch-up run",
   "output_tail": [],
   "traceback": "NoneType: None\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "Wrote and queued new episode 030-apollo-moon-dust-earth-water (variety OK, ready)."
  },
  {
   "time": "2027-01-01T14:53:31Z",
@@ -731,6 +733,7 @@
   "error": "queue empty in catch-up run",
   "output_tail": [],
   "traceback": "NoneType: None\n",
-  "fixed": false
+  "fixed": true,
+  "fix": "Wrote and queued new episode 030-apollo-moon-dust-earth-water (variety OK, ready)."
  }
 ]

@@ -1,0 +1,683 @@
+{
+ "id": "030-apollo-moon-dust-earth-water",
+ "status": "ready",
+ "news": true,
+ "why": "Science story of Dec 29, 2026: PNAS study (Gargano et al., UNM/LPI) on Apollo regolith oxygen isotopes limits meteorites as source of Earth's water; verified via UNM release on ScienceDaily and NASA.",
+ "title": "Where Did Earth's Water Come From? Apollo Moon Rocks Weigh In",
+ "title_options": [
+  "Where Did Earth's Water Come From? Apollo Moon Rocks Weigh In",
+  "Did Meteorites Bring Earth's Oceans? What Apollo Moon Dust Says",
+  "Apollo Moon Rocks Just Challenged the Meteorite Water Theory"
+ ],
+ "topic": "Apollo lunar regolith oxygen isotopes (PNAS 2026, Gargano et al.) limit late meteorites as source of Earth's water, reported Dec 29, 2026",
+ "category": "science",
+ "publish": {
+  "description_hook": "New analysis of Apollo Moon soil suggests meteorites delivered no more than a few percent of one ocean's worth of water to Earth. Here is where the water debate stands.",
+  "tags": [
+   "Earth's water",
+   "Apollo samples",
+   "Moon",
+   "meteorites",
+   "ocean origin",
+   "space news"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "mystery",
+ "style": "classic",
+ "grade": "space",
+ "outro_text": "WHERE DID THE WATER COME FROM?",
+ "thumbnail": {
+  "image": "img/s04/01.jpg",
+  "headline": "NOT METEORITES?",
+  "highlight": "METEORITES",
+  "badge": "APOLLO",
+  "side": "left"
+ },
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+  "https://science.nasa.gov/science-research/astromaterials/nasa-finds-lunar-regolith-limits-meteorites-as-source-of-earths-water",
+  "https://www.universetoday.com/articles/a-new-study-of-lunar-rocks-suggests-earths-water-might-not-have-come-from-meteorites",
+  "https://doi.org/10.1073/pnas.2531796123"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The question",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Where did Earth's oceans come from? For decades, a popular answer was meteorites: water-rich space rocks raining down on the young planet. On December twenty-ninth, 2026, news broke that Apollo Moon dust says that story probably can't be the main one. Stay to the end, and you'll see why the Moon is the perfect witness.",
+   "queries": [
+    "Earth from space",
+    "ocean waves",
+    "meteorite impact"
+   ],
+   "vqueries": [
+    "earth from space",
+    "ocean waves aerial",
+    "meteor shower"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The old theory",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Earth formed hot. Scientists have long argued that its first water burned off or sank deep into the planet, so later impacts must have delivered a new supply. The suspects were carbon-rich meteorites, which can hold water locked inside their minerals. It's a neat idea. The hard part is testing it, because Earth erases its own history.",
+   "queries": [
+    "young Earth",
+    "carbonaceous meteorite",
+    "volcano lava"
+   ],
+   "vqueries": [
+    "lava flow",
+    "meteorite",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s03",
+   "chapter": "Earth erases evidence",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Earth has moving plates, weather, oceans and life. Over billions of years they grind up and recycle almost every old impact scar. So where can you read an honest record of what hit our corner of the solar system? Not here. You need a place where nothing gets wiped clean.",
+   "queries": [
+    "tectonic plates",
+    "erosion canyon",
+    "ocean waves"
+   ],
+   "vqueries": [
+    "tectonic plates",
+    "canyon aerial",
+    "ocean waves"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s04",
+   "chapter": "The Moon remembers",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "That place is the Moon. It has no air, no oceans and no plate tectonics. Its top layer is a blanket of fine, powdery soil called regolith, stirred slowly by impacts over billions of years. Think of it as a long-term mixing layer that keeps debris from whatever hit it. And we have real samples, brought back by Apollo astronauts between 1969 and 1972.",
+   "queries": [
+    "lunar regolith",
+    "Apollo astronaut Moon",
+    "Moon surface"
+   ],
+   "vqueries": [
+    "moon surface",
+    "astronaut moon",
+    "moon craters"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s05",
+   "chapter": "The Apollo haul",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Between 1969 and 1972, six Apollo missions landed astronauts on the Moon. They brought back about three hundred eighty-two kilograms of rock, core tubes and soil. Some of that material has been kept sealed for decades, so later generations of scientists could use better tools on it. This study is exactly that: old dust, new questions.",
+   "queries": [
+    "Apollo astronaut Moon",
+    "Apollo sample vault",
+    "lunar rover"
+   ],
+   "vqueries": [
+    "apollo moon",
+    "moon rocks",
+    "moon surface"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "The new study",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The new work comes from a team led by Tony Gargano of the Lunar and Planetary Institute and the University of New Mexico, with Justin Simon and colleagues. It was published in the Proceedings of the National Academy of Sciences. So how do you tell what hit the Moon? They measured three oxygen isotopes in many Apollo soil samples, not just one.",
+   "queries": [
+    "laboratory scientist",
+    "mass spectrometer",
+    "Apollo sample"
+   ],
+   "vqueries": [
+    "laboratory",
+    "scientist microscope",
+    "moon rocks"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s07",
+   "chapter": "Why oxygen",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why oxygen? Earlier studies tracked rare metal-loving elements, which are hard to read because impacts melt and vaporize lunar material. Oxygen isotopes work differently. Meteorites carry a distinctive oxygen fingerprint, and the team could separate meteorite material added to the soil from changes caused by vaporization. In Gargano's words, it's a more direct and quantitative way to approach the problem.",
+   "queries": [
+    "isotope chart",
+    "laboratory equipment",
+    "meteorite slice"
+   ],
+   "vqueries": [
+    "laboratory",
+    "chemistry lab",
+    "meteorite"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s08",
+   "chapter": "What they found",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The fingerprint shows that at least about one percent of the regolith's mass came from impactors. The best match is partially vaporized, carbon-rich meteorites, exactly the kind that could carry water. So the right material did hit the Moon. The question was always how much water that adds up to.",
+   "queries": [
+    "Moon impact crater",
+    "carbon meteorite",
+    "Moon surface"
+   ],
+   "vqueries": [
+    "moon craters",
+    "meteorite",
+    "moon surface"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s09",
+   "chapter": "The water math",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Over four billion years, the water delivered to the Moon this way is very small compared with Earth's oceans. Earth is a bigger target, so the team assumed it took about twenty times the Moon's impact flux. Then they picked an extreme case, with a deep layer of fractured rock soaking up as much as possible. Even so, meteorites delivered no more than a few percent of a single ocean.",
+   "queries": [
+    "calculator numbers",
+    "Earth ocean",
+    "Moon Earth size"
+   ],
+   "vqueries": [
+    "earth moon",
+    "ocean aerial",
+    "numbers screen"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Why scale Earth up",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Moon is a small target. Earth is bigger and pulls harder, so it catches more impactors. That's why the team multiplied the Moon's impact flux by about twenty for Earth. It's a generous assumption, chosen so that nobody could say the estimate was too stingy. Even when the numbers are stretched in meteorites' favor, the total stays small.",
+   "queries": [
+    "Moon Earth size",
+    "asteroid impact",
+    "Earth space"
+   ],
+   "vqueries": [
+    "earth moon",
+    "asteroid",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s11",
+   "chapter": "How big is the puzzle",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Earth's oceans hold roughly one point four billion cubic kilometers of water, and that's just the surface. Scientists believe more water sits inside the planet, locked in rocks deep below. That's what the phrase several oceans' worth refers to. Explaining a supply that large with a few stray meteorites was always a stretch, and now the Moon gives us a number to check it against.",
+   "queries": [
+    "Earth ocean",
+    "planet interior",
+    "ocean waves"
+   ],
+   "vqueries": [
+    "ocean aerial",
+    "earth from space",
+    "ocean waves"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "Why that matters",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is that enough to fill the oceans? Here's the gap. Independent estimates put Earth's water at several oceans' worth in total, counting what's locked inside the planet. A few percent of one ocean can't be most of that. So late meteorite delivery, over the last four billion years, is unlikely to be the dominant source of Earth's water.",
+   "queries": [
+    "Earth ocean",
+    "planet interior",
+    "ocean waves"
+   ],
+   "vqueries": [
+    "ocean waves",
+    "earth from space",
+    "planet core animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "What it doesn't say",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the fine print, because it matters. Simon put it plainly: the results don't say meteorites delivered no water. They only say the Moon's long-term record makes late delivery an unlikely main source. And the study doesn't name a winner. Water already present in the material that built Earth remains a leading candidate, and that debate is still open.",
+   "queries": [
+    "scientist thinking",
+    "laboratory",
+    "earth from space"
+   ],
+   "vqueries": [
+    "scientist",
+    "laboratory",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s14",
+   "chapter": "Other suspects",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what else could it be? Comets are one old candidate, though they've run into their own problems matching Earth's water. Another idea is that water was already in the rocks that clumped together to build Earth, rather than arriving afterwards. None of these is settled, and this study doesn't crown one. What it does is remove an easy answer, and that's real progress.",
+   "queries": [
+    "comet",
+    "planet formation",
+    "young Earth"
+   ],
+   "vqueries": [
+    "comet",
+    "planet formation animation",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s15",
+   "chapter": "A bonus for the Moon",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "There's a twist for space exploration. The tiny amount of water that did reach the Moon could still matter for future lunar missions. Even a small supply, spread through the regolith, is the kind of resource that planners hope astronauts might one day use.",
+   "queries": [
+    "Moon base concept",
+    "astronaut Moon",
+    "lunar surface"
+   ],
+   "vqueries": [
+    "moon base",
+    "astronaut moon",
+    "moon surface"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "Why old samples still matter",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "These are samples collected more than fifty years ago, and they're still changing the story of our own oceans. Labs keep asking better questions with better instruments, and the same dust gives new answers. The Moon's record kept the evidence safe the whole time.",
+   "queries": [
+    "Apollo sample vault",
+    "laboratory",
+    "Apollo lunar module"
+   ],
+   "vqueries": [
+    "laboratory",
+    "moon rocks",
+    "apollo moon"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s17",
+   "chapter": "What happens next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Next, researchers will test this against other ideas for where Earth's water came from, and against more samples. The study's own authors are also training students in planetary science, who plan to present related work at the Lunar and Planetary Science Conference this spring. Meteorites probably didn't fill our oceans. So where did the water come from? That question is still wide open.",
+   "queries": [
+    "planetary scientist",
+    "conference presentation",
+    "earth from space"
+   ],
+   "vqueries": [
+    "scientist",
+    "lecture hall",
+    "earth from space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Moon Dust Says Meteorites Didn't Fill Our Oceans",
+   "text": "Did meteorites fill Earth's oceans? Moon dust says probably not. Scientists measured oxygen isotopes in Apollo soil and found meteorite material, but nowhere near enough water to explain Earth's oceans. Did meteorites fill Earth's oceans? Probably not.",
+   "source_segs": [
+    "s01",
+    "s08"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Apollo soil study, PNAS 2026.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#moon",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Moon Keeps a 4-Billion-Year Impact Record",
+   "text": "Earth erases its history. The Moon doesn't. With no air, oceans or plate tectonics, its soil keeps debris from impacts going back four billion years. Apollo astronauts brought that record home. Earth erases its history, the Moon keeps it.",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Moon regolith keeps impact debris; Apollo samples 1969-1972.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#apollo",
+    "#moon"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "At Most a Few Percent of One Ocean",
+   "text": "How much ocean did meteorites deliver? At most a few percent of one. That's the extreme-case estimate from Apollo Moon dust, even after scaling up for Earth's bigger target. Earth holds several oceans' worth of water. How much ocean did meteorites deliver? A few percent of one.",
+   "source_segs": [
+    "s08",
+    "s09"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Extreme-case estimate, Gargano et al., PNAS 2026.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#earth",
+    "#water"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Odkud je voda na Zemi? Měsíční horniny z Apolla to mění",
+   "hook": "Nová analýza měsíční půdy z Apolla naznačuje, že meteority přinesly nanejvýš pár procent jednoho oceánu vody. Jak to s původem vody vypadá.",
+   "shorts": {
+    "sh1": "Měsíční prach: oceány meteority nenaplnily",
+    "sh2": "Měsíc uchovává 4 miliardy let dopadů",
+    "sh3": "Meteority přinesly nanejvýš pár % oceánu"
+   }
+  },
+  "sk": {
+   "title": "Odkiaľ je voda na Zemi? Mesačné horniny z Apolla to menia",
+   "hook": "Nová analýza mesačnej pôdy z Apolla naznačuje, že meteority priniesli najviac pár percent jedného oceánu vody. Ako to s pôvodom vody vyzerá.",
+   "shorts": {
+    "sh1": "Mesačný prach: oceány meteority nenaplnili",
+    "sh2": "Mesiac uchováva 4 miliardy rokov dopadov",
+    "sh3": "Meteority priniesli najviac pár % oceánu"
+   }
+  },
+  "pl": {
+   "title": "Skąd się wzięła woda na Ziemi? Skały księżycowe z Apollo zmieniają obraz",
+   "hook": "Nowa analiza księżycowego gruntu z Apollo sugeruje, że meteoryty dostarczyły najwyżej kilka procent jednego oceanu wody. Oto stan debaty.",
+   "shorts": {
+    "sh1": "Pył księżycowy: meteoryty nie napełniły oceanów",
+    "sh2": "Księżyc pamięta 4 miliardy lat uderzeń",
+    "sh3": "Meteoryty dały najwyżej kilka % oceanu"
+   }
+  },
+  "de": {
+   "title": "Woher kommt das Wasser der Erde? Apollo-Mondgestein gibt Hinweise",
+   "hook": "Eine neue Analyse von Apollo-Mondboden deutet darauf hin, dass Meteoriten höchstens wenige Prozent eines Ozeans an Wasser brachten. So steht die Debatte.",
+   "shorts": {
+    "sh1": "Mondstaub: Meteoriten füllten die Ozeane nicht",
+    "sh2": "Der Mond bewahrt 4 Milliarden Jahre Einschläge",
+    "sh3": "Meteoriten brachten höchstens wenige % eines Ozeans"
+   }
+  },
+  "fr": {
+   "title": "D'où vient l'eau de la Terre ? Les roches lunaires d'Apollo s'expriment",
+   "hook": "Une nouvelle analyse du sol lunaire d'Apollo suggère que les météorites ont apporté au plus quelques pour cent d'un océan d'eau. Où en est le débat.",
+   "shorts": {
+    "sh1": "La poussière lunaire : pas d'océans par météorites",
+    "sh2": "La Lune garde 4 milliards d'années d'impacts",
+    "sh3": "Les météorites : au plus quelques % d'un océan"
+   }
+  },
+  "es": {
+   "title": "¿De dónde viene el agua de la Tierra? Las rocas lunares del Apolo opinan",
+   "hook": "Un nuevo análisis del suelo lunar del Apolo sugiere que los meteoritos aportaron como mucho unos pocos por ciento de un océano de agua. Así está el debate.",
+   "shorts": {
+    "sh1": "Polvo lunar: los meteoritos no llenaron los océanos",
+    "sh2": "La Luna guarda 4.000 millones de años de impactos",
+    "sh3": "Los meteoritos: como mucho unos % de un océano"
+   }
+  },
+  "pt": {
+   "title": "De onde veio a água da Terra? As rochas lunares da Apollo opinam",
+   "hook": "Uma nova análise do solo lunar da Apollo sugere que os meteoritos trouxeram, no máximo, poucos por cento de um oceano de água. Veja o debate.",
+   "shorts": {
+    "sh1": "Poeira lunar: meteoritos não encheram os oceanos",
+    "sh2": "A Lua guarda 4 bilhões de anos de impactos",
+    "sh3": "Meteoritos: no máximo poucos % de um oceano"
+   }
+  },
+  "it": {
+   "title": "Da dove viene l'acqua della Terra? Le rocce lunari dell'Apollo dicono la loro",
+   "hook": "Una nuova analisi del suolo lunare dell'Apollo suggerisce che i meteoriti abbiano portato al massimo pochi punti percentuali di un oceano d'acqua. A che punto è il dibattito.",
+   "shorts": {
+    "sh1": "Polvere lunare: i meteoriti non hanno riempito gli oceani",
+    "sh2": "La Luna conserva 4 miliardi di anni di impatti",
+    "sh3": "Meteoriti: al massimo pochi % di un oceano"
+   }
+  },
+  "nl": {
+   "title": "Waar komt het water op aarde vandaan? Apollo-maanrotsen geven antwoord",
+   "hook": "Een nieuwe analyse van Apollo-maanbodem suggereert dat meteorieten hooguit enkele procenten van één oceaan aan water brachten. Zo staat het debat ervoor.",
+   "shorts": {
+    "sh1": "Maanstof: meteorieten vulden de oceanen niet",
+    "sh2": "De maan bewaart 4 miljard jaar inslagen",
+    "sh3": "Meteorieten: hooguit enkele % van één oceaan"
+   }
+  },
+  "sv": {
+   "title": "Varifrån kommer jordens vatten? Apollos månsten ger besked",
+   "hook": "En ny analys av Apollos månjord tyder på att meteoriter tog med högst några procent av ett hav av vatten. Så ser debatten ut.",
+   "shorts": {
+    "sh1": "Månstoft: meteoriter fyllde inte haven",
+    "sh2": "Månen bevarar 4 miljarder år av nedslag",
+    "sh3": "Meteoriter: högst några % av ett hav"
+   }
+  },
+  "tr": {
+   "title": "Dünya'nın suyu nereden geldi? Apollo Ay kayaları yanıt veriyor",
+   "hook": "Apollo Ay toprağının yeni analizi, göktaşlarının bir okyanusun en fazla yüzde birkaçı kadar su getirdiğini gösteriyor. Tartışmanın son hali.",
+   "shorts": {
+    "sh1": "Ay tozu: okyanusları göktaşları doldurmadı",
+    "sh2": "Ay, 4 milyar yıllık çarpmaları saklıyor",
+    "sh3": "Göktaşları: bir okyanusun en çok birkaç %'i"
+   }
+  },
+  "ru": {
+   "title": "Откуда на Земле вода? Лунные породы «Аполлона» дают подсказку",
+   "hook": "Новый анализ лунного грунта «Аполлона» показывает, что метеориты принесли не больше нескольких процентов одного океана воды. Как сейчас выглядит спор.",
+   "shorts": {
+    "sh1": "Лунная пыль: метеориты не наполнили океаны",
+    "sh2": "Луна хранит 4 млрд лет ударов",
+    "sh3": "Метеориты: максимум несколько % одного океана"
+   }
+  },
+  "uk": {
+   "title": "Звідки на Землі вода? Місячні породи «Аполлона» дають підказку",
+   "hook": "Новий аналіз місячного ґрунту «Аполлона» показує, що метеорити принесли щонайбільше кілька відсотків одного океану води. Як зараз виглядає дискусія.",
+   "shorts": {
+    "sh1": "Місячний пил: метеорити не наповнили океани",
+    "sh2": "Місяць зберігає 4 млрд років ударів",
+    "sh3": "Метеорити: щонайбільше кілька % океану"
+   }
+  },
+  "ar": {
+   "title": "من أين جاء ماء الأرض؟ صخور القمر من أبولو تتحدث",
+   "hook": "يشير تحليل جديد لتربة القمر من أبولو إلى أن النيازك جلبت على الأكثر بضعة بالمئة من محيط واحد من الماء. هذا هو حال النقاش.",
+   "shorts": {
+    "sh1": "غبار القمر: النيازك لم تملأ المحيطات",
+    "sh2": "القمر يحفظ 4 مليارات سنة من الاصطدامات",
+    "sh3": "النيازك: بضعة بالمئة من محيط واحد على الأكثر"
+   }
+  },
+  "hi": {
+   "title": "पृथ्वी का पानी कहाँ से आया? अपोलो की चंद्र चट्टानें क्या कहती हैं",
+   "hook": "अपोलो की चंद्र मिट्टी के नए विश्लेषण से पता चलता है कि उल्कापिंडों ने एक महासागर के पानी का अधिकतम कुछ प्रतिशत ही पहुँचाया। बहस अभी यहाँ है।",
+   "shorts": {
+    "sh1": "चंद्र धूल: उल्कापिंडों ने महासागर नहीं भरे",
+    "sh2": "चंद्रमा 4 अरब साल की टक्करें सँजोए है",
+    "sh3": "उल्कापिंड: एक महासागर का अधिकतम कुछ %"
+   }
+  },
+  "id": {
+   "title": "Dari mana air di Bumi? Batuan Bulan Apollo memberi petunjuk",
+   "hook": "Analisis baru tanah Bulan Apollo menunjukkan meteorit membawa paling banyak beberapa persen dari satu samudra air. Begini kondisi perdebatannya.",
+   "shorts": {
+    "sh1": "Debu Bulan: meteorit tak mengisi samudra",
+    "sh2": "Bulan menyimpan 4 miliar tahun tumbukan",
+    "sh3": "Meteorit: paling banyak beberapa % satu samudra"
+   }
+  },
+  "ja": {
+   "title": "地球の水はどこから来た？アポロの月の岩石が示す手がかり",
+   "hook": "アポロの月の土壌の新しい分析によると、隕石がもたらした水は海1つ分のせいぜい数パーセントです。議論の現状をまとめます。",
+   "shorts": {
+    "sh1": "月の塵：隕石は海を満たしていなかった",
+    "sh2": "月は40億年分の衝突を記録している",
+    "sh3": "隕石の水は海1つ分のせいぜい数％"
+   }
+  },
+  "ko": {
+   "title": "지구의 물은 어디서 왔을까? 아폴로 월석이 말해 주는 것",
+   "hook": "아폴로 월면토의 새 분석에 따르면 운석이 가져온 물은 바다 하나의 기껏해야 몇 퍼센트입니다. 논쟁의 현재 상황을 정리합니다.",
+   "shorts": {
+    "sh1": "달 먼지: 운석이 바다를 채우지 않았다",
+    "sh2": "달은 40억 년의 충돌을 간직한다",
+    "sh3": "운석이 가져온 물은 바다 하나의 몇 %뿐"
+   }
+  },
+  "vi": {
+   "title": "Nước trên Trái Đất đến từ đâu? Đá Mặt Trăng của Apollo lên tiếng",
+   "hook": "Phân tích mới về đất Mặt Trăng của Apollo cho thấy thiên thạch mang đến tối đa vài phần trăm nước của một đại dương. Tình hình tranh luận hiện nay.",
+   "shorts": {
+    "sh1": "Bụi Mặt Trăng: thiên thạch không lấp đầy đại dương",
+    "sh2": "Mặt Trăng lưu giữ 4 tỷ năm va chạm",
+    "sh3": "Thiên thạch: tối đa vài % một đại dương"
+   }
+  },
+  "th": {
+   "title": "น้ำบนโลกมาจากไหน? หินดวงจันทร์จากอพอลโลให้เบาะแส",
+   "hook": "การวิเคราะห์ดินดวงจันทร์จากอพอลโลชุดใหม่ชี้ว่าอุกกาบาตนำน้ำมาไม่เกินไม่กี่เปอร์เซ็นต์ของมหาสมุทรหนึ่งใบ ดูว่าการถกเถียงอยู่ตรงไหน",
+   "shorts": {
+    "sh1": "ฝุ่นดวงจันทร์: อุกกาบาตไม่ได้เติมมหาสมุทร",
+    "sh2": "ดวงจันทร์เก็บการพุ่งชน 4 พันล้านปี",
+    "sh3": "อุกกาบาตนำน้ำมาไม่กี่ % ของมหาสมุทรเดียว"
+   }
+  }
+ },
+ "next_videos": [
+  {
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
+  },
+  {
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
+  }
+ ]
+}
