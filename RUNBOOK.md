@@ -22,7 +22,7 @@ send nothing; an automatic evening message at 20:00 tells the owner both channel
 
 ## W. Writer run (every day; full weekly tasks on Mondays) – do these in order, all in the foreground
 
-**STRATEGY.md is binding** (monetization safety first, volume caps, 6–8 min search-titled long videos until YPP,
+**STRATEGY.md is binding** (monetization safety first, volume caps, 8–10 min search-titled long videos without filler,
 Monday scorecard). Read it at the start of every run; it overrides the numbers in this section.
 
 **Usage limit – survive it automatically (applies to every writer run):**
@@ -58,8 +58,8 @@ Monday scorecard). Read it at the start of every run; it overrides the numbers i
      (schema at the end) including `"status": "ready"`, `"publish"`, `vqueries`, `chapter` per segment,
      3 Shorts (sh1–sh3) with `desc_line` + `hashtags`, the `loc` block (20 languages), and verified `sources`. Validate with
      `python -c "import json,sys;json.load(open(sys.argv[1]))" episodes/NNN-slug/script.json`.
-   - Word count: until the channel is in YPP 950–1,250 words = 6–8 min with a search-phrase title (STRATEGY.md §3);
-     after YPP 1,300–1,850 words = 8–12 min (≥ 8:00 allows mid-roll ads).
+   - Word count 1,300–1,600 words = 8–10 min (≥ 8:00 allows mid-roll ads) with a search-phrase title; the extra
+     length is extra substance, never padding (STRATEGY.md §3).
    - **Variety (mandatory, protects monetization):** follow section "V. Variety & own value" below and run
      `python engine/variety.py NNN-slug` before setting `"ready"` – it must print "variety OK".
    - Choose image `queries` and `vqueries` carefully (an automatic CLIP check filters them, nobody else).
@@ -151,7 +151,7 @@ Create `episodes/NNN-slug/` (NNN = next number) with `script.json` (schema below
 
 **Script rules (retention is everything):**
 - Total narration **1,600–1,850 words** (Kokoro at speed 0.86 ≈ 150 wpm → ~10:30–12:00). Hard minimum: the
-  rendered `main.mp4` must reach `check.py`'s minimum (channel.json `min_main_sec`, default 6:00; 8:00 after YPP). If shorter, add a segment and re-render.
+  rendered `main.mp4` must reach `check.py`'s minimum (channel.json `min_main_sec`, default 8:00). If shorter, add a segment and re-render.
   Length must come from more great facts, never from padding or repetition – retention matters more.
 - 0–20 s hook (see "Quest structure" below): start in the middle of the most extreme fact, promise a payoff at the end ("…and what we
   found at the bottom isn't an animal"). No intro, no "welcome back", no channel name.

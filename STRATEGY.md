@@ -74,11 +74,14 @@ Everything below follows from these two, in this order.
 - Long videos only get traffic from **search** until a channel has subscribers. So every long title is the exact
   phrase people type (check YouTube autocomplete / Google suggestions via web search before choosing):
   "GTA 6 best ways to make money", "how far is Voyager 1 right now", "what happened to …". No clever titles.
-- **Until a channel is in YPP: 6–8 minutes (≈950–1,250 words).** Retention matters more than mid-roll length
-  (mid-rolls pay nothing before YPP). The RUNBOOK/WRITER "1,300–1,850 words, ≥ 8:00" rule is suspended until
-  the channel is monetized; `check.py` follows channel.json `min_main_sec` / `min_words` (default 6:00 / 900).
+- **Long videos are 8–10 minutes (≈1,300–1,600 words)** – owner's decision 2027-01-02, so every video is
+  mid-roll-ready the day a channel is monetized. The length must come from MORE substance, never padding: more
+  concrete facts, steps, numbers, examples and a deeper "why" – no recaps, no repeated points, no slow intros
+  (filler = low retention and counts as low-value content). `check.py` enforces ≥ 8:00 / ≥ 1,300 words
+  (channel.json `min_main_sec` / `min_words` can override; Plot Twist keeps its own shorter minimum because
+  the free 7B writer cannot sustain 8-minute stories).
 - Answer the title's question in the first 30 s, then go deeper (people who stay are the ones who searched).
-  Chapters, 4–7 segments, every segment one concrete fact or step.
+  Chapters, 6–9 segments, every segment one concrete fact or step.
 - Long-form with avg view % < 25 % (scorecard `long_form_fix`) → the next 7 long videos must be shorter, more
   direct and search-titled before anything else changes.
 

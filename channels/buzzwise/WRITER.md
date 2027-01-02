@@ -28,7 +28,7 @@ today's 2 fresh episodes are done.
    that you can verify with 2 reputable sources (Reuters, AP, BBC, NASA, Nature, The Verge, Ars Technica…).
 4. Write ONE episode (the day's best story – `long_per_day` in state/channel.json is the daily number; write that many), as `channels/buzzwise/episodes/NNN-slug/script.json` (next free numbers), `"status": "ready"`,
    `"news": true`, category = one of: tech, ai, science, space, internet, weird, records, nature-event, business.
-   - Long video 950–1,250 words (6–8 min) until the channel is in YPP, title = the exact phrase people search (STRATEGY.md §3); follow the RUNBOOK retention playbook: what happened → why it's a big deal → the surprising details →
+   - Long video 1,300–1,600 words (8–10 min, ≥ 8:00 – more facts and steps, never filler), title = the exact phrase people search (STRATEGY.md §3); follow the RUNBOOK retention playbook: what happened → why it's a big deal → the surprising details →
      what happens next. Hook in the first sentence ("Yesterday, …"). State dates explicitly ("on December 9").
    - **Variety & own value (RUNBOOK section V, mandatory):** don't just retell the news – add the context people
      can't get from the headline (how it compares, why it matters to an ordinary person, what experts disagree on,

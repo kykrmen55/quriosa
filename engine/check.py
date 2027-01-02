@@ -6,9 +6,9 @@ import re, subprocess, sys
 
 from common import CONFIG, ep_dir, load_script
 
-# STRATEGY.md: until a channel is in YPP, long videos aim for retention (6-8 min), not mid-roll length
-MIN_SEC = CONFIG.get("min_main_sec", 360)
-MIN_WORDS = CONFIG.get("min_words", 900)
+# STRATEGY.md §3: long videos are >= 8:00 (mid-roll ready), the length coming from substance, not filler
+MIN_SEC = CONFIG.get("min_main_sec", 480)
+MIN_WORDS = CONFIG.get("min_words", 1300)
 
 
 def probe(p):

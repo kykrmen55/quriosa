@@ -39,7 +39,7 @@ content, politics, real crimes, real living people as subject. No violence-glori
      "every vehicle class explained", "how the wanted system works", "biggest GTA 6 records so far",
      "GTA 6 vs GTA 5: 12 differences", "what's new in the latest update", "best ways to make money (legit, no
      glitches)". Pick what people search right now (web search "GTA 6" news/trends of the last days).
-   - Long video 950–1,250 words (6–8 min) until the channel is in YPP, title = the exact phrase people search (STRATEGY.md §3), countdown / list formats work best, every item a concrete
+   - Long video 1,300–1,600 words (8–10 min, ≥ 8:00 – more facts and steps, never filler), title = the exact phrase people search (STRATEGY.md §3), countdown / list formats work best, every item a concrete
      verifiable fact. Hook in the first sentence. Retention playbook from RUNBOOK applies.
    - **Variety & own value (RUNBOOK section V):** vary `format` and `style`; run
      `CHANNEL=gta6 python engine/variety.py NNN-slug` → must print "variety OK" before `"ready"`.
