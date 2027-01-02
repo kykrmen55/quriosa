@@ -1,0 +1,591 @@
+{
+ "id": "043-what-if-moon-disappeared",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen what-if with real science (tides, tilt debate, eclipses); space is a proven Quriosa subject; what-if format and punch style for variety after classic/box.",
+ "title": "What Would Happen If the Moon Disappeared?",
+ "title_options": [
+  "What Would Happen If the Moon Disappeared?",
+  "If the Moon Vanished Tonight, Here Is What Happens",
+  "What Would Earth Be Like Without the Moon?"
+ ],
+ "topic": "Thought experiment: the Moon vanishes - tides (Sun 46% of lunar), coasts, axial tilt stability debate (Mars 0-60 deg), total eclipses, lunar recession",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Co by se stalo, kdyby zmizel Měsíc?",
+   "hook": "Představ si, že Měsíc dnes v noci zmizí. Co by se stalo s oceány, s ročními obdobími a co by se nezměnilo vůbec?",
+   "shorts": {
+    "sh1": "Co by udělalo moře bez Měsíce",
+    "sh2": "Bez Měsíce by nebyla úplná zatmění Slunce",
+    "sh3": "Měsíc se od nás vzdaluje každý rok"
+   }
+  },
+  "sk": {
+   "title": "Čo by sa stalo, keby zmizol Mesiac?",
+   "hook": "Predstav si, že Mesiac dnes v noci zmizne. Čo by sa stalo s oceánmi, ročnými obdobiami a čo by sa nezmenilo vôbec?",
+   "shorts": {
+    "sh1": "Čo by urobilo more bez Mesiaca",
+    "sh2": "Bez Mesiaca by neboli úplné zatmenia Slnka",
+    "sh3": "Mesiac sa od nás vzďaľuje každý rok"
+   }
+  },
+  "pl": {
+   "title": "Co by było, gdyby zniknął Księżyc?",
+   "hook": "Wyobraź sobie, że Księżyc znika dziś w nocy. Co stałoby się z oceanami i porami roku i co nie zmieniłoby się wcale?",
+   "shorts": {
+    "sh1": "Co zrobiłyby oceany bez Księżyca",
+    "sh2": "Bez Księżyca nie byłoby całkowitych zaćmień Słońca",
+    "sh3": "Księżyc oddala się od nas co roku"
+   }
+  },
+  "de": {
+   "title": "Was wäre, wenn der Mond verschwinden würde?",
+   "hook": "Stell dir vor, der Mond verschwindet heute Nacht. Was passiert mit den Ozeanen und den Jahreszeiten, und was bleibt völlig gleich?",
+   "shorts": {
+    "sh1": "Was das Meer ohne Mond tun würde",
+    "sh2": "Ohne Mond gäbe es keine totalen Sonnenfinsternisse",
+    "sh3": "Der Mond entfernt sich jedes Jahr von uns"
+   }
+  },
+  "fr": {
+   "title": "Que se passerait-il si la Lune disparaissait ?",
+   "hook": "Imaginez que la Lune disparaisse cette nuit. Que deviendraient les océans et les saisons, et qu'est-ce qui ne changerait pas du tout ?",
+   "shorts": {
+    "sh1": "Ce que feraient les océans sans la Lune",
+    "sh2": "Sans la Lune, plus d'éclipses totales du Soleil",
+    "sh3": "La Lune s'éloigne de nous chaque année"
+   }
+  },
+  "es": {
+   "title": "¿Qué pasaría si la Luna desapareciera?",
+   "hook": "Imagina que la Luna desaparece esta noche. ¿Qué pasaría con los océanos y las estaciones, y qué no cambiaría en absoluto?",
+   "shorts": {
+    "sh1": "Lo que harían los mares sin la Luna",
+    "sh2": "Sin la Luna no habría eclipses solares totales",
+    "sh3": "La Luna se aleja de nosotros cada año"
+   }
+  },
+  "pt": {
+   "title": "O que aconteceria se a Lua desaparecesse?",
+   "hook": "Imagine que a Lua desaparece esta noite. O que aconteceria com os oceanos e as estações, e o que não mudaria de jeito nenhum?",
+   "shorts": {
+    "sh1": "O que os oceanos fariam sem a Lua",
+    "sh2": "Sem a Lua não haveria eclipses solares totais",
+    "sh3": "A Lua se afasta de nós a cada ano"
+   }
+  },
+  "it": {
+   "title": "Cosa succederebbe se la Luna sparisse?",
+   "hook": "Immagina che la Luna sparisca stanotte. Cosa accadrebbe agli oceani e alle stagioni, e cosa non cambierebbe per niente?",
+   "shorts": {
+    "sh1": "Cosa farebbero gli oceani senza la Luna",
+    "sh2": "Senza la Luna niente eclissi solari totali",
+    "sh3": "La Luna si allontana da noi ogni anno"
+   }
+  },
+  "nl": {
+   "title": "Wat zou er gebeuren als de maan verdween?",
+   "hook": "Stel dat de maan vannacht verdwijnt. Wat gebeurt er met de oceanen en de seizoenen, en wat verandert helemaal niet?",
+   "shorts": {
+    "sh1": "Wat de oceanen zonder maan zouden doen",
+    "sh2": "Zonder maan geen totale zonsverduisteringen",
+    "sh3": "De maan verwijdert zich elk jaar van ons"
+   }
+  },
+  "sv": {
+   "title": "Vad skulle hända om månen försvann?",
+   "hook": "Tänk dig att månen försvinner i natt. Vad händer med haven och årstiderna, och vad förändras inte alls?",
+   "shorts": {
+    "sh1": "Vad haven skulle göra utan månen",
+    "sh2": "Utan månen inga totala solförmörkelser",
+    "sh3": "Månen avlägsnar sig från oss varje år"
+   }
+  },
+  "tr": {
+   "title": "Ay yok olsaydı ne olurdu?",
+   "hook": "Ay bu gece yok oluyor diye düşün. Okyanuslara ve mevsimlere ne olur, neyin hiç değişmeyeceğini biliyor musun?",
+   "shorts": {
+    "sh1": "Ay olmasa okyanuslar ne yapardı",
+    "sh2": "Ay olmasa tam Güneş tutulması olmazdı",
+    "sh3": "Ay her yıl bizden uzaklaşıyor"
+   }
+  },
+  "ru": {
+   "title": "Что будет, если Луна исчезнет?",
+   "hook": "Представьте, что Луна исчезла этой ночью. Что станет с океанами и временами года и что не изменится вовсе?",
+   "shorts": {
+    "sh1": "Что делали бы океаны без Луны",
+    "sh2": "Без Луны не было бы полных солнечных затмений",
+    "sh3": "Луна удаляется от нас каждый год"
+   }
+  },
+  "uk": {
+   "title": "Що буде, якщо Місяць зникне?",
+   "hook": "Уявіть, що Місяць зник цієї ночі. Що станеться з океанами та порами року і що не зміниться зовсім?",
+   "shorts": {
+    "sh1": "Що робили б океани без Місяця",
+    "sh2": "Без Місяця не було б повних сонячних затемнень",
+    "sh3": "Місяць віддаляється від нас щороку"
+   }
+  },
+  "ar": {
+   "title": "ماذا لو اختفى القمر؟",
+   "hook": "تخيّل أن القمر يختفي الليلة. ماذا سيحدث للمحيطات والفصول، وما الذي لن يتغير إطلاقًا؟",
+   "shorts": {
+    "sh1": "ماذا ستفعل المحيطات بلا قمر",
+    "sh2": "بلا قمر لن تكون هناك كسوفات شمسية كلية",
+    "sh3": "القمر يبتعد عنا كل عام"
+   }
+  },
+  "hi": {
+   "title": "अगर चाँद गायब हो जाए तो क्या होगा?",
+   "hook": "सोचिए आज रात चाँद गायब हो जाए। महासागरों और मौसमों का क्या होगा, और क्या बिल्कुल नहीं बदलेगा?",
+   "shorts": {
+    "sh1": "चाँद के बिना समुद्र क्या करते",
+    "sh2": "चाँद के बिना पूर्ण सूर्यग्रहण नहीं होते",
+    "sh3": "चाँद हर साल हमसे दूर जा रहा है"
+   }
+  },
+  "id": {
+   "title": "Apa yang terjadi jika Bulan menghilang?",
+   "hook": "Bayangkan Bulan lenyap malam ini. Apa yang terjadi pada lautan dan musim, dan apa yang sama sekali tidak berubah?",
+   "shorts": {
+    "sh1": "Apa yang dilakukan laut tanpa Bulan",
+    "sh2": "Tanpa Bulan tak ada gerhana matahari total",
+    "sh3": "Bulan menjauh dari kita setiap tahun"
+   }
+  },
+  "ja": {
+   "title": "もし月が消えたらどうなる?",
+   "hook": "今夜、月が消えたと想像してください。海や季節はどうなるのか、そして何が全く変わらないのかを解説します。",
+   "shorts": {
+    "sh1": "月がなければ海はどうなる",
+    "sh2": "月がなければ皆既日食は起きない",
+    "sh3": "月は毎年、地球から遠ざかっている"
+   }
+  },
+  "ko": {
+   "title": "만약 달이 사라진다면 어떻게 될까?",
+   "hook": "오늘 밤 달이 사라진다고 상상해 보세요. 바다와 계절은 어떻게 되고, 무엇이 전혀 변하지 않을까요?",
+   "shorts": {
+    "sh1": "달이 없으면 바다는 어떻게 될까",
+    "sh2": "달이 없으면 개기일식도 없다",
+    "sh3": "달은 해마다 지구에서 멀어진다"
+   }
+  },
+  "vi": {
+   "title": "Điều gì xảy ra nếu Mặt Trăng biến mất?",
+   "hook": "Hãy tưởng tượng đêm nay Mặt Trăng biến mất. Đại dương và các mùa sẽ ra sao, và điều gì hoàn toàn không đổi?",
+   "shorts": {
+    "sh1": "Đại dương sẽ làm gì khi không có Mặt Trăng",
+    "sh2": "Không có Mặt Trăng sẽ không có nhật thực toàn phần",
+    "sh3": "Mặt Trăng rời xa chúng ta mỗi năm"
+   }
+  },
+  "th": {
+   "title": "จะเกิดอะไรขึ้นถ้าดวงจันทร์หายไป?",
+   "hook": "ลองนึกภาพว่าคืนนี้ดวงจันทร์หายไป มหาสมุทรและฤดูกาลจะเป็นอย่างไร และอะไรที่จะไม่เปลี่ยนแปลงเลย",
+   "shorts": {
+    "sh1": "ถ้าไม่มีดวงจันทร์ ทะเลจะเป็นอย่างไร",
+    "sh2": "ไม่มีดวงจันทร์ ก็ไม่มีสุริยุปราคาเต็มดวง",
+    "sh3": "ดวงจันทร์ห่างจากเราไปทุกปี"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "If the Moon vanished tonight, Earth would not fall apart. But tides would shrink to about a third, eclipses would end, and scientists still argue about what would happen to our seasons.",
+  "tags": [
+   "what if the moon disappeared",
+   "what would happen if the moon disappeared",
+   "earth without the moon",
+   "moon tides",
+   "moon facts",
+   "axial tilt",
+   "total solar eclipse",
+   "space facts"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   },
+   {
+    "label": "Moon map poster",
+    "q": "moon map poster"
+   }
+  ]
+ },
+ "format": "what-if",
+ "style": "punch",
+ "grade": "space",
+ "outro_text": "THE MOON SHAPES THE DETAILS",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "NO MOON?",
+  "highlight": "MOON",
+  "badge": "TONIGHT",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tide",
+  "https://en.wikipedia.org/wiki/Axial_tilt",
+  "https://science.nasa.gov/moon/facts/",
+  "https://en.wikipedia.org/wiki/Moon"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Tonight, the Moon vanishes. No warning, no trace. Stay with me, and you will learn what happens to the oceans in the first hours, what could happen to our seasons over millions of years, and the one thing that would not change at all.",
+   "queries": [
+    "Moon full night sky",
+    "Moon NASA",
+    "moonrise ocean"
+   ],
+   "vqueries": [
+    "full moon night",
+    "moon over ocean"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "Tonight",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Start with the good news. Nothing explodes. Earth does not fly off into space. The Moon is about two hundred thirty-eight thousand eight hundred fifty-five miles away, or three hundred eighty-four thousand four hundred kilometers, and it is only about a quarter of Earth's width, so its gravity barely holds us at all compared with the Sun. Earth would keep orbiting the Sun exactly as before. What you would see, though, is instant and eerie. The night sky would lose its brightest object, and the darkest nights would become darker than any living person has seen. So the first effect is just a very dark sky. But here is the question. What would the oceans do?",
+   "queries": [
+    "Moon NASA",
+    "Earth Moon size comparison",
+    "dark night sky stars"
+   ],
+   "vqueries": [
+    "night sky stars",
+    "full moon night"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "chapter": "The Tides",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The oceans would feel it within hours. Tides come mostly from the Moon. The Sun has a much bigger pull, but it is so far away that its tide-raising force is only about forty-six percent as strong as the Moon's. During a spring tide, when the Sun and Moon line up, the Moon provides about sixty-nine percent of the effect. Take the Moon away and only the Sun's share remains. The theoretical numbers, for a simple model ocean, drop from about seventy-nine centimeters at a spring tide to about twenty-five from the Sun alone. That is a drop to roughly a third. So tides would not vanish. They would shrink and lose their rhythm, and the monthly swing between big and small tides would disappear. But is that a disaster?",
+   "queries": [
+    "ocean tide high low",
+    "tide coast",
+    "spring tide"
+   ],
+   "vqueries": [
+    "ocean tide",
+    "waves beach"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "chapter": "Coasts",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "For many coasts, it would be. Think about the Bay of Fundy in Canada, where, in November nineteen ninety-eight, a tide range of sixteen point three meters, fifty-three feet, was measured. That is the height of a five-story building, and every few hours, a huge body of water rushes in and out. Many creatures are timed to that rhythm. Crabs, clams, and birds that feed on tidal flats all depend on a regular flood and drain. Tide pools along the coast of California or Maine would look very different. Animals would have to adapt fast, or move. Remember, the losses would not be instant. Life would have time to react. The bigger question is not the ocean. It is the tilt. Here is where the story gets genuinely uncertain.",
+   "queries": [
+    "Bay of Fundy tide",
+    "tidal flats",
+    "tide pool"
+   ],
+   "vqueries": [
+    "bay of fundy",
+    "tide pool"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like thought experiments built on real science, subscribe. There is a new one every day.",
+   "queries": [
+    "night sky stars"
+   ],
+   "vqueries": [
+    "night sky stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The Tilt",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Earth's tilt of twenty-three point four degrees gives us the seasons. Today, it wobbles only a little over long ages. Scientists have argued for decades that the Moon helps keep it steady. A standard summary of the research says Earth was stabilized by the Moon, and that before the Moon formed, Earth could have passed through times of instability. Now look at Mars, which has no big moon. Its tilt is quite variable over millions of years, and may have swung anywhere from zero to sixty degrees. So without the Moon, could Earth's tilt wander too? Possibly, but not everyone agrees. Some researchers argue other effects, like friction deep inside a planet, could keep a tilt calmer. Honest answer: it is an open question.",
+   "queries": [
+    "Mars globe NASA",
+    "axial tilt Earth diagram",
+    "seasons diagram"
+   ],
+   "vqueries": [
+    "mars surface",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "chapter": "If The Tilt Wanders",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Suppose the worst case is true. Tilt is what makes winter and summer. If it slowly grew over millions of years, summers and winters at high latitudes would become far more extreme, and if it shrank toward zero, seasons would fade. Either way, it would take a very long time, millions of years, not decades. For us, this is not a problem, since humans have existed for only a small part of that. But it does explain why scientists call our Moon unusually important. Compare it with other planets. Mars has two tiny moons. Venus and Mercury have none. Is it luck that Earth has such a big one? That is another puzzle, and it leads to the Moon's origin.",
+   "queries": [
+    "Mars Phobos Deimos",
+    "Venus NASA",
+    "Mercury NASA"
+   ],
+   "vqueries": [
+    "planet space",
+    "mars surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "chapter": "The Origin",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The leading idea is that a Mars-sized object slammed into the young Earth, and the debris merged into the Moon. If that is right, the Moon is not just a companion, but a scar from the biggest crash in our planet's history. Whatever its origin, it sits at a perfect distance for one coincidence. From Earth, the Moon and the Sun look almost exactly the same size in the sky, and that is why total solar eclipses look so dramatic. The Sun is about four hundred times wider than the Moon, but it is also about four hundred times farther. No Moon, no total eclipse. Every eclipse chaser on Earth would have to give up the hobby. Would anything else change in the sky?",
+   "queries": [
+    "total solar eclipse",
+    "giant impact Moon formation",
+    "solar eclipse corona"
+   ],
+   "vqueries": [
+    "solar eclipse",
+    "moon surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "chapter": "The Slow Drift",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a strange twist. The Moon is already leaving us. NASA says it is getting about an inch farther away each year. Over the lifetime of a person, that adds up to only a few feet, but over billions of years it adds up to an enormous distance. So the Moon we have now is not the Moon that humans will always have. Long ago, it was much closer, and it looked much bigger. The pull of the tides is slowly stealing energy from Earth's spin and handing it to the Moon, which is why days are very slowly getting longer. So if the Moon disappeared tonight, that slow slowdown would stop too. Would that help? Not enough to matter for a very long time.",
+   "queries": [
+    "Moon Earth distance",
+    "Apollo retroreflector Moon",
+    "Moon NASA"
+   ],
+   "vqueries": [
+    "moon surface",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Moonlight",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now the human side. Moonlight has shaped animals for millions of years. Some coral reefs spawn in sync with the lunar cycle, and many night hunters change their behavior on bright nights. Remove the Moon, and the darkest nights would be constant. For some species, that might be a relief. For others, it would scramble timing they inherited from their ancestors. Farmers and sailors have also used moon phases for centuries, as a calendar. That calendar would be gone. The word month comes from the Moon. Our sense of time in weeks and months, in old festivals and the timing of holidays such as Easter, follows it. Without it, those traditions would lose their anchor, and every culture would have to invent a new way of counting the weeks. Even the tide tables that fishermen and harbor pilots rely on would be rewritten from scratch, with far smaller numbers and no monthly cycle to plan around. What about space travel?",
+   "queries": [
+    "coral spawning",
+    "owl night hunting",
+    "lunar calendar"
+   ],
+   "vqueries": [
+    "coral reef",
+    "night owl"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "chapter": "Space",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The Moon is also our nearest stepping stone. NASA plans to send astronauts back, and the whole idea of a future base there would vanish. It is also a place where science has gotten huge value. Apollo astronauts left mirrors on the surface, and scientists still bounce lasers off them to measure the Moon's distance to within a tiny margin. That is how we know it drifts away. Without the Moon, we would lose a test site, a history book, and a target. Still, none of that would threaten Earth. Here is the honest bottom line of the whole thought experiment. Is the Moon needed for life on Earth? Maybe not. But it would be a very different planet.",
+   "queries": [
+    "Apollo 11 astronaut Moon",
+    "Artemis Orion NASA",
+    "lunar laser ranging"
+   ],
+   "vqueries": [
+    "moon surface",
+    "rocket launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s12",
+   "chapter": "The Verdict",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the scorecard. First hours: a much darker sky. First days: tides drop to about a third of their spring size and lose their monthly rhythm. First centuries: coastal life reshuffles. Over millions of years: our tilt might start to wander, but scientists genuinely disagree. And for the eclipse chasers, the show simply ends. It is not the end of the world, but a different world. That is the twist. The Moon does not run the planet. It shapes the details, the rhythm of the sea, the calendar, the sky show. If you want to see what happens when another world fails, watch this one next.",
+   "queries": [
+    "Moon full night sky",
+    "Earth from space NASA",
+    "total solar eclipse"
+   ],
+   "vqueries": [
+    "full moon night",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Without the Moon, Tides Drop by Two Thirds",
+   "text": "If the Moon disappeared, the oceans would not stop. But tides would shrink. The Sun also raises tides, with only about forty-six percent of the Moon's power. In a simple model, a big spring tide drops from seventy-nine centimeters to about twenty-five. That is roughly a third. And the monthly swing between big and small tides would vanish. Without the Moon, tides drop by two thirds.",
+   "source_segs": [
+    "s03"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The Sun raises tides with about 46 percent of the Moon's force, so a Moonless Earth would have far smaller tides.",
+   "hashtags": [
+    "#shorts",
+    "#moon",
+    "#space",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "No Moon, No Total Solar Eclipse",
+   "text": "Total solar eclipses exist because of a cosmic coincidence. The Sun is about four hundred times wider than the Moon. It is also about four hundred times farther away. So they look the same size in our sky. Take the Moon away, and the show ends. No corona, no daytime darkness. The Sun and Moon are a perfect match, and only here.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "The Sun is about 400 times wider than the Moon and about 400 times farther, so eclipses look total.",
+   "hashtags": [
+    "#shorts",
+    "#eclipse",
+    "#space",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "The Moon Is Drifting Away From Earth",
+   "text": "The Moon is leaving us. NASA says it is getting about an inch farther away each year. Long ago, it was far closer, and much bigger in the sky. The tides steal energy from Earth's spin and hand it to the Moon. That is also why our days are slowly getting longer. On average, the Moon will never be this close again.",
+   "source_segs": [
+    "s09"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "The Moon moves about an inch farther from Earth every year.",
+   "hashtags": [
+    "#shorts",
+    "#moon",
+    "#space",
+    "#facts"
+   ]
+  }
+ ]
+}
