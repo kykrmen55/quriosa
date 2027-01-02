@@ -1,11 +1,11 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "days": 28,
  "channel": {
-  "viewCount": "18966",
+  "viewCount": "19160",
   "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "132"
+  "videoCount": "136"
  },
  "videos": [
   {
@@ -115,7 +115,7 @@
   },
   {
    "video": "MxSsTxEdMPM",
-   "views": 728,
+   "views": 730,
    "estimatedMinutesWatched": 60,
    "averageViewDuration": 14,
    "averageViewPercentage": 50.51,
@@ -369,6 +369,36 @@
    "total_views": 120
   },
   {
+   "video": "76IdSsL73AQ",
+   "views": 111,
+   "estimatedMinutesWatched": 20,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 82.63,
+   "subscribersGained": 0,
+   "likes": 4,
+   "shares": 0,
+   "title": "How a Spacecraft Touched the Sun #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T18:00:01Z",
+   "duration": "PT26S",
+   "total_views": 119
+  },
+  {
+   "video": "Y569176GdXM",
+   "views": 107,
+   "estimatedMinutesWatched": 15,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 61.99,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Faster Than Anything Humans Ever Built #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T13:00:10Z",
+   "duration": "PT29S",
+   "total_views": 119
+  },
+  {
    "video": "BgSCTpPJN8M",
    "views": 99,
    "estimatedMinutesWatched": 6,
@@ -442,6 +472,21 @@
    "published": "2026-12-12T18:00:42Z",
    "duration": "PT25S",
    "total_views": 74
+  },
+  {
+   "video": "xZu690E9tBM",
+   "views": 74,
+   "estimatedMinutesWatched": 10,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 68.03,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "The Sun's Air Is Hotter Than Its Surface #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T15:00:29Z",
+   "duration": "PT25S",
+   "total_views": 89
   },
   {
    "video": "VVjgIMlPjWo",
@@ -526,12 +571,7 @@
    "averageViewPercentage": 40.52,
    "subscribersGained": 0,
    "likes": 0,
-   "shares": 0,
-   "title": "The Sailfish Record Is Probably a Myth #shorts",
-   "privacy": "public",
-   "published": "2026-12-21T15:00:13Z",
-   "duration": "PT28S",
-   "total_views": 60
+   "shares": 0
   },
   {
    "video": "e5KBq9VQzQU",
@@ -624,6 +664,21 @@
    "total_views": 48
   },
   {
+   "video": "iaOKnLFH0nE",
+   "views": 43,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 40.03,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "There Are Millions in a Patch of Moss #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T15:00:35Z",
+   "duration": "PT28S",
+   "total_views": 46
+  },
+  {
    "video": "F0keFryf1zo",
    "views": 39,
    "estimatedMinutesWatched": 4,
@@ -667,21 +722,6 @@
    "published": "2026-12-16T03:00:06Z",
    "duration": "PT27S",
    "total_views": 34
-  },
-  {
-   "video": "iaOKnLFH0nE",
-   "views": 33,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 37.15,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "There Are Millions in a Patch of Moss #shorts",
-   "privacy": "public",
-   "published": "2026-12-29T15:00:35Z",
-   "duration": "PT28S",
-   "total_views": 47
   },
   {
    "video": "wsyu-ujcxYw",
@@ -729,6 +769,21 @@
    "total_views": 23
   },
   {
+   "video": "HYRPcMvIRiM",
+   "views": 20,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 75.67,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Tardigrades Are Not Indestructible #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T12:00:29Z",
+   "duration": "PT29S",
+   "total_views": 20
+  },
+  {
    "video": "oSbJQUe5ifs",
    "views": 18,
    "estimatedMinutesWatched": 2,
@@ -756,7 +811,7 @@
    "privacy": "public",
    "published": "2026-12-25T17:00:07Z",
    "duration": "PT27S",
-   "total_views": 17
+   "total_views": 18
   },
   {
    "video": "L8HNxgxvNDc",
@@ -772,21 +827,6 @@
    "published": "2026-12-19T02:00:24Z",
    "duration": "PT31S",
    "total_views": 17
-  },
-  {
-   "video": "HYRPcMvIRiM",
-   "views": 16,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 79.36,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Tardigrades Are Not Indestructible #shorts",
-   "privacy": "public",
-   "published": "2026-12-29T12:00:29Z",
-   "duration": "PT29S",
-   "total_views": 20
   },
   {
    "video": "JYzb9cdZnIk",
@@ -820,10 +860,10 @@
   },
   {
    "video": "gWgIaHmWQ2I",
-   "views": 13,
+   "views": 15,
    "estimatedMinutesWatched": 1,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 58.5,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 50.01,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -832,6 +872,21 @@
    "published": "2026-12-28T16:00:27Z",
    "duration": "PT27S",
    "total_views": 15
+  },
+  {
+   "video": "QE8Pptcu0C0",
+   "views": 14,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 74.47,
+   "subscribersGained": 0,
+   "likes": 1,
+   "shares": 0,
+   "title": "Nine Days in Space Equal 28 Trips Around Earth #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T18:00:08Z",
+   "duration": "PT27S",
+   "total_views": 14
   },
   {
    "video": "weXqT7mTq8U",
@@ -862,21 +917,6 @@
    "published": "2026-12-15T19:00:35Z",
    "duration": "PT32S",
    "total_views": 10
-  },
-  {
-   "video": "QE8Pptcu0C0",
-   "views": 9,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 42.53,
-   "subscribersGained": 0,
-   "likes": 1,
-   "shares": 0,
-   "title": "Nine Days in Space Equal 28 Trips Around Earth #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T18:00:08Z",
-   "duration": "PT27S",
-   "total_views": 14
   },
   {
    "video": "Ut7dVQDi16I",
@@ -1029,6 +1069,21 @@
    "total_views": 7
   },
   {
+   "video": "_2L8AOcb788",
+   "views": 6,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 5.31,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "privacy": "public",
+   "published": "2026-12-09T19:00:09Z",
+   "duration": "PT9M4S",
+   "total_views": 6
+  },
+  {
    "video": "1hQ0UT3xs40",
    "views": 5,
    "estimatedMinutesWatched": 0,
@@ -1057,21 +1112,6 @@
    "published": "2026-12-25T15:00:16Z",
    "duration": "PT25S",
    "total_views": 5
-  },
-  {
-   "video": "_2L8AOcb788",
-   "views": 5,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 5.31,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
-   "privacy": "public",
-   "published": "2026-12-09T19:00:09Z",
-   "duration": "PT9M4S",
-   "total_views": 6
   },
   {
    "video": "bO55uO986bQ",
@@ -1164,6 +1204,21 @@
    "total_views": 4
   },
   {
+   "video": "D1LWXCjG6W8",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Mercury Is Scorching, Yet Has Ice #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T19:00:10Z",
+   "duration": "PT28S",
+   "total_views": 5
+  },
+  {
    "video": "GD6QCzvM_dI",
    "views": 4,
    "estimatedMinutesWatched": 0,
@@ -1194,6 +1249,21 @@
    "total_views": 4
   },
   {
+   "video": "jw4uWBH0TyQ",
+   "views": 4,
+   "estimatedMinutesWatched": 7,
+   "averageViewDuration": 84,
+   "averageViewPercentage": 16.11,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Ride Through the Longest Railway Tunnel on Earth",
+   "privacy": "public",
+   "published": "2026-12-20T21:00:30Z",
+   "duration": "PT8M44S",
+   "total_views": 5
+  },
+  {
    "video": "DjWhh2xefwI",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -1207,21 +1277,6 @@
    "published": "2026-12-14T16:00:21Z",
    "duration": "PT11M37S",
    "total_views": 3
-  },
-  {
-   "video": "KS2Vr07PHe8",
-   "views": 3,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 6,
-   "averageViewPercentage": 23.36,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Two Spacecraft Just Reached Mercury #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T12:00:25Z",
-   "duration": "PT28S",
-   "total_views": 2
   },
   {
    "video": "Li7kdpV7stM",
@@ -1299,6 +1354,21 @@
    "total_views": 3
   },
   {
+   "video": "_U7hkRNW5bU",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 31.120000000000005,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "344 Things Could Have Killed This Telescope #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T13:00:20Z",
+   "duration": "PT26S",
+   "total_views": 3
+  },
+  {
    "video": "iF3daIZFbok",
    "views": 3,
    "estimatedMinutesWatched": 0,
@@ -1327,21 +1397,6 @@
    "published": "2026-12-24T18:00:25Z",
    "duration": "PT25S",
    "total_views": 3
-  },
-  {
-   "video": "jw4uWBH0TyQ",
-   "views": 3,
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 102,
-   "averageViewPercentage": 19.52,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Ride Through the Longest Railway Tunnel on Earth",
-   "privacy": "public",
-   "published": "2026-12-20T21:00:30Z",
-   "duration": "PT8M44S",
-   "total_views": 4
   },
   {
    "video": "qrYfKdfMQnw",
@@ -1389,21 +1444,6 @@
    "total_views": 2
   },
   {
-   "video": "D1LWXCjG6W8",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Mercury Is Scorching, Yet Has Ice #shorts",
-   "privacy": "public",
-   "published": "2026-12-27T19:00:10Z",
-   "duration": "PT28S",
-   "total_views": 5
-  },
-  {
    "video": "KCkZvoqsbM4",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1419,6 +1459,21 @@
    "total_views": 2
   },
   {
+   "video": "KS2Vr07PHe8",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Two Spacecraft Just Reached Mercury #shorts",
+   "privacy": "public",
+   "published": "2026-12-27T12:00:25Z",
+   "duration": "PT28S",
+   "total_views": 2
+  },
+  {
    "video": "M62JLKHp9aU",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -1431,6 +1486,21 @@
    "privacy": "public",
    "published": "2026-12-22T18:00:12Z",
    "duration": "PT27S",
+   "total_views": 2
+  },
+  {
+   "video": "V2fQtrP_-0w",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 71.7,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Webb Unfolded Itself Like Origami #shorts",
+   "privacy": "public",
+   "published": "2026-12-26T15:00:27Z",
+   "duration": "PT26S",
    "total_views": 2
   },
   {
@@ -1477,21 +1547,6 @@
    "published": "2026-12-17T18:00:08Z",
    "duration": "PT8M34S",
    "total_views": 2
-  },
-  {
-   "video": "_U7hkRNW5bU",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 31.120000000000005,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "344 Things Could Have Killed This Telescope #shorts",
-   "privacy": "public",
-   "published": "2026-12-26T13:00:20Z",
-   "duration": "PT26S",
-   "total_views": 3
   },
   {
    "video": "bizdd6q-bTk",
@@ -1581,7 +1636,7 @@
    "privacy": "public",
    "published": "2026-12-20T15:00:23Z",
    "duration": "PT9M1S",
-   "total_views": 2
+   "total_views": 4
   },
   {
    "video": "sbWGtWYTLy0",
@@ -1704,12 +1759,76 @@
    "total_views": 0
   },
   {
+   "video": "lfbwNKtekHc",
+   "title": "Canada's Ocean Ping Is Still Unsolved #shorts",
+   "privacy": "public",
+   "published": "2027-01-01T18:00:35Z",
+   "duration": "PT25S",
+   "total_views": 4
+  },
+  {
+   "video": "kjFU0Z5S1uo",
+   "title": "The Bloop Was Heard 5,000 Kilometres Away #shorts",
+   "privacy": "public",
+   "published": "2027-01-01T16:00:16Z",
+   "duration": "PT28S",
+   "total_views": 10
+  },
+  {
+   "video": "0UZSJ4Wkljc",
+   "title": "5 Mysterious Ocean Sounds Scientists Recorded (And What Made Them)",
+   "privacy": "public",
+   "published": "2027-01-01T15:00:11Z",
+   "duration": "PT6M43S",
+   "total_views": 0
+  },
+  {
+   "video": "mUYRyWQYVT0",
+   "title": "A Whale Calls at a Frequency Nobody Else Does #shorts",
+   "privacy": "public",
+   "published": "2027-01-01T13:00:35Z",
+   "duration": "PT26S",
+   "total_views": 8
+  },
+  {
+   "video": "2LGQjNqgbnk",
+   "title": "1,000 Times Thinner Than a Hair #shorts",
+   "privacy": "private",
+   "published": "2027-01-01T10:38:00Z",
+   "duration": "PT26S",
+   "total_views": 0
+  },
+  {
+   "video": "mYbUcK4Ge7M",
+   "title": "Roman Glass With Gold Inside #shorts",
+   "privacy": "private",
+   "published": "2027-01-01T10:37:57Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "M_FikAxPt3I",
+   "title": "A Roman Cup That Changes Color #shorts",
+   "privacy": "private",
+   "published": "2027-01-01T10:37:54Z",
+   "duration": "PT24S",
+   "total_views": 0
+  },
+  {
+   "video": "87H_V4LQyZw",
+   "title": "Why Does This 1,700-Year-Old Roman Cup Change Color?",
+   "privacy": "private",
+   "published": "2027-01-01T10:37:41Z",
+   "duration": "PT6M29S",
+   "total_views": 0
+  },
+  {
    "video": "rzM4o4Q3eCQ",
    "title": "Modern Concrete vs Roman Concrete #shorts",
    "privacy": "public",
    "published": "2026-12-31T19:00:05Z",
    "duration": "PT26S",
-   "total_views": 14
+   "total_views": 21
   },
   {
    "video": "Kuf1RIhHc4E",
@@ -1717,7 +1836,7 @@
    "privacy": "public",
    "published": "2026-12-31T17:00:11Z",
    "duration": "PT6M39S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "KEFLECfN1kE",
@@ -1725,7 +1844,7 @@
    "privacy": "public",
    "published": "2026-12-31T14:00:35Z",
    "duration": "PT25S",
-   "total_views": 721
+   "total_views": 845
   },
   {
    "video": "NSt-GGUVxb4",
@@ -1733,47 +1852,7 @@
    "privacy": "public",
    "published": "2026-12-31T12:00:28Z",
    "duration": "PT28S",
-   "total_views": 978
-  },
-  {
-   "video": "lfbwNKtekHc",
-   "title": "Canada's Ocean Ping Is Still Unsolved #shorts",
-   "privacy": "private",
-   "published": "2026-12-31T11:38:25Z",
-   "duration": "PT25S",
-   "total_views": 0
-  },
-  {
-   "video": "kjFU0Z5S1uo",
-   "title": "The Bloop Was Heard 5,000 Kilometres Away #shorts",
-   "privacy": "private",
-   "published": "2026-12-31T11:38:22Z",
-   "duration": "PT28S",
-   "total_views": 0
-  },
-  {
-   "video": "mUYRyWQYVT0",
-   "title": "A Whale Calls at a Frequency Nobody Else Does #shorts",
-   "privacy": "private",
-   "published": "2026-12-31T11:38:19Z",
-   "duration": "PT26S",
-   "total_views": 0
-  },
-  {
-   "video": "0UZSJ4Wkljc",
-   "title": "5 Mysterious Ocean Sounds Scientists Recorded (And What Made Them)",
-   "privacy": "private",
-   "published": "2026-12-31T11:37:45Z",
-   "duration": "PT6M43S",
-   "total_views": 0
-  },
-  {
-   "video": "76IdSsL73AQ",
-   "title": "How a Spacecraft Touched the Sun #shorts",
-   "privacy": "public",
-   "published": "2026-12-30T18:00:01Z",
-   "duration": "PT26S",
-   "total_views": 118
+   "total_views": 1027
   },
   {
    "video": "TGaKj8aaeDs",
@@ -1782,22 +1861,6 @@
    "published": "2026-12-30T16:00:25Z",
    "duration": "PT6M21S",
    "total_views": 0
-  },
-  {
-   "video": "xZu690E9tBM",
-   "title": "The Sun's Air Is Hotter Than Its Surface #shorts",
-   "privacy": "public",
-   "published": "2026-12-30T15:00:29Z",
-   "duration": "PT25S",
-   "total_views": 86
-  },
-  {
-   "video": "Y569176GdXM",
-   "title": "Faster Than Anything Humans Ever Built #shorts",
-   "privacy": "public",
-   "published": "2026-12-30T13:00:10Z",
-   "duration": "PT29S",
-   "total_views": 115
   },
   {
    "video": "wwQdKDh2P6E",
@@ -1830,14 +1893,6 @@
    "published": "2026-12-26T16:00:18Z",
    "duration": "PT7M1S",
    "total_views": 1
-  },
-  {
-   "video": "V2fQtrP_-0w",
-   "title": "Webb Unfolded Itself Like Origami #shorts",
-   "privacy": "public",
-   "published": "2026-12-26T15:00:27Z",
-   "duration": "PT26S",
-   "total_views": 2
   },
   {
    "video": "0FQR0Wv1aLk",

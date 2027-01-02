@@ -1,6 +1,6 @@
 {
  "id": "040-earth-closest-sun-winter",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Topical: Quadrantids peak Jan 3-4 2027 and Earth's perihelion is this week; evergreen search question with a myth-vs-fact angle (space is a proven Quriosa subject); clean style after violet/punch.",
  "title": "Why Is Earth Closest to the Sun in Winter?",
@@ -271,7 +271,12 @@
      "end"
     ]
    ],
-   "music": "Lightless_Dawn.mp3"
+   "music": "Lightless_Dawn.mp3",
+   "bad_v": [
+    0,
+    1,
+    3
+   ]
   },
   {
    "id": "s02",
@@ -295,6 +300,10 @@
      "whoosh",
      "end"
     ]
+   ],
+   "bad_v": [
+    2,
+    3
    ]
   },
   {
@@ -319,6 +328,11 @@
      "whoosh",
      "end"
     ]
+   ],
+   "bad_v": [
+    2,
+    4,
+    7
    ]
   },
   {
@@ -343,6 +357,11 @@
      "whoosh",
      "end"
     ]
+   ],
+   "bad_v": [
+    1,
+    2,
+    3
    ]
   },
   {
@@ -390,6 +409,10 @@
      "whoosh",
      "end"
     ]
+   ],
+   "bad_v": [
+    2,
+    7
    ]
   },
   {
@@ -408,7 +431,10 @@
     "beach summer waves",
     "ocean waves aerial"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    2
+   ],
    "sfx": [
     [
      "whoosh",
@@ -438,6 +464,12 @@
      "whoosh",
      "end"
     ]
+   ],
+   "bad_v": [
+    0,
+    1,
+    2,
+    7
    ]
   },
   {
@@ -456,14 +488,21 @@
     "meteor shower night",
     "aurora sky"
    ],
-   "bad": [],
+   "bad": [
+    3
+   ],
    "sfx": [
     [
      "whoosh",
      "end"
     ]
    ],
-   "music": "Inspired.mp3"
+   "music": "Inspired.mp3",
+   "bad_v": [
+    0,
+    1,
+    2
+   ]
   },
   {
    "id": "s10",
@@ -511,6 +550,12 @@
      "whoosh",
      "end"
     ]
+   ],
+   "bad_v": [
+    1,
+    3,
+    5,
+    6
    ]
   },
   {
@@ -536,7 +581,10 @@
      "end"
     ]
    ],
-   "music": "Despair_and_Triumph.mp3"
+   "music": "Despair_and_Triumph.mp3",
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s13",
@@ -554,7 +602,11 @@
     "earth from space",
     "night sky stars"
    ],
-   "bad": [],
+   "bad": [
+    1,
+    3,
+    5
+   ],
    "sfx": [
     [
      "whoosh",

@@ -1,14 +1,10 @@
 # Plán vydávání – Quriosa
 
-Další video vyjde: **pá 1. 1. 16:00** – 5 Mysterious Ocean Sounds Scientists Recorded (And What Made Them)
-Připravených scénářů ve frontě: **3**
+Další video vyjde: **so 2. 1. 19:00** – Why Does This 1,700-Year-Old Roman Cup Change Color?
+Připravených scénářů ve frontě: **6**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 25. 12. 13:00 | Short | Apollo 8 Was Never Meant to Go to the Moon | https://youtu.be/CUmBQtumGcA |
-| pá 25. 12. 16:00 | Short | They Were Faster Than Any Human Before | https://youtu.be/WiaI5j8skno |
-| pá 25. 12. 18:00 | Short | The Famous Photo of Earth Was Taken at the Moon | https://youtu.be/Ik-tHua_Pz0 |
-| pá 25. 12. 19:00 | Video | Apollo 8: The First Crew to Orbit the Moon, 58 Years Ago | https://youtu.be/AA9jF7kF5YM |
 | so 26. 12. 14:00 | Short | 344 Things Could Have Killed This Telescope | https://youtu.be/_U7hkRNW5bU |
 | so 26. 12. 16:00 | Short | Webb Unfolded Itself Like Origami | https://youtu.be/V2fQtrP_-0w |
 | so 26. 12. 17:00 | Video | What Almost Went Wrong With the James Webb Telescope Launch? | https://youtu.be/xZi2lMFJReM |
@@ -41,3 +37,7 @@ Připravených scénářů ve frontě: **3**
 | so 2. 1. 16:00 | Short | Roman Glass With Gold Inside | https://youtu.be/mYbUcK4Ge7M |
 | so 2. 1. 18:00 | Short | 1,000 Times Thinner Than a Hair | https://youtu.be/2LGQjNqgbnk |
 | so 2. 1. 19:00 | Video | Why Does This 1,700-Year-Old Roman Cup Change Color? | https://youtu.be/87H_V4LQyZw |
+| ne 3. 1. 14:00 | Short | Earth Is Closest to the Sun in Winter | https://youtu.be/Rx9Y6bKfNns |
+| ne 3. 1. 16:00 | Short | These Meteors Hit at 25 Miles a Second | https://youtu.be/bcSTy40exRE |
+| ne 3. 1. 17:00 | Video | Why Is Earth Closest to the Sun in Winter? | https://youtu.be/fZIzGCu3Sx8 |
+| ne 3. 1. 19:00 | Short | A Meteor Shower Named After Nothing | https://youtu.be/arbeUrA2nY0 |
