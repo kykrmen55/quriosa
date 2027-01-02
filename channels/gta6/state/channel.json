@@ -16,5 +16,5 @@
  "media": "gameplay",
  "long_per_day": 0,
  "yt_category": "20",
- "paused_reason": "2027-01-02: b-roll pool is mostly third-party videos from the streamer's watch-party streams (other creators, a music video, real faces) - copyright/reused-content risk. Do not resume until fetch_gameplay only uses verified in-game footage."
+ "paused_reason": "2027-01-02: b-roll pool is mostly third-party videos from the streamer's watch-party streams (other creators, a music video, real faces) - copyright/reused-content risk. Do not resume until fetch_gameplay only uses verified in-game footage. Resume only when: clipper.py scan keeps only VODs whose Kick category/title is GTA VI, broll.json is purged of everything else, a frame sheet of new clips shows only gameplay, and the stored thumbnails are regenerated from that footage. Never unpause automatically."
 }

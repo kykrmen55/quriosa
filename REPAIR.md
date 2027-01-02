@@ -3,6 +3,8 @@
 The owner (Czech) wants zero work with problems: when something breaks, YOU fix it. Run unattended, no questions.
 STRATEGY.md is binding: never "fix" a problem by raising volume, weakening the variety/quality gates or anything
 else that could put monetization at risk.
+A channel with `long_per_day` 0 or a `paused_reason` in its channel.json is paused on purpose – not a bug.
+Never unpause it, never report it as a problem.
 
 ## 1. Is anything wrong? (cheap check – stop here if not)
 ```

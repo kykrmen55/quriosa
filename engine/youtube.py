@@ -158,6 +158,9 @@ def upload(ep):
 
 def thumbs():
     """Retry custom thumbnails for every uploaded main video that does not have one yet."""
+    if CONFIG.get("paused_reason") or CONFIG.get("long_per_day", 1) == 0:
+        print("channel paused (STRATEGY.md) - stored thumbnails are not uploaded:", CONFIG.get("paused_reason", ""))
+        return
     y = yt()
     ok = jload(STATE / "thumbs_set.json", [])
     for h in jload(STATE / "uploads.json", []):

@@ -1,5 +1,7 @@
 # GTA 6 Moments – daily writer run (narrated GTA 6 secrets, facts & guides)
 
+**If `long_per_day` is 0 or `paused_reason` is set in channels/gta6/state/channel.json: stop immediately, write nothing, change nothing.**
+
 **Read STRATEGY.md first – it is binding and wins over this file on volume, length and topics.**
 
 GTA 6 Moments (YouTube, English, worldwide gaming audience) explains **GTA 6** – hidden details, easter eggs,
