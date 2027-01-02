@@ -1,6 +1,6 @@
 {
  "id": "031-perihelion-2027-closest-to-sun",
- "status": "ready",
+ "status": "uploaded",
  "news": true,
  "why": "Timely space story: Earth reaches perihelion Jan 3, 2027 02:33 UTC; widely covered (EarthSky, PopSci, Farmers' Almanac, WSMV, timeanddate) with the evergreen 'why is it still winter' question; verified with 2+ sources.",
  "title": "Why Is Earth Closest to the Sun in Winter? Perihelion 2027",
@@ -37,14 +37,14 @@
  },
  "next_videos": [
   {
-   "thumb": "../029-gaia-dr4-2-8-billion-sources/thumbnail.png",
-   "title": "Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars",
-   "video_id": "fnEiqYRfB-M"
+   "thumb": "../006-europa-clipper-earth/thumbnail.png",
+   "title": "NASA's Jupiter Probe Just Photographed Earth, Then Got Photographed Back",
+   "video_id": "WMkNP-5hUQg"
   },
   {
-   "thumb": "../023-starship-flight-16-double-catch/thumbnail.png",
-   "title": "Starship Flight 16: SpaceX Caught the Ship and Booster",
-   "video_id": "zevX-t2D7Gc"
+   "thumb": "../005-chandra-black-hole-pair/thumbnail.png",
+   "title": "NASA Just Confirmed the Tightest Black Hole Pair Ever Seen",
+   "video_id": "B1gFYpyOUgA"
   }
  ],
  "sources": [
@@ -93,8 +93,15 @@
     "planet orbit animation"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": []
+   "bad": [
+    1,
+    2,
+    3
+   ],
+   "bad_v": [
+    2,
+    3
+   ]
   },
   {
    "id": "s03",
@@ -114,7 +121,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    5
+   ]
   },
   {
    "id": "s04",
@@ -133,8 +142,14 @@
     "globe spinning"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": []
+   "bad": [
+    2,
+    4,
+    5
+   ],
+   "bad_v": [
+    7
+   ]
   },
   {
    "id": "s05",
@@ -154,7 +169,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": [],
+   "bad_v": [
+    3
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -195,7 +212,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    6
+   ]
   },
   {
    "id": "s08",
@@ -233,7 +252,10 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": [],
+   "bad_v": [
+    5,
+    7
+   ],
    "music": "Dark_Walk.mp3"
   },
   {
@@ -254,7 +276,11 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    0,
+    2,
+    3
+   ]
   },
   {
    "id": "s11",
@@ -273,8 +299,16 @@
     "calendar pages turning"
    ],
    "subscribe": false,
-   "bad": [],
-   "bad_v": []
+   "bad": [
+    0
+   ],
+   "bad_v": [
+    0,
+    2,
+    4,
+    6,
+    7
+   ]
   },
   {
    "id": "s12",
@@ -294,7 +328,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    5
+   ]
   },
   {
    "id": "s13",
@@ -314,7 +350,11 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    2,
+    4,
+    7
+   ]
   },
   {
    "id": "s14",
@@ -334,7 +374,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    3
+   ]
   },
   {
    "id": "s15",
@@ -354,7 +396,12 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": [],
+   "bad_v": [
+    2,
+    3,
+    6,
+    7
+   ],
    "music": "Lightless_Dawn.mp3"
   },
   {
@@ -375,7 +422,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": []
+   "bad_v": [
+    5
+   ]
   },
   {
    "id": "s17",
@@ -395,7 +444,9 @@
    ],
    "subscribe": false,
    "bad": [],
-   "bad_v": [],
+   "bad_v": [
+    6
+   ],
    "music": "Dark_Fog.mp3"
   }
  ],

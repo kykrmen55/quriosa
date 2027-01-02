@@ -1,7 +1,7 @@
 # Plán vydávání – Buzzwise
 
 Další video vyjde: **so 2. 1. 19:00** – Where Did Earth's Water Come From? Apollo Moon Rocks Weigh In
-Připravených scénářů ve frontě: **0**
+Připravených scénářů ve frontě: **1**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
@@ -29,3 +29,7 @@ Připravených scénářů ve frontě: **0**
 | so 2. 1. 16:00 | Short | The Moon Keeps a 4-Billion-Year Impact Record | https://youtu.be/B8YcJSE_IVI |
 | so 2. 1. 18:00 | Short | At Most a Few Percent of One Ocean | https://youtu.be/wzvCVJUmB3U |
 | so 2. 1. 19:00 | Video | Where Did Earth's Water Come From? Apollo Moon Rocks Weigh In | https://youtu.be/X5LdoD1GZqg |
+| ne 3. 1. 14:00 | Short | Earth Is Closest to the Sun in Winter. Why? | https://youtu.be/8-3NVDSzWsY |
+| ne 3. 1. 16:00 | Short | The Extra Sunlight in January Is Only 7% | https://youtu.be/vpYgeBRwxpI |
+| ne 3. 1. 17:00 | Video | Why Is Earth Closest to the Sun in Winter? Perihelion 2027 | https://youtu.be/Go--OTaGqdw |
+| ne 3. 1. 19:00 | Short | In 10,000 Years, Perihelion Will Fall in Summer | https://youtu.be/juGd_rzlpbY |

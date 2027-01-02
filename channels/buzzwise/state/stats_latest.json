@@ -1,8 +1,8 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "days": 28,
  "channel": {
-  "viewCount": "43546",
+  "viewCount": "43572",
   "subscriberCount": "38",
   "hiddenSubscriberCount": false,
   "videoCount": "111"
@@ -111,7 +111,7 @@
    "privacy": "public",
    "published": "2026-12-27T14:00:25Z",
    "duration": "PT27S",
-   "total_views": 1018
+   "total_views": 1019
   },
   {
    "video": "14TsVV4CbZE",
@@ -204,21 +204,6 @@
    "total_views": 1005
   },
   {
-   "video": "iNhvfaGAc4o",
-   "views": 1003,
-   "estimatedMinutesWatched": 141,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 52.49,
-   "subscribersGained": 4,
-   "likes": 10,
-   "shares": 0,
-   "title": "This Planet May End Up a Bare Core #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T18:00:35Z",
-   "duration": "PT26S",
-   "total_views": 996
-  },
-  {
    "video": "JnSCJxTiknI",
    "views": 1002,
    "estimatedMinutesWatched": 109,
@@ -307,6 +292,21 @@
    "published": "2026-12-24T18:00:33Z",
    "duration": "PT26S",
    "total_views": 998
+  },
+  {
+   "video": "iNhvfaGAc4o",
+   "views": 996,
+   "estimatedMinutesWatched": 141,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 52.54,
+   "subscribersGained": 4,
+   "likes": 10,
+   "shares": 0,
+   "title": "This Planet May End Up a Bare Core #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T18:00:35Z",
+   "duration": "PT26S",
+   "total_views": 996
   },
   {
    "video": "7OnR53EWaiQ",
@@ -441,7 +441,7 @@
    "privacy": "public",
    "published": "2026-12-30T18:00:22Z",
    "duration": "PT20S",
-   "total_views": 1006
+   "total_views": 1010
   },
   {
    "video": "AiGKCr2XjVk",
@@ -580,7 +580,7 @@
   },
   {
    "video": "-sU2P4gxKdU",
-   "views": 621,
+   "views": 620,
    "estimatedMinutesWatched": 59,
    "averageViewDuration": 12,
    "averageViewPercentage": 46.32,
@@ -756,7 +756,7 @@
    "privacy": "public",
    "published": "2026-12-20T15:00:01Z",
    "duration": "PT6M38S",
-   "total_views": 242
+   "total_views": 244
   },
   {
    "video": "Ej806rWva4w",
@@ -906,7 +906,7 @@
    "privacy": "public",
    "published": "2026-12-30T15:00:12Z",
    "duration": "PT20S",
-   "total_views": 148
+   "total_views": 149
   },
   {
    "video": "frOiI2nR2J8",
@@ -996,7 +996,7 @@
    "privacy": "public",
    "published": "2026-12-13T18:00:18Z",
    "duration": "PT9M5S",
-   "total_views": 50
+   "total_views": 51
   },
   {
    "video": "TT8u86Mn2cs",
@@ -1146,7 +1146,7 @@
    "privacy": "public",
    "published": "2026-12-23T17:00:34Z",
    "duration": "PT6M2S",
-   "total_views": 11
+   "total_views": 14
   },
   {
    "video": "tthahko_1ns",
@@ -1266,7 +1266,7 @@
    "privacy": "public",
    "published": "2026-12-16T15:00:21Z",
    "duration": "PT9M37S",
-   "total_views": 9
+   "total_views": 10
   },
   {
    "video": "-NvX25FOGBs",
@@ -1629,11 +1629,51 @@
    "total_views": 0
   },
   {
+   "video": "wzvCVJUmB3U",
+   "title": "At Most a Few Percent of One Ocean #shorts",
+   "privacy": "private",
+   "published": "2027-01-01T21:41:43Z",
+   "duration": "PT21S",
+   "total_views": 1
+  },
+  {
+   "video": "B8YcJSE_IVI",
+   "title": "The Moon Keeps a 4-Billion-Year Impact Record #shorts",
+   "privacy": "private",
+   "published": "2027-01-01T21:41:41Z",
+   "duration": "PT19S",
+   "total_views": 1
+  },
+  {
+   "video": "6Vnp2RWU0Z4",
+   "title": "Moon Dust Says Meteorites Didn't Fill Our Oceans #shorts",
+   "privacy": "private",
+   "published": "2027-01-01T21:41:38Z",
+   "duration": "PT20S",
+   "total_views": 0
+  },
+  {
+   "video": "X5LdoD1GZqg",
+   "title": "Where Did Earth's Water Come From? Apollo Moon Rocks Weigh In",
+   "privacy": "private",
+   "published": "2027-01-01T21:41:20Z",
+   "duration": "PT7M13S",
+   "total_views": 0
+  },
+  {
    "video": "Hjepxk-cfwI",
    "title": "Winter Solstice 2026: Why Today Isn't the Earliest Sunset",
    "privacy": "public",
    "published": "2026-12-22T16:00:09Z",
    "duration": "PT6M25S",
+   "total_views": 0
+  },
+  {
+   "video": "4NhOXHyB8_Y",
+   "title": "How Do You Date a Rock? #shorts",
+   "privacy": "public",
+   "published": "2026-12-19T14:00:10Z",
+   "duration": "PT26S",
    "total_views": 0
   },
   {
