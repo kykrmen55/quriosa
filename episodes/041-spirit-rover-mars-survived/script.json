@@ -1,0 +1,616 @@
+{
+ "id": "041-spirit-rover-mars-survived",
+ "status": "ready",
+ "news": true,
+ "why": "Anniversary: Spirit landed on Mars 23 years ago this week (Jan 3-4 2004). Space/probe stories are Quriosa's proven subject (Voyager, Apollo). Story format with a twist, box style after clean.",
+ "title": "How Long Did the Spirit Rover Last on Mars?",
+ "title_options": [
+  "How Long Did the Spirit Rover Last on Mars?",
+  "The 90-Day Mars Rover That Lasted Six Years",
+  "How a Broken Wheel Made Spirit's Best Discovery"
+ ],
+ "topic": "Mars Exploration Rover Spirit: landing Jan 2004, 90-sol plan vs 2208 sols, broken wheel and silica, sand trap 2009, end of contact 2010",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Jak dlouho vydržel rover Spirit na Marsu?",
+   "hook": "NASA postavila robota na 90 dní na Marsu. Vydržel přes šest let. Jak je to možné a co ho nakonec uvěznilo?",
+   "shorts": {
+    "sh1": "Robot na 90 dní vydržel šest let",
+    "sh2": "Rozbité kolo objevilo stopy horkých pramenů",
+    "sh3": "Rover uvízl v mělkém písku a tím to skončilo"
+   }
+  },
+  "sk": {
+   "title": "Ako dlho vydržal rover Spirit na Marse?",
+   "hook": "NASA postavila robota na 90 dní na Marse. Vydržal vyše šesť rokov. Ako je to možné a čo ho nakoniec uväznilo?",
+   "shorts": {
+    "sh1": "Robot na 90 dní vydržal šesť rokov",
+    "sh2": "Pokazené koleso odhalilo stopy horúcich prameňov",
+    "sh3": "Rover uviazol v mäkkom piesku a tým sa skončil"
+   }
+  },
+  "pl": {
+   "title": "Jak długo wytrzymał łazik Spirit na Marsie?",
+   "hook": "NASA zbudowała robota na 90 dni na Marsie. Działał ponad sześć lat. Jak to możliwe i co go w końcu uwięziło?",
+   "shorts": {
+    "sh1": "Robot na 90 dni działał sześć lat",
+    "sh2": "Zepsute koło odkryło ślady gorących źródeł",
+    "sh3": "Łazik ugrzązł w miękkim piasku i to był koniec"
+   }
+  },
+  "de": {
+   "title": "Wie lange hielt der Mars-Rover Spirit durch?",
+   "hook": "Die NASA baute einen Roboter für 90 Tage auf dem Mars. Er hielt über sechs Jahre. Wie war das möglich und was hat ihn am Ende gefangen?",
+   "shorts": {
+    "sh1": "Ein 90-Tage-Roboter hielt sechs Jahre durch",
+    "sh2": "Ein kaputtes Rad fand Spuren heißer Quellen",
+    "sh3": "Der Rover versank im weichen Sand"
+   }
+  },
+  "fr": {
+   "title": "Combien de temps le rover Spirit a-t-il tenu sur Mars ?",
+   "hook": "La NASA a construit un robot pour 90 jours sur Mars. Il a tenu plus de six ans. Comment, et qu'est-ce qui l'a finalement piégé ?",
+   "shorts": {
+    "sh1": "Un robot prévu pour 90 jours a tenu six ans",
+    "sh2": "Une roue cassée a trouvé des traces de sources chaudes",
+    "sh3": "Le rover s'est enlisé dans le sable mou"
+   }
+  },
+  "es": {
+   "title": "¿Cuánto duró el rover Spirit en Marte?",
+   "hook": "La NASA construyó un robot para 90 días en Marte. Duró más de seis años. ¿Cómo fue posible y qué lo atrapó al final?",
+   "shorts": {
+    "sh1": "Un robot de 90 días duró seis años",
+    "sh2": "Una rueda rota halló rastros de aguas termales",
+    "sh3": "El rover quedó atrapado en arena blanda"
+   }
+  },
+  "pt": {
+   "title": "Quanto tempo o rover Spirit durou em Marte?",
+   "hook": "A NASA construiu um robô para 90 dias em Marte. Ele durou mais de seis anos. Como foi possível e o que o prendeu no fim?",
+   "shorts": {
+    "sh1": "Um robô de 90 dias durou seis anos",
+    "sh2": "Uma roda quebrada achou sinais de fontes termais",
+    "sh3": "O rover ficou preso na areia fofa"
+   }
+  },
+  "it": {
+   "title": "Quanto è durato il rover Spirit su Marte?",
+   "hook": "La NASA costruì un robot per 90 giorni su Marte. È durato oltre sei anni. Com'è possibile e cosa lo ha intrappolato alla fine?",
+   "shorts": {
+    "sh1": "Un robot da 90 giorni è durato sei anni",
+    "sh2": "Una ruota rotta ha trovato tracce di sorgenti calde",
+    "sh3": "Il rover si è impantanato nella sabbia soffice"
+   }
+  },
+  "nl": {
+   "title": "Hoe lang hield de Spirit-rover het vol op Mars?",
+   "hook": "NASA bouwde een robot voor 90 dagen op Mars. Hij hield het ruim zes jaar vol. Hoe kan dat, en wat zette hem uiteindelijk vast?",
+   "shorts": {
+    "sh1": "Een robot voor 90 dagen hield zes jaar vol",
+    "sh2": "Een kapot wiel vond sporen van hete bronnen",
+    "sh3": "De rover zakte weg in zacht zand"
+   }
+  },
+  "sv": {
+   "title": "Hur länge höll Spirit-rovern på Mars?",
+   "hook": "NASA byggde en robot för 90 dagar på Mars. Den höll i över sex år. Hur gick det till och vad fångade den till sist?",
+   "shorts": {
+    "sh1": "En robot för 90 dagar höll i sex år",
+    "sh2": "Ett trasigt hjul hittade spår av heta källor",
+    "sh3": "Rovern fastnade i mjuk sand"
+   }
+  },
+  "tr": {
+   "title": "Spirit gezgini Mars'ta ne kadar dayandı?",
+   "hook": "NASA, Mars'ta 90 gün dayanacak bir robot yaptı. Altı yıldan fazla çalıştı. Bu nasıl mümkün oldu ve onu sonunda ne hapsetti?",
+   "shorts": {
+    "sh1": "90 günlük robot altı yıl dayandı",
+    "sh2": "Bozuk bir tekerlek sıcak su kaynaklarının izini buldu",
+    "sh3": "Gezgin yumuşak kuma saplandı"
+   }
+  },
+  "ru": {
+   "title": "Сколько прожил марсоход «Спирит» на Марсе?",
+   "hook": "NASA построило робота на 90 дней работы на Марсе. Он проработал больше шести лет. Как так вышло и что его в итоге поймало в ловушку?",
+   "shorts": {
+    "sh1": "Робот на 90 дней проработал шесть лет",
+    "sh2": "Сломанное колесо нашло следы горячих источников",
+    "sh3": "Марсоход застрял в мягком песке"
+   }
+  },
+  "uk": {
+   "title": "Скільки пропрацював марсохід «Спіріт» на Марсі?",
+   "hook": "NASA збудувало робота на 90 днів роботи на Марсі. Він пропрацював понад шість років. Як так сталося і що його зрештою заманило в пастку?",
+   "shorts": {
+    "sh1": "Робот на 90 днів пропрацював шість років",
+    "sh2": "Зламане колесо знайшло сліди гарячих джерел",
+    "sh3": "Марсохід застряг у м'якому піску"
+   }
+  },
+  "ar": {
+   "title": "كم عاش المسبار سبيريت على المريخ؟",
+   "hook": "بنت ناسا روبوتًا ليعمل 90 يومًا على المريخ فعمل أكثر من ست سنوات. كيف حدث ذلك، وما الذي أوقعه في الفخ في النهاية؟",
+   "shorts": {
+    "sh1": "روبوت صُمم لـ 90 يومًا عاش ست سنوات",
+    "sh2": "عجلة مكسورة اكتشفت آثار ينابيع ساخنة",
+    "sh3": "المركبة علقت في رمال ناعمة"
+   }
+  },
+  "hi": {
+   "title": "स्पिरिट रोवर मंगल पर कितने समय चला?",
+   "hook": "नासा ने मंगल के लिए 90 दिन का रोबोट बनाया, जो छह साल से ज़्यादा चला। यह कैसे हुआ और आख़िर में उसे किसने फँसा दिया?",
+   "shorts": {
+    "sh1": "90 दिन का रोबोट छह साल चला",
+    "sh2": "टूटे पहिये ने गर्म सोतों के निशान खोज निकाले",
+    "sh3": "रोवर नरम रेत में फँस गया"
+   }
+  },
+  "id": {
+   "title": "Berapa lama rover Spirit bertahan di Mars?",
+   "hook": "NASA membuat robot untuk 90 hari di Mars. Ia bertahan lebih dari enam tahun. Bagaimana bisa, dan apa yang akhirnya menjebaknya?",
+   "shorts": {
+    "sh1": "Robot 90 hari bertahan enam tahun",
+    "sh2": "Roda rusak menemukan jejak mata air panas",
+    "sh3": "Rover terjebak di pasir lembut"
+   }
+  },
+  "ja": {
+   "title": "探査車スピリットは火星でどれだけ動いたのか?",
+   "hook": "NASAは火星で90日動くロボットを作りましたが、6年以上動きました。なぜそれが可能だったのか、最後に何が動きを封じたのかを解説します。",
+   "shorts": {
+    "sh1": "90日用のロボットが6年動いた",
+    "sh2": "壊れた車輪が温泉の痕跡を見つけた",
+    "sh3": "探査車は柔らかい砂にはまった"
+   }
+  },
+  "ko": {
+   "title": "스피릿 탐사차는 화성에서 얼마나 버텼을까?",
+   "hook": "NASA는 화성에서 90일 버틸 로봇을 만들었지만 6년 넘게 작동했습니다. 어떻게 가능했고 마지막에 무엇이 발목을 잡았을까요?",
+   "shorts": {
+    "sh1": "90일용 로봇이 6년을 버텼다",
+    "sh2": "고장 난 바퀴가 온천의 흔적을 찾았다",
+    "sh3": "탐사차는 부드러운 모래에 빠졌다"
+   }
+  },
+  "vi": {
+   "title": "Xe tự hành Spirit trụ được bao lâu trên Sao Hỏa?",
+   "hook": "NASA chế tạo robot chạy 90 ngày trên Sao Hỏa, nhưng nó hoạt động hơn sáu năm. Vì sao vậy, và điều gì cuối cùng đã giam nó lại?",
+   "shorts": {
+    "sh1": "Robot 90 ngày hoạt động sáu năm",
+    "sh2": "Bánh xe hỏng tìm ra dấu vết suối nước nóng",
+    "sh3": "Xe tự hành sa vào cát mềm"
+   }
+  },
+  "th": {
+   "title": "ยานสำรวจสปิริตอยู่บนดาวอังคารได้นานแค่ไหน?",
+   "hook": "นาซาสร้างหุ่นยนต์ให้ทำงาน 90 วันบนดาวอังคาร แต่มันอยู่ได้กว่าหกปี เกิดขึ้นได้อย่างไร และอะไรที่ทำให้มันติดกับดักในที่สุด",
+   "shorts": {
+    "sh1": "หุ่นยนต์ 90 วันอยู่ได้หกปี",
+    "sh2": "ล้อที่พังเจอร่องรอยน้ำพุร้อน",
+    "sh3": "ยานติดหล่มทรายอ่อน"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Spirit was built to last ninety days on Mars and drove for more than six. Here is how it survived memory failures, a broken wheel and a dust storm, and what finally trapped it.",
+  "tags": [
+   "spirit rover",
+   "mars rover spirit",
+   "how long did spirit rover last",
+   "nasa mars rover",
+   "mars exploration rover",
+   "gusev crater",
+   "mars facts",
+   "space history"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Mars book",
+    "q": "mars exploration book"
+   },
+   {
+    "label": "Rover model kit",
+    "q": "mars rover model kit"
+   }
+  ]
+ },
+ "format": "story",
+ "style": "box",
+ "grade": "space",
+ "outro_text": "BUILT FOR 90 DAYS",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "90 DAYS? 6 YEARS",
+  "highlight": "6 YEARS",
+  "badge": "MARS",
+  "side": "left"
+ },
+ "sources": [
+  "https://science.nasa.gov/mission/mer-spirit/",
+  "https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/",
+  "https://en.wikipedia.org/wiki/Spirit_(rover)"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "NASA built a robot to last ninety days on Mars. It lasted more than six years. Stay until the end, and you will learn how a rover that was supposed to die kept going, and the tiny mistake that finally trapped it.",
+   "queries": [
+    "Spirit rover Mars NASA",
+    "Mars surface NASA",
+    "Gusev crater Mars"
+   ],
+   "vqueries": [
+    "mars surface",
+    "rover wheels dust"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The Plan",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Twenty-three years ago this week, a robot the size of a golf cart dropped onto Mars. Its name was Spirit. It landed in the night between January third and fourth, two thousand four, inside Gusev Crater, a place scientists suspected was once a lake. The job was simple. Survive ninety Martian days, called sols, and drive about six hundred meters. Six hundred meters is less than half a mile. Engineers expected dust to coat the solar panels, and Mars winter to finish the machine. So how does a machine built for ninety days end up working for two thousand two hundred and eight? Let's start with the first big scare.",
+   "queries": [
+    "Spirit rover Mars NASA",
+    "Gusev crater Mars",
+    "Mars Exploration Rover landing"
+   ],
+   "vqueries": [
+    "mars surface",
+    "rocket launch"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "chapter": "The First Crisis",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Just eighteen sols after landing, Spirit stopped making sense. It sent back garbled data, and then it went silent. For days, the team at NASA's Jet Propulsion Laboratory feared the mission was over before it began. Mars was more than a hundred million miles away at that moment, and nobody could walk over and press a reset button. Engineers worked out that the problem was tied to the rover's memory, and they found a way to recover it remotely. Think about how hard that is. They fixed a broken computer across the solar system, using radio messages that take minutes to arrive. Spirit came back, and the science began. But what did a machine built for three months actually find?",
+   "queries": [
+    "Jet Propulsion Laboratory control room",
+    "Mars rover NASA",
+    "Spirit rover panorama"
+   ],
+   "vqueries": [
+    "mission control room",
+    "mars surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "chapter": "Water On Mars",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Spirit's job was to answer one question. Did liquid water ever shape this part of Mars? Its instruments read the chemistry of rocks, and NASA says that between Spirit and its twin, Opportunity, the rocks confirmed that water was long standing on Mars in ancient times. Spirit's own landing spot was a possible former lake bed inside a giant impact crater. Plain volcanic rock, though, covered the floor, so the best clues were farther away. That meant the rover had to climb. The hills on the horizon were the next goal. And that raised a problem. Spirit was a little six-wheeled robot, and it weighed about one hundred eighty kilograms, about four hundred pounds.",
+   "queries": [
+    "Gusev crater rocks Mars",
+    "Columbia Hills Mars",
+    "Mars rock sample rover"
+   ],
+   "vqueries": [
+    "mars surface",
+    "rover wheels dust"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like space stories that run longer than anybody expected, subscribe. There is a new one every day.",
+   "queries": [
+    "night sky stars"
+   ],
+   "vqueries": [
+    "night sky stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The Comparison",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here is a number worth pausing on. The planned mission was ninety sols. Spirit stayed in contact for two thousand two hundred and eight sols, counting from landing to its last message on March twenty-second, twenty ten. Divide one by the other, and the rover outlived its warranty by about twenty-four times. Now look at distance. The plan asked for six hundred meters. Spirit drove seven point seven three kilometers, or four point eight miles, about thirteen times the target. Imagine buying a car with a ninety-day warranty and driving it for six years, across another planet, with nobody able to change the oil. How is that possible? The answer is a little bit of luck and a lot of cleverness.",
+   "queries": [
+    "Mars rover tracks",
+    "Spirit rover tracks Mars",
+    "Mars rover selfie"
+   ],
+   "vqueries": [
+    "mars surface",
+    "rover wheels dust"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "chapter": "Luck And Wind",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "First, the luck. Dust does settle on solar panels, and that slowly strangles a rover's power. But on Mars, wind sometimes blows the dust off again. NASA noted cleaning events that boosted Spirit's solar output. The panels made about one hundred forty watts for up to fourteen hours a sol, barely enough to run a couple of light bulbs, and the rechargeable batteries handled the night. Every cleaning event gave the rover a fresh lease on life. Second, the cleverness. Engineers turned the rover to face the winter Sun, and they parked it on north-facing slopes to catch more light. Now what happens when a wheel breaks, seven kilometers from home? In two thousand six, we found out.",
+   "queries": [
+    "Mars dust devil",
+    "Mars solar panel rover",
+    "Mars landscape wind"
+   ],
+   "vqueries": [
+    "dust storm",
+    "mars surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "chapter": "The Broken Wheel",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In March two thousand six, Spirit's right front wheel stopped turning. Most missions would have ended there. Instead, the team drove the rover backward, dragging the dead wheel like a plow. That looks like a disaster, and it became the best discovery of the mission. In two thousand seven, the dragging wheel scraped open the soil and exposed a patch of nearly pure silica, which later was nicknamed Gertrude Weise. Why does that matter? On Earth, silica like that often forms in hot springs and steam vents, places where microbes can live. So a broken wheel accidentally dug up a clue to a warm, wet past. Nobody planned it. Spirit had become a very expensive shovel.",
+   "queries": [
+    "silica Mars Spirit",
+    "hot spring silica",
+    "Mars soil rover wheel"
+   ],
+   "vqueries": [
+    "hot spring steam",
+    "mars surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "chapter": "The Storm",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Then came winter, and then a storm. By the end of two thousand eight, a dust storm cut Spirit's power to about eighty-nine watt-hours for a whole Martian day, while a normal day brings about seven hundred. That is roughly one-eighth. The rover slept more and worked less. By April two thousand nine, the output had crawled back to about three hundred seventy-two watt-hours. Spirit had survived again. So the ending should be a victory lap, right? Not exactly. The most dangerous part of any drive is the soft ground, and Spirit was about to roll onto some. Its luck had a limit, and the limit was sand.",
+   "queries": [
+    "Mars dust storm",
+    "Mars rover winter",
+    "Mars sky dust"
+   ],
+   "vqueries": [
+    "dust storm",
+    "mars surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The Trap",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On May first, two thousand nine, Spirit was driving beside a feature called Home Plate when it broke through a crust into soft, powdery soil. NASA says the rover became stuck. Beneath the surface lay a layer of iron sulfate, a material with almost no grip, and the rover only had five working wheels. For months, engineers practiced on a copy of Spirit here on Earth, pushing it through sand they built to match Mars. Then in November, a second wheel, the right rear, stopped working. Now the rover had four working wheels and no way out. So what do you do with a robot that cannot leave? You change its job.",
+   "queries": [
+    "Spirit rover stuck sand",
+    "Home Plate Mars",
+    "Mars Exploration Rover test Earth"
+   ],
+   "vqueries": [
+    "sand dune",
+    "mars surface"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "chapter": "The Last Winter",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On January twenty-sixth, twenty ten, NASA stopped trying to free Spirit and made it a stationary research platform. It stayed where it was, tilted toward the Sun, and kept measuring the planet as it wobbled. The goal was to survive winter, with the batteries recharging in the weak sunlight. It did not work. The last message arrived on March twenty-second, twenty ten. Eight days later, the rover skipped its scheduled call, and it had probably gone into hibernation. NASA kept listening for over a year. On May twenty-fifth, twenty eleven, the agency ended its recovery efforts, and said the most probable cause was excessive cold.",
+   "queries": [
+    "Spirit rover Mars NASA",
+    "Mars winter rover",
+    "Mars sunset NASA"
+   ],
+   "vqueries": [
+    "mars surface",
+    "night sky stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "chapter": "Why It Matters",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what did the little robot give us? Proof that a machine can outlast its plan by a factor of twenty-four if the design is simple and the team is stubborn. Evidence of a past Mars that had water and maybe warm springs. And a method, driving backward, digging with a broken wheel, solving problems from millions of miles away, that later rovers used. Spirit's sister rover, Opportunity, kept going even longer. Here is the honest open question. If Spirit had landed on better ground, or had avoided that patch of sand, how much longer could it have lasted? Nobody knows. But there is a lesson in it for anyone. Build the thing simply. Expect it to break. Give it a way to fail slowly, one wheel at a time, instead of all at once. Spirit had six wheels, a body that could turn toward the Sun, and a crew that never stopped asking what else they could try. That is not magic. That is design, plus patience.",
+   "queries": [
+    "Opportunity rover Mars",
+    "Mars rover NASA",
+    "Curiosity rover Mars"
+   ],
+   "vqueries": [
+    "mars surface",
+    "rover wheels dust"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The Payoff",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Remember the promise. A ninety-day robot lasted more than six years. It fixed its own memory problem from millions of miles away, and it drove nearly thirteen times farther than anyone asked. It found a patch of silica with a broken wheel, and it finally fell silent in the cold, still pointed at the Sun. The hardest part of any mission is not the landing. It is refusing to stop. If you want to go even further, watch this one next.",
+   "queries": [
+    "Spirit rover Mars NASA",
+    "Mars sunset NASA",
+    "Mars surface NASA"
+   ],
+   "vqueries": [
+    "mars surface",
+    "night sky stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "A 90-Day Robot Lasted Six Years",
+   "text": "NASA built this robot to last ninety days on Mars. It lasted more than six years. The plan was to drive six hundred meters. It drove nearly eight kilometers, about thirteen times more. Its name was Spirit, and it outlived its warranty about twenty-four times. How does a robot do that? A lot of luck, and a very stubborn team. NASA built this robot to last ninety days.",
+   "source_segs": [
+    "s02",
+    "s06"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Spirit was planned for 90 Mars days and lasted 2,208 sols.",
+   "hashtags": [
+    "#shorts",
+    "#mars",
+    "#nasa",
+    "#space"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "A Broken Wheel Found Clues to Hot Springs",
+   "text": "A broken wheel made the best discovery of this Mars mission. Spirit's right front wheel died in two thousand six. So engineers drove the rover backward, dragging it. In two thousand seven, the dead wheel scraped open the soil and exposed nearly pure silica. On Earth, silica like that forms around hot springs. A broken wheel found a warm, wet past.",
+   "source_segs": [
+    "s08"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Spirit's dead wheel exposed nearly pure silica on Mars.",
+   "hashtags": [
+    "#shorts",
+    "#mars",
+    "#space",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "How a Mars Rover Got Stuck for Good",
+   "text": "This Mars rover died in one patch of sand. On May first, two thousand nine, Spirit broke through a crust into soft soil with almost no grip. Engineers rebuilt the trap on Earth and tried for months. Then a second wheel failed. NASA ended recovery in twenty eleven, and blamed the cold. A robot that beat the odds for years lost to sand.",
+   "source_segs": [
+    "s10",
+    "s11"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "Spirit got stuck in soft soil in 2009 and never drove again.",
+   "hashtags": [
+    "#shorts",
+    "#mars",
+    "#nasa",
+    "#facts"
+   ]
+  }
+ ]
+}
