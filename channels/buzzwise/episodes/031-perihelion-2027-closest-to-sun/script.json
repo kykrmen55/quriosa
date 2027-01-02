@@ -1,0 +1,636 @@
+{
+ "id": "031-perihelion-2027-closest-to-sun",
+ "status": "ready",
+ "news": true,
+ "why": "Timely space story: Earth reaches perihelion Jan 3, 2027 02:33 UTC; widely covered (EarthSky, PopSci, Farmers' Almanac, WSMV, timeanddate) with the evergreen 'why is it still winter' question; verified with 2+ sources.",
+ "title": "Why Is Earth Closest to the Sun in Winter? Perihelion 2027",
+ "title_options": [
+  "Why Is Earth Closest to the Sun in Winter? Perihelion 2027",
+  "Earth Is Closest to the Sun Right Now. Why Is It Winter?",
+  "Perihelion 2027 Explained: Why the Sun Is Closest in January"
+ ],
+ "topic": "Earth perihelion on January 3, 2027 (02:33 UTC, about 91.4 million miles): why the closest approach to the Sun falls in northern winter",
+ "category": "space",
+ "publish": {
+  "description_hook": "On January 3, 2027 at 02:33 UTC, Earth reaches perihelion, its closest point to the Sun, about 91.4 million miles away. Here is why that happens in winter, how much extra sunlight it brings and what it does and doesn't change.",
+  "tags": [
+   "perihelion 2027",
+   "Earth closest to the Sun",
+   "why is winter cold",
+   "Earth's orbit",
+   "axial tilt",
+   "seasons explained",
+   "space news"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "myth-vs-fact",
+ "style": "clean",
+ "grade": "space",
+ "outro_text": "TILT, NOT DISTANCE",
+ "thumbnail": {
+  "image": "img/s03/01.jpg",
+  "headline": "CLOSEST IN WINTER?",
+  "highlight": "WINTER?",
+  "badge": "PERIHELION",
+  "side": "left"
+ },
+ "next_videos": [
+  {
+   "thumb": "../029-gaia-dr4-2-8-billion-sources/thumbnail.png",
+   "title": "Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars",
+   "video_id": "fnEiqYRfB-M"
+  },
+  {
+   "thumb": "../023-starship-flight-16-double-catch/thumbnail.png",
+   "title": "Starship Flight 16: SpaceX Caught the Ship and Booster",
+   "video_id": "zevX-t2D7Gc"
+  }
+ ],
+ "sources": [
+  "https://earthsky.org/astronomy-essentials/earth-comes-closest-to-sun-every-year-in-early-january/",
+  "https://popsci.com/science/earth-closest-point-to-sun-january-2027/",
+  "https://www.farmersalmanac.com/aphelion-and-perihelion",
+  "https://www.wsmv.com/2026/12/29/so-close-yet-so-cold-earth-makes-its-closest-approach-sun-this-weekend/",
+  "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The question",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On January third, 2027, Earth reaches its closest point to the Sun all year, right in the middle of winter. By the end you'll know why that isn't a contradiction, how much closer we really get, and what it changes. The exact moment is 2:33 UTC on January third, which is 9:33 p.m. Eastern on January second, so for much of the United States it happens on the evening of the second. Astronomers call this point perihelion.",
+   "queries": [
+    "earth from space",
+    "sun rising over earth"
+   ],
+   "vqueries": [
+    "earth from space",
+    "sunrise timelapse"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The number",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So how close is close? At perihelion, Earth sits about ninety-one point four million miles from the Sun. That's roughly one hundred forty-seven million kilometers. On July fifth, 2027, at the opposite end of the orbit, we'll be about ninety-four and a half million miles away, or about one hundred fifty-two million kilometers. The gap is roughly five million kilometers. That sounds huge, but it's only about three percent. For scale, five million kilometers is about thirteen times the distance from Earth to the Moon. Big by human standards, small for an orbit.",
+   "queries": [
+    "solar system orbit diagram",
+    "sun space"
+   ],
+   "vqueries": [
+    "sun corona",
+    "planet orbit animation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The yardstick",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Where does that distance come from? Astronomers use a yardstick called the astronomical unit, the average distance between Earth and the Sun. Since 2012, it has been fixed by definition at exactly one hundred forty-nine million, five hundred ninety-seven thousand, eight hundred seventy point seven kilometers. That's about one hundred forty-nine point six million. Perihelion sits a little inside it, at about one hundred forty-seven point one million. So is Earth's orbit a long stretched oval? Hardly. Draw it on paper and your eye would call it a circle.",
+   "queries": [
+    "astronomer telescope",
+    "radar dish antenna"
+   ],
+   "vqueries": [
+    "radio telescope dish",
+    "astronomer observatory"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The myth",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's the puzzle. If we're nearest the Sun in January, why is January cold in New York, London and Chicago? Many people assume seasons come from distance. Is that true? No. Here's the proof: when it's winter in New York, it's summer in Sydney. Both cities are practically the same distance from the Sun at the same moment. If distance ran the seasons, the whole planet would be hot or cold together. It doesn't. So something else is in charge, and it's an angle.",
+   "queries": [
+    "winter landscape snow",
+    "earth tilt globe"
+   ],
+   "vqueries": [
+    "snow falling",
+    "globe spinning"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The tilt",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Earth's axis is tilted by about twenty-three point four degrees. In January, the Northern Hemisphere leans away from the Sun. Sunlight arrives at a low angle, so the same beam is smeared over more ground, and the days are shorter. Picture a flashlight shone straight at a wall, then at a slant. Same flashlight, weaker spot. The winter solstice, the shortest day of the northern year, happened about twelve days before perihelion, on December twenty-first. The tilt was already doing its work long before we reached our closest point.",
+   "queries": [
+    "earth axis tilt",
+    "sunlight angle"
+   ],
+   "vqueries": [
+    "globe spinning",
+    "sun low horizon winter"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "The extra sunlight",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Does the closer distance do anything at all? Yes, a little. Sunlight weakens with the square of distance. Using the distances above, my own arithmetic says the light reaching the top of our atmosphere at perihelion is about seven percent stronger than at aphelion. Sources that run the same math land on roughly the same figure. Think of a lamp nudged from one hundred watts to one hundred seven. You'd notice it in a lab, not in your living room. And that's before clouds, air and the ground get a vote.",
+   "queries": [
+    "sun rays clouds",
+    "solar panels field"
+   ],
+   "vqueries": [
+    "sun rays",
+    "solar panels"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "Why seven percent loses",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does seven percent lose to the tilt? Take a city at about forty-one degrees north, roughly New York. At noon in late December, the Sun stands only about twenty-six degrees above the horizon. In late June, it climbs to about seventy-three. That's my calculation from the tilt angle. A low Sun means weaker, longer-path light, and far fewer daylight hours. The tilt swings the energy by a huge margin, while distance nudges it by a few percent. Seasons are a tilt story, and distance is a footnote.",
+   "queries": [
+    "city winter sunset",
+    "sun low angle sky"
+   ],
+   "vqueries": [
+    "winter sunset city",
+    "sun low angle"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Quick note",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like space explained clearly, subscribe. There's a new story every day.",
+   "queries": [
+    "milky way timelapse"
+   ],
+   "vqueries": [
+    "milky way timelapse"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s09",
+   "chapter": "Speed",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's a twist. Does Earth move faster when it's closer? Yes. Johannes Kepler worked this out more than four hundred years ago. Near perihelion, Earth travels about thirty point three kilometers a second. Near aphelion, it's about twenty-nine point three. Every second, you're moving a thousand meters faster in January than in July, without feeling a thing. The side effect is real, though. Because Earth hurries through this part of its orbit, winter in the Northern Hemisphere comes out about four to five days shorter than summer.",
+   "queries": [
+    "planet orbit animation",
+    "earth spinning space"
+   ],
+   "vqueries": [
+    "planet orbit animation",
+    "earth spinning"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Why the date moves",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is perihelion always on the same day? No. It usually falls somewhere between January second and January fifth. Why the wandering? Our calendar has leap years, and the Moon and other planets tug on Earth's orbit, so the exact moment shifts a little from year to year. That's why this year's timing, 2:33 UTC on January third, is published down to the minute by observatories and almanacs. It's a prediction, and it comes from precise orbital math rather than from anything you can watch happen.",
+   "queries": [
+    "calendar pages turning",
+    "clock timelapse"
+   ],
+   "vqueries": [
+    "calendar pages turning",
+    "stars rotating night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "A coincidence",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is it a coincidence that perihelion lands in early January? Mostly, yes, and it won't last. Earth's axis slowly wobbles like a spinning top, a motion called precession. Because of it, the date of perihelion creeps later in the calendar, roughly one day every fifty-eight years. Over about ten thousand years, perihelion will drift into northern summer, and the pattern will flip. Nothing dramatic happens on any single day. But it's a reminder that the calendar and the orbit are two different clocks that only line up by chance.",
+   "queries": [
+    "clock time lapse",
+    "calendar pages"
+   ],
+   "vqueries": [
+    "clock timelapse",
+    "calendar pages turning"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "The other hemisphere",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What about the south? The Southern Hemisphere has summer at perihelion, so it gets the tilt and the slightly stronger sunlight together. Does that make southern summers much hotter? Not dramatically, and one reason is oceans. The south has far more ocean than land, and water warms and cools slowly, which softens swings. So the same orbit produces different seasons in each hemisphere. That's a good reminder to treat the seven percent as one ingredient, not the whole recipe.",
+   "queries": [
+    "ocean waves aerial",
+    "australia beach summer"
+   ],
+   "vqueries": [
+    "ocean waves aerial",
+    "beach summer sunny"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s13",
+   "chapter": "The equator test",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's a test you can run in your head. If distance made winter, places near the equator would feel it too. But cities like Singapore, which sits almost on the equator, have no real winter at all. Why? Because the tilt barely changes how high the Sun climbs there. Meanwhile, cities near the poles swing from endless daylight to endless night. Same planet, same distance from the Sun, wildly different seasons. The pattern follows latitude and tilt, exactly what the tilt explanation predicts, and exactly what the distance explanation cannot.",
+   "queries": [
+    "tropical beach palm",
+    "singapore skyline"
+   ],
+   "vqueries": [
+    "tropical beach",
+    "equator jungle"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s14",
+   "chapter": "What you'd see",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Can you see perihelion with your own eyes? Not really. The Sun's apparent width grows by about three percent compared with July, far too small to notice. And never look straight at the Sun to try. What you might feel is nothing at all, and that's the point. Your heating bill, your frost and your snow are all shaped by tilt, clouds and wind patterns. Perihelion matters to astronomers, satellite operators and climate scientists, not to your coat.",
+   "queries": [
+    "sun through clouds",
+    "sun solar eclipse filter"
+   ],
+   "vqueries": [
+    "sun sky clouds",
+    "sun sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s15",
+   "chapter": "Mars",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Does distance ever rule the seasons? On Mars, it matters much more. Mars has a more stretched-out orbit, and its distance from the Sun changes by roughly forty million kilometers over a Martian year. That's about eight times the swing Earth has. On Mars, the closer pass really does give a warmer, more dramatic season in the south. Earth is the opposite case: its orbit is almost a perfect circle, off by only about one point seven percent. We live on a planet where the tilt makes the rules.",
+   "queries": [
+    "mars surface",
+    "mars orbit space"
+   ],
+   "vqueries": [
+    "mars surface",
+    "mars planet rotating"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s16",
+   "chapter": "Ice ages",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's where perihelion gets serious. Over tens of thousands of years, the wobble, the tilt and the shape of the orbit all change, and together they pace the ice ages. Scientists call these slow shifts Milankovitch cycles. The timing of perihelion is one of three ingredients. It doesn't cause weather this week, but it helps set which hemisphere gets its strongest summer sun. Is it the main driver of ice ages? Researchers still debate exactly how these cycles combine with other effects, and that is an open question.",
+   "queries": [
+    "glacier ice",
+    "ice sheet aerial"
+   ],
+   "vqueries": [
+    "glacier ice",
+    "iceberg aerial"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s17",
+   "chapter": "The answer",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here's the answer. Earth is closest to the Sun on January third, 2027, at 2:33 UTC, about ninety-one point four million miles away. It's winter in the north because of the tilt, not the distance. The extra sunlight is real, about seven percent, but it's small next to what the tilt does. Earth hurries a little, winter is a few days shorter, and in ten thousand years the calendar will flip. The next time someone says winter is when we're far from the Sun, you'll know better. If you want to go even further, watch the next video.",
+   "queries": [
+    "earth from space",
+    "sunrise over earth"
+   ],
+   "vqueries": [
+    "earth from space",
+    "sunrise earth orbit"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Earth Is Closest to the Sun in Winter. Why?",
+   "text": "Right now, Earth is swinging toward its closest point to the Sun. On January third, 2027, we'll be about ninety-one million miles away, about three million miles closer than in July. So why is it winter? The tilt, not the distance. When it's winter in New York, it's summer in Sydney. Right now, Earth is swinging toward its closest point to the Sun.",
+   "source_segs": [
+    "s01",
+    "s04"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Perihelion Jan 3, 2027, 02:33 UTC.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#earth",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Extra Sunlight in January Is Only 7%",
+   "text": "How much extra sunlight does Earth get when it's closest to the Sun? About seven percent more than in July. That's like a lamp going from one hundred watts to one hundred seven. Yet in late December, the noon Sun over New York stands only twenty-six degrees high. Tilt beats distance every time. Seven percent more, and it still feels like winter.",
+   "source_segs": [
+    "s06",
+    "s07"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Perihelion sunlight is about 7% stronger than at aphelion.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#sun",
+    "#winter"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "In 10,000 Years, Perihelion Will Fall in Summer",
+   "text": "Earth's closest approach to the Sun won't always be in January. Our axis wobbles like a spinning top, and the date of perihelion creeps later by about one day every fifty-eight years. In roughly ten thousand years, it will land in northern summer. The calendar and the orbit are two different clocks. Earth's closest approach to the Sun won't always be in January.",
+   "source_segs": [
+    "s11"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "Precession shifts the date of perihelion.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#earth",
+    "#astronomy"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "Proč je Země nejblíž Slunci v zimě? Perihélium 2027",
+   "hook": "Země je 3. ledna 2027 nejblíž Slunci, a přesto je zima. Proč za roční období může sklon osy, ne vzdálenost.",
+   "shorts": {
+    "sh1": "Země je nejblíž Slunci uprostřed zimy. Proč?",
+    "sh2": "Extra sluneční světlo v lednu je jen 7 %",
+    "sh3": "Za 10 000 let bude perihélium v létě"
+   }
+  },
+  "sk": {
+   "title": "Prečo je Zem najbližšie k Slnku v zime? Perihélium 2027",
+   "hook": "Zem je 3. januára 2027 najbližšie k Slnku, a predsa je zima. Prečo ročné obdobia určuje sklon osi, nie vzdialenosť.",
+   "shorts": {
+    "sh1": "Zem je najbližšie k Slnku uprostred zimy. Prečo?",
+    "sh2": "Extra slnečné svetlo v januári je len 7 %",
+    "sh3": "O 10 000 rokov bude perihélium v lete"
+   }
+  },
+  "pl": {
+   "title": "Dlaczego Ziemia jest najbliżej Słońca zimą? Peryhelium 2027",
+   "hook": "3 stycznia 2027 Ziemia jest najbliżej Słońca, a mimo to jest zima. Dlaczego pory roku zależą od nachylenia osi, a nie od odległości.",
+   "shorts": {
+    "sh1": "Ziemia jest najbliżej Słońca w środku zimy. Dlaczego?",
+    "sh2": "Dodatkowe światło słoneczne w styczniu to tylko 7%",
+    "sh3": "Za 10 000 lat peryhelium wypadnie latem"
+   }
+  },
+  "de": {
+   "title": "Warum ist die Erde im Winter der Sonne am nächsten? Perihel 2027",
+   "hook": "Am 3. Januar 2027 ist die Erde der Sonne am nächsten, und trotzdem ist Winter. Warum die Achsneigung die Jahreszeiten bestimmt, nicht der Abstand.",
+   "shorts": {
+    "sh1": "Die Erde ist mitten im Winter der Sonne am nächsten. Warum?",
+    "sh2": "Das Extra-Sonnenlicht im Januar beträgt nur 7 %",
+    "sh3": "In 10.000 Jahren liegt das Perihel im Sommer"
+   }
+  },
+  "fr": {
+   "title": "Pourquoi la Terre est-elle au plus près du Soleil en hiver ? Périhélie 2027",
+   "hook": "Le 3 janvier 2027, la Terre est au plus près du Soleil, et pourtant c'est l'hiver. Pourquoi l'inclinaison de l'axe décide des saisons, pas la distance.",
+   "shorts": {
+    "sh1": "La Terre est au plus près du Soleil en plein hiver. Pourquoi ?",
+    "sh2": "Le surplus de lumière solaire en janvier n'est que de 7 %",
+    "sh3": "Dans 10 000 ans, le périhélie tombera en été"
+   }
+  },
+  "es": {
+   "title": "¿Por qué la Tierra está más cerca del Sol en invierno? Perihelio 2027",
+   "hook": "El 3 de enero de 2027 la Tierra está más cerca del Sol y aun así es invierno. Por qué mandan la inclinación del eje y no la distancia.",
+   "shorts": {
+    "sh1": "La Tierra está más cerca del Sol en pleno invierno. ¿Por qué?",
+    "sh2": "La luz solar extra de enero es solo un 7 %",
+    "sh3": "Dentro de 10.000 años el perihelio caerá en verano"
+   }
+  },
+  "pt": {
+   "title": "Por que a Terra está mais perto do Sol no inverno? Periélio 2027",
+   "hook": "Em 3 de janeiro de 2027 a Terra fica mais perto do Sol, e mesmo assim é inverno. Por que a inclinação do eixo manda nas estações, não a distância.",
+   "shorts": {
+    "sh1": "A Terra está mais perto do Sol em pleno inverno. Por quê?",
+    "sh2": "A luz solar extra de janeiro é só 7%",
+    "sh3": "Em 10 mil anos o periélio cairá no verão"
+   }
+  },
+  "it": {
+   "title": "Perché la Terra è più vicina al Sole in inverno? Perielio 2027",
+   "hook": "Il 3 gennaio 2027 la Terra è al punto più vicino al Sole, eppure è inverno. Perché a decidere le stagioni è l'inclinazione dell'asse, non la distanza.",
+   "shorts": {
+    "sh1": "La Terra è più vicina al Sole in pieno inverno. Perché?",
+    "sh2": "La luce solare extra di gennaio è solo il 7%",
+    "sh3": "Tra 10.000 anni il perielio cadrà in estate"
+   }
+  },
+  "nl": {
+   "title": "Waarom staat de aarde in de winter het dichtst bij de zon? Perihelium 2027",
+   "hook": "Op 3 januari 2027 staat de aarde het dichtst bij de zon, en toch is het winter. Waarom de asstand de seizoenen bepaalt en niet de afstand.",
+   "shorts": {
+    "sh1": "De aarde staat midden in de winter het dichtst bij de zon. Waarom?",
+    "sh2": "Het extra zonlicht in januari is maar 7%",
+    "sh3": "Over 10.000 jaar valt het perihelium in de zomer"
+   }
+  },
+  "sv": {
+   "title": "Varför är jorden närmast solen på vintern? Perihelium 2027",
+   "hook": "Den 3 januari 2027 är jorden närmast solen, och ändå är det vinter. Varför axelns lutning styr årstiderna, inte avståndet.",
+   "shorts": {
+    "sh1": "Jorden är närmast solen mitt i vintern. Varför?",
+    "sh2": "Det extra solljuset i januari är bara 7 %",
+    "sh3": "Om 10 000 år infaller perihelium på sommaren"
+   }
+  },
+  "tr": {
+   "title": "Dünya neden kışın Güneş'e en yakın? Günberi 2027",
+   "hook": "3 Ocak 2027'de Dünya Güneş'e en yakın noktada, ama yine de kış. Mevsimleri mesafe değil eksen eğikliği belirler.",
+   "shorts": {
+    "sh1": "Dünya tam kışın Güneş'e en yakın. Neden?",
+    "sh2": "Ocak'taki ekstra güneş ışığı sadece %7",
+    "sh3": "10.000 yıl sonra günberi yaza düşecek"
+   }
+  },
+  "ru": {
+   "title": "Почему Земля ближе всего к Солнцу зимой? Перигелий 2027",
+   "hook": "3 января 2027 года Земля ближе всего к Солнцу, и всё же зима. Почему временами года управляет наклон оси, а не расстояние.",
+   "shorts": {
+    "sh1": "Земля ближе всего к Солнцу посреди зимы. Почему?",
+    "sh2": "Лишний солнечный свет в январе — всего 7 %",
+    "sh3": "Через 10 000 лет перигелий придётся на лето"
+   }
+  },
+  "uk": {
+   "title": "Чому Земля найближче до Сонця взимку? Перигелій 2027",
+   "hook": "3 січня 2027 року Земля найближче до Сонця, але все одно зима. Чому порами року керує нахил осі, а не відстань.",
+   "shorts": {
+    "sh1": "Земля найближче до Сонця посеред зими. Чому?",
+    "sh2": "Зайве сонячне світло в січні — лише 7 %",
+    "sh3": "Через 10 000 років перигелій припаде на літо"
+   }
+  },
+  "ar": {
+   "title": "لماذا تكون الأرض أقرب إلى الشمس في الشتاء؟ الحضيض 2027",
+   "hook": "في 3 يناير 2027 تكون الأرض في أقرب نقطة من الشمس ومع ذلك نحن في الشتاء. السبب ميل المحور لا المسافة.",
+   "shorts": {
+    "sh1": "الأرض أقرب إلى الشمس في عزّ الشتاء. لماذا؟",
+    "sh2": "ضوء الشمس الإضافي في يناير 7% فقط",
+    "sh3": "بعد 10 آلاف سنة سيقع الحضيض في الصيف"
+   }
+  },
+  "hi": {
+   "title": "सर्दियों में पृथ्वी सूरज के सबसे करीब क्यों होती है? पेरिहेलियन 2027",
+   "hook": "3 जनवरी 2027 को पृथ्वी सूरज के सबसे करीब होगी, फिर भी सर्दी है। मौसम दूरी से नहीं, धुरी के झुकाव से तय होते हैं।",
+   "shorts": {
+    "sh1": "सर्दी के बीच पृथ्वी सूरज के सबसे करीब है। क्यों?",
+    "sh2": "जनवरी की अतिरिक्त धूप सिर्फ 7% है",
+    "sh3": "10,000 साल बाद पेरिहेलियन गर्मी में होगा"
+   }
+  },
+  "id": {
+   "title": "Kenapa Bumi paling dekat dengan Matahari saat musim dingin? Perihelion 2027",
+   "hook": "Pada 3 Januari 2027 Bumi berada paling dekat dengan Matahari, tapi tetap musim dingin. Kemiringan sumbu yang menentukan musim, bukan jarak.",
+   "shorts": {
+    "sh1": "Bumi paling dekat dengan Matahari di tengah musim dingin. Kenapa?",
+    "sh2": "Cahaya Matahari ekstra di bulan Januari hanya 7%",
+    "sh3": "10.000 tahun lagi perihelion jatuh di musim panas"
+   }
+  },
+  "ja": {
+   "title": "なぜ地球は冬に太陽へ最も近づくのか？近日点 2027",
+   "hook": "2027年1月3日、地球は太陽に最も近づきますが、季節は冬。季節を決めるのは距離ではなく地軸の傾きです。",
+   "shorts": {
+    "sh1": "地球は真冬に太陽へ最接近する。なぜ？",
+    "sh2": "1月の追加の日差しはたった7％",
+    "sh3": "1万年後、近日点は夏になる"
+   }
+  },
+  "ko": {
+   "title": "지구는 왜 겨울에 태양과 가장 가까울까? 2027 근일점",
+   "hook": "2027년 1월 3일 지구는 태양과 가장 가깝지만 여전히 겨울입니다. 계절을 정하는 건 거리보다 자전축의 기울기입니다.",
+   "shorts": {
+    "sh1": "지구는 한겨울에 태양과 가장 가깝다. 왜?",
+    "sh2": "1월의 추가 햇빛은 고작 7%",
+    "sh3": "1만 년 뒤 근일점은 여름이 된다"
+   }
+  },
+  "vi": {
+   "title": "Vì sao Trái Đất gần Mặt Trời nhất vào mùa đông? Điểm cận nhật 2027",
+   "hook": "Ngày 3/1/2027 Trái Đất gần Mặt Trời nhất nhưng vẫn là mùa đông. Mùa do độ nghiêng trục quyết định, không phải khoảng cách.",
+   "shorts": {
+    "sh1": "Trái Đất gần Mặt Trời nhất giữa mùa đông. Vì sao?",
+    "sh2": "Ánh nắng dư vào tháng 1 chỉ 7%",
+    "sh3": "10.000 năm nữa điểm cận nhật rơi vào mùa hè"
+   }
+  },
+  "th": {
+   "title": "ทำไมโลกอยู่ใกล้ดวงอาทิตย์ที่สุดในฤดูหนาว? จุดใกล้ดวงอาทิตย์ที่สุด 2027",
+   "hook": "วันที่ 3 มกราคม 2027 โลกอยู่ใกล้ดวงอาทิตย์ที่สุด แต่ก็ยังเป็นฤดูหนาว เพราะฤดูกาลขึ้นกับความเอียงของแกนโลก ไม่ใช่ระยะทาง",
+   "shorts": {
+    "sh1": "โลกอยู่ใกล้ดวงอาทิตย์ที่สุดกลางฤดูหนาว ทำไม?",
+    "sh2": "แสงแดดส่วนเกินในเดือนมกราคมมีแค่ 7%",
+    "sh3": "อีก 10,000 ปี จุดใกล้ดวงอาทิตย์ที่สุดจะตกในฤดูร้อน"
+   }
+  }
+ }
+}
