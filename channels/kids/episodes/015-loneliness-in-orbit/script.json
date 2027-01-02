@@ -1,0 +1,159 @@
+{
+ "id": "015-loneliness-in-orbit",
+ "status": "ready",
+ "news": false,
+ "why": "In a world where the solar system seems lonely, this story explores the unexpected connections formed between planets and their inhabitants.",
+ "title": "Loneliness in Orbit",
+ "title_options": [
+  "Isolation in Space",
+  "Orbiting Alone",
+  "Solar System Solitude"
+ ],
+ "topic": "Space Exploration and Isolation",
+ "category": "story",
+ "publish": {
+  "description_hook": "Maya thought she'd be alone forever in space after her mission ended, but something surprising happened.",
+  "tags": [
+   "space exploration",
+   "solitude",
+   "astronaut"
+  ],
+  "playlist": "Plot Twist Stories"
+ },
+ "format": "mystery",
+ "style": "classic",
+ "outro_text": "And there he was, orbiting alongside her.",
+ "thumbnail": {
+  "headline": "Orbiting Alone",
+  "highlight": "loneliness in space",
+  "badge": "Astronaut",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The Mission Ends",
+   "vqueries": [
+    "space station launch",
+    "astronauts goodbye"
+   ],
+   "text": "Maya stood by the large window of the space station, watching as Earth transformed from a brilliant blue sphere into a mere pinprick in the infinite darkness. She sighed heavily, feeling the weight of the universe pressing down on her. 'It’s just you now, Maya,' she whispered, her voice barely audible over the gentle hum of the ship. As she packed her gear, the relief of returning home mingled with an overwhelming sense of loneliness. She knew that once she stepped out of this station, there would be no turning back.",
+   "queries": [
+    "astronaut packing up",
+    "blue marble"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Into Orbit",
+   "vqueries": [
+    "spaceship departure",
+    "vacuum of space"
+   ],
+   "text": "Maya stepped onto the sleek metal deck of the spaceship and closed the hatch with a soft click. As the engines roared to life, the deafening noise shook her bones. 'This is it, Maya,' she whispered to herself, a mixture of excitement and dread filling her chest. She stared up at the stars, feeling both exhilarated and utterly isolated. 'You're on your own now,' she murmured, as the ship broke free from the space station and hurtled into the vast expanse of the universe, leaving only a sudden silence behind.",
+   "queries": [
+    "spaceship engines roaring",
+    "starfield"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The Empty Days",
+   "vqueries": [
+    "empty days",
+    "spaceship dashboard"
+   ],
+   "text": "Days turned into weeks, and Maya drifted through the endless void, her heart heavy with loneliness. Every morning, she would check the spaceship’s dashboard, her routine a numb dance with monotony. \"At least you’re alive, Maya,\" she murmured, yet the question echoed in her mind—“But when do you truly belong?” The vast expanse of darkness seemed to mock her solitude, and each passing day brought no solace, only an ever-growing yearning for home.",
+   "queries": [
+    "dashboard readings",
+    "empty dashboard"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "chapter": "An Unexpected Visitor",
+   "vqueries": [
+    "spaceship collision",
+    "other spaceship approaching"
+   ],
+   "text": "One day, Maya stared intently at her monitor, spotting a minuscule blip. \"'What's that? Maybe another ship passing by,\"' she mused. The object gradually grew larger, and her heart raced. \"'You can’t stay here,'\" she whispered, her voice trembling. As the small, sleek craft circled closer, Maya felt a mix of shock and disbelief. Her eyes widened when a familiar face appeared through the window—someone she had not expected to see again, creating a surreal moment of recognition and dread.",
+   "queries": [
+    "spaceship collision",
+    "familiar face"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The Stranger's Arrival",
+   "vqueries": [
+    "new spaceship mate",
+    "astronauts meeting"
+   ],
+   "text": "The other astronaut, her comrade in an unspeakable struggle, floated towards her, his face a mingled spectrum of astonishment and deliverance. 'Maya, I didn’t think you’d be here,' he whispered. Her heart pounded in her chest; she stared, unsure if she was in a dream or facing reality. 'How did you find me? Who are you?' she questioned. 'I’ve been following you since the beginning,' he explained with a deep, resonant voice. 'I needed to make sure you were safe.'",
+   "queries": [
+    "spaceship docking",
+    "astronaut meeting"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s06",
+   "chapter": "Unexpected Friendship",
+   "vqueries": [
+    "spaceship crewmates",
+    "astronaut camaraderie"
+   ],
+   "text": "From that moment on, Maya and her newfound companion, Jace, became inseparable. They shared stories of their missions, families, and dreams under the starlit sky. \"We might be in the same place,\" Jace said, his voice tinged with melancholy, \"but we’re not in the same world anymore.\" Maya’s heart fluttered; she had never felt so connected. \"I never wanted loneliness, but now I wouldn’t trade this for anything,\" she replied, her eyes locked on his, finding solace in the unspoken bond between them.",
+   "queries": [
+    "crewmates in space",
+    "astronauts talking"
+   ],
+   "pauses": [],
+   "sfx": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Stranger In Space",
+   "text": "She watched the same face each morning through her ship’s screen for ten years. He never spoke, just waved. Then one day, he didn’t wave anymore. His ship’s signal grew fainter, disappearing entirely. Weeks later, a message surfaced online. He was missing. She checked the dashboard. “Maybe it’s me,” she whispered, as a blip appeared on the horizon. It was him, but it wasn't. His ship was empty.",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "The Midnight Mailman",
+   "text": "He drove past her house every night at midnight for five years. A bag of letters always in hand. One stormy evening, rain-soaked papers littered her yard. Inside were letters from his childhood, addressed to her. Next to them, a single, folded note: 'I knew you'd find it eventually.'",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Last Gleaming Smile",
+   "text": "He waved at her from the space station every dawn for decades. She never met him, always busy with missions. The last wave held more sadness than usual. When he boarded, his smile was the last she saw. In the envelope later, a pic of a young astronaut. Back: 'Safe travels, Maya. Hope our paths cross someday.'",
+   "id": "sh3",
+   "source_segs": [
+    "s05",
+    "s06"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

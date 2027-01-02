@@ -1,11 +1,11 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "days": 28,
  "channel": {
-  "viewCount": "1579",
+  "viewCount": "2555",
   "subscriberCount": "1",
   "hiddenSubscriberCount": false,
-  "videoCount": "36"
+  "videoCount": "40"
  },
  "videos": [
   {
@@ -115,7 +115,7 @@
   },
   {
    "video": "QbnQjf5UVV4",
-   "views": 57,
+   "views": 58,
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 10,
    "averageViewPercentage": 54.2,
@@ -129,11 +129,26 @@
    "total_views": 59
   },
   {
+   "video": "bJG9fzrLroY",
+   "views": 54,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 55.49000000000001,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "The Hidden Compartment #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T13:00:12Z",
+   "duration": "PT23S",
+   "total_views": 58
+  },
+  {
    "video": "rCWp3WNHIXc",
-   "views": 37,
+   "views": 38,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 10,
-   "averageViewPercentage": 50.38,
+   "averageViewPercentage": 52.07000000000001,
    "subscribersGained": 0,
    "likes": 0,
    "shares": 0,
@@ -142,6 +157,21 @@
    "published": "2026-12-29T12:00:29Z",
    "duration": "PT21S",
    "total_views": 37
+  },
+  {
+   "video": "K3mZtFOqZL8",
+   "views": 34,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 60.42000000000001,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Midnight Bites #shorts",
+   "privacy": "public",
+   "published": "2026-12-29T15:00:22Z",
+   "duration": "PT17S",
+   "total_views": 34
   },
   {
    "video": "iCUHHfw7YqI",
@@ -174,6 +204,21 @@
    "total_views": 14
   },
   {
+   "video": "WWbBtmeIZEM",
+   "views": 9,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 102.56999999999998,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "An Unexpected Discovery #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T18:00:25Z",
+   "duration": "PT25S",
+   "total_views": 39
+  },
+  {
    "video": "6aRLj7XOlRE",
    "views": 8,
    "estimatedMinutesWatched": 0,
@@ -190,7 +235,7 @@
   },
   {
    "video": "dcuIFNdU-zY",
-   "views": 5,
+   "views": 6,
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 62,
    "averageViewPercentage": 39.18,
@@ -202,6 +247,36 @@
    "published": "2026-12-26T16:00:36Z",
    "duration": "PT2M40S",
    "total_views": 6
+  },
+  {
+   "video": "0QNRnKovQjs",
+   "views": 5,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 33.32,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "A Forgotten Box Under Her Bed #shorts",
+   "privacy": "public",
+   "published": "2026-12-30T15:00:05Z",
+   "duration": "PT23S",
+   "total_views": 11
+  },
+  {
+   "video": "2YDMs51h27E",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "Six Years Of Silence #shorts",
+   "privacy": "public",
+   "published": "2026-12-28T18:00:35Z",
+   "duration": "PT24S",
+   "total_views": 4
   },
   {
    "video": "HDXbiafqcgU",
@@ -216,36 +291,6 @@
    "privacy": "public",
    "published": "2026-12-27T14:00:24Z",
    "duration": "PT25S",
-   "total_views": 2
-  },
-  {
-   "video": "K3mZtFOqZL8",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 112.46000000000001,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Midnight Bites #shorts",
-   "privacy": "public",
-   "published": "2026-12-29T15:00:22Z",
-   "duration": "PT17S",
-   "total_views": 34
-  },
-  {
-   "video": "2YDMs51h27E",
-   "views": 1,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "likes": 0,
-   "shares": 0,
-   "title": "Six Years Of Silence #shorts",
-   "privacy": "public",
-   "published": "2026-12-28T18:00:35Z",
-   "duration": "PT24S",
    "total_views": 3
   },
   {
@@ -279,6 +324,21 @@
    "total_views": 1
   },
   {
+   "video": "cHpa6WM9-SU",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "shares": 0,
+   "title": "She Forged Her Revenge",
+   "privacy": "public",
+   "published": "2026-12-28T15:00:28Z",
+   "duration": "PT2M54S",
+   "total_views": 1
+  },
+  {
    "video": "iF5BB4o2eLg",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -309,12 +369,76 @@
    "total_views": 1
   },
   {
+   "video": "DW3GuI8S81w",
+   "title": "Childhood Secrets Unveiled #shorts",
+   "privacy": "public",
+   "published": "2027-01-01T18:00:35Z",
+   "duration": "PT16S",
+   "total_views": 21
+  },
+  {
+   "video": "PPev0xaxe_g",
+   "title": "A Secret Behind The Door #shorts",
+   "privacy": "public",
+   "published": "2027-01-01T16:00:18Z",
+   "duration": "PT22S",
+   "total_views": 32
+  },
+  {
+   "video": "AMoruKTvhSI",
+   "title": "The Forgotten Friend",
+   "privacy": "public",
+   "published": "2027-01-01T15:00:22Z",
+   "duration": "PT2M51S",
+   "total_views": 0
+  },
+  {
+   "video": "zEgHuWff7iw",
+   "title": "A Silent Watcher’s Truth Revealed #shorts",
+   "privacy": "public",
+   "published": "2027-01-01T13:00:33Z",
+   "duration": "PT17S",
+   "total_views": 954
+  },
+  {
+   "video": "4FOvkH1Kay8",
+   "title": "Childhood Secrets Unveiled #shorts",
+   "privacy": "private",
+   "published": "2027-01-01T08:31:58Z",
+   "duration": "PT16S",
+   "total_views": 0
+  },
+  {
+   "video": "BkLdAEDIEXM",
+   "title": "A Gift in the Mail #shorts",
+   "privacy": "private",
+   "published": "2027-01-01T08:31:54Z",
+   "duration": "PT16S",
+   "total_views": 0
+  },
+  {
+   "video": "11g4J2iUmww",
+   "title": "Lost in Maps #shorts",
+   "privacy": "private",
+   "published": "2027-01-01T08:31:50Z",
+   "duration": "PT19S",
+   "total_views": 0
+  },
+  {
+   "video": "t-sxYL_Ghsk",
+   "title": "The Hidden Truth",
+   "privacy": "private",
+   "published": "2027-01-01T08:31:46Z",
+   "duration": "PT2M43S",
+   "total_views": 0
+  },
+  {
    "video": "DwqlocLtOIk",
    "title": "Shadows of Guilt #shorts",
    "privacy": "public",
    "published": "2026-12-31T19:00:18Z",
    "duration": "PT19S",
-   "total_views": 3
+   "total_views": 20
   },
   {
    "video": "CWfAQx9E0OA",
@@ -322,7 +446,7 @@
    "privacy": "public",
    "published": "2026-12-31T17:00:11Z",
    "duration": "PT3M2S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "tc4uzPMR9Fc",
@@ -330,7 +454,7 @@
    "privacy": "public",
    "published": "2026-12-31T14:00:13Z",
    "duration": "PT18S",
-   "total_views": 128
+   "total_views": 85
   },
   {
    "video": "cnjYsnWzf4Q",
@@ -341,68 +465,12 @@
    "total_views": 0
   },
   {
-   "video": "DW3GuI8S81w",
-   "title": "Childhood Secrets Unveiled #shorts",
-   "privacy": "private",
-   "published": "2026-12-31T08:50:38Z",
-   "duration": "PT16S",
-   "total_views": 0
-  },
-  {
-   "video": "PPev0xaxe_g",
-   "title": "A Secret Behind The Door #shorts",
-   "privacy": "private",
-   "published": "2026-12-31T08:50:35Z",
-   "duration": "PT22S",
-   "total_views": 0
-  },
-  {
-   "video": "zEgHuWff7iw",
-   "title": "A Silent Watcher’s Truth Revealed #shorts",
-   "privacy": "private",
-   "published": "2026-12-31T08:50:32Z",
-   "duration": "PT17S",
-   "total_views": 0
-  },
-  {
-   "video": "AMoruKTvhSI",
-   "title": "The Forgotten Friend",
-   "privacy": "private",
-   "published": "2026-12-31T08:50:26Z",
-   "duration": "PT2M51S",
-   "total_views": 0
-  },
-  {
-   "video": "WWbBtmeIZEM",
-   "title": "An Unexpected Discovery #shorts",
-   "privacy": "public",
-   "published": "2026-12-30T18:00:25Z",
-   "duration": "PT25S",
-   "total_views": 17
-  },
-  {
    "video": "ViGI3ipdNSE",
    "title": "The Lost Jewel",
    "privacy": "public",
    "published": "2026-12-30T16:00:23Z",
    "duration": "PT2M59S",
    "total_views": 0
-  },
-  {
-   "video": "0QNRnKovQjs",
-   "title": "A Forgotten Box Under Her Bed #shorts",
-   "privacy": "public",
-   "published": "2026-12-30T15:00:05Z",
-   "duration": "PT23S",
-   "total_views": 10
-  },
-  {
-   "video": "bJG9fzrLroY",
-   "title": "The Hidden Compartment #shorts",
-   "privacy": "public",
-   "published": "2026-12-30T13:00:12Z",
-   "duration": "PT23S",
-   "total_views": 58
   },
   {
    "video": "bxw7wEa9G08",
@@ -413,20 +481,12 @@
    "total_views": 0
   },
   {
-   "video": "cHpa6WM9-SU",
-   "title": "She Forged Her Revenge",
-   "privacy": "public",
-   "published": "2026-12-28T15:00:28Z",
-   "duration": "PT2M54S",
-   "total_views": 1
-  },
-  {
    "video": "AU8xSrZU0yA",
    "title": "The Hidden Cake's Secret #shorts",
    "privacy": "public",
    "published": "2026-12-27T19:00:07Z",
    "duration": "PT21S",
-   "total_views": 0
+   "total_views": 1
   },
   {
    "video": "sJLcnGWwcB8",
@@ -434,7 +494,7 @@
    "privacy": "public",
    "published": "2026-12-26T18:00:27Z",
    "duration": "PT21S",
-   "total_views": 0
+   "total_views": 2
   },
   {
    "video": "LKCM8OAf78k",

@@ -1,0 +1,152 @@
+{
+ "id": "014-the-family-reunion-that-broke-us-apart",
+ "status": "ready",
+ "news": false,
+ "why": "After a long estrangement, a family reunites only to discover an unexpected twist.",
+ "title": "The Family Reunion That Broke Us Apart",
+ "title_options": [
+  "The Unexpected Truth Behind the Reunion",
+  "A Reunion That Changed Everything",
+  "Family Secrets Unveiled"
+ ],
+ "topic": "Family drama and secrets",
+ "category": "story",
+ "publish": {
+  "description_hook": "After years of silence, a long-lost family comes together to celebrate a reunion, only to uncover a secret that changes everything.",
+  "tags": [
+   "family reunion",
+   "secrets",
+   "estrangement",
+   "reconciliation"
+  ],
+  "playlist": "Family Drama"
+ },
+ "format": "story",
+ "style": "classic",
+ "outro_text": "The truth about their past is harder to bear than anyone ever expected, but sometimes, the truth is worth knowing.",
+ "thumbnail": {
+  "headline": "The Family Reunion That Broke",
+  "highlight": "Secrets revealed during a family gathering",
+  "badge": "Family Drama",
+  "side": "left"
+ },
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Invitation Arrives",
+   "vqueries": [
+    "woman looking at invitation"
+   ],
+   "text": "She held up a faded envelope, its edges worn from time. \"Do you remember this?\" she asked, her voice tinged with a mix of nostalgia and sorrow. He nodded slowly. \"This is my mother's invitation to our first family reunion in over ten years,\" she said, her eyes reflecting the weight of past betrayals. \"It’s like a page out of a movie, isn’t it? Yet, it feels so real, as if everything we thought we knew was about to be overturned.",
+   "queries": [
+    "woman looking at invitation",
+    "faded family reunion invitation",
+    "mother smiling with missing teeth"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s02",
+   "chapter": "Arriving at the Gathering",
+   "vqueries": [
+    "children playing hide and seek",
+    "parents awkwardly greeting each other"
+   ],
+   "text": "As she pulled the car into the dusty driveway, the kids ran towards her, giggling and whispering excitedly. 'Is this where we’re having the big reunion?' the youngest, Tommy, shouted, his eyes wide with anticipation. His older sister, Emma, looked up at her expectantly, mouthing, 'I told you it was a surprise!' The scent of pine and earth filled the air, a familiar yet strange aroma, stirring memories and emotions deep within her heart.",
+   "queries": [
+    "children playing hide and seek",
+    "parents awkwardly greeting each other",
+    "family reunion decorations",
+    "long lost cousins"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The Dinner Table",
+   "vqueries": [
+    "adults arguing over dinner",
+    "elderly parents laughing together"
+   ],
+   "text": "The table gleamed with pristine silverware and polished plates, yet a cold silence hung in the air. Everyone sat rigid, the room’s temperature dropping by degrees. 'Why didn’t I invite you guys sooner?' the mother pleaded, her voice a desperate whisper that only cut through the tension. Her daughters, their faces masks of politeness, avoided eye contact as they saw the unshed tears welling in her eyes. They nodded, silently agreeing to salvage what little remained of their fractured family ties.",
+   "queries": [
+    "adults arguing over dinner",
+    "elderly parents laughing together",
+    "family dinner table setup",
+    "long-lost siblings"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The Shocking Revelation",
+   "vqueries": [
+    "woman tearing up",
+    "elderly man in tears"
+   ],
+   "text": "Just as they all thought they had finally settled their grudges and moved on, the grandfather cleared his throat, his hands trembling. \"I have something to tell you,\" he began, his voice cracking. 'Why are you keeping this from us?' asked Sarah, her voice laced with frustration. \"I lied to all of you about how your father died,\" he confessed, his eyes watering. \"He didn’t fall—he jumped, because of someone who was supposed to take care of him,\" he finished, his voice a whisper, the weight of his words hanging heavy in the room.",
+   "queries": [
+    "woman tearing up",
+    "elderly man in tears",
+    "family photo album",
+    "grandfather revealing a secret"
+   ],
+   "pauses": [],
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "chapter": "Confrontation",
+   "vqueries": [
+    "father angry and defensive",
+    "mother trying to hold him back"
+   ],
+   "text": "The room fell silent as tension crackled in the air. The father's eyes darted from face to face, settling on his stoic grandfather. \"What are you talking about?\" he roared, taking a step closer, his voice trembling with rage. \"'You don’t understand anything! You were never part of anything!'\" He shook his head, barely able to control his fury. His wife placed a reassuring hand on his arm, her voice calm yet urgent. \"No, listen to him,\" she said. \"Maybe if we knew the truth, we could forgive each other.",
+   "queries": [
+    "father angry and defensive",
+    "mother trying to hold him back",
+    "family argument in living room",
+    "father and mother fighting over the truth"
+   ],
+   "pauses": [],
+   "sfx": []
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Envelope's Secret",
+   "text": "She always carried an envelope with her, its contents hidden. Neighbors whispered about the mystery man who used to sit outside her house. One rainy evening, he appeared, his face pale and strained. Inside the envelope, she found a letter apologizing for his absence. 'I couldn't bear to watch you suffer alone,' he wrote, signing it, 'Your brother.'",
+   "id": "sh1",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Forgotten Footprints",
+   "text": "He jogged past her house daily, leaving footprints in the snow. Winter after winter, she wondered about him. One morning, he didn't appear. A package awaited, a letter inside. 'Sorry for hiding,' it read, a childhood picture enclosed.",
+   "id": "sh2",
+   "source_segs": [
+    "s03",
+    "s04"
+   ],
+   "picks": [],
+   "hits": []
+  },
+  {
+   "title": "Faded Envelope, Secret Unveiled",
+   "text": "She watched neighbors argue nightly over the loudspeaker. They would never know her secret. Every time they raised their voices, she felt a twinge of regret. One stormy night, he brought out a box, clearly full of family treasures. Inside lay an old, tattered envelope.",
+   "id": "sh3",
+   "source_segs": [
+    "s05"
+   ],
+   "picks": [],
+   "hits": []
+  }
+ ]
+}

@@ -1,14 +1,10 @@
 # Plán vydávání – Plot Twist Stories
 
-Další video vyjde: **pá 1. 1. 16:00** – The Forgotten Friend
-Připravených scénářů ve frontě: **2**
+Další video vyjde: **so 2. 1. 19:00** – The Hidden Truth
+Připravených scénářů ve frontě: **3**
 
 | Datum a čas (Praha) | Typ | Název | Odkaz |
 |---|---|---|---|
-| pá 25. 12. 13:00 | Short | A Secret Birthday Celebration | https://youtu.be/BI-d4yq8LKQ |
-| pá 25. 12. 16:00 | Short | Her Coffee Always Melted | https://youtu.be/CQur9Ako_ds |
-| pá 25. 12. 18:00 | Short | The Night Before | https://youtu.be/9nROPG2vC4U |
-| pá 25. 12. 19:00 | Video | The Promised Gift | https://youtu.be/LKCM8OAf78k |
 | so 26. 12. 14:00 | Short | The Forgotten Letter | https://youtu.be/6aRLj7XOlRE |
 | so 26. 12. 16:00 | Short | A Missing Piece | https://youtu.be/wGrMhe7a3rA |
 | so 26. 12. 17:00 | Video | He Left, But Did He Forget? | https://youtu.be/dcuIFNdU-zY |
@@ -41,3 +37,7 @@ Připravených scénářů ve frontě: **2**
 | so 2. 1. 16:00 | Short | A Gift in the Mail | https://youtu.be/BkLdAEDIEXM |
 | so 2. 1. 18:00 | Short | Childhood Secrets Unveiled | https://youtu.be/4FOvkH1Kay8 |
 | so 2. 1. 19:00 | Video | The Hidden Truth | https://youtu.be/t-sxYL_Ghsk |
+| ne 3. 1. 14:00 | Short | The Hidden Note | https://youtu.be/0qqVZE6CqQA |
+| ne 3. 1. 16:00 | Short | A Shared Secret in the Lab | https://youtu.be/V2r-hcNl0Qo |
+| ne 3. 1. 17:00 | Video | The Race to Mars | https://youtu.be/OLk-ae6a4Uw |
+| ne 3. 1. 19:00 | Short | Secrets in the Launch Room | https://youtu.be/025EqYXsSYA |
