@@ -1,0 +1,637 @@
+{
+ "id": "032-spacex-lunarlink-605-moon-satellites",
+ "status": "ready",
+ "news": true,
+ "why": "Tech/space story of Dec 28-30, 2026: SpaceX filed with the FCC for the 605-satellite Lunarlink network; widely covered (TNW, SatNews, New Atlas, SCMP, Arab News, Interesting Engineering); verified with 2+ sources.",
+ "title": "SpaceX Lunarlink Explained: 605 Satellites Around the Moon",
+ "title_options": [
+  "SpaceX Lunarlink Explained: 605 Satellites Around the Moon",
+  "SpaceX Wants a Starlink for the Moon: What Is Lunarlink?",
+  "Lunarlink: How 605 Satellites Would Connect the Moon"
+ ],
+ "topic": "SpaceX Lunarlink FCC application (filed Dec 28, 2026): 605 satellites, 288 in lunar orbit and 317 cislunar, for Moon communications",
+ "category": "space",
+ "publish": {
+  "description_hook": "On December 28, 2026, SpaceX filed with the FCC for Lunarlink, a 605-satellite network for the Moon and the space between Earth and the Moon. Here is how it would work, what is missing from the filing and who else is building Moon communications.",
+  "tags": [
+   "SpaceX Lunarlink",
+   "Lunarlink explained",
+   "SpaceX Moon network",
+   "FCC filing",
+   "Moon communications",
+   "Starship",
+   "space news"
+  ],
+  "playlist": "Science & Space"
+ },
+ "format": "how-it-works",
+ "style": "punch",
+ "grade": "space",
+ "outro_text": "A NETWORK FOR THE MOON",
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "605 MOON SATELLITES",
+  "highlight": "605",
+  "badge": "SPACEX",
+  "side": "left"
+ },
+ "next_videos": [
+  {
+   "thumb": "../029-gaia-dr4-2-8-billion-sources/thumbnail.png",
+   "title": "Gaia DR4 Explained: ESA's Free Map of 2.8 Billion Stars",
+   "video_id": "fnEiqYRfB-M"
+  },
+  {
+   "thumb": "../023-starship-flight-16-double-catch/thumbnail.png",
+   "title": "Starship Flight 16: SpaceX Caught the Ship and Booster",
+   "video_id": "zevX-t2D7Gc"
+  }
+ ],
+ "sources": [
+  "https://thenextweb.com/news/spacex-lunarlink-moon-satellite-network-605-fcc",
+  "https://satnews.com/2026/12/30/spacex-files-with-fcc-for-605-satellite-lunarlink-communications-network/",
+  "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
+  "https://scmp.com/news/world/united-states-canada/article/3379734/spacex-seeks-us-approval-lunarlink-satellite-network-around-moon",
+  "https://www.arabnews.com/world/spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon-3018234",
+  "https://interestingengineering.com/space/spacex-lunarlink-satellite-network-moon-fcc-approval"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "The filing",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "On December twenty-eighth, SpaceX asked U.S. regulators to approve six hundred and five satellites for the Moon. By the end you'll know how Lunarlink would work and what still has to happen. It's a request, not a done deal. The paperwork went to the Federal Communications Commission, the FCC, and it became public on December twenty-ninth, 2026. The applicant is Space Exploration Holdings, a SpaceX company, and the file number is SAT-LOA-20261228-00510.",
+   "queries": [
+    "moon surface",
+    "spacex starship rocket"
+   ],
+   "vqueries": [
+    "moon surface",
+    "rocket launch night"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Walk.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The split",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What exactly is in the plan? Six hundred and five satellites in two groups. Two hundred eighty-eight would circle the Moon itself, to serve the lunar surface. The other three hundred seventeen would fly in the space between Earth and the Moon, to serve spacecraft on their way. Why two groups? Because the Moon has two different problems: talking to things sitting on it, and keeping contact with ships crossing the gap. One network is meant to handle both.",
+   "queries": [
+    "moon orbit satellite",
+    "earth and moon space"
+   ],
+   "vqueries": [
+    "satellite orbiting planet",
+    "earth and moon"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s03",
+   "chapter": "The coverage math",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Does the number sound less crazy with some math? The Moon's surface is about thirty-eight million square kilometers. Divide that by the two hundred eighty-eight lunar-orbit satellites, and each one covers on average about one hundred thirty thousand square kilometers. That's a bit smaller than the state of Illinois. It's only a rough average, since real coverage overlaps and isn't even. But it shows why a handful of satellites can't watch every crater, and why a steady link near the poles, where future missions are aimed, takes real numbers.",
+   "queries": [
+    "moon surface craters",
+    "map of the moon"
+   ],
+   "vqueries": [
+    "moon craters",
+    "moon rotating"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s04",
+   "chapter": "The problem",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does the Moon need a network at all? Start with distance. The Moon is about three hundred eighty-four thousand kilometers away. A radio signal moves at the speed of light, so it needs about one point three seconds to get there, and the same to come back. That's my arithmetic, a round trip of roughly two and a half seconds. But the bigger problem is geometry. The Moon always shows us the same face. Anything on the far side has no direct line to Earth, and anything deep inside a crater may not either.",
+   "queries": [
+    "moon far side",
+    "radio antenna dish"
+   ],
+   "vqueries": [
+    "moon surface",
+    "radio telescope dish"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s05",
+   "chapter": "The precedent",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Has anyone solved this before? Yes, with a single relay. In 2018, China launched a satellite called Queqiao to hover beyond the Moon. On January third, 2019, the Chang'e-4 lander used it to make the first soft landing on the far side. One satellite was enough for that one mission. But what about a base, several rovers, astronauts and ships all talking at once? That's the job SpaceX says Lunarlink is built for, and it's why the number is so large.",
+   "queries": [
+    "chinese lunar probe",
+    "moon far side landing"
+   ],
+   "vqueries": [
+    "moon surface",
+    "spacecraft in space"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s06",
+   "chapter": "How it works",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So how would it work? Think of a relay race. A rover or astronaut on the surface talks to a satellite overhead. That satellite passes the message along, from one to the next, until it reaches the Earth side. Most of the long-distance hops would use optical laser links into SpaceX's existing Starlink network. Here's a detail that matters: the FCC doesn't regulate optical links, so the filing only covers the radio part. Radio talks to the Moon's surface, and lasers carry the bulk of the data home.",
+   "queries": [
+    "satellite constellation",
+    "laser communication satellite"
+   ],
+   "vqueries": [
+    "satellite constellation",
+    "satellite orbiting earth"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s07",
+   "chapter": "The delay",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Will a video call from the Moon feel like one from home? Not quite. No network can beat the speed of light. The trip between Earth and the Moon costs about one point three seconds each way, so a reply always arrives after a pause of roughly two and a half seconds. Lunarlink can't remove that. What it can do is keep the link on, with no long blackouts and no dead zones. Reliable and slow beats fast and missing, and for a crew that is the point.",
+   "queries": [
+    "video call screen",
+    "clock ticking"
+   ],
+   "vqueries": [
+    "video call laptop",
+    "clock ticking"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s08",
+   "chapter": "Quick note",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like space explained clearly, subscribe. There's a new story every day.",
+   "queries": [
+    "milky way timelapse"
+   ],
+   "vqueries": [
+    "milky way timelapse"
+   ],
+   "subscribe": true,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s09",
+   "chapter": "The hardware",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What would these satellites be like? Reports on the filing say each weighs about two thousand five hundred kilograms and is designed to last up to five years. Starship is named as the launcher. Multiply it out, and six hundred and five satellites come to about fifteen hundred metric tons. That's my calculation, and it's roughly the weight of a thousand family cars, all sent to the Moon. Is that feasible? Only a rocket as big as Starship makes the idea even thinkable.",
+   "queries": [
+    "satellite assembly clean room",
+    "rocket launch"
+   ],
+   "vqueries": [
+    "satellite factory",
+    "rocket launch"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s10",
+   "chapter": "The paperwork",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why does a company need permission for this? Because radio waves are regulated, even around the Moon. Current FCC rules were written mostly for satellites circling Earth, so SpaceX asked for several waivers. One reported request is relief from the standard surety bond requirement, a kind of financial guarantee. Are waivers unusual? Not for a brand-new kind of system. They're how regulators handle something the rulebook never imagined. Still, each one is a question the FCC has to answer.",
+   "queries": [
+    "government building",
+    "legal documents desk"
+   ],
+   "vqueries": [
+    "government building",
+    "paperwork desk"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s11",
+   "chapter": "What's missing",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What doesn't the filing say? Quite a lot. It gives no cost, no financing and no launch dates. Each satellite's lifetime is five years, but nobody says when the first one would fly. One report adds that SpaceX needs key Starship milestones first, including a demonstration of refueling in orbit planned for 2027. Other coverage didn't mention that, so treat it with care. The honest summary: a detailed design on paper, a pending application, and no schedule.",
+   "queries": [
+    "question mark sign",
+    "blueprint plans"
+   ],
+   "vqueries": [
+    "blueprint plans",
+    "rocket engineers"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s12",
+   "chapter": "Not alone",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Is SpaceX the only one building Moon communications? No. In 2024, NASA picked Intuitive Machines as its first commercial lunar relay provider. The first of five planned satellites, called Altus-1, is due in lunar orbit in early 2027. China has had Queqiao-2 in lunar orbit since 2024 and has outlined plans for a larger constellation. Lunarlink is a proposal, not an adopted NASA system, and nothing in the reporting says NASA has approved it. Several groups are racing to build the Moon's phone network.",
+   "queries": [
+    "nasa moon mission",
+    "moon base concept"
+   ],
+   "vqueries": [
+    "moon surface",
+    "astronaut moon"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "Why so many?",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Does the Moon really need six hundred and five? The filing doesn't give a simple answer. SpaceX describes the network as linking crews, rovers and ships, plus positioning and timing signals and near-real-time surface images. My reading is that coverage is the reason. A satellite orbiting the Moon sees only a patch of it at a time, so continuous service everywhere takes many satellites. Whether this many are needed is an open question, and engineers will argue about it as the review goes on.",
+   "queries": [
+    "satellite orbit animation",
+    "moon globe"
+   ],
+   "vqueries": [
+    "satellite orbit animation",
+    "moon rotating"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s14",
+   "chapter": "A Moon GPS",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's the part that might matter most: navigation. On Earth, your phone knows where it is thanks to GPS. The Moon has nothing like it. A crew crossing a crater field at the south pole needs to know where they are, and where help is. Timing signals do the same job as GPS clocks. There's a catch, though. Orbits around the Moon are lumpy, because its gravity isn't even, so satellites need regular fuel-burning corrections. Five-year lifetimes also mean constant replacement.",
+   "queries": [
+    "gps navigation map",
+    "astronaut walking moon"
+   ],
+   "vqueries": [
+    "moon surface",
+    "gps map navigation"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s15",
+   "chapter": "The replacement treadmill",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Here's a sobering number. If all six hundred and five satellites each lasted exactly five years, keeping the network complete would take about one hundred twenty-one replacements a year. That's one launch's worth of satellites every three days or so, on average. Those are my own numbers, not SpaceX's, and real satellites fail or outlive their plans. But it shows the scale. This isn't building one lighthouse. It's running a permanent shipping line to another world.",
+   "queries": [
+    "rocket launch night",
+    "factory robots assembly"
+   ],
+   "vqueries": [
+    "rocket launch night",
+    "factory assembly line"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s16",
+   "chapter": "Your stake",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "What does this mean for you? You won't get a Lunarlink signal on your phone. But it could shape who runs the infrastructure on the Moon, and under whose rules. If one company runs the main highway, other countries and companies may need its services, or build their own. Headlines have called it a Starlink for the Moon, and the comparison is fair in spirit. Whether that's good news depends on price, openness and how well it works, and none of those are known yet.",
+   "queries": [
+    "person phone earth",
+    "telescope night sky"
+   ],
+   "vqueries": [
+    "person using phone",
+    "telescope night sky"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": []
+  },
+  {
+   "id": "s17",
+   "chapter": "What's next",
+   "label": "",
+   "sub": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So what should you watch? First, the FCC's decision, which has no announced date. Second, the launch of Altus-1 in early 2027, which will show how fast commercial lunar relays are moving. Third, Starship's progress, because the whole plan rests on it. Here's the short answer to the title: six hundred and five satellites, two hundred eighty-eight at the Moon and three hundred seventeen between, is a plan to give the Moon its first real network. If you want to go further, watch the next video.",
+   "queries": [
+    "calendar",
+    "rocket launch pad"
+   ],
+   "vqueries": [
+    "calendar pages turning",
+    "rocket launch pad"
+   ],
+   "subscribe": false,
+   "bad": [],
+   "bad_v": [],
+   "music": "Dark_Fog.mp3"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "SpaceX Wants 605 Satellites Around the Moon",
+   "text": "Six hundred and five satellites, all for the Moon. On December twenty-eighth, SpaceX filed with the FCC for a network called Lunarlink. Two hundred eighty-eight would orbit the Moon, and three hundred seventeen would fly between Earth and the Moon. There's no price and no launch date yet. Six hundred and five satellites, all for the Moon.",
+   "source_segs": [
+    "s01",
+    "s02"
+   ],
+   "music": "Dark_Walk.mp3",
+   "desc_line": "SpaceX Lunarlink FCC filing, Dec 28, 2026.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#spacex",
+    "#moon"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Moon's Far Side Can't See Earth. Here's the Fix",
+   "text": "Half the Moon can never see Earth. The same face always points our way, so the far side has no direct radio line home. In 2019, China's Chang'e-4 landed there only because a relay satellite hovered beyond the Moon. SpaceX now wants six hundred and five of those relays. Half the Moon can never see Earth.",
+   "source_segs": [
+    "s04",
+    "s05"
+   ],
+   "music": "Lightless_Dawn.mp3",
+   "desc_line": "Far side needs relays; Chang'e-4 landed on Jan 3, 2019.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#moon",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "This Moon Network Would Weigh 1,500 Tons",
+   "text": "Six hundred and five satellites at about two and a half tons each add up to roughly fifteen hundred tons. That's about a thousand family cars, headed for the Moon. With five-year lifetimes, keeping the network complete would mean about one replacement every three days. Those are rough numbers, but the scale is real. Fifteen hundred tons, headed for the Moon.",
+   "source_segs": [
+    "s09",
+    "s15"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Rough math from the filing's reported satellite mass.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#spacex",
+    "#tech"
+   ]
+  }
+ ],
+ "loc": {
+  "cs": {
+   "title": "SpaceX Lunarlink vysvětleno: 605 satelitů kolem Měsíce",
+   "hook": "SpaceX 28. prosince 2026 požádal o schválení sítě Lunarlink s 605 satelity pro Měsíc. Jak by fungovala a co v žádosti chybí.",
+   "shorts": {
+    "sh1": "SpaceX chce kolem Měsíce 605 satelitů",
+    "sh2": "Odvrácená strana Měsíce Zemi nevidí. Tady je řešení",
+    "sh3": "Tahle měsíční síť by vážila 1 500 tun"
+   }
+  },
+  "sk": {
+   "title": "SpaceX Lunarlink vysvetlený: 605 satelitov okolo Mesiaca",
+   "hook": "SpaceX 28. decembra 2026 požiadal o schválenie siete Lunarlink s 605 satelitmi pre Mesiac. Ako by fungovala a čo v žiadosti chýba.",
+   "shorts": {
+    "sh1": "SpaceX chce okolo Mesiaca 605 satelitov",
+    "sh2": "Odvrátená strana Mesiaca Zem nevidí. Tu je riešenie",
+    "sh3": "Táto mesačná sieť by vážila 1 500 ton"
+   }
+  },
+  "pl": {
+   "title": "SpaceX Lunarlink wyjaśniony: 605 satelitów wokół Księżyca",
+   "hook": "28 grudnia 2026 SpaceX złożył wniosek o sieć Lunarlink z 605 satelitami dla Księżyca. Jak miałaby działać i czego brakuje we wniosku.",
+   "shorts": {
+    "sh1": "SpaceX chce 605 satelitów wokół Księżyca",
+    "sh2": "Niewidoczna strona Księżyca nie widzi Ziemi. Oto rozwiązanie",
+    "sh3": "Ta księżycowa sieć ważyłaby 1500 ton"
+   }
+  },
+  "de": {
+   "title": "SpaceX Lunarlink erklärt: 605 Satelliten rund um den Mond",
+   "hook": "Am 28. Dezember 2026 beantragte SpaceX das Lunarlink-Netz mit 605 Satelliten für den Mond. Wie es funktionieren würde und was im Antrag fehlt.",
+   "shorts": {
+    "sh1": "SpaceX will 605 Satelliten um den Mond",
+    "sh2": "Die Mondrückseite sieht die Erde nie. Die Lösung",
+    "sh3": "Dieses Mond-Netz würde 1.500 Tonnen wiegen"
+   }
+  },
+  "fr": {
+   "title": "SpaceX Lunarlink expliqué : 605 satellites autour de la Lune",
+   "hook": "Le 28 décembre 2026, SpaceX a demandé l'autorisation du réseau Lunarlink, 605 satellites pour la Lune. Son fonctionnement et ce qui manque au dossier.",
+   "shorts": {
+    "sh1": "SpaceX veut 605 satellites autour de la Lune",
+    "sh2": "La face cachée de la Lune ne voit pas la Terre. La solution",
+    "sh3": "Ce réseau lunaire pèserait 1 500 tonnes"
+   }
+  },
+  "es": {
+   "title": "SpaceX Lunarlink explicado: 605 satélites alrededor de la Luna",
+   "hook": "El 28 de diciembre de 2026, SpaceX pidió aprobar Lunarlink, una red de 605 satélites para la Luna. Cómo funcionaría y qué falta en la solicitud.",
+   "shorts": {
+    "sh1": "SpaceX quiere 605 satélites alrededor de la Luna",
+    "sh2": "La cara oculta de la Luna no ve la Tierra. La solución",
+    "sh3": "Esta red lunar pesaría 1.500 toneladas"
+   }
+  },
+  "pt": {
+   "title": "SpaceX Lunarlink explicado: 605 satélites ao redor da Lua",
+   "hook": "Em 28 de dezembro de 2026, a SpaceX pediu aprovação para o Lunarlink, rede de 605 satélites para a Lua. Como funcionaria e o que falta no pedido.",
+   "shorts": {
+    "sh1": "SpaceX quer 605 satélites ao redor da Lua",
+    "sh2": "O lado oculto da Lua não vê a Terra. A solução",
+    "sh3": "Esta rede lunar pesaria 1.500 toneladas"
+   }
+  },
+  "it": {
+   "title": "SpaceX Lunarlink spiegato: 605 satelliti intorno alla Luna",
+   "hook": "Il 28 dicembre 2026 SpaceX ha chiesto l'approvazione di Lunarlink, una rete di 605 satelliti per la Luna. Come funzionerebbe e cosa manca nella richiesta.",
+   "shorts": {
+    "sh1": "SpaceX vuole 605 satelliti intorno alla Luna",
+    "sh2": "Il lato nascosto della Luna non vede la Terra. La soluzione",
+    "sh3": "Questa rete lunare peserebbe 1.500 tonnellate"
+   }
+  },
+  "nl": {
+   "title": "SpaceX Lunarlink uitgelegd: 605 satellieten rond de maan",
+   "hook": "Op 28 december 2026 vroeg SpaceX goedkeuring voor Lunarlink, een netwerk van 605 satellieten voor de maan. Hoe het zou werken en wat ontbreekt in de aanvraag.",
+   "shorts": {
+    "sh1": "SpaceX wil 605 satellieten rond de maan",
+    "sh2": "De achterkant van de maan ziet de aarde niet. De oplossing",
+    "sh3": "Dit maannetwerk zou 1.500 ton wegen"
+   }
+  },
+  "sv": {
+   "title": "SpaceX Lunarlink förklarat: 605 satelliter runt månen",
+   "hook": "Den 28 december 2026 ansökte SpaceX om Lunarlink, ett nät med 605 satelliter för månen. Hur det skulle fungera och vad som saknas i ansökan.",
+   "shorts": {
+    "sh1": "SpaceX vill ha 605 satelliter runt månen",
+    "sh2": "Månens baksida ser aldrig jorden. Här är lösningen",
+    "sh3": "Det här månnätet skulle väga 1 500 ton"
+   }
+  },
+  "tr": {
+   "title": "SpaceX Lunarlink açıklandı: Ay çevresinde 605 uydu",
+   "hook": "SpaceX 28 Aralık 2026'da Ay için 605 uydulu Lunarlink ağının onayını istedi. Nasıl çalışır ve başvuruda neler eksik.",
+   "shorts": {
+    "sh1": "SpaceX Ay'ın çevresine 605 uydu istiyor",
+    "sh2": "Ay'ın karanlık yüzü Dünya'yı göremez. İşte çözüm",
+    "sh3": "Bu Ay ağı 1.500 ton ağırlığında olurdu"
+   }
+  },
+  "ru": {
+   "title": "SpaceX Lunarlink простыми словами: 605 спутников вокруг Луны",
+   "hook": "28 декабря 2026 года SpaceX запросила одобрение сети Lunarlink из 605 спутников для Луны. Как она будет работать и чего не хватает в заявке.",
+   "shorts": {
+    "sh1": "SpaceX хочет 605 спутников вокруг Луны",
+    "sh2": "Обратная сторона Луны не видит Землю. Вот решение",
+    "sh3": "Эта лунная сеть весила бы 1500 тонн"
+   }
+  },
+  "uk": {
+   "title": "SpaceX Lunarlink простими словами: 605 супутників навколо Місяця",
+   "hook": "28 грудня 2026 року SpaceX попросила схвалити мережу Lunarlink із 605 супутників для Місяця. Як вона працюватиме і чого бракує в заявці.",
+   "shorts": {
+    "sh1": "SpaceX хоче 605 супутників навколо Місяця",
+    "sh2": "Зворотний бік Місяця не бачить Землю. Ось рішення",
+    "sh3": "Ця місячна мережа важила б 1500 тонн"
+   }
+  },
+  "ar": {
+   "title": "لونارلينك من سبيس إكس: 605 أقمار صناعية حول القمر",
+   "hook": "في 28 ديسمبر 2026 طلبت سبيس إكس الموافقة على شبكة لونارلينك من 605 أقمار للقمر. كيف ستعمل وما الذي ينقص الطلب.",
+   "shorts": {
+    "sh1": "سبيس إكس تريد 605 أقمار صناعية حول القمر",
+    "sh2": "الجانب البعيد من القمر لا يرى الأرض. هذا هو الحل",
+    "sh3": "هذه الشبكة القمرية ستزن 1500 طن"
+   }
+  },
+  "hi": {
+   "title": "SpaceX Lunarlink समझाया: चाँद के चारों ओर 605 सैटेलाइट",
+   "hook": "28 दिसंबर 2026 को SpaceX ने चाँद के लिए 605 सैटेलाइट वाले Lunarlink नेटवर्क की मंज़ूरी माँगी। यह कैसे काम करेगा और आवेदन में क्या कमी है।",
+   "shorts": {
+    "sh1": "SpaceX चाँद के चारों ओर 605 सैटेलाइट चाहता है",
+    "sh2": "चाँद का दूर वाला हिस्सा धरती को नहीं देख पाता। यह है हल",
+    "sh3": "इस चंद्र नेटवर्क का वज़न 1,500 टन होगा"
+   }
+  },
+  "id": {
+   "title": "SpaceX Lunarlink dijelaskan: 605 satelit di sekitar Bulan",
+   "hook": "Pada 28 Desember 2026 SpaceX mengajukan izin jaringan Lunarlink berisi 605 satelit untuk Bulan. Cara kerjanya dan apa yang belum ada di pengajuan.",
+   "shorts": {
+    "sh1": "SpaceX mau 605 satelit di sekitar Bulan",
+    "sh2": "Sisi jauh Bulan tak bisa melihat Bumi. Ini solusinya",
+    "sh3": "Jaringan Bulan ini akan seberat 1.500 ton"
+   }
+  },
+  "ja": {
+   "title": "SpaceXのLunarlinkを解説：月の周りに605基の衛星",
+   "hook": "2026年12月28日にSpaceXは月向けの605基の衛星網Lunarlinkの承認を申請しました。仕組みと申請に足りないもの。",
+   "shorts": {
+    "sh1": "SpaceXは月の周りに605基の衛星を望む",
+    "sh2": "月の裏側は地球が見えない。その解決策",
+    "sh3": "この月ネットワークの重さは1,500トン"
+   }
+  },
+  "ko": {
+   "title": "SpaceX 루나링크 설명: 달 주변 위성 605기",
+   "hook": "2026년 12월 28일 SpaceX가 달을 위한 위성 605기 규모의 루나링크 승인을 신청했습니다. 작동 방식과 신청서에 빠진 것.",
+   "shorts": {
+    "sh1": "SpaceX가 달 주변에 위성 605기를 원한다",
+    "sh2": "달의 뒷면은 지구를 볼 수 없다. 그 해결책",
+    "sh3": "이 달 통신망의 무게는 1,500톤"
+   }
+  },
+  "vi": {
+   "title": "SpaceX Lunarlink giải thích: 605 vệ tinh quanh Mặt Trăng",
+   "hook": "Ngày 28/12/2026, SpaceX xin phê duyệt Lunarlink, mạng 605 vệ tinh cho Mặt Trăng. Cách hoạt động và những gì còn thiếu trong hồ sơ.",
+   "shorts": {
+    "sh1": "SpaceX muốn 605 vệ tinh quanh Mặt Trăng",
+    "sh2": "Mặt khuất của Mặt Trăng không thấy Trái Đất. Đây là giải pháp",
+    "sh3": "Mạng lưới Mặt Trăng này nặng 1.500 tấn"
+   }
+  },
+  "th": {
+   "title": "อธิบาย SpaceX Lunarlink: ดาวเทียม 605 ดวงรอบดวงจันทร์",
+   "hook": "วันที่ 28 ธันวาคม 2026 SpaceX ขออนุมัติเครือข่าย Lunarlink ดาวเทียม 605 ดวงสำหรับดวงจันทร์ ทำงานอย่างไรและในคำขอขาดอะไร",
+   "shorts": {
+    "sh1": "SpaceX ต้องการดาวเทียม 605 ดวงรอบดวงจันทร์",
+    "sh2": "ด้านไกลของดวงจันทร์มองไม่เห็นโลก นี่คือทางแก้",
+    "sh3": "เครือข่ายบนดวงจันทร์นี้จะหนัก 1,500 ตัน"
+   }
+  }
+ }
+}
