@@ -1,0 +1,620 @@
+{
+ "id": "040-earth-closest-sun-winter",
+ "status": "ready",
+ "news": true,
+ "why": "Topical: Quadrantids peak Jan 3-4 2027 and Earth's perihelion is this week; evergreen search question with a myth-vs-fact angle (space is a proven Quriosa subject); clean style after violet/punch.",
+ "title": "Why Is Earth Closest to the Sun in Winter?",
+ "title_options": [
+  "Why Is Earth Closest to the Sun in Winter?",
+  "Earth Is Closest to the Sun Right Now. Why Is It Freezing?",
+  "The Seasons Myth Almost Everyone Believes"
+ ],
+ "topic": "Earth perihelion in January vs axial tilt as the cause of seasons; Quadrantid meteor shower 2027, parent 2003 EH1, Quadrans Muralis",
+ "category": "space",
+ "loc": {
+  "cs": {
+   "title": "Proč je Země v zimě nejblíž Slunci?",
+   "hook": "Země je na začátku ledna nejblíž Slunci, a přesto na severní polokouli mrzne. Co doopravdy způsobuje roční období a proč ve stejnou noc přilétá meteorický roj?",
+   "shorts": {
+    "sh1": "Země je nejblíž Slunci uprostřed zimy",
+    "sh2": "Tyto meteory narážejí rychlostí 40 km/s",
+    "sh3": "Meteorický roj pojmenovaný po ničem"
+   }
+  },
+  "sk": {
+   "title": "Prečo je Zem v zime najbližšie k Slnku?",
+   "hook": "Zem je začiatkom januára najbližšie k Slnku, a predsa je na severnej pologuli mráz. Čo naozaj spôsobuje ročné obdobia a prečo v tú istú noc prilieta meteorický roj?",
+   "shorts": {
+    "sh1": "Zem je najbližšie k Slnku uprostred zimy",
+    "sh2": "Tieto meteory narážajú rýchlosťou 40 km/s",
+    "sh3": "Meteorický roj pomenovaný po ničom"
+   }
+  },
+  "pl": {
+   "title": "Dlaczego Ziemia jest najbliżej Słońca zimą?",
+   "hook": "Na początku stycznia Ziemia jest najbliżej Słońca, a mimo to na półkuli północnej mrozi. Co naprawdę powoduje pory roku i czemu w tę samą noc pojawia się rój meteorów?",
+   "shorts": {
+    "sh1": "Ziemia jest najbliżej Słońca w środku zimy",
+    "sh2": "Te meteory uderzają z prędkością 40 km/s",
+    "sh3": "Rój meteorów nazwany od niczego"
+   }
+  },
+  "de": {
+   "title": "Warum ist die Erde im Winter der Sonne am nächsten?",
+   "hook": "Anfang Januar steht die Erde der Sonne am nächsten, und trotzdem friert es im Norden. Was die Jahreszeiten wirklich verursacht und warum in derselben Nacht ein Meteorstrom kommt.",
+   "shorts": {
+    "sh1": "Mitten im Winter ist die Erde der Sonne am nächsten",
+    "sh2": "Diese Meteore schlagen mit 40 km pro Sekunde ein",
+    "sh3": "Ein Meteorstrom, benannt nach etwas, das es nicht gibt"
+   }
+  },
+  "fr": {
+   "title": "Pourquoi la Terre est-elle au plus près du Soleil en hiver ?",
+   "hook": "Début janvier, la Terre est au plus près du Soleil, et pourtant il gèle dans l'hémisphère nord. Qu'est-ce qui cause vraiment les saisons, et pourquoi une pluie d'étoiles filantes arrive la même nuit ?",
+   "shorts": {
+    "sh1": "La Terre est au plus près du Soleil en plein hiver",
+    "sh2": "Ces météores frappent à 40 km par seconde",
+    "sh3": "Une pluie d'étoiles filantes nommée d'après rien"
+   }
+  },
+  "es": {
+   "title": "¿Por qué la Tierra está más cerca del Sol en invierno?",
+   "hook": "A principios de enero la Tierra está lo más cerca del Sol, y aun así hiela en el hemisferio norte. Qué causa de verdad las estaciones y por qué esa misma noche llega una lluvia de meteoros.",
+   "shorts": {
+    "sh1": "La Tierra está más cerca del Sol en pleno invierno",
+    "sh2": "Estos meteoros chocan a 40 km por segundo",
+    "sh3": "Una lluvia de meteoros con nombre de la nada"
+   }
+  },
+  "pt": {
+   "title": "Por que a Terra está mais perto do Sol no inverno?",
+   "hook": "No início de janeiro a Terra está o mais perto do Sol, e mesmo assim o hemisfério norte congela. O que realmente causa as estações e por que uma chuva de meteoros chega na mesma noite.",
+   "shorts": {
+    "sh1": "A Terra está mais perto do Sol em pleno inverno",
+    "sh2": "Esses meteoros batem a 40 km por segundo",
+    "sh3": "Uma chuva de meteoros com nome de nada"
+   }
+  },
+  "it": {
+   "title": "Perché la Terra è più vicina al Sole in inverno?",
+   "hook": "A inizio gennaio la Terra è più vicina al Sole, eppure nell'emisfero nord si gela. Cosa causa davvero le stagioni e perché la stessa notte arriva uno sciame meteorico.",
+   "shorts": {
+    "sh1": "La Terra è più vicina al Sole in pieno inverno",
+    "sh2": "Questi meteoriti colpiscono a 40 km al secondo",
+    "sh3": "Uno sciame meteorico che prende il nome dal nulla"
+   }
+  },
+  "nl": {
+   "title": "Waarom staat de aarde in de winter het dichtst bij de zon?",
+   "hook": "Begin januari staat de aarde het dichtst bij de zon, en toch vriest het op het noordelijk halfrond. Wat veroorzaakt echt de seizoenen, en waarom komt er dezelfde nacht een meteorenzwerm?",
+   "shorts": {
+    "sh1": "De aarde staat midden in de winter het dichtst bij de zon",
+    "sh2": "Deze meteoren slaan in met 40 km per seconde",
+    "sh3": "Een meteorenzwerm vernoemd naar niets"
+   }
+  },
+  "sv": {
+   "title": "Varför är jorden närmast solen på vintern?",
+   "hook": "I början av januari är jorden närmast solen, och ändå är det iskallt på norra halvklotet. Vad orsakar egentligen årstiderna, och varför kommer ett meteorregn samma natt?",
+   "shorts": {
+    "sh1": "Jorden är närmast solen mitt i vintern",
+    "sh2": "De här meteorerna slår in i 40 km per sekund",
+    "sh3": "Ett meteorregn uppkallat efter ingenting"
+   }
+  },
+  "tr": {
+   "title": "Dünya kışın neden Güneş'e en yakın?",
+   "hook": "Ocak başında Dünya Güneş'e en yakın noktada, ama kuzey yarımkürede hava buz gibi. Mevsimleri gerçekten ne yaratıyor ve aynı gece neden bir meteor yağmuru geliyor?",
+   "shorts": {
+    "sh1": "Dünya kışın ortasında Güneş'e en yakın",
+    "sh2": "Bu meteorlar saniyede 40 km hızla çarpıyor",
+    "sh3": "Hiçbir şeyden adını alan meteor yağmuru"
+   }
+  },
+  "ru": {
+   "title": "Почему зимой Земля ближе всего к Солнцу?",
+   "hook": "В начале января Земля ближе всего к Солнцу, а в северном полушарии мороз. Что на самом деле вызывает времена года и почему в ту же ночь приходит метеорный поток?",
+   "shorts": {
+    "sh1": "Земля ближе всего к Солнцу посреди зимы",
+    "sh2": "Эти метеоры врезаются со скоростью 40 км/с",
+    "sh3": "Метеорный поток, названный в честь ничего"
+   }
+  },
+  "uk": {
+   "title": "Чому взимку Земля найближче до Сонця?",
+   "hook": "На початку січня Земля найближче до Сонця, а в північній півкулі мороз. Що насправді спричиняє пори року і чому тієї ж ночі приходить метеорний потік?",
+   "shorts": {
+    "sh1": "Земля найближче до Сонця посеред зими",
+    "sh2": "Ці метеори вдаряються зі швидкістю 40 км/с",
+    "sh3": "Метеорний потік, названий на честь нічого"
+   }
+  },
+  "ar": {
+   "title": "لماذا تكون الأرض أقرب إلى الشمس في الشتاء؟",
+   "hook": "في مطلع يناير تكون الأرض أقرب ما يكون إلى الشمس، ومع ذلك يتجمد نصف الكرة الشمالي. ما السبب الحقيقي للفصول، ولماذا تصل زخة شهب في الليلة نفسها؟",
+   "shorts": {
+    "sh1": "الأرض أقرب إلى الشمس في قلب الشتاء",
+    "sh2": "هذه الشهب تصطدم بسرعة 40 كيلومترًا في الثانية",
+    "sh3": "زخة شهب سُميت على اسم لا شيء"
+   }
+  },
+  "hi": {
+   "title": "सर्दियों में पृथ्वी सूरज के सबसे करीब क्यों होती है?",
+   "hook": "जनवरी की शुरुआत में पृथ्वी सूरज के सबसे करीब होती है, फिर भी उत्तरी गोलार्ध में कड़ाके की ठंड पड़ती है। मौसम असल में क्यों बदलते हैं, और उसी रात उल्कापात क्यों आता है?",
+   "shorts": {
+    "sh1": "सर्दी के बीच पृथ्वी सूरज के सबसे करीब होती है",
+    "sh2": "ये उल्काएँ 40 किमी प्रति सेकंड की रफ्तार से टकराती हैं",
+    "sh3": "एक उल्कापात जिसका नाम किसी चीज़ पर नहीं है"
+   }
+  },
+  "id": {
+   "title": "Mengapa Bumi paling dekat dengan Matahari saat musim dingin?",
+   "hook": "Awal Januari Bumi paling dekat dengan Matahari, tetapi belahan Bumi utara membeku. Apa penyebab musim yang sebenarnya, dan mengapa hujan meteor datang di malam yang sama?",
+   "shorts": {
+    "sh1": "Bumi paling dekat dengan Matahari di tengah musim dingin",
+    "sh2": "Meteor ini menghantam dengan 40 km per detik",
+    "sh3": "Hujan meteor yang dinamai dari sesuatu yang tak ada"
+   }
+  },
+  "ja": {
+   "title": "なぜ冬に地球は太陽に一番近いのか?",
+   "hook": "1月初め、地球は太陽に最も近づきますが、北半球は凍える寒さです。季節を本当に生む原因と、同じ夜に流星群が来る理由を解説します。",
+   "shorts": {
+    "sh1": "冬のまっただ中に地球は太陽に最接近する",
+    "sh2": "この流星は秒速40kmで大気に突入する",
+    "sh3": "存在しないものにちなんだ名前の流星群"
+   }
+  },
+  "ko": {
+   "title": "왜 겨울에 지구가 태양과 가장 가까울까?",
+   "hook": "1월 초 지구는 태양에 가장 가깝지만 북반구는 꽁꽁 얼어붙습니다. 계절을 만드는 진짜 원인과 같은 날 밤 유성우가 찾아오는 이유를 알아봅니다.",
+   "shorts": {
+    "sh1": "한겨울에 지구는 태양과 가장 가깝다",
+    "sh2": "이 유성은 초속 40km로 충돌한다",
+    "sh3": "존재하지 않는 것에서 이름을 딴 유성우"
+   }
+  },
+  "vi": {
+   "title": "Tại sao Trái Đất gần Mặt Trời nhất vào mùa đông?",
+   "hook": "Đầu tháng Giêng Trái Đất gần Mặt Trời nhất, vậy mà Bắc bán cầu vẫn lạnh cóng. Điều gì thực sự tạo ra các mùa, và vì sao cùng đêm đó có mưa sao băng?",
+   "shorts": {
+    "sh1": "Trái Đất gần Mặt Trời nhất giữa mùa đông",
+    "sh2": "Những sao băng này lao vào với 40 km mỗi giây",
+    "sh3": "Một trận mưa sao băng mang tên của hư không"
+   }
+  },
+  "th": {
+   "title": "ทำไมโลกถึงอยู่ใกล้ดวงอาทิตย์ที่สุดในฤดูหนาว?",
+   "hook": "ต้นเดือนมกราคมโลกอยู่ใกล้ดวงอาทิตย์ที่สุด แต่ซีกโลกเหนือกลับหนาวเหน็บ อะไรทำให้เกิดฤดูกาลจริง ๆ และทำไมฝนดาวตกมาในคืนเดียวกัน",
+   "shorts": {
+    "sh1": "โลกใกล้ดวงอาทิตย์ที่สุดกลางฤดูหนาว",
+    "sh2": "ดาวตกเหล่านี้พุ่งชนด้วย 40 กม. ต่อวินาที",
+    "sh3": "ฝนดาวตกที่ตั้งชื่อตามสิ่งที่ไม่มีอยู่"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Earth is closest to the Sun in early January, yet the Northern Hemisphere is freezing. Here is what really causes the seasons, and why a meteor shower arrives the same week.",
+  "tags": [
+   "why is earth closest to the sun in winter",
+   "earth perihelion",
+   "what causes seasons",
+   "axial tilt",
+   "quadrantid meteor shower",
+   "quadrantids 2027",
+   "meteor shower tonight",
+   "space facts"
+  ],
+  "playlist": "Space & Universe",
+  "affiliate": [
+   {
+    "label": "Beginner telescope",
+    "q": "beginner telescope"
+   },
+   {
+    "label": "Star chart",
+    "q": "planisphere star chart"
+   }
+  ]
+ },
+ "format": "myth-vs-fact",
+ "style": "clean",
+ "grade": "space",
+ "outro_text": "THE TILT BEATS THE DISTANCE",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "CLOSEST IN WINTER?",
+  "highlight": "WINTER",
+  "badge": "3M MILES",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Apsis",
+  "https://en.wikipedia.org/wiki/Season",
+  "https://science.nasa.gov/earth/facts/",
+  "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/",
+  "https://en.wikipedia.org/wiki/Quadrantids"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "This week, Earth is closer to the Sun than at any other time all year. So why is it freezing in New York and London? Stay with me, and you will learn what really causes winter, and why a meteor shower arrives on the very same night.",
+   "queries": [
+    "Earth from space NASA",
+    "winter snow city",
+    "Sun NASA"
+   ],
+   "vqueries": [
+    "winter snow city",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The Numbers",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Early in January, Earth sits about ninety-one point four million miles from the Sun. That is one hundred forty-seven million kilometers. In early July, it is about ninety-four point five million miles away, or about one hundred fifty-two million kilometers. So our closest point and our farthest point differ by roughly three million miles. Here is the puzzle. If distance made the seasons, the Northern Hemisphere would be enjoying its hottest weather right now. Is it? Ask anyone shoveling snow in Chicago. They will tell you it is not. Something else is in charge of the seasons, and distance is only a small player. Let's find out exactly who the real boss is.",
+   "queries": [
+    "Earth orbit diagram",
+    "solar system orbits",
+    "Chicago snow winter"
+   ],
+   "vqueries": [
+    "snow shoveling",
+    "earth orbit animation"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "chapter": "The Real Cause",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The real boss is a lean. Earth's axis is tilted by about twenty-three point four degrees compared with the flat plane of its orbit. Picture a spinning top that never stands up straight. As Earth travels around the Sun, the tilt keeps pointing at the same spot in space. In December, the Northern Hemisphere leans away from the Sun. In June, it leans toward it. That is the whole secret. But why would a lean matter more than three million miles? Because of what it does to sunlight. When the Sun is low in the sky, the same beam of light spreads across a much bigger patch of ground, so each square foot gets less heat. And the days are shorter, so the ground has less time to warm up.",
+   "queries": [
+    "axial tilt Earth diagram",
+    "seasons diagram",
+    "winter sunlight low sun"
+   ],
+   "vqueries": [
+    "winter sunset",
+    "spinning top"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "chapter": "Do The Math",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Let's test this with a calculation you can check yourself. Take New York, at about forty degrees, forty-one minutes north. At noon on the summer solstice, the Sun climbs about seventy-three degrees above the horizon. At noon on the winter solstice, it barely reaches twenty-six degrees. That is a swing of almost forty-seven degrees, which is simply twice the tilt. Now compare it with distance. Earth's orbit makes the sunlight at the farthest point about six and a half percent weaker than at the closest point, according to the numbers on orbital geometry. A six percent change, against a Sun that drops from seventy-three degrees to twenty-six. Can you see why the tilt wins by a mile? The distance effect is real, but it is a whisper. The tilt is a shout.",
+   "queries": [
+    "New York winter skyline",
+    "sundial shadow",
+    "sun angle diagram"
+   ],
+   "vqueries": [
+    "sun rising time lapse",
+    "city winter morning"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "If you like science that corrects what you thought you knew, subscribe. There is a new one every day.",
+   "queries": [
+    "night sky stars"
+   ],
+   "vqueries": [
+    "night sky stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "The Speed Twist",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Now for a twist that surprises almost everyone. Because Earth is closest to the Sun in January, it also moves fastest in January. That is one of Kepler's laws. A planet speeds up as it swings near its star, and slows down when it drifts far away. So what does that do to the calendar? It shortens our northern winter. From the December solstice to the March equinox, the Northern Hemisphere gets about eighty-nine days. Northern summer gets about ninety-three point six five. That is almost five days of extra summer compared with winter, every single year. Earth is literally hurrying through the cold season, and dawdling through the warm one. Is that fair to the Southern Hemisphere? Let's see how it works down there.",
+   "queries": [
+    "Kepler laws orbit diagram",
+    "ellipse orbit planet",
+    "Johannes Kepler"
+   ],
+   "vqueries": [
+    "planet orbit animation",
+    "clock time lapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "chapter": "Southern Summer",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "In Australia, Chile, and South Africa, the December and January sunlight arrives while Earth is at its closest. So their summer gets the tilt and the small distance bonus at the same time. You might expect the south to have brutal summers and the north to have gentle ones. There is a catch, though. The Southern Hemisphere has far more ocean than land, and water heats and cools slowly. It soaks up the extra sunshine and smooths it out. So the small distance effect gets buried in the tilt and in the geography. What does this mean for you? If somebody tells you that winter happens because we are farther from the Sun, you now have the numbers to politely disagree. In January, we are nearer. And that very same week, the sky puts on a show.",
+   "queries": [
+    "Sydney summer beach",
+    "ocean waves",
+    "Southern Hemisphere globe"
+   ],
+   "vqueries": [
+    "beach summer waves",
+    "ocean waves aerial"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "chapter": "The Meteor Shower",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The show is the Quadrantid meteor shower. According to NASA, it peaks on the night of January third into the fourth, twenty twenty-seven. Under perfect dark skies, you might see about one hundred twenty meteors an hour, and in the best years, between sixty and two hundred. The shower is active from December twenty-eighth to January twelfth, but the real action is brief. The peak lasts only a few hours. Why so short? Because the stream of dust is thin, and Earth cuts through it almost straight on, at a right angle, like a car crossing a narrow road instead of driving along it. Blink at the wrong time, and you miss the best of it. But what exactly are you watching?",
+   "queries": [
+    "Quadrantid meteor shower",
+    "meteor shower night sky",
+    "meteor trail"
+   ],
+   "vqueries": [
+    "meteor shower night",
+    "shooting star"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "chapter": "Speed And Size",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "You are watching tiny specks of rock, many no bigger than a grain of sand, slamming into our atmosphere at about twenty-five miles a second. That is forty kilometers a second, about a hundred times faster than a passenger jet. At that speed, the speck does not fall. It smashes into air molecules so hard that the air itself glows. The bright streak you see is superheated air, not burning rock. And the whole thing happens sixty miles or so above your head, far higher than any airplane flies. So where do these specks come from? Usually the answer is a comet. Here, the answer is stranger, and nobody is completely sure.",
+   "queries": [
+    "meteor atmosphere",
+    "meteor trail night sky",
+    "Earth atmosphere from ISS"
+   ],
+   "vqueries": [
+    "meteor shower night",
+    "aurora sky"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "Dead Comet",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "The parent of the Quadrantids is an object called two thousand three E H one. It looks like an asteroid, a rocky body, yet it seems to shed dust like a comet. NASA calls it a possible rock comet, or a dead comet, one that has almost run out of ice. Astronomers first linked the two in two thousand three. And the dust stream itself appears to be young. One source says it formed within only the last five hundred years or so, which is a blink in cosmic time. So here is the honest open question. Is two thousand three E H one a worn-out comet, or a rocky asteroid that cracked apart? Scientists still discuss it. Now, about that odd name.",
+   "queries": [
+    "asteroid space NASA",
+    "comet NASA",
+    "2003 EH1 asteroid"
+   ],
+   "vqueries": [
+    "comet space",
+    "asteroid space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "chapter": "The Name",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "Why is it called the Quadrantids? Because of a constellation that no longer exists. In seventeen ninety-five, the French astronomer Jerome Lalande invented a constellation called Quadrans Muralis, the Mural Quadrant, named after an instrument astronomers used to measure star positions. It sat between Bootes and Draco. Later, the International Astronomical Union tidied up the sky, and that constellation was dropped. But the meteors still appear to fly out of that same patch, so the shower kept the old name. Think about that. Every January, a meteor shower is named after a map feature that the map threw away. Astronomers first reported it in the early eighteen hundreds, with a sighting in Italy in January eighteen twenty-five.",
+   "queries": [
+    "Quadrans Muralis constellation",
+    "old star map constellations",
+    "mural quadrant instrument"
+   ],
+   "vqueries": [
+    "star map",
+    "telescope old observatory"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "chapter": "How To Watch",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So how do you see it? First, get away from streetlights. Second, give your eyes at least twenty minutes to adapt to the dark, because a phone screen resets that clock. Third, skip the telescope and binoculars. They shrink your view. Just lie back and look at the whole sky. The best viewing is usually after midnight, when your side of Earth faces into the stream. Forecasts this year suggest the peak may come in the evening hours for much of North America, so some viewers in the US could miss the very best moment, while Europe may do better. Clouds, too, can ruin it, so check the forecast. And dress warmly. Remember why it is cold, and remember it is not the distance.",
+   "queries": [
+    "stargazing night",
+    "person watching stars",
+    "night sky Milky Way"
+   ],
+   "vqueries": [
+    "stargazing night",
+    "night sky time lapse"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The Payoff",
+   "label": "",
+   "d0": 0,
+   "d1": 0,
+   "text": "So here is the full picture. In early January, Earth is about three million miles closer to the Sun than in July, and the Northern Hemisphere still shivers, because a twenty-three point four degree tilt beats a six percent change in sunlight. Earth also hurries through northern winter, cutting it nearly five days shorter than summer. And on the same week, our planet plows through a stream of dust from a possibly dead comet, at twenty-five miles a second. One quiet, cold night, and you are standing on a tilted, speeding planet in the middle of all of it. If you want to go even further out, watch this one next.",
+   "queries": [
+    "Earth from space NASA",
+    "night sky stars",
+    "Sun NASA"
+   ],
+   "vqueries": [
+    "earth from space",
+    "night sky stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Earth Is Closest to the Sun in Winter",
+   "text": "Earth is closest to the Sun right now, in the middle of winter. In early January we are about ninety-one million miles away. In July, it is about ninety-four and a half million. So why is it freezing? Because seasons come from Earth's twenty-three degree tilt, not distance. The tilt drops the noon Sun in New York from seventy-three degrees to twenty-six. Earth is closest to the Sun right now.",
+   "source_segs": [
+    "s02",
+    "s03",
+    "s04"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "Earth is closest to the Sun in January, yet it is winter up north. The tilt explains why.",
+   "hashtags": [
+    "#shorts",
+    "#space",
+    "#science",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "These Meteors Hit at 25 Miles a Second",
+   "text": "Tiny specks of rock hit our sky at twenty-five miles a second this week. Many are no bigger than a grain of sand. They do not burn. They smash into air so hard that the air itself glows. And the streak happens about sixty miles up, higher than any airplane. Each one comes from a possible dead comet, and it is over in a flash.",
+   "source_segs": [
+    "s08",
+    "s09"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "Quadrantid meteors hit at about 25 miles a second, and the glow is superheated air.",
+   "hashtags": [
+    "#shorts",
+    "#meteorshower",
+    "#space",
+    "#astronomy"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "A Meteor Shower Named After Nothing",
+   "text": "This meteor shower is named after a constellation that no longer exists. In seventeen ninety-five, an astronomer invented the Mural Quadrant, named after a measuring tool. Later, astronomers deleted it from the sky map. But the meteors still fly out of that same patch, so the name stuck. Every January, the sky celebrates a constellation that was erased. A meteor shower named after nothing.",
+   "source_segs": [
+    "s10",
+    "s11"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "The Quadrantids are named after a constellation astronomers later deleted.",
+   "hashtags": [
+    "#shorts",
+    "#meteorshower",
+    "#astronomy",
+    "#facts"
+   ]
+  }
+ ]
+}
