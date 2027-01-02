@@ -39,6 +39,16 @@ def sanitize(sc):
     if not pub.get("playlist") or pub["playlist"] in ("Space & Universe",):
         pub["playlist"] = "Plot Twist Stories"
     (sc.get("thumbnail") or {}).pop("image", None)
+    th = sc.setdefault("thumbnail", {})
+    hl = str(th.get("headline", "")).strip()
+    # the model often puts the story's moral here ("Trust is the foundation of ...") - a thumbnail needs a 2-5 word hook
+    if not hl or len(hl.split()) > 5 or hl.endswith("."):
+        words = re.sub(r"[^\w' -]", "", sc.get("title", "")).split()
+        words = words[:5]
+        while len(words) > 2 and words[-1].lower() in ("that", "the", "a", "an", "of", "to", "and", "who", "with", "in"):
+            words.pop()                         # never end a headline on a dangling word
+        th["headline"] = " ".join(words)
+    th["badge"] = th.get("badge") if len(str(th.get("badge", "")).split()) <= 2 else "PLOT TWIST"
     segs = sc.get("segments", [])
     ids = [s["id"] for s in segs]
     for s in segs:

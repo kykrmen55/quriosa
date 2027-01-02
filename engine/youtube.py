@@ -173,6 +173,10 @@ def thumbs():
             ok.append(h["video_id"]); print("thumbnail set", h["video_id"])
         except HttpError as e:
             print("thumbnail not allowed yet:", h["video_id"], e.resp.status)
+            if e.resp.status == 403 and "forbidden" in str(e):
+                # channel not phone-verified: every other video would fail the same way - don't burn API quota
+                print("custom thumbnails need a phone-verified channel (youtube.com/verify) - stopping", flush=True)
+                break
     jsave(STATE / "thumbs_set.json", ok)
 
 

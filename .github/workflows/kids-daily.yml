@@ -80,6 +80,14 @@ jobs:
           CATCHUP: ${{ github.event_name == 'schedule' && github.event.schedule != '0 7 * * *' && '1' || '0' }}
         run: python engine/produce.py
 
+      - name: Add custom thumbnails that YouTube refused earlier (works once the channel is verified)
+        if: always()
+        continue-on-error: true
+        env:
+          YT_TOKEN_JSON_KIDS: ${{ secrets.YT_TOKEN_JSON_KIDS }}
+          CHANNEL: kids
+        run: python engine/youtube.py thumbs
+
       - name: Save results to the repo
         if: always()
         run: |

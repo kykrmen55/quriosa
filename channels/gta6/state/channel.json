@@ -14,6 +14,7 @@
   "country": "US"
  },
  "media": "gameplay",
- "long_per_day": 1,
- "yt_category": "20"
+ "long_per_day": 0,
+ "yt_category": "20",
+ "paused_reason": "2027-01-02: b-roll pool is mostly third-party videos from the streamer's watch-party streams (other creators, a music video, real faces) - copyright/reused-content risk. Do not resume until fetch_gameplay only uses verified in-game footage."
 }
