@@ -1,0 +1,630 @@
+{
+ "id": "042-kola-superdeep-borehole",
+ "status": "ready",
+ "news": false,
+ "why": "Evergreen 'bottom of X' journey (Quriosa's proven Ocean format, ocean bottom video) with HUD depth counter; search title; classic style after box.",
+ "title": "How Deep Have Humans Ever Drilled Into the Earth?",
+ "title_options": [
+  "How Deep Have Humans Ever Drilled Into the Earth?",
+  "The Deepest Hole Ever Dug (What Was at the Bottom)",
+  "Inside the Deepest Hole on Earth"
+ ],
+ "topic": "Kola Superdeep Borehole: 12,262 m, 1970-1989, heat, water, hydrogen, Archean rock, funding end, hell-sounds myth",
+ "category": "planet Earth & extreme places",
+ "loc": {
+  "cs": {
+   "title": "Jak hluboko lidé vyvrtali díru do Země?",
+   "hook": "Lidé vyvrtali díru hlubokou přes 12 km a museli skončit. Co bylo na dně, jak tam bylo horko a proč nikdo nezašel dál?",
+   "shorts": {
+    "sh1": "Nejhlubší díra, jakou lidé vykopali",
+    "sh2": "Na dně díry byla voda a horko 180 stupňů",
+    "sh3": "Proč rumor o hlasech z pekla není pravda"
+   }
+  },
+  "sk": {
+   "title": "Ako hlboko ľudia vyvŕtali dieru do Zeme?",
+   "hook": "Ľudia vyvŕtali dieru hlbokú vyše 12 km a museli skončiť. Čo bolo na dne, aká tam bola horúčava a prečo nikto nešiel hlbšie?",
+   "shorts": {
+    "sh1": "Najhlbšia diera, akú ľudia vykopali",
+    "sh2": "Na dne diery bola voda a horúčava 180 stupňov",
+    "sh3": "Prečo chýr o hlasoch z pekla nie je pravdivý"
+   }
+  },
+  "pl": {
+   "title": "Jak głęboko ludzie wywiercili dziurę w Ziemi?",
+   "hook": "Ludzie wywiercili dziurę głęboką na ponad 12 km i musieli przestać. Co było na dnie, jak było gorąco i czemu nikt nie zaszedł dalej?",
+   "shorts": {
+    "sh1": "Najgłębsza dziura, jaką wykopali ludzie",
+    "sh2": "Na dnie dziury była woda i upał 180 stopni",
+    "sh3": "Dlaczego plotka o głosach z piekła jest fałszywa"
+   }
+  },
+  "de": {
+   "title": "Wie tief haben Menschen in die Erde gebohrt?",
+   "hook": "Menschen haben ein Loch von über 12 km Tiefe gebohrt und mussten aufhören. Was lag am Grund, wie heiß war es und warum ging niemand tiefer?",
+   "shorts": {
+    "sh1": "Das tiefste Loch, das Menschen je gegraben haben",
+    "sh2": "Am Grund des Lochs gab es Wasser und 180 Grad Hitze",
+    "sh3": "Warum das Gerücht von Höllenstimmen nicht stimmt"
+   }
+  },
+  "fr": {
+   "title": "Jusqu'où l'humain a-t-il creusé dans la Terre ?",
+   "hook": "L'humanité a foré un trou de plus de 12 km de profondeur, puis a dû s'arrêter. Que trouve-t-on au fond, quelle chaleur, et pourquoi personne n'est allé plus loin ?",
+   "shorts": {
+    "sh1": "Le trou le plus profond jamais creusé",
+    "sh2": "Au fond du trou : de l'eau et 180 degrés",
+    "sh3": "Pourquoi la rumeur des cris de l'enfer est fausse"
+   }
+  },
+  "es": {
+   "title": "¿Qué tan hondo ha perforado el ser humano la Tierra?",
+   "hook": "Los humanos perforaron un agujero de más de 12 km y tuvieron que parar. ¿Qué había en el fondo, cuánto calor hacía y por qué nadie fue más allá?",
+   "shorts": {
+    "sh1": "El agujero más profundo que los humanos han excavado",
+    "sh2": "En el fondo del agujero había agua y 180 grados",
+    "sh3": "Por qué el rumor de voces del infierno es falso"
+   }
+  },
+  "pt": {
+   "title": "Até onde os humanos já perfuraram a Terra?",
+   "hook": "Os humanos perfuraram um buraco com mais de 12 km de profundidade e tiveram de parar. O que havia no fundo, que calor fazia e por que ninguém foi além?",
+   "shorts": {
+    "sh1": "O buraco mais profundo que os humanos já cavaram",
+    "sh2": "No fundo do buraco havia água e 180 graus",
+    "sh3": "Por que o boato de vozes do inferno é falso"
+   }
+  },
+  "it": {
+   "title": "Quanto in profondità abbiamo scavato nella Terra?",
+   "hook": "Gli esseri umani hanno scavato un buco profondo oltre 12 km e si sono dovuti fermare. Cosa c'era sul fondo, che caldo faceva e perché nessuno è andato oltre?",
+   "shorts": {
+    "sh1": "Il buco più profondo mai scavato dall'uomo",
+    "sh2": "In fondo al buco c'erano acqua e 180 gradi",
+    "sh3": "Perché la voce delle urla dell'inferno è falsa"
+   }
+  },
+  "nl": {
+   "title": "Hoe diep heeft de mens in de aarde geboord?",
+   "hook": "Mensen boorden een gat van meer dan 12 km diep en moesten stoppen. Wat lag er onderin, hoe heet was het en waarom ging niemand dieper?",
+   "shorts": {
+    "sh1": "Het diepste gat dat mensen ooit groeven",
+    "sh2": "Onderin het gat zat water en 180 graden hitte",
+    "sh3": "Waarom het gerucht over stemmen uit de hel niet klopt"
+   }
+  },
+  "sv": {
+   "title": "Hur djupt har människan borrat i jorden?",
+   "hook": "Människor borrade ett hål över 12 km djupt och fick sluta. Vad fanns på botten, hur varmt var det och varför gick ingen djupare?",
+   "shorts": {
+    "sh1": "Det djupaste hål människor någonsin grävt",
+    "sh2": "På botten av hålet fanns vatten och 180 graders hetta",
+    "sh3": "Varför ryktet om röster från helvetet inte stämmer"
+   }
+  },
+  "tr": {
+   "title": "İnsanlar Dünya'ya ne kadar derin kazdı?",
+   "hook": "İnsanlar 12 kilometreden derin bir delik açtı ve durmak zorunda kaldı. Dipte ne vardı, ne kadar sıcaktı ve neden kimse daha derine inmedi?",
+   "shorts": {
+    "sh1": "İnsanların kazdığı en derin delik",
+    "sh2": "Deliğin dibinde su ve 180 derece sıcak vardı",
+    "sh3": "Cehennemden gelen sesler söylentisi neden yalan"
+   }
+  },
+  "ru": {
+   "title": "Как глубоко люди пробурили Землю?",
+   "hook": "Люди пробурили скважину глубже 12 км и были вынуждены остановиться. Что нашли на дне, какая там жара и почему никто не пошёл глубже?",
+   "shorts": {
+    "sh1": "Самая глубокая дыра, которую вырыли люди",
+    "sh2": "На дне скважины нашли воду и жару в 180 градусов",
+    "sh3": "Почему слух о голосах из ада — неправда"
+   }
+  },
+  "uk": {
+   "title": "Як глибоко люди пробурили Землю?",
+   "hook": "Люди пробурили свердловину глибше за 12 км і мусили зупинитися. Що було на дні, яка там спека і чому ніхто не пішов глибше?",
+   "shorts": {
+    "sh1": "Найглибша діра, яку вирили люди",
+    "sh2": "На дні свердловини знайшли воду і спеку 180 градусів",
+    "sh3": "Чому чутка про голоси з пекла — неправда"
+   }
+  },
+  "ar": {
+   "title": "إلى أي عمق حفر البشر في الأرض؟",
+   "hook": "حفر البشر ثقبًا بعمق يتجاوز 12 كيلومترًا ثم اضطروا للتوقف. ماذا كان في القاع، وكم كانت الحرارة، ولماذا لم يتعمق أحد أكثر؟",
+   "shorts": {
+    "sh1": "أعمق حفرة حفرها البشر",
+    "sh2": "في قاع الحفرة وُجد ماء وحرارة 180 درجة",
+    "sh3": "لماذا شائعة أصوات الجحيم غير صحيحة"
+   }
+  },
+  "hi": {
+   "title": "इंसानों ने पृथ्वी में कितना गहरा खोदा है?",
+   "hook": "इंसानों ने 12 किमी से गहरा गड्ढा खोदा और फिर रुकना पड़ा। तल पर क्या था, कितनी गर्मी थी और कोई आगे क्यों नहीं गया?",
+   "shorts": {
+    "sh1": "इंसानों का खोदा सबसे गहरा गड्ढा",
+    "sh2": "गड्ढे के तल पर पानी और 180 डिग्री की गर्मी थी",
+    "sh3": "नर्क की आवाज़ों की अफवाह झूठ क्यों है"
+   }
+  },
+  "id": {
+   "title": "Seberapa dalam manusia pernah menggali Bumi?",
+   "hook": "Manusia menggali lubang sedalam lebih dari 12 km lalu harus berhenti. Apa yang ada di dasar, seberapa panas, dan mengapa tak ada yang lebih dalam?",
+   "shorts": {
+    "sh1": "Lubang terdalam yang pernah digali manusia",
+    "sh2": "Di dasar lubang ada air dan panas 180 derajat",
+    "sh3": "Mengapa rumor suara dari neraka itu tidak benar"
+   }
+  },
+  "ja": {
+   "title": "人類は地球をどこまで深く掘ったのか?",
+   "hook": "人類は12kmより深い穴を掘り、そこで止まりました。底には何があり、どれほど熱く、なぜ誰もそれ以上掘れなかったのかを探ります。",
+   "shorts": {
+    "sh1": "人類が掘った最も深い穴",
+    "sh2": "穴の底には水と180度の熱があった",
+    "sh3": "地獄の声という噂が嘘な理由"
+   }
+  },
+  "ko": {
+   "title": "인류는 지구를 얼마나 깊이 팠을까?",
+   "hook": "인류는 12km가 넘는 구멍을 뚫고 멈춰야 했습니다. 바닥에는 무엇이 있었고, 얼마나 뜨거웠으며, 왜 아무도 더 깊이 가지 못했을까요?",
+   "shorts": {
+    "sh1": "인류가 판 가장 깊은 구멍",
+    "sh2": "구멍 바닥에는 물과 180도의 열이 있었다",
+    "sh3": "지옥의 목소리 소문이 거짓인 이유"
+   }
+  },
+  "vi": {
+   "title": "Con người đã khoan sâu vào Trái Đất đến đâu?",
+   "hook": "Con người đã khoan một lỗ sâu hơn 12 km rồi phải dừng. Dưới đáy có gì, nóng thế nào và vì sao không ai khoan sâu hơn?",
+   "shorts": {
+    "sh1": "Cái hố sâu nhất con người từng đào",
+    "sh2": "Đáy hố có nước và nóng 180 độ",
+    "sh3": "Vì sao tin đồn tiếng la từ địa ngục là sai"
+   }
+  },
+  "th": {
+   "title": "มนุษย์เจาะลงไปในโลกลึกแค่ไหน?",
+   "hook": "มนุษย์เจาะหลุมลึกกว่า 12 กม. แล้วต้องหยุด ที่ก้นหลุมมีอะไร ร้อนแค่ไหน และทำไมไม่มีใครเจาะลึกกว่านี้",
+   "shorts": {
+    "sh1": "หลุมที่ลึกที่สุดที่มนุษย์เคยขุด",
+    "sh2": "ก้นหลุมมีน้ำและความร้อน 180 องศา",
+    "sh3": "ทำไมข่าวลือเสียงจากนรกจึงไม่จริง"
+   }
+  }
+ },
+ "publish": {
+  "description_hook": "Humans dug a hole more than seven miles deep in Russia and then had to stop. Here is what the drillers found at the bottom, how hot it got, and why nobody has gone deeper.",
+  "tags": [
+   "kola superdeep borehole",
+   "deepest hole in the world",
+   "how deep have humans drilled",
+   "deepest hole ever dug",
+   "earth crust",
+   "well to hell myth",
+   "geology facts",
+   "earth facts"
+  ],
+  "playlist": "Planet Earth",
+  "affiliate": [
+   {
+    "label": "Geology book",
+    "q": "geology book for beginners"
+   },
+   {
+    "label": "Rock and mineral kit",
+    "q": "rock and mineral collection kit"
+   }
+  ]
+ },
+ "format": "journey",
+ "style": "classic",
+ "grade": "depth",
+ "outro_text": "DEEPER THAN EVEREST IS HIGH",
+ "next_videos": [
+  {
+   "thumb": "../002-voyager/thumbnail.png",
+   "title": "Voyager 1 Is Now One Light-Day Away (What It Found)",
+   "video_id": "_2L8AOcb788"
+  },
+  {
+   "thumb": "../008-apollo17/thumbnail.png",
+   "title": "The Last Humans on the Moon Left 54 Years Ago This Week",
+   "video_id": "VxcHjDQ636Q"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/s02/01.jpg",
+  "headline": "THE DEEPEST HOLE",
+  "highlight": "DEEPEST",
+  "badge": "7.6 MILES",
+  "side": "left"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "https://en.wikipedia.org/wiki/Borehole",
+  "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+  "https://www.futura-sciences.com/en/this-hole-drilled-by-the-soviets-is-still-the-deepest-in-the-world-and-no-one-has-managed-to-do-better-since_29583/"
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "chapter": "Hook",
+   "label": "KOLA PENINSULA",
+   "d0": 0,
+   "d1": 0,
+   "text": "Humans have dug a hole more than seven miles deep, and then they had to stop. Come down with me, and you will learn what was at the bottom, how hot it got, and why nobody has ever gone deeper.",
+   "queries": [
+    "Kola Superdeep Borehole",
+    "Kola Peninsula",
+    "Murmansk Oblast landscape"
+   ],
+   "vqueries": [
+    "drilling rig",
+    "arctic tundra"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Lightless_Dawn.mp3"
+  },
+  {
+   "id": "s02",
+   "chapter": "The Surface",
+   "label": "SURFACE",
+   "d0": 0,
+   "d1": 0.2,
+   "text": "It starts in a cold, empty corner of northwest Russia, on the Kola Peninsula, near the Norwegian border. On the twenty-fourth of May, nineteen seventy, Soviet engineers began drilling. The goal was not oil. It was science. Nobody had ever looked at what lies beneath the continents, and every theory about it was a guess. So the plan was to drill as deep as a machine could go and bring the rocks up. The hole would be only about nine inches wide, twenty-three centimeters, about the width of a large pizza box lid. Remember that size. A hole that thin, and yet it would reach deeper than the top of Mount Everest is high. How deep can a thin pipe go before it gives up?",
+   "queries": [
+    "Kola Superdeep Borehole building",
+    "Kola Peninsula winter",
+    "drill rig Russia"
+   ],
+   "vqueries": [
+    "drilling rig",
+    "snow forest"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "chapter": "One To Three Kilometers",
+   "label": "DEPTH",
+   "d0": 0.2,
+   "d1": 3,
+   "text": "The first few kilometers went smoothly. The drill bit chewed through rock that geologists recognized. By about three kilometers down, though, something odd happened. Scientists found water, and not only a little. Water pooled between three and six kilometers below the surface, and it did not simply turn to steam. That mattered, because experts had thought rock that deep would be bone dry. Water can be squeezed out of the rock itself under huge pressure. This is the first surprise of the descent, and not the last. But down here, the hole is still colder than a summer day. The real question is this. What happens when the drill goes past six kilometers?",
+   "queries": [
+    "Kola borehole core",
+    "rock core sample",
+    "underground water rock"
+   ],
+   "vqueries": [
+    "drill bit",
+    "rock cave"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "chapter": "Six Kilometers",
+   "label": "DEPTH",
+   "d0": 3,
+   "d1": 6,
+   "text": "Six kilometers is roughly the height of a commercial airliner cruising lower than usual, turned upside down and pushed into the ground. It is also where the engineers met a serious problem. The drill string, a chain of steel pipe, had to hang from the surface, and its own weight strained every joint. Each time the bit wore out, the whole string had to be hauled up and lowered again. That trip could take many hours. Drilling went on for years, in stages. Think about doing that in the Arctic winter. Did all that effort pay off in rocks worth having? The answer was coming, and it was not what anyone predicted.",
+   "queries": [
+    "drill pipe string",
+    "oil drilling rig",
+    "Kola Peninsula research station"
+   ],
+   "vqueries": [
+    "drilling rig",
+    "steel pipes"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "chapter": "Subscribe",
+   "label": "DEPTH",
+   "d0": 6,
+   "d1": 6,
+   "text": "If you like journeys that go deeper than you expected, subscribe. There is a new one every day.",
+   "queries": [
+    "night sky stars"
+   ],
+   "vqueries": [
+    "night sky stars"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Echoes_of_Time_v2.mp3",
+   "subscribe": true
+  },
+  {
+   "id": "s06",
+   "chapter": "Eight Kilometers",
+   "label": "DEPTH",
+   "d0": 6,
+   "d1": 8.8,
+   "text": "At about eight kilometers, we pass the height of Mount Everest, eight thousand eight hundred and forty-nine meters. Picture Everest turned upside down, with its summit pointing at the center of Earth. Now we are below its base. The rock here is very old. At the bottom of the hole, geologists reached Archean rock, more than two and a half billion years old. They had expected a change to dense basalt at these depths, a layer models had predicted. Instead, they kept finding granite-like rock that had been broken and cooked. The textbook layers were not where the textbook said. How many other guesses were wrong? Nobody knew yet. Geologists had to rewrite parts of the picture they had drawn from surface rocks and earthquake waves, because the real rock did not match the drawing.",
+   "queries": [
+    "Mount Everest",
+    "Archean rock",
+    "granite rock sample"
+   ],
+   "vqueries": [
+    "mount everest",
+    "rock texture"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "chapter": "Ten Kilometers",
+   "label": "DEPTH",
+   "d0": 8.8,
+   "d1": 10.9,
+   "text": "Ten kilometers. Look at this number against the deepest place in the ocean. Challenger Deep is a little under eleven kilometers below sea level. Here we are almost as deep, but we are under solid rock, not under water. The pressure is enormous, and the rock is getting warm. Scientists reported another surprise. The crust here was full of tiny cracks, and those cracks were filled with hot, salty water. Gas bubbled out of it. The drilling mud coming up was reported to be foaming with hydrogen. It sounds like science fiction, but it is just rock breathing. Can the drill keep going as it heats up?",
+   "queries": [
+    "Challenger Deep ocean",
+    "ocean depth diagram",
+    "hydrogen bubbles"
+   ],
+   "vqueries": [
+    "deep ocean",
+    "bubbles water"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "chapter": "Twelve Kilometers",
+   "label": "DEPTH",
+   "d0": 10.9,
+   "d1": 12.262,
+   "text": "In nineteen eighty-nine, the drill reached twelve thousand two hundred and sixty-two meters. That is forty thousand two hundred thirty feet, or seven point six miles. It is still the deepest hole humans have ever dug. And the heat was the shock. Forecasts had guessed about one hundred degrees Celsius at the bottom. Reports put the real number at about one hundred eighty degrees Celsius, or three hundred fifty-six degrees Fahrenheit, hotter than a home oven on its baking setting. Some sources quote even higher values, so treat it as a rough figure. But at that temperature, the rock stopped behaving like solid stone. It became more like plastic, and it squeezed the hole shut. Reports describe rock that deep behaving less like stone and more like a thick, slow plastic, closing around the pipe as fast as the drill could open it. Could anyone drill through that?",
+   "queries": [
+    "Kola Superdeep Borehole",
+    "hot rock lava",
+    "oven temperature"
+   ],
+   "vqueries": [
+    "lava glowing",
+    "drilling rig"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "chapter": "Hitting The Wall",
+   "label": "DEPTH",
+   "d0": 12.262,
+   "d1": 12.262,
+   "text": "The team tried. Drilling a fourth hole in nineteen ninety-two, they reached about eleven thousand eight hundred and eighty-two meters, and it was the heat that ended the attempt. The temperature there was about one hundred eighty degrees Celsius. The drill bits softened. The hole kept closing up. And a country that had started the project was falling apart. With the Soviet Union gone, money dried up, and the project ended in the mid nineteen-nineties, for lack of funding. That is the quiet, sad truth about the deepest hole ever made. It was not stopped by the limits of science, but by the limits of budgets, and by heat that no drill of the day could survive.",
+   "queries": [
+    "Kola Superdeep Borehole abandoned",
+    "abandoned industrial building",
+    "Soviet research station"
+   ],
+   "vqueries": [
+    "abandoned building",
+    "snow forest"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Inspired.mp3"
+  },
+  {
+   "id": "s10",
+   "chapter": "The Myth",
+   "label": "DEPTH",
+   "d0": 12.262,
+   "d1": 12.262,
+   "text": "You may have heard a scary story about this place. The tale says the drillers heard screams from hell at the bottom, and that they sealed the hole. It spread around the internet as a recording. It is an urban legend. There is no evidence for it, and nothing like it appears in the scientific record. The real surprises were water, hydrogen, and unexpected rock, and they are strange enough. The hole today is welded shut with a rusty cap, in a field of ruins. Now, a fair warning about the word deepest. One oil well called Z-forty-four, offshore Russia, has a longer total length, twelve thousand three hundred seventy-six meters. So is it deeper? Not straight down.",
+   "queries": [
+    "Kola Superdeep Borehole cap",
+    "abandoned laboratory",
+    "Sakhalin oil platform"
+   ],
+   "vqueries": [
+    "oil platform",
+    "abandoned building"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "chapter": "How Small It Is",
+   "label": "DEPTH",
+   "d0": 12.262,
+   "d1": 12.262,
+   "text": "Here is the humbling part. The crust under this region is about thirty-five kilometers thick, and the hole went through roughly a third of it. Earth's radius is about six thousand three hundred seventy kilometers. So our deepest dig, twelve kilometers, is less than two-tenths of one percent of the way to the center. Scale it down. If Earth were an apple, the deepest hole would not even break the skin. We have sent probes past the edge of the solar system, but we have never looked at the inside of our own planet at first hand. Everything deeper comes from earthquakes and math. So what would it take to go further?",
+   "queries": [
+    "Earth interior diagram",
+    "Earth crust mantle core",
+    "apple cross section"
+   ],
+   "vqueries": [
+    "earth from space",
+    "apple fruit"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "chapter": "What Next",
+   "label": "DEPTH",
+   "d0": 12.262,
+   "d1": 12.262,
+   "text": "Any deeper drilling needs something new. Steel gets soft and pipes get heavy. Ideas exist, like tougher bits, or even melting rock with heat, but nothing has beaten this record. And here is a modern twist. Today, the deep rocks matter again, for geothermal energy, which taps underground heat to make power. Engineers are drilling a few kilometers down to reach it, and the Kola story taught them how the rock behaves. The lesson is that Earth is a lot less predictable than we think. Every time we looked, something didn't match the model. The hole proved that the ground beneath you is still the least explored place you can reach.",
+   "queries": [
+    "geothermal power plant",
+    "geothermal drilling",
+    "Earth interior diagram"
+   ],
+   "vqueries": [
+    "geothermal steam",
+    "drilling rig"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ],
+   "music": "Despair_and_Triumph.mp3"
+  },
+  {
+   "id": "s13",
+   "chapter": "The Payoff",
+   "label": "DEPTH",
+   "d0": 12.262,
+   "d1": 12.262,
+   "text": "So here is what was at the bottom. Not a monster, not a tunnel. Rock more than two billion years old, hot water, bubbling gas, and temperatures near one hundred eighty degrees. And the reason we stopped was heat, a broken budget, and a country that no longer existed. It took nineteen years to drill twelve kilometers, and we have been standing at that record for decades. If you want to keep going, watch this one next.",
+   "queries": [
+    "Kola Superdeep Borehole",
+    "Earth interior diagram",
+    "Kola Peninsula"
+   ],
+   "vqueries": [
+    "drilling rig",
+    "earth from space"
+   ],
+   "bad": [],
+   "sfx": [
+    [
+     "whoosh",
+     "end"
+    ]
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "sh1",
+   "title": "Humans Dug a Hole 7.6 Miles Deep",
+   "text": "Humans dug a hole seven point six miles deep, and it is only nine inches wide. It is in Russia, and it took nineteen years. The bottom is deeper than Mount Everest is tall. And it is still the deepest hole ever dug. Yet it barely scratches Earth, less than two-tenths of one percent of the way to the center. Humans dug a hole seven point six miles deep.",
+   "source_segs": [
+    "s02",
+    "s10"
+   ],
+   "music": "Dark_Fog.mp3",
+   "desc_line": "The Kola Superdeep Borehole reached 12,262 meters and is still the deepest hole humans dug.",
+   "hashtags": [
+    "#shorts",
+    "#earth",
+    "#science",
+    "#facts"
+   ]
+  },
+  {
+   "id": "sh2",
+   "title": "The Bottom of the Hole Was 180 Degrees",
+   "text": "Scientists expected about one hundred degrees at the bottom of this hole. They found about one hundred eighty Celsius, three hundred fifty-six Fahrenheit. The rock got soft and squeezed the hole shut. The drill bits gave up. And along the way they found hot water where experts thought rock was dry. The bottom of the hole was far hotter than anyone predicted.",
+   "source_segs": [
+    "s08",
+    "s09"
+   ],
+   "music": "Mesmerize.mp3",
+   "desc_line": "The Kola borehole hit about 180 C, far above predictions, which stopped the drilling.",
+   "hashtags": [
+    "#shorts",
+    "#earth",
+    "#geology",
+    "#science"
+   ]
+  },
+  {
+   "id": "sh3",
+   "title": "No, Nobody Heard Hell in This Hole",
+   "text": "You may have heard drillers heard screams from hell at the bottom of this hole. It is an urban legend. No evidence, and nothing in the scientific record. The real surprises were stranger. Hot water where rock was thought dry. Gas bubbling out of the mud. And rock more than two billion years old. The truth beats the myth.",
+   "source_segs": [
+    "s10",
+    "s07"
+   ],
+   "music": "Investigations.mp3",
+   "desc_line": "The hell-sounds story about the Kola borehole is an urban legend. The real findings were odd enough.",
+   "hashtags": [
+    "#shorts",
+    "#myth",
+    "#earth",
+    "#facts"
+   ]
+  }
+ ],
+ "hud": {
+  "label": "DEPTH",
+  "unit": "km",
+  "max": 12.3,
+  "marks": [
+   3,
+   6,
+   8.8,
+   10.9,
+   12.262
+  ]
+ }
+}
